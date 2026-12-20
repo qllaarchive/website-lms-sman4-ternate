@@ -4,8 +4,8 @@
   /* — tema terang/gelap/ikuti perangkat — */
   var t;
   try{ t = localStorage.getItem("lms_theme"); }catch(e){}
-  /* Tema "Malam Gamalama": portal selalu gelap. */
-  t = "dark";
+  /* Bawaan terang (hijau sekolah); pengguna bisa memilih gelap atau ikut perangkat. */
+  if(t !== "light" && t !== "dark" && t !== "auto") t = "light";
   document.documentElement.setAttribute("data-theme", t);
 
   /* — sembunyikan halaman pembuka pada kunjungan berikutnya dalam sesi yang sama — */

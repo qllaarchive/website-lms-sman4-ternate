@@ -618,7 +618,7 @@
       b.setAttribute("aria-checked", on ? "true" : "false");
       b.tabIndex = on ? 0 : -1;
     });
-    if(metaTheme) metaTheme.content = effective() === "dark" ? "#000000" : "#f5f5f7";
+    if(metaTheme) metaTheme.content = effective() === "dark" ? "#0d1a2e" : "#f3f6f4";
   }
   function setTheme(t){
     document.documentElement.setAttribute("data-theme", t);
@@ -646,7 +646,7 @@
   if(mqDark && mqDark.addEventListener) mqDark.addEventListener("change", syncThemeUI);
   try{
     var t0 = localStorage.getItem(THEME_KEY);
-    void t0; document.documentElement.setAttribute("data-theme", "dark"); /* tema SMAN 4 selalu gelap */
+    document.documentElement.setAttribute("data-theme", (t0 === "dark" || t0 === "auto") ? t0 : "light");
   }catch(e){}
   syncThemeUI();
 
