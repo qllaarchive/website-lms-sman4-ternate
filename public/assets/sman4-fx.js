@@ -1,4 +1,4 @@
-/* EDUSITE SMANFOURTTE — lambang bercincin emas di halaman pembuka. */
+/* One Site SMANFOURTTE — lambang bercincin emas di halaman pembuka. */
 (function(){
   var main = document.querySelector("#intro .intro-main");
   if(main && !main.querySelector(".s4-emblem")){

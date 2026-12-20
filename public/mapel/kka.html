@@ -5545,7 +5545,7 @@ document.addEventListener("click",function(ev){
 });
 </script>
 <script>
-/* ================= PENYAMBUNG PORTAL EDUSITE SMAN 4 =================
+/* ================= PENYAMBUNG PORTAL ONE SITE SMAN 4 =================
    Mapel & kelas LMS ini, kode guru tanpa teks terbuka, dan masuk otomatis dari login siswa di portal.
    Dibuat oleh Ibu Dewi Sartika H. Bau */
 function lmsGuruOk(v){let x=2166136261>>>0;for(const c of new TextEncoder().encode(String(v||""))){x^=c;x=Math.imul(x,16777619)>>>0}
@@ -5925,7 +5925,7 @@ var gsGet=async function(){return {ok:false,error:"belum"}};
 (function(){
  function bad(v){v=String(v||"").trim(); if(!/^https?:\/\/\S+\.\S+/i.test(v)) return "Tempel link lengkap yang diawali https://";
   try{const u=new URL(v), h=u.hostname.toLowerCase();
-   if(h===location.hostname.toLowerCase()||/english-interaktif-lms|fastidious-quokka|onesite-smanfour|edusite-smanfour|netlify\.app$|vercel\.app$/.test(h)&&!/\/(drive|file|view)/.test(u.pathname)) return "Ini link LMS, bukan link proyekmu. Tempel link karyamu sendiri (Google Drive, YouTube, Canva) dengan akses “siapa saja yang punya link”.";
+   if(h===location.hostname.toLowerCase()||/english-interaktif-lms|fastidious-quokka|onesite-smanfour|netlify\.app$|vercel\.app$/.test(h)&&!/\/(drive|file|view)/.test(u.pathname)) return "Ini link LMS, bukan link proyekmu. Tempel link karyamu sendiri (Google Drive, YouTube, Canva) dengan akses “siapa saja yang punya link”.";
    if(/claude\.ai$/.test(h)) return "Ini bukan link proyekmu. Tempel link karyamu sendiri (Google Drive, YouTube, Canva).";
   }catch(e){return "Link tidak valid. Salin lagi dari Google Drive, YouTube, atau Canva."}
   return ""}
@@ -6194,7 +6194,7 @@ var gsGet=async function(){return {ok:false,error:"belum"}};
 </script>
 <script>
 /* ================= MASUK OTOMATIS DARI PORTAL =================
-   Siswa yang sudah masuk di portal EDUSITE SMAN 4 langsung masuk di LMS ini (nama, kelas, absen sama).
+   Siswa yang sudah masuk di portal One Site SMAN 4 langsung masuk di LMS ini (nama, kelas, absen sama).
    Dibuat oleh Ibu Dewi Sartika H. Bau */
 (function(){
  function sesi(){try{const p=JSON.parse(localStorage.getItem("sman4_siswa")||"null"); return p&&p.nama&&p.kelas&&p.absen?p:null}catch(e){return null}}
