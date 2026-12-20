@@ -15,7 +15,8 @@
 <link rel="stylesheet" href="assets/portal.css?v=20261109c">
 <link rel="stylesheet" href="assets/theme-sman4.css?v=20261220q">
 <link rel="stylesheet" href="assets/bento-sman4.css?v=20261220s">
-<link rel="stylesheet" href="assets/home.css?v=20261220u">
+<link rel="stylesheet" href="assets/intro-baru.css?v=20261220a">
+<link rel="stylesheet" href="assets/home.css?v=20261220w">
 </head>
 <body>
 <section class="intro" id="intro" role="region" aria-labelledby="intro-title">
@@ -24,7 +25,7 @@
     <source media="(max-width: 700px)" type="image/webp" srcset="assets/intro-sekolah-tall.webp">
     <source type="image/avif" srcset="assets/intro-sekolah-wide-1400.avif 1400w, assets/intro-sekolah-wide-1600.avif 1600w, assets/intro-sekolah-wide.avif 2200w" sizes="100vw">
     <source type="image/webp" srcset="assets/intro-sekolah-wide.webp">
-    <img src="assets/intro-sekolah-wide.webp" alt="" width="2200" height="1467" loading="lazy" decoding="async" fetchpriority="high">
+    <img src="assets/intro-sekolah-wide.webp" alt="" width="2200" height="1467" decoding="async" fetchpriority="high">
   </picture>
   <div class="intro-shade" aria-hidden="true"></div>
   <div class="intro-inner">
@@ -165,7 +166,7 @@
         <small>Ternate, Maluku Utara</small>
       </span>
     </div>
-    <p class="f-desc">Materi, latihan, asesmen, gim, dan lab maya untuk Kelas X sampai XII. Progres belajar tersimpan di perangkat masing-masing.</p>
+    <p class="f-desc">Materi, latihan, asesmen, gim, dan lab maya untuk Kelas X sampai XII. Siswa yang masuk dengan PIN bisa melanjutkan progres belajarnya di HP atau laptop lain.</p>
     <div class="f-theme-col" id="f-theme-col" hidden><div class="f-theme-slot" id="seg-footer-slot"></div></div>
   </div>
   <div class="gut f-bottom">
@@ -188,14 +189,23 @@
           <button type="button" role="tab" id="tab-guru" data-role="guru" aria-controls="guru-form" aria-selected="false" tabindex="-1">Guru</button>
           <button type="button" role="tab" id="tab-admin" data-role="admin" aria-controls="login-form" aria-selected="false" tabindex="-1">Admin</button>
         </div>
-        <p class="login-sub" id="role-sub">Pilih kelas dan namamu sekali saja. Semua LMS mapel langsung mengenalimu, dan kehadiranmu tercatat saat membuka LMS.</p>
+        <p class="login-sub" id="role-sub">Pilih kelas dan namamu, lalu masukkan PIN. Semua LMS mapel langsung mengenalimu, dan progres belajarmu bisa dilanjutkan di HP atau laptop lain.</p>
         <form id="siswa-form" role="tabpanel" aria-labelledby="tab-siswa" novalidate>
           <label class="f-lbl" for="sw-kelas">Kelas</label>
           <div class="f-field"><select id="sw-kelas" required><option value="">Pilih kelas</option></select></div>
           <label class="f-lbl" for="sw-nama">Nama</label>
           <div class="f-field"><select id="sw-nama" required disabled><option value="">Pilih kelas dulu</option></select></div>
+          <div id="sw-pin-wrap" hidden>
+            <label class="f-lbl" for="sw-pin" id="sw-pin-lbl">PIN</label>
+            <div class="f-field"><input id="sw-pin" type="password" inputmode="numeric" pattern="[0-9]*" maxlength="4" autocomplete="off" placeholder="4 angka" aria-describedby="sw-pin-help"></div>
+            <div id="sw-pin2-wrap" hidden>
+              <label class="f-lbl" for="sw-pin2">Ulangi PIN</label>
+              <div class="f-field"><input id="sw-pin2" type="password" inputmode="numeric" pattern="[0-9]*" maxlength="4" autocomplete="off" placeholder="4 angka yang sama"></div>
+            </div>
+            <p class="f-help" id="sw-pin-help"></p>
+          </div>
           <p class="form-err" id="sw-err" role="alert" hidden></p>
-          <button type="submit" class="btn primary login-submit">Masuk sebagai siswa</button>
+          <button type="submit" class="btn primary login-submit" id="sw-submit">Masuk sebagai siswa</button>
         </form>
         <form id="guru-form" role="tabpanel" aria-labelledby="tab-guru" novalidate hidden>
           <label class="f-lbl" for="gr-kode">Kode guru</label>
@@ -207,6 +217,16 @@
           <p class="me-big" id="me-big"></p>
           <p class="login-sub" id="me-sub"></p>
           <button type="button" class="btn primary login-submit" id="me-logout">Keluar</button>
+          <form id="rp-form" class="rp-form" novalidate hidden>
+            <h3 class="rp-title">Reset PIN siswa</h3>
+            <p class="f-help">Untuk siswa yang lupa PIN. Setelah direset, siswa membuat PIN baru saat masuk. Progres belajarnya tidak hilang.</p>
+            <div class="f-row">
+              <div><label class="f-lbl" for="rp-kelas">Kelas</label><div class="f-field"><select id="rp-kelas"><option value="">Pilih kelas</option></select></div></div>
+              <div><label class="f-lbl" for="rp-nama">Nama</label><div class="f-field"><select id="rp-nama" disabled><option value="">Pilih kelas dulu</option></select></div></div>
+            </div>
+            <p class="rp-msg" id="rp-msg" role="status" hidden></p>
+            <button type="submit" class="btn ghost login-submit" id="rp-submit">Reset PIN</button>
+          </form>
         </div>
         <form id="login-form" role="tabpanel" aria-labelledby="tab-admin" hidden>
           <div class="f-field">
@@ -412,7 +432,7 @@
 <script src="data/registry.js"></script>
 <script src="config.js"></script>
 <script src="assets/api-client.js?v=20261109"></script>
-<script src="assets/portal.js?v=20261220v"></script>
+<script src="assets/portal.js?v=20261220w"></script>
 <script src="assets/sman4-fx.js?v=20261220s"></script>
 <script src="assets/intro.js?v=20261220s"></script>
 </body>

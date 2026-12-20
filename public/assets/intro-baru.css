@@ -2,9 +2,10 @@
    Urutan tetap seperti versi lama:
    1) 0–1,3 dtk  kamera dekat di papan nama "SMA Negeri 4 Kota Ternate", pelan mendekat
    2) 1,3–4,2 dtk kamera mundur sampai gedung terlihat utuh, layar meredup
-   3) 3,5 dtk    cincin emas tergambar SEKALI, logo, judul, dan tombol muncul, lalu semua diam
-   Yang dibuang: cincin dan busur yang berputar terus, animasi filter (berat di HP),
-   efek kabur pada judul, cahaya di sekitar logo, dan panah di tombol. */
+   3) 3,5 dtk    cincin emas tergambar, logo, judul, dan tombol muncul; cincin titik dan
+                 busur emas tetap berputar mengelilingi logo
+   Yang dibuang: animasi filter (berat di HP dan membuat foto pucat), efek kabur pada judul,
+   cahaya di sekitar logo, dan panah di tombol. */
 
 .intro-bg img{ filter:saturate(.95) contrast(1.03) !important; animation:none !important }
 .intro-bg{ --z0:2.3; --z1:2.42; animation:s5Cam 4.2s both !important; will-change:transform }
@@ -23,9 +24,7 @@
   opacity:0; animation:s4Fade 2.2s ease 1.5s forwards !important;
 }
 
-/* lambang: cincin tergambar sekali, cincin titik muncul pelan, tidak ada yang berputar */
-.s4-emblem .r3{ display:none !important }
-.intro:not(.is-leaving) .s4-emblem .r2{ animation:s4Fade .9s ease 3.9s both !important; transform:none !important }
+/* lambang: cincin emas tergambar, lalu cincin titik dan busur emas tetap berputar pelan */
 .s4-emblem img{ box-shadow:0 0 0 4px rgba(13,26,46,.9) !important }
 
 /* judul naik pelan tanpa efek kabur */
