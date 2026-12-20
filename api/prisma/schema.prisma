@@ -102,8 +102,8 @@ model SchoolProfile {
   updatedAt     DateTime  @default(now()) @updatedAt
 }
 
-/* Masuk siswa dengan PIN (dibuat sendiri saat pertama masuk). nama disimpan
-   dalam huruf kecil + spasi tunggal agar cocok dengan daftar kelas. */
+// Masuk siswa dengan PIN (dibuat sendiri saat pertama masuk). nama disimpan
+// dalam huruf kecil + spasi tunggal agar cocok dengan daftar kelas.
 model SiswaPin {
   id          String    @id @default(cuid())
   kelas       String
@@ -117,7 +117,7 @@ model SiswaPin {
   @@unique([kelas, nama])
 }
 
-/* Progres belajar per siswa per mapel (state LMS) agar bisa lanjut di perangkat lain. */
+// Progres belajar per siswa per mapel (state LMS) agar bisa lanjut di perangkat lain.
 model Progres {
   id        String   @id @default(cuid())
   kelas     String
