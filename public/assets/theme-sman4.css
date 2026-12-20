@@ -1,4 +1,4 @@
-/* One Site SMANFOURTTE — tema "Malam Gamalama" (gelap elegan).
+/* EDUSITE SMANFOURTTE — tema "Malam Gamalama" (gelap elegan).
    Warna diambil dari logo SMA Negeri 4 Kota Ternate:
    emas cincin, hijau daun cengkih, biru laut. Dimuat SETELAH portal.css. */
 
@@ -130,10 +130,10 @@ body{
 .slider-nav{ background:color-mix(in srgb, var(--s4-night) 55%, transparent) !important; color:var(--s4-gold) !important; border:1px solid color-mix(in srgb, var(--s4-gold) 35%, transparent) !important }
 .slider-dots button, .slider-dots .dot{ background:color-mix(in srgb, var(--s4-head) 35%, transparent) !important }
 .slider-dots .is-on, .slider-dots [aria-current="true"]{ background:var(--s4-gold) !important }
-/* titik kecil, area sentuh 24px */
+/* titik kecil, area sentuh 28px */
 .slider-dots{ gap:0 !important }
-.slider-dots button[data-sl]{ box-sizing:content-box; padding:8.5px !important; background-clip:content-box !important }
-.slider-dots .slider-pause{ width:28px; height:28px; margin-left:4px; padding:0; border-radius:999px; display:grid; place-items:center; cursor:pointer;
+.slider-dots button[data-sl]{ box-sizing:content-box; padding:10.5px !important; background-clip:content-box !important }
+.slider-dots .slider-pause{ width:32px; height:32px; margin-left:4px; padding:0; border-radius:999px; display:grid; place-items:center; cursor:pointer;
   background:color-mix(in srgb, var(--s4-night) 55%, transparent) !important; color:var(--s4-gold); border:1px solid color-mix(in srgb, var(--s4-gold) 35%, transparent) }
 .slider-dots .slider-pause svg{ width:13px; height:13px; fill:currentColor }
 .slider-dots .slider-pause:focus-visible{ outline:2px solid #fff; outline-offset:2px }
