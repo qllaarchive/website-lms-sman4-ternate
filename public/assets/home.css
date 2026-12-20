@@ -295,3 +295,11 @@ body{
   .me-chip{ padding:0 5px; width:44px; justify-content:center }
   .me-name{ position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0) }
 }
+
+/* PIN siswa dan reset PIN oleh guru */
+.f-help{ margin:8px 2px 0; font-size:14px; line-height:1.5; color:var(--h-ink2) }
+#sw-pin, #sw-pin2{ letter-spacing:.3em; font-weight:700 }
+#sw-pin::placeholder, #sw-pin2::placeholder{ letter-spacing:0; font-weight:500 }
+.rp-form{ margin-top:24px; padding-top:20px; border-top:1px solid var(--h-line) }
+.rp-title{ margin:0; font-size:18px; font-weight:800; color:var(--h-ink) }
+.rp-msg{ margin:12px 2px 0; font-size:14px; line-height:1.5; font-weight:600; color:var(--h-ink) }

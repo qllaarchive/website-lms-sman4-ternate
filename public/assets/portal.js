@@ -615,7 +615,8 @@
     catch(e){ return new Date().toISOString().slice(0, 10); }
   }
   function lsGet(k){ try{ return JSON.parse(localStorage.getItem(k) || "null"); }catch(e){ return null; } }
-  function siswaGet(){ var v = lsGet("sman4_siswa"); return v && v.nama && v.kelas ? v : null; }
+  /* sesi siswa sah hanya bila ada token PIN (t); sesi lama tanpa PIN diminta masuk ulang */
+  function siswaGet(){ var v = lsGet("sman4_siswa"); return v && v.nama && v.kelas && v.t ? v : null; }
   function guruGet(){ var g = lsGet("sman4_guru"); return g && g.kode && g.hari === hariIni() ? g : null; }
   function sesiGet(){
     var s = siswaGet();
@@ -654,12 +655,12 @@
     if(gn) gn.textContent = s && s.role === "siswa" ? ", " + firstName(s.nama) : "";
   }
   var ROLE_SUB = {
-    siswa: "Pilih kelas dan namamu sekali saja. Semua LMS mapel langsung mengenalimu, dan kehadiranmu tercatat saat membuka LMS.",
+    siswa: "Pilih kelas dan namamu, lalu masukkan PIN. Semua LMS mapel langsung mengenalimu, dan progres belajarmu bisa dilanjutkan di HP atau laptop lain.",
     guru: "Kode guru membuka semua unit, tab, dan Dashboard Guru di setiap LMS mapel.",
     admin: "Khusus admin sekolah untuk mengelola daftar LMS dan foto beranda."
   };
   var ROLE_NOTE = {
-    siswa: "Namamu tidak ada? Beri tahu wali kelas atau guru mapel.",
+    siswa: "Namamu tidak ada atau lupa PIN? Beri tahu wali kelas atau guru mapel.",
     guru: "Kodenya sama dengan kode guru di tiap LMS.",
     admin: "Belum punya akun? Hubungi operator sekolah."
   };
@@ -694,6 +695,7 @@
       ? "Semua unit di setiap LMS mapel terbuka untuk guru sampai hari ini berakhir."
       : "Pilih LMS mapel di beranda, kamu langsung masuk tanpa mengisi lagi. Tekan Keluar jika memakai perangkat bersama.";
     if($("me-big")) $("me-big").textContent = s.role === "guru" ? "Masuk sebagai guru" : s.nama + ", Kelas " + s.kelas + (s.absen ? ", absen " + s.absen : "");
+    if($("rp-form")){ $("rp-form").hidden = s.role !== "guru"; roleErr("rp-msg", ""); }
   }
   function roleErr(id, msg){ var e = $(id); if(e){ e.textContent = msg; e.hidden = !msg; } }
   if($("role-tabs")){
@@ -713,49 +715,150 @@
   }
   function levelOf(kelas){ var m = /^(XII|XI|X)-/.exec(kelas || ""); return m ? m[1] : "X"; }
   /* daftar kelas X-1..X-10, XI-1..XI-10, XII-1..XII-11; nama dari database LMS */
-  var swKelas = $("sw-kelas"), swNama = $("sw-nama");
+  var API_SISWA = String(window.LMS_API_BASE || "/api").replace(/\/+$/, "");
+  function postJSON(path, body){
+    return fetch(API_SISWA + path, { method:"POST", headers:{ "Content-Type":"application/json" }, body: JSON.stringify(body), cache:"no-store" })
+      .then(function(r){ return r.json().catch(function(){ return {}; }).then(function(j){ return { status:r.status, j:j || {} }; }); });
+  }
+  var swKelas = $("sw-kelas"), swNama = $("sw-nama"), rpKelas = $("rp-kelas"), rpNama = $("rp-nama");
   function opt(v, t){ var o = document.createElement("option"); o.value = v; o.textContent = t; return o; }
-  if(swKelas){
+  function isiKelas(sel){
+    if(!sel) return;
     [["X", 10], ["XI", 10], ["XII", 11]].forEach(function(j){
       var g = document.createElement("optgroup"); g.label = "Kelas " + j[0];
       for(var i = 1; i <= j[1]; i++) g.appendChild(opt(j[0] + "-" + i, j[0] + "-" + i));
-      swKelas.appendChild(g);
+      sel.appendChild(g);
     });
-    var rosterReq = 0;
-    swKelas.addEventListener("change", function(){
-      var k = swKelas.value, my = ++rosterReq;
-      roleErr("sw-err", "");
-      swNama.innerHTML = ""; swNama.disabled = true;
-      swNama.appendChild(opt("", k ? "Memuat daftar nama…" : "Pilih kelas dulu"));
+  }
+  /* pilih kelas -> ambil daftar nama kelas itu ke select nama */
+  function rosterUntuk(selK, selN, errId, after){
+    var req = 0;
+    selK.addEventListener("change", function(){
+      var k = selK.value, my = ++req;
+      roleErr(errId, "");
+      selN.innerHTML = ""; selN.disabled = true;
+      selN.appendChild(opt("", k ? "Memuat daftar nama…" : "Pilih kelas dulu"));
+      if(after) after();
       if(!k) return;
       fetch(ROSTER_API, { method:"POST", headers:{ "Content-Type":"text/plain;charset=UTF-8" }, body: JSON.stringify({ kelas:k, s:"911" }), cache:"no-store" })
         .then(function(r){ return r.json(); })
         .then(function(d){
-          if(my !== rosterReq) return;
+          if(my !== req) return;
           var list = d && d.ok && Array.isArray(d.siswa) ? d.siswa : [];
-          swNama.innerHTML = "";
-          if(!list.length){ swNama.appendChild(opt("", "Daftar nama belum ada")); roleErr("sw-err", "Daftar nama kelas " + k + " belum tersedia. Hubungi wali kelas."); return; }
-          swNama.appendChild(opt("", "Pilih namamu"));
-          list.forEach(function(x){ var o = opt(x.nama, (x.absen ? x.absen + ". " : "") + x.nama); o.dataset.absen = x.absen || ""; swNama.appendChild(o); });
-          swNama.disabled = false;
-          try{ swNama.focus(); }catch(e){}
+          selN.innerHTML = "";
+          if(!list.length){ selN.appendChild(opt("", "Daftar nama belum ada")); roleErr(errId, "Daftar nama kelas " + k + " belum tersedia. Hubungi wali kelas."); return; }
+          selN.appendChild(opt("", "Pilih nama"));
+          list.forEach(function(x){ var o = opt(x.nama, (x.absen ? x.absen + ". " : "") + x.nama); o.dataset.absen = x.absen || ""; selN.appendChild(o); });
+          selN.disabled = false;
+          try{ selN.focus(); }catch(e){}
         })
         .catch(function(){
-          if(my !== rosterReq) return;
-          swNama.innerHTML = ""; swNama.appendChild(opt("", "Gagal memuat"));
-          roleErr("sw-err", "Daftar nama gagal dimuat. Periksa internet lalu pilih kelas lagi.");
+          if(my !== req) return;
+          selN.innerHTML = ""; selN.appendChild(opt("", "Gagal memuat"));
+          roleErr(errId, "Daftar nama gagal dimuat. Periksa internet lalu pilih kelas lagi.");
         });
     });
   }
+  /* langkah PIN: siswa baru membuat PIN (dua kali), siswa lama memasukkan PIN */
+  var pinMode = "", pinReq = 0;
+  function pinReset(){
+    pinMode = ""; pinReq++;
+    if($("sw-pin-wrap")) $("sw-pin-wrap").hidden = true;
+    if($("sw-pin")) $("sw-pin").value = "";
+    if($("sw-pin2")) $("sw-pin2").value = "";
+  }
+  function pinTampil(mode){
+    pinMode = mode;
+    $("sw-pin-wrap").hidden = false;
+    $("sw-pin2-wrap").hidden = mode !== "baru";
+    $("sw-pin-lbl").textContent = mode === "baru" ? "Buat PIN 4 angka" : "PIN";
+    $("sw-pin-help").textContent = mode === "baru"
+      ? "Ini pertama kali kamu masuk. Buat PIN 4 angka yang mudah kamu ingat dan jangan beri tahu teman. PIN ini dipakai setiap kali kamu masuk."
+      : "Masukkan PIN 4 angka yang kamu buat saat pertama masuk.";
+    try{ $("sw-pin").focus(); }catch(e){}
+  }
+  isiKelas(swKelas);
+  isiKelas(rpKelas);
+  if(swKelas && swNama){
+    rosterUntuk(swKelas, swNama, "sw-err", pinReset);
+    swNama.addEventListener("change", function(){
+      pinReset();
+      roleErr("sw-err", "");
+      if(!swNama.value) return;
+      var my = pinReq;
+      postJSON("/siswa/cek", { kelas:swKelas.value, nama:swNama.value })
+        .then(function(r){
+          if(my !== pinReq) return;
+          if(r.status !== 200) throw new Error("cek");
+          pinTampil(r.j.ada ? "lama" : "baru");
+        })
+        .catch(function(){ if(my === pinReq) roleErr("sw-err", "Server portal tidak bisa dihubungi. Periksa internet lalu pilih namamu lagi."); });
+    });
+  }
+  if(rpKelas && rpNama) rosterUntuk(rpKelas, rpNama, "rp-msg");
+  ["sw-pin", "sw-pin2"].forEach(function(id){
+    var el = $(id);
+    if(el) el.addEventListener("input", function(){ var v = el.value.replace(/\D/g, "").slice(0, 4); if(v !== el.value) el.value = v; });
+  });
+  var swBusy = false;
   if($("siswa-form")) $("siswa-form").addEventListener("submit", function(ev){
     ev.preventDefault();
+    if(swBusy) return;
     var o = swNama && swNama.options[swNama.selectedIndex];
     if(!swKelas.value || !o || !o.value) return roleErr("sw-err", "Pilih kelas dan namamu dulu.");
+    if(!pinMode) return roleErr("sw-err", "Tunggu sebentar, portal sedang memeriksa namamu.");
+    var pin = $("sw-pin").value;
+    if(!/^\d{4}$/.test(pin)) return roleErr("sw-err", "PIN harus 4 angka.");
+    if(pinMode === "baru" && $("sw-pin2").value !== pin) return roleErr("sw-err", "Kedua PIN belum sama. Ketik ulang PIN yang sama.");
     var data = { nama:o.value, kelas:swKelas.value, absen:o.dataset.absen || "" };
-    if(!sesiSet("siswa", data)) return roleErr("sw-err", "Browser menolak menyimpan data. Matikan mode penyamaran lalu coba lagi.");
-    closeModal($("modal-login"));
-    if(levelOf(data.kelas) !== klass) setClass(levelOf(data.kelas));
-    toast("Selamat datang, " + firstName(data.nama) + ". Semua LMS mapel sudah mengenalimu.");
+    swBusy = true; roleErr("sw-err", "");
+    var btn = $("sw-submit"); if(btn) btn.disabled = true;
+    postJSON("/siswa/masuk", { kelas:data.kelas, nama:data.nama, pin:pin })
+      .then(function(r){
+        var e = r.j.error;
+        if(r.status === 200 && r.j.token){
+          data.t = r.j.token;
+          if(!sesiSet("siswa", data)) return roleErr("sw-err", "Browser menolak menyimpan data. Matikan mode penyamaran lalu coba lagi.");
+          pinReset();
+          closeModal($("modal-login"));
+          if(levelOf(data.kelas) !== klass) setClass(levelOf(data.kelas));
+          toast(r.j.baru ? "PIN tersimpan. Selamat datang, " + firstName(data.nama) + "." : "Selamat datang, " + firstName(data.nama) + ". Semua LMS mapel sudah mengenalimu.");
+          return;
+        }
+        $("sw-pin").value = ""; if($("sw-pin2")) $("sw-pin2").value = "";
+        if(e === "pin_salah") roleErr("sw-err", "PIN salah. " + (r.j.sisa > 0 ? "Sisa " + r.j.sisa + " kali lagi sebelum dikunci 15 menit." : ""));
+        else if(e === "terkunci") roleErr("sw-err", "PIN salah terlalu sering. Coba lagi dalam " + (r.j.tunggu || 15) + " menit, atau minta guru mereset PIN-mu.");
+        else if(e === "pin_sudah_ada"){ pinTampil("lama"); roleErr("sw-err", "PIN untuk nama ini baru saja dibuat. Masukkan PIN tersebut."); }
+        else if(e === "nama_tidak_ada") roleErr("sw-err", "Nama ini tidak ada di daftar kelas " + data.kelas + ". Pilih kelas dan nama lagi.");
+        else if(r.status === 429) roleErr("sw-err", "Terlalu banyak percobaan dari perangkat ini. Tunggu 15 menit lalu coba lagi.");
+        else roleErr("sw-err", "Masuk gagal. Coba lagi sebentar lagi.");
+        try{ $("sw-pin").focus(); }catch(err){}
+      })
+      .catch(function(){ roleErr("sw-err", "Server portal tidak bisa dihubungi. Periksa internet lalu coba lagi."); })
+      .then(function(){ swBusy = false; if(btn) btn.disabled = false; });
+  });
+  /* guru: reset PIN siswa. Tekan sekali untuk konfirmasi, sekali lagi untuk mereset. */
+  var rpYakin = "";
+  if(rpNama) rpNama.addEventListener("change", function(){ rpYakin = ""; $("rp-submit").textContent = "Reset PIN"; roleErr("rp-msg", ""); });
+  if($("rp-form")) $("rp-form").addEventListener("submit", function(ev){
+    ev.preventDefault();
+    var g = guruGet(), k = rpKelas.value, n = rpNama.value, btn = $("rp-submit");
+    if(!g) return roleErr("rp-msg", "Sesi guru sudah berakhir. Masuk lagi sebagai guru.");
+    if(!k || !n) return roleErr("rp-msg", "Pilih kelas dan nama siswa dulu.");
+    if(rpYakin !== k + "|" + n){
+      rpYakin = k + "|" + n;
+      btn.textContent = "Ya, reset PIN " + firstName(n);
+      return roleErr("rp-msg", "Tekan sekali lagi untuk mereset PIN " + n + ".");
+    }
+    btn.disabled = true;
+    postJSON("/siswa/reset", { kelas:k, nama:n, kode:g.kode })
+      .then(function(r){
+        if(r.status === 200) roleErr("rp-msg", r.j.dihapus ? "PIN " + n + " sudah direset. Minta siswa masuk lagi dan membuat PIN baru." : n + " belum pernah membuat PIN, jadi tidak ada yang perlu direset.");
+        else if(r.j.error === "kode_guru") roleErr("rp-msg", "Kode guru ditolak server. Keluar lalu masuk lagi sebagai guru.");
+        else roleErr("rp-msg", "Reset gagal. Coba lagi sebentar lagi.");
+      })
+      .catch(function(){ roleErr("rp-msg", "Server portal tidak bisa dihubungi. Periksa internet lalu coba lagi."); })
+      .then(function(){ btn.disabled = false; rpYakin = ""; btn.textContent = "Reset PIN"; });
   });
   if($("guru-form")) $("guru-form").addEventListener("submit", function(ev){
     ev.preventDefault();

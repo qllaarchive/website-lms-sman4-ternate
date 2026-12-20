@@ -13,6 +13,7 @@ import { csrfFor, csrfValid } from "./_src/csrf.js";
 import { COOKIE, signSession, verifySession, sessionCookieHeader, clearSessionCookieHeader } from "./_src/session.js";
 import { EntrySchema, parseKlassQuery } from "./_src/validation.js";
 import { optimizeImage } from "./_src/image.js";
+import { PIN_RE, MAPEL_RE, MAX_STATE, normKelas, normNama, hashPin, cekPin, tokenSiswa, bacaToken, kodeGuruOk, rosterKelas } from "./_src/siswa.js";
 
 const prisma = globalThis.__lmsPrisma || new PrismaClient({
   datasourceUrl: (process.env.DATABASE_URL || "") + (process.env.DATABASE_URL?.includes("?") ? "&" : "?") + "connect_timeout=10&pool_timeout=10",
@@ -266,14 +267,14 @@ const DUMMY_HASH = "$argon2id$v=19$m=65536,t=3,p=4$torDi32IkVn29EA/mlUxTA$595oL4
 
 /* shortcut: penghitung di memori per instance serverless, bukan global; pindah ke Redis/tabel bila diserang serius */
 const LOGIN_FAILS = new Map();
-function loginBlocked(ip) {
-  const e = LOGIN_FAILS.get(ip);
-  if (!e || Date.now() - e.t > 15 * 60 * 1000) { LOGIN_FAILS.delete(ip); return false; }
-  return e.n >= 10;
+function loginBlocked(ip, map = LOGIN_FAILS, max = 10) {
+  const e = map.get(ip);
+  if (!e || Date.now() - e.t > 15 * 60 * 1000) { map.delete(ip); return false; }
+  return e.n >= max;
 }
-function loginFailed(ip) {
-  const e = LOGIN_FAILS.get(ip);
-  if (!e || Date.now() - e.t > 15 * 60 * 1000) LOGIN_FAILS.set(ip, { n: 1, t: Date.now() });
+function loginFailed(ip, map = LOGIN_FAILS) {
+  const e = map.get(ip);
+  if (!e || Date.now() - e.t > 15 * 60 * 1000) map.set(ip, { n: 1, t: Date.now() });
   else e.n++;
 }
 
@@ -315,6 +316,99 @@ async function authRoutes(req, res, p) {
   return false;
 }
 
+/* ---------------- Siswa: PIN & progres belajar ----------------
+   POST /api/siswa/cek   {kelas,nama}       -> {ada}  (sudah punya PIN?)
+   POST /api/siswa/masuk {kelas,nama,pin}   -> {token, baru}  (PIN dibuat saat pertama masuk)
+   POST /api/siswa/reset {kelas,nama,kode}  -> {ok}   (kode guru menghapus PIN)
+   GET  /api/progres?mapel=..   Authorization: Bearer <token>  -> {state, updatedAt}
+   PUT  /api/progres {mapel,state}          Authorization: Bearer <token>  -> {updatedAt} */
+const PIN_GAGAL_MAKS = 5, PIN_KUNCI_MS = 15 * 60 * 1000;
+/* shortcut: penghitung per IP di memori per instance, sama seperti LOGIN_FAILS */
+const PIN_FAILS = new Map();
+
+function siswaInput(req) {
+  const b = jsonBody(req);
+  return { kelas: normKelas(b.kelas), nama: normNama(b.nama), b };
+}
+
+async function siswaRoutes(req, res, p) {
+  res.setHeader("Cache-Control", "no-store");
+  const secret = process.env.JWT_SECRET;
+  if (!secret) return send(res, 500, { error: "server_not_configured" });
+  const ip = String(req.headers["x-forwarded-for"] || "").split(",")[0].trim() || "?";
+
+  if (p === "/api/siswa/cek" || p === "/api/siswa/masuk") {
+    if (req.method !== "POST") return send(res, 405, { error: "method_not_allowed" });
+    const { kelas, nama, b } = siswaInput(req);
+    if (!kelas || !nama) return send(res, 400, { error: "invalid_input" });
+    const row = await prisma.siswaPin.findUnique({ where: { kelas_nama: { kelas, nama } } });
+    if (p === "/api/siswa/cek") return send(res, 200, { ada: !!row });
+
+    const pin = String(b.pin ?? "");
+    if (!PIN_RE.test(pin)) return send(res, 400, { error: "pin_format" });
+    if (loginBlocked(ip, PIN_FAILS, 30)) return send(res, 429, { error: "too_many_attempts" });
+
+    if (!row) {
+      const roster = await rosterKelas(kelas);
+      if (roster && !roster.has(nama)) return send(res, 403, { error: "nama_tidak_ada" });
+      try {
+        const baru = await prisma.siswaPin.create({ data: { kelas, nama, pinHash: hashPin(pin) } });
+        return send(res, 200, { token: tokenSiswa(baru, secret), baru: true });
+      } catch (e) {
+        if (e && e.code !== "P2002") throw e;
+        return send(res, 409, { error: "pin_sudah_ada" }); /* dibuat bersamaan di perangkat lain */
+      }
+    }
+    if (row.kunciSampai && row.kunciSampai.getTime() > Date.now()) {
+      return send(res, 423, { error: "terkunci", tunggu: Math.ceil((row.kunciSampai.getTime() - Date.now()) / 60000) });
+    }
+    if (!cekPin(pin, row.pinHash)) {
+      loginFailed(ip, PIN_FAILS);
+      const gagal = row.gagal + 1;
+      const kunci = gagal >= PIN_GAGAL_MAKS;
+      await prisma.siswaPin.update({ where: { id: row.id }, data: { gagal: kunci ? 0 : gagal, kunciSampai: kunci ? new Date(Date.now() + PIN_KUNCI_MS) : null } });
+      return send(res, kunci ? 423 : 401, kunci ? { error: "terkunci", tunggu: 15 } : { error: "pin_salah", sisa: PIN_GAGAL_MAKS - gagal });
+    }
+    if (row.gagal || row.kunciSampai) await prisma.siswaPin.update({ where: { id: row.id }, data: { gagal: 0, kunciSampai: null } });
+    return send(res, 200, { token: tokenSiswa(row, secret), baru: false });
+  }
+
+  if (p === "/api/siswa/reset") {
+    if (req.method !== "POST") return send(res, 405, { error: "method_not_allowed" });
+    if (loginBlocked(ip, PIN_FAILS, 30)) return send(res, 429, { error: "too_many_attempts" });
+    const { kelas, nama, b } = siswaInput(req);
+    if (!kelas || !nama) return send(res, 400, { error: "invalid_input" });
+    if (!kodeGuruOk(b.kode)) { loginFailed(ip, PIN_FAILS); return send(res, 403, { error: "kode_guru" }); }
+    const del = await prisma.siswaPin.deleteMany({ where: { kelas, nama } });
+    return send(res, 200, { ok: true, dihapus: del.count });
+  }
+
+  if (p === "/api/progres") {
+    const auth = String(req.headers.authorization || "");
+    const t = bacaToken(auth.startsWith("Bearer ") ? auth.slice(7) : "", secret);
+    if (!t) return send(res, 401, { error: "token" });
+    const row = await prisma.siswaPin.findUnique({ where: { kelas_nama: { kelas: t.kelas, nama: t.nama } } });
+    if (!row || row.id !== t.pid) return send(res, 401, { error: "token" }); /* PIN sudah direset */
+    if (req.method === "GET") {
+      const mapel = String((req.query && req.query.mapel) || "");
+      if (!MAPEL_RE.test(mapel)) return send(res, 400, { error: "invalid_input" });
+      const pr = await prisma.progres.findUnique({ where: { kelas_nama_mapel: { kelas: t.kelas, nama: t.nama, mapel } } });
+      return send(res, 200, pr ? { state: pr.state, updatedAt: pr.updatedAt.getTime() } : { state: null, updatedAt: 0 });
+    }
+    if (req.method === "PUT" || req.method === "POST") {
+      const b = jsonBody(req);
+      const mapel = String(b.mapel || "");
+      if (!MAPEL_RE.test(mapel) || !b.state || typeof b.state !== "object" || Array.isArray(b.state)) return send(res, 400, { error: "invalid_input" });
+      if (JSON.stringify(b.state).length > MAX_STATE) return send(res, 413, { error: "too_large" });
+      const key = { kelas: t.kelas, nama: t.nama, mapel };
+      const pr = await prisma.progres.upsert({ where: { kelas_nama_mapel: key }, update: { state: b.state }, create: { ...key, state: b.state } });
+      return send(res, 200, { updatedAt: pr.updatedAt.getTime() });
+    }
+    return send(res, 405, { error: "method_not_allowed" });
+  }
+  return false;
+}
+
 /* /api/seed — membuat akun admin dari ADMIN_USER/ADMIN_PASS.
    Hanya boleh tanpa token saat BELUM ada akun sama sekali (pemasangan awal).
    Reset kata sandi setelahnya wajib header X-Seed-Token = env SEED_TOKEN. */
@@ -351,7 +445,7 @@ export default async function handler(req, res) {
   }
   if (req.method === "OPTIONS") {
     res.setHeader("Access-Control-Allow-Methods", "GET,POST,PUT,DELETE,OPTIONS");
-    res.setHeader("Access-Control-Allow-Headers", "Content-Type,X-CSRF-Token");
+    res.setHeader("Access-Control-Allow-Headers", "Content-Type,X-CSRF-Token,Authorization");
     res.setHeader("Access-Control-Max-Age", "600");
     return send(res, 204, {});
   }
@@ -364,6 +458,7 @@ export default async function handler(req, res) {
     if (p.startsWith("/api/auth/")) { if ((await authRoutes(req, res, p)) !== false) return; }
     else if (p === "/api/lms" || p.startsWith("/api/lms/")) { if ((await lmsRoutes(req, res, p)) !== false) return; }
     else if (p === "/api/sliders" || p.startsWith("/api/sliders/")) { if ((await sliderRoutes(req, res, p)) !== false) return; }
+    else if (p.startsWith("/api/siswa/") || p === "/api/progres") { if ((await siswaRoutes(req, res, p)) !== false) return; }
     return send(res, 404, { error: "not_found" });
   } catch (e) {
     return fail(res, e);

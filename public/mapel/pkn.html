@@ -6144,5 +6144,69 @@ var gsGet=async function(){return {ok:false,error:"belum"}};
   if(tmp) f.remove()}catch(e){console.warn("portal guru",e)}},350);
 })();
 </script>
+<script>
+/* ================= PROGRES KE AKUN SISWA =================
+   Siswa yang masuk di portal dengan PIN membawa token (localStorage "sman4_siswa".t).
+   Progres LMS ini (objek S) ikut disimpan ke server portal, jadi bisa dilanjutkan di HP atau laptop lain.
+   Aturan: perangkat yang belum pernah sinkron memakai progres dari server; perubahan yang belum
+   terkirim menang bila lebih baru dari salinan server. */
+(function(){
+ if(typeof S==="undefined"||typeof save!=="function"||typeof LS_KEY==="undefined"||typeof defState!=="function") return;
+ var API="/api/progres", SK=LS_KEY+"_sync", BUANG={sheet:1,theme:1,teacher:1,unlockAll:1};
+ var aktif=null, kirimT=0, mengirim=false;
+ function sesi(){try{var p=JSON.parse(localStorage.getItem("sman4_siswa")||"null");return p&&p.t&&p.nama&&p.kelas?p:null}catch(e){return null}}
+ function cocok(p){var st=S.student||{};return !S.teacher&&String(st.nama||"").trim().toLowerCase()===String(p.nama).trim().toLowerCase()&&normKelasJS(st.kelas||"")===normKelasJS(p.kelas)}
+ function siapa(p){return normKelasJS(p.kelas)+"|"+String(p.nama).trim().toLowerCase()}
+ function isi(){var o={};for(var k in S){if(!BUANG[k])o[k]=S[k]}return o}
+ function hs(s){var h=2166136261>>>0;for(var i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)>>>0}return h.toString(36)+"."+s.length}
+ function meta(p){try{var m=JSON.parse(localStorage.getItem(SK)||"null");return m&&m.who===siapa(p)?m:null}catch(e){return null}}
+ function setMeta(p,m){m.who=siapa(p);try{localStorage.setItem(SK,JSON.stringify(m))}catch(e){}}
+ function req(method,body,keep){
+  var p=aktif; if(!p) return Promise.reject(new Error("sesi"));
+  return fetch(API+(method==="GET"?"?mapel="+encodeURIComponent(LS_KEY):""),{method:method,keepalive:!!keep,cache:"no-store",
+   headers:{"Authorization":"Bearer "+p.t,"Content-Type":"application/json"},body:body?JSON.stringify(body):undefined})
+   .then(function(r){if(r.status===401){aktif=null;throw new Error("token")}if(!r.ok)throw new Error("http "+r.status);return r.json()});
+ }
+ function kirim(keep){
+  clearTimeout(kirimT); if(!aktif||mengirim) return;
+  if(!cocok(aktif)){aktif=null;return} /* LMS sudah berganti pengguna */
+  var o=isi(), str=JSON.stringify(o), h=hs(str), m=meta(aktif)||{};
+  if(m.hash===h&&!m.dirty) return;
+  if(str.length>390000||(keep&&str.length>60000)) keep=false;
+  mengirim=true;
+  req("PUT",{mapel:LS_KEY,state:o},keep).then(function(d){var m2=meta(aktif)||{};m2.hash=h;m2.at=d.updatedAt;m2.dirty=0;setMeta(aktif,m2)})
+   .catch(function(e){console.warn("progres belum terkirim",e.message)}).then(function(){mengirim=false});
+ }
+ function pakaiServer(state,at){
+  var keep={sheet:S.sheet,theme:S.theme,student:S.student};
+  S=Object.assign(defState(),state,keep); S.teacher=false; S.unlockAll=false;
+  _simpan();
+  setMeta(aktif,{hash:hs(JSON.stringify(isi())),at:at,dirty:0});
+  try{render()}catch(e){}
+  if(typeof toast==="function") try{toast("Progres dari perangkat lain sudah dimuat.")}catch(e){}
+ }
+ var _simpan=save;
+ function pasang(){
+  save=function(){_simpan(); try{if(!aktif||!cocok(aktif))return; var m=meta(aktif)||{}; var h=hs(JSON.stringify(isi()));
+   if(h!==m.hash){if(!m.dirty){m.dirty=Date.now();setMeta(aktif,m)} clearTimeout(kirimT); kirimT=setTimeout(kirim,4000)}}catch(e){}};
+  document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")kirim(true)});
+  window.addEventListener("pagehide",function(){kirim(true)});
+ }
+ function mulai(coba){
+  var p=sesi(); if(!p) return;
+  if(!cocok(p)){ if(coba<6) setTimeout(function(){mulai(coba+1)},800); return; }
+  aktif=p;
+  req("GET").then(function(d){
+   var m=meta(p), cur=hs(JSON.stringify(isi()));
+   if(!d.state){ setMeta(p,{hash:"",at:0,dirty:Date.now()}); pasang(); kirim(); return; }
+   if(!m){ pakaiServer(d.state,d.updatedAt); pasang(); return; }
+   if(m.at===d.updatedAt){ pasang(); if(cur!==m.hash){ if(!m.dirty){m.dirty=Date.now();setMeta(p,m)} kirim(); } return; }
+   if(cur===m.hash||!(m.dirty>d.updatedAt)) pakaiServer(d.state,d.updatedAt); else { pasang(); kirim(); return; }
+   pasang();
+  }).catch(function(e){ if(e.message!=="token") console.warn("progres server belum bisa dibaca",e.message); });
+ }
+ setTimeout(function(){mulai(0)},1200);
+})();
+</script>
 </body>
 </html>
