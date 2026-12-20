@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "prisma generate && prisma db push --skip-generate && node prisma/tambah-lms-2026-11.cjs && node prisma/lms-versi-baru.cjs && next build",
+    "build": "prisma generate && prisma db push --skip-generate && node prisma/tambah-lms-2026-11.cjs && node prisma/lms-versi-baru.cjs && node prisma/lms-xi-xii-2026-12.cjs && next build",
     "start": "next start",
     "lint": "next lint",
     "prisma:generate": "prisma generate",

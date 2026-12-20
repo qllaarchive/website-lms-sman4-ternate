@@ -480,6 +480,7 @@
     if(f) try{ f.focus(); }catch(e){}
     else if(sheet) try{ sheet.focus(); }catch(e){}
   }
+  window.lmsOpenModal = openModal;
   function closeModal(m){
     if(!m || m.hidden) return;
     var sheetEl = m.querySelector(":scope > .sheet");
