@@ -25,7 +25,7 @@
     var t = root.getAttribute("data-theme");
     var dark = t === "dark" || (t === "auto" && window.matchMedia &&
       window.matchMedia("(prefers-color-scheme: dark)").matches);
-    meta.content = dark ? "#000000" : "#f5f5f7";
+    meta.content = dark ? "#0f1613" : "#f4f7f5";
   }
 
   var entering = false;

@@ -26,19 +26,15 @@
   }
 })();
 
-/* Petak waktu: jam & tanggal Ternate (WIT). */
+/* Sapaan sesuai jam Ternate (WIT). */
 (function(){
-  var c = document.getElementById("tm-clock"), d = document.getElementById("tm-date"), g = document.getElementById("tm-greet");
-  if(!c) return;
-  var tz = "Asia/Jayapura";
-  function fmt(opts){ try{ return new Intl.DateTimeFormat("id-ID", Object.assign({ timeZone:tz }, opts)).format(new Date()); }catch(e){ return ""; } }
+  var g = document.getElementById("tm-greet");
+  if(!g) return;
   function tick(){
-    var hm = fmt({ hour:"2-digit", minute:"2-digit", hour12:false }).replace(":", ".");
-    if(hm) c.textContent = hm;
-    if(d) d.textContent = fmt({ weekday:"long", day:"numeric", month:"long", year:"numeric" });
-    var h = parseInt(fmt({ hour:"numeric", hour12:false }), 10);
-    if(g && !isNaN(h)) g.textContent = h < 11 ? "Selamat pagi" : h < 15 ? "Selamat siang" : h < 18 ? "Selamat sore" : "Selamat malam";
+    var h = NaN;
+    try{ h = parseInt(new Intl.DateTimeFormat("id-ID", { timeZone:"Asia/Jayapura", hour:"numeric", hour12:false }).format(new Date()), 10); }catch(e){}
+    if(!isNaN(h)) g.textContent = h < 11 ? "Selamat pagi" : h < 15 ? "Selamat siang" : h < 18 ? "Selamat sore" : "Selamat malam";
   }
   tick();
-  setInterval(tick, 15000);
+  setInterval(tick, 60000);
 })();

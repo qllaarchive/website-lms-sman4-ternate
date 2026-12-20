@@ -11578,5 +11578,21 @@ render();
 })();
 
 </script>
+<script>
+/* ================= MASUK GURU DARI PORTAL =================
+   Guru yang memasukkan kode guru di portal (localStorage "sman4_guru", berlaku hari ini, WIT)
+   langsung masuk sebagai guru di LMS ini; kode tetap diperiksa formulir guru LMS. */
+(function(){
+ function hari(){try{return new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Jayapura"}).format(new Date())}catch(e){return ""}}
+ function sesi(){try{const g=JSON.parse(localStorage.getItem("sman4_guru")||"null"); return g&&g.kode&&g.hari===hari()?g:null}catch(e){return null}}
+ /* keluar dari mode guru di LMS = keluar dari mode guru di portal juga */
+ window.addEventListener("click",e=>{const t=e.target; if(t&&t.closest&&t.closest("[data-act=teacherOff],[data-act=logout]")&&typeof S!=="undefined"&&S.teacher) try{localStorage.removeItem("sman4_guru")}catch(_){}},true);
+ setTimeout(()=>{try{const g=sesi(); if(!g||typeof S==="undefined"||S.teacher) return;
+  let el=document.getElementById("lgGuru"), f=el&&el.form, tmp=!f;
+  if(tmp){f=document.createElement("form"); f.id="authGuru"; f.hidden=true; el=document.createElement("input"); el.id="lgGuru"; f.appendChild(el); document.body.appendChild(f)}
+  el.value=g.kode; f.dispatchEvent(new Event("submit",{bubbles:true,cancelable:true}));
+  if(tmp) f.remove()}catch(e){console.warn("portal guru",e)}},350);
+})();
+</script>
 </body>
 </html>

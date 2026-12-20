@@ -10,11 +10,12 @@
 <link rel="apple-touch-icon" href="assets/logo-sma4.png">
 <script src="assets/boot.js?v=20261220"></script>
 <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/sfprodisplay-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/plusjakarta-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/fonts.css">
 <link rel="stylesheet" href="assets/portal.css?v=20261109c">
 <link rel="stylesheet" href="assets/theme-sman4.css?v=20261220q">
-<link rel="stylesheet" href="assets/bento-sman4.css?v=20261220r">
+<link rel="stylesheet" href="assets/bento-sman4.css?v=20261220s">
+<link rel="stylesheet" href="assets/home.css?v=20261220u">
 </head>
 <body>
 <section class="intro" id="intro" role="region" aria-labelledby="intro-title">
@@ -58,11 +59,11 @@
   <div class="nav-in gut">
     <div class="brand-area">
       <button type="button" class="brand-home" id="brand-home" title="Balik ke beranda" aria-label="Balik ke beranda"><span id="brand-home-ic" class="brand-home-ic" aria-hidden="true"></span></button>
-      <a class="brand" href="index.html" aria-label="Beranda LMS SMA Negeri 4 Ternate">
+      <a class="brand" href="index.html" aria-label="Beranda One Site SMANFOURTTE">
         <img class="brand-logo" src="assets/logo-sma4.webp" alt="" width="38" height="38">
         <span class="brand-text">
-          <b>SMA Negeri 4 Ternate</b>
-          <small>Learning Management System</small>
+          <b>One Site SMANFOURTTE</b>
+          <small>SMA Negeri 4 Kota Ternate</small>
         </span>
       </a>
     </div>
@@ -83,11 +84,12 @@
         <button type="button" role="radio" data-t="auto" aria-label="Ikuti perangkat" title="Ikuti perangkat"></button>
         <button type="button" role="radio" data-t="dark" aria-label="Mode gelap" title="Mode gelap"></button>
       </div>
-      <button type="button" class="btn" id="btn-siswa" aria-haspopup="dialog">
-        <span aria-hidden="true">🎒</span><span class="btn-label" id="btn-siswa-label">Masuk Siswa</span>
-      </button>
+      <button type="button" class="icon-btn" id="theme-toggle" aria-label="Ganti ke mode gelap" title="Ganti ke mode gelap"></button>
       <button type="button" class="btn primary" id="btn-login">
-        <span id="btn-login-ic" aria-hidden="true"></span><span class="btn-label">Login</span>
+        <span id="btn-login-ic" aria-hidden="true"></span><span class="btn-label">Masuk</span>
+      </button>
+      <button type="button" class="me-chip" id="me-chip" hidden>
+        <span class="me-av" id="me-av" aria-hidden="true">S</span><span class="me-name" id="me-name">Siswa</span>
       </button>
       <div class="who" id="who" hidden>
         <span class="avatar" id="avatar" aria-hidden="true">A</span>
@@ -98,27 +100,44 @@
   </div>
 </header>
 
-<main class="gut s4-main">
-  <div class="bento" id="bento">
-  <section class="slider no-slides b-hero" id="slider" role="group" aria-roledescription="carousel" aria-label="Foto kegiatan sekolah">
-    <div class="slider-stage" id="slider-stage"></div>
-    <div class="slider-shade" aria-hidden="true"></div>
-    <div class="gut slider-top">
-        <div class="slide-brand">
-          <img class="sec-logo" src="assets/logo-sma4.webp" alt="Logo SMA Negeri 4 Ternate" width="54" height="54" decoding="async">
-          <span class="brand-txt-lg">
-            <b>SMA NEGERI 4</b>
-            <small>KOTA TERNATE</small>
-          </span>
-        </div>
+<main class="gut home">
+  <section class="h-hero" aria-labelledby="portal-title">
+    <section class="slider no-slides h-photo" id="slider" role="group" aria-roledescription="carousel" aria-label="Foto kegiatan sekolah">
+      <div class="slider-stage" id="slider-stage"></div>
+      <button type="button" class="slider-nav slider-prev" id="slider-prev" aria-label="Foto sebelumnya" tabindex="-1"><span id="slider-prev-ic" aria-hidden="true"></span></button>
+      <button type="button" class="slider-nav slider-next" id="slider-next" aria-label="Foto berikutnya" tabindex="-1"><span id="slider-next-ic" aria-hidden="true"></span></button>
+      <div class="slider-dots" id="slider-dots" aria-label="Pilih foto"></div>
+      <p class="sr-only" id="slider-live" aria-live="polite"></p>
+    </section>
+    <div class="h-find">
+      <p class="h-greet"><span id="tm-greet">Selamat belajar</span><span id="greet-name"></span></p>
+      <h1 id="portal-title" tabindex="-1">Mau belajar apa hari ini?</h1>
+      <div class="seg h-class" id="class-seg" role="radiogroup" aria-label="Pilih kelas">
+        <span class="seg-thumb" id="class-thumb" aria-hidden="true"></span>
+        <button type="button" role="radio" data-k="X" aria-label="Kelas X">Kelas X</button>
+        <button type="button" role="radio" data-k="XI" aria-label="Kelas XI">Kelas XI</button>
+        <button type="button" role="radio" data-k="XII" aria-label="Kelas XII">Kelas XII</button>
       </div>
-      <h1 id="portal-title" tabindex="-1">One Site SMANFOURTTE</h1>
-    <button type="button" class="slider-nav slider-prev" id="slider-prev" aria-label="Foto sebelumnya" tabindex="-1"><span id="slider-prev-ic" aria-hidden="true"></span></button>
-    <button type="button" class="slider-nav slider-next" id="slider-next" aria-label="Foto berikutnya" tabindex="-1"><span id="slider-next-ic" aria-hidden="true"></span></button>
-    <div class="slider-dots" id="slider-dots" aria-label="Pilih foto"></div>
-    <p class="sr-only" id="slider-live" aria-live="polite"></p>
+      <div class="search">
+        <span class="s-ic" id="s-ic" aria-hidden="true"></span>
+        <input id="q" type="search" inputmode="search" enterkeyhint="search" placeholder="Cari mata pelajaran" aria-label="Cari mata pelajaran" aria-keyshortcuts="/" autocomplete="off" spellcheck="false">
+        <button type="button" class="q-clear" id="q-clear" aria-label="Hapus pencarian" hidden><span id="q-clear-ic" aria-hidden="true"></span></button>
+      </div>
+      <p class="h-meta"><b id="st-mapel">0</b> mata pelajaran untuk Kelas <span id="st-kelas">X</span>, <span id="hero-eyebrow">Fase E</span>.</p>
+      <p class="search-meta" id="search-meta" aria-live="polite" hidden></p>
+    </div>
   </section>
-  <aside class="b-tile b-kepsek" aria-labelledby="kp-name">
+  <p class="noback" id="noback" role="status" hidden>
+    <span class="nb-ic" aria-hidden="true"></span>
+    <span>Backend tidak terhubung — mode baca saja. Login &amp; kelola LMS butuh backend aktif.</span>
+  </p>
+  <section class="subjects" id="grid" aria-label="Daftar mata pelajaran"></section>
+  <p class="empty" id="empty" hidden>
+    <span class="e-ic" id="e-ic" aria-hidden="true"></span>
+    <span id="empty-text"></span>
+    <button type="button" class="btn ghost empty-reset" id="empty-reset" hidden>Hapus pencarian</button>
+  </p>
+  <aside class="h-kepsek" aria-labelledby="kp-title">
     <figure class="kp-photo">
       <picture>
         <source type="image/webp" srcset="assets/kepsek-sman4.webp">
@@ -126,139 +145,36 @@
       </picture>
     </figure>
     <div class="kp-body">
-      <h2 class="b-title">Sambutan kepala sekolah</h2>
+      <h2 id="kp-title">Sambutan kepala sekolah</h2>
       <blockquote class="kp-quote">
         <p>Selamat datang di One Site SMANFOURTTE. Di sini kalian bisa membaca materi, mengerjakan latihan, dan mencoba lab maya kapan saja, di sekolah maupun di rumah.</p>
         <p>Gunakan portal ini dengan tekun dan jujur, dan tetap ikuti arahan guru di kelas.</p>
       </blockquote>
-      <p class="kp-name" id="kp-name">Jabur Jamil, S.Ag., M.Si.</p>
+      <p class="kp-name">Jabur Jamil, S.Ag., M.Si.</p>
       <p class="kp-role">Kepala SMA Negeri 4 Kota Ternate</p>
     </div>
   </aside>
-  <section class="b-tile b-find" aria-labelledby="find-title">
-    <div class="find-top">
-      <h2 class="b-title" id="find-title">Pilih kelas</h2>
-      <span class="phase" id="hero-eyebrow">Fase E</span>
-    </div>
-    <div class="hero-actions">
-      <div class="seg" id="class-seg" role="radiogroup" aria-label="Pilih kelas">
-        <span class="seg-thumb" id="class-thumb" aria-hidden="true"></span>
-        <button type="button" role="radio" data-k="X" aria-label="Kelas X">X</button>
-        <button type="button" role="radio" data-k="XI" aria-label="Kelas XI">XI</button>
-        <button type="button" role="radio" data-k="XII" aria-label="Kelas XII">XII</button>
-      </div>
-    </div>
-    <div class="search">
-    <span class="s-ic" id="s-ic" aria-hidden="true"></span>
-    <input id="q" type="search" inputmode="search" enterkeyhint="search" placeholder="Cari mata pelajaran…" aria-label="Cari mata pelajaran" aria-keyshortcuts="/" autocomplete="off" spellcheck="false">
-    <button type="button" class="q-clear" id="q-clear" aria-label="Hapus pencarian" hidden><span id="q-clear-ic" aria-hidden="true"></span></button>
-  </div>
-    <p class="search-meta" id="search-meta" aria-live="polite" hidden></p>
-  </section>
-  <section class="b-tile b-stats" aria-label="Ringkasan portal">
-    <div class="st"><b id="st-mapel">0</b><span>mapel terbit di Kelas <i id="st-kelas">X</i></span></div>
-    <div class="st"><b id="st-lab">0</b><span>LMS dengan lab maya</span></div>
-    <div class="st"><b id="st-rumpun">0</b><span>rumpun pelajaran</span></div>
-  </section>
-  <section class="b-tile b-time" aria-label="Waktu Ternate">
-    <p class="tm-greet" id="tm-greet">Selamat belajar</p>
-    <p class="tm-clock"><span id="tm-clock">--.--</span><small>WIT</small></p>
-    <p class="tm-date" id="tm-date"></p>
-  </section>
-  </div>
-  <p class="noback" id="noback" role="status" hidden>
-    <span class="nb-ic" aria-hidden="true"></span>
-    <span>Backend tidak terhubung — mode baca saja. Login &amp; kelola LMS butuh backend aktif.</span>
-  </p>
-  <section class="cards is-first" id="grid" aria-label="Daftar LMS per rumpun"></section>
-  <p class="empty" id="empty" hidden>
-    <span class="e-ic" id="e-ic" aria-hidden="true"></span>
-    <span id="empty-text"></span>
-    <button type="button" class="btn ghost empty-reset" id="empty-reset" hidden>Hapus pencarian</button>
-  </p>
 </main>
 
-<footer>
+<footer class="h-foot">
   <div class="gut f-top">
-    <div class="f-about">
-      <div class="f-brand">
-        <img class="f-logo" src="assets/logo-sma4.webp" alt="Logo SMA Negeri 4 Ternate" width="40" height="40">
-        <span class="f-brand-txt">
-          <b>SMA Negeri 4 Ternate</b>
-          <small>Learning Management System</small>
-        </span>
-      </div>
-      <p class="f-desc">One Site SMANFOURTTE adalah rumah belajar digital siswa Kelas X&ndash;XII. Pilih kelas dan mata pelajaran, lalu buka materi, e-book, asesmen, gim edukatif, serta lab maya dalam satu tempat. Progres belajar tersimpan otomatis di perangkat.</p>
+    <div class="f-brand">
+      <img class="f-logo" src="assets/logo-sma4.webp" alt="" width="40" height="40">
+      <span class="f-brand-txt">
+        <b>SMA Negeri 4 Kota Ternate</b>
+        <small>Ternate, Maluku Utara</small>
+      </span>
     </div>
-    <div class="f-cols">
-      <div class="f-col">
-        <h3>Untuk Siswa</h3>
-        <ul>
-          <li>Pilih kelas &amp; mata pelajaran</li>
-          <li>Materi, e-book &amp; pustaka</li>
-          <li>Asesmen diagnostik sampai sumatif</li>
-          <li>Gim edukatif &amp; lab maya</li>
-        </ul>
-      </div>
-      <div class="f-col">
-        <h3>Progres &amp; Akses</h3>
-        <ul>
-          <li>Progres tersimpan di perangkat</li>
-          <li>Bisa dibuka di HP dan laptop</li>
-          <li>Mata pelajaran <span class="nw">Kelas X&ndash;XII</span></li>
-          <li>Fase E (X) &amp; <span class="nw">Fase F (XI&ndash;XII)</span></li>
-        </ul>
-      </div>
-      <div class="f-col f-theme-col" id="f-theme-col" hidden>
-        <h3>Tampilan</h3>
-        <div class="f-theme-slot" id="seg-footer-slot"></div>
-      </div>
-    </div>
+    <p class="f-desc">Materi, latihan, asesmen, gim, dan lab maya untuk Kelas X sampai XII. Progres belajar tersimpan di perangkat masing-masing.</p>
+    <div class="f-theme-col" id="f-theme-col" hidden><div class="f-theme-slot" id="seg-footer-slot"></div></div>
   </div>
   <div class="gut f-bottom">
-    <p>&copy; <span id="f-year">2026</span> SMA Negeri 4 Ternate &middot; Ternate, Maluku Utara</p>
+    <p>&copy; <span id="f-year">2026</span> SMA Negeri 4 Kota Ternate</p>
   </div>
 </footer>
 
 <!-- Masuk admin -->
 <!-- Login admin -->
-<div class="sheet-wrap" id="modal-siswa" hidden>
-  <div class="sheet-backdrop" data-close></div>
-  <div class="sheet login-sheet" role="dialog" aria-modal="true" aria-labelledby="siswa-title">
-    <button type="button" class="x login-x" data-close aria-label="Tutup"></button>
-    <div class="login-grid">
-      <div class="login-side">
-        <p class="login-eyebrow">One Site SMANFOURTTE</p>
-        <h2 id="siswa-title">Masuk Siswa</h2>
-        <p class="login-sub" id="siswa-sub">Pilih kelas dan namamu sekali saja. Setelah itu semua LMS mapel langsung mengenalimu.</p>
-        <form id="siswa-form">
-          <div class="f-field">
-            <select id="siswa-kelas" required aria-label="Kelas"></select>
-          </div>
-          <div class="f-field">
-            <select id="siswa-nama" required aria-label="Nama" disabled><option value="">Pilih kelas dulu</option></select>
-          </div>
-          <p class="form-err" id="siswa-err" hidden></p>
-          <button type="submit" class="btn primary login-submit" id="siswa-submit">Masuk</button>
-        </form>
-        <div id="siswa-done" hidden>
-          <p class="login-sub" id="siswa-who"></p>
-          <button type="button" class="btn primary login-submit" data-close>Buka LMS</button>
-          <button type="button" class="btn login-submit" id="siswa-keluar" style="margin-top:10px">Keluar</button>
-        </div>
-        <p class="login-note">Namamu tidak ada? Beri tahu wali kelas atau guru mapel.</p>
-      </div>
-      <div class="login-pic" aria-hidden="true">
-        <picture>
-          <source type="image/avif" srcset="assets/login-gedung.avif">
-          <source type="image/webp" srcset="assets/login-gedung.webp">
-          <img src="assets/login-gedung.jpg" alt="" loading="lazy" decoding="async" width="1200" height="902">
-        </picture>
-      </div>
-    </div>
-  </div>
-</div>
-
 <div class="sheet-wrap" id="modal-login" hidden>
   <div class="sheet-backdrop" data-close></div>
   <div class="sheet login-sheet" role="dialog" aria-modal="true" aria-labelledby="login-title">
@@ -266,9 +182,33 @@
     <div class="login-grid">
       <div class="login-side">
         <p class="login-eyebrow">One Site SMANFOURTTE</p>
-        <h2 id="login-title">Login</h2>
-        <p class="login-sub">Selamat datang kembali. Silakan masuk dengan akun admin sekolah.</p>
-        <form id="login-form">
+        <h2 id="login-title">Masuk</h2>
+        <div class="role-tabs" id="role-tabs" role="tablist" aria-label="Masuk sebagai">
+          <button type="button" role="tab" id="tab-siswa" data-role="siswa" aria-controls="siswa-form" aria-selected="true">Siswa</button>
+          <button type="button" role="tab" id="tab-guru" data-role="guru" aria-controls="guru-form" aria-selected="false" tabindex="-1">Guru</button>
+          <button type="button" role="tab" id="tab-admin" data-role="admin" aria-controls="login-form" aria-selected="false" tabindex="-1">Admin</button>
+        </div>
+        <p class="login-sub" id="role-sub">Pilih kelas dan namamu sekali saja. Semua LMS mapel langsung mengenalimu, dan kehadiranmu tercatat saat membuka LMS.</p>
+        <form id="siswa-form" role="tabpanel" aria-labelledby="tab-siswa" novalidate>
+          <label class="f-lbl" for="sw-kelas">Kelas</label>
+          <div class="f-field"><select id="sw-kelas" required><option value="">Pilih kelas</option></select></div>
+          <label class="f-lbl" for="sw-nama">Nama</label>
+          <div class="f-field"><select id="sw-nama" required disabled><option value="">Pilih kelas dulu</option></select></div>
+          <p class="form-err" id="sw-err" role="alert" hidden></p>
+          <button type="submit" class="btn primary login-submit">Masuk sebagai siswa</button>
+        </form>
+        <form id="guru-form" role="tabpanel" aria-labelledby="tab-guru" novalidate hidden>
+          <label class="f-lbl" for="gr-kode">Kode guru</label>
+          <div class="f-field"><input id="gr-kode" type="password" autocomplete="off" placeholder="Masukkan kode guru" required></div>
+          <p class="form-err" id="gr-err" role="alert" hidden></p>
+          <button type="submit" class="btn primary login-submit">Masuk sebagai guru</button>
+        </form>
+        <div class="me-panel" id="me-panel" hidden>
+          <p class="me-big" id="me-big"></p>
+          <p class="login-sub" id="me-sub"></p>
+          <button type="button" class="btn primary login-submit" id="me-logout">Keluar</button>
+        </div>
+        <form id="login-form" role="tabpanel" aria-labelledby="tab-admin" hidden>
           <div class="f-field">
             <input id="login-user" type="text" inputmode="email" autocapitalize="none" spellcheck="false" placeholder="Email / nama pengguna admin" autocomplete="username" required aria-label="Email atau nama pengguna admin">
             <span class="f-ic" id="login-mail-ic"></span>
@@ -278,9 +218,9 @@
             <button type="button" class="f-ic f-ic-btn" id="login-eye" aria-label="Tampilkan atau sembunyikan kata sandi" tabindex="-1"></button>
           </div>
           <p class="form-err" id="login-err" hidden></p>
-          <button type="submit" class="btn primary login-submit" id="login-submit">Login</button>
+          <button type="submit" class="btn primary login-submit" id="login-submit">Masuk sebagai admin</button>
         </form>
-        <p class="login-note">Belum ada akun? Silakan hubungi operator sekolah.</p>
+        <p class="login-note" id="login-note">Namamu tidak ada? Beri tahu wali kelas atau guru mapel.</p>
       </div>
       <div class="login-pic" aria-hidden="true">
         <picture>
@@ -472,9 +412,8 @@
 <script src="data/registry.js"></script>
 <script src="config.js"></script>
 <script src="assets/api-client.js?v=20261109"></script>
-<script src="assets/portal.js?v=20261220s"></script>
-<script src="assets/siswa.js?v=20261220"></script>
-<script src="assets/sman4-fx.js?v=20261120f"></script>
-<script src="assets/intro.js?v=20261220q"></script>
+<script src="assets/portal.js?v=20261220u"></script>
+<script src="assets/sman4-fx.js?v=20261220s"></script>
+<script src="assets/intro.js?v=20261220s"></script>
 </body>
 </html>

@@ -8177,7 +8177,8 @@ document.addEventListener("click",e=>{
 /* ================= PENYAMBUNG PORTAL ONE SITE SMAN 4 =================
    Mapel & kelas LMS ini, kode guru tanpa teks terbuka, dan masuk otomatis dari login siswa di portal.
    Dibuat oleh Ibu Dewi Sartika H. Bau */
-function lmsGuruOk(v){let x=2166136261>>>0;for(const c of new TextEncoder().encode(String(v||""))){x^=c;x=Math.imul(x,16777619)>>>0}return x===509802561}
+function lmsGuruOk(v){let x=2166136261>>>0;for(const c of new TextEncoder().encode(String(v||""))){x^=c;x=Math.imul(x,16777619)>>>0}
+  for(let i=0;i<5000;i++){x^=x>>>13;x=(Math.imul(x,2654435761)+97)>>>0}return (x>>>0)===509802561} /* sama dengan h32() LMS lain */
 
 
 </script>
@@ -8976,6 +8977,22 @@ function lmsGuruOk(v){let x=2166136261>>>0;for(const c of new TextEncoder().enco
  setTimeout(()=>{try{masuk()}catch(e){console.warn("portal login",e)}},400);
 })();
 
+</script>
+<script>
+/* ================= MASUK GURU DARI PORTAL =================
+   Guru yang memasukkan kode guru di portal (localStorage "sman4_guru", berlaku hari ini, WIT)
+   langsung masuk sebagai guru di LMS ini; kode tetap diperiksa formulir guru LMS. */
+(function(){
+ function hari(){try{return new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Jayapura"}).format(new Date())}catch(e){return ""}}
+ function sesi(){try{const g=JSON.parse(localStorage.getItem("sman4_guru")||"null"); return g&&g.kode&&g.hari===hari()?g:null}catch(e){return null}}
+ /* keluar dari mode guru di LMS = keluar dari mode guru di portal juga */
+ window.addEventListener("click",e=>{const t=e.target; if(t&&t.closest&&t.closest("[data-act=teacherOff],[data-act=logout]")&&typeof S!=="undefined"&&S.teacher) try{localStorage.removeItem("sman4_guru")}catch(_){}},true);
+ setTimeout(()=>{try{const g=sesi(); if(!g||typeof S==="undefined"||S.teacher) return;
+  let el=document.getElementById("lgGuru"), f=el&&el.form, tmp=!f;
+  if(tmp){f=document.createElement("form"); f.id="authGuru"; f.hidden=true; el=document.createElement("input"); el.id="lgGuru"; f.appendChild(el); document.body.appendChild(f)}
+  el.value=g.kode; f.dispatchEvent(new Event("submit",{bubbles:true,cancelable:true}));
+  if(tmp) f.remove()}catch(e){console.warn("portal guru",e)}},350);
+})();
 </script>
 </body>
 </html>

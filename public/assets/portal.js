@@ -296,8 +296,9 @@
     if(adminBar) adminBar.hidden = !on;
     var logoutBtn = $("ab-logout");
     if(logoutBtn) logoutBtn.hidden = !on;
+    syncMe();
   }
-  if(btnLogin) btnLogin.addEventListener("click", function(){ openModal("modal-login"); });
+  if(btnLogin) btnLogin.addEventListener("click", function(){ setRole("siswa"); openModal("modal-login"); });
   /* Tombol rumah di header: balik ke halaman pembuka */
   var brandHome = $("brand-home");
   if(brandHome) brandHome.addEventListener("click", function(){
@@ -603,6 +604,186 @@
     });
   });
 
+  /* ---------- masuk Siswa / Guru / Admin dalam satu jendela ----------
+     Siswa: localStorage "sman4_siswa" {nama, kelas, absen} — dibaca semua LMS mapel
+     (blok "MASUK OTOMATIS DARI PORTAL"). Nama dipilih dari daftar kelas di database LMS.
+     Guru : localStorage "sman4_guru" {kode, hari} — berlaku sampai hari berganti (WIT);
+     LMS memeriksa kodenya sendiri lewat formulir masuk guru. */
+  var ROSTER_API = "https://br-spring-darkness-b3i5y0qv-englishlms.compute.c-4.ap-southeast-1.aws.neon.tech/rpc/lms_roster";
+  function hariIni(){
+    try{ return new Intl.DateTimeFormat("en-CA", { timeZone:"Asia/Jayapura" }).format(new Date()); }
+    catch(e){ return new Date().toISOString().slice(0, 10); }
+  }
+  function lsGet(k){ try{ return JSON.parse(localStorage.getItem(k) || "null"); }catch(e){ return null; } }
+  function siswaGet(){ var v = lsGet("sman4_siswa"); return v && v.nama && v.kelas ? v : null; }
+  function guruGet(){ var g = lsGet("sman4_guru"); return g && g.kode && g.hari === hariIni() ? g : null; }
+  function sesiGet(){
+    var s = siswaGet();
+    if(s) return { role:"siswa", nama:s.nama, kelas:s.kelas, absen:s.absen };
+    return guruGet() ? { role:"guru" } : null;
+  }
+  function sesiSet(role, data){
+    try{
+      localStorage.removeItem("sman4_siswa");
+      localStorage.removeItem("sman4_guru");
+      if(role === "siswa") localStorage.setItem("sman4_siswa", JSON.stringify(data));
+      if(role === "guru") localStorage.setItem("sman4_guru", JSON.stringify({ kode:data.kode, hari:hariIni() }));
+    }catch(e){ return false; }
+    syncMe();
+    return true;
+  }
+  /* hash kode guru — sama dengan h32() di LMS mapel */
+  function h32(t){
+    var x = 2166136261 >>> 0, b = new TextEncoder().encode(t);
+    for(var i = 0; i < b.length; i++){ x ^= b[i]; x = Math.imul(x, 16777619) >>> 0; }
+    for(var j = 0; j < 5000; j++){ x ^= x >>> 13; x = (Math.imul(x, 2654435761) + 97) >>> 0; }
+    return x >>> 0;
+  }
+  function firstName(n){ return String(n || "").trim().split(/\s+/)[0] || ""; }
+  function syncMe(){
+    var s = sesiGet(), chip = $("me-chip"), bl = $("btn-login");
+    if(bl) bl.hidden = isAdmin() || !!s;
+    if(chip) chip.hidden = !s;
+    if(s){
+      var nm = s.role === "guru" ? "Guru" : firstName(s.nama);
+      if($("me-name")) $("me-name").textContent = nm;
+      if($("me-av")) $("me-av").textContent = (nm.charAt(0) || "S").toUpperCase();
+      if(chip) chip.setAttribute("aria-label", s.role === "guru" ? "Akun guru" : "Akun " + s.nama + ", kelas " + s.kelas);
+    }
+    var gn = $("greet-name");
+    if(gn) gn.textContent = s && s.role === "siswa" ? ", " + firstName(s.nama) : "";
+  }
+  var ROLE_SUB = {
+    siswa: "Pilih kelas dan namamu sekali saja. Semua LMS mapel langsung mengenalimu, dan kehadiranmu tercatat saat membuka LMS.",
+    guru: "Kode guru membuka semua unit, tab, dan Dashboard Guru di setiap LMS mapel.",
+    admin: "Khusus admin sekolah untuk mengelola daftar LMS dan foto beranda."
+  };
+  var ROLE_NOTE = {
+    siswa: "Namamu tidak ada? Beri tahu wali kelas atau guru mapel.",
+    guru: "Kodenya sama dengan kode guru di tiap LMS.",
+    admin: "Belum punya akun? Hubungi operator sekolah."
+  };
+  var ROLE_PANEL = { siswa: "siswa-form", guru: "guru-form", admin: "login-form" };
+  function setRole(r, focus){
+    var tabs = $("role-tabs");
+    if(tabs){
+      tabs.hidden = false;
+      tabs.querySelectorAll("[data-role]").forEach(function(b){
+        var on = b.dataset.role === r;
+        b.setAttribute("aria-selected", on ? "true" : "false");
+        b.tabIndex = on ? 0 : -1;
+      });
+    }
+    Object.keys(ROLE_PANEL).forEach(function(k){ var el = $(ROLE_PANEL[k]); if(el) el.hidden = k !== r; });
+    if($("me-panel")) $("me-panel").hidden = true;
+    if($("login-title")) $("login-title").textContent = "Masuk";
+    if($("role-sub")) $("role-sub").textContent = ROLE_SUB[r];
+    if($("login-note")){ $("login-note").hidden = false; $("login-note").textContent = ROLE_NOTE[r]; }
+    ["sw-err", "gr-err", "login-err"].forEach(function(id){ if($(id)) $(id).hidden = true; });
+    if(focus){ var f = $(ROLE_PANEL[r]); var inp = f && f.querySelector("input, select"); if(inp) try{ inp.focus(); }catch(e){} }
+  }
+  function showMe(){
+    var s = sesiGet();
+    if(!s){ setRole("siswa"); return; }
+    if($("role-tabs")) $("role-tabs").hidden = true;
+    Object.keys(ROLE_PANEL).forEach(function(k){ var el = $(ROLE_PANEL[k]); if(el) el.hidden = true; });
+    if($("login-note")) $("login-note").hidden = true;
+    if($("me-panel")) $("me-panel").hidden = false;
+    if($("login-title")) $("login-title").textContent = s.role === "guru" ? "Mode guru" : "Halo, " + firstName(s.nama) + "!";
+    if($("role-sub")) $("role-sub").textContent = s.role === "guru"
+      ? "Semua unit di setiap LMS mapel terbuka untuk guru sampai hari ini berakhir."
+      : "Pilih LMS mapel di beranda, kamu langsung masuk tanpa mengisi lagi. Tekan Keluar jika memakai perangkat bersama.";
+    if($("me-big")) $("me-big").textContent = s.role === "guru" ? "Masuk sebagai guru" : s.nama + ", Kelas " + s.kelas + (s.absen ? ", absen " + s.absen : "");
+  }
+  function roleErr(id, msg){ var e = $(id); if(e){ e.textContent = msg; e.hidden = !msg; } }
+  if($("role-tabs")){
+    $("role-tabs").addEventListener("click", function(ev){
+      var b = ev.target.closest("[data-role]");
+      if(b) setRole(b.dataset.role, true);
+    });
+    $("role-tabs").addEventListener("keydown", function(ev){
+      if(ev.key !== "ArrowLeft" && ev.key !== "ArrowRight") return;
+      var order = ["siswa", "guru", "admin"];
+      var cur = order.indexOf((document.activeElement && document.activeElement.dataset.role) || "siswa");
+      var nx = order[(cur + (ev.key === "ArrowRight" ? 1 : 2)) % 3];
+      setRole(nx);
+      var t = $("tab-" + nx); if(t) try{ t.focus(); }catch(e){}
+      ev.preventDefault();
+    });
+  }
+  function levelOf(kelas){ var m = /^(XII|XI|X)-/.exec(kelas || ""); return m ? m[1] : "X"; }
+  /* daftar kelas X-1..X-10, XI-1..XI-10, XII-1..XII-11; nama dari database LMS */
+  var swKelas = $("sw-kelas"), swNama = $("sw-nama");
+  function opt(v, t){ var o = document.createElement("option"); o.value = v; o.textContent = t; return o; }
+  if(swKelas){
+    [["X", 10], ["XI", 10], ["XII", 11]].forEach(function(j){
+      var g = document.createElement("optgroup"); g.label = "Kelas " + j[0];
+      for(var i = 1; i <= j[1]; i++) g.appendChild(opt(j[0] + "-" + i, j[0] + "-" + i));
+      swKelas.appendChild(g);
+    });
+    var rosterReq = 0;
+    swKelas.addEventListener("change", function(){
+      var k = swKelas.value, my = ++rosterReq;
+      roleErr("sw-err", "");
+      swNama.innerHTML = ""; swNama.disabled = true;
+      swNama.appendChild(opt("", k ? "Memuat daftar nama…" : "Pilih kelas dulu"));
+      if(!k) return;
+      fetch(ROSTER_API, { method:"POST", headers:{ "Content-Type":"text/plain;charset=UTF-8" }, body: JSON.stringify({ kelas:k, s:"911" }), cache:"no-store" })
+        .then(function(r){ return r.json(); })
+        .then(function(d){
+          if(my !== rosterReq) return;
+          var list = d && d.ok && Array.isArray(d.siswa) ? d.siswa : [];
+          swNama.innerHTML = "";
+          if(!list.length){ swNama.appendChild(opt("", "Daftar nama belum ada")); roleErr("sw-err", "Daftar nama kelas " + k + " belum tersedia. Hubungi wali kelas."); return; }
+          swNama.appendChild(opt("", "Pilih namamu"));
+          list.forEach(function(x){ var o = opt(x.nama, (x.absen ? x.absen + ". " : "") + x.nama); o.dataset.absen = x.absen || ""; swNama.appendChild(o); });
+          swNama.disabled = false;
+          try{ swNama.focus(); }catch(e){}
+        })
+        .catch(function(){
+          if(my !== rosterReq) return;
+          swNama.innerHTML = ""; swNama.appendChild(opt("", "Gagal memuat"));
+          roleErr("sw-err", "Daftar nama gagal dimuat. Periksa internet lalu pilih kelas lagi.");
+        });
+    });
+  }
+  if($("siswa-form")) $("siswa-form").addEventListener("submit", function(ev){
+    ev.preventDefault();
+    var o = swNama && swNama.options[swNama.selectedIndex];
+    if(!swKelas.value || !o || !o.value) return roleErr("sw-err", "Pilih kelas dan namamu dulu.");
+    var data = { nama:o.value, kelas:swKelas.value, absen:o.dataset.absen || "" };
+    if(!sesiSet("siswa", data)) return roleErr("sw-err", "Browser menolak menyimpan data. Matikan mode penyamaran lalu coba lagi.");
+    closeModal($("modal-login"));
+    if(levelOf(data.kelas) !== klass) setClass(levelOf(data.kelas));
+    toast("Selamat datang, " + firstName(data.nama) + ". Semua LMS mapel sudah mengenalimu.");
+  });
+  if($("guru-form")) $("guru-form").addEventListener("submit", function(ev){
+    ev.preventDefault();
+    var kode = ($("gr-kode").value || "").trim();
+    if(h32(kode) !== 509802561) return roleErr("gr-err", "Kode guru salah.");
+    if(!sesiSet("guru", { kode:kode })) return roleErr("gr-err", "Browser menolak menyimpan data. Matikan mode penyamaran lalu coba lagi.");
+    $("gr-kode").value = "";
+    closeModal($("modal-login"));
+    toast("Mode guru aktif. Semua unit di setiap LMS mapel terbuka.");
+  });
+  if($("me-logout")) $("me-logout").addEventListener("click", function(){
+    sesiSet(null);
+    closeModal($("modal-login"));
+    toast("Kamu sudah keluar. LMS mapel akan meminta masuk lagi.");
+  });
+  if($("me-chip")) $("me-chip").addEventListener("click", function(){
+    showMe();
+    openModal("modal-login");
+    var b = $("me-logout"); if(b) try{ b.focus(); }catch(e){}
+  });
+  window.addEventListener("storage", function(ev){ if(ev.key === "sman4_siswa" || ev.key === "sman4_guru") syncMe(); });
+  (function(){
+    var s0 = siswaGet();
+    /* tunggu beranda selesai disiapkan, baru pindah ke tingkat kelas siswa */
+    if(s0 && levelOf(s0.kelas) !== "X") setTimeout(function(){ setClass(levelOf(s0.kelas)); }, 0);
+    syncMe();
+  })();
+
   /* ---------- tema ---------- */
   function theme(){ return document.documentElement.getAttribute("data-theme") || "auto"; }
   function effective(){
@@ -619,7 +800,14 @@
       b.setAttribute("aria-checked", on ? "true" : "false");
       b.tabIndex = on ? 0 : -1;
     });
-    if(metaTheme) metaTheme.content = effective() === "dark" ? "#0d1a2e" : "#f3f6f4";
+    if(metaTheme) metaTheme.content = effective() === "dark" ? "#0f1613" : "#f4f7f5";
+    var tt = $("theme-toggle");
+    if(tt){
+      var dk = effective() === "dark", lbl = dk ? "Ganti ke mode terang" : "Ganti ke mode gelap";
+      tt.innerHTML = I(dk ? "sun" : "moon");
+      tt.setAttribute("aria-label", lbl);
+      tt.title = lbl;
+    }
   }
   function setTheme(t){
     document.documentElement.setAttribute("data-theme", t);
@@ -644,6 +832,9 @@
       ev.preventDefault();
     });
   }
+  if($("theme-toggle")) $("theme-toggle").addEventListener("click", function(){
+    setTheme(effective() === "dark" ? "light" : "dark");
+  });
   if(mqDark && mqDark.addEventListener) mqDark.addEventListener("change", syncThemeUI);
   try{
     var t0 = localStorage.getItem(THEME_KEY);
@@ -718,13 +909,6 @@
   })();
 
   /* ---------- progres ---------- */
-  function rgba(hex, a){
-    var h = String(hex || "").replace("#", "");
-    if(h.length === 3) h = h[0]+h[0]+h[1]+h[1]+h[2]+h[2];
-    var n = parseInt(h, 16);
-    if(isNaN(n)) return "rgba(0,0,0," + a + ")";
-    return "rgba(" + ((n >> 16) & 255) + "," + ((n >> 8) & 255) + "," + (n & 255) + "," + a + ")";
-  }
   function progInfo(e){
     try{
       var raw = localStorage.getItem(e.lsKey);
@@ -755,11 +939,12 @@
     var ext = /^https?:\/\//i.test(e.file || "");
     var href = esc(entryHref(e));
     var name = String(e.name || "Tanpa nama");
-    return '<a class="card" href="' + href + '" data-id="' + esc(e.id) + '" style="--c:' + esc(e.color || "#0d9488") + ';--i:' + i + '"' +
+    var note = e.teacher ? esc(e.teacher) : (ext ? "Dibuka di tab baru" : "");
+    return '<a class="subj" href="' + href + '" data-id="' + esc(e.id) + '" style="--c:' + esc(e.color || "#0d9488") + ';--i:' + i + '"' +
       (ext ? ' target="_blank" rel="noopener noreferrer"' : "") + '>' +
-      '<span class="tile" style="background:' + rgba(e.color, .13) + '">' + I(e.icon || "book") + '</span>' +
-      '<span class="txt"><h3>' + esc(name) + '</h3><p class="cap">Kelas ' + esc(klass) + ' · ' + phaseOf(klass) + (e.teacher ? " · " + esc(e.teacher) : "") + '</p></span>' +
-      '<span class="chev" aria-hidden="true">' + I(ext ? "external-link" : "chevron-right") + '</span>' +
+      '<span class="subj-ic" aria-hidden="true">' + I(e.icon || "book") + '</span>' +
+      '<span class="subj-txt"><h3 class="subj-name">' + esc(name) + '</h3>' + (note ? '<span class="subj-note">' + note + '</span>' : "") + '</span>' +
+      '<span class="subj-go" aria-hidden="true">' + I(ext ? "external-link" : "chevron-right") + '</span>' +
     '</a>';
   }
   /* Rumpun mapel untuk beranda bento SMAN 4. Urutan uji penting:
@@ -786,9 +971,9 @@
     return RUMPUN.map(function(g){
       var items = b[g.k];
       if(!items.length) return "";
-      return '<section class="rumpun" data-r="' + g.k + '" data-n="' + items.length + '" style="--g:' + g.c + '" aria-label="' + esc(g.n) + '">' +
-        '<header class="rumpun-h"><h2>' + esc(g.n) + '</h2><span>' + items.length + ' mapel</span></header>' +
-        '<div class="rumpun-list">' + items.map(function(e){ return card(e, idx++); }).join("") + '</div>' +
+      return '<section class="subj-group" data-r="' + g.k + '" style="--g:' + g.c + '" aria-labelledby="grp-' + g.k + '">' +
+        '<h2 class="subj-head" id="grp-' + g.k + '">' + esc(g.n) + ' <span class="subj-count">' + items.length + ' mapel</span></h2>' +
+        '<div class="subj-list">' + items.map(function(e){ return card(e, idx++); }).join("") + '</div>' +
       '</section>';
     }).join("");
   }
