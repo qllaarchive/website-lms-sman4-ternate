@@ -1,0 +1,41 @@
+/* Halaman pembuka, versi diperbaiki (Des 2026). Dimuat setelah bento-sman4.css.
+   Urutan tetap seperti versi lama:
+   1) 0–1,3 dtk  kamera dekat di papan nama "SMA Negeri 4 Kota Ternate", pelan mendekat
+   2) 1,3–4,2 dtk kamera mundur sampai gedung terlihat utuh, layar meredup
+   3) 3,5 dtk    cincin emas tergambar SEKALI, logo, judul, dan tombol muncul, lalu semua diam
+   Yang dibuang: cincin dan busur yang berputar terus, animasi filter (berat di HP),
+   efek kabur pada judul, cahaya di sekitar logo, dan panah di tombol. */
+
+.intro-bg img{ filter:saturate(.95) contrast(1.03) !important; animation:none !important }
+.intro-bg{ --z0:2.3; --z1:2.42; animation:s5Cam 4.2s both !important; will-change:transform }
+/* HP: papan nama di foto tegak hampir selebar layar, jadi cukup diperbesar 1,6x */
+@media (max-width:700px){ .intro-bg{ --s4-o:72% 40.5%; --z0:1.6; --z1:1.7 } }
+@keyframes s5Cam{
+  0%{ transform:scale(var(--z0)); animation-timing-function:cubic-bezier(.3,0,.7,1) }
+  31%{ transform:scale(var(--z1)); animation-timing-function:cubic-bezier(.62,0,.22,1) }
+  100%{ transform:none }
+}
+/* meredup lewat lapisan gelap (opacity), bukan filter brightness */
+.intro-shade{
+  background:
+    radial-gradient(70% 62% at 50% 44%, rgba(13,26,46,.3) 0%, rgba(13,26,46,.82) 100%),
+    linear-gradient(180deg, rgba(13,26,46,.45) 0%, rgba(13,26,46,.2) 38%, rgba(13,26,46,.92) 100%) !important;
+  opacity:0; animation:s4Fade 2.2s ease 1.5s forwards !important;
+}
+
+/* lambang: cincin tergambar sekali, cincin titik muncul pelan, tidak ada yang berputar */
+.s4-emblem .r3{ display:none !important }
+.intro:not(.is-leaving) .s4-emblem .r2{ animation:s4Fade .9s ease 3.9s both !important; transform:none !important }
+.s4-emblem img{ box-shadow:0 0 0 4px rgba(13,26,46,.9) !important }
+
+/* judul naik pelan tanpa efek kabur */
+.intro-title{ animation:s5Rise 1s cubic-bezier(.2,.8,.2,1) .55s both !important }
+@keyframes s5Rise{ from{ opacity:0; transform:translateY(18px) } to{ opacity:1; transform:none } }
+
+/* tombol tanpa panah dan tanpa cahaya */
+.intro-cta-ic{ display:none !important }
+.intro-cta{ box-shadow:none !important }
+.intro-cta:hover, .intro-cta:focus-visible{ box-shadow:inset 0 0 0 30px var(--s4-gold) !important; color:#0d1a2e !important; transform:none }
+
+/* keluar: garis emas tipis tanpa cahaya */
+.intro.is-leaving::after{ background:var(--s4-gold) !important; box-shadow:none !important }

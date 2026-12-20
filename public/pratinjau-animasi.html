@@ -5,12 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pratinjau animasi pembuka</title>
 <meta name="robots" content="noindex, nofollow">
-<meta name="claude:search" content="Pratinjau tiga animasi pembuka baru yang lebih lambat untuk portal One Site SMANFOURTTE: kisi jendela hijau yang terbuka, daftar 16 mapel, dan kamera yang mundur dari papan nama sekolah. Bisa diputar ulang dan dilihat di ukuran HP atau laptop.">
 <style>
 @font-face{font-family:"Jakarta";src:url(assets/fonts/plusjakarta-latin.woff2) format("woff2");font-weight:200 800;font-display:swap}
 :root{color-scheme:light dark;--bg:light-dark(#f4f7f5,#0f1613);--ink:light-dark(#10261b,#eaf2ed);--ink2:light-dark(#4b5f55,#a9b9b0);--line:light-dark(#d5e0d9,#2a3830);--acc:light-dark(#137a45,#5dca8e);--card:light-dark(#fff,#17211c)}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Jakarta",system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Jakarta",system-ui,sans-serif}
 header,.bar,.wrap,.note{max-width:1100px;margin:0 auto;padding-left:16px;padding-right:16px}
 header{padding-top:20px}
 h1{margin:0;font-size:clamp(24px,4vw,34px);line-height:1.15;letter-spacing:-.02em}
@@ -21,97 +20,51 @@ header p{margin:8px 0 0;color:var(--ink2);max-width:62ch}
 .bar button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .bar .sp{flex:1}
 .wrap{padding-bottom:20px}
-.frame{margin:0 auto;border-radius:16px;overflow:hidden;border:1px solid var(--line);position:relative;background:#0f1613}
-.frame.lap{aspect-ratio:16/10}
-.frame.hp{aspect-ratio:9/19;max-width:360px}
+.frame{margin:0 auto;border-radius:16px;overflow:hidden;border:1px solid var(--line);position:relative;background:#0d1a2e}
+.frame iframe{position:absolute;left:0;top:0;border:0;transform-origin:0 0}
 .note{padding-bottom:40px;color:var(--ink2)}
-.note p{margin:0 0 10px;max-width:70ch}
+.note ul{margin:0;padding-left:20px;max-width:70ch}
+.note li{margin:0 0 6px}
 .note b{color:var(--ink)}
-
-/* ---------- panggung ---------- */
-.stage{container-type:size;position:absolute;inset:0;overflow:hidden;font-family:"Jakarta",system-ui,sans-serif;color:#f1f6f3;isolation:isolate}
-.stage .txt{position:absolute;left:7cqw;right:7cqw;bottom:8cqh;z-index:5}
-.stage .logo{width:clamp(40px,9cqmin,60px);height:auto;display:block;margin-bottom:2.2cqh}
-.stage .t{margin:0;font-weight:800;font-size:min(10.5cqw,8.5cqh,72px);line-height:1;letter-spacing:-.035em;max-width:9em}
-.stage .s{margin:1.4cqh 0 0;font-weight:600;font-size:min(4.6cqw,3cqh,21px);color:#bcd0c3}
-.stage .cta{margin-top:3.4cqh;min-height:48px;padding:0 24px;border-radius:12px;border:0;background:#5dca8e;color:#0b1a12;font:800 16px/1 "Jakarta",sans-serif;cursor:pointer}
-.stage .cta:focus-visible{outline:3px solid #fff;outline-offset:3px}
-.stage .in{opacity:0;transform:translateY(16px);animation:in .5s cubic-bezier(.2,.8,.2,1) forwards}
-@keyframes in{to{opacity:1;transform:none}}
-@keyframes show{to{opacity:1}}
-
-/* ---------- A: kisi jendela ---------- */
-.vA .photo{position:absolute;inset:0;background:url(assets/intro-sekolah-wide.webp) 62% 40%/cover;transform:scale(1.07);animation:settle 1.8s cubic-bezier(.2,.7,.2,1) .15s forwards}
-.vA .photo::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(9,17,13,.9) 0%,rgba(9,17,13,.55) 32%,rgba(9,17,13,0) 62%)}
-@keyframes settle{to{transform:none}}
-.vA .slat{position:absolute;left:0;right:0;height:12.6%;background:#137a45;transform-origin:50% 0;z-index:2;animation:shut .46s cubic-bezier(.7,0,.25,1) forwards}
-.vA .slat:nth-child(even){background:#11703f}
-@keyframes shut{to{transform:scaleY(0)}}
-
-/* ---------- B: daftar mapel ---------- */
-.vB{background:#0f1613}
-.vB ol{list-style:none;margin:0;padding:4cqh 4cqw 0 7cqw;position:absolute;inset:0;z-index:1;animation:dim .5s ease 1s forwards}
-.vB li{font-weight:800;font-size:min(5.4cqh,9cqw);line-height:1.12;letter-spacing:-.03em;white-space:nowrap;color:#eaf2ed;opacity:0;transform:translateX(-6cqw);animation:slide .42s cubic-bezier(.2,.8,.2,1) forwards}
-.vB li:nth-child(4n+2){color:#5dca8e}
-@container (aspect-ratio > 1){.vB ol{columns:2;column-gap:4cqw}.vB li{font-size:min(10cqh,4.8cqw)}}
-.vB .panel{position:absolute;left:0;right:0;bottom:0;z-index:4;background:#137a45;padding:5cqh 7cqw 7cqh;transform:translateY(101%);animation:rise .55s cubic-bezier(.2,.8,.2,1) .95s forwards}
-.vB .txt{position:static}
-.vB .s{color:#d6eadd}
-.vB .cta{background:#fff;color:#0b3a22}
-@keyframes slide{to{opacity:1;transform:none}}
-@keyframes dim{to{opacity:.4}}
-@keyframes rise{to{transform:none}}
-
-/* ---------- C: dari papan nama ---------- */
-.vC{background:#0f1613;--z:3.1}
-.vC img.photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:67.5% 46%;transform-origin:67.5% 46%;transform:scale(var(--z));animation:back 1.5s cubic-bezier(.65,0,.25,1) .45s forwards}
-.vC .shade{position:absolute;inset:0;z-index:1;background:linear-gradient(0deg,rgba(9,17,13,.9) 0%,rgba(9,17,13,.55) 32%,rgba(9,17,13,0) 62%);opacity:0;animation:show .6s ease 1.2s forwards}
-@keyframes back{to{transform:none}}
-@container (aspect-ratio < 1){.vC{--z:1.5}.vC img.photo{object-position:76% 46%;transform-origin:50% 46%}}
-
-@media (prefers-reduced-motion:reduce){.stage *,.stage *::after{animation-duration:.01s!important;animation-delay:0s!important}}
 </style>
 </head>
 <body>
 <header>
-<h1>Animasi pembuka baru, tanpa lingkaran berputar</h1>
-<p>Halaman sementara untuk memilih animasi, nanti dihapus. Animasi diputar berulang otomatis, sekitar 5 detik sekali jalan. Tekan "Putar pelan sekali" untuk melihat gerakannya satu per satu.</p>
+<h1>Animasi pembuka lama, diperbaiki</h1>
+<p>Urutannya tetap sama dengan yang Ibu kenal: kamera dekat di papan nama sekolah, mundur ke seluruh gedung, lalu logo, judul, dan tombol muncul. Halaman ini sementara dan akan dihapus.</p>
 </header>
 <div class="bar" role="toolbar" aria-label="Pilihan pratinjau">
-<button type="button" id="bA" aria-pressed="true">A. Kisi jendela</button>
-<button type="button" id="bB" aria-pressed="false">B. Daftar 16 mapel</button>
-<button type="button" id="bC" aria-pressed="false">C. Zoom dari papan nama</button>
+<button type="button" id="bBaru" aria-pressed="true">Versi diperbaiki</button>
+<button type="button" id="bLama" aria-pressed="false">Versi lama</button>
 <span class="sp"></span>
 <button type="button" id="bDev" aria-pressed="false">Lihat ukuran HP</button>
-<button type="button" id="bSlow" aria-pressed="false">Putar pelan sekali</button>
 <button type="button" id="bPlay">Putar ulang</button>
 </div>
-<div class="wrap"><div class="frame lap" id="frame"><div class="stage" id="stage"></div></div></div>
+<div class="wrap"><div class="frame" id="frame"><iframe id="fr" title="Pratinjau animasi pembuka" src="about:blank"></iframe></div></div>
 <div class="note">
-<p><b>A. Kisi jendela.</b> Delapan bilah hijau menutup layar seperti kisi jendela kelas. Bilah terlipat satu per satu dari atas, foto gedung sekolah terlihat, lalu nama portal muncul di kiri bawah.</p>
-<p><b>B. Daftar 16 mapel.</b> Tanpa foto, jadi paling ringan untuk HP. Nama keenam belas mata pelajaran yang ada di portal meluncur masuk baris demi baris, lalu panel hijau naik dari bawah membawa nama portal.</p>
-<p><b>C. Zoom dari papan nama.</b> Kamera mulai dekat pada tulisan SMA Negeri 4 Kota Ternate di gedung, lalu mundur sampai seluruh gedung terlihat. Gerakannya mirip animasi lama yang Ibu minta, tapi tanpa lingkaran emas yang berputar.</p>
+<ul>
+<li><b>Foto tidak lagi terlalu terang di awal.</b> Versi lama memakai efek cahaya berlebih sehingga warna gedung pucat kehijauan. Sekarang warnanya asli, lalu layar meredup pelan.</li>
+<li><b>Tidak ada lagi cincin dan busur emas yang berputar terus.</b> Cincin emas tergambar sekali di sekeliling logo, lalu diam.</li>
+<li><b>Judul muncul naik pelan</b>, tanpa efek kabur. Cahaya di sekitar logo dan panah di tombol dibuang.</li>
+<li><b>Lebih ringan di HP</b>: hanya gerakan ukuran dan transparansi, tidak ada efek yang terus berjalan setelah animasi selesai.</li>
+<li>Tekan "Masuk ke portal" di dalam pratinjau untuk melihat tirai keluarnya. Setelah itu animasi diputar lagi.</li>
+</ul>
 </div>
-
 <script>
 {
-const LOGO="assets/logo-sma4.webp";
-const stage=document.getElementById("stage"), frame=document.getElementById("frame");
-const MAPEL=["Bahasa Indonesia","Bahasa Inggris","Matematika","Fisika","Kimia","Biologi","Sejarah","Geografi","Ekonomi","Sosiologi","Agama Islam","Pancasila","PJOK","Prakarya","Informatika","KKA"];
-const txt=d=>`<div class="txt"><img class="logo in" style="animation-delay:${d}s" src="${LOGO}" alt="Logo SMA Negeri 4 Kota Ternate"><h2 class="t in" style="animation-delay:${(d+.08).toFixed(2)}s">One Site SMANFOURTTE</h2><p class="s in" style="animation-delay:${(d+.16).toFixed(2)}s">SMA Negeri 4 Kota Ternate</p><button class="cta in" style="animation-delay:${(d+.24).toFixed(2)}s" type="button">Masuk ke portal</button></div>`;
-const V={
- A:()=>`<div class="vA" style="position:absolute;inset:0"><div class="photo"></div>${Array.from({length:8},(_,i)=>`<div class="slat" style="top:${i*12.5}%;animation-delay:${(.2+i*.065).toFixed(3)}s"></div>`).join("")}${txt(.8)}</div>`,
- B:()=>`<div class="vB" style="position:absolute;inset:0"><ol aria-hidden="true">${MAPEL.map((m,i)=>`<li style="animation-delay:${(.05+i*.045).toFixed(3)}s">${m}</li>`).join("")}</ol><div class="panel">${txt(1.2)}</div></div>`,
- C:()=>`<div class="vC" style="position:absolute;inset:0"><img class="photo" src="assets/intro-sekolah-wide.webp" alt=""><div class="shade"></div>${txt(1.25)}</div>`
-};
-let cur="A", rate=.4, loopT=0;
-function play(){clearTimeout(loopT);stage.innerHTML=V[cur]();let end=0;
- try{stage.getAnimations({subtree:true}).forEach(a=>{a.playbackRate=rate;end=Math.max(end,a.effect.getComputedTiming().endTime/rate)})}catch(e){end=5000}
- loopT=setTimeout(play,end+2500)}
-for(const k of ["A","B","C"]) document.getElementById("b"+k).addEventListener("click",()=>{cur=k;for(const j of ["A","B","C"]) document.getElementById("b"+j).setAttribute("aria-pressed",String(j===k));play()});
+const fr=document.getElementById("fr"), frame=document.getElementById("frame");
+let v="baru", hp=false;
+const size=()=>hp?{w:390,h:844}:{w:1280,h:800};
+function fit(){const s=size(), W=Math.min(frame.parentElement.clientWidth, hp?360:1100);
+ const k=W/s.w; frame.style.width=W+"px"; frame.style.height=Math.round(s.h*k)+"px";
+ fr.style.width=s.w+"px"; fr.style.height=s.h+"px"; fr.style.transform="scale("+k+")"}
+function play(){fit(); fr.src="pratinjau-intro.html?v="+v+"&t="+Date.now()}
+function pick(x){v=x;document.getElementById("bBaru").setAttribute("aria-pressed",String(x==="baru"));document.getElementById("bLama").setAttribute("aria-pressed",String(x==="lama"));play()}
+document.getElementById("bBaru").addEventListener("click",()=>pick("baru"));
+document.getElementById("bLama").addEventListener("click",()=>pick("lama"));
 document.getElementById("bPlay").addEventListener("click",play);
-document.getElementById("bSlow").addEventListener("click",e=>{const on=rate>.3;rate=on?.15:.4;e.currentTarget.setAttribute("aria-pressed",String(on));e.currentTarget.textContent=on?"Kecepatan biasa":"Putar pelan sekali";play()});
-document.getElementById("bDev").addEventListener("click",e=>{const hp=frame.classList.toggle("hp");frame.classList.toggle("lap",!hp);e.currentTarget.setAttribute("aria-pressed",String(hp));e.currentTarget.textContent=hp?"Lihat ukuran laptop":"Lihat ukuran HP";play()});
+document.getElementById("bDev").addEventListener("click",e=>{hp=!hp;e.currentTarget.setAttribute("aria-pressed",String(hp));e.currentTarget.textContent=hp?"Lihat ukuran laptop":"Lihat ukuran HP";play()});
+addEventListener("resize",fit);
 play();
 }
 </script>
