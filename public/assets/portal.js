@@ -553,7 +553,7 @@
   /* ---------- form masuk admin ---------- */
   function backendErr(){
     if(location.protocol === "file:")
-      return "Portal dibuka lewat file:// — buka lewat http:// (localhost) dan nyalakan backend terlebih dahulu.";
+      return "Portal dibuka lewat file://. Buka lewat http:// (localhost) dan nyalakan server portal dulu.";
     return "Backend tidak tersedia. Hubungi admin sekolah.";
   }
   var loginForm = $("login-form"), loginErr = $("login-err");
@@ -1151,7 +1151,7 @@
         '<span class="k-mark" style="--c:' + esc(e.color || "#0d9488") + '">' + I(e.icon || "book") + "</span>" +
         '<span class="k-info"><b>' + esc(e.name || "Tanpa nama") + "</b>" +
         "<small>" + esc(e.file || "—") + (e.teacher ? " · " + esc(e.teacher) : "") + "</small></span>" +
-        (e.pub === false ? '<span class="k-off" title="Tidak tampil di daftar siswa">arsip — tak tampil</span>' : "") +
+        (e.pub === false ? '<span class="k-off" title="Tidak tampil di daftar siswa">arsip, tidak tampil</span>' : "") +
         '<span class="k-actions">' +
         '<button type="button" class="btn ghost" data-act="edit">Ubah</button>' +
         '<button type="button" class="btn danger" data-act="del">Hapus</button>' +
@@ -1308,9 +1308,9 @@
     /* Pengaman: kotak centang bisa tak sengaja terklik (label ikut toggle).
        Konfirmasi dulu bila entri akan disimpan tidak tampil di daftar siswa. */
     if(!pub && !confirm(
-      (name || "LMS") + " akan disimpan sebagai ARSIP — tidak akan tampil di daftar siswa.\n" +
+      (name || "LMS") + " akan disimpan sebagai arsip dan tidak tampil di daftar siswa.\n" +
       "Lanjutkan (OK) untuk arsip, atau Batal (Cancel) lalu centang \"Tampilkan di daftar siswa\".")){
-      return fail("Belum disimpan — centang \"Tampilkan di daftar siswa\" agar muncul di portal.");
+      return fail("Belum disimpan. Centang \"Tampilkan di daftar siswa\" agar muncul di portal.");
     }
     var apiPayload = { klass: kelolaClass, name: name, short: short || name, teacher: teacher, icon: icon, color: color, file: url, pub: pub, scriptId: scriptId };
     var apiReq;
@@ -1554,7 +1554,7 @@
         '<span class="sk-thumb"><img src="' + esc(s.imageUrl) + '" alt="" loading="lazy" decoding="async">' +
         (off ? '<i class="sk-off-ic" title="Tidak tampil di beranda" aria-hidden="true">' + I("eye-off") + "</i>" : "") + "</span>" +
         '<span class="k-info"><b>' + esc(s.title || "Tanpa judul") + "</b>" +
-        "<small>" + (off ? "arsip — tak tampil" : "tampil di beranda") + " · urutan " + (i + 1) + "</small></span>" +
+        "<small>" + (off ? "arsip, tidak tampil" : "tampil di beranda") + " · urutan " + (i + 1) + "</small></span>" +
         '<span class="k-actions">' +
         '<button type="button" class="btn ghost k-updown" data-act="up" title="Naikkan urutan" aria-label="Naikkan urutan foto" ' + (i === 0 ? "disabled" : "") + '><span aria-hidden="true">' + I("chevron-up") + "</span></button>" +
         '<button type="button" class="btn ghost k-updown" data-act="down" title="Turunkan urutan" aria-label="Turunkan urutan foto" ' + (i === items.length - 1 ? "disabled" : "") + '><span aria-hidden="true">' + I("chevron-down") + "</span></button>" +
@@ -1668,7 +1668,7 @@
     var pub = skPub ? skPub.checked : true;
     if(!apiAvailable || !window.LMS_API) return fail(backendErr());
     if(f && !skFileOK.test(f.type)) return fail("Jenis berkas harus JPG, PNG, atau WebP.");
-    if(f && f.size > skFileMax) return fail("Ukuran foto terlalu besar — maksimal 8 MB.");
+    if(f && f.size > skFileMax) return fail("Foto terlalu besar. Ukuran paling besar 8 MB.");
     if(!f){
       if(!wasEditing) return fail("Pilih berkas foto dari perangkat terlebih dahulu.");
     }
