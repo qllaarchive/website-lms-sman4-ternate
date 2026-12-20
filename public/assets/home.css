@@ -303,3 +303,7 @@ body{
 .rp-form{ margin-top:24px; padding-top:20px; border-top:1px solid var(--h-line) }
 .rp-title{ margin:0; font-size:18px; font-weight:800; color:var(--h-ink) }
 .rp-msg{ margin:12px 2px 0; font-size:14px; line-height:1.5; font-weight:600; color:var(--h-ink) }
+
+/* jendela masuk lebih tinggi dari layar (mis. langkah PIN di laptop): isi bisa digulir */
+.sheet.login-sheet{ overflow-x:hidden !important; overflow-y:auto !important }
+@media (min-width:821px){ .login-side{ padding:48px 42px 36px !important } }
