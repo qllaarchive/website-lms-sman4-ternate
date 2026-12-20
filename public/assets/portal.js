@@ -776,7 +776,8 @@
     for(var i = 0; i < RUMPUN.length - 1; i++) if(RUMPUN[i].re.test(s)) return RUMPUN[i].k;
     return "lain";
   }
-  function isLab(e){ return /lab\s*maya|labmaya/i.test(String(e.id || "") + " " + String(e.name || "")); }
+  /* LMS buatan sekolah (berkas lokal) memuat lab maya; tautan luar tidak */
+  function isLab(e){ return !!e.file && e.file !== "#" && !/^https?:\/\//i.test(e.file); }
   function rumpunHTML(list){
     var b = {}, idx = 0;
     RUMPUN.forEach(function(g){ b[g.k] = []; });
@@ -796,7 +797,7 @@
     var groups = {};
     all.forEach(function(e){ groups[rumpunOf(e)] = 1; });
     var set = function(id, v){ var el = $(id); if(el) el.textContent = v; };
-    set("st-mapel", all.length - labs);
+    set("st-mapel", all.length);
     set("st-lab", labs);
     set("st-rumpun", Object.keys(groups).length);
     set("st-kelas", klass);
@@ -1169,7 +1170,7 @@
   var skInput = $("sk-input"), skTitle = $("sk-title"),
       skPub = $("sk-pub"), skPreview = $("sk-preview"),
       skPreviewImg = $("sk-preview-img"), skSave = $("sk-save");
-  var skIdx = 0, slTimer = null, skFileURL = null, skEditingId = null, skHover = false, skSaving = false;
+  var skIdx = 0, slTimer = null, skFileURL = null, skEditingId = null, skHover = false, skSaving = false, slPaused = false;
   var SLIDE_MS = 7000;
   var skFileOK = /^image\/(jpe?g|png|webp)$/i;
   var SK_SHRINK_OVER = 512 * 1024;             // WebP di atas 0.5 MB ikut dikecilkan
@@ -1227,6 +1228,11 @@
   }
 
   /* — pemutar di beranda — */
+  /* tombol jeda: geser otomatis harus bisa dihentikan (WCAG 2.2.2) */
+  function pauseBtnHTML(){
+    return '<button type="button" id="slider-pause" class="slider-pause" aria-pressed="' + (slPaused ? "true" : "false") + '"' +
+      ' aria-label="' + (slPaused ? "Putar slider" : "Jeda slider") + '">' + I(slPaused ? "play" : "pause") + '</button>';
+  }
   function setSlide(i){
     var items = slVisible();
     if(!sliderStage || !items.length) return;
@@ -1236,7 +1242,7 @@
       fig.classList.toggle("is-on", on);
       fig.setAttribute("aria-hidden", on ? "false" : "true");
     });
-    if(sliderDots) Array.prototype.forEach.call(sliderDots.children, function(d, k){
+    if(sliderDots) Array.prototype.forEach.call(sliderDots.querySelectorAll("[data-sl]"), function(d, k){
       d.classList.toggle("is-on", k === skIdx);
       d.setAttribute("aria-pressed", k === skIdx ? "true" : "false");
     });
@@ -1250,7 +1256,7 @@
     armSlider();
   }
   function armSlider(){
-    if(slTimer || reduce || slVisible().length < 2) return;
+    if(slTimer || reduce || slPaused || slVisible().length < 2) return;
     slTimer = setTimeout(slTick, SLIDE_MS);
   }
   function syncSliderUI(){
@@ -1271,8 +1277,8 @@
       return '<button type="button" data-sl="' + i + '" class="' + (i === skIdx ? "is-on" : "") + '"' +
         ' aria-pressed="' + (i === skIdx ? "true" : "false") + '"' +
         ' aria-label="Foto ' + (i + 1) + (s.title ? ": " + esc(s.title) : "") + '"></button>';
-    }).join("");
-    if(sliderDots) Array.prototype.forEach.call(sliderDots.children, function(d, k){
+    }).join("") + (items.length > 1 && !reduce ? pauseBtnHTML() : "");
+    if(sliderDots) Array.prototype.forEach.call(sliderDots.querySelectorAll("[data-sl]"), function(d, k){
       d.tabIndex = k === skIdx ? 0 : -1;
     });
     setSlide(Math.min(skIdx, items.length - 1));
@@ -1282,6 +1288,14 @@
     sliderPrev && sliderPrev.addEventListener("click", function(){ setSlide(skIdx - 1); armSlider(); });
     sliderNext && sliderNext.addEventListener("click", function(){ setSlide(skIdx + 1); armSlider(); });
     if(sliderDots) sliderDots.addEventListener("click", function(ev){
+      if(ev.target.closest("#slider-pause")){
+        slPaused = !slPaused;
+        if(slPaused && slTimer){ clearTimeout(slTimer); slTimer = null; }
+        ev.target.closest("#slider-pause").outerHTML = pauseBtnHTML();
+        var pb = $("slider-pause"); if(pb) try{ pb.focus(); }catch(e){}
+        armSlider();
+        return;
+      }
       var b = ev.target.closest("button[data-sl]");
       if(!b) return;
       setSlide(parseInt(b.dataset.sl, 10));

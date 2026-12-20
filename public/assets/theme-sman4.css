@@ -19,9 +19,9 @@
 /* Tema terang "Hijau Sekolah" (bawaan) */
 :root[data-theme="light"]{
   --s4-night:#f3f6f4; --s4-deep:#ffffff; --s4-raise:#eaf3ee;
-  --s4-gold:#178a4f; --s4-gold-soft:#0f6b3c; --s4-head:#11241a; --hi:#0d3a24;
+  --s4-gold:#137a45; --s4-gold-soft:#0f6b3c; --s4-head:#11241a; --hi:#0d3a24;
   --s4-leaf:#178a4f; --s4-sea:#0b6fb8; --s4-ivory:#11241a; --s4-sun:#f2b705;
-  --bg:var(--s4-night); --surface:var(--s4-deep); --ink:#16261d; --ink2:#4a5d53; --ink3:#6b7c73;
+  --bg:var(--s4-night); --surface:var(--s4-deep); --ink:#16261d; --ink2:#4a5d53; --ink3:#5f7067;
   --line:rgba(13,58,36,.12); --s4-line:rgba(13,58,36,.12); --fill:#e4efe8; --accent:var(--s4-gold); --on-accent:#ffffff;
   --danger:#c8321f; --good:#178a4f;
   --shadow-rest:0 1px 2px rgba(16,40,28,.06), 0 8px 24px -16px rgba(16,40,28,.18);
@@ -49,9 +49,9 @@
 @media (prefers-color-scheme: light){
   :root[data-theme="auto"]{
   --s4-night:#f3f6f4; --s4-deep:#ffffff; --s4-raise:#eaf3ee;
-  --s4-gold:#178a4f; --s4-gold-soft:#0f6b3c; --s4-head:#11241a; --hi:#0d3a24;
+  --s4-gold:#137a45; --s4-gold-soft:#0f6b3c; --s4-head:#11241a; --hi:#0d3a24;
   --s4-leaf:#178a4f; --s4-sea:#0b6fb8; --s4-ivory:#11241a; --s4-sun:#f2b705;
-  --bg:var(--s4-night); --surface:var(--s4-deep); --ink:#16261d; --ink2:#4a5d53; --ink3:#6b7c73;
+  --bg:var(--s4-night); --surface:var(--s4-deep); --ink:#16261d; --ink2:#4a5d53; --ink3:#5f7067;
   --line:rgba(13,58,36,.12); --s4-line:rgba(13,58,36,.12); --fill:#e4efe8; --accent:var(--s4-gold); --on-accent:#ffffff;
   --danger:#c8321f; --good:#178a4f;
   --shadow-rest:0 1px 2px rgba(16,40,28,.06), 0 8px 24px -16px rgba(16,40,28,.18);
@@ -130,6 +130,13 @@ body{
 .slider-nav{ background:color-mix(in srgb, var(--s4-night) 55%, transparent) !important; color:var(--s4-gold) !important; border:1px solid color-mix(in srgb, var(--s4-gold) 35%, transparent) !important }
 .slider-dots button, .slider-dots .dot{ background:color-mix(in srgb, var(--s4-head) 35%, transparent) !important }
 .slider-dots .is-on, .slider-dots [aria-current="true"]{ background:var(--s4-gold) !important }
+/* titik kecil, area sentuh 24px */
+.slider-dots{ gap:0 !important }
+.slider-dots button[data-sl]{ box-sizing:content-box; padding:8.5px !important; background-clip:content-box !important }
+.slider-dots .slider-pause{ width:28px; height:28px; margin-left:4px; padding:0; border-radius:999px; display:grid; place-items:center; cursor:pointer;
+  background:color-mix(in srgb, var(--s4-night) 55%, transparent) !important; color:var(--s4-gold); border:1px solid color-mix(in srgb, var(--s4-gold) 35%, transparent) }
+.slider-dots .slider-pause svg{ width:13px; height:13px; fill:currentColor }
+.slider-dots .slider-pause:focus-visible{ outline:2px solid #fff; outline-offset:2px }
 
 /* ---------- Hero + pencarian ---------- */
 .hero .eyebrow{
@@ -140,6 +147,8 @@ body{
 .seg{ background:color-mix(in srgb, var(--hi) 5%, transparent) !important; border:1px solid color-mix(in srgb, var(--s4-gold) 18%, transparent) }
 .seg button{ color:var(--ink2) !important }
 .seg button[aria-checked="true"]{ color:var(--on-accent) !important; font-weight:700 }
+/* tema di header tanpa thumb: tombol aktif ditandai warna emas + latar tipis */
+#seg:not(.seg--footer) button[aria-checked="true"]{ color:var(--s4-gold) !important; background:color-mix(in srgb, var(--s4-gold) 16%, transparent) }
 .seg-thumb{ background:var(--s4-gold) !important; box-shadow:0 6px 18px -8px color-mix(in srgb, var(--s4-gold) 80%, transparent) !important }
 .search{
   background:color-mix(in srgb, var(--hi) 4%, transparent) !important; border:1px solid color-mix(in srgb, var(--s4-gold) 16%, transparent) !important;

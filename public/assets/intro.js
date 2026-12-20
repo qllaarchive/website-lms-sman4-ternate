@@ -55,4 +55,8 @@
   }
 
   if(btn) btn.addEventListener("click", enter);
+  /* Esc juga membuka portal (situs di belakang sedang inert) */
+  document.addEventListener("keydown", function(ev){
+    if(ev.key === "Escape" && !root.classList.contains("intro-seen")) enter();
+  });
 })();

@@ -15,6 +15,12 @@ const STEPS = [
     hapusFile: [/lms-matematika-x-2026\.netlify\.app/],
     jadi: { id:"matematika-labmaya", name:"Matematika", short:"Matematika", file:"mapel/matematika.html" },
   },
+  {
+    // kartu Matematika hilang dari beranda (QA 20-12-2026): tayangkan lagi sekali
+    key: "matematika-tayang",
+    hapus: [],
+    jadi: { id:"matematika-labmaya", name:"Matematika", short:"Matematika", icon:"calculator", color:"#1f6fe5", file:"mapel/matematika.html", klass:"X", pub:true },
+  },
 ];
 (async () => {
   if (!process.env.DATABASE_URL) { console.log("lms-versi-baru: DATABASE_URL kosong, dilewati."); return; }
@@ -27,7 +33,7 @@ const STEPS = [
       const del = all.filter((e) => st.hapus.includes(e.id) || (st.hapusFile || []).some((re) => re.test(e.file || ""))).map((e) => e.id).filter((id) => id !== st.jadi.id);
       if (del.length) await prisma.lmsEntry.deleteMany({ where: { id: { in: del } } });
       const { id, ...data } = st.jadi;
-      await prisma.lmsEntry.upsert({ where: { id }, update: data, create: { id, ...data, klass: "X", pub: true } });
+      await prisma.lmsEntry.upsert({ where: { id }, update: data, create: { klass: "X", pub: true, id, ...data } });
       await prisma.schoolProfile.create({ data: { id: mark, name: "Penanda: LMS versi baru " + st.key } });
       console.log("lms-versi-baru: " + st.key + " → dihapus " + del.length + " kartu lama, kartu baru siap.");
     }
