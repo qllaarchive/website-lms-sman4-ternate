@@ -2265,7 +2265,7 @@ function itemScore(it,a){
 function itemDone(it,a){if(a==null) return false; if(it.t==="pg") return true; if(it.t==="pgk") return a.length>0; const n=it.t==="kat"?it.s.length:it.p.length; for(let i=0;i<n;i++) if(a[i]==null) return false; return true}
 const ast = id=>AS[id]||(AS[id]={ans:{},chk:{},done:false,started:false,end:null,confirm:false});
 
-function optOrd(n,key){let h=2166136261;for(const c of String(key))h=Math.imul(h^c.charCodeAt(0),16777619)>>>0;const o=[...Array(n).keys()];for(let i=n-1;i>0;i--){h=(Math.imul(h,1103515245)+12345)>>>0;const r=h%(i+1);[o[i],o[r]]=[o[r],o[i]]}return o}
+function optOrd(n,key){let h=2166136261;for(const c of String(key))h=Math.imul(h^c.charCodeAt(0),16777619)>>>0;const o=[...Array(n).keys()];for(let i=n-1;i>0;i--){h=(Math.imul(h,1103515245)+12345)>>>0;const r=(h>>>16)%(i+1);[o[i],o[r]]=[o[r],o[i]]}return o}
 function renderItem(id,it,i,st,mode,showStim){
   const a=st.ans[i], lock=st.done||(mode==="instant"&&st.chk[i]), show=lock;
   let h="";

@@ -1,0 +1,257 @@
+## 7
+meta: sem=2 | el=3 | emoji=🧩 | model=DL | mode=read | tp=F.3.1
+title: Mengenal Ancaman, Tantangan, Hambatan, dan Gangguan
+desc: Menganalisis pengertian dan bentuk ATHG yang dihadapi Indonesia di bidang ideologi, politik, ekonomi, sosial budaya, serta pertahanan dan keamanan, termasuk di wilayah kepulauan.
+tt: Teks eksplanasi – empat bentuk ujian bagi bangsa
+mt: Empat Ujian bagi Negara Kepulauan
+text: Indonesia adalah negara kepulauan dengan lebih dari 17.000 pulau dan penduduk yang sangat beragam. Keadaan ini menjadi kekuatan, tetapi juga membuat Indonesia menghadapi berbagai ujian yang disebut [[ATHG]]: ancaman, tantangan, hambatan, dan gangguan.¶[[Ancaman]] adalah usaha terencana yang hendak mengubah atau merombak kebijakan dan membahayakan bangsa. Tantangan adalah hal yang menggugah kemampuan bangsa untuk berkembang. Hambatan datang dari dalam dan bersifat melemahkan, sedangkan [[gangguan]] datang dari luar dan bersifat melemahkan.¶ATHG dapat muncul di bidang ideologi, politik, ekonomi, sosial budaya, serta pertahanan dan keamanan. Di Maluku Utara yang terdiri atas banyak pulau, contohnya antara lain penangkapan ikan ilegal, penyelundupan, dan kerusakan lingkungan pesisir.
+focus: Ancaman = usaha terencana yang hendak mengubah atau merombak kebijakan dan membahayakan bangsa ;; Hambatan = usaha dari dalam yang melemahkan atau menghalangi secara tidak terencana ;; Gangguan = usaha dari luar yang melemahkan atau menghalangi secara tidak terencana
+fex: Kelompok bersenjata ingin memisahkan diri ;; Rendahnya disiplin warga sendiri ;; Kapal asing mencuri ikan
+quiz: Usaha yang menggugah kemampuan bangsa untuk berkembang disebut … || tantangan || ancaman || hambatan || gangguan || Mendorong kemajuan.
+quiz: Usaha dari dalam yang melemahkan secara tidak terencana disebut … || hambatan || gangguan || ancaman || tantangan || Berasal dari dalam.
+quiz: Usaha dari luar yang melemahkan secara tidak terencana disebut … || gangguan || hambatan || tantangan || ancaman || Berasal dari luar.
+quiz: Singkatan bidang kehidupan tempat ATHG muncul adalah … || IPOLEKSOSBUDHANKAM || IPTEK || HAM || APBN || Ideologi, politik, ekonomi, sosial budaya, pertahanan keamanan.
+quiz: Contoh ATHG di wilayah laut Maluku Utara adalah … || penangkapan ikan ilegal || pemilihan ketua OSIS || festival budaya || lomba perahu || Mengancam sumber daya laut.
+task: Buat peta ATHG sederhana untuk Maluku Utara. Tuliskan minimal satu contoh untuk setiap bidang IPOLEKSOSBUDHANKAM dan tentukan apakah contoh itu ancaman, tantangan, hambatan, atau gangguan.
+disc: Mengapa kondisi negara kepulauan bisa menjadi kekuatan sekaligus sumber ATHG?
+pem: Nelayan di sebuah pulau melapor bahwa kapal asing sering terlihat menangkap ikan di perairan mereka pada malam hari. Termasuk bentuk ATHG apa, dan di bidang apa? || Perahu nelayan dan kapal asing di laut || sky(#e8f3ff,#f9fcff) + sea(160) + boat(110,175,.6,#a86b3c) + boat(300,175,.6,#a86b3c) + palm(80,165,.6) + txt(200,40,"siapa di laut kita?",18,#14306e) + txt(200,215,"kenali ATHG-nya",14,#e0425a)
+lead: Mengenali bentuk ujian adalah langkah pertama untuk menghadapinya dengan tepat.
+sec: Empat bentuk ATHG || Ancaman bersifat terencana dan membahayakan. Tantangan menggugah kemampuan. Hambatan datang dari dalam dan melemahkan. Gangguan datang dari luar dan melemahkan. || A · T · H · G
+sec: ATHG menurut bidang || Ideologi: paham yang ingin mengganti Pancasila. Politik: separatisme. Ekonomi: penyelundupan dan korupsi. Sosial budaya: narkoba dan konflik antarwarga. Pertahanan keamanan: pelanggaran wilayah. || IPOLEKSOSBUDHANKAM
+sec: Negara kepulauan || Lebih dari 17.000 pulau membuat pengawasan wilayah tidak mudah. Laut menghubungkan pulau-pulau, tetapi juga menjadi jalur penyelundupan dan pencurian ikan bila tidak dijaga. || Laut sebagai pemersatu
+sec: ATHG di Maluku Utara || Penangkapan ikan ilegal, penyelundupan, kerusakan terumbu karang, abrasi pantai, dan hoaks yang memicu permusuhan adalah contoh ATHG yang perlu diwaspadai di daerah kepulauan. || Dekat dengan kita
+lkpd: Memilah ATHG || 60 menit || Kelompok menerima delapan kartu peristiwa. Tugasmu menentukan bentuk ATHG, bidangnya, dan asalnya dari dalam atau luar negeri. ;; Tabel pemilahan: || Pemilahan peristiwa ATHG || Peristiwa;Bentuk ATHG;Bidang;Asal / Kapal asing mencuri ikan;…;…;luar / Rendahnya minat baca;…;…;… / Hoaks antarkampung;…;…;… / Persaingan produk impor;…;…;…
+proj: Peta ATHG Pulau Kita || Kelompok (3–4 orang) || ATHG apa saja yang dihadapi pulau atau kecamatan tempat tinggalmu, dan seberapa besar dampaknya? || Peta tematik berisi lokasi, bentuk ATHG, bidang, data pendukung, dan tingkat dampaknya. || Pilih wilayah kajian. ;; Kumpulkan data dan wawancara warga. ;; Kelompokkan ATHG menurut bidang. ;; Gambar peta tematik. ;; Pamerkan dan jelaskan temuan. || “Mengenal masalah adalah awal menjaga negeri.”
+game: Kartu ATHG || 🧩 || duel || Adu cepat memilah peristiwa ke dalam ancaman, tantangan, hambatan, atau gangguan. || Bentuk ATHG ;; Bidang kehidupan ;; Negara kepulauan
+g1: Usaha terencana yang membahayakan bangsa disebut … || ancaman || tantangan || hambatan
+g1: Hal yang menggugah kemampuan bangsa disebut … || tantangan || gangguan || ancaman
+g1: Hambatan berasal dari … || dalam || luar || angkasa
+g1: Gangguan berasal dari … || luar || dalam || sekolah
+g1: ATHG adalah singkatan dari ancaman, tantangan, hambatan, dan … || gangguan || gerakan || gagasan
+g2: Paham yang ingin mengganti Pancasila termasuk ATHG bidang … || ideologi || ekonomi || olahraga
+g2: Penyelundupan barang termasuk ATHG bidang … || ekonomi || ideologi || bahasa
+g2: Peredaran narkoba termasuk ATHG bidang … || sosial budaya || ideologi || politik luar negeri
+g2: Gerakan memisahkan diri dari NKRI termasuk ATHG bidang … || politik || kuliner || musik
+g2: Pelanggaran wilayah udara termasuk ATHG bidang … || pertahanan keamanan || ekonomi || budaya
+g3: Jumlah pulau di Indonesia lebih dari … || 17.000 || 1.700 || 170
+g3: Yang menghubungkan pulau-pulau di Indonesia adalah … || laut || gunung || gurun
+g3: Pencurian ikan oleh kapal asing termasuk … || ancaman dari luar || hambatan dari dalam || tantangan budaya
+g3: Kerusakan terumbu karang akibat bom ikan mengancam … || sumber daya laut || jalan raya || bandara
+g3: Hoaks yang memicu permusuhan antarkampung termasuk ATHG bidang … || sosial budaya || ekonomi saja || pertahanan udara
+info: Empat Bentuk ATHG || ⚠️:Ancaman:terencana ;; 🧗:Tantangan:menggugah ;; 🧱:Hambatan:dari dalam ;; 🌪️:Gangguan:dari luar || IPOLEKSOSBUDHANKAM
+flow: Menganalisis ATHG || io:Input: satu peristiwa ;; p:Tentukan asalnya dari dalam atau luar ;; d:Apakah terencana dan membahayakan?|Tentukan apakah tantangan, hambatan, atau gangguan ;; p:Golongkan sebagai ancaman dan tentukan bidangnya ;; p:Perkirakan dampaknya ;; io:Output: peta ATHG yang jelas
+
+## 8
+meta: sem=2 | el=3 | emoji=🛰️ | model=PBL | mode=read | tp=F.3.1
+title: Ancaman Militer dan Nonmiliter
+desc: Menganalisis bentuk ancaman militer dan nonmiliter menurut UU Nomor 3 Tahun 2002, contoh dari sejarah dan masa kini, serta dampaknya bagi keutuhan bangsa.
+tt: Teks eksplanasi – ancaman bersenjata dan tanpa senjata
+mt: Ancaman Tak Selalu Bersenjata
+text: UU Nomor 3 Tahun 2002 tentang Pertahanan Negara membedakan [[ancaman militer]] dan [[ancaman nonmiliter]]. Ancaman militer memakai kekuatan bersenjata yang terorganisasi, misalnya agresi, pelanggaran wilayah, pemberontakan bersenjata, sabotase, spionase, dan aksi teror bersenjata.¶Ancaman nonmiliter tidak memakai senjata, tetapi dampaknya bisa sangat besar. Bentuknya antara lain ancaman ideologi, ekonomi, sosial budaya, teknologi informasi, dan keselamatan umum seperti bencana dan wabah penyakit.¶Pandemi COVID-19 yang melanda Indonesia sejak 2020 menunjukkan bahwa ancaman nonmiliter dapat mengganggu kesehatan, pendidikan, dan ekonomi sekaligus. Kini [[serangan siber]] seperti peretasan dan pencurian data juga menjadi ancaman nyata.
+focus: Ancaman militer = ancaman yang memakai kekuatan bersenjata terorganisasi ;; Ancaman nonmiliter = ancaman tanpa senjata di bidang ideologi, ekonomi, sosial budaya, teknologi, atau keselamatan umum ;; Serangan siber = upaya merusak atau mencuri data melalui jaringan komputer
+fex: Pesawat asing melanggar wilayah udara ;; Wabah penyakit dan narkoba ;; Peretasan data layanan publik
+quiz: Undang-undang tentang pertahanan negara adalah … || UU Nomor 3 Tahun 2002 || UU Nomor 26 Tahun 2000 || UU Nomor 24 Tahun 2009 || UU Nomor 14 Tahun 2008 || Membedakan ancaman militer dan nonmiliter.
+quiz: Contoh ancaman militer adalah … || pemberontakan bersenjata || peredaran narkoba || wabah penyakit || hoaks || Memakai senjata.
+quiz: Contoh ancaman nonmiliter di bidang keselamatan umum adalah … || bencana alam || agresi negara lain || spionase || sabotase || Tanpa senjata.
+quiz: Pandemi COVID-19 termasuk ancaman … || nonmiliter || militer || ideologi semata || politik luar negeri || Bidang keselamatan umum dan kesehatan.
+quiz: Pencurian data melalui jaringan komputer disebut … || serangan siber || agresi || blokade || separatisme || Ancaman teknologi.
+task: Pilih satu ancaman militer dari sejarah Indonesia dan satu ancaman nonmiliter masa kini. Bandingkan bentuk, pelaku, dampak, dan cara negara menghadapinya.
+disc: Mengapa ancaman nonmiliter seperti narkoba dan judi daring dapat sama berbahayanya dengan ancaman militer?
+pem: Situs layanan sebuah instansi diretas dan data warga dijual di internet. Tidak ada satu pun senjata yang dipakai. Apakah ini tetap ancaman bagi negara? || Layar komputer dengan tanda bahaya || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + house(200,172,.8,#ffffff,#2563c9) + person(110,178,.7,#e0425a) + person(300,178,.7,#14306e) + txt(200,40,"ancaman tanpa senjata",18,#e0425a) + txt(200,215,"tetap berbahaya",14,#14306e)
+lead: Ancaman bagi bangsa bisa datang dengan senjata, tetapi juga lewat narkoba, wabah, dan jaringan internet.
+sec: Ancaman militer || Agresi, pelanggaran wilayah, pemberontakan bersenjata, sabotase, spionase, aksi teror bersenjata, serta ancaman keamanan laut dan udara termasuk ancaman militer. Tentara Nasional Indonesia menjadi komponen utama menghadapinya. || Memakai kekuatan bersenjata
+sec: Ancaman militer dalam sejarah || Indonesia pernah menghadapi pemberontakan bersenjata, misalnya RMS pada 1950 serta PRRI dan Permesta pada akhir 1950-an. Pemerintah memulihkan keamanan dan menjaga keutuhan negara. || Pengalaman bangsa
+sec: Ancaman nonmiliter || Ancaman ideologi, ekonomi (penyelundupan, korupsi), sosial budaya (narkoba, perjudian), teknologi informasi (peretasan, hoaks), dan keselamatan umum (bencana, wabah). Kementerian dan lembaga terkait menjadi unsur utama menghadapinya. || Tanpa senjata
+sec: Ancaman di wilayah kepulauan || Di laut Maluku Utara, ancaman meliputi pencurian ikan, penyelundupan, dan penangkapan ikan dengan bahan peledak. TNI AL, Polairud, dan Kementerian Kelautan dan Perikanan bekerja sama mengawasinya. || Menjaga laut kita
+lkpd: Membandingkan Ancaman || 60 menit || Kelompok membandingkan dua jenis ancaman dalam tabel, lalu menentukan pihak yang menjadi komponen utama untuk menghadapinya. ;; Tabel perbandingan: || Ancaman militer dan nonmiliter || Aspek;Ancaman militer;Ancaman nonmiliter / Alat yang dipakai;…;… / Contoh;…;… / Komponen utama;TNI;… / Peran pelajar;…;…
+proj: Infografis “Ancaman di Sekitar Kita” || Kelompok (3–4 orang) || Ancaman nonmiliter apa yang paling dekat dengan kehidupan pelajar di Ternate dan bagaimana menghadapinya? || Infografis berisi jenis ancaman, data dari sumber resmi, dampak, dan langkah pencegahan bagi pelajar. || Tentukan ancaman yang dikaji. ;; Kumpulkan data dari sumber resmi. ;; Analisis dampak bagi pelajar. ;; Rancang infografis. ;; Pajang dan presentasikan. || “Waspada tanpa takut, siaga tanpa panik.”
+game: Radar Ancaman || 🛰️ || rocket || Luncurkan satelit pengawas dengan menjawab benar jenis ancaman militer dan nonmiliter. || Ancaman militer ;; Ancaman nonmiliter ;; Komponen penanganan
+g1: Ancaman yang memakai senjata disebut ancaman … || militer || nonmiliter || budaya
+g1: Masuknya pesawat asing tanpa izin termasuk … || pelanggaran wilayah || kerja sama || kunjungan resmi
+g1: Kegiatan mata-mata disebut … || spionase || sabotase || agresi
+g1: Perusakan fasilitas vital secara sengaja disebut … || sabotase || spionase || diplomasi
+g1: Komponen utama menghadapi ancaman militer adalah … || TNI || KPU || BPK
+g2: Peredaran narkoba termasuk ancaman … || nonmiliter || militer || udara
+g2: Wabah penyakit termasuk ancaman bidang … || keselamatan umum || ideologi || politik luar negeri
+g2: Peretasan data termasuk ancaman bidang … || teknologi informasi || kuliner || olahraga
+g2: Penyelundupan termasuk ancaman bidang … || ekonomi || agama || bahasa
+g2: Pandemi COVID-19 melanda Indonesia sejak tahun … || 2020 || 2010 || 2002
+g3: Pemberontakan RMS terjadi pada tahun … || 1950 || 1965 || 1998
+g3: PRRI dan Permesta terjadi pada akhir dekade … || 1950-an || 1980-an || 2000-an
+g3: Penangkapan ikan dengan bom merusak … || terumbu karang || jalan tol || bandara
+g3: Lembaga yang mengawasi laut bersama TNI AL adalah … || Kementerian Kelautan dan Perikanan || KPU || MK
+g3: Ancaman nonmiliter ditangani terutama oleh … || kementerian dan lembaga terkait || TNI saja || warga asing
+info: Dua Jenis Ancaman || 🪖:Militer:bersenjata ;; 💊:Nonmiliter:narkoba, wabah ;; 💻:Siber:peretasan ;; 🌊:Laut:pencurian ikan || UU Nomor 3 Tahun 2002
+flow: Menghadapi Ancaman || io:Input: satu laporan ancaman ;; d:Apakah memakai kekuatan bersenjata?|Golongkan sebagai nonmiliter dan tentukan lembaga terkait ;; p:Golongkan sebagai militer dengan TNI sebagai komponen utama ;; p:Tentukan peran warga sebagai pendukung ;; p:Laporkan kepada pihak berwenang ;; io:Output: penanganan yang tepat sasaran
+
+## 9
+meta: sem=2 | el=3 | emoji=🛡️ | model=PjBL | mode=read | tp=F.3.2
+title: Bela Negara dan Solusi ATHG
+desc: Merumuskan solusi ATHG melalui bela negara dan wawasan nusantara, berdasarkan Pasal 27 ayat 3 dan Pasal 30 UUD NRI Tahun 1945, serta merancang aksi bela negara pelajar.
+tt: Teks prosedur – menjaga negeri dengan cara pelajar
+mt: Bela Negara Tidak Harus Mengangkat Senjata
+text: Pasal 27 ayat 3 UUD NRI Tahun 1945 menyatakan setiap warga negara berhak dan wajib ikut serta dalam upaya [[bela negara]]. Bela negara tidak selalu berarti mengangkat senjata. Pelajar membela negara dengan belajar sungguh-sungguh, menjaga persatuan, mencintai produk dalam negeri, dan siaga menghadapi bencana.¶UU Nomor 23 Tahun 2019 menyebut lima nilai dasar bela negara: cinta tanah air, sadar berbangsa dan bernegara, setia pada Pancasila sebagai ideologi negara, rela berkorban untuk bangsa dan negara, serta kemampuan awal bela negara.¶Cara pandang yang mendasarinya adalah [[wawasan nusantara]], yaitu memandang darat, laut, dan udara Indonesia sebagai satu kesatuan. Deklarasi Djuanda 13 Desember 1957 menegaskan laut di antara pulau sebagai pemersatu, bukan [[pemisah]].
+focus: Bela negara = sikap dan tindakan warga yang dijiwai cinta tanah air untuk menjaga kelangsungan hidup bangsa ;; Wawasan nusantara = cara pandang bangsa tentang diri dan lingkungannya sebagai satu kesatuan ;; Deklarasi Djuanda = pernyataan 13 Desember 1957 bahwa laut di antara pulau adalah bagian wilayah Indonesia
+fex: Belajar tekun dan menjaga persatuan ;; Darat, laut, udara satu kesatuan ;; Laut sebagai pemersatu pulau
+quiz: Hak dan kewajiban bela negara diatur dalam … || Pasal 27 ayat 3 || Pasal 31 ayat 1 || Pasal 33 ayat 3 || Pasal 36A || Setiap warga berhak dan wajib.
+quiz: Nilai dasar bela negara diatur dalam … || UU Nomor 23 Tahun 2019 || UU Nomor 14 Tahun 2008 || UU Nomor 27 Tahun 2022 || UU Nomor 9 Tahun 1998 || Lima nilai dasar.
+quiz: Deklarasi Djuanda dicetuskan pada … || 13 Desember 1957 || 17 Agustus 1945 || 28 Oktober 1928 || 1 Juni 1945 || Diperingati sebagai Hari Nusantara.
+quiz: Contoh bela negara oleh pelajar adalah … || belajar sungguh-sungguh dan menjaga persatuan || menyebar hoaks || merusak fasilitas umum || membolos || Tanpa senjata.
+quiz: Wawasan nusantara memandang laut di antara pulau sebagai … || pemersatu || pemisah || milik asing || batas pulau || Satu kesatuan wilayah.
+task: Susun rencana aksi bela negara pribadi selama satu bulan berdasarkan lima nilai dasar bela negara. Tulis satu kegiatan nyata untuk setiap nilai.
+disc: Bagaimana menjaga kebersihan pantai dan terumbu karang di Ternate bisa disebut bela negara?
+pem: Seorang siswa berkata, “Bela negara itu urusan tentara, bukan urusan pelajar.” Setujukah kamu? || Pelajar dan bendera di tepi pantai || sky(#e8f3ff,#f9fcff) + sea(165) + flags(60) + person(150,178,.7,#e0425a) + person(250,178,.7,#2563c9) + txt(200,40,"bela negara versi pelajar",18,#14306e) + txt(200,215,"aksi nyata tanpa senjata",14,#e0425a)
+lead: Setiap warga dapat membela negara sesuai peran dan kemampuannya, termasuk pelajar.
+sec: Dasar hukum bela negara || Pasal 27 ayat 3 dan Pasal 30 ayat 1 menjamin hak dan kewajiban warga dalam usaha pertahanan dan keamanan. UU Nomor 3 Tahun 2002 menyebut keikutsertaan warga melalui pendidikan kewarganegaraan, pelatihan dasar kemiliteran, pengabdian sebagai prajurit TNI, dan pengabdian sesuai profesi. || Pasal 27 ayat 3
+sec: Lima nilai dasar bela negara || Cinta tanah air, sadar berbangsa dan bernegara, setia pada Pancasila, rela berkorban, dan kemampuan awal bela negara. Hari Bela Negara diperingati setiap 19 Desember. || UU Nomor 23 Tahun 2019
+sec: Wawasan nusantara || Deklarasi Djuanda 1957 menyatukan laut dan pulau Indonesia. Gagasan negara kepulauan kemudian diakui dunia melalui Konvensi Hukum Laut PBB (UNCLOS) 1982. || Satu kesatuan wilayah
+sec: Solusi ATHG bagi pelajar || Belajar tekun, literasi digital melawan hoaks, menolak narkoba, siaga bencana, mencintai produk dalam negeri, dan menjaga lingkungan pesisir adalah solusi nyata yang dapat dilakukan pelajar. || Aksi dari diri sendiri
+lkpd: Rencana Aksi Bela Negara || 60 menit || Kelompok merancang aksi bela negara untuk menjawab satu ATHG di lingkungan sekolah atau kampung. ;; Rencana aksi: || Rencana aksi bela negara || Komponen;Isi / ATHG yang dihadapi;… / Nilai bela negara yang diwujudkan;… / Kegiatan;… / Pihak yang dilibatkan;… / Ukuran keberhasilan;…
+proj: Gerakan “Bela Negara dari Pantai” || Kelompok (3–4 orang) || Bagaimana pelajar dapat menjawab ancaman kerusakan lingkungan pesisir sebagai wujud bela negara? || Aksi nyata membersihkan atau memantau pantai, dilengkapi data sampah, dokumentasi, dan refleksi nilai bela negara. || Survei kondisi pantai terdekat. ;; Rencanakan aksi dan izin kegiatan. ;; Laksanakan aksi bersama warga. ;; Catat data dan dokumentasi. ;; Refleksikan dan laporkan hasilnya. || “Menjaga laut adalah menjaga Indonesia.”
+game: Benteng Nusantara || 🛡️ || escape || Buka gerbang benteng dengan menjawab benar soal bela negara dan wawasan nusantara. || Dasar hukum ;; Nilai bela negara ;; Wawasan nusantara
+g1: Bela negara adalah hak dan kewajiban menurut Pasal 27 ayat … || 3 || 1 || 2
+g1: Usaha pertahanan dan keamanan diatur Pasal … || 30 || 31 || 33
+g1: Undang-undang pertahanan negara adalah UU Nomor … Tahun 2002 || 3 || 26 || 14
+g1: Pengabdian sesuai profesi termasuk bentuk … || bela negara || pelanggaran || hiburan
+g1: Hari Bela Negara diperingati setiap tanggal … || 19 Desember || 13 Desember || 10 November
+g2: Nilai dasar bela negara berjumlah … || lima || tiga || tujuh
+g2: Nilai pertama bela negara adalah … || cinta tanah air || cinta jabatan || cinta harta
+g2: Setia pada Pancasila sebagai ideologi negara termasuk … || nilai dasar bela negara || pelanggaran hak || tantangan global
+g2: Rela berkorban untuk bangsa termasuk … || nilai bela negara || sikap egois || konsumerisme
+g2: Kesiapan fisik dan mental termasuk … || kemampuan awal bela negara || individualisme || hedonisme
+g3: Deklarasi Djuanda dicetuskan tahun … || 1957 || 1945 || 1982
+g3: Konvensi hukum laut PBB disingkat … || UNCLOS || ASEAN || UNESCO
+g3: UNCLOS disepakati pada tahun … || 1982 || 1957 || 1998
+g3: Wawasan nusantara memandang wilayah Indonesia sebagai … || satu kesatuan || pulau-pulau terpisah || milik daerah masing-masing
+g3: Menjaga terumbu karang termasuk bela negara karena … || melindungi sumber daya bangsa || hanya hobi || dilarang hukum
+info: Bela Negara Pelajar || ❤️:Cinta:tanah air ;; 📚:Belajar:sungguh-sungguh ;; 🌊:Jaga:laut dan pantai ;; 🧭:Wawasan:nusantara || Pasal 27 ayat 3 dan Pasal 30
+flow: Merumuskan Solusi ATHG || io:Input: satu ATHG di lingkungan ;; p:Pilih nilai bela negara yang relevan ;; p:Rancang aksi yang bisa dilakukan pelajar ;; d:Apakah aksi aman dan realistis?|Sederhanakan atau minta pendampingan ;; p:Laksanakan dan catat hasilnya ;; io:Output: aksi bela negara nyata
+
+## 10
+meta: sem=2 | el=3 | emoji=🤝 | model=DL | mode=read | tp=F.3.3
+title: Keberagaman dan Potensi Konflik
+desc: Menganalisis keberagaman masyarakat Indonesia dan Maluku Utara serta sumber potensi konflik seperti stereotip, prasangka, etnosentrisme, diskriminasi, dan kesenjangan.
+tt: Teks eksplanasi – beragam itu kekayaan, prasangka itu bahaya
+mt: Ribuan Suku, Satu Bangsa
+text: Sensus Penduduk 2010 mencatat 1.340 suku bangsa di Indonesia, dan Badan Bahasa memetakan 718 bahasa daerah. Maluku Utara sendiri dihuni suku Ternate, Tidore, Makian, Tobelo, Galela, Sula, dan banyak lagi. Keberagaman ini adalah kekayaan yang diikat semboyan Bhinneka Tunggal Ika.¶Namun keberagaman dapat memunculkan [[potensi konflik]] bila tidak dikelola. Pemicunya antara lain [[stereotip]], prasangka, [[etnosentrisme]], diskriminasi, kesenjangan ekonomi, perebutan sumber daya, dan hoaks yang memecah belah.¶Konflik bisa bersifat horizontal, yaitu antarkelompok yang sederajat, atau vertikal, yaitu antara masyarakat dan pihak yang berkuasa. Mengenali pemicunya sejak awal membantu kita mencegah konflik sebelum membesar.
+focus: Stereotip = gambaran yang disamaratakan tentang suatu kelompok ;; Etnosentrisme = sikap menganggap budaya sendiri paling baik dan merendahkan budaya lain ;; Potensi konflik = keadaan yang dapat berkembang menjadi pertentangan bila tidak dikelola
+fex: “Orang dari pulau itu pasti malas” ;; Mengejek makanan khas daerah lain ;; Hoaks yang memancing permusuhan
+quiz: Jumlah suku bangsa menurut Sensus Penduduk 2010 adalah … || 1.340 || 718 || 300 || 17.000 || Data BPS.
+quiz: Gambaran yang disamaratakan tentang suatu kelompok disebut … || stereotip || toleransi || akulturasi || asimilasi || Pemicu prasangka.
+quiz: Sikap menganggap budaya sendiri paling baik disebut … || etnosentrisme || pluralisme || nasionalisme || humanisme || Merendahkan budaya lain.
+quiz: Konflik antara kelompok warga yang sederajat disebut konflik … || horizontal || vertikal || diagonal || internasional || Sesama warga.
+quiz: Contoh pemicu konflik di era digital adalah … || hoaks yang memecah belah || festival budaya || pertukaran pelajar || lomba bersama || Mudah tersebar.
+task: Wawancarai dua teman dari latar budaya berbeda tentang stereotip yang pernah mereka alami. Analisis dampaknya dan tulis cara mencegahnya.
+disc: Mengapa stereotip yang terdengar seperti candaan dapat menjadi awal konflik?
+pem: Dua kelompok pemuda dari kampung berbeda saling ejek di media sosial setelah pertandingan sepak bola. Komentar mulai menyebut asal suku. Apa yang terjadi bila dibiarkan? || Dua kelompok pemuda berhadapan || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + person(90,178,.7,#e0425a) + person(130,178,.7,#e0425a) + person(270,178,.7,#2563c9) + person(310,178,.7,#2563c9) + txt(200,40,"candaan atau bara?",18,#e0425a) + txt(200,215,"kenali pemicunya",14,#14306e)
+lead: Keberagaman adalah kekayaan. Prasangka yang dibiarkan dapat mengubah kekayaan itu menjadi konflik.
+sec: Keberagaman Indonesia || Ada 1.340 suku bangsa (Sensus 2010), 718 bahasa daerah (Badan Bahasa), beragam agama dan kepercayaan, serta adat istiadat. Semboyan Bhinneka Tunggal Ika mengikat semuanya. || Berbeda tetapi satu
+sec: Keberagaman Maluku Utara || Suku Ternate, Tidore, Makian, Tobelo, Galela, Sula, Bacan, dan pendatang dari daerah lain hidup berdampingan. Semboyan provinsi Marimoi Ngone Futuru berarti bersatu kita kuat. || Marimoi Ngone Futuru
+sec: Sumber potensi konflik || Stereotip, prasangka, etnosentrisme, diskriminasi, kesenjangan ekonomi, perebutan lahan atau batas wilayah, dan hoaks yang memancing permusuhan. || Pemicu yang perlu diwaspadai
+sec: Jenis konflik || Konflik horizontal terjadi antarkelompok sederajat, misalnya antarkampung. Konflik vertikal terjadi antara masyarakat dan pihak berwenang, misalnya sengketa lahan dengan perusahaan atau pemerintah. || Horizontal dan vertikal
+lkpd: Mendeteksi Potensi Konflik || 60 menit || Kelompok menganalisis lima situasi dan menentukan pemicu, jenis konflik, serta tanda bahaya yang perlu diwaspadai. ;; Tabel deteksi: || Deteksi potensi konflik || Situasi;Pemicu;Jenis konflik;Tanda bahaya / Ejekan suku di grup media sosial;…;…;… / Sengketa batas kebun dua desa;…;…;… / Warga menolak pembangunan pabrik;…;vertikal;…
+proj: Peta Keberagaman Kelas || Kelompok (3–4 orang) || Seberapa beragam latar belakang warga kelas dan sekolah kita, dan bagaimana keberagaman itu dijaga? || Infografis peta keberagaman (suku, bahasa, tradisi) warga kelas beserta temuan stereotip yang perlu diluruskan. || Susun angket yang menghargai privasi. ;; Kumpulkan data secara sukarela. ;; Olah data menjadi grafik. ;; Tulis temuan dan pesan persatuan. ;; Pamerkan hasilnya. || “Berbeda itu biasa, bersatu itu luar biasa.”
+game: Jembatan Keberagaman || 🤝 || duel || Adu cepat mengenali bentuk keberagaman dan pemicu konflik agar jembatan persatuan tetap kokoh. || Keberagaman ;; Pemicu konflik ;; Jenis konflik
+g1: Jumlah suku bangsa menurut Sensus 2010 adalah … || 1.340 || 718 || 38
+g1: Jumlah bahasa daerah yang dipetakan Badan Bahasa adalah … || 718 || 1.340 || 17
+g1: Semboyan bangsa Indonesia adalah … || Bhinneka Tunggal Ika || Marimoi Ngone Futuru || Mendayung di Antara Dua Karang
+g1: Semboyan Provinsi Maluku Utara adalah … || Marimoi Ngone Futuru || Bhinneka Tunggal Ika || Tut Wuri Handayani
+g1: Marimoi Ngone Futuru berarti … || bersatu kita kuat || bekerja keras || laut kita kaya
+g2: Gambaran yang disamaratakan tentang kelompok disebut … || stereotip || toleransi || empati
+g2: Penilaian negatif sebelum mengenal seseorang disebut … || prasangka || musyawarah || mediasi
+g2: Perlakuan tidak adil karena perbedaan latar belakang disebut … || diskriminasi || integrasi || akomodasi
+g2: Menganggap budaya sendiri paling unggul disebut … || etnosentrisme || pluralisme || patriotisme
+g2: Kesenjangan ekonomi dapat memicu … || kecemburuan sosial || persatuan otomatis || toleransi
+g3: Tawuran antarkampung termasuk konflik … || horizontal || vertikal || internasional
+g3: Sengketa warga dengan pemerintah termasuk konflik … || vertikal || horizontal || pribadi
+g3: Hoaks yang menyebut suku tertentu dapat … || memicu konflik || mempererat persatuan || menambah ilmu
+g3: Langkah awal mencegah konflik adalah … || mengenali pemicunya || membiarkannya || menyebarkannya
+g3: Ejekan suku di media sosial sebaiknya … || dihentikan dan dilaporkan || dibalas || dibagikan
+info: Keberagaman dan Konflik || 👥:Suku:1.340 ;; 🗣️:Bahasa:718 ;; ⚡:Pemicu:stereotip, prasangka ;; ↔️:Jenis:horizontal, vertikal || Bhinneka Tunggal Ika
+flow: Mendeteksi Potensi Konflik || io:Input: satu situasi di masyarakat ;; p:Kenali kelompok yang terlibat ;; p:Cari pemicu seperti stereotip atau kesenjangan ;; d:Apakah ada tanda permusuhan yang meningkat?|Pantau dan jaga komunikasi ;; p:Laporkan kepada tokoh atau pihak berwenang ;; io:Output: konflik dicegah sejak dini
+
+## 11
+meta: sem=2 | el=3 | emoji=🕊️ | model=PBL | mode=read | tp=F.3.3
+title: Solusi Berkeadilan atas Masalah Keberagaman
+desc: Merumuskan solusi yang berkeadilan terhadap permasalahan keberagaman melalui negosiasi, mediasi, arbitrase, konsiliasi, dan pengadilan, serta memanfaatkan kearifan lokal.
+tt: Teks prosedur – dari pertikaian menuju perdamaian
+mt: Damai yang Adil bagi Semua Pihak
+text: Konflik keberagaman harus diselesaikan dengan [[berkeadilan]]: semua pihak didengar, keputusan berdasarkan fakta, tidak memihak, dan hubungan dipulihkan. Penyelesaian yang hanya menguntungkan satu pihak akan menyimpan bara konflik baru.¶Cara penyelesaian konflik antara lain [[negosiasi]] langsung antarpihak, [[mediasi]] dengan bantuan penengah yang netral, arbitrase dengan keputusan dari arbiter yang mengikat, konsiliasi melalui lembaga atau forum bersama, dan pengadilan.¶Indonesia memiliki banyak kearifan lokal perdamaian, seperti Pela Gandong di Maluku, Menyama Braya di Bali, dan Huma Betang di Kalimantan Tengah. Di tingkat daerah juga ada Forum Kerukunan Umat Beragama (FKUB) yang menjaga kerukunan.
+focus: Berkeadilan = semua pihak didengar, tidak memihak, dan hasilnya adil ;; Negosiasi = penyelesaian langsung antara pihak yang berselisih ;; Mediasi = penyelesaian dengan bantuan pihak ketiga yang netral dan tidak memutus
+fex: Kedua pihak didengar sama ;; Ketua RT mempertemukan dua keluarga ;; Tokoh adat sebagai penengah
+quiz: Penyelesaian konflik dengan bantuan penengah netral disebut … || mediasi || negosiasi || arbitrase || ajudikasi || Penengah tidak memutus.
+quiz: Penyelesaian dengan keputusan arbiter yang mengikat disebut … || arbitrase || mediasi || negosiasi || konsiliasi || Arbiter memutus.
+quiz: Kearifan lokal perdamaian di Maluku adalah … || Pela Gandong || Menyama Braya || Huma Betang || Subak || Ikatan persaudaraan antarnegeri.
+quiz: Forum yang menjaga kerukunan umat beragama di daerah disingkat … || FKUB || KPU || BPK || KPAI || Forum Kerukunan Umat Beragama.
+quiz: Ciri solusi berkeadilan adalah … || semua pihak didengar dan tidak memihak || hanya pihak kuat yang menang || keputusan tanpa fakta || pihak lemah dibungkam || Keadilan bagi semua.
+task: Pilih satu kasus konflik keberagaman dari unit sebelumnya. Bandingkan tiga cara penyelesaian yang mungkin dan pilih yang paling adil beserta alasanmu.
+disc: Mengapa penyelesaian konflik yang hanya menguntungkan satu pihak berbahaya untuk jangka panjang?
+pem: Dua kelompok siswa berselisih soal pemakaian aula untuk latihan seni dan kegiatan keagamaan pada hari yang sama. Bagaimana penyelesaian yang adil? || Siswa berjabat tangan di depan aula || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + house(200,172,.9,#ffffff,#2f7a42) + person(150,178,.7,#e0425a) + person(250,178,.7,#2563c9) + heart(200,90,1) + txt(200,40,"siapa yang mengalah?",18,#14306e) + txt(200,215,"cari jalan yang adil",14,#e0425a)
+lead: Konflik dapat diselesaikan tanpa kekerasan bila semua pihak mau duduk bersama dan saling mendengar.
+sec: Prinsip berkeadilan || Dengar semua pihak, kumpulkan fakta, jangan memihak, cari kepentingan bersama, dan pulihkan hubungan. Keadilan bukan berarti sama rata, tetapi sesuai hak dan kebutuhan. || Adil untuk semua
+sec: Cara penyelesaian konflik || Negosiasi (langsung), mediasi (penengah netral, tidak memutus), arbitrase (arbiter memutus dan mengikat), konsiliasi (melalui forum bersama), dan pengadilan sebagai jalan terakhir. || Dari musyawarah sampai pengadilan
+sec: Kearifan lokal perdamaian || Pela Gandong di Maluku, Menyama Braya di Bali, Huma Betang di Kalimantan Tengah, dan semboyan Marimoi Ngone Futuru di Maluku Utara mengajarkan persaudaraan lintas kelompok. || Warisan leluhur
+sec: Peran pelajar || Tidak ikut menyebar provokasi, menjadi penengah di antara teman, melibatkan guru atau tokoh masyarakat, dan aktif dalam kegiatan lintas budaya. || Juru damai di sekolah
+lkpd: Simulasi Mediasi || 60 menit || Kelompok bermain peran sebagai dua pihak yang berselisih dan seorang mediator. Catat langkah mediasi dan hasil kesepakatannya. ;; Lembar mediasi: || Catatan simulasi mediasi || Langkah;Catatan / Kepentingan pihak A;… / Kepentingan pihak B;… / Fakta yang disepakati;… / Pilihan solusi;… / Kesepakatan akhir;…
+proj: Duta Damai Sekolah || Kelompok (3–4 orang) || Bagaimana sekolah dapat menyelesaikan perselisihan antarsiswa secara adil dan tanpa kekerasan? || Panduan mediasi sebaya berisi langkah, contoh kalimat, kasus simulasi, dan daftar pihak rujukan, lalu diuji dalam simulasi di kelas. || Pelajari langkah mediasi. ;; Wawancara guru BK atau tokoh masyarakat. ;; Susun panduan mediasi sebaya. ;; Uji dengan simulasi. ;; Perbaiki dan bagikan panduan. || “Damai yang adil adalah damai yang bertahan lama.”
+game: Juru Damai || 🕊️ || escape || Selesaikan rangkaian perselisihan dengan memilih cara penyelesaian yang paling tepat dan adil. || Prinsip berkeadilan ;; Cara penyelesaian ;; Kearifan lokal
+g1: Dalam solusi berkeadilan, semua pihak harus … || didengar || dibungkam || dihukum
+g1: Penyelesaian yang memihak satu pihak berisiko … || memicu konflik baru || menghapus masalah || menambah teman
+g1: Keputusan yang adil harus berdasarkan … || fakta || gosip || suara keras
+g1: Kekerasan sebagai jalan penyelesaian … || tidak dibenarkan || dianjurkan || wajib
+g1: Tujuan akhir penyelesaian konflik adalah … || memulihkan hubungan || mempermalukan lawan || mencari pemenang
+g2: Penyelesaian langsung antara pihak yang berselisih disebut … || negosiasi || arbitrase || ajudikasi
+g2: Penengah netral yang tidak memutus terdapat dalam … || mediasi || arbitrase || pengadilan
+g2: Arbiter memberikan keputusan yang … || mengikat || tidak berlaku || rahasia
+g2: Penyelesaian melalui forum atau lembaga bersama disebut … || konsiliasi || negosiasi || mediasi
+g2: Jalan terakhir penyelesaian sengketa adalah … || pengadilan || tawuran || membiarkan
+g3: Pela Gandong berasal dari … || Maluku || Bali || Kalimantan Tengah
+g3: Menyama Braya berasal dari … || Bali || Maluku || Papua
+g3: Huma Betang berasal dari … || Kalimantan Tengah || Maluku Utara || Jawa Barat
+g3: Forum Kerukunan Umat Beragama disingkat … || FKUB || FKIP || FPKS
+g3: Pelajar yang menjadi penengah antarteman berperan sebagai … || juru damai || provokator || penonton
+info: Jalan Menuju Damai || 🗣️:Negosiasi:langsung ;; 🤝:Mediasi:penengah netral ;; ⚖️:Arbitrase:keputusan mengikat ;; 🏛️:Pengadilan:jalan terakhir || Kearifan lokal sebagai penguat
+flow: Menyelesaikan Konflik secara Adil || io:Input: satu perselisihan ;; p:Dengarkan semua pihak ;; p:Kumpulkan fakta dan kepentingan ;; d:Bisakah selesai lewat musyawarah langsung?|Libatkan mediator atau lembaga yang netral ;; p:Rumuskan kesepakatan yang adil ;; io:Output: perdamaian yang dipulihkan
+
+## 12
+meta: sem=2 | el=3 | emoji=🧺 | model=PjBL | mode=read | tp=F.3.4
+title: Merancang Kegiatan Gotong Royong
+desc: Merancang, melaksanakan, dan mengevaluasi kegiatan bersama dengan prinsip gotong royong yang melibatkan warga dari latar belakang berbeda, dengan belajar dari tradisi Maluku Utara.
+tt: Teks prosedur – dari gagasan sampai aksi bersama
+mt: Babari: Bekerja Bersama, Ringan Bersama
+text: Dalam pidato 1 Juni 1945, Sukarno menyebut [[gotong royong]] sebagai perasan Pancasila atau Ekasila. Gotong royong berarti bekerja bersama untuk kepentingan bersama tanpa memandang perbedaan latar belakang.¶Maluku Utara kaya tradisi gotong royong. [[Babari]] adalah kerja sama timbal balik, misalnya saat membuka kebun atau membangun rumah. Di Ternate dikenal bari fola, yaitu gotong royong memperbaiki rumah warga yang tidak mampu, dan di Halmahera Timur dikenal pomabari dalam mengolah kopra.¶Kegiatan gotong royong yang baik dirancang dengan [[langkah terencana]]: mengenali masalah, bermusyawarah, membagi tugas secara adil, melaksanakan bersama, lalu mengevaluasi hasilnya.
+focus: Gotong royong = bekerja bersama-sama untuk kepentingan bersama ;; Babari = tradisi gotong royong timbal balik di Maluku Utara ;; Langkah terencana = urutan mengenali masalah, musyawarah, pembagian tugas, pelaksanaan, dan evaluasi
+fex: Kerja bakti membersihkan saluran ;; Warga bergantian membantu membuka kebun ;; Rapat, bagi tugas, kerja, evaluasi
+quiz: Gotong royong disebut Ekasila dalam pidato … || 1 Juni 1945 || 17 Agustus 1945 || 28 Oktober 1928 || 18 Agustus 1945 || Perasan Pancasila.
+quiz: Tradisi gotong royong timbal balik di Maluku Utara disebut … || babari || pela gandong || subak || mapalus || Saling membantu bergantian.
+quiz: Bari fola di Ternate adalah gotong royong untuk … || memperbaiki rumah warga yang tidak mampu || memilih kepala daerah || mengadili perkara || menangkap ikan ilegal || Kepedulian sosial.
+quiz: Langkah pertama merancang kegiatan gotong royong adalah … || mengenali masalah bersama || membagi hadiah || mengevaluasi hasil || membuat spanduk || Tahu apa yang dikerjakan.
+quiz: Pembagian tugas dalam gotong royong sebaiknya … || adil sesuai kemampuan || dibebankan pada satu orang || berdasarkan suku || berdasarkan kekayaan || Nilai keadilan.
+task: Rancang proposal kegiatan gotong royong untuk satu masalah nyata di sekolah atau kampung. Sertakan tujuan, peserta, pembagian tugas, jadwal, kebutuhan alat, dan cara evaluasi.
+disc: Mengapa gotong royong yang melibatkan warga dari latar belakang berbeda dapat memperkuat persatuan?
+pem: Saluran air di depan sekolah tersumbat sampah dan meluap setiap hujan. Warga, siswa, dan pedagang saling menyalahkan. Bagaimana mengubahnya menjadi kerja bersama? || Warga dan siswa membersihkan saluran || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + house(120,172,.8,#fff1d6,#7a5c3e) + person(200,178,.7,#e0425a) + person(250,178,.7,#2563c9) + person(300,178,.7,#2f7a42) + txt(200,40,"saling menyalahkan?",18,#e0425a) + txt(200,215,"mari babari!",14,#14306e)
+lead: Pekerjaan berat menjadi ringan bila dikerjakan bersama. Gotong royong juga mempererat persaudaraan.
+sec: Gotong royong sebagai jiwa Pancasila || Sukarno menyebut gotong royong sebagai Ekasila. Nilai ini menjiwai sila-sila Pancasila: bekerja bersama, saling menolong, dan berbagi hasil secara adil. || Ekasila
+sec: Tradisi Maluku Utara || Babari (gotong royong timbal balik), bari fola (memperbaiki rumah warga tidak mampu di Ternate), dan pomabari (gotong royong mengolah kopra di Halmahera Timur) adalah warisan yang masih hidup. || Kearifan lokal
+sec: Langkah merancang kegiatan || Kenali masalah, musyawarahkan tujuan dan rencana, bagi tugas secara adil, laksanakan bersama, lalu evaluasi dan rayakan hasilnya. Libatkan warga dari berbagai latar belakang. || Lima langkah
+sec: Evaluasi dan keberlanjutan || Ukur hasil dengan data, misalnya jumlah sampah yang terkumpul atau rumah yang diperbaiki. Catat hambatan dan buat jadwal rutin agar kegiatan tidak berhenti sekali saja. || Ukur, catat, lanjutkan
+lkpd: Proposal Gotong Royong || 90 menit || Kelompok menyusun proposal kegiatan gotong royong yang dapat dilaksanakan dalam dua minggu. ;; Kerangka proposal: || Proposal kegiatan gotong royong || Bagian;Isi / Masalah yang dihadapi;… / Tujuan kegiatan;… / Peserta dan latar belakangnya;… / Pembagian tugas;… / Jadwal dan alat;… / Cara evaluasi;…
+proj: Aksi Babari Sekolah || Kelompok (seluruh kelas) || Bagaimana kelas kita dapat menyelesaikan satu masalah bersama dengan semangat gotong royong? || Aksi gotong royong nyata bersama warga sekitar, lengkap dengan proposal, dokumentasi, data hasil, dan laporan refleksi. || Pilih masalah bersama. ;; Musyawarahkan rencana dengan warga. ;; Bagi tugas secara adil. ;; Laksanakan aksi bersama. ;; Evaluasi dan laporkan hasilnya. || “Marimoi ngone futuru: bersatu kita kuat.”
+game: Panen Babari || 🧺 || rocket || Kumpulkan jawaban benar tentang gotong royong dan langkah merancang kegiatan untuk mengisi keranjang panen bersama. || Makna gotong royong ;; Tradisi daerah ;; Langkah kegiatan
+g1: Gotong royong berarti … || bekerja bersama untuk kepentingan bersama || bekerja sendiri || bersaing tanpa aturan
+g1: Gotong royong disebut sebagai … || Ekasila || Trisila || Dasasila
+g1: Tokoh yang menyebut gotong royong sebagai Ekasila adalah … || Sukarno || Hatta || Soepomo
+g1: Nilai gotong royong paling sejalan dengan sila … || ketiga dan kelima || hanya pertama || tidak ada
+g1: Kerja bakti membersihkan lingkungan termasuk … || gotong royong untuk kepentingan umum || kegiatan pribadi || lomba berhadiah
+g2: Gotong royong timbal balik di Maluku Utara disebut … || babari || ngayah || subak
+g2: Bari fola adalah gotong royong untuk … || memperbaiki rumah warga tidak mampu || membangun jalan tol || menangkap ikan
+g2: Pomabari dikenal di … || Halmahera Timur || Bali || Aceh
+g2: Pomabari dipakai dalam mengolah … || kopra || gandum || salju
+g2: Tradisi gotong royong termasuk … || kearifan lokal || budaya asing || pelanggaran hukum
+g3: Langkah pertama merancang kegiatan adalah … || mengenali masalah || evaluasi || membagi hadiah
+g3: Rencana kegiatan disepakati melalui … || musyawarah || undian || perintah satu orang
+g3: Tugas sebaiknya dibagi … || adil sesuai kemampuan || kepada yang paling diam || berdasarkan suku
+g3: Langkah terakhir kegiatan adalah … || evaluasi || pendaftaran || pembukaan
+g3: Agar kegiatan berlanjut, perlu … || jadwal rutin || sekali saja || dihentikan
+info: Gotong Royong Kita || 🧺:Babari:timbal balik ;; 🏠:Bari fola:rumah warga ;; 🥥:Pomabari:kopra ;; 🔁:Langkah:rencana sampai evaluasi || Marimoi Ngone Futuru
+flow: Merancang Kegiatan Gotong Royong || io:Input: satu masalah bersama ;; p:Musyawarahkan tujuan dan rencana ;; p:Bagi tugas secara adil ;; d:Apakah semua pihak sudah dilibatkan?|Ajak warga dari latar belakang lain ;; p:Laksanakan dan evaluasi bersama ;; io:Output: masalah teratasi, persaudaraan menguat

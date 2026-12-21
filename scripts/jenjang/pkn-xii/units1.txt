@@ -1,0 +1,257 @@
+## 1
+meta: sem=1 | el=1 | emoji=🌏 | model=PBL | mode=read | tp=F.1.1
+title: Peluang Pancasila di Era Global
+desc: Menganalisis wujud globalisasi dan peluang yang dapat dimanfaatkan Indonesia di bidang politik, ekonomi, dan budaya dengan berpegang pada nilai-nilai Pancasila.
+tt: Teks eksplanasi – dunia makin dekat, Pancasila tetap pegangan
+mt: Mendayung di Antara Banyak Peluang
+text: Globalisasi membuat hubungan antarbangsa makin dekat. Barang, gagasan, dan orang berpindah dengan cepat. Bagi Indonesia, globalisasi membuka [[peluang]] di bidang ekonomi, ilmu pengetahuan, budaya, dan politik.¶Nilai-nilai Pancasila menjadi modal untuk memanfaatkan peluang itu. Kemanusiaan yang adil dan beradab mendorong kerja sama kemanusiaan, persatuan membuat bangsa tetap utuh di tengah persaingan, dan musyawarah sejalan dengan cara dunia menyelesaikan masalah bersama.¶Indonesia menjalankan politik luar negeri [[bebas aktif]]. Indonesia ikut melaksanakan [[ketertiban dunia]] seperti amanat alinea keempat Pembukaan UUD, misalnya lewat Konferensi Asia Afrika 1955, pengiriman Kontingen Garuda, dan memimpin forum G20 pada 2022.
+focus: Globalisasi = proses mendunianya hubungan antarbangsa di berbagai bidang kehidupan ;; Peluang = kesempatan yang dapat dimanfaatkan untuk kemajuan bangsa ;; Bebas aktif = tidak memihak blok kekuatan mana pun dan aktif menjaga perdamaian dunia
+fex: Barang, informasi, dan orang berpindah cepat ;; Ekspor hasil laut Maluku Utara ;; Kontingen Garuda menjaga perdamaian
+quiz: Politik luar negeri Indonesia disebut … || bebas aktif || blok barat || blok timur || tertutup || Dikemukakan Mohammad Hatta pada 1948.
+quiz: Amanat ikut melaksanakan ketertiban dunia tercantum dalam … || alinea keempat Pembukaan UUD || Pasal 37 || Pasal 1 ayat 1 || Sumpah Pemuda || Tujuan negara keempat.
+quiz: Contoh peluang globalisasi di bidang ekonomi adalah … || produk daerah dapat dijual ke pasar dunia || budaya asing masuk tanpa saringan || konsumsi berlebihan || ketergantungan pada impor || Pasar makin luas.
+quiz: Pasukan perdamaian Indonesia dikenal dengan nama … || Kontingen Garuda || Pasukan Rajawali || Laskar Pelangi || Brigade Nusantara || Pertama dikirim pada 1957.
+quiz: Nilai Pancasila yang paling mendukung kerja sama kemanusiaan internasional adalah … || kemanusiaan yang adil dan beradab || persatuan Indonesia saja || kerakyatan saja || tidak ada || Sila kedua.
+task: Pilih satu produk atau budaya dari Maluku Utara. Jelaskan peluang globalisasi yang bisa dimanfaatkan untuk memperkenalkannya ke dunia dan nilai Pancasila yang harus tetap dipegang.
+disc: Apakah globalisasi lebih banyak membawa peluang atau ancaman bagi pelajar di Ternate? Jelaskan dengan contoh.
+pem: Pala dan cengkih dari Maluku Utara kini bisa dijual lewat lokapasar ke luar negeri. Apa yang perlu dijaga agar peluang ini membawa manfaat yang adil? || Kapal kargo dan dunia yang terhubung || sky(#e8f3ff,#f9fcff) + sea(165) + boat(200,170,.7,#a86b3c) + cloud(120,60,.8) + sun(330,55,22) + txt(200,40,"peluang di pasar dunia",18,#14306e) + txt(200,215,"adil untuk petani?",14,#e0425a)
+lead: Globalisasi membuka banyak kesempatan. Pancasila membantu kita memanfaatkannya tanpa kehilangan jati diri.
+sec: Wujud globalisasi || Globalisasi tampak dalam perdagangan antarnegara, perpindahan orang, pertukaran ilmu, dan arus informasi melalui internet. Peristiwa di satu negara bisa cepat berdampak ke negara lain. || Dunia makin terhubung
+sec: Peluang bagi Indonesia || Pasar dunia terbuka bagi produk Indonesia, pelajar dapat mengakses ilmu dari mana saja, dan budaya daerah bisa dikenal luas. Maluku Utara berpeluang memasarkan rempah, hasil laut, dan wisata sejarah. || Pasar, ilmu, budaya
+sec: Pancasila sebagai modal || Gotong royong, kemanusiaan, dan musyawarah sejalan dengan kerja sama internasional. Bangsa yang bersatu dan adil lebih kuat bersaing tanpa mengorbankan rakyatnya sendiri. || Nilai menjadi kekuatan
+sec: Politik bebas aktif || Mohammad Hatta menyampaikan gagasan bebas aktif lewat pidato “Mendayung di Antara Dua Karang” pada 2 September 1948. Indonesia aktif dalam PBB sejak 1950, ASEAN sejak 1967, dan forum G20. || Tidak memihak, tetap aktif
+lkpd: Memetakan Peluang Global || 60 menit || Kelompok menganalisis tiga bidang globalisasi, menentukan peluangnya bagi Maluku Utara, dan nilai Pancasila yang menjaga peluang itu tetap adil. ;; Tabel analisis: || Peluang globalisasi dan nilai Pancasila || Bidang;Peluang bagi Maluku Utara;Nilai Pancasila yang dipegang / Ekonomi;ekspor pala dan ikan;… / Budaya;… ;… / Pendidikan;…;…
+proj: Katalog Digital “Maluku Utara Mendunia” || Kelompok (3–4 orang) || Bagaimana memperkenalkan potensi Maluku Utara ke dunia dengan tetap menjunjung nilai Pancasila? || Katalog digital berisi produk atau budaya daerah, peluang pasarnya, dan nilai Pancasila yang dijaga dalam pemasarannya. || Pilih potensi daerah. ;; Kumpulkan data dari sumber resmi. ;; Analisis peluang dan risikonya. ;; Rancang katalog digital. ;; Presentasikan dan minta masukan. || “Kemanusiaan dan keadilan membuat peluang global dirasakan semua orang.”
+game: Kapal Peluang || 🌏 || rocket || Kumpulkan jawaban benar tentang globalisasi dan peluangnya untuk meluncurkan kapal dagang ke pasar dunia. || Wujud globalisasi ;; Peluang Indonesia ;; Politik bebas aktif
+g1: Proses mendunianya hubungan antarbangsa disebut … || globalisasi || nasionalisasi || urbanisasi
+g1: Contoh wujud globalisasi adalah … || berita luar negeri cepat sampai lewat internet || pasar desa tutup || kapal tidak berlayar
+g1: Peluang globalisasi di bidang pendidikan adalah … || mengakses ilmu dari berbagai negara || dilarang belajar bahasa asing || buku makin sulit didapat
+g1: Hasil daerah Maluku Utara yang berpeluang diekspor adalah … || pala dan ikan || salju || gandum
+g1: Pariwisata sejarah Ternate dapat dikenal dunia melalui … || promosi digital || menutup benteng || melarang wisatawan
+g2: Gagasan politik bebas aktif disampaikan oleh … || Mohammad Hatta || Soepomo || Yamin
+g2: Judul pidato Hatta tentang politik luar negeri adalah … || Mendayung di Antara Dua Karang || Indonesia Menggugat || Habis Gelap Terbitlah Terang
+g2: Indonesia menjadi anggota PBB sejak tahun … || 1950 || 1945 || 1967
+g2: Konferensi Asia Afrika diselenggarakan di … || Bandung || Ternate || Jakarta
+g2: Indonesia memimpin forum G20 pada tahun … || 2022 || 2010 || 1999
+g3: Sila yang mendorong bantuan kemanusiaan ke negara lain adalah sila … || kedua || keempat || kelima
+g3: Bebas aktif berarti Indonesia … || tidak memihak blok mana pun dan aktif menjaga perdamaian || bergabung dengan satu blok || menutup diri
+g3: Pengiriman Kontingen Garuda mewujudkan tujuan negara … || ikut melaksanakan ketertiban dunia || mencerdaskan kehidupan bangsa || memajukan kesejahteraan umum saja
+g3: Agar peluang ekspor adil bagi petani, yang perlu dijaga adalah … || harga dan pembagian keuntungan yang layak || monopoli satu pedagang || menghapus koperasi
+g3: Pancasila dalam globalisasi berperan sebagai … || pegangan dan penyaring || penghalang kerja sama || barang dagangan
+info: Peluang di Era Global || 💼:Ekonomi:pasar dunia ;; 🎓:Pendidikan:ilmu terbuka ;; 🎭:Budaya:dikenal luas ;; 🕊️:Politik:bebas aktif || Pancasila sebagai pegangan
+flow: Memanfaatkan Peluang Global || io:Input: satu peluang globalisasi ;; p:Kenali manfaatnya bagi daerah ;; p:Uji dengan nilai Pancasila ;; d:Apakah manfaatnya adil bagi semua?|Perbaiki rencana agar adil ;; p:Susun langkah memanfaatkannya ;; io:Output: rencana yang bermanfaat dan berkeadilan
+
+## 2
+meta: sem=1 | el=1 | emoji=🧭 | model=DL | mode=read | tp=F.1.2
+title: Tantangan Penerapan Pancasila di Era Global
+desc: Menganalisis tantangan penerapan nilai-nilai Pancasila akibat globalisasi di bidang ideologi, budaya, dan ekonomi, serta menentukan sikap selektif yang tepat.
+tt: Teks eksposisi – menyaring arus global dengan Pancasila
+mt: Saringan Bernama Pancasila
+text: Globalisasi tidak hanya membawa peluang. Arus global juga membawa [[tantangan]] bagi penerapan nilai Pancasila. Di bidang ideologi, ada paham yang ingin mengganti dasar negara atau mengajak memakai kekerasan.¶Di bidang budaya, muncul gaya hidup [[konsumerisme]], hedonisme, dan individualisme yang berlawanan dengan sederhana, peduli, dan gotong royong. Di bidang ekonomi, produk dalam negeri harus bersaing dengan produk impor yang sering lebih murah.¶Sikap yang tepat bukan menolak semua pengaruh asing dan bukan pula menerima semuanya. Kita bersikap [[selektif]]: mengambil yang sesuai dengan Pancasila, seperti disiplin dan ilmu pengetahuan, serta menolak yang bertentangan.
+focus: Tantangan = hal yang menguji kemampuan bangsa menjalankan nilai-nilainya ;; Konsumerisme = gaya hidup membeli barang secara berlebihan ;; Selektif = memilih dengan cermat pengaruh yang sesuai dan menolak yang tidak sesuai
+fex: Paham yang mengajak kekerasan ;; Belanja barang demi gengsi ;; Ambil disiplinnya, tolak hedonismenya
+quiz: Gaya hidup membeli barang secara berlebihan disebut … || konsumerisme || gotong royong || kesederhanaan || toleransi || Bertentangan dengan hidup sederhana.
+quiz: Sikap yang tepat terhadap pengaruh global adalah … || selektif || menolak semuanya || menerima semuanya || acuh tak acuh || Menyaring dengan Pancasila.
+quiz: Contoh tantangan di bidang ideologi adalah … || paham yang ingin mengganti dasar negara || produk impor murah || mode pakaian baru || film asing || Menyerang nilai dasar.
+quiz: Individualisme berlawanan dengan nilai … || gotong royong || kerja keras || kejujuran || disiplin || Mementingkan diri sendiri.
+quiz: Pengaruh asing yang boleh diambil adalah … || disiplin dan ilmu pengetahuan || gaya hidup boros || pergaulan bebas || ujaran kebencian || Sesuai Pancasila.
+task: Catat lima pengaruh global yang kamu temui selama seminggu. Kelompokkan menjadi yang sesuai dan tidak sesuai dengan Pancasila, lalu tulis alasanmu.
+disc: Bagaimana cara pelajar tetap mengikuti tren global tanpa kehilangan nilai sederhana dan gotong royong?
+pem: Banyak teman membeli sepatu mahal karena ikut tren di media sosial, padahal sepatu lama masih bagus. Apakah ini sekadar selera atau tantangan bagi nilai Pancasila? || Pelajar di depan etalase toko || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + house(200,172,.8,#ffffff,#c4473a) + person(120,178,.7,#2563c9) + person(290,178,.7,#e0425a) + txt(200,40,"ikut tren atau butuh?",18,#14306e) + txt(200,215,"saring dulu",14,#e0425a)
+lead: Tidak semua yang datang dari luar buruk, dan tidak semua cocok. Pancasila membantu kita memilih.
+sec: Tantangan ideologi || Ada paham yang ingin mengganti Pancasila atau menghalalkan kekerasan, misalnya radikalisme dan terorisme. Paham itu bertentangan dengan sila pertama sampai kelima dan harus ditolak dengan pemahaman yang kuat. || Nilai dasar diuji
+sec: Tantangan budaya || Konsumerisme, hedonisme, dan individualisme membuat orang mengejar kesenangan pribadi. Nilai sederhana, peduli, dan gotong royong bisa melemah bila tidak dijaga. || Gaya hidup berubah
+sec: Tantangan ekonomi || Produk dalam negeri bersaing dengan barang impor. Bila tidak siap, pelaku usaha kecil bisa tersingkir. Mencintai produk dalam negeri dan meningkatkan mutu menjadi jawabannya. || Bersaing dengan impor
+sec: Sikap selektif || Pancasila berperan sebagai penyaring. Kita mengambil hal yang sesuai seperti etos kerja, disiplin, dan ilmu, lalu menolak hal yang bertentangan seperti kekerasan dan gaya hidup berlebihan. || Ambil yang baik, tolak yang buruk
+lkpd: Menyaring Arus Global || 60 menit || Kelompok menerima enam contoh pengaruh global. Tugasmu menyaringnya dengan nilai Pancasila dan memberi alasan. ;; Hasil penyaringan: || Penyaringan pengaruh global || Pengaruh;Sesuai atau tidak;Alasan dengan nilai Pancasila / Budaya antre dan tepat waktu;…;… / Belanja demi gengsi;…;… / Ajakan kekerasan atas nama keyakinan;…;…
+proj: Kampanye “Saringan Pancasila” || Kelompok (3–4 orang) || Bagaimana mengajak teman sekolah menyaring pengaruh global dengan nilai Pancasila? || Poster atau video pendek berisi contoh pengaruh global, hasil penyaringannya, dan ajakan bersikap selektif. || Survei pengaruh global di kelas. ;; Pilih tiga contoh yang paling sering. ;; Analisis dengan nilai Pancasila. ;; Buat kampanye kreatif. ;; Tayangkan dan kumpulkan tanggapan. || “Terbuka pada dunia, teguh pada Pancasila.”
+game: Gerbang Saringan || 🧭 || duel || Adu cepat menentukan pengaruh global yang sesuai dan tidak sesuai dengan Pancasila. || Tantangan ideologi ;; Tantangan budaya ;; Sikap selektif
+g1: Paham yang menghalalkan kekerasan untuk tujuan politik disebut … || terorisme || toleransi || demokrasi
+g1: Paham yang ingin mengganti dasar negara termasuk tantangan di bidang … || ideologi || olahraga || kuliner
+g1: Radikalisme yang memakai kekerasan bertentangan dengan sila … || kedua || tidak ada || hanya kelima
+g1: Cara menghadapi paham kekerasan adalah … || memperkuat pemahaman Pancasila || ikut menyebarkannya || mendiamkannya
+g1: Persaingan dengan barang impor termasuk tantangan di bidang … || ekonomi || ideologi || bahasa
+g2: Gaya hidup mengejar kesenangan disebut … || hedonisme || gotong royong || kesederhanaan
+g2: Mementingkan diri sendiri disebut … || individualisme || kolektivisme || patriotisme
+g2: Membeli barang demi gengsi termasuk … || konsumerisme || hemat || menabung
+g2: Nilai yang melemah karena individualisme adalah … || gotong royong || disiplin || ilmu
+g2: Mencintai produk dalam negeri membantu … || pelaku usaha di Indonesia || pabrik luar negeri saja || pedagang curang
+g3: Sikap memilih pengaruh asing dengan cermat disebut … || selektif || fanatik || apatis
+g3: Pengaruh asing yang sesuai Pancasila adalah … || budaya antre || pergaulan bebas || ujaran kebencian
+g3: Menolak semua pengaruh asing akan membuat … || bangsa tertinggal || bangsa maju || ilmu bertambah
+g3: Pancasila dalam menghadapi arus global berfungsi sebagai … || penyaring || pagar besi || penghapus budaya
+g3: Ikut tren tanpa berpikir menunjukkan sikap … || tidak selektif || kritis || mandiri
+info: Tiga Tantangan Global || 🧠:Ideologi:paham kekerasan ;; 🛍️:Budaya:konsumerisme ;; 🏭:Ekonomi:produk impor ;; 🧭:Sikap:selektif || Ambil yang baik, tolak yang buruk
+flow: Menyaring Pengaruh Global || io:Input: satu pengaruh dari luar ;; p:Kenali bidangnya ;; d:Apakah sesuai dengan nilai Pancasila?|Tolak dan jelaskan alasannya ;; p:Ambil dan sesuaikan dengan budaya sendiri ;; p:Bagikan contoh baik ke teman ;; io:Output: sikap selektif
+
+## 3
+meta: sem=1 | el=1 | emoji=📱 | model=PjBL | mode=read | tp=F.1.3
+title: Pancasila di Ruang Digital
+desc: Menerapkan nilai-nilai Pancasila sebagai warga digital dengan menganalisis hoaks, ujaran kebencian, penipuan, judi daring, dan perlindungan data pribadi.
+tt: Teks eksplanasi – warga digital yang berpancasila
+mt: Jejak Jari yang Berpancasila
+text: Survei APJII 2024 mencatat pengguna internet di Indonesia lebih dari 200 juta orang. Ruang digital memudahkan belajar dan berusaha, tetapi juga menjadi tempat beredarnya hoaks, ujaran kebencian, perundungan siber, penipuan, dan judi daring.¶Sebagai [[warga digital]], pelajar perlu membawa nilai Pancasila ke dunia maya. Kemanusiaan berarti tidak merundung, persatuan berarti tidak menyebar kebencian, dan keadilan berarti tidak menipu.¶Setiap unggahan meninggalkan [[jejak digital]] yang sulit dihapus. Data pribadi dilindungi oleh UU Nomor 27 Tahun 2022. Prinsip [[saring sebelum sharing]] membantu kita memeriksa kebenaran dan manfaat informasi sebelum menyebarkannya.
+focus: Warga digital = orang yang memakai teknologi digital secara aktif dan bertanggung jawab ;; Jejak digital = rekam aktivitas seseorang di internet yang sulit dihapus ;; Saring sebelum sharing = memeriksa kebenaran dan manfaat informasi sebelum membagikannya
+fex: Komentar santun di media sosial ;; Unggahan lama yang muncul lagi ;; Cek sumber sebelum meneruskan pesan
+quiz: Rekam aktivitas seseorang di internet disebut … || jejak digital || kata sandi || peramban || aplikasi || Sulit dihapus.
+quiz: Undang-undang tentang pelindungan data pribadi adalah … || UU Nomor 27 Tahun 2022 || UU Nomor 14 Tahun 2008 || UU Nomor 24 Tahun 2009 || UU Nomor 9 Tahun 1998 || Data pribadi dilindungi.
+quiz: Merundung teman di media sosial bertentangan dengan sila … || kedua || keempat saja || kelima saja || tidak ada || Kemanusiaan.
+quiz: Tindakan yang tepat saat menerima kode OTP dari orang tak dikenal adalah … || tidak memberikannya kepada siapa pun || memberikannya agar cepat || mengunggahnya || menukarnya dengan pulsa || Penipuan daring.
+quiz: Prinsip memeriksa informasi sebelum membagikannya disebut … || saring sebelum sharing || sebar sebelum basi || bagikan dulu cek nanti || abaikan semua || Etika digital.
+task: Lakukan audit jejak digital dirimu: cek unggahan, komentar, dan data pribadi yang terlihat publik. Tulis tiga hal yang perlu diperbaiki dan alasannya berdasarkan nilai Pancasila.
+disc: Mengapa judi daring dan penipuan daring merugikan bukan hanya pelaku, tetapi juga keluarga dan masyarakat?
+pem: Sebuah akun mengajak pelajar bermain “gim berhadiah” yang meminta deposit uang. Teman sekelasmu sudah kehilangan uang jajannya. Apa yang harus dilakukan? || Pelajar dengan ponsel dan tanda bahaya || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + person(140,178,.8,#2563c9) + person(260,178,.8,#e0425a) + heart(200,90,1) + txt(200,40,"klik atau berhenti?",18,#e0425a) + txt(200,215,"saring sebelum sharing",14,#14306e)
+lead: Dunia digital juga ruang hidup bersama. Nilai Pancasila tetap berlaku di sana.
+sec: Ancaman di ruang digital || Hoaks, ujaran kebencian, perundungan siber, penipuan, dan judi daring mudah ditemui. Judi daring merugikan keuangan, merusak hubungan keluarga, dan dilarang hukum. || Waspada setiap klik
+sec: Nilai Pancasila sebagai etika digital || Sila kedua mengajak tidak merundung, sila ketiga mengajak tidak menyebar kebencian, sila keempat mengajak berdiskusi santun, dan sila kelima mengajak tidak menipu atau merugikan orang lain. || Pancasila di dunia maya
+sec: Data pribadi dan jejak digital || Nama lengkap, alamat, nomor telepon, dan kode OTP termasuk data yang harus dijaga. UU Nomor 27 Tahun 2022 melindungi data pribadi warga. || Jaga data diri
+sec: Aksi warga digital || Periksa sumber, laporkan konten berbahaya melalui fitur aduan, bantu teman yang menjadi korban, dan bagikan konten yang bermanfaat. || Saring sebelum sharing
+lkpd: Audit Jejak Digital || 60 menit || Setiap murid memeriksa akun media sosialnya sendiri. Catat temuan dan nilai Pancasila yang terkait. ;; Tabel audit: || Audit jejak digital || Temuan;Risiko;Perbaikan sesuai Pancasila / Alamat rumah terlihat publik;…;… / Komentar kasar lama;…;… / Membagikan berita tanpa cek;…;…
+proj: Kampanye “Warga Digital Berpancasila” || Kelompok (3–4 orang) || Bagaimana mengajak warga sekolah aman dan santun di ruang digital? || Seri konten media sosial atau poster tentang hoaks, penipuan, judi daring, dan data pribadi, lengkap dengan langkah aman dan nilai Pancasila. || Survei kebiasaan digital teman. ;; Pilih satu ancaman utama. ;; Kumpulkan informasi dari sumber resmi. ;; Buat konten kampanye. ;; Unggah atau pajang dan ukur tanggapan. || “Jarimu adalah wajahmu: pakai dengan santun.”
+game: Benteng Digital || 📱 || escape || Keluar dari ruang jebakan digital dengan menjawab benar soal hoaks, penipuan, dan etika bermedia. || Ancaman digital ;; Data pribadi ;; Etika digital
+g1: Informasi bohong yang sengaja disebarkan disebut … || hoaks || fakta || data resmi
+g1: Perundungan di media sosial disebut … || perundungan siber || diskusi daring || kelas daring
+g1: Permainan berhadiah yang meminta deposit uang dan dilarang hukum adalah … || judi daring || kuis sekolah || lomba resmi
+g1: Pesan “klik tautan ini untuk hadiah” patut dicurigai sebagai … || penipuan || pengumuman sekolah || tugas guru
+g1: Konten berbahaya sebaiknya … || dilaporkan lewat fitur aduan || disebarkan || disimpan
+g2: Kode OTP termasuk … || data rahasia || informasi umum || hiasan layar
+g2: Pelindungan data pribadi diatur dalam UU Nomor … Tahun 2022 || 27 || 14 || 24
+g2: Unggahan yang sulit dihapus disebut … || jejak digital || memori kosong || sinyal
+g2: Membagikan alamat rumah teman tanpa izin melanggar … || hak privasi || hak memilih || hak beragama
+g2: Kata sandi yang aman sebaiknya … || panjang dan tidak mudah ditebak || tanggal lahir || 123456
+g3: Tidak merundung di dunia maya sesuai sila … || kedua || pertama saja || tidak ada
+g3: Tidak menyebar kebencian antarsuku sesuai sila … || ketiga || kelima saja || tidak ada
+g3: Berdebat santun di kolom komentar sesuai sila … || keempat || pertama || tidak ada
+g3: Tidak menipu pembeli di toko daring sesuai sila … || kelima || ketiga || tidak ada
+g3: Prinsip etika digital yang tepat adalah … || saring sebelum sharing || sebar dulu || viral itu benar
+info: Warga Digital Berpancasila || 🔎:Cek:sumber berita ;; 🔐:Jaga:data pribadi ;; 🗣️:Santun:berkomentar ;; 🚫:Tolak:judi dan penipuan || Saring sebelum sharing
+flow: Sebelum Membagikan Informasi || io:Input: satu pesan atau konten ;; p:Periksa sumber dan tanggalnya ;; d:Apakah benar dan bermanfaat?|Jangan bagikan dan laporkan bila berbahaya ;; p:Pastikan tidak melanggar privasi orang lain ;; p:Bagikan dengan kalimat santun ;; io:Output: unggahan yang bertanggung jawab
+
+## 4
+meta: sem=1 | el=2 | emoji=📜 | model=DL | mode=read | tp=F.2.1
+title: Hak dan Kewajiban Warga Negara
+desc: Menganalisis hak dan kewajiban warga negara menurut UUD NRI Tahun 1945 serta pentingnya keseimbangan antara keduanya dalam kehidupan sehari-hari.
+tt: Teks eksplanasi – hak dan kewajiban berjalan beriringan
+mt: Dua Sisi Satu Mata Uang
+text: Warga negara Indonesia memiliki [[hak]] yang dijamin UUD NRI Tahun 1945, antara lain hak atas pendidikan, pekerjaan, beragama, berpendapat, dan perlindungan hukum. Hak-hak itu diatur dalam Pasal 27 sampai Pasal 34.¶Warga negara juga memiliki [[kewajiban]], seperti menjunjung hukum dan pemerintahan, ikut serta dalam upaya pembelaan negara, mengikuti pendidikan dasar, membayar pajak, dan menghormati hak asasi orang lain.¶Hak dan kewajiban harus [[seimbang]]. Menuntut hak tanpa menjalankan kewajiban membuat hidup bersama kacau, sedangkan menjalankan kewajiban tanpa memperoleh hak menimbulkan ketidakadilan.
+focus: Hak = sesuatu yang semestinya diterima atau dimiliki seseorang ;; Kewajiban = sesuatu yang harus dilakukan dengan penuh tanggung jawab ;; Seimbang = hak dan kewajiban dijalankan bersama tanpa berat sebelah
+fex: Hak memperoleh pendidikan (Pasal 31 ayat 1) ;; Wajib mengikuti pendidikan dasar (Pasal 31 ayat 2) ;; Bebas berpendapat tetapi menghormati orang lain
+quiz: Hak memperoleh pendidikan diatur dalam … || Pasal 31 ayat 1 || Pasal 29 ayat 2 || Pasal 33 ayat 3 || Pasal 36 || Setiap warga berhak mendapat pendidikan.
+quiz: Kewajiban menghormati hak asasi orang lain diatur dalam … || Pasal 28J ayat 1 || Pasal 28A || Pasal 27 ayat 2 || Pasal 31 ayat 1 || Kewajiban asasi.
+quiz: Ikut serta dalam upaya pembelaan negara merupakan … || hak dan kewajiban warga negara || hak saja || kewajiban TNI saja || larangan || Pasal 27 ayat 3.
+quiz: Pajak sebagai kewajiban warga diatur dalam … || Pasal 23A || Pasal 29 || Pasal 36A || Pasal 7 || Pajak diatur dengan undang-undang.
+quiz: Menuntut hak tanpa menjalankan kewajiban akan menyebabkan … || ketidakseimbangan dan kekacauan || keadilan || ketertiban || kemajuan || Hak dan kewajiban harus seimbang.
+task: Buat tabel hak dan kewajiban dirimu sebagai pelajar, anak di rumah, dan warga negara. Tandai satu kewajiban yang paling sering kamu abaikan dan rencanakan perbaikannya.
+disc: Apakah seorang pelajar boleh menuntut fasilitas sekolah yang baik bila ia sendiri sering merusak fasilitas? Jelaskan dengan prinsip keseimbangan hak dan kewajiban.
+pem: Seorang siswa protes karena WiFi sekolah lambat, tetapi ia sering memakainya untuk mengunduh film selama jam pelajaran. Di mana letak masalahnya? || Pelajar dan timbangan hak-kewajiban || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + house(200,172,.8,#ffffff,#2563c9) + person(120,178,.7,#e0425a) + book(290,150,.7) + txt(200,40,"hak atau kewajiban?",18,#14306e) + txt(200,215,"harus seimbang",14,#e0425a)
+lead: Setiap hak yang kita terima datang bersama kewajiban yang harus kita jalankan.
+sec: Hak warga negara dalam UUD || Pasal 27 ayat 2 menjamin pekerjaan dan penghidupan layak, Pasal 28A–28J menjamin hak asasi, Pasal 29 ayat 2 menjamin kebebasan beribadat, Pasal 31 ayat 1 menjamin pendidikan, dan Pasal 34 menjamin jaminan sosial. || Pasal 27–34
+sec: Kewajiban warga negara || Menjunjung hukum dan pemerintahan (Pasal 27 ayat 1), membela negara (Pasal 27 ayat 3 dan Pasal 30 ayat 1), mengikuti pendidikan dasar (Pasal 31 ayat 2), membayar pajak (Pasal 23A), dan menghormati hak orang lain (Pasal 28J). || Tanggung jawab warga
+sec: Hak dan kewajiban sekaligus || Beberapa hal adalah hak sekaligus kewajiban, misalnya usaha pembelaan negara dan pendidikan. Kita berhak mendapat pendidikan dan wajib mengikuti pendidikan dasar. || Dua sisi satu hal
+sec: Keseimbangan dalam keseharian || Siswa berhak memakai fasilitas sekolah dan wajib merawatnya. Warga berhak atas jalan yang baik dan wajib membayar pajak serta tidak merusak jalan. || Seimbang itu adil
+lkpd: Menimbang Hak dan Kewajiban || 60 menit || Kelompok menganalisis lima situasi sehari-hari dan menentukan hak serta kewajiban yang terkait beserta pasalnya. ;; Tabel analisis: || Hak dan kewajiban dalam situasi sehari-hari || Situasi;Hak;Kewajiban;Pasal / Memakai fasilitas sekolah;…;merawatnya;… / Berpendapat di grup kelas;…;…;Pasal 28E dan 28J / Memakai jalan raya;…;…;…
+proj: Buku Saku “Hak dan Kewajibanku” || Kelompok (3–4 orang) || Bagaimana membantu teman memahami hak dan kewajibannya dengan cara yang menarik? || Buku saku digital atau cetak berisi hak dan kewajiban pelajar, dasar pasal UUD, contoh kasus, dan tips menjaga keseimbangannya. || Kumpulkan pasal hak dan kewajiban. ;; Pilih contoh situasi pelajar. ;; Susun isi buku saku. ;; Rancang tampilan menarik. ;; Bagikan dan minta umpan balik. || “Hak dijaga, kewajiban dijalankan.”
+game: Timbangan Warga || ⚖️ || duel || Adu cepat menentukan hak, kewajiban, dan pasal yang tepat dalam UUD NRI Tahun 1945. || Hak warga ;; Kewajiban warga ;; Keseimbangan
+g1: Hak memperoleh pendidikan diatur dalam Pasal … || 31 ayat 1 || 29 ayat 2 || 33 ayat 3
+g1: Kebebasan beribadat dijamin Pasal … || 29 ayat 2 || 31 ayat 2 || 23A
+g1: Hak atas pekerjaan dan penghidupan layak diatur Pasal … || 27 ayat 2 || 36 || 37
+g1: Hak asasi manusia diatur dalam Bab … || XA || I || XVI
+g1: Fakir miskin dan anak terlantar dipelihara negara menurut Pasal … || 34 || 30 || 22E
+g2: Kewajiban mengikuti pendidikan dasar diatur Pasal … || 31 ayat 2 || 31 ayat 1 || 28A
+g2: Kewajiban membayar pajak diatur Pasal … || 23A || 29 || 7
+g2: Kewajiban menghormati hak orang lain diatur Pasal … || 28J ayat 1 || 28A || 27 ayat 2
+g2: Menjunjung hukum dan pemerintahan diatur Pasal … || 27 ayat 1 || 33 || 36A
+g2: Upaya pembelaan negara diatur Pasal 27 ayat … || 3 || 1 || 2
+g3: Memakai fasilitas sekolah adalah hak, merawatnya adalah … || kewajiban || pilihan || larangan
+g3: Hak dan kewajiban harus … || seimbang || berat sebelah || dipisahkan
+g3: Pendidikan bagi warga negara adalah … || hak dan kewajiban || hak saja || kewajiban saja
+g3: Bebas berpendapat tetapi tidak menghina menunjukkan … || keseimbangan hak dan kewajiban || pelanggaran hak || pengingkaran hukum
+g3: Menuntut hak tanpa kewajiban akan menimbulkan … || kekacauan || keadilan || kemajuan
+info: Hak dan Kewajiban Warga || 🎓:Pendidikan:Pasal 31 ;; 🕌:Beribadat:Pasal 29 ;; 🛡️:Bela negara:Pasal 27 ayat 3 ;; 💰:Pajak:Pasal 23A || Seimbang itu adil
+flow: Menimbang Hak dan Kewajiban || io:Input: satu situasi sehari-hari ;; p:Tentukan hak yang terkait ;; p:Tentukan kewajiban yang menyertainya ;; d:Apakah keduanya dijalankan seimbang?|Rencanakan perbaikan sikap ;; p:Temukan pasal UUD yang mengaturnya ;; io:Output: sikap warga yang seimbang
+
+## 5
+meta: sem=1 | el=2 | emoji=🔍 | model=PBL | mode=read | tp=F.2.2
+title: Kasus Pelanggaran Hak dan Pengingkaran Kewajiban
+desc: Menganalisis bentuk, faktor penyebab, dan dampak pelanggaran hak serta pengingkaran kewajiban warga negara melalui kasus di sekolah, masyarakat, dan berita.
+tt: Teks eksplanasi – mengapa hak dilanggar dan kewajiban diingkari
+mt: Membedah Kasus dari Akar Masalah
+text: [[Pelanggaran hak]] terjadi ketika seseorang merampas atau mengurangi hak orang lain, misalnya perundungan, diskriminasi, kekerasan, dan mempekerjakan anak di bawah umur. Pelanggaran hak asasi manusia yang berat, seperti genosida dan kejahatan terhadap kemanusiaan, diadili di pengadilan HAM menurut UU Nomor 26 Tahun 2000.¶[[Pengingkaran kewajiban]] terjadi ketika warga tidak menjalankan kewajibannya, misalnya tidak membayar pajak, melanggar aturan lalu lintas, merusak fasilitas umum, dan membuang sampah sembarangan.¶Penyebabnya bisa berasal dari dalam diri, seperti sikap egois dan rendahnya kesadaran hukum, atau dari luar, seperti penegakan hukum yang lemah dan pengaruh lingkungan. Menemukan [[akar masalah]] membantu kita merumuskan solusi yang tepat.
+focus: Pelanggaran hak = perbuatan yang merampas atau mengurangi hak orang lain ;; Pengingkaran kewajiban = tindakan tidak melaksanakan kewajiban yang seharusnya dilakukan ;; Akar masalah = penyebab paling dasar yang membuat masalah terjadi
+fex: Perundungan di kelas ;; Tidak membayar pajak kendaraan ;; Egois dan penegakan hukum lemah
+quiz: Perundungan di sekolah termasuk … || pelanggaran hak || pengingkaran kewajiban saja || hak warga || kewajiban warga || Merampas rasa aman orang lain.
+quiz: Tidak membayar pajak termasuk … || pengingkaran kewajiban || pelanggaran HAM berat || hak warga || prestasi || Kewajiban Pasal 23A.
+quiz: Pelanggaran HAM berat diadili di … || pengadilan HAM || pengadilan agama || pengadilan militer saja || DPR || UU Nomor 26 Tahun 2000.
+quiz: Contoh faktor penyebab dari dalam diri adalah … || sikap egois || penegakan hukum lemah || pengaruh lingkungan || kurangnya fasilitas || Faktor internal.
+quiz: Contoh faktor penyebab dari luar adalah … || penegakan hukum yang lemah || rendahnya kesadaran diri || sikap tidak toleran || sifat malas || Faktor eksternal.
+task: Kumpulkan satu berita tentang pelanggaran hak dan satu tentang pengingkaran kewajiban dari media resmi. Analisis bentuk, penyebab, dan dampaknya dalam tabel.
+disc: Mengapa perundungan sering dianggap bercanda, padahal termasuk pelanggaran hak? Bagaimana cara membedakannya?
+pem: Seorang siswa baru terus diejek karena logat daerahnya hingga ia tidak mau masuk sekolah. Teman-teman bilang itu cuma bercanda. Benarkah? || Siswa sendirian di pojok kelas || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + house(200,172,.8,#ffffff,#c4473a) + person(110,178,.6,#2563c9) + person(150,178,.7,#e0425a) + person(300,178,.7,#2f7a42) + txt(200,40,"bercanda atau merundung?",18,#e0425a) + txt(200,215,"cari akar masalahnya",14,#14306e)
+lead: Setiap kasus punya penyebab. Analisis yang tajam dimulai dari mengenali bentuk, penyebab, dan dampaknya.
+sec: Bentuk pelanggaran hak || Perundungan, diskriminasi, kekerasan, pencemaran nama baik, dan pekerja anak adalah contoh pelanggaran hak. Pelanggaran HAM berat meliputi genosida dan kejahatan terhadap kemanusiaan. || Merampas hak orang lain
+sec: Bentuk pengingkaran kewajiban || Tidak membayar pajak, melanggar lalu lintas, merusak fasilitas umum, menyontek, dan membuang sampah sembarangan adalah contoh pengingkaran kewajiban. || Lalai menjalankan tugas warga
+sec: Faktor penyebab || Faktor internal: egois, kurang toleran, rendah kesadaran hukum. Faktor eksternal: penegakan hukum lemah, contoh buruk di lingkungan, kurang sosialisasi, dan pengaruh media. || Dalam dan luar diri
+sec: Dampak || Korban kehilangan rasa aman dan kesempatan, pelaku terkena sanksi, dan masyarakat kehilangan kepercayaan. Pengingkaran kewajiban seperti tidak membayar pajak mengurangi dana pembangunan. || Merugikan banyak pihak
+lkpd: Pohon Masalah Kasus || 60 menit || Kelompok memilih satu kasus pelanggaran hak atau pengingkaran kewajiban dan menyusun pohon masalah: akar penyebab, batang masalah, dan cabang dampak. ;; Tabel pohon masalah: || Analisis pohon masalah || Bagian;Isi / Masalah utama;… / Akar penyebab internal;… / Akar penyebab eksternal;… / Dampak bagi korban;… / Dampak bagi masyarakat;…
+proj: Laporan Investigasi Mini || Kelompok (3–4 orang) || Pelanggaran hak atau pengingkaran kewajiban apa yang paling sering terjadi di sekitar sekolah, dan apa penyebabnya? || Laporan investigasi mini berisi data survei, wawancara, pohon masalah, dan rekomendasi untuk sekolah. || Tentukan kasus yang diteliti. ;; Susun angket dan pedoman wawancara. ;; Kumpulkan dan olah data. ;; Susun pohon masalah. ;; Sampaikan rekomendasi kepada sekolah. || “Mengenali akar masalah adalah langkah pertama menyelesaikannya.”
+game: Detektif Kasus || 🔍 || escape || Pecahkan kasus dengan menentukan bentuk pelanggaran, penyebab, dan dampaknya untuk membuka pintu berikutnya. || Bentuk pelanggaran ;; Penyebab ;; Dampak
+g1: Mengejek teman terus-menerus termasuk … || perundungan || diskusi || kritik
+g1: Menolak siswa karena sukunya termasuk … || diskriminasi || toleransi || musyawarah
+g1: Mempekerjakan anak di bawah umur melanggar … || hak anak || kewajiban pajak || hak memilih
+g1: Genosida termasuk pelanggaran HAM … || berat || ringan || biasa
+g1: Pengadilan HAM diatur UU Nomor … Tahun 2000 || 26 || 27 || 14
+g2: Menerobos lampu merah termasuk … || pengingkaran kewajiban || pelanggaran HAM berat || hak warga
+g2: Mencoret meja sekolah termasuk … || merusak fasilitas umum || merawat fasilitas || kreativitas resmi
+g2: Membuang sampah ke laut termasuk … || pengingkaran kewajiban menjaga lingkungan || hak warga || kegiatan sah
+g2: Menyontek saat ujian termasuk … || pengingkaran kewajiban jujur || hak siswa || prestasi
+g2: Tidak membayar pajak mengurangi … || dana pembangunan || hak pejabat || jumlah sekolah swasta
+g3: Sikap egois termasuk faktor … || internal || eksternal || alamiah
+g3: Penegakan hukum yang lemah termasuk faktor … || eksternal || internal || pribadi
+g3: Contoh buruk di lingkungan termasuk faktor … || eksternal || internal || keturunan
+g3: Rendahnya kesadaran hukum termasuk faktor … || internal || eksternal || cuaca
+g3: Dampak perundungan bagi korban adalah … || kehilangan rasa aman || nilai naik || makin populer
+info: Membedah Kasus || 🚫:Hak:dilanggar ;; ⚠️:Kewajiban:diingkari ;; 🌱:Akar:internal dan eksternal ;; 💥:Dampak:korban dan masyarakat || Temukan akar masalahnya
+flow: Menganalisis Kasus || io:Input: satu kasus berita ;; p:Tentukan bentuk pelanggaran atau pengingkaran ;; p:Cari faktor internal dan eksternal ;; d:Apakah akar masalah sudah jelas?|Kumpulkan informasi tambahan ;; p:Uraikan dampaknya ;; io:Output: analisis kasus yang utuh
+
+## 6
+meta: sem=1 | el=2 | emoji=🛡️ | model=PjBL | mode=read | tp=F.2.3
+title: Perlindungan dan Penegakan Hukum
+desc: Merumuskan solusi atas pelanggaran hak dan pengingkaran kewajiban melalui upaya preventif dan represif serta peran lembaga perlindungan dan penegakan hukum.
+tt: Teks prosedur – dari mencegah sampai menindak
+mt: Negara Hukum Melindungi Warganya
+text: Pasal 1 ayat 3 UUD NRI Tahun 1945 menyatakan Indonesia adalah [[negara hukum]]. Artinya, setiap warga dilindungi hukum dan setiap pelanggaran harus diselesaikan menurut hukum, bukan dengan main hakim sendiri.¶Upaya perlindungan hukum terdiri atas upaya [[preventif]] dan [[represif]]. Upaya preventif mencegah pelanggaran, misalnya sosialisasi aturan dan pembentukan tim pencegahan kekerasan di sekolah. Upaya represif menindak pelanggaran melalui kepolisian, kejaksaan, dan pengadilan.¶Ada juga lembaga yang khusus melindungi hak warga, seperti Komnas HAM, KPAI untuk anak, LPSK untuk saksi dan korban, serta Ombudsman untuk pengaduan pelayanan publik.
+focus: Negara hukum = negara yang segala tindakan pemerintah dan warganya berdasarkan hukum ;; Preventif = upaya mencegah sebelum pelanggaran terjadi ;; Represif = upaya menindak setelah pelanggaran terjadi
+fex: Pasal 1 ayat 3 UUD NRI 1945 ;; Sosialisasi anti-perundungan ;; Pelaku diproses di pengadilan
+quiz: Indonesia adalah negara hukum menurut … || Pasal 1 ayat 3 || Pasal 1 ayat 1 || Pasal 37 || Pasal 36 || Rule of law.
+quiz: Sosialisasi aturan anti-perundungan termasuk upaya … || preventif || represif || main hakim sendiri || politis || Mencegah.
+quiz: Lembaga yang melindungi saksi dan korban adalah … || LPSK || KPAI || BPK || KPU || Lembaga Perlindungan Saksi dan Korban.
+quiz: Pengaduan tentang buruknya pelayanan publik disampaikan kepada … || Ombudsman || Komnas HAM || Bank Indonesia || MK || Pengawas pelayanan publik.
+quiz: Menghakimi pencuri beramai-ramai bertentangan dengan … || prinsip negara hukum || hak berpendapat || kewajiban pajak || politik bebas aktif || Harus diproses menurut hukum.
+task: Rancang aturan kelas anti-perundungan yang memuat langkah pencegahan, cara melapor, dan sanksi yang mendidik. Kaitkan setiap bagian dengan prinsip negara hukum.
+disc: Mengapa main hakim sendiri tidak dibenarkan, meskipun pelakunya jelas bersalah?
+pem: Warga menangkap seorang pencuri sepeda motor dan ingin menghakiminya beramai-ramai. Seorang pemuda mengingatkan agar pelaku diserahkan ke polisi. Siapa yang benar? || Warga dan kantor polisi || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + house(200,172,.9,#ffffff,#2563c9) + person(100,178,.7,#e0425a) + person(140,178,.7,#2f7a42) + person(300,178,.7,#14306e) + txt(200,40,"hukum atau amarah?",18,#14306e) + txt(200,215,"serahkan kepada polisi",14,#e0425a)
+lead: Hukum ada untuk melindungi semua orang, termasuk korban dan juga pelaku, agar keadilan ditegakkan dengan benar.
+sec: Prinsip negara hukum || Setiap orang sama di hadapan hukum, kekuasaan dibatasi hukum, hak asasi dilindungi, dan peradilan bebas. Karena itu, tidak boleh ada main hakim sendiri. || Pasal 1 ayat 3
+sec: Upaya preventif || Sosialisasi aturan, pendidikan karakter, kampanye anti-kekerasan, dan Tim Pencegahan dan Penanganan Kekerasan (TPPK) di sekolah menurut Permendikbudristek Nomor 46 Tahun 2023. || Mencegah lebih baik
+sec: Upaya represif || Pelanggaran ditindak melalui alur penyidikan oleh polisi, penuntutan oleh jaksa, dan putusan hakim. Di sekolah, pelanggaran tata tertib ditangani sesuai aturan dengan sanksi yang mendidik. || Menindak sesuai hukum
+sec: Lembaga perlindungan hak || Komnas HAM menangani pelanggaran HAM, KPAI mengawasi perlindungan anak, LPSK melindungi saksi dan korban, dan Ombudsman menerima pengaduan pelayanan publik. || Ke mana melapor
+lkpd: Merancang Solusi Kasus || 60 menit || Kelompok memilih satu kasus dari unit sebelumnya, lalu merumuskan solusi preventif, solusi represif, dan lembaga yang tepat untuk dihubungi. ;; Tabel solusi: || Rumusan solusi perlindungan hukum || Kasus;Solusi preventif;Solusi represif;Lembaga yang tepat / Perundungan siswa baru;…;…;… / Pekerja anak di pasar;…;…;KPAI / Pungutan liar layanan publik;…;…;…
+proj: Pos Pengaduan Kelas || Kelompok (3–4 orang) || Bagaimana membuat cara melapor yang aman bagi siswa yang haknya dilanggar? || Rancangan pos pengaduan kelas berupa alur pelaporan, formulir, daftar lembaga rujukan, dan aturan kerahasiaan. || Pelajari alur pengaduan resmi. ;; Wawancara guru BK atau TPPK. ;; Rancang alur dan formulir. ;; Uji coba dengan kasus simulasi. ;; Presentasikan kepada wali kelas. || “Melapor dengan benar adalah wujud cinta pada keadilan.”
+game: Jalan Menuju Keadilan || 🛡️ || rocket || Luncurkan roket keadilan dengan menjawab benar soal upaya perlindungan dan penegakan hukum. || Negara hukum ;; Preventif dan represif ;; Lembaga perlindungan
+g1: Indonesia negara hukum menurut Pasal … || 1 ayat 3 || 1 ayat 1 || 2 ayat 1
+g1: Menghakimi pelaku beramai-ramai disebut … || main hakim sendiri || mediasi || musyawarah
+g1: Prinsip negara hukum menuntut semua orang … || sama di hadapan hukum || dibedakan menurut jabatan || bebas dari aturan
+g1: Peradilan yang bebas berarti hakim memutus … || tanpa tekanan pihak mana pun || sesuai perintah pejabat || sesuai suara terbanyak warga
+g1: Pelaku kejahatan tetap memiliki hak untuk … || diadili secara adil || dihukum tanpa sidang || dihakimi massa
+g2: Kampanye anti-kekerasan termasuk upaya … || preventif || represif || hiburan
+g2: Penangkapan pelaku oleh polisi termasuk upaya … || represif || preventif || pencegahan
+g2: Tim pencegahan kekerasan di sekolah disingkat … || TPPK || KPU || BPK
+g2: Penuntutan dilakukan oleh … || jaksa || polisi || hakim
+g2: Putusan perkara dijatuhkan oleh … || hakim || jaksa || panitera
+g3: Lembaga yang mengawasi perlindungan anak adalah … || KPAI || LPSK || Ombudsman
+g3: Saksi yang terancam dapat meminta perlindungan … || LPSK || BI || KPU
+g3: Pengaduan pungutan liar di layanan publik disampaikan ke … || Ombudsman || KPAI || BMKG
+g3: Dugaan pelanggaran HAM dilaporkan ke … || Komnas HAM || Bawaslu || BPK
+g3: Siswa korban perundungan sebaiknya pertama melapor kepada … || wali kelas atau guru BK || orang tak dikenal || media sosial saja
+info: Perlindungan Hukum || ⚖️:Dasar:Pasal 1 ayat 3 ;; 🧱:Preventif:mencegah ;; 🚨:Represif:menindak ;; 🏢:Lembaga:Komnas HAM, KPAI, LPSK || Tanpa main hakim sendiri
+flow: Menangani Pelanggaran Hak || io:Input: satu kasus pelanggaran ;; p:Lindungi dan dampingi korban ;; d:Apakah masih bisa dicegah agar tidak terulang?|Rancang langkah preventif ;; p:Laporkan kepada pihak atau lembaga yang berwenang ;; p:Kawal proses sampai selesai ;; io:Output: hak warga terlindungi
