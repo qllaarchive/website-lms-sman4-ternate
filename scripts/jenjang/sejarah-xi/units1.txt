@@ -1,0 +1,257 @@
+## 1
+meta: sem=1 | el=1 | emoji=⛵ | model=PBL | mode=read | tp=F.1.1
+title: Kedatangan Bangsa Barat ke Nusantara
+desc: Menganalisis motif, rute, dan proses kedatangan bangsa Barat, terutama Portugis dan Spanyol yang tiba di Ternate dan Tidore.
+tt: Narasi sejarah lokal – kedatangan Portugis di Ternate
+mt: Cengkih yang Mengundang Dunia
+text: Pada abad ke-15, cengkih hanya tumbuh di pulau-pulau kecil Maluku Utara seperti Ternate, Tidore, Moti, Makian, dan Bacan. Di Eropa harganya sangat mahal, sehingga para pedagang ingin mendatangi sumbernya langsung. Jatuhnya Konstantinopel ke tangan Turki Usmani pada 1453 membuat jalur dagang lama semakin sulit, lalu bangsa Eropa memulai [[penjelajahan samudra]].¶Portugis menaklukkan Malaka pada 1511. Sekitar setahun kemudian, Francisco Serrão tiba di Ternate dan diterima Sultan Bayanullah. Spanyol datang dari arah timur dan berlabuh di Tidore pada 1521. Motif mereka sering diringkas dengan [[3G]]: [[gold]] (kekayaan), [[glory]] (kejayaan), dan [[gospel]] (penyebaran agama).¶Persaingan Portugis dan Spanyol di Maluku akhirnya diselesaikan dengan [[Perjanjian Saragosa]] tahun 1529.
+focus: Penjelajahan samudra = pelayaran bangsa Eropa mencari jalur laut langsung ke daerah penghasil rempah ;; 3G = gold, glory, dan gospel: kekayaan, kejayaan, dan penyebaran agama ;; Perjanjian Saragosa = perjanjian 1529 yang mengakhiri persaingan Portugis dan Spanyol di Maluku
+fex: Vasco da Gama tiba di Kalikut 1498 ;; Portugis mencari cengkih Maluku ;; Spanyol mundur ke Filipina
+quiz: Rempah dari Maluku Utara yang paling dicari bangsa Eropa pada abad ke-16 adalah … || cengkih || kopi || teh || tebu || Cengkih hanya tumbuh di pulau-pulau Maluku Utara.
+quiz: Bangsa Barat pertama yang tiba di Ternate adalah … || Portugis || Spanyol || Belanda || Inggris || Portugis tiba sekitar 1512.
+quiz: Motif gospel berarti … || menyebarkan agama || mencari kekayaan || mencari kejayaan || menjual senjata || Gospel berkaitan dengan penyebaran agama.
+quiz: Peristiwa yang mendorong bangsa Eropa mencari jalur laut ke Asia adalah … || jatuhnya Konstantinopel tahun 1453 || runtuhnya VOC tahun 1799 || Sumpah Pemuda tahun 1928 || letusan Tambora tahun 1815 || Jalur dagang lama makin sulit dilalui.
+quiz: Persaingan Portugis dan Spanyol di Maluku diakhiri dengan … || Perjanjian Saragosa 1529 || Perjanjian Giyanti 1755 || Perjanjian Bongaya 1667 || Perjanjian Linggarjati 1946 || Spanyol lalu memusatkan perhatian ke Filipina.
+task: Buat peta rute pelayaran Portugis dan Spanyol dari Eropa sampai Maluku. Tandai minimal enam tempat persinggahan beserta tahunnya, lalu tulis satu paragraf tentang alasan cengkih Maluku membuat bangsa Eropa berani berlayar sejauh itu.
+disc: Mengapa pulau sekecil Ternate dapat menarik bangsa-bangsa besar dari Eropa pada abad ke-16?
+pem: Di Eropa abad ke-15, cengkih dijual sangat mahal, padahal di Ternate cengkih tumbuh di kebun warga. Apa yang akan dilakukan pedagang Eropa jika tahu dari mana cengkih berasal? || Kapal layar Eropa mendekati Pulau Ternate dengan Gunung Gamalama || sky(#d9f1ff,#f7fcff) + mount(250,160,260,110) + sea(150) + boat(110,170,.6,#a86b3c) + boat(320,175,.45,#c4473a) + txt(200,40,"cengkih = emas?",18,#e0425a) + txt(200,215,"mengapa mereka datang?",14,#14306e)
+lead: Kedatangan bangsa Barat ke Nusantara berawal dari perburuan rempah, terutama cengkih dari Maluku Utara. Untuk memahaminya, kita menelusuri sebab, rute, dan perjumpaan pertama mereka dengan kerajaan-kerajaan di Maluku.
+sec: Latar belakang penjelajahan samudra || Pada abad ke-15 harga rempah di Eropa sangat tinggi karena dipakai sebagai pengawet, bumbu, dan obat. Jatuhnya Konstantinopel ke tangan Turki Usmani pada 1453 membuat perdagangan lewat jalur darat semakin sulit dan mahal. Kemajuan teknologi seperti kompas, peta, dan kapal karavel mendorong bangsa Eropa mencari jalur laut langsung ke daerah penghasil rempah. || 1453 Konstantinopel jatuh → jalur laut dicari
+sec: Motif 3G || Selain kekayaan (*gold*), bangsa Eropa ingin memperoleh kejayaan dan wilayah (*glory*) serta menyebarkan agama (*gospel*). Ketiga motif ini sering muncul bersamaan dan memengaruhi sikap mereka terhadap kerajaan-kerajaan di Nusantara. || gold · glory · gospel
+sec: Portugis di Ternate || Setelah menaklukkan Malaka pada 1511, Portugis mengirim armada ke Maluku. Francisco Serrão tiba di Ternate sekitar 1512 dan menjalin persahabatan dengan Sultan Bayanullah. Portugis kemudian membangun benteng di Ternate dan mulai memaksakan monopoli cengkih. || 1511 Malaka → 1512 Ternate
+sec: Spanyol di Tidore dan Perjanjian Saragosa || Sisa armada ekspedisi Magelhaens tiba di Tidore pada 1521 dan bersekutu dengan Sultan Tidore. Persaingan Portugis dan Spanyol diselesaikan melalui Perjanjian Saragosa (1529): Maluku menjadi wilayah pengaruh Portugis, sedangkan Spanyol memusatkan perhatian ke Filipina. || 1521 Spanyol di Tidore; 1529 Saragosa
+lkpd: Menelusuri Rute Rempah ke Ternate || 60 menit || Kelompok menerima kartu data pelayaran bangsa Barat yang tercampur. Tugasmu menyusun kronologi, menandai rute di peta, dan menentukan motif setiap penjelajah. ;; Kartu data pelayaran: || Kronologi pelayaran dan motif kedatangan bangsa Barat || Penjelajah;Tahun;Tujuan atau hasil / Bartolomeus Dias;1488;Tanjung Harapan / Vasco da Gama;1498;Kalikut, India / Afonso de Albuquerque;1511;Malaka / Francisco Serrão;1512;… / Sisa armada Magelhaens;1521;…
+proj: Pameran Mini “Jalur Rempah ke Ternate” || Kelompok (3–4 orang) || Mengapa cengkih Ternate mengubah sejarah dunia pada abad ke-16? || Poster atau infografis digital berisi peta rute pelayaran, linimasa minimal 6 peristiwa, dan penjelasan motif 3G dengan contoh dari Maluku. || Kumpulkan minimal tiga sumber tentang kedatangan bangsa Barat. ;; Gambar peta rute Portugis dan Spanyol dari Eropa ke Maluku. ;; Susun linimasa 1453–1529 lengkap dengan tahun dan tempat. ;; Jelaskan motif 3G dengan contoh dari Ternate dan Tidore. ;; Pamerkan karya dan jawab pertanyaan pengunjung. || “1512: Francisco Serrão tiba di Ternate (motif gold: mencari cengkih langsung ke sumbernya).”
+game: Kapal Rempah || ⛵ || rocket || Jawab tantangan tentang penjelajahan samudra dengan tepat agar kapal rempahmu sampai ke Ternate. || Tokoh dan tahun ;; Motif 3G ;; Sebab dan akibat
+g1: Portugis menaklukkan Malaka pada tahun … || 1511 || 1453 || 1602
+g1: Francisco Serrão tiba di Ternate sekitar tahun … || 1512 || 1521 || 1607
+g1: Spanyol tiba di Tidore pada tahun … || 1521 || 1512 || 1575
+g1: Perjanjian Saragosa ditandatangani tahun … || 1529 || 1494 || 1602
+g1: Konstantinopel jatuh ke Turki Usmani tahun … || 1453 || 1511 || 1529
+g2: Mencari kekayaan termasuk motif … || gold || glory || gospel
+g2: Mencari kejayaan dan wilayah termasuk motif … || glory || gold || gospel
+g2: Menyebarkan agama termasuk motif … || gospel || gold || glory
+g2: Membeli cengkih langsung di Ternate menunjukkan motif … || gold || gospel || glory
+g2: Mendirikan benteng dan menguasai wilayah menunjukkan motif … || glory || gospel || gold
+g3: Jatuhnya Konstantinopel menyebabkan … || jalur dagang darat makin sulit || harga cengkih turun || VOC berdiri
+g3: Perjanjian Saragosa menyebabkan … || Spanyol mundur dari Maluku || Portugis meninggalkan Malaka || Belanda menguasai Tidore
+g3: Kompas dan kapal karavel membuat … || pelayaran jauh lebih mudah || rempah tidak dibutuhkan || perdagangan berhenti
+g3: Cengkih hanya tumbuh di Maluku sehingga … || bangsa Eropa berlayar ke Maluku || Eropa menanam cengkih sendiri || harga cengkih sangat murah
+g3: Portugis dan Spanyol bersaing karena … || keduanya ingin menguasai rempah Maluku || keduanya ingin menjajah Eropa || keduanya bersekutu
+info: Jalan Rempah ke Ternate || 🌿:Rempah:cengkih Maluku dicari dunia ;; 🧭:Penjelajahan:kompas, peta, karavel ;; ⛵:Portugis:Ternate sekitar 1512 ;; 🏳️:Spanyol:Tidore 1521 || Motif 3G = gold · glory · gospel · 1529 Perjanjian Saragosa
+flow: Menganalisis Kedatangan Bangsa Barat || io:Input: catatan perjalanan seorang penjelajah ;; p:Tentukan tokoh, tahun, dan tempat tujuan ;; d:Apakah tujuannya mencari rempah?|Periksa motif glory atau gospel ;; p:Hubungkan dengan peristiwa sebelumnya sebagai sebab ;; p:Catat akibatnya bagi kerajaan di Maluku ;; io:Output: kronologi dan analisis motif
+
+## 2
+meta: sem=1 | el=1 | emoji=🏢 | model=PBL | mode=read | tp=F.1.2
+title: VOC dan Monopoli Rempah di Maluku
+desc: Menganalisis berdirinya VOC, hak oktroi, cara VOC memonopoli rempah di Maluku, serta sebab kebangkrutannya.
+tt: Teks eksplanasi sejarah – monopoli cengkih VOC
+mt: Kora-kora di Laut Maluku
+text: Pada 1602 para pedagang Belanda bergabung dalam [[VOC]] agar tidak saling bersaing. Pemerintah Belanda memberi VOC [[hak oktroi]], antara lain hak membentuk tentara, membangun benteng, mencetak uang, dan membuat perjanjian dengan raja-raja. Di Ternate, VOC membangun Benteng Oranje pada 1607.¶Untuk menjaga harga cengkih tetap tinggi di Eropa, VOC menerapkan [[monopoli]]. Produksi cengkih dipusatkan di Ambon, sedangkan pohon cengkih di wilayah lain ditebang melalui [[ekstirpasi]]. Untuk mengawasinya, VOC menjalankan [[pelayaran hongi]] dengan perahu kora-kora.¶Korupsi pegawai, utang yang menumpuk, dan biaya perang membuat VOC bangkrut. VOC dibubarkan pada 31 Desember 1799.
+focus: Hak oktroi = hak istimewa dari pemerintah Belanda yang membuat VOC bertindak seperti negara ;; Monopoli = penguasaan perdagangan oleh satu pihak sehingga harga ditentukan sepihak ;; Ekstirpasi = penebangan pohon rempah yang dianggap berlebih agar harga tetap tinggi
+fex: VOC boleh membentuk tentara ;; Cengkih hanya dijual ke VOC ;; Pohon cengkih di Ternate ditebang
+quiz: VOC didirikan pada tahun … || 1602 || 1512 || 1799 || 1830 || Pedagang Belanda bergabung agar tidak saling bersaing.
+quiz: Hak VOC membentuk tentara dan mencetak uang disebut … || hak oktroi || landrent || tanam paksa || ekstirpasi || Oktroi adalah hak istimewa VOC.
+quiz: Penebangan pohon cengkih yang dianggap berlebih disebut … || ekstirpasi || hongi || verplichte leverantie || rodi || Tujuannya menjaga harga tetap tinggi.
+quiz: Pelayaran hongi bertujuan … || mengawasi monopoli rempah || menyebarkan agama || mengangkut penumpang || mencari pulau baru || Kora-kora memeriksa penanaman dan perdagangan rempah.
+quiz: Penyebab utama VOC dibubarkan adalah … || korupsi dan utang yang menumpuk || rempah tidak laku || Portugis kembali menguasai Maluku || Sumpah Pemuda || VOC bangkrut dan dibubarkan 1799.
+task: Wawancarai petani cengkih atau orang tua di Ternate tentang harga cengkih saat ini dan cara menjualnya. Bandingkan dengan sistem monopoli VOC, lalu tulis laporan singkat tentang perbedaan nasib petani dulu dan sekarang.
+disc: Apakah monopoli rempah VOC menguntungkan masyarakat Maluku? Jelaskan dengan bukti.
+pem: Bayangkan kebun cengkih keluargamu tiba-tiba ditebang petugas karena dianggap terlalu banyak. Mengapa sebuah perusahaan dagang mau menebang barang dagangannya sendiri? || Perahu kora-kora berpatroli di dekat pohon cengkih yang ditebang || sky(#ffe8c7,#fff8ec) + sea(160) + deadtree(90,170,.7) + tree(150,170,.6) + boat(300,175,.6,#a86b3c) + txt(200,40,"ditebang?",20,#e0425a) + txt(200,215,"siapa yang untung?",14,#14306e)
+lead: VOC adalah perusahaan dagang Belanda yang berkuasa seperti negara. Di Maluku, VOC memaksakan monopoli cengkih dan pala, sehingga kehidupan petani dan kerajaan berubah besar.
+sec: Berdirinya VOC || Pada 20 Maret 1602 para pedagang Belanda mendirikan *Vereenigde Oostindische Compagnie* (VOC) agar tidak saling bersaing dan mampu menghadapi Portugis serta Inggris. Pusat kegiatan VOC kemudian dipindahkan ke Batavia pada 1619. || 1602 VOC berdiri; 1619 Batavia
+sec: Hak oktroi || Pemerintah Belanda memberi VOC hak istimewa yang disebut *hak oktroi*: memonopoli perdagangan, membentuk tentara, membangun benteng, mencetak uang, mengangkat pegawai, dan membuat perjanjian dengan raja-raja setempat. || VOC = perusahaan yang bertindak seperti negara
+sec: Monopoli di Maluku || VOC memusatkan penanaman cengkih di Ambon dan meminta raja-raja Maluku Utara menebang cengkih di wilayahnya (*ekstirpasi*) dengan imbalan uang tahunan. Rakyat wajib menjual hasil bumi hanya kepada VOC dengan harga yang ditetapkan VOC. Patroli perahu kora-kora atau *pelayaran hongi* menghukum siapa saja yang melanggar. || ekstirpasi · hongi · harga ditetapkan VOC
+sec: Kebangkrutan VOC || Pada akhir abad ke-18 VOC menanggung utang besar akibat korupsi pegawai, biaya perang, dan persaingan dagang dengan Inggris. VOC dibubarkan pada 31 Desember 1799 dan kekuasaannya diambil alih pemerintah Belanda. || 31 Desember 1799 VOC bubar
+lkpd: Untung-Rugi Monopoli Cengkih || 60 menit || Kelompok berperan sebagai dewan sejarah yang menilai kebijakan VOC. Pelajari data harga berikut, lalu hitung selisih harga dan tentukan siapa yang paling diuntungkan. ;; Data harga cengkih (data latihan): || Selisih harga, pihak yang diuntungkan, dan dampak bagi petani || Pihak;Harga per kuintal (data latihan) / Dibeli VOC dari petani Maluku;10 / Dijual VOC di Amsterdam;170 / Harga pasar bebas di Makassar;60
+proj: Debat Sejarah “VOC: Pedagang atau Penjajah?” || Kelompok (4–5 orang) || Apakah VOC lebih tepat disebut perusahaan dagang atau penjajah? || Naskah argumen dan rekaman debat 10 menit dengan minimal tiga bukti sejarah dari tiap pihak. || Bagi kelas menjadi pihak pro dan kontra. ;; Kumpulkan bukti tentang hak oktroi, monopoli, ekstirpasi, dan hongi. ;; Susun argumen pembuka, sanggahan, dan penutup. ;; Laksanakan debat dengan moderator. ;; Tulis refleksi tentang sudut pandang yang paling kuat. || “VOC membangun benteng dan tentara, sehingga tindakannya melebihi perusahaan dagang biasa.”
+game: Patroli Hongi || 🛶 || duel || Adu cepat menjawab tentang VOC dan monopoli rempah sebelum kora-kora lawan mendahului. || Istilah VOC ;; Tahun penting ;; Dampak monopoli
+g1: Hak istimewa VOC disebut … || hak oktroi || landrent || cultuurstelsel
+g1: Penebangan pohon rempah berlebih disebut … || ekstirpasi || hongi || romusha
+g1: Patroli perahu kora-kora disebut … || pelayaran hongi || ekstirpasi || kerja rodi
+g1: VOC hanya membolehkan rakyat menjual rempah kepada … || VOC || Inggris || Portugis
+g1: Pusat penanaman cengkih yang ditetapkan VOC adalah … || Ambon || Ternate || Batavia
+g2: VOC berdiri pada tahun … || 1602 || 1799 || 1512
+g2: Benteng Oranje di Ternate dibangun tahun … || 1607 || 1602 || 1529
+g2: Pusat VOC dipindahkan ke Batavia tahun … || 1619 || 1607 || 1830
+g2: VOC dibubarkan pada tahun … || 1799 || 1811 || 1602
+g2: Jatuhnya Konstantinopel terjadi tahun … || 1453 || 1602 || 1799
+g3: Harga dari VOC sangat rendah sehingga petani … || makin miskin || makin kaya || berhenti membayar pajak
+g3: Ekstirpasi menyebabkan … || produksi cengkih Maluku Utara menurun || cengkih makin murah di Eropa || VOC bangkrut seketika
+g3: Korupsi pegawai menyebabkan … || VOC menanggung utang besar || VOC makin kaya || Portugis kembali
+g3: Hak oktroi menyebabkan VOC … || bertindak seperti negara || hanya berdagang kain || kehilangan tentara
+g3: Monopoli VOC bertujuan … || menjaga harga rempah tetap tinggi || menurunkan harga rempah || membagi keuntungan dengan rakyat
+info: VOC Menguasai Rempah || 🏢:VOC:berdiri 1602 ;; 📜:Hak oktroi:tentara, uang, perjanjian ;; 🪓:Ekstirpasi:pohon cengkih ditebang ;; 🛶:Hongi:patroli kora-kora || Monopoli = harga ditentukan VOC · 1607 Benteng Oranje · 1799 VOC bubar
+flow: Menilai Kebijakan VOC || io:Input: satu kebijakan VOC di Maluku ;; p:Catat tujuan kebijakan menurut VOC ;; d:Apakah rakyat bebas memilih pembeli?|Catat bentuk paksaan dan hukumannya ;; p:Hitung untung-rugi bagi petani dan VOC ;; p:Bandingkan dengan perdagangan bebas ;; io:Output: penilaian adil atau tidaknya kebijakan
+
+## 3
+meta: sem=1 | el=1 | emoji=🛤️ | model=DL | mode=read | tp=F.1.3
+title: Hindia Belanda dan Tanam Paksa
+desc: Membandingkan kebijakan Daendels, Raffles, Tanam Paksa, dan sistem ekonomi liberal beserta dampaknya bagi rakyat.
+tt: Teks eksplanasi sejarah – kebijakan pemerintah kolonial
+mt: Jalan Raya dan Kebun Paksa
+text: Setelah VOC bubar, wilayah Nusantara dikuasai langsung pemerintah kolonial. Gubernur Jenderal Daendels (1808–1811) membangun jalan raya Anyer–Panarukan sepanjang kira-kira 1.000 km dengan [[kerja rodi]]. Ketika Inggris berkuasa, Raffles (1811–1816) memperkenalkan [[landrent]] atau sewa tanah.¶Pada 1830 Van den Bosch menerapkan [[Tanam Paksa]]. Petani wajib menanam tanaman ekspor seperti kopi, tebu, dan nila di sebagian tanahnya lalu menyerahkannya kepada pemerintah. Banyak penyimpangan terjadi sehingga kelaparan melanda Cirebon, Demak, dan Grobogan pada 1840-an.¶Kritik dari kaum liberal di Belanda, termasuk buku Max Havelaar karya Multatuli, mendorong lahirnya [[Undang-Undang Agraria]] 1870 yang membuka Hindia Belanda bagi perkebunan swasta.
+focus: Kerja rodi = kerja paksa tanpa upah untuk proyek pemerintah kolonial ;; Landrent = sistem sewa tanah yang dibayar rakyat kepada pemerintah pada masa Raffles ;; Tanam Paksa = kewajiban petani menanam tanaman ekspor untuk pemerintah kolonial sejak 1830
+fex: Jalan Anyer–Panarukan ;; Petani membayar sewa tanah ;; Sawah ditanami tebu dan kopi
+quiz: Jalan raya Anyer–Panarukan dibangun pada masa … || Daendels || Raffles || Van den Bosch || Van Deventer || Dibangun dengan kerja rodi.
+quiz: Sistem sewa tanah diperkenalkan oleh … || Raffles || Daendels || Van den Bosch || Multatuli || Raffles memerintah 1811–1816.
+quiz: Tanam Paksa mulai diterapkan pada tahun … || 1830 || 1808 || 1870 || 1901 || Penggagasnya Van den Bosch.
+quiz: Buku Max Havelaar ditulis oleh … || Multatuli || Raffles || Daendels || Van Deventer || Multatuli adalah nama samaran Eduard Douwes Dekker.
+quiz: Undang-Undang Agraria 1870 menandai dimulainya … || sistem ekonomi liberal || Tanam Paksa || monopoli VOC || Politik Etis || Perkebunan swasta mulai masuk.
+task: Buat tabel perbandingan empat kebijakan kolonial (Daendels, Raffles, Tanam Paksa, dan sistem liberal). Isi kolom tokoh, tahun, isi kebijakan, dampak bagi rakyat, dan pendapat kelompokmu tentang kebijakan yang paling memberatkan.
+disc: Mengapa aturan Tanam Paksa yang tertulis tampak ringan tetapi kenyataannya sangat memberatkan rakyat?
+pem: Seorang petani diberi tahu: “Sebagian sawahmu harus ditanami tebu untuk pemerintah.” Jika sawah itu satu-satunya sumber makanan keluarganya, apa yang akan terjadi? || Petani di sawah dengan tebu dan karung kopi || sky(#fff6e0,#fffdf6) + ground(170,#b9d98a) + person(120,170,.9) + tree(260,170,.6,#6aa84f) + bag(320,165) + txt(200,40,"sawah untuk siapa?",18,#e0425a) + txt(200,215,"Tanam Paksa 1830",14,#14306e)
+lead: Setelah VOC dibubarkan, pemerintah kolonial berganti-ganti kebijakan untuk mengeruk keuntungan dari Nusantara. Setiap kebijakan membawa beban berbeda bagi rakyat.
+sec: Masa Daendels || Herman Willem Daendels (1808–1811) diutus untuk mempertahankan Jawa dari Inggris. Ia membangun jalan raya Anyer–Panarukan sepanjang kira-kira 1.000 km memakai kerja rodi, sehingga banyak pekerja meninggal karena kelelahan dan penyakit. || 1808–1811 · jalan raya pos · kerja rodi
+sec: Masa Raffles || Thomas Stamford Raffles memerintah atas nama Inggris (1811–1816). Ia menerapkan sistem sewa tanah (*landrent*) dengan anggapan semua tanah milik pemerintah, sehingga rakyat wajib membayar sewa. Raffles juga menulis buku *The History of Java*. || 1811–1816 · landrent
+sec: Tanam Paksa || Pada 1830 Van den Bosch memberlakukan *cultuurstelsel*. Aturannya, petani menanam tanaman ekspor di seperlima tanahnya, tetapi dalam praktik banyak tanah dan tenaga yang diambil lebih besar. Kelaparan di Cirebon, Demak, dan Grobogan menjadi bukti penderitaan rakyat. || aturan seperlima tanah ↔ praktik lebih berat
+sec: Sistem ekonomi liberal || Kritik kaum liberal dan buku *Max Havelaar* (1860) mendorong penghapusan Tanam Paksa secara bertahap. Undang-Undang Agraria 1870 membuka jalan bagi pengusaha swasta menyewa tanah untuk perkebunan, tetapi rakyat tetap menjadi buruh berupah rendah. || 1870 UU Agraria → perkebunan swasta
+lkpd: Aturan dan Kenyataan Tanam Paksa || 60 menit || Kelompok membandingkan aturan Tanam Paksa dengan laporan pelaksanaannya di sebuah desa. Hitung selisihnya dan simpulkan apakah aturan dijalankan. ;; Data sebuah desa di Jawa (data latihan): || Selisih aturan dan kenyataan beserta dampaknya bagi petani || Komponen;Aturan;Kenyataan di desa (data latihan) / Tanah untuk tanaman ekspor;seperlima (20%);setengah (50%) / Hari kerja untuk pemerintah;66 hari per tahun;120 hari per tahun / Gagal panen ditanggung;pemerintah;petani
+proj: Koran Sejarah “Suara Petani 1840” || Kelompok (3–4 orang) || Bagaimana kebijakan kolonial abad ke-19 memengaruhi kehidupan petani? || Koran dinding atau koran digital 2 halaman berisi berita utama, wawancara imajiner yang berdasar fakta, infografis kebijakan, dan tajuk rencana. || Pilih satu kebijakan: kerja rodi, landrent, Tanam Paksa, atau sistem liberal. ;; Kumpulkan fakta dari minimal tiga sumber. ;; Tulis berita utama dengan 5W1H. ;; Buat infografis perbandingan aturan dan kenyataan. ;; Tulis tajuk rencana berisi pendapat kelompok. || “Grobogan, 1849 — Ribuan warga kelaparan setelah sawah ditanami tebu untuk pemerintah.”
+game: Lorong Kebijakan || 🛤️ || escape || Pecahkan teka-teki kebijakan kolonial untuk membuka pintu demi pintu menuju kebebasan. || Tokoh kebijakan ;; Istilah ;; Dampak
+g1: Pembangun jalan raya Anyer–Panarukan adalah … || Daendels || Raffles || Van den Bosch
+g1: Pencetus sistem sewa tanah adalah … || Raffles || Daendels || Van Deventer
+g1: Penggagas Tanam Paksa adalah … || Van den Bosch || Raffles || Daendels
+g1: Penulis Max Havelaar adalah … || Multatuli || Raffles || Van den Bosch
+g1: Daendels memerintah pada tahun … || 1808–1811 || 1811–1816 || 1830–1870
+g2: Kerja paksa tanpa upah disebut … || kerja rodi || landrent || ekstirpasi
+g2: Sistem sewa tanah disebut … || landrent || cultuurstelsel || oktroi
+g2: Istilah Belanda untuk Tanam Paksa adalah … || cultuurstelsel || landrent || hongi
+g2: Undang-undang yang membuka perkebunan swasta adalah … || UU Agraria 1870 || UU Tanam Paksa 1830 || Hak oktroi 1602
+g2: Tanaman ekspor masa Tanam Paksa antara lain … || kopi, tebu, dan nila || padi dan jagung || sagu dan ubi
+g3: Kerja rodi membuat banyak pekerja … || meninggal karena kelelahan || mendapat upah besar || menjadi pegawai
+g3: Penyimpangan Tanam Paksa menyebabkan … || kelaparan di beberapa daerah || rakyat makin makmur || VOC berdiri lagi
+g3: Kritik kaum liberal menyebabkan … || Tanam Paksa dihapus bertahap || jalan raya dibangun || Raffles berkuasa
+g3: UU Agraria 1870 menyebabkan … || perkebunan swasta berkembang || petani bebas pajak || monopoli VOC kembali
+g3: Daendels membangun jalan raya karena … || ingin mempertahankan Jawa dari Inggris || ingin menghapus rodi || ingin membantu petani
+info: Kebijakan Kolonial Abad ke-19 || 🛤️:Daendels:jalan raya, kerja rodi ;; 📃:Raffles:sewa tanah ;; 🌾:Tanam Paksa:1830, Van den Bosch ;; 🏭:Sistem liberal:UU Agraria 1870 || Aturan tertulis belum tentu sama dengan kenyataan · Max Havelaar 1860
+flow: Membandingkan Aturan dan Kenyataan || io:Input: satu kebijakan kolonial ;; p:Tuliskan isi aturan resminya ;; p:Kumpulkan data pelaksanaannya di lapangan ;; d:Apakah kenyataan sama dengan aturan?|Catat bentuk penyimpangan dan korbannya ;; p:Simpulkan dampaknya bagi rakyat ;; io:Output: penilaian kebijakan berdasarkan bukti
+
+## 4
+meta: sem=1 | el=1 | emoji=🏰 | model=IL | mode=read | tp=F.1.4
+title: Dampak Penjajahan dan Jejaknya di Ternate
+desc: Mengevaluasi dampak penjajahan bangsa Barat dalam bidang sosial, politik, ekonomi, budaya, dan iptek, serta peninggalannya di Ternate.
+tt: Laporan lawatan sejarah – benteng-benteng di Ternate
+mt: Lawatan ke Benteng Oranje
+text: Kelas XI-2 melakukan lawatan sejarah ke Benteng Oranje yang dibangun VOC pada 1607. Pemandu menjelaskan bahwa benteng itu pernah menjadi pusat kegiatan VOC di Maluku sebelum Batavia berkembang. Murid mencatat bahwa penjajahan meninggalkan [[dampak]] di berbagai bidang.¶Dalam bidang ekonomi, rakyat kehilangan kebebasan berdagang karena [[monopoli]]. Dalam bidang politik, kekuasaan sultan makin dibatasi melalui perjanjian. Dalam bidang budaya, kata-kata seperti sepatu, meja, dan jendela berasal dari bahasa Portugis. Penjajahan juga membawa [[iptek]] seperti percetakan dan sistem irigasi, tetapi manfaatnya lebih banyak dinikmati penjajah.¶Di Ternate, benteng-benteng seperti Tolukko, Kastela, dan Oranje menjadi [[peninggalan]] yang mengingatkan kita pada masa itu.
+focus: Dampak = akibat suatu peristiwa dalam berbagai bidang kehidupan ;; Peninggalan = benda, bangunan, atau tradisi yang tersisa dari masa lalu ;; Akulturasi = perpaduan budaya tanpa menghilangkan budaya asli
+fex: Kata sepatu dan jendela ;; Benteng Oranje di Ternate ;; Musik keroncong
+quiz: Benteng yang dibangun VOC di Ternate pada 1607 adalah … || Benteng Oranje || Benteng Duurstede || Benteng Rotterdam || Benteng Marlborough || Oranje pernah menjadi pusat VOC di Maluku.
+quiz: Kata sepatu dan meja berasal dari bahasa … || Portugis || Inggris || Jepang || Arab || Contoh dampak budaya penjajahan.
+quiz: Dampak penjajahan dalam bidang politik adalah … || kekuasaan raja makin dibatasi || harga rempah naik || munculnya musik keroncong || masuknya percetakan || Perjanjian membatasi kedaulatan raja.
+quiz: Contoh dampak dalam bidang iptek adalah … || percetakan dan irigasi || hilangnya kebebasan berdagang || adu domba || ekstirpasi || Teknologi baru masuk, tetapi manfaatnya terbatas bagi rakyat.
+quiz: Letusan Tambora 1815 tercatat memengaruhi … || iklim dunia || jalur VOC saja || Sumpah Pemuda || Perjanjian Saragosa || Tahun 1816 dikenal sebagai tahun tanpa musim panas.
+task: Lakukan lawatan (langsung atau virtual) ke salah satu benteng di Ternate. Catat bentuk bangunan, tahun pembangunan menurut papan informasi, dan fungsinya dulu dan kini. Tulis laporan dengan foto dan daftar sumber.
+disc: Apakah penjajahan hanya membawa dampak buruk? Timbang dengan bukti dari minimal tiga bidang kehidupan.
+pem: Benteng tua di Ternate kini menjadi tempat wisata dan swafoto. Ratusan tahun lalu, benteng itu dibangun untuk menguasai perdagangan cengkih. Apa yang berubah dan apa yang tetap dari makna sebuah benteng? || Benteng tua di tepi laut dengan pengunjung || sky(#d9f1ff,#f7fcff) + sea(165) + fort(200,160,.6) + person(320,175,.6) + txt(200,40,"dulu menguasai, kini dikunjungi",15,#14306e) + txt(200,215,"apa maknanya?",14,#e0425a)
+lead: Penjajahan bangsa Barat berlangsung ratusan tahun dan meninggalkan dampak di hampir semua bidang kehidupan. Sebagian dampak masih dapat kita lihat di sekitar kita, termasuk di Ternate.
+sec: Dampak ekonomi dan politik || Rakyat kehilangan kebebasan berdagang karena monopoli dan kewajiban menyerahkan hasil bumi. Kekuasaan raja-raja dibatasi melalui perjanjian, dan politik adu domba (*devide et impera*) memecah persatuan kerajaan. || monopoli · perjanjian · adu domba
+sec: Dampak sosial dan budaya || Masyarakat dibagi berdasarkan golongan, dengan golongan Eropa di lapisan atas. Di sisi lain terjadi akulturasi: kata-kata Portugis dan Belanda masuk ke bahasa Indonesia, musik keroncong berkembang, dan agama Kristen menyebar di beberapa daerah. || sepatu, meja, jendela (Portugis); kantor, sekolah (Belanda)
+sec: Dampak iptek dan lingkungan || Penjajah membawa percetakan, sistem irigasi, rumah sakit, dan rel kereta api, tetapi pemanfaatannya terutama untuk kepentingan kolonial. Catatan masa itu juga merekam letusan Tambora (1815) yang mengubah iklim dunia sehingga 1816 disebut tahun tanpa musim panas. || 1815 Tambora → 1816 tahun tanpa musim panas
+sec: Jejak di Ternate || Benteng Kastela dibangun Portugis mulai 1522, Benteng Tolukko dan Kalamata dibangun Portugis pada abad ke-16, dan Benteng Oranje dibangun VOC pada 1607. Kini benteng-benteng itu menjadi cagar budaya dan sumber belajar sejarah. || Kastela 1522 · Oranje 1607
+lkpd: Memetakan Dampak Penjajahan || 60 menit || Kelompok menerima kartu temuan dari lawatan ke benteng dan bacaan sejarah. Kelompokkan setiap temuan ke dalam bidang dampak, lalu tentukan dampak positif atau negatif. ;; Kartu temuan: || Pengelompokan dampak penjajahan menurut bidang dan sifatnya || Temuan;Bidang;Positif atau negatif / Petani wajib menjual cengkih kepada VOC;…;… / Kata sepatu dan meja dipakai sehari-hari;budaya;… / Sultan menandatangani perjanjian yang membatasi kekuasaannya;politik;negatif / Jaringan irigasi dibangun di Jawa;…;…
+proj: Pemandu Wisata Sejarah Benteng || Kelompok (3–4 orang) || Bagaimana benteng di Ternate dapat menceritakan dampak penjajahan kepada wisatawan? || Video pemandu wisata 3–5 menit atau brosur lipat tentang satu benteng di Ternate, lengkap dengan sejarah, dampak penjajahan, dan pesan pelestarian. || Pilih satu benteng: Tolukko, Kalamata, Kastela, atau Oranje. ;; Kumpulkan informasi dari papan informasi, juru pelihara, dan buku. ;; Tulis naskah pemandu berisi sejarah dan dampak penjajahan. ;; Rekam video atau desain brosur. ;; Tayangkan dan minta masukan teman. || “Benteng ini dibangun untuk menguasai cengkih. Hari ini, ia mengingatkan kita bahwa kekayaan alam harus dikelola untuk rakyat.”
+game: Penjelajah Benteng || 🏰 || rocket || Jawab pertanyaan tentang dampak penjajahan untuk membuka setiap ruangan benteng. || Bidang dampak ;; Peninggalan ;; Menimbang dampak
+g1: Monopoli perdagangan termasuk dampak bidang … || ekonomi || budaya || iptek
+g1: Pembatasan kekuasaan sultan termasuk dampak bidang … || politik || ekonomi || iptek
+g1: Kata pinjaman dari bahasa Portugis termasuk dampak bidang … || budaya || politik || ekonomi
+g1: Percetakan dan irigasi termasuk dampak bidang … || iptek || politik || ekonomi
+g1: Pembagian golongan masyarakat termasuk dampak bidang … || sosial || iptek || ekonomi
+g2: Benteng Oranje dibangun oleh … || VOC || Portugis || Spanyol
+g2: Benteng Kastela mulai dibangun tahun … || 1522 || 1607 || 1799
+g2: Kata jendela berasal dari bahasa … || Portugis || Jepang || Inggris
+g2: Kata kantor berasal dari bahasa … || Belanda || Portugis || Spanyol
+g2: Musik yang berkembang dari pengaruh Portugis adalah … || keroncong || dangdut || jaipong
+g3: Dampak yang lebih dinikmati penjajah adalah … || hasil perkebunan dan pajak || kebebasan berdagang rakyat || naiknya harga cengkih petani
+g3: Adu domba menyebabkan … || persatuan kerajaan melemah || perdagangan bebas || harga cengkih tinggi bagi petani
+g3: Letusan Tambora 1815 menyebabkan … || iklim dunia berubah || VOC berdiri || Tanam Paksa dihapus
+g3: Melestarikan benteng bermanfaat karena … || menjadi sumber belajar sejarah || mengembalikan monopoli || menghapus sejarah
+g3: Akulturasi berarti … || perpaduan budaya tanpa menghilangkan budaya asli || budaya asli hilang || menolak semua budaya asing
+info: Jejak Penjajahan || 💰:Ekonomi:monopoli dan pajak ;; 🏛️:Politik:kuasa raja dibatasi ;; 🎻:Budaya:bahasa, keroncong ;; 🏰:Peninggalan:Kastela 1522, Oranje 1607 || Dampak ditimbang dari banyak bidang · Tambora 1815 mengubah iklim dunia
+flow: Mengevaluasi Dampak Penjajahan || io:Input: satu peninggalan atau peristiwa masa penjajahan ;; p:Tentukan bidang dampaknya ;; d:Apakah rakyat ikut menikmati manfaatnya?|Catat sebagai dampak negatif bagi rakyat ;; p:Bandingkan dengan keadaan sebelum penjajahan ;; p:Tentukan nilai yang dapat dipetik ;; io:Output: penilaian dampak yang berimbang
+
+## 5
+meta: sem=1 | el=2 | emoji=⚔️ | model=PBL | mode=read | tp=F.2.1
+title: Perlawanan Rakyat Maluku
+desc: Menganalisis perlawanan Sultan Khairun, Sultan Baabullah, Sultan Nuku, dan Pattimura terhadap Portugis dan VOC serta nilai kepahlawanannya.
+tt: Biografi singkat – Sultan Baabullah
+mt: Lima Tahun Mengepung Benteng
+text: Pada 1570, Sultan Khairun dibunuh di dalam benteng Portugis di Ternate ketika diundang untuk berunding. Putranya, Sultan [[Baabullah]], bersumpah mengusir Portugis. Ia menghimpun rakyat Ternate dan sekutu di berbagai pulau, lalu mengepung benteng Portugis selama kira-kira lima tahun.¶Pada 1575 Portugis menyerah dan meninggalkan Ternate. Di bawah Baabullah, Ternate menguasai banyak pulau di timur Nusantara. Perlawanan rakyat Maluku berlanjut melawan VOC. Sultan [[Nuku]] dari Tidore memimpin perlawanan dari akhir abad ke-18 sampai wafat pada 1805, sedangkan Thomas Matulessy atau [[Pattimura]] merebut Benteng Duurstede di Saparua pada 1817.¶Nilai yang dapat diteladani dari mereka adalah [[keberanian]], persatuan, dan kesetiaan pada tanah air.
+focus: Sultan Baabullah = Sultan Ternate yang mengusir Portugis pada 1575 dan menjadi Pahlawan Nasional ;; Sultan Nuku = Sultan Tidore yang melawan VOC dengan siasat perang laut dan diplomasi ;; Pattimura = pemimpin perlawanan rakyat Saparua terhadap Belanda pada 1817
+fex: Portugis pergi dari Ternate 1575 ;; Merebut kembali Tidore 1797 ;; Benteng Duurstede 1817
+quiz: Sultan Ternate yang dibunuh Portugis pada 1570 adalah … || Sultan Khairun || Sultan Baabullah || Sultan Nuku || Sultan Bayanullah || Pembunuhan ini memicu perlawanan besar.
+quiz: Portugis menyerah dan meninggalkan Ternate pada tahun … || 1575 || 1570 || 1512 || 1607 || Setelah dikepung kira-kira lima tahun.
+quiz: Sultan Tidore yang melawan VOC hingga wafat pada 1805 adalah … || Sultan Nuku || Sultan Baabullah || Sultan Khairun || Pattimura || Nuku dikenal dengan siasat laut dan diplomasinya.
+quiz: Benteng yang direbut pasukan Pattimura pada 1817 adalah … || Benteng Duurstede || Benteng Oranje || Benteng Kastela || Benteng Tolukko || Benteng itu berada di Saparua.
+quiz: Nilai utama yang dapat diteladani dari Sultan Baabullah adalah … || keberanian dan persatuan || mementingkan diri sendiri || menyerah pada penjajah || memecah belah rakyat || Ia menyatukan banyak pulau melawan Portugis.
+task: Tulis biografi singkat (300–400 kata) salah satu pahlawan Maluku: Sultan Baabullah, Sultan Nuku, Pattimura, atau Martha Christina Tiahahu. Sertakan latar belakang perlawanan, jalannya perlawanan, hasilnya, satu kutipan sumber, dan nilai yang kamu teladani.
+disc: Mengapa perlawanan Sultan Baabullah berhasil mengusir Portugis, sedangkan banyak perlawanan lain gagal?
+pem: Seorang ayah diundang berunding, tetapi dibunuh di tempat perundingan. Apa yang mungkin dirasakan dan dilakukan anaknya, terutama jika ia seorang pemimpin rakyat? || Benteng yang dikepung pasukan dengan perahu || sky(#ffe3d1,#fff6ef) + sea(165) + fort(210,160,.55) + boat(80,175,.5,#a86b3c) + boat(340,178,.45,#a86b3c) + flags(60) + txt(200,215,"5 tahun dikepung",14,#e0425a)
+lead: Rakyat Maluku tidak tinggal diam menghadapi penjajah. Dari Ternate, Tidore, sampai Saparua, para pemimpin menghimpun rakyat untuk mempertahankan kedaulatan dan kebebasan berdagang.
+sec: Sultan Khairun dan Sultan Baabullah || Sultan Khairun menentang monopoli Portugis dan dibunuh pada 1570. Sultan Baabullah lalu memimpin perlawanan, mengepung benteng Portugis, dan memaksa Portugis menyerah pada 1575. Pemerintah menetapkannya sebagai Pahlawan Nasional pada 2020. || 1570 Khairun dibunuh → 1575 Portugis menyerah
+sec: Sultan Nuku dari Tidore || Sultan Nuku menolak campur tangan VOC dalam urusan Kesultanan Tidore. Ia memimpin perlawanan dari wilayah Halmahera, Seram, dan Papua, memadukan perang laut dengan diplomasi, termasuk menjalin hubungan dengan Inggris. Ia berhasil memulihkan kedudukannya di Tidore dan wafat pada 1805. || perang laut + diplomasi
+sec: Pattimura dan Martha Christina Tiahahu || Pada Mei 1817 rakyat Saparua di bawah Thomas Matulessy (Pattimura) merebut Benteng Duurstede karena menolak kerja paksa dan tekanan Belanda. Martha Christina Tiahahu ikut berjuang di usia remaja. Pattimura ditangkap dan dihukum mati di Ambon pada Desember 1817. || 1817 Saparua · Duurstede
+sec: Nilai kepahlawanan || Perlawanan rakyat Maluku mengajarkan keberanian, persatuan antarpulau, kesetiaan pada tanah air, dan kecerdikan dalam berdiplomasi. Nilai ini dapat diwujudkan hari ini dengan menjaga persatuan dan memajukan daerah. || berani · bersatu · cerdik
+lkpd: Peta Perlawanan Rakyat Maluku || 60 menit || Kelompok menerima kartu tokoh perlawanan di Maluku. Lengkapi tabel, tandai lokasinya di peta, dan bandingkan strategi para tokoh. ;; Kartu tokoh: || Kelengkapan tabel, ketepatan lokasi, dan perbandingan strategi perlawanan || Tokoh;Lawan;Waktu;Lokasi utama / Sultan Baabullah;Portugis;1570–1575;Ternate / Sultan Nuku;VOC;…;Tidore, Halmahera, Seram / Pattimura;Belanda;1817;… / Martha Christina Tiahahu;Belanda;1817;…
+proj: Galeri Pahlawan Maluku || Kelompok (3–4 orang) || Bagaimana pahlawan Maluku dapat menginspirasi pemuda Ternate hari ini? || Poster tokoh atau video monolog 3 menit tentang satu pahlawan Maluku, berisi biografi, perjuangan, sumber, dan pesan untuk pemuda masa kini. || Pilih satu tokoh perlawanan Maluku. ;; Kumpulkan informasi dari buku, situs resmi, atau kunjungan ke kedaton dan makam. ;; Susun linimasa hidup tokoh. ;; Buat poster atau rekam monolog. ;; Pamerkan dan jelaskan nilai yang diteladani. || “Aku Baabullah. Ayahku dibunuh saat berunding, tetapi aku memilih menyatukan pulau-pulau untuk merebut kembali tanah kami.”
+game: Laskar Kora-kora || 🛶 || duel || Kalahkan lawan dengan menjawab cepat pertanyaan tentang pahlawan Maluku. || Tokoh ;; Peristiwa dan tahun ;; Nilai perjuangan
+g1: Pengusir Portugis dari Ternate adalah … || Sultan Baabullah || Sultan Nuku || Pattimura
+g1: Sultan yang dibunuh Portugis pada 1570 adalah … || Sultan Khairun || Sultan Baabullah || Sultan Nuku
+g1: Sultan Tidore yang melawan VOC adalah … || Sultan Nuku || Sultan Khairun || Sultan Baabullah
+g1: Nama asli Pattimura adalah … || Thomas Matulessy || Francisco Serrão || Van den Bosch
+g1: Pejuang remaja perempuan dari Maluku adalah … || Martha Christina Tiahahu || Cut Nyak Dhien || Kartini
+g2: Portugis menyerah di Ternate pada tahun … || 1575 || 1570 || 1817
+g2: Pattimura merebut Benteng Duurstede tahun … || 1817 || 1575 || 1805
+g2: Sultan Nuku wafat pada tahun … || 1805 || 1817 || 1570
+g2: Benteng Duurstede berada di … || Saparua || Ternate || Tidore
+g2: Sultan Baabullah ditetapkan Pahlawan Nasional tahun … || 2020 || 1975 || 2005
+g3: Keberhasilan Baabullah terutama karena … || menyatukan rakyat banyak pulau || bersekutu dengan Portugis || menyerah lebih dulu
+g3: Siasat Sultan Nuku memadukan … || perang laut dan diplomasi || tanam paksa dan rodi || monopoli dan ekstirpasi
+g3: Pattimura melawan karena … || menolak kerja paksa dan tekanan Belanda || ingin menjadi pegawai VOC || mendukung monopoli
+g3: Nilai yang diteladani dari pahlawan Maluku adalah … || keberanian dan persatuan || sikap egois || menyerah pada keadaan
+g3: Pembunuhan Sultan Khairun menyebabkan … || perlawanan rakyat Ternate makin besar || Portugis makin kuat selamanya || Ternate bersekutu dengan Portugis
+info: Pahlawan dari Timur || 👑:Baabullah:usir Portugis 1575 ;; 🌊:Nuku:perang laut & diplomasi ;; 🏹:Pattimura:Duurstede 1817 ;; 🌺:Tiahahu:pejuang remaja || Nilai: berani · bersatu · cerdik · cinta tanah air
+flow: Menganalisis Sebuah Perlawanan || io:Input: kisah perlawanan seorang tokoh ;; p:Tentukan tokoh, lawan, waktu, dan tempat ;; p:Cari latar belakang atau sebab perlawanan ;; d:Apakah perlawanan berhasil?|Cari penyebab kegagalannya ;; p:Rumuskan nilai yang dapat diteladani ;; io:Output: analisis perlawanan yang utuh
+
+## 6
+meta: sem=1 | el=2 | emoji=🗡️ | model=DL | mode=read | tp=F.2.2
+title: Perlawanan Rakyat di Berbagai Daerah
+desc: Membandingkan perlawanan Padri, Diponegoro, Aceh, Banjar, dan Bali serta menjelaskan ciri dan sebab kegagalan perlawanan sebelum abad ke-20.
+tt: Teks perbandingan sejarah – perlawanan di Nusantara
+mt: Patok di Tanah Tegalrejo
+text: Pada 1825 pemerintah kolonial memasang patok jalan yang melewati makam leluhur Pangeran [[Diponegoro]] di Tegalrejo. Peristiwa itu memicu perang besar yang berlangsung sampai 1830. Diponegoro memakai siasat [[perang gerilya]], sedangkan Belanda membangun banyak benteng kecil dengan siasat [[Benteng Stelsel]].¶Di Sumatra Barat, Perang Padri (1803–1838) yang semula pertentangan kaum adat dan kaum Padri berubah menjadi perlawanan bersama terhadap Belanda. Di Aceh, perang panjang terjadi sejak 1873 dengan tokoh Teuku Umar dan Cut Nyak Dhien.¶Banyak perlawanan akhirnya dipadamkan karena Belanda menjalankan [[devide et impera]], senjata yang tidak seimbang, dan perjuangan yang masih bersifat kedaerahan.
+focus: Perang gerilya = siasat menyerang tiba-tiba lalu menghilang ke tempat persembunyian ;; Benteng Stelsel = siasat Belanda membangun benteng di setiap daerah yang dikuasai untuk mempersempit gerak lawan ;; Devide et impera = politik adu domba untuk memecah persatuan lawan
+fex: Siasat Diponegoro di hutan ;; Siasat Belanda di Jawa ;; Belanda membantu kaum adat
+quiz: Perang Diponegoro berlangsung pada tahun … || 1825–1830 || 1803–1838 || 1873–1904 || 1570–1575 || Dipicu pemasangan patok di Tegalrejo.
+quiz: Siasat Belanda membangun benteng di setiap wilayah yang dikuasai disebut … || Benteng Stelsel || devide et impera || pelayaran hongi || tanam paksa || Tujuannya mempersempit gerak pasukan Diponegoro.
+quiz: Perang Padri semula merupakan pertentangan antara … || kaum adat dan kaum Padri || Aceh dan Belanda || Portugis dan Spanyol || VOC dan Inggris || Kemudian kedua kaum bersatu melawan Belanda.
+quiz: Tokoh perempuan dalam Perang Aceh adalah … || Cut Nyak Dhien || Martha Christina Tiahahu || Kartini || Dewi Sartika || Ia berjuang bersama Teuku Umar.
+quiz: Salah satu sebab kegagalan perlawanan sebelum abad ke-20 adalah … || perjuangan masih bersifat kedaerahan || rakyat tidak berani || tidak ada pemimpin || Belanda tidak punya senjata || Belum ada persatuan nasional.
+task: Buat tabel perbandingan minimal empat perlawanan daerah (tokoh, waktu, sebab, strategi, hasil). Tambahkan satu paragraf kesimpulan tentang ciri perlawanan sebelum abad ke-20 dan pelajaran untuk persatuan Indonesia.
+disc: Jika para pejuang dari berbagai daerah bersatu sejak abad ke-19, apakah hasilnya akan berbeda? Jelaskan alasanmu.
+pem: Bayangkan sebuah jalan baru dibangun tepat melewati makam kakek-nenekmu tanpa meminta izin keluarga. Bagaimana perasaanmu, dan apa yang akan kamu lakukan? || Patok jalan di depan makam dan rumah tradisional || sky(#fff6e0,#fffdf6) + ground(170,#c9d99a) + house(110,170,.7) + rock(250,172,.6) + tree(330,170,.6) + txt(200,40,"patok jalan",18,#e0425a) + txt(200,215,"Tegalrejo 1825",14,#14306e)
+lead: Perlawanan terhadap penjajah terjadi hampir di seluruh Nusantara. Dengan membandingkannya, kita dapat menemukan pola: sebab yang mirip, strategi yang beragam, dan sebab kegagalan yang sama.
+sec: Perang Padri dan Perang Diponegoro || Perang Padri (1803–1838) di Sumatra Barat dipimpin antara lain oleh Tuanku Imam Bonjol. Perang Diponegoro (1825–1830) di Jawa memakai siasat gerilya; Belanda membalas dengan Benteng Stelsel dan akhirnya menangkap Diponegoro melalui tipu daya perundingan di Magelang pada 1830. || Padri 1803–1838 · Diponegoro 1825–1830
+sec: Perang Aceh || Perang Aceh dimulai 1873 dan berlangsung puluhan tahun. Teuku Umar sempat berpura-pura bekerja sama dengan Belanda untuk mendapatkan senjata. Belanda memakai saran Snouck Hurgronje untuk memahami masyarakat Aceh dan memecah perlawanan. || mulai 1873 · Teuku Umar · Cut Nyak Dhien
+sec: Perlawanan Banjar dan Bali || Perang Banjar (mulai 1859) dipimpin Pangeran Antasari karena Belanda mencampuri pergantian takhta. Di Bali, perlawanan puputan seperti Jagaraga (1849) dan Badung (1906) menunjukkan tekad bertempur sampai titik darah penghabisan. || Banjar 1859 · puputan Bali
+sec: Ciri dan sebab kegagalan || Perlawanan sebelum abad ke-20 umumnya bersifat kedaerahan, bergantung pada pemimpin, dan memakai senjata tradisional. Belanda unggul dalam persenjataan serta memanfaatkan adu domba. Pengalaman ini mendorong lahirnya perjuangan yang lebih terorganisasi pada abad ke-20. || kedaerahan · bergantung pemimpin · kalah senjata
+lkpd: Tabel Perbandingan Perlawanan || 60 menit || Kelompok menerima potongan data empat perlawanan. Lengkapi tabel dan temukan kesamaan sebab serta perbedaan strategi. ;; Data perlawanan: || Kelengkapan tabel dan ketepatan kesimpulan tentang pola perlawanan || Perlawanan;Tokoh;Waktu;Siasat / Padri;Tuanku Imam Bonjol;1803–1838;… / Diponegoro;Pangeran Diponegoro;…;gerilya / Aceh;Teuku Umar, Cut Nyak Dhien;mulai 1873;… / Banjar;Pangeran Antasari;mulai 1859;…
+proj: Peta Digital Perlawanan Nusantara || Kelompok (3–4 orang) || Apa kesamaan dan perbedaan perlawanan rakyat di berbagai daerah? || Peta digital atau peta dinding berisi minimal enam perlawanan dengan tokoh, tahun, sebab, dan hasil, dilengkapi analisis pola dalam satu halaman. || Pilih enam perlawanan dari wilayah berbeda, termasuk satu dari Maluku. ;; Kumpulkan data dari minimal tiga sumber. ;; Tandai lokasi dan isi keterangan pada peta. ;; Analisis kesamaan sebab dan perbedaan strategi. ;; Presentasikan kesimpulan tentang pentingnya persatuan. || “Perang Diponegoro dan Perang Padri sama-sama dipadamkan melalui tipu daya perundingan.”
+game: Arena Strategi || 🗡️ || escape || Pecahkan teka-teki strategi perang untuk keluar dari benteng musuh. || Tokoh dan daerah ;; Siasat ;; Sebab kegagalan
+g1: Pemimpin Perang Padri adalah … || Tuanku Imam Bonjol || Pangeran Antasari || Teuku Umar
+g1: Pemimpin perlawanan di Banjar adalah … || Pangeran Antasari || Pangeran Diponegoro || Tuanku Imam Bonjol
+g1: Pejuang Aceh yang berpura-pura bekerja sama dengan Belanda adalah … || Teuku Umar || Diponegoro || Antasari
+g1: Perang Diponegoro terjadi di … || Jawa || Sumatra Barat || Aceh
+g1: Puputan Badung terjadi di … || Bali || Kalimantan || Aceh
+g2: Siasat Diponegoro adalah … || perang gerilya || benteng stelsel || tanam paksa
+g2: Siasat Belanda melawan Diponegoro adalah … || Benteng Stelsel || pelayaran hongi || landrent
+g2: Politik adu domba disebut … || devide et impera || cultuurstelsel || oktroi
+g2: Puputan berarti … || bertempur sampai titik darah penghabisan || berunding damai || menyerah tanpa syarat
+g2: Ahli yang menyarankan cara memecah perlawanan Aceh adalah … || Snouck Hurgronje || Daendels || Raffles
+g3: Perlawanan sebelum abad ke-20 gagal karena … || masih bersifat kedaerahan || rakyat tidak berani || tidak punya pemimpin
+g3: Pemasangan patok di Tegalrejo menyebabkan … || Perang Diponegoro || Perang Padri || Perang Aceh
+g3: Penangkapan Diponegoro terjadi melalui … || tipu daya perundingan || pertempuran laut || pemberontakan tentara
+g3: Campur tangan Belanda dalam takhta Banjar menyebabkan … || Perang Banjar || Puputan Badung || Perang Padri
+g3: Pengalaman kegagalan perlawanan daerah mendorong … || perjuangan yang lebih terorganisasi || penghapusan sekolah || kembalinya VOC
+info: Perlawanan dari Barat ke Timur || 🕌:Padri:1803–1838 ;; 🐎:Diponegoro:1825–1830 ;; 🌧️:Aceh:mulai 1873 ;; 🛡️:Banjar & Bali:Antasari, puputan || Gagal karena kedaerahan, kalah senjata, dan adu domba
+flow: Membandingkan Dua Perlawanan || io:Input: data dua perlawanan rakyat ;; p:Catat tokoh, waktu, dan tempat keduanya ;; p:Bandingkan sebab perlawanan ;; d:Apakah siasatnya sama?|Catat perbedaan siasat dan alasannya ;; p:Bandingkan hasil dan sebab kegagalan ;; io:Output: kesimpulan pola perlawanan

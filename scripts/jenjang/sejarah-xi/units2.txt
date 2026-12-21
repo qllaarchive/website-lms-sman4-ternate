@@ -1,0 +1,257 @@
+## 7
+meta: sem=2 | el=3 | emoji=📚 | model=DL | mode=read | tp=F.3.1
+title: Politik Etis dan Kaum Terpelajar
+desc: Menjelaskan latar belakang, isi, dan penyimpangan Politik Etis serta peran pendidikan dalam melahirkan kaum terpelajar Indonesia.
+tt: Teks eksplanasi sejarah – politik balas budi
+mt: Utang Kehormatan
+text: Pada 1899 Conrad Theodore van Deventer menulis artikel berjudul “Een Eereschuld” atau utang kehormatan. Ia berpendapat Belanda berutang budi kepada rakyat Hindia yang telah bekerja keras selama Tanam Paksa. Pada 1901 Ratu Wilhelmina mengumumkan [[Politik Etis]] dengan tiga program: [[irigasi]], [[edukasi]], dan [[emigrasi]].¶Dalam pelaksanaannya, irigasi lebih banyak mengairi perkebunan, sekolah hanya terbuka bagi sebagian kecil anak, dan emigrasi sering menjadikan rakyat kuli kontrak di perkebunan. Namun, pendidikan modern melahirkan [[kaum terpelajar]] seperti para pelajar STOVIA dan R.A. Kartini.¶Kaum terpelajar inilah yang kemudian sadar bahwa nasib bangsanya hanya dapat diubah melalui organisasi dan persatuan.
+focus: Politik Etis = politik balas budi pemerintah kolonial sejak 1901 dengan program irigasi, edukasi, dan emigrasi ;; Kaum terpelajar = golongan bumiputra yang mendapat pendidikan modern dan memelopori pergerakan ;; Penyimpangan = pelaksanaan kebijakan yang berbeda dari tujuan awalnya
+fex: Sekolah dan irigasi sejak 1901 ;; Pelajar STOVIA ;; Irigasi untuk perkebunan
+quiz: Artikel “Een Eereschuld” ditulis oleh … || Van Deventer || Van den Bosch || Daendels || Raffles || Artikel itu terbit pada 1899.
+quiz: Tiga program Politik Etis adalah … || irigasi, edukasi, dan emigrasi || monopoli, hongi, dan ekstirpasi || rodi, landrent, dan tanam paksa || gold, glory, dan gospel || Dikenal sebagai Trilogi Van Deventer.
+quiz: Contoh penyimpangan program irigasi adalah … || air lebih banyak mengalir ke perkebunan || semua sawah rakyat terairi || irigasi tidak dibangun sama sekali || irigasi hanya di Eropa || Kepentingan perkebunan diutamakan.
+quiz: Dampak positif Politik Etis bagi bangsa Indonesia adalah … || lahirnya kaum terpelajar || hilangnya kuli kontrak || hapusnya penjajahan || harga cengkih naik || Kaum terpelajar memelopori pergerakan.
+quiz: Tokoh perempuan yang memperjuangkan pendidikan melalui surat-suratnya adalah … || R.A. Kartini || Cut Nyak Dhien || Martha Christina Tiahahu || Laksamana Malahayati || Surat-suratnya dibukukan sebagai Habis Gelap Terbitlah Terang.
+task: Cari data sejarah sekolah tertua di daerahmu atau sekolah orang tuamu dahulu. Bandingkan kesempatan sekolah pada masa Politik Etis dengan kesempatan sekolah saat ini, lalu tulis refleksi tentang arti pendidikan bagi kemajuan bangsa.
+disc: Mengapa Politik Etis yang dibuat untuk kepentingan kolonial justru melahirkan orang-orang yang melawan penjajahan?
+pem: Pada awal abad ke-20, hanya sebagian kecil anak bumiputra yang bisa bersekolah. Apa yang bisa dilakukan seorang anak yang beruntung bisa sekolah bagi teman-teman sekampungnya? || Anak sekolah membawa buku di depan sekolah kolonial || sky(#e8f3ff,#f9fcff) + ground(175,#cfe3a8) + house(120,172,.8,#fff1d6,#7a5c3e) + person(260,175,.8,#ffffff,#22304f) + book(320,150,.7) + txt(200,40,"sekolah untuk siapa?",18,#e0425a) + txt(200,215,"Politik Etis 1901",14,#14306e)
+lead: Awal abad ke-20 menjadi titik balik. Politik Etis yang semula untuk kepentingan kolonial membuka pintu pendidikan, dan dari pintu itulah lahir para pemikir pergerakan kebangsaan.
+sec: Latar belakang Politik Etis || Kritik terhadap penderitaan rakyat selama Tanam Paksa dan sistem liberal semakin kuat di Belanda. Van Deventer menyebut Belanda memiliki utang kehormatan, dan pada 1901 Ratu Wilhelmina mengumumkan kebijakan untuk meningkatkan kesejahteraan rakyat Hindia. || 1899 Een Eereschuld → 1901 Politik Etis
+sec: Program dan penyimpangannya || Irigasi lebih banyak mengairi perkebunan swasta. Edukasi diberikan terbatas, terutama bagi anak golongan atas dan untuk mencetak pegawai rendahan. Emigrasi memindahkan penduduk Jawa ke luar Jawa, tetapi banyak yang menjadi kuli kontrak di perkebunan Sumatra. || program ≠ kenyataan
+sec: Lahirnya kaum terpelajar || Sekolah seperti STOVIA (sekolah dokter bumiputra) mempertemukan pelajar dari berbagai daerah. Mereka membaca surat kabar, berdiskusi, dan menyadari ketidakadilan kolonial. R.A. Kartini menyuarakan pentingnya pendidikan bagi perempuan. || STOVIA · Kartini
+sec: Dari pendidikan ke pergerakan || Kaum terpelajar memahami bahwa perlawanan bersenjata yang bersifat kedaerahan tidak cukup. Mereka memilih jalan baru: membentuk organisasi modern yang berpikir untuk seluruh bangsa. || pena dan organisasi sebagai alat perjuangan
+lkpd: Data Sekolah Masa Politik Etis || 60 menit || Kelompok menganalisis data siswa sekolah bumiputra di sebuah karesidenan pada awal abad ke-20. Hitung perbandingannya dengan jumlah anak usia sekolah, lalu simpulkan apakah program edukasi sudah adil. ;; Data sebuah karesidenan (data latihan): || Ketepatan perhitungan dan kesimpulan tentang keadilan program edukasi || Tahun;Anak usia sekolah (ribu);Bersekolah (ribu) / 1905;400;12 / 1915;450;27 / 1925;500;45
+proj: Surat untuk Kartini || Individu atau berpasangan || Apa arti pendidikan bagi kemajuan bangsa dulu dan sekarang? || Surat balasan imajiner untuk R.A. Kartini (400–500 kata) atau video surat 3 menit yang membandingkan kesempatan pendidikan masa Politik Etis dan masa kini, lengkap dengan data. || Baca kutipan surat-surat Kartini dari sumber tepercaya. ;; Kumpulkan data pendidikan masa Politik Etis. ;; Kumpulkan data pendidikan di Maluku Utara saat ini. ;; Tulis surat yang membandingkan keduanya. ;; Bacakan dan tutup dengan rencana belajarmu. || “Ibu Kartini, kini di Ternate anak perempuan dan laki-laki duduk di kelas yang sama.”
+game: Pena Pergerakan || 🖋️ || rocket || Jawab pertanyaan tentang Politik Etis untuk mengisi tinta pena perjuangan. || Tokoh dan istilah ;; Program dan penyimpangan ;; Sebab dan akibat
+g1: Penulis “Een Eereschuld” adalah … || Van Deventer || Multatuli || Raffles
+g1: Ratu yang mengumumkan Politik Etis adalah … || Wilhelmina || Juliana || Victoria
+g1: Sekolah dokter bumiputra disebut … || STOVIA || HBS || ELS
+g1: Politik Etis diumumkan pada tahun … || 1901 || 1830 || 1870
+g1: Tokoh emansipasi perempuan dari Jepara adalah … || R.A. Kartini || Cut Nyak Dhien || Dewi Sartika
+g2: Program pengairan disebut … || irigasi || emigrasi || edukasi
+g2: Program pendidikan disebut … || edukasi || irigasi || emigrasi
+g2: Program pemindahan penduduk disebut … || emigrasi || irigasi || edukasi
+g2: Penyimpangan emigrasi menjadikan rakyat … || kuli kontrak perkebunan || pegawai tinggi || pemilik tanah
+g2: Penyimpangan irigasi mengutamakan … || perkebunan || sawah rakyat || pelabuhan
+g3: Kritik atas Tanam Paksa menyebabkan … || lahirnya Politik Etis || berdirinya VOC || Perang Diponegoro
+g3: Pendidikan modern menyebabkan … || lahirnya kaum terpelajar || hilangnya bahasa daerah || naiknya harga cengkih
+g3: Kaum terpelajar memilih berjuang lewat … || organisasi modern || perang kedaerahan saja || monopoli dagang
+g3: Sekolah yang terbatas menyebabkan … || sedikit anak bumiputra bersekolah || semua anak bersekolah || sekolah gratis untuk semua
+g3: STOVIA berperan sebagai … || tempat bertemunya pelajar dari berbagai daerah || pusat perdagangan rempah || benteng VOC
+info: Politik Balas Budi || 💧:Irigasi:untuk perkebunan ;; 📖:Edukasi:terbatas, lahir kaum terpelajar ;; 🚢:Emigrasi:kuli kontrak ;; 🖋️:Kaum terpelajar:STOVIA, Kartini || 1899 Een Eereschuld · 1901 Politik Etis · pendidikan → pergerakan
+flow: Menilai Sebuah Kebijakan Kolonial || io:Input: satu program Politik Etis ;; p:Tuliskan tujuan resmi program ;; p:Kumpulkan data pelaksanaannya ;; d:Apakah rakyat bumiputra paling diuntungkan?|Catat pihak yang paling diuntungkan ;; p:Temukan dampak tak terduga bagi pergerakan ;; io:Output: penilaian program yang berimbang
+
+## 8
+meta: sem=2 | el=3 | emoji=🌅 | model=PBL | mode=read | tp=F.3.2
+title: Organisasi Pergerakan Awal
+desc: Membandingkan tujuan, tokoh, dan sifat Budi Utomo, Sarekat Islam, Indische Partij, dan Muhammadiyah, serta makna Hari Kebangkitan Nasional.
+tt: Teks perbandingan – organisasi pergerakan awal
+mt: Pagi di Gedung STOVIA
+text: Pada 20 Mei 1908 para pelajar STOVIA yang dipimpin Sutomo mendirikan [[Budi Utomo]], terinspirasi gagasan dr. Wahidin Sudirohusodo tentang dana pendidikan. Tanggal itu kini diperingati sebagai [[Hari Kebangkitan Nasional]].¶Pada 1912 lahir beberapa organisasi lain. [[Sarekat Islam]] di bawah H.O.S. Tjokroaminoto berkembang dari perkumpulan pedagang batik dan menarik anggota dalam jumlah sangat besar. [[Indische Partij]] yang didirikan Tiga Serangkai menjadi partai politik pertama yang terang-terangan menuntut kemerdekaan. Muhammadiyah yang didirikan K.H. Ahmad Dahlan bergerak di bidang pendidikan, kesehatan, dan dakwah.¶Meskipun tujuannya berbeda, organisasi-organisasi ini memperkenalkan cara berjuang baru: berorganisasi secara modern.
+focus: Budi Utomo = organisasi modern pertama yang didirikan pelajar STOVIA pada 20 Mei 1908 ;; Sarekat Islam = organisasi yang berawal dari perkumpulan pedagang dan berkembang menjadi organisasi massa terbesar masanya ;; Indische Partij = partai politik pertama yang menuntut kemerdekaan Hindia, didirikan Tiga Serangkai pada 1912
+fex: 20 Mei 1908 ;; Tjokroaminoto, 1912 ;; Tiga Serangkai, 1912
+quiz: Budi Utomo didirikan pada tanggal … || 20 Mei 1908 || 28 Oktober 1928 || 25 Desember 1912 || 18 November 1912 || Kini diperingati sebagai Hari Kebangkitan Nasional.
+quiz: Tokoh yang memimpin Sarekat Islam sejak 1912 adalah … || H.O.S. Tjokroaminoto || Sutomo || Ki Hajar Dewantara || K.H. Ahmad Dahlan || Sarekat Islam berkembang pesat di bawah pimpinannya.
+quiz: Tiga Serangkai pendiri Indische Partij adalah … || Douwes Dekker, Cipto Mangunkusumo, dan Suwardi Suryaningrat || Sukarno, Hatta, dan Sjahrir || Sutomo, Wahidin, dan Gunawan || Tjokroaminoto, Samanhudi, dan Agus Salim || Suwardi Suryaningrat kemudian dikenal sebagai Ki Hajar Dewantara.
+quiz: Muhammadiyah bergerak terutama di bidang … || pendidikan, kesehatan, dan dakwah || politik radikal || perdagangan rempah || militer || Didirikan K.H. Ahmad Dahlan di Yogyakarta.
+quiz: Persamaan organisasi pergerakan awal adalah … || memakai cara berjuang lewat organisasi modern || semuanya partai politik || semuanya bergerak di bidang dagang || semuanya didirikan tahun 1928 || Cara perjuangan berubah dari senjata ke organisasi.
+task: Buat kartu profil empat organisasi pergerakan awal (tahun, tokoh, tujuan, bidang, sifat). Lalu tulis satu paragraf tentang organisasi yang menurutmu paling berpengaruh dan alasannya.
+disc: Mengapa tanggal berdirinya Budi Utomo dijadikan Hari Kebangkitan Nasional, padahal organisasi ini awalnya hanya bergerak di bidang pendidikan dan budaya?
+pem: Hari ini kamu ingin mengubah sesuatu di sekolahmu, misalnya kebersihan kantin. Apakah lebih berhasil jika berjuang sendiri atau membentuk kelompok dengan aturan dan pengurus yang jelas? || Para pelajar berkumpul di depan gedung sekolah || sky(#fff1d6,#fffaf0) + sun(330,55,22) + ground(175,#d8e6b0) + house(200,172,.9,#ffffff,#c4473a) + person(110,178,.7) + person(150,178,.7,#e0425a) + person(290,178,.7,#2f7a42) + txt(200,215,"20 Mei 1908",14,#14306e)
+lead: Setelah lahir kaum terpelajar, perjuangan memasuki babak baru. Mereka mendirikan organisasi modern dengan anggaran dasar, pengurus, dan anggota, lalu menyebarkan kesadaran sebagai satu bangsa.
+sec: Budi Utomo || Didirikan 20 Mei 1908 oleh pelajar STOVIA seperti Sutomo dan Gunawan Mangunkusumo, terinspirasi dr. Wahidin Sudirohusodo. Budi Utomo bergerak di bidang pendidikan dan kebudayaan, sifatnya moderat, dan anggotanya awalnya kalangan priayi Jawa. || 1908 · pendidikan dan budaya
+sec: Sarekat Islam || Berawal dari Sarekat Dagang Islam yang dirintis Haji Samanhudi untuk melindungi pedagang batik bumiputra. Pada 1912 berganti nama menjadi Sarekat Islam dan di bawah H.O.S. Tjokroaminoto anggotanya mencapai ratusan ribu orang dari berbagai lapisan. || dagang → organisasi massa
+sec: Indische Partij dan Muhammadiyah || Indische Partij (25 Desember 1912) didirikan Douwes Dekker, Cipto Mangunkusumo, dan Suwardi Suryaningrat dengan semboyan Hindia untuk orang Hindia; tulisan “Als ik een Nederlander was” membuat mereka diasingkan. Muhammadiyah (18 November 1912) didirikan K.H. Ahmad Dahlan untuk pendidikan, kesehatan, dan dakwah. || politik radikal · sosial keagamaan
+sec: Makna kebangkitan nasional || Organisasi-organisasi ini menumbuhkan kesadaran bahwa penduduk dari berbagai daerah adalah satu bangsa yang senasib. Cara berjuang berubah dari perlawanan bersenjata kedaerahan menjadi perjuangan terorganisasi yang bersifat nasional. || kedaerahan → nasional
+lkpd: Profil Organisasi Pergerakan || 60 menit || Kelompok menerima potongan informasi tentang empat organisasi pergerakan awal. Lengkapi tabel, lalu kelompokkan organisasi menurut sifat perjuangannya. ;; Data organisasi: || Kelengkapan tabel dan ketepatan pengelompokan sifat organisasi || Organisasi;Tahun;Tokoh;Bidang / Budi Utomo;1908;Sutomo;… / Sarekat Islam;1912;…;ekonomi dan agama / Indische Partij;1912;Tiga Serangkai;… / Muhammadiyah;…;K.H. Ahmad Dahlan;pendidikan dan dakwah
+proj: Pameran “Organisasi Penggerak Bangsa” || Kelompok (3–4 orang) || Bagaimana organisasi pergerakan mengubah cara bangsa Indonesia berjuang? || Pameran kelas berisi poster satu organisasi, kartu tokoh, dan satu kegiatan interaktif (kuis atau teka-teki) untuk pengunjung. || Pilih satu organisasi pergerakan awal. ;; Kumpulkan informasi dari minimal tiga sumber. ;; Buat poster dengan tujuan, tokoh, kegiatan, dan pengaruhnya. ;; Siapkan kegiatan interaktif untuk pengunjung. ;; Tulis refleksi tentang organisasi siswa di sekolahmu. || “Sarekat Islam membuktikan bahwa rakyat biasa dapat bersatu dalam organisasi modern.”
+game: Duel Organisasi || 🌅 || duel || Adu cepat mengenali organisasi pergerakan dari tokoh, tahun, dan tujuannya. || Tokoh ;; Tahun ;; Tujuan dan sifat
+g1: Pendiri Budi Utomo adalah … || Sutomo || Tjokroaminoto || Ahmad Dahlan
+g1: Pendiri Muhammadiyah adalah … || K.H. Ahmad Dahlan || Sutomo || Douwes Dekker
+g1: Perintis Sarekat Dagang Islam adalah … || Haji Samanhudi || Cipto Mangunkusumo || Wahidin
+g1: Suwardi Suryaningrat dikenal sebagai … || Ki Hajar Dewantara || Sutomo || Tjokroaminoto
+g1: Penggagas dana pendidikan yang menginspirasi Budi Utomo adalah … || dr. Wahidin Sudirohusodo || Van Deventer || Raffles
+g2: Budi Utomo berdiri tahun … || 1908 || 1912 || 1928
+g2: Indische Partij berdiri tahun … || 1912 || 1908 || 1927
+g2: Hari Kebangkitan Nasional diperingati setiap … || 20 Mei || 28 Oktober || 17 Agustus
+g2: Muhammadiyah berdiri di kota … || Yogyakarta || Surabaya || Batavia
+g2: Tulisan “Als ik een Nederlander was” ditulis oleh … || Suwardi Suryaningrat || Sutomo || Tjokroaminoto
+g3: Indische Partij bersifat … || radikal menuntut kemerdekaan || hanya budaya Jawa || hanya perdagangan
+g3: Sarekat Islam memiliki anggota besar karena … || terbuka bagi berbagai lapisan masyarakat || hanya untuk priayi || hanya untuk pelajar
+g3: Tulisan Suwardi menyebabkan Tiga Serangkai … || diasingkan pemerintah kolonial || diangkat menjadi pejabat || mendirikan VOC
+g3: Organisasi modern mengubah perjuangan menjadi … || terorganisasi dan nasional || kedaerahan || bersenjata tradisional
+g3: Budi Utomo awalnya bergerak di bidang … || pendidikan dan kebudayaan || politik radikal || militer
+info: Kebangkitan Nasional || 🌅:Budi Utomo:20 Mei 1908 ;; ☪️:Sarekat Islam:organisasi massa ;; 📣:Indische Partij:Tiga Serangkai ;; 🏫:Muhammadiyah:pendidikan & dakwah || Perjuangan berubah: kedaerahan → organisasi modern yang nasional
+flow: Membandingkan Organisasi Pergerakan || io:Input: profil dua organisasi pergerakan ;; p:Catat tahun, tokoh, dan tujuan masing-masing ;; p:Tentukan bidang perjuangannya ;; d:Apakah sifatnya sama?|Catat perbedaan sifat: moderat atau radikal ;; p:Simpulkan sumbangannya bagi persatuan bangsa ;; io:Output: tabel perbandingan dan kesimpulan
+
+## 9
+meta: sem=2 | el=3 | emoji=🧭 | model=PBL | mode=read | tp=F.3.3
+title: Strategi Kooperatif dan Nonkooperatif
+desc: Membedakan strategi kooperatif dan nonkooperatif organisasi pergerakan beserta contohnya: Perhimpunan Indonesia, PNI, Parindra, dan GAPI.
+tt: Teks argumentasi sejarah – memilih jalan perjuangan
+mt: Indonesia Menggugat
+text: Pada 1927 Sukarno dan kawan-kawan mendirikan Partai Nasional Indonesia (PNI) di Bandung. PNI memilih jalan [[nonkooperatif]]: menolak duduk di Volksraad dan tidak mau bekerja sama dengan pemerintah kolonial. Pada 1929 Sukarno ditangkap, dan pada 1930 ia membacakan pembelaan berjudul [[Indonesia Menggugat]] di pengadilan Bandung.¶Di negeri Belanda, para mahasiswa dalam [[Perhimpunan Indonesia]] seperti Mohammad Hatta juga memperjuangkan kemerdekaan. Setelah pemerintah kolonial makin keras, sebagian organisasi memilih jalan [[kooperatif]], misalnya Parindra dan GAPI, yang memperjuangkan hak rakyat melalui Volksraad.¶Kedua strategi berbeda cara, tetapi tujuannya sama: Indonesia merdeka.
+focus: Kooperatif = strategi perjuangan dengan bekerja sama dengan pemerintah kolonial, misalnya lewat Volksraad ;; Nonkooperatif = strategi perjuangan dengan menolak bekerja sama dengan pemerintah kolonial ;; Volksraad = Dewan Rakyat bentukan pemerintah kolonial yang dibuka pada 1918
+fex: Parindra di Volksraad ;; PNI menolak Volksraad ;; Dibuka 1918
+quiz: PNI didirikan pada tahun … || 1927 || 1908 || 1912 || 1939 || Didirikan di Bandung.
+quiz: Pembelaan Sukarno di pengadilan Bandung berjudul … || Indonesia Menggugat || Een Eereschuld || Max Havelaar || Habis Gelap Terbitlah Terang || Dibacakan pada 1930.
+quiz: Organisasi pelajar Indonesia di negeri Belanda adalah … || Perhimpunan Indonesia || Sarekat Islam || Muhammadiyah || Parindra || Tokohnya antara lain Mohammad Hatta.
+quiz: GAPI terkenal dengan tuntutan … || Indonesia Berparlemen || Hindia untuk Hindia || Indonesia Menggugat || Tanam Paksa dihapus || GAPI dibentuk tahun 1939.
+quiz: Strategi PNI pada masa awal adalah … || nonkooperatif || kooperatif || gerilya || puputan || PNI menolak duduk di Volksraad.
+task: Tulis artikel opini 400 kata berjudul “Jika Aku Pemuda Tahun 1930-an”. Pilih strategi kooperatif atau nonkooperatif, jelaskan alasanmu dengan minimal tiga bukti sejarah, dan sebutkan risiko pilihanmu.
+disc: Apakah strategi kooperatif berarti tidak setia pada perjuangan kemerdekaan? Jelaskan dengan bukti.
+pem: Kepala sekolah menawarkan satu kursi untuk perwakilan siswa dalam rapat, tetapi suara siswa hanya didengar, tidak menentukan. Apakah kamu akan duduk di rapat itu atau menolaknya? || Dua jalan bercabang menuju satu tujuan || sky(#e8f3ff,#f9fcff) + hill(185,#cfe3a8) + person(90,180,.7) + person(310,180,.7,#e0425a) + starrow(200,80,1,true,1.2) + txt(200,40,"satu tujuan",18,#14306e) + txt(200,215,"dua jalan",14,#e0425a)
+lead: Pada 1920-an sampai 1930-an organisasi pergerakan berdebat tentang cara terbaik mencapai kemerdekaan: bekerja sama dengan pemerintah kolonial atau menolak sama sekali.
+sec: Perhimpunan Indonesia || Organisasi mahasiswa di Belanda yang semula bernama Indische Vereeniging (1908) berganti nama menjadi Perhimpunan Indonesia pada 1925. Melalui Manifesto Politik 1925, mereka menegaskan pentingnya persatuan, kemandirian, dan kemerdekaan. || Hatta · Manifesto Politik 1925
+sec: PNI dan jalan nonkooperatif || PNI (1927) dipimpin Sukarno dan menolak bekerja sama dengan pemerintah kolonial. PNI berhasil menarik massa melalui rapat umum. Pada 1929 tokoh-tokohnya ditangkap, dan Sukarno membacakan pidato pembelaan *Indonesia Menggugat* pada 1930. || 1927 PNI · 1930 Indonesia Menggugat
+sec: Jalan kooperatif || Setelah tekanan pemerintah kolonial meningkat pada 1930-an, organisasi seperti Parindra (1935) memilih berjuang melalui Volksraad. Petisi Sutardjo (1936) meminta Hindia diberi pemerintahan sendiri secara bertahap, tetapi ditolak. || Parindra · Petisi Sutardjo
+sec: GAPI dan Indonesia Berparlemen || Pada 1939 organisasi-organisasi bergabung dalam Gabungan Politik Indonesia (GAPI) dan menuntut Indonesia Berparlemen. Persatuan organisasi ini menunjukkan perjuangan semakin matang menjelang Perang Dunia II. || 1939 GAPI
+lkpd: Memilih Jalan Perjuangan || 60 menit || Kelompok berperan sebagai pengurus organisasi pergerakan pada 1936. Gunakan data berikut untuk menimbang untung-rugi strategi kooperatif dan nonkooperatif, lalu putuskan pilihan kelompok. ;; Data situasi 1936 (sebagian data latihan): || Ketepatan analisis untung-rugi dan alasan keputusan || Pertimbangan;Kooperatif;Nonkooperatif / Ruang bersuara;Volksraad;rapat umum dan surat kabar / Risiko dari pemerintah;rendah;penangkapan dan pembuangan / Pengaruh pada keputusan;terbatas;tidak ada / Dukungan massa (data latihan);sedang;tinggi
+proj: Simulasi Sidang Volksraad || Kelompok besar (satu kelas) || Bagaimana pergerakan memperjuangkan hak rakyat melalui jalan kooperatif dan nonkooperatif? || Simulasi sidang 30 menit beserta naskah pidato setiap tokoh dan notulen hasil sidang. || Bagi peran: anggota kooperatif, tokoh nonkooperatif di luar sidang, wartawan, dan pemerintah kolonial. ;; Susun pidato berdasarkan fakta sejarah. ;; Laksanakan sidang tentang Petisi Sutardjo. ;; Wartawan menulis berita hasil sidang. ;; Refleksikan kelebihan dan kekurangan tiap strategi. || “Kami meminta Hindia diberi pemerintahan sendiri dalam sepuluh tahun.”
+game: Dua Jalan || 🧭 || escape || Pilih jawaban tepat tentang strategi pergerakan untuk menemukan jalan menuju tujuan bersama. || Tokoh dan organisasi ;; Kooperatif atau nonkooperatif ;; Sebab dan akibat
+g1: Pendiri PNI tahun 1927 adalah … || Sukarno || Sutomo || Tjokroaminoto
+g1: Tokoh Perhimpunan Indonesia di Belanda adalah … || Mohammad Hatta || Ahmad Dahlan || Samanhudi
+g1: Pendiri Parindra adalah … || dr. Sutomo || Sukarno || Hatta
+g1: Petisi yang meminta pemerintahan sendiri diajukan oleh … || Sutardjo || Sukarno || Douwes Dekker
+g1: Volksraad dibuka pada tahun … || 1918 || 1927 || 1908
+g2: Menolak duduk di Volksraad termasuk strategi … || nonkooperatif || kooperatif || gerilya
+g2: Berjuang melalui Volksraad termasuk strategi … || kooperatif || nonkooperatif || puputan
+g2: PNI pada masa awal memilih strategi … || nonkooperatif || kooperatif || monopoli
+g2: Parindra memilih strategi … || kooperatif || nonkooperatif || gerilya
+g2: GAPI menuntut … || Indonesia Berparlemen || Hindia untuk Hindia || Tanam Paksa
+g3: Penangkapan tokoh PNI pada 1929 menyebabkan … || Sukarno membacakan Indonesia Menggugat || PNI menjadi partai pemerintah || Volksraad ditutup
+g3: Tekanan pemerintah kolonial yang makin keras menyebabkan … || sebagian organisasi memilih jalan kooperatif || semua organisasi bubar || VOC berdiri kembali
+g3: Petisi Sutardjo berakhir dengan … || penolakan pemerintah Belanda || kemerdekaan Indonesia || pembubaran Volksraad
+g3: Persatuan organisasi dalam GAPI menunjukkan … || perjuangan semakin matang || perjuangan berhenti || perpecahan
+g3: Tujuan bersama strategi kooperatif dan nonkooperatif adalah … || Indonesia merdeka || mendukung penjajah || kembali ke kerajaan
+info: Dua Jalan Satu Tujuan || 🎓:Perhimpunan Indonesia:Manifesto 1925 ;; ✊:PNI:nonkooperatif, 1927 ;; 🤝:Parindra:kooperatif ;; 🏛️:GAPI:Indonesia Berparlemen 1939 || Kooperatif = bekerja sama · Nonkooperatif = menolak bekerja sama
+flow: Menimbang Strategi Perjuangan || io:Input: situasi politik pada suatu tahun ;; p:Catat tekanan dari pemerintah kolonial ;; d:Apakah ada ruang aman untuk bersuara di luar dewan?|Pertimbangkan jalan kooperatif lewat Volksraad ;; p:Pilih strategi dan sebutkan risikonya ;; p:Hubungkan dengan tujuan kemerdekaan ;; io:Output: keputusan strategi beserta alasannya
+
+## 10
+meta: sem=2 | el=3 | emoji=🤝 | model=PjBL | mode=read | tp=F.3.4
+title: Sumpah Pemuda 1928
+desc: Menjelaskan latar belakang Kongres Pemuda, isi Sumpah Pemuda, tokohnya, dan relevansinya bagi pemuda masa kini.
+tt: Narasi sejarah – Kongres Pemuda II
+mt: Tiga Ikrar di Jalan Kramat
+text: Pada awal abad ke-20 para pemuda berhimpun dalam organisasi kedaerahan seperti Jong Java, Jong Sumatranen Bond, Jong Ambon, dan Jong Celebes. Setelah [[Kongres Pemuda]] I pada 1926, mereka bertemu lagi di Batavia pada 27–28 Oktober 1928.¶Kongres Pemuda II dipimpin Sugondo Djojopuspito. Pada penutupan kongres, W.R. Supratman memperdengarkan lagu Indonesia Raya dengan biola, lalu para peserta mengikrarkan tiga hal: bertumpah darah yang satu, tanah [[Indonesia]]; berbangsa yang satu, bangsa Indonesia; dan menjunjung [[bahasa persatuan]], bahasa Indonesia. Rumusan itu ditulis Mohammad Yamin.¶Ikrar yang kemudian dikenal sebagai [[Sumpah Pemuda]] menjadi tonggak persatuan bangsa.
+focus: Kongres Pemuda = pertemuan organisasi pemuda dari berbagai daerah pada 1926 dan 1928 ;; Sumpah Pemuda = ikrar 28 Oktober 1928 tentang satu tanah air, satu bangsa, dan bahasa persatuan Indonesia ;; Bahasa persatuan = bahasa Indonesia yang dijunjung untuk mempersatukan suku-suku bangsa
+fex: Batavia, 1926 dan 1928 ;; 28 Oktober 1928 ;; Bahasa Indonesia
+quiz: Kongres Pemuda II berlangsung pada tanggal … || 27–28 Oktober 1928 || 20 Mei 1908 || 17 Agustus 1945 || 1 Juni 1945 || Ikrar diucapkan pada hari terakhir.
+quiz: Lagu Indonesia Raya pertama kali diperdengarkan oleh … || W.R. Supratman || Mohammad Yamin || Sugondo Djojopuspito || Sukarno || Ia memainkannya dengan biola.
+quiz: Perumus naskah Sumpah Pemuda adalah … || Mohammad Yamin || W.R. Supratman || Sutomo || Hatta || Yamin menuliskan rumusan ikrar.
+quiz: Contoh organisasi pemuda kedaerahan adalah … || Jong Ambon || Budi Utomo || PNI || VOC || Organisasi pemuda masih berdasarkan daerah.
+quiz: Isi Sumpah Pemuda yang ketiga adalah … || menjunjung bahasa persatuan, bahasa Indonesia || bertumpah darah yang satu || berbangsa yang satu || setia kepada Pancasila || Bahasa Indonesia sebagai pemersatu.
+task: Rancang kampanye media sosial “Sumpah Pemuda di Sekolahku” berisi tiga unggahan yang menunjukkan cara pemuda Ternate menjaga persatuan, menjunjung bahasa Indonesia, dan menghargai keberagaman.
+disc: Apakah Sumpah Pemuda masih relevan bagi pemuda Ternate di era media sosial? Berikan contoh nyata.
+pem: Di kelasmu ada siswa dari Ternate, Tidore, Makian, Sanana, dan Jawa. Bahasa daerah kalian berbeda. Bahasa apa yang kalian pakai agar semua mengerti, dan sejak kapan bahasa itu menjadi pemersatu? || Pemuda dari berbagai daerah bergandeng tangan || sky(#fff1d6,#fffaf0) + ground(178,#d8e6b0) + person(90,178,.7) + person(150,178,.7,#e0425a,#22304f,#1b130e,#b9825a,true) + person(210,178,.7,#2f7a42) + person(270,178,.7,#f08a2c,#22304f,#1b130e,#b9825a,true) + person(330,178,.7) + txt(200,40,"satu bahasa",18,#14306e) + txt(200,215,"28 Oktober 1928",14,#e0425a)
+lead: Sumpah Pemuda adalah tonggak ketika pemuda dari berbagai daerah memutuskan bersatu sebagai satu bangsa dengan satu tanah air dan bahasa persatuan.
+sec: Dari organisasi kedaerahan || Sejak 1915 berdiri Tri Koro Dharmo yang kemudian menjadi Jong Java, disusul Jong Sumatranen Bond, Jong Ambon, Jong Celebes, dan lainnya. Organisasi ini masih berdasarkan daerah, tetapi mempertemukan pemuda terpelajar. || Jong Java · Jong Ambon · Jong Celebes
+sec: Kongres Pemuda I dan II || Kongres Pemuda I (1926) membahas persatuan. Kongres Pemuda II (27–28 Oktober 1928) di Batavia dipimpin Sugondo Djojopuspito dan diikuti berbagai organisasi pemuda, termasuk Jong Ambon yang diwakili antara lain oleh Johannes Leimena. || 1926 → 1928
+sec: Isi dan tokoh Sumpah Pemuda || Rumusan ikrar ditulis Mohammad Yamin: satu tanah air, satu bangsa, dan menjunjung bahasa persatuan, bahasa Indonesia. W.R. Supratman memperdengarkan lagu Indonesia Raya. Gedung Kramat 106 tempat sidang terakhir kini menjadi Museum Sumpah Pemuda. || Yamin · Supratman · Kramat 106
+sec: Makna bagi masa kini || Sumpah Pemuda mengajarkan bahwa perbedaan suku, agama, dan daerah bukan penghalang persatuan. Pemuda masa kini mewujudkannya dengan menghargai keberagaman, memakai bahasa Indonesia dengan baik, dan menolak ujaran kebencian. || keberagaman = kekuatan
+lkpd: Membaca Daftar Peserta Kongres || 60 menit || Kelompok menganalisis daftar asal organisasi peserta Kongres Pemuda II. Tentukan wilayah yang terwakili dan jelaskan mengapa keberagaman peserta penting bagi lahirnya ikrar persatuan. ;; Daftar organisasi peserta (sebagian): || Ketepatan identifikasi wilayah dan penjelasan makna keberagaman peserta || Organisasi;Asal wilayah / Jong Java;Jawa / Jong Sumatranen Bond;Sumatra / Jong Ambon;… / Jong Celebes;… / Jong Islamieten Bond;organisasi keagamaan
+proj: Kampanye “Sumpah Pemuda di Sekolahku” || Kelompok (3–4 orang) || Bagaimana pemuda Ternate menghidupkan nilai Sumpah Pemuda hari ini? || Tiga unggahan media sosial atau poster digital, satu video pendek 1 menit, dan laporan dampak kampanye (jumlah teman yang terlibat). || Pelajari isi dan makna Sumpah Pemuda dari sumber tepercaya. ;; Tentukan sasaran kampanye di sekolah. ;; Buat tiga karya kampanye sesuai tiga ikrar. ;; Unggah atau pajang karya selama satu minggu. ;; Laporkan tanggapan teman dan refleksi kelompok. || “Kami berbeda pulau, berbeda bahasa ibu, tetapi satu bahasa: bahasa Indonesia.”
+game: Kereta Persatuan || 🚂 || rocket || Jawab pertanyaan tentang Sumpah Pemuda agar kereta persatuan sampai di Kramat 106. || Tokoh dan tempat ;; Isi ikrar ;; Makna persatuan
+g1: Pemimpin Kongres Pemuda II adalah … || Sugondo Djojopuspito || Sukarno || Sutomo
+g1: Perumus naskah Sumpah Pemuda adalah … || Mohammad Yamin || W.R. Supratman || Hatta
+g1: Pencipta lagu Indonesia Raya adalah … || W.R. Supratman || Mohammad Yamin || Ismail Marzuki
+g1: Wakil Jong Ambon yang terkenal adalah … || Johannes Leimena || Sutomo || Tjokroaminoto
+g1: Museum Sumpah Pemuda berada di Jalan … || Kramat 106 || Pegangsaan Timur 56 || Malioboro
+g2: Ikrar pertama Sumpah Pemuda tentang … || tanah air yang satu || bahasa persatuan || bangsa yang satu
+g2: Ikrar kedua Sumpah Pemuda tentang … || bangsa yang satu || tanah air yang satu || bahasa persatuan
+g2: Ikrar ketiga Sumpah Pemuda tentang … || bahasa persatuan || tanah air yang satu || bangsa yang satu
+g2: Kongres Pemuda I diadakan tahun … || 1926 || 1928 || 1908
+g2: Sumpah Pemuda diperingati setiap tanggal … || 28 Oktober || 20 Mei || 10 November
+g3: Organisasi pemuda kedaerahan menyebabkan … || pemuda terpelajar dari banyak daerah saling bertemu || persatuan mustahil || VOC berdiri
+g3: Sumpah Pemuda menyebabkan … || bahasa Indonesia menjadi bahasa persatuan || bahasa daerah dilarang || Jepang datang
+g3: Keberagaman peserta kongres menunjukkan … || persatuan melampaui suku dan daerah || kongres hanya untuk Jawa || pemuda tidak peduli
+g3: Contoh mewujudkan Sumpah Pemuda hari ini adalah … || menghargai teman dari suku lain || mengejek logat teman || menolak bahasa Indonesia
+g3: Lagu Indonesia Raya diperdengarkan dengan … || biola || gitar || piano
+info: Satu Nusa Satu Bangsa || 🏝️:Satu tanah air:Indonesia ;; 🧑‍🤝‍🧑:Satu bangsa:bangsa Indonesia ;; 🗣️:Bahasa persatuan:bahasa Indonesia ;; 🎻:Indonesia Raya:W.R. Supratman || 27–28 Oktober 1928 · Sugondo · Yamin · Kramat 106
+flow: Menghubungkan Sumpah Pemuda dengan Masa Kini || io:Input: satu masalah persatuan di sekolah atau media sosial ;; p:Tentukan ikrar Sumpah Pemuda yang berkaitan ;; d:Apakah masalah itu memecah persatuan?|Catat sebagai contoh baik yang perlu dipertahankan ;; p:Rancang tindakan nyata pemuda ;; p:Sebarkan dengan bahasa Indonesia yang santun ;; io:Output: aksi persatuan di lingkungan sekitar
+
+## 11
+meta: sem=2 | el=3 | emoji=🎌 | model=DL | mode=read | tp=F.3.5
+title: Pendudukan Jepang di Indonesia
+desc: Menganalisis latar belakang kedatangan Jepang, pemerintahan militer, organisasi bentukan Jepang, romusha, dan peristiwa Perang Dunia II di Maluku Utara.
+tt: Teks eksplanasi sejarah – Perang Pasifik dan Morotai
+mt: Pulau Morotai di Tengah Perang
+text: Jepang ingin membangun “Asia Timur Raya” dan membutuhkan minyak serta bahan mentah. Setelah menyerang Pearl Harbor pada Desember 1941, Jepang bergerak ke selatan. Pada 8 Maret 1942 Belanda menyerah di [[Kalijati]], dan Indonesia berada di bawah pemerintahan militer Jepang.¶Jepang membentuk organisasi untuk menarik dukungan rakyat, seperti Gerakan 3A, Putera, dan PETA, tetapi juga mengerahkan [[romusha]] untuk kerja paksa. Rakyat wajib menyerahkan hasil panen sehingga kelaparan terjadi di banyak tempat.¶Maluku Utara menjadi medan perang. Pada September 1944 pasukan Sekutu mendarat di [[Morotai]] dan menjadikannya pangkalan untuk merebut Filipina. Seorang prajurit Jepang, Teruo Nakamura, bahkan bersembunyi di hutan Morotai sampai 1974 karena tidak tahu perang telah usai.
+focus: Pemerintahan militer = pemerintahan yang dijalankan oleh angkatan perang Jepang di wilayah yang didudukinya ;; Romusha = pekerja paksa yang dikerahkan Jepang untuk membangun sarana perang ;; Propaganda = penyebaran gagasan secara terencana untuk memengaruhi sikap rakyat
+fex: Angkatan Laut di Makassar ;; Membangun lapangan terbang ;; Semboyan Gerakan 3A
+quiz: Belanda menyerah kepada Jepang di Kalijati pada … || 8 Maret 1942 || 17 Agustus 1945 || 28 Oktober 1928 || 7 Desember 1941 || Sejak itu Indonesia di bawah pendudukan Jepang.
+quiz: Pekerja paksa masa pendudukan Jepang disebut … || romusha || heiho || seinendan || keibodan || Banyak romusha meninggal karena kerja berat.
+quiz: Gerakan 3A memakai semboyan Jepang sebagai … || cahaya, pelindung, dan pemimpin Asia || pedagang Asia || sahabat Eropa || penjajah Asia || Gerakan ini bertujuan propaganda.
+quiz: Pulau di Maluku Utara yang menjadi pangkalan Sekutu pada 1944 adalah … || Morotai || Ternate || Tidore || Bacan || Sekutu mendarat pada September 1944.
+quiz: Wilayah Indonesia Timur pada masa Jepang dikuasai oleh … || Angkatan Laut Jepang || Angkatan Darat ke-16 || Angkatan Darat ke-25 || pemerintah Belanda || Pusatnya di Makassar.
+task: Wawancarai kakek-nenek atau tetua kampung tentang cerita keluarga masa pendudukan Jepang di Maluku Utara. Bandingkan cerita itu dengan buku sejarah, lalu tulis laporan sejarah lisan lengkap dengan catatan kritik sumber.
+disc: Mengapa Jepang awalnya disambut sebagian rakyat Indonesia, tetapi kemudian dibenci?
+pem: Tentara baru datang dan berkata, “Kami saudara tua, kami datang membebaskan kalian.” Tidak lama kemudian, para pemuda dipaksa bekerja membangun lapangan terbang. Apa yang sebenarnya terjadi? || Pesawat di atas pulau dan lapangan terbang || sky(#ffe3d1,#fff6ef) + sea(165) + mount(280,165,200,80) + palm(80,165,.6) + cloud(120,60,.8) + txt(200,40,"Morotai 1944",18,#14306e) + txt(200,215,"saudara tua?",14,#e0425a)
+lead: Pendudukan Jepang (1942–1945) hanya berlangsung sekitar tiga setengah tahun, tetapi meninggalkan pengalaman pahit sekaligus perubahan besar yang mengantar bangsa Indonesia menuju kemerdekaan.
+sec: Latar belakang kedatangan Jepang || Jepang membutuhkan minyak dan bahan mentah untuk industri dan perangnya. Setelah menyerang Pearl Harbor (Desember 1941), Jepang mendarat di Tarakan pada Januari 1942 dan dengan cepat mengalahkan Belanda yang menyerah di Kalijati pada 8 Maret 1942. || Pearl Harbor 1941 → Kalijati 1942
+sec: Pemerintahan militer || Wilayah Indonesia dibagi tiga: Jawa dan Madura di bawah Angkatan Darat ke-16, Sumatra di bawah Angkatan Darat ke-25, dan Kalimantan serta Indonesia Timur di bawah Angkatan Laut yang berpusat di Makassar. || 3 wilayah militer
+sec: Propaganda dan pengerahan rakyat || Jepang membentuk Gerakan 3A, Putera (dipimpin Empat Serangkai: Sukarno, Hatta, Ki Hajar Dewantara, dan K.H. Mas Mansyur), Jawa Hokokai, serta pasukan PETA dan Heiho. Rakyat juga dipaksa menjadi romusha dan menyerahkan hasil panen. || 3A · Putera · PETA · romusha
+sec: Maluku Utara dalam Perang Pasifik || Halmahera menjadi basis pertahanan Jepang. Pada 15 September 1944 Sekutu mendarat di Morotai untuk membangun pangkalan udara menuju Filipina. Prajurit Jepang Teruo Nakamura bersembunyi di Morotai sampai ditemukan pada 1974. || Morotai 1944 · Nakamura 1974
+lkpd: Membaca Poster Propaganda || 60 menit || Kelompok menganalisis isi poster dan semboyan propaganda Jepang, lalu membandingkannya dengan kenyataan kehidupan rakyat. ;; Data semboyan dan kenyataan: || Ketepatan membedakan propaganda dan kenyataan beserta buktinya || Semboyan atau janji Jepang;Kenyataan / Jepang cahaya Asia;… / Pemuda dilatih untuk membela tanah air;latihan militer untuk kepentingan perang Jepang / Kemakmuran bersama Asia Timur Raya;… / Rakyat menyerahkan padi untuk perjuangan;…
+proj: Museum Mini Perang Pasifik di Maluku Utara || Kelompok (3–4 orang) || Bagaimana Perang Dunia II mengubah kehidupan rakyat Maluku Utara? || Museum mini (fisik atau digital) berisi peta Perang Pasifik, linimasa 1941–1945, kisah lisan keluarga, dan foto atau gambar peninggalan perang di Morotai dan Halmahera. || Kumpulkan informasi tentang Perang Pasifik dan Morotai dari minimal tiga sumber. ;; Wawancarai satu narasumber tentang cerita keluarga masa Jepang. ;; Buat peta dan linimasa 1941–1945. ;; Susun label koleksi dengan keterangan sumber. ;; Pamerkan dan pandu pengunjung. || “1944: Sekutu mendarat di Morotai; pulau kecil ini menjadi pangkalan penting menuju Filipina.”
+game: Sandi Perang || 🎌 || duel || Adu cepat memecahkan sandi tentang pendudukan Jepang di Indonesia. || Peristiwa dan tahun ;; Organisasi bentukan Jepang ;; Maluku Utara dalam perang
+g1: Jepang menyerang Pearl Harbor pada … || Desember 1941 || Maret 1942 || Agustus 1945
+g1: Belanda menyerah di Kalijati pada … || 8 Maret 1942 || 17 Agustus 1945 || 28 Oktober 1928
+g1: Jepang pertama mendarat di Indonesia di … || Tarakan || Ternate || Batavia
+g1: Sekutu mendarat di Morotai pada … || September 1944 || Maret 1942 || Agustus 1945
+g1: Teruo Nakamura ditemukan di Morotai pada … || 1974 || 1945 || 1950
+g2: Organisasi dengan Empat Serangkai adalah … || Putera || Gerakan 3A || Heiho
+g2: Tentara sukarela bentukan Jepang adalah … || PETA || romusha || Volksraad
+g2: Pekerja paksa masa Jepang disebut … || romusha || heiho || priayi
+g2: Pusat Angkatan Laut Jepang di Indonesia Timur adalah … || Makassar || Batavia || Bukittinggi
+g2: Jawa dan Madura dikuasai oleh … || Angkatan Darat ke-16 || Angkatan Darat ke-25 || Angkatan Laut
+g3: Jepang datang ke Indonesia terutama karena … || membutuhkan minyak dan bahan mentah || ingin belajar bahasa Indonesia || membantu Belanda
+g3: Kewajiban menyerahkan hasil panen menyebabkan … || kelaparan di banyak tempat || rakyat makin makmur || harga beras turun
+g3: Sekutu memilih Morotai karena … || dapat menjadi pangkalan menuju Filipina || penghasil minyak terbesar || tempat Sumpah Pemuda
+g3: Propaganda Jepang bertujuan … || menarik dukungan rakyat untuk perang || memerdekakan Indonesia saat itu juga || menghapus PETA
+g3: Kekalahan Belanda di Kalijati menyebabkan … || Indonesia di bawah pemerintahan militer Jepang || VOC berdiri kembali || Tanam Paksa dimulai
+info: Tiga Setengah Tahun || ⚓:Kalijati:8 Maret 1942 ;; 📣:Propaganda:3A, Putera, Hokokai ;; ⛏️:Romusha:kerja paksa ;; ✈️:Morotai:pangkalan Sekutu 1944 || 3 wilayah militer: AD ke-16 · AD ke-25 · Angkatan Laut (Makassar)
+flow: Membedakan Propaganda dan Kenyataan || io:Input: satu semboyan atau janji Jepang ;; p:Tuliskan pesan yang ingin disampaikan ;; p:Cari bukti kehidupan rakyat saat itu ;; d:Apakah kenyataan sesuai dengan janji?|Catat sebagai propaganda dan jelaskan tujuannya ;; p:Simpulkan sikap kritis terhadap informasi ;; io:Output: analisis propaganda berbasis bukti
+
+## 12
+meta: sem=2 | el=3 | emoji=🕊️ | model=PBL | mode=read | tp=F.3.6
+title: Perlawanan dan Dampak Pendudukan Jepang
+desc: Mengevaluasi perlawanan rakyat terhadap Jepang, dampak pendudukan Jepang, dan hubungan kekalahan Jepang dengan jalan menuju proklamasi.
+tt: Teks eksplanasi sejarah – dampak pendudukan Jepang
+mt: Pemberontakan di Blitar
+text: Penderitaan akibat romusha, wajib serah padi, dan kekerasan militer memicu perlawanan. Pada 1944 K.H. Zaenal Mustafa memimpin perlawanan di [[Singaparna]] karena menolak penghormatan kepada kaisar Jepang. Pada 14 Februari 1945 pasukan [[PETA]] di Blitar yang dipimpin Supriyadi memberontak.¶Pendudukan Jepang membawa [[dampak]] negatif dan positif. Rakyat menderita kelaparan dan kerja paksa. Di sisi lain, bahasa Indonesia makin luas dipakai dan pemuda memperoleh latihan militer.¶Setelah bom atom dijatuhkan di Hiroshima dan Nagasaki pada Agustus 1945, Jepang menyerah kepada Sekutu pada 15 Agustus 1945. Terjadilah [[vakum kekuasaan]] yang dimanfaatkan para pemimpin bangsa untuk memproklamasikan kemerdekaan.
+focus: Perlawanan Singaparna = perlawanan santri di Tasikmalaya pada 1944 yang dipimpin K.H. Zaenal Mustafa ;; PETA = Pembela Tanah Air, tentara sukarela bentukan Jepang yang kelak menjadi bagian penting tentara nasional ;; Vakum kekuasaan = kekosongan kekuasaan setelah Jepang menyerah dan Sekutu belum datang
+fex: K.H. Zaenal Mustafa, 1944 ;; Supriyadi di Blitar ;; 15–17 Agustus 1945
+quiz: Perlawanan di Singaparna dipimpin oleh … || K.H. Zaenal Mustafa || Supriyadi || Sukarno || Teuku Umar || Terjadi di Tasikmalaya pada 1944.
+quiz: Pemberontakan PETA di Blitar dipimpin oleh … || Supriyadi || K.H. Zaenal Mustafa || Hatta || Sutomo || Terjadi pada 14 Februari 1945.
+quiz: Dampak positif pendudukan Jepang di bidang bahasa adalah … || bahasa Indonesia makin luas dipakai || bahasa Belanda menjadi bahasa resmi || bahasa daerah dilarang || bahasa Jepang menjadi bahasa persatuan || Bahasa Belanda dilarang sehingga bahasa Indonesia berkembang.
+quiz: Jepang menyerah kepada Sekutu pada … || 15 Agustus 1945 || 17 Agustus 1945 || 8 Maret 1942 || 6 Agustus 1945 || Setelah bom atom di Hiroshima dan Nagasaki.
+quiz: Vakum kekuasaan dimanfaatkan para pemimpin bangsa untuk … || memproklamasikan kemerdekaan || membentuk VOC || mengundang Belanda kembali || membubarkan PETA || Proklamasi dilaksanakan 17 Agustus 1945.
+task: Susun tabel dampak pendudukan Jepang di bidang politik, ekonomi, sosial, budaya, dan militer. Beri satu contoh untuk setiap bidang, tandai positif atau negatif, lalu tulis paragraf kesimpulan tentang pelajaran dari masa pendudukan Jepang.
+disc: Bolehkah kita menyebut pendudukan Jepang membawa dampak positif? Bagaimana menilainya secara adil tanpa melupakan penderitaan rakyat?
+pem: Kota Hiroshima hancur oleh bom atom pada 1945, tetapi kini menjadi kota damai yang ramai. Apa yang bisa dipelajari bangsa yang pernah menderita karena perang untuk membangun masa depan? || Burung merpati di atas kota yang dibangun kembali || sky(#e8f3ff,#f9fcff) + ground(180,#cfe3a8) + house(110,178,.7) + house(200,178,.8,#ffffff,#2563c9) + house(290,178,.7) + hornbill(200,70,.7,false,true) + txt(200,215,"dari perang menuju damai",14,#14306e)
+lead: Penderitaan selama pendudukan Jepang memicu perlawanan rakyat. Kekalahan Jepang dalam Perang Dunia II kemudian membuka jalan bagi bangsa Indonesia untuk merdeka.
+sec: Perlawanan rakyat terhadap Jepang || Perlawanan terjadi di berbagai daerah: Cot Plieng di Aceh (1942) dipimpin Tengku Abdul Jalil, Singaparna (1944) dipimpin K.H. Zaenal Mustafa, Indramayu (1944) karena wajib serah padi, dan PETA Blitar (1945) dipimpin Supriyadi. || Aceh · Singaparna · Indramayu · Blitar
+sec: Dampak negatif || Romusha dan wajib serah padi menyebabkan kelaparan dan kematian. Banyak perempuan menjadi korban kekerasan militer, sekolah mundur, dan barang kebutuhan sehari-hari langka. || romusha · kelaparan · kekerasan
+sec: Dampak positif yang tidak disengaja || Bahasa Belanda dilarang sehingga bahasa Indonesia dipakai luas di sekolah dan kantor. Pemuda mendapat latihan militer melalui PETA dan Heiho, dan sebagian orang Indonesia menduduki jabatan pemerintahan yang sebelumnya dipegang orang Belanda. || bahasa Indonesia · latihan militer · pengalaman pemerintahan
+sec: Menuju proklamasi || Bom atom dijatuhkan di Hiroshima (6 Agustus 1945) dan Nagasaki (9 Agustus 1945). Jepang menyerah pada 15 Agustus 1945, sehingga terjadi kekosongan kekuasaan yang dimanfaatkan para pemimpin bangsa untuk memproklamasikan kemerdekaan. || 15 Agustus 1945 → vakum kekuasaan
+lkpd: Menimbang Dampak Pendudukan Jepang || 60 menit || Kelompok menerima kartu dampak pendudukan Jepang. Kelompokkan menurut bidang, tentukan positif atau negatif, dan jelaskan siapa yang paling merasakan dampaknya. ;; Kartu dampak: || Ketepatan pengelompokan dan keadilan penilaian dampak || Dampak;Bidang;Positif atau negatif / Romusha dikerahkan membangun lapangan terbang;…;negatif / Bahasa Indonesia dipakai di sekolah dan kantor;budaya;… / Pemuda dilatih dalam PETA;…;… / Rakyat wajib menyerahkan padi;ekonomi;…
+proj: Podcast “Dari Romusha ke Merdeka” || Kelompok (3–4 orang) || Bagaimana penderitaan masa Jepang membentuk tekad bangsa untuk merdeka? || Podcast 5–7 menit berisi narasi sejarah, kutipan sumber, wawancara singkat dengan guru atau tetua, dan pesan perdamaian. || Bagi tugas: penulis naskah, pewawancara, penyunting, dan pembawa acara. ;; Kumpulkan fakta tentang perlawanan dan dampak pendudukan Jepang. ;; Lakukan wawancara singkat. ;; Rekam dan sunting podcast. ;; Putar di kelas dan diskusikan pesan perdamaiannya. || “Penderitaan itu tidak boleh terulang. Karena itu, kita belajar menghargai kemerdekaan dan perdamaian.”
+game: Jalan Menuju Merdeka || 🕊️ || rocket || Jawab pertanyaan tentang perlawanan dan dampak pendudukan Jepang untuk menerbangkan merpati perdamaian. || Tokoh perlawanan ;; Dampak ;; Menuju proklamasi
+g1: Pemimpin perlawanan Singaparna adalah … || K.H. Zaenal Mustafa || Supriyadi || Tengku Abdul Jalil
+g1: Pemimpin pemberontakan PETA Blitar adalah … || Supriyadi || Zaenal Mustafa || Sutomo
+g1: Pemimpin perlawanan Cot Plieng di Aceh adalah … || Tengku Abdul Jalil || Teuku Umar || Supriyadi
+g1: Pemberontakan PETA Blitar terjadi pada … || 14 Februari 1945 || 15 Agustus 1945 || 8 Maret 1942
+g1: Perlawanan Indramayu dipicu oleh … || wajib serah padi || pembangunan jalan raya || Tanam Paksa
+g2: Bahasa yang dilarang Jepang adalah … || bahasa Belanda || bahasa Indonesia || bahasa Jawa
+g2: Latihan militer bagi pemuda diperoleh lewat … || PETA dan Heiho || Volksraad || Budi Utomo
+g2: Kekurangan pangan masa Jepang disebabkan … || wajib serah padi || panen berlimpah || impor beras
+g2: Dampak negatif di bidang sosial adalah … || romusha dan kelaparan || bahasa Indonesia berkembang || latihan militer
+g2: Dampak positif di bidang pemerintahan adalah … || orang Indonesia menduduki jabatan pemerintahan || romusha || kelaparan
+g3: Bom atom di Hiroshima dijatuhkan pada … || 6 Agustus 1945 || 9 Agustus 1945 || 15 Agustus 1945
+g3: Bom atom di Nagasaki dijatuhkan pada … || 9 Agustus 1945 || 6 Agustus 1945 || 17 Agustus 1945
+g3: Jepang menyerah kepada Sekutu pada … || 15 Agustus 1945 || 17 Agustus 1945 || 14 Februari 1945
+g3: Kekalahan Jepang menyebabkan … || vakum kekuasaan di Indonesia || VOC kembali || Tanam Paksa
+g3: Kekosongan kekuasaan dimanfaatkan untuk … || memproklamasikan kemerdekaan || mendirikan Volksraad || membentuk Putera
+info: Dari Derita Menuju Merdeka || ✊:Perlawanan:Singaparna, Blitar ;; 😢:Dampak negatif:romusha, kelaparan ;; 🗣️:Dampak positif:bahasa Indonesia, latihan militer ;; 🕊️:15 Agustus 1945:Jepang menyerah || Vakum kekuasaan → jalan menuju proklamasi
+flow: Menilai Dampak Secara Adil || io:Input: satu kebijakan atau peristiwa masa Jepang ;; p:Catat siapa yang paling terdampak ;; p:Tentukan bidang dampaknya ;; d:Apakah ada manfaat yang tidak disengaja?|Catat sebagai dampak negatif dan bentuk penderitaannya ;; p:Timbang dengan tetap menghormati para korban ;; io:Output: penilaian dampak yang adil dan empatik
