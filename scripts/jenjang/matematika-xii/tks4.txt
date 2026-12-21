@@ -1,0 +1,83 @@
+## uts-2
+C Tim Olimpiade Sains | Sekolah memilih 3 siswa dari 10 calon untuk tim olimpiade sains tanpa pembagian peran. Siswa membandingkan perhitungan dengan permutasi dan kombinasi. Langkah perhitungan disajikan dalam tabel berikut. | Cara;Langkah;Hasil / Permutasi;10 × 9 × 8;720 / Susunan dalam tim;3!;6 / Kombinasi;720 : 6;…
+P Banyak cara memilih tim olimpiade adalah … || 120 || 720 || 30 || 1.000 || C(10, 3).
+K Pernyataan yang benar adalah … || *Kombinasi dipakai karena tidak ada pembagian peran || *C(10, 3) sama dengan P(10, 3) : 3! || *C(10, 3) sama dengan C(10, 7) || C(10, 3) sama dengan 720 || Tim ini harus dihitung dengan permutasi || Hubungan permutasi dan kombinasi.
+C Komposisi Tim Campuran | Tim pentas seni terdiri atas 2 penari dari 6 calon penari dan 3 pemusik dari 5 calon pemusik. Siswa menghitung banyak cara membentuk tim. Langkah perhitungan disajikan dalam tabel berikut. | Kelompok;Calon;Dipilih;Banyak cara / Penari;6;2;15 / Pemusik;5;3;… / Tim;–;5;…
+P Banyak cara memilih pemusik adalah … || 10 || 15 || 60 || 125 || C(5, 3).
+G Tentukan Benar atau Salah. || Banyak cara membentuk tim adalah 150 =B ;; Banyak cara membentuk tim dihitung 15 + 10 =S || Dikalikan.
+C Jabat Tangan dan Garis | Siswa menyelidiki banyak jabat tangan dan banyak garis yang dapat dibuat dari titik-titik tanpa tiga titik segaris. Data untuk beberapa ukuran disajikan dalam grafik berikut. Guru meminta siswa menemukan rumus umumnya. | G:bar|Banyak pasangan dari n objek|n = 3,n = 5,n = 7,n = 9|3,10,21,36|pasangan
+P Banyak garis yang dapat dibuat dari 12 titik tanpa tiga titik segaris adalah … || 66 || 132 || 24 || 144 || C(12, 2).
+G Tentukan Benar atau Salah. || Banyak jabat tangan dan banyak garis sama-sama dihitung dengan C(n, 2) =B ;; Untuk n = 9 banyak pasangannya 72 =S || C(9, 2) = 36.
+C Peluang Dua Dadu | Siswa menghitung peluang beberapa jumlah mata dua dadu. Hasil perhitungan dicatat dalam tabel berikut. Guru meminta kelas memeriksa hasil yang keliru dengan mendaftar pasangan mata dadu. | Jumlah mata;Banyak pasangan;Peluang menurut siswa / 4;3;3/36 / 6;5;5/36 / 8;5;5/36 / 11;3;3/36
+P Peluang yang keliru adalah untuk jumlah mata … || 11 || 4 || 6 || 8 || Pasangan (5, 6) dan (6, 5), jadi 2/36.
+K Pernyataan yang benar adalah … || *Peluang jumlah 6 sama dengan peluang jumlah 8 || *Banyak anggota ruang sampel adalah 36 || *Peluang jumlah 4 adalah 1/12 || Peluang jumlah 11 adalah 3/36 || Ruang sampel dua dadu berisi 12 hasil || Daftar pasangan.
+C Frekuensi Harapan Percobaan | Sebuah dadu dilempar 300 kali dalam percobaan kelas. Siswa menghitung frekuensi harapan beberapa kejadian. Hasil perhitungan disajikan dalam grafik berikut. Guru meminta siswa memeriksa hasil. | G:bar|Frekuensi harapan dalam 300 lemparan dadu|Mata 6,Mata genap,Mata prima,Mata lebih dari 4|50,150,150,100|kali
+P Frekuensi harapan mata kurang dari 3 adalah … || 100 kali || 50 kali || 150 kali || 200 kali || 300 × 2/6.
+G Tentukan Benar atau Salah. || Frekuensi harapan mata genap adalah 150 kali =B ;; Frekuensi harapan menjamin hasil tepat sama =S || Hanya perkiraan.
+C Gabungan Kejadian | Dari 50 siswa, 28 suka bakso, 20 suka soto, dan 10 suka keduanya. Siswa menghitung peluang memilih seorang siswa secara acak. Data disajikan dalam tabel berikut. | Kategori;Banyak siswa / Suka bakso;28 / Suka soto;20 / Suka keduanya;10 / Tidak suka keduanya;…
+P Peluang siswa suka bakso atau soto adalah … || 19/25 || 24/25 || 1/5 || 48/50 || (28 + 20 − 10)/50.
+G Tentukan Benar atau Salah. || Siswa yang tidak suka keduanya ada 12 orang =B ;; Siswa yang hanya suka soto ada 20 orang =S || 10 orang.
+C Kejadian Saling Lepas | Siswa menentukan pasangan kejadian yang saling lepas pada pengambilan satu kartu dari 52 kartu bridge. Hasil penentuan kelompok disajikan dalam tabel berikut. Guru meminta kelas memeriksa hasilnya. | Pasangan kejadian;Menurut kelompok / Kartu hati dan kartu sekop;saling lepas / Kartu As dan kartu merah;saling lepas / Kartu King dan kartu Queen;saling lepas
+P Penentuan yang keliru adalah pasangan … || kartu As dan kartu merah || kartu hati dan sekop || kartu King dan Queen || semuanya benar || Ada As merah.
+G Tentukan Benar atau Salah. || Peluang kartu King atau Queen adalah 8/52 =B ;; Peluang kartu As atau merah adalah 30/52 =S || 4 + 26 − 2 = 28.
+C Susunan Bendera | Siswa menyusun 3 bendera dari 5 warna berbeda pada tiang secara berurutan dari atas ke bawah. Siswa juga menghitung banyak cara memilih 3 warna tanpa memperhatikan urutan. Hasil perhitungan disajikan dalam tabel berikut. | Masalah;Rumus;Hasil / Susunan 3 bendera berurutan;P(5, 3);… / Memilih 3 warna;C(5, 3);…
+P Banyak susunan 3 bendera berurutan adalah … || 60 || 10 || 125 || 15 || 5 × 4 × 3.
+G Tentukan Benar atau Salah. || Banyak cara memilih 3 warna adalah 10 =B ;; Susunan bendera dan pemilihan warna sama banyaknya =S || 60 dan 10.
+## uas-2
+C Saling Bebas dengan Pengembalian | Kotak berisi 4 kupon merah dan 6 kupon putih. Dua kupon diambil berurutan dengan pengembalian. Siswa menghitung peluang beberapa kejadian. Hasil perhitungan disajikan dalam tabel berikut. | Kejadian;Peluang / Merah lalu merah;0,16 / Merah lalu putih;… / Putih lalu putih;0,36
+P Peluang merah lalu putih adalah … || 0,24 || 0,4 || 0,1 || 0,6 || 0,4 × 0,6.
+K Pernyataan yang benar adalah … || *Kedua pengambilan saling bebas karena kupon dikembalikan || *Peluang kedua kupon berwarna sama adalah 0,52 || *Peluang satu merah dan satu putih tanpa memperhatikan urutan adalah 0,48 || Peluang merah lalu merah adalah 0,4 || Pengambilan kedua dipengaruhi pengambilan pertama || 0,16 + 0,36 = 0,52.
+C Menguji Kebebasan dari Data | Data 200 siswa tentang kebiasaan sarapan dan memakai jam tangan disajikan dalam tabel dua arah berikut (data latihan). Guru meminta siswa menguji apakah kedua kejadian saling bebas. | Kategori;Pakai jam tangan;Tidak;Total / Sarapan;48;72;120 / Tidak sarapan;32;48;80 / Total;80;120;200
+P Nilai P(sarapan) × P(pakai jam tangan) adalah … || 0,24 || 0,48 || 0,6 || 0,4 || 0,6 × 0,4.
+G Tentukan Benar atau Salah. || Kedua kejadian saling bebas karena P(sarapan ∩ jam tangan) = 48/200 = 0,24 =B ;; Kedua kejadian saling lepas =S || Irisan 48.
+C Peluang Bersyarat dari Tabel | Data 100 peserta pelatihan menurut asal sekolah dan kelulusan sertifikasi disajikan dalam tabel dua arah berikut (data latihan). Guru meminta siswa menghitung peluang bersyarat. | Asal;Lulus;Tidak lulus;Total / SMA;32;8;40 / SMK;42;18;60 / Total;74;26;100
+P Peluang lulus jika diketahui berasal dari SMA adalah … || 0,8 || 0,32 || 32/74 || 0,4 || 32/40.
+K Pernyataan yang benar adalah … || *P(lulus | SMK) = 0,7 || *P(SMA | lulus) = 32/74 || *P(lulus | SMA) tidak sama dengan P(SMA | lulus) || P(lulus | SMK) = 0,42 || P(SMA | lulus) = 0,8 || 42/60 = 0,7.
+C Tanpa Pengembalian | Kotak berisi 5 bola merah dan 3 bola biru. Dua bola diambil satu per satu tanpa pengembalian. Peluang beberapa jalur diagram pohon dihitung siswa dan disajikan dalam grafik berikut dalam persen (dibulatkan). | G:bar|Peluang jalur diagram pohon (persen)|Merah-merah,Merah-biru,Biru-merah,Biru-biru|35.7,26.8,26.8,10.7|persen
+P Peluang kedua bola merah adalah … || 5/14 || 25/64 || 5/8 || 4/7 || 5/8 × 4/7.
+G Tentukan Benar atau Salah. || Peluang biru lalu biru adalah 3/28 =B ;; Jumlah peluang keempat jalur lebih dari 1 =S || Jumlahnya 1.
+C Undian Bazar | Panitia bazar menyiapkan kotak berisi 4 bola emas, 6 bola perak, dan 10 bola putih. Peserta mengambil 2 bola sekaligus. Banyak cara beberapa kejadian disajikan dalam tabel berikut. | Kejadian;Banyak cara / Seluruh pengambilan;C(20, 2) = 190 / Dua emas;C(4, 2) = 6 / Satu emas dan satu perak;4 × 6 = 24 / Dua putih;C(10, 2) = 45
+P Peluang mendapat satu emas dan satu perak adalah … || 12/95 || 24/400 || 6/190 || 24/20 || 24/190.
+K Pernyataan yang benar adalah … || *Peluang dua bola emas adalah 3/95 || *Peluang dua bola putih adalah 9/38 || *Ruang sampel dihitung dengan C(20, 2) || Peluang dua emas adalah 6/20 || Ruang sampel dihitung 20 × 20 || 45/190 = 9/38.
+C Frekuensi Harapan Hadiah | Panitia memperkirakan banyak pemenang hadiah dua bola emas untuk beberapa jumlah peserta. Peluang menang hadiah ini adalah 3/95. Perkiraan banyak pemenang disajikan dalam grafik berikut. | G:bar|Perkiraan pemenang hadiah dua bola emas|190 peserta,380 peserta,570 peserta|6,12,18|orang
+P Perkiraan pemenang jika ada 950 peserta adalah … || 30 orang || 95 orang || 3 orang || 18 orang || 950 × 3/95.
+G Tentukan Benar atau Salah. || Panitia dapat memakai frekuensi harapan untuk menyiapkan hadiah =B ;; Pada 190 peserta pasti tepat 6 orang menang =S || Perkiraan.
+C Paling Sedikit Satu | Siswa menghitung peluang paling sedikit satu angka pada pelemparan beberapa koin. Mereka memakai cara komplemen. Hasil perhitungan disajikan dalam tabel berikut. | Banyak koin;P(tidak ada angka);P(paling sedikit satu angka) / 2;1/4;3/4 / 3;1/8;7/8 / 4;1/16;…
+P Peluang paling sedikit satu angka pada 4 koin adalah … || 15/16 || 1/16 || 4/16 || 3/4 || 1 − 1/16.
+G Tentukan Benar atau Salah. || Makin banyak koin, peluang paling sedikit satu angka makin besar =B ;; Peluang tidak ada angka pada 3 koin adalah 3/8 =S || 1/8.
+C Memilih Perwakilan Acak | Dari 6 siswa laki-laki dan 4 siswa perempuan dipilih 3 siswa secara acak untuk lomba cerdas cermat. Siswa menghitung peluang beberapa komposisi. Langkah perhitungan disajikan dalam tabel berikut. | Komposisi;Banyak cara / Seluruh pilihan;C(10, 3) = 120 / 3 laki-laki;C(6, 3) = 20 / 2 laki-laki dan 1 perempuan;15 × 4 = 60 / 3 perempuan;C(4, 3) = 4
+P Peluang terpilih 2 laki-laki dan 1 perempuan adalah … || 1/2 || 1/6 || 1/30 || 3/10 || 60/120.
+G Tentukan Benar atau Salah. || Peluang terpilih 3 perempuan adalah 1/30 =B ;; Peluang terpilih 3 laki-laki adalah 1/2 =S || 20/120 = 1/6.
+## rem-uts-2
+C Kombinasi Sederhana | Siswa remedial menghitung nilai kombinasi. Guru mencatat hasil perhitungan siswa dalam tabel berikut. Kelas memeriksa hasil yang keliru dengan menuliskan rumus C(n, r) = n!/(r!(n − r)!). | Bentuk;Hasil menurut siswa / C(4, 2);6 / C(5, 2);10 / C(6, 2);30
+P Hasil yang keliru adalah … || C(6, 2) || C(4, 2) || C(5, 2) || semuanya benar || Seharusnya 15.
+G Tentukan Benar atau Salah. || C(5, 2) = 10 =B ;; C(6, 2) = P(6, 2) =S || P(6, 2) = 30.
+C Peluang Satu Dadu | Siswa remedial menghitung peluang pada pelemparan satu dadu. Guru mencatat jawaban siswa dalam tabel berikut. Kelas memeriksa jawaban yang keliru dengan mendaftar anggota setiap kejadian. | Kejadian;Peluang menurut siswa / Mata 4;1/6 / Mata ganjil;1/2 / Mata kurang dari 3;1/2
+P Jawaban yang keliru adalah untuk kejadian … || mata kurang dari 3 || mata 4 || mata ganjil || semuanya benar || Seharusnya 2/6 = 1/3.
+G Tentukan Benar atau Salah. || Peluang mata ganjil adalah 1/2 =B ;; Peluang mata kurang dari 3 adalah 3/6 =S || 2/6.
+C Frekuensi Harapan Sederhana | Siswa remedial menghitung frekuensi harapan dari pelemparan koin. Guru mencatat hasil perhitungan siswa dalam tabel berikut. Kelas memeriksa hasil yang keliru dengan rumus n × P(A). | Banyak lemparan;Kejadian;Fh menurut siswa / 40;angka;20 / 100;gambar;50 / 60;angka;60
+P Hasil yang keliru adalah untuk … lemparan || 60 || 40 || 100 || semuanya benar || Seharusnya 30.
+G Tentukan Benar atau Salah. || Frekuensi harapan angka dari 40 lemparan adalah 20 =B ;; Frekuensi harapan sama dengan banyak lemparan =S || n × ½.
+C Gabungan Sederhana | Siswa remedial menghitung banyak siswa yang suka salah satu dari dua kegiatan. Guru mencatat hasil perhitungan dalam tabel berikut. Kelas memeriksa hasil yang keliru dengan memperhatikan irisan. | Suka A;Suka B;Suka keduanya;A atau B menurut siswa / 10;8;3;15 / 12;9;4;21 / 7;6;2;11
+P Hasil yang keliru adalah untuk data suka A = … || 12 || 10 || 7 || semuanya benar || Seharusnya 17.
+G Tentukan Benar atau Salah. || Banyak A atau B dihitung n(A) + n(B) − n(A ∩ B) =B ;; Irisan tidak perlu dikurangi =S || Terhitung dua kali.
+## rem-uas-2
+C Kejadian Bebas Sederhana | Siswa remedial menghitung peluang dua kejadian saling bebas. Guru mencatat hasil perhitungan dalam tabel berikut. Kelas memeriksa hasil yang keliru dengan aturan perkalian peluang. | Kejadian;Peluang menurut siswa / Dua koin angka;1/4 / Koin angka dan dadu mata 1;1/12 / Dua dadu mata 6;2/6
+P Hasil yang keliru adalah untuk kejadian … || dua dadu mata 6 || dua koin angka || koin angka dan dadu mata 1 || semuanya benar || Seharusnya 1/36.
+G Tentukan Benar atau Salah. || Peluang kejadian bebas dihitung dengan perkalian =B ;; Peluang dua dadu mata 6 adalah 1/6 + 1/6 =S || 1/36.
+C Bersyarat Sederhana | Siswa remedial menghitung peluang bersyarat dari data sederhana. Guru mencatat hasil perhitungan dalam tabel berikut. Kelas memeriksa hasil yang keliru dengan membagi frekuensi irisan dengan total syarat. | Data;P menurut siswa / 12 dari 30 siswa IPA ikut robotik;0,4 / 9 dari 18 siswa IPS ikut debat;0,5 / 6 dari 24 siswa Bahasa ikut teater;0,6
+P Hasil yang keliru adalah untuk data … || 6 dari 24 siswa Bahasa || 12 dari 30 siswa IPA || 9 dari 18 siswa IPS || semuanya benar || Seharusnya 0,25.
+G Tentukan Benar atau Salah. || Peluang bersyarat dihitung dengan membagi irisan dengan total syarat =B ;; 12 dari 30 setara dengan 0,3 =S || 0,4.
+C Tanpa Pengembalian Sederhana | Siswa remedial menghitung peluang dua pengambilan tanpa pengembalian dari kotak berisi 2 bola merah dan 3 bola putih. Guru mencatat langkah dalam tabel berikut. Kelas memeriksa hasil yang keliru. | Kejadian;Langkah menurut siswa / Merah lalu merah;2/5 × 1/4 / Putih lalu putih;3/5 × 3/5 / Merah lalu putih;2/5 × 3/4
+P Langkah yang keliru adalah untuk kejadian … || putih lalu putih || merah lalu merah || merah lalu putih || semuanya benar || Seharusnya 3/5 × 2/4.
+G Tentukan Benar atau Salah. || Peluang merah lalu merah adalah 1/10 =B ;; Tanpa pengembalian, banyak bola tetap 5 pada pengambilan kedua =S || Tinggal 4.
+C Peluang dengan Kombinasi Sederhana | Siswa remedial menghitung peluang mengambil 2 bola sekaligus dari kotak berisi 3 bola merah dan 2 bola biru. Guru mencatat langkah dalam tabel berikut. Kelas memeriksa hasilnya. | Kejadian;Banyak cara;Peluang menurut siswa / Seluruh pengambilan;C(5, 2) = 10;– / Dua merah;C(3, 2) = 3;3/10 / Dua biru;C(2, 2) = 1;2/10
+P Peluang yang keliru adalah untuk kejadian … || dua biru || dua merah || seluruh pengambilan || semuanya benar || Seharusnya 1/10.
+G Tentukan Benar atau Salah. || Peluang dua merah adalah 3/10 =B ;; Ruang sampel dihitung 5 × 5 = 25 =S || C(5, 2) = 10.
+## enr-2
+C Merancang Permainan Adil | Siswa pengayaan merancang permainan: pemain mengambil 2 kartu sekaligus dari 6 kartu bernomor 1 sampai 6 dan menang jika jumlah kedua nomor genap. Data banyak cara disajikan dalam tabel berikut. | Kejadian;Banyak cara / Seluruh pengambilan;C(6, 2) = 15 / Dua nomor genap;C(3, 2) = 3 / Dua nomor ganjil;C(3, 2) = 3 / Satu genap dan satu ganjil;3 × 3 = 9
+P Peluang menang (jumlah genap) adalah … || 2/5 || 3/5 || 1/5 || 1/2 || (3 + 3)/15.
+K Pernyataan yang benar adalah … || *Jumlah genap terjadi jika kedua nomor sama-sama genap atau sama-sama ganjil || *Peluang kalah adalah 3/5 || *Permainan ini tidak adil bagi pemain karena peluang menang kurang dari ½ || Peluang menang adalah 3/15 || Permainan ini adil sempurna || 6/15 = 2/5.
+C Simulasi dan Teori | Siswa pengayaan menyimulasikan permainan tersebut sebanyak 200 kali dan mencatat banyak kemenangan setiap 50 percobaan. Hasil simulasi disajikan dalam grafik berikut. Mereka membandingkan hasil dengan peluang teoretis. | G:bar|Banyak menang setiap 50 percobaan|Percobaan 1–50,Percobaan 51–100,Percobaan 101–150,Percobaan 151–200|18,22,21,19|kali
+P Peluang empiris menang dari 200 percobaan adalah … || 0,4 || 0,5 || 0,2 || 0,8 || 80/200.
+G Tentukan Benar atau Salah. || Peluang empiris sama dengan peluang teoretis 2/5 =B ;; Frekuensi harapan menang dalam 200 percobaan adalah 100 =S || 200 × 2/5 = 80.

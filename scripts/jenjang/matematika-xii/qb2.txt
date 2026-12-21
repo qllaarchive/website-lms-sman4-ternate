@@ -1,0 +1,124 @@
+## 5
+S Pasangan Seragam Lomba | Tim paduan suara SMA Negeri 4 Kota Ternate menyiapkan seragam lomba. Pilihan yang tersedia disajikan dalam tabel berikut. Setiap anggota memakai satu kemeja, satu celana atau rok, dan satu pasang sepatu. Pelatih ingin mengetahui banyak pasangan seragam. | Jenis;Banyak pilihan / Kemeja;4 / Celana atau rok;3 / Sepatu;2
+Q Banyak pasangan kemeja dengan celana atau rok adalah … || 12 || 7 ~ Pilihan dijumlahkan. || 24 ~ Sepatu ikut dihitung. || 9 ~ Hitung kembali. || 4 × 3 = 12.
+Q Banyak pasangan seragam lengkap adalah … || 24 || 9 ~ Pilihan dijumlahkan. || 12 ~ Sepatu belum dihitung. || 48 ~ Hitung kembali. || 4 × 3 × 2 = 24.
+Q Jika pilihan sepatu ditambah satu, banyak pasangan seragam lengkap menjadi … || 36 || 25 ~ Ditambah satu saja. || 30 ~ Hitung kembali. || 48 ~ Hitung kembali. || 4 × 3 × 3 = 36.
+Q Jika kemeja putih diwajibkan, banyak pasangan seragam lengkap adalah … || 6 || 24 ~ Syarat diabaikan. || 5 ~ Pilihan dijumlahkan. || 12 ~ Hitung kembali. || 1 × 3 × 2 = 6.
+Q Aturan yang dipakai untuk menghitung pasangan seragam adalah … || aturan perkalian || aturan penjumlahan ~ Pilihan dilakukan bersamaan, bukan salah satu. || kombinasi ~ Tidak memilih beberapa dari satu kelompok. || peluang ~ Tidak menghitung kemungkinan. || Tahap-tahap pilihan dikalikan.
+S Kode Loker Siswa | Sekolah membuat kode loker yang terdiri atas satu huruf dari A sampai E diikuti dua angka dari 0 sampai 9. Panitia membandingkan banyak kode untuk beberapa aturan. Rincian aturan disajikan dalam tabel berikut. | Aturan;Keterangan / Aturan 1;angka boleh berulang / Aturan 2;angka tidak boleh berulang / Aturan 3;huruf hanya vokal A atau E, angka boleh berulang / Aturan 4;angka terakhir genap, angka boleh berulang
+Q Banyak kode menurut aturan 1 adalah … || 500 || 100 ~ Huruf belum dihitung. || 25 ~ Hitung kembali. || 450 ~ Itu aturan 2. || 5 × 10 × 10 = 500.
+Q Banyak kode menurut aturan 2 adalah … || 450 || 500 ~ Angka dianggap boleh berulang. || 90 ~ Huruf belum dihitung. || 400 ~ Hitung kembali. || 5 × 10 × 9 = 450.
+Q Banyak kode menurut aturan 3 adalah … || 200 || 500 ~ Syarat vokal diabaikan. || 100 ~ Huruf belum dihitung. || 20 ~ Hitung kembali. || 2 × 10 × 10 = 200.
+Q Banyak kode menurut aturan 4 adalah … || 250 || 500 ~ Syarat genap diabaikan. || 50 ~ Hitung kembali. || 225 ~ Hitung kembali. || 5 × 10 × 5 = 250.
+Q Jika huruf diperluas menjadi A sampai Z dan angka boleh berulang, banyak kode menjadi … || 2.600 || 500 ~ Masih lima huruf. || 2.340 ~ Angka dianggap tidak berulang. || 260 ~ Hitung kembali. || 26 × 10 × 10.
+S Nilai Faktorial | Guru menuliskan beberapa nilai faktorial di papan tulis sebagai bekal menghitung susunan. Daftar nilai disajikan dalam tabel berikut. Siswa diminta memakai nilai-nilai itu untuk menyederhanakan beberapa bentuk pecahan faktorial. | Bentuk;Nilai / 3!;6 / 4!;24 / 5!;120 / 6!;720
+Q Nilai 6!/4! adalah … || 30 || 2 ~ Faktorial dibagi seperti bilangan biasa. || 24 ~ Itu 4!. || 720 ~ Itu 6!. || 720 : 24 = 30.
+Q Nilai 7! adalah … || 5.040 || 720 ~ Itu 6!. || 49 ~ Itu 7 × 7. || 840 ~ Hitung kembali. || 7 × 720 = 5.040.
+Q Nilai 0! menurut definisi adalah … || 1 || 0 ~ Didefinisikan 1. || tidak terdefinisi ~ Didefinisikan 1. || 10 ~ Keliru. || Kesepakatan 0! = 1.
+Q Nilai 5!/(3! × 2!) adalah … || 10 || 20 ~ Hitung kembali. || 60 ~ 2! belum dibagi. || 120 ~ Itu 5!. || 120 : 12 = 10.
+Q Nilai 8!/6! adalah … || 56 || 2 ~ Faktorial dibagi seperti bilangan biasa. || 48 ~ Hitung kembali. || 64 ~ Itu 8 × 8. || 8 × 7 = 56.
+S Rute ke Kantor di Sofifi | Seorang guru dari Ternate menghadiri rapat di Sofifi. Dari rumah ke pelabuhan ada beberapa jalan, penyeberangan memakai beberapa jenis kapal, dan dari pelabuhan Sofifi ke kantor ada beberapa jalan. Pilihan setiap tahap disajikan dalam tabel berikut. | Tahap;Banyak pilihan / Rumah ke pelabuhan Ternate;3 jalan / Penyeberangan;2 jenis kapal (speedboat atau kapal motor) / Pelabuhan Sofifi ke kantor;2 jalan
+Q Banyak cara berangkat dari rumah ke kantor adalah … || 12 || 7 ~ Pilihan dijumlahkan. || 6 ~ Satu tahap terlewat. || 18 ~ Hitung kembali. || 3 × 2 × 2 = 12.
+Q Banyak cara pulang-pergi jika rute pulang boleh sama dengan rute berangkat adalah … || 144 || 24 ~ Pulang dihitung dijumlahkan. || 12 ~ Hanya berangkat. || 36 ~ Hitung kembali. || 12 × 12 = 144.
+Q Banyak cara pulang-pergi jika setiap tahap pulang harus berbeda dari tahap berangkat adalah … || 24 || 144 ~ Syarat diabaikan. || 12 ~ Hanya berangkat. || 48 ~ Hitung kembali. || 12 × (1 × 1 × 2) = 24.
+Q Jika penyeberangan wajib memakai speedboat, banyak cara berangkat adalah … || 6 || 12 ~ Syarat diabaikan. || 5 ~ Pilihan dijumlahkan. || 3 ~ Hitung kembali. || 3 × 1 × 2 = 6.
+Q Tahap-tahap pada perjalanan ini dikalikan karena … || setiap tahap dilalui berurutan dan saling melengkapi || hanya satu tahap yang dipilih ~ Semua tahap dilalui. || urutan tidak penting ~ Bukan alasannya. || pilihannya berulang ~ Bukan alasannya. || Prinsip aturan perkalian.
+S Menyusun Buku di Rak | Petugas perpustakaan menyusun beberapa buku berbeda dalam satu baris di rak pajang. Banyak susunan untuk beberapa jumlah buku disajikan dalam grafik berikut. Siswa diminta menemukan pola dan memakainya untuk susunan bersyarat. | G:bar|Banyak susunan buku berbeda dalam satu baris|2 buku,3 buku,4 buku,5 buku|2,6,24,120|susunan
+Q Banyak susunan 6 buku berbeda adalah … || 720 || 36 ~ Itu 6 × 6. || 144 ~ Hitung kembali. || 240 ~ Hitung kembali. || 6! = 720.
+Q Perbandingan banyak susunan 5 buku terhadap 4 buku adalah … || 5 || 4 ~ Hitung kembali. || 96 ~ Itu selisihnya. || 1 ~ Keliru. || 120 : 24 = 5.
+Q Pola banyak susunan n buku berbeda adalah … || n! || n² ~ 3² = 9, bukan 6. || 2n ~ 2 × 3 = 6 tetapi 2 × 4 bukan 24. || n + 1 ~ Tidak sesuai. || 2, 6, 24, 120.
+Q Jika 1 buku tertentu harus di ujung kiri dari 5 buku, banyak susunan adalah … || 24 || 120 ~ Syarat diabaikan. || 5 ~ Hitung kembali. || 20 ~ Hitung kembali. || Sisa 4 buku: 4! = 24.
+Q Jika 2 buku tertentu dari 4 buku harus berdampingan, banyak susunan adalah … || 12 || 6 ~ Pertukaran dua buku belum dihitung. || 24 ~ Syarat diabaikan. || 4 ~ Hitung kembali. || 3! × 2! = 12.
+## 6
+S Pengurus Kelas | Kelas XII-1 memilih pengurus kelas dari 10 calon. Setiap jabatan diisi orang berbeda dan urutan jabatan diperhatikan. Daftar jabatan disajikan dalam tabel berikut. Wali kelas meminta siswa menghitung banyak susunan pengurus. | Jabatan;Urutan pengisian / Ketua;pertama / Wakil ketua;kedua / Sekretaris;ketiga / Bendahara;keempat
+Q Banyak susunan ketua dan wakil ketua adalah … || 90 || 45 ~ Itu kombinasi. || 100 ~ Calon dianggap boleh menjabat dua kali. || 20 ~ Hitung kembali. || 10 × 9 = 90.
+Q Banyak susunan ketua, wakil ketua, dan sekretaris adalah … || 720 || 120 ~ Itu kombinasi. || 1.000 ~ Calon dianggap boleh berulang. || 30 ~ Hitung kembali. || 10 × 9 × 8 = 720.
+Q Banyak susunan keempat jabatan adalah … || 5.040 || 210 ~ Itu kombinasi. || 10.000 ~ Calon dianggap boleh berulang. || 720 ~ Itu tiga jabatan. || 10 × 9 × 8 × 7.
+Q Jika Budi pasti menjadi ketua, banyak susunan ketua, wakil, dan sekretaris adalah … || 72 || 720 ~ Syarat diabaikan. || 90 ~ Hitung kembali. || 81 ~ Hitung kembali. || 1 × 9 × 8 = 72.
+Q Bentuk yang sama dengan banyak susunan tiga jabatan adalah … || 10!/7! || 10!/3! ~ Penyebut keliru. || 10!/(3! × 7!) ~ Itu kombinasi. || 3!/10! ~ Terbalik. || P(10, 3).
+S Menyusun Huruf Nama Daerah | Untuk permainan kata, siswa menghitung banyak susunan huruf dari nama-nama daerah di Maluku Utara dan sekitarnya. Rincian huruf yang berulang pada setiap kata disajikan dalam tabel berikut. | Kata;Banyak huruf;Huruf berulang / MALUKU;6;U dua kali / TIDORE;6;tidak ada / BACAN;5;A dua kali / TERNATE;7;T dua kali, E dua kali
+Q Banyak susunan huruf kata MALUKU adalah … || 360 || 720 ~ Pengulangan U diabaikan. || 180 ~ Dibagi terlalu besar. || 120 ~ Hitung kembali. || 6!/2! = 360.
+Q Banyak susunan huruf kata TIDORE adalah … || 720 || 360 ~ Tidak ada huruf berulang. || 120 ~ Itu 5!. || 36 ~ Itu 6 × 6. || 6! = 720.
+Q Banyak susunan huruf kata BACAN adalah … || 60 || 120 ~ Pengulangan A diabaikan. || 30 ~ Dibagi terlalu besar. || 24 ~ Itu 4!. || 5!/2! = 60.
+Q Banyak susunan huruf kata TERNATE adalah … || 1.260 || 5.040 ~ Pengulangan diabaikan. || 2.520 ~ Baru satu pengulangan dibagi. || 630 ~ Dibagi terlalu besar. || 7!/(2! × 2!).
+Q Banyak susunan huruf kata HALMAHERA (H dua kali, A tiga kali) adalah … || 30.240 || 362.880 ~ Pengulangan diabaikan. || 60.480 ~ Baru A yang dibagi. || 181.440 ~ Baru H yang dibagi. || 9!/(2! × 3!).
+S Duduk Melingkar | Panitia rapat menyusun tempat duduk mengelilingi meja bundar. Banyak susunan melingkar untuk beberapa jumlah orang disajikan dalam grafik berikut. Siswa diminta memakai pola itu untuk masalah lain yang serupa. | G:bar|Banyak susunan duduk melingkar|4 orang,5 orang,6 orang|6,24,120|susunan
+Q Banyak susunan melingkar 7 orang adalah … || 720 || 5.040 ~ Itu 7! susunan berjajar. || 120 ~ Itu 6 orang. || 42 ~ Hitung kembali. || (7 − 1)! = 720.
+Q Banyak susunan melingkar 8 orang adalah … || 5.040 || 40.320 ~ Itu 8!. || 720 ~ Itu 7 orang. || 56 ~ Hitung kembali. || 7! = 5.040.
+Q Banyak susunan 6 manik berbeda pada kalung yang dapat dibalik adalah … || 60 || 120 ~ Pembalikan belum dihitung. || 720 ~ Itu 6!. || 30 ~ Dibagi terlalu besar. || 5!/2 = 60.
+Q Banyak susunan melingkar 5 orang jika 2 orang tertentu selalu berdampingan adalah … || 12 || 24 ~ Syarat diabaikan. || 6 ~ Pertukaran dua orang belum dihitung. || 48 ~ Hitung kembali. || 3! × 2 = 12.
+Q Rumus susunan melingkar memakai (n − 1)! karena … || susunan yang hanya berputar dianggap sama || satu orang tidak ikut duduk ~ Semua duduk. || meja bundar lebih kecil ~ Bukan alasan. || urutan tidak diperhatikan ~ Urutan tetap diperhatikan. || Satu orang dijadikan acuan.
+S Nomor Peserta Lomba | Panitia lomba membuat nomor peserta tiga angka dari angka 1, 2, 3, 4, 5, dan 6. Beberapa aturan pembuatan nomor disajikan dalam tabel berikut. Siswa diminta menghitung banyak nomor untuk setiap aturan. | Aturan;Keterangan / A;tanpa pengulangan angka / B;tanpa pengulangan, nomor genap / C;tanpa pengulangan, lebih dari 400 / D;tanpa pengulangan, kelipatan 5
+Q Banyak nomor menurut aturan A adalah … || 120 || 216 ~ Angka dianggap boleh berulang. || 20 ~ Itu kombinasi. || 18 ~ Hitung kembali. || 6 × 5 × 4 = 120.
+Q Banyak nomor menurut aturan B adalah … || 60 || 120 ~ Syarat genap diabaikan. || 40 ~ Hitung kembali. || 30 ~ Hitung kembali. || 3 × 5 × 4 = 60.
+Q Banyak nomor menurut aturan C adalah … || 60 || 72 ~ Hitung kembali. || 80 ~ Angka 4 dianggap tiga pilihan lebih. || 3 ~ Hanya angka pertama. || Ratusan 4, 5, 6: 3 × 5 × 4.
+Q Banyak nomor menurut aturan D adalah … || 20 || 30 ~ Hitung kembali. || 40 ~ Hitung kembali. || 6 ~ Hitung kembali. || Satuan 5: 1 × 5 × 4 = 20.
+Q Jika angka boleh berulang tanpa syarat lain, banyak nomor adalah … || 216 || 120 ~ Angka dianggap tidak berulang. || 18 ~ Pilihan dijumlahkan. || 729 ~ Itu 9³. || 6 × 6 × 6.
+S Antrean Foto Kelompok | Enam siswa, yaitu Ani, Budi, dan empat teman lainnya, berbaris dalam satu deret untuk foto kelompok. Kelompok terdiri atas 3 laki-laki dan 3 perempuan. Fotografer mencoba beberapa aturan barisan yang disajikan dalam tabel berikut. | Aturan;Keterangan / 1;bebas / 2;Ani di paling depan / 3;Ani dan Budi berdampingan / 4;laki-laki dan perempuan berselang-seling
+Q Banyak susunan menurut aturan 1 adalah … || 720 || 120 ~ Itu 5!. || 36 ~ Itu 6 × 6. || 21 ~ Hitung kembali. || 6! = 720.
+Q Banyak susunan menurut aturan 2 adalah … || 120 || 720 ~ Syarat diabaikan. || 24 ~ Itu 4!. || 600 ~ Hitung kembali. || Sisa 5 siswa: 5! = 120.
+Q Banyak susunan menurut aturan 3 adalah … || 240 || 120 ~ Pertukaran Ani dan Budi belum dihitung. || 720 ~ Syarat diabaikan. || 48 ~ Hitung kembali. || 5! × 2! = 240.
+Q Banyak susunan jika Ani dan Budi tidak berdampingan adalah … || 480 || 240 ~ Itu yang berdampingan. || 720 ~ Syarat diabaikan. || 360 ~ Hitung kembali. || 720 − 240 = 480.
+Q Banyak susunan menurut aturan 4 adalah … || 72 || 36 ~ Belum dikali 2 untuk awal barisan. || 720 ~ Syarat diabaikan. || 12 ~ Hitung kembali. || 2 × 3! × 3! = 72.
+## 7
+S Perwakilan Diskusi | Wali kelas memilih 3 siswa dari 9 siswa untuk mewakili kelas dalam diskusi panel tanpa pembagian peran. Ani termasuk di antara 9 siswa itu. Beberapa perhitungan siswa disajikan dalam tabel berikut untuk diperiksa. | Masalah;Hasil menurut siswa / Memilih 3 dari 9;84 / Memilih 2 dari 9;72 / Memilih 3 dari 9 dengan Ani pasti terpilih;28 / Memilih 3 dari 9 tanpa Ani;56
+Q Hasil yang keliru adalah untuk masalah … || memilih 2 dari 9 || memilih 3 dari 9 ~ Hasilnya benar 84. || memilih 3 dengan Ani pasti terpilih ~ Hasilnya benar 28. || memilih 3 tanpa Ani ~ Hasilnya benar 56. || C(9, 2) = 36, bukan 72.
+Q Banyak cara memilih 3 dari 9 siswa adalah … || 84 || 504 ~ Itu permutasi. || 27 ~ Itu 9 × 3. || 36 ~ Itu C(9, 2). || 9 × 8 × 7 : 6.
+Q Banyak cara memilih 3 siswa dengan Ani pasti terpilih adalah … || 28 || 84 ~ Syarat diabaikan. || 56 ~ Itu tanpa Ani. || 36 ~ Hitung kembali. || C(8, 2) = 28.
+Q Hubungan yang benar adalah … || 28 + 56 = 84 || 28 × 56 = 84 ~ Hasil kali tidak 84. || 56 − 28 = 84 ~ Hitung kembali. || 84 + 28 = 56 ~ Keliru. || Dengan Ani ditambah tanpa Ani.
+Q Bentuk yang sama nilainya dengan C(9, 3) adalah … || C(9, 6) || C(9, 4) ~ Nilainya 126. || P(9, 3) ~ Nilainya 504. || C(6, 3) ~ Nilainya 20. || C(n, r) = C(n, n − r).
+S Tim Bulu Tangkis Campuran | Pelatih memilih 4 pemain dari 5 putra dan 4 putri untuk turnamen persahabatan. Tim tanpa pembagian peran. Beberapa syarat komposisi tim disajikan dalam tabel berikut. Siswa diminta menghitung banyak cara setiap syarat. | Syarat;Keterangan / A;2 putra dan 2 putri / B;3 putra dan 1 putri / C;semua putri / D;minimal 1 putri
+Q Banyak cara menurut syarat A adalah … || 60 || 16 ~ Pilihan dijumlahkan. || 126 ~ Syarat diabaikan. || 20 ~ Hitung kembali. || C(5, 2) × C(4, 2) = 10 × 6.
+Q Banyak cara menurut syarat B adalah … || 40 || 14 ~ Pilihan dijumlahkan. || 60 ~ Itu syarat A. || 20 ~ Hitung kembali. || C(5, 3) × C(4, 1) = 10 × 4.
+Q Banyak cara menurut syarat C adalah … || 1 || 4 ~ Itu C(4, 1). || 24 ~ Itu 4!. || 0 ~ Satu tim dapat dibentuk. || C(4, 4) = 1.
+Q Banyak cara membentuk tim tanpa syarat adalah … || 126 || 3.024 ~ Itu permutasi. || 36 ~ Hitung kembali. || 20 ~ Hitung kembali. || C(9, 4) = 126.
+Q Banyak cara menurut syarat D adalah … || 121 || 126 ~ Tim semua putra belum dikurangi. || 120 ~ Hitung kembali. || 5 ~ Itu tim semua putra. || 126 − C(5, 4) = 121.
+S Pertandingan dan Garis | Siswa menyelidiki banyak pasangan dari n objek, seperti banyak pertandingan setengah kompetisi atau banyak garis dari titik-titik tanpa tiga titik segaris. Hasil untuk beberapa nilai n disajikan dalam grafik berikut. | G:bar|Banyak pasangan dari n objek|n = 4,n = 6,n = 8,n = 10|6,15,28,45|pasangan
+Q Banyak garis dari 12 titik tanpa tiga titik segaris adalah … || 66 || 132 ~ Itu P(12, 2). || 24 ~ Itu 12 × 2. || 55 ~ Itu C(11, 2). || C(12, 2) = 66.
+Q Banyak diagonal segienam adalah … || 9 || 15 ~ Sisi belum dikurangi. || 6 ~ Itu banyak sisi. || 12 ~ Hitung kembali. || C(6, 2) − 6 = 9.
+Q Banyak segitiga dari 7 titik tanpa tiga titik segaris adalah … || 35 || 21 ~ Itu C(7, 2). || 210 ~ Itu P(7, 3). || 42 ~ Hitung kembali. || C(7, 3) = 35.
+Q Banyak pertandingan setengah kompetisi 8 tim adalah … || 28 || 56 ~ Itu kompetisi penuh kandang-tandang. || 16 ~ Itu 8 × 2. || 64 ~ Itu 8 × 8. || C(8, 2) = 28.
+Q Banyak pertandingan kompetisi penuh kandang-tandang 8 tim adalah … || 56 || 28 ~ Itu setengah kompetisi. || 64 ~ Tim bertanding melawan diri sendiri. || 16 ~ Hitung kembali. || P(8, 2) = 56.
+S Memilih Soal Ujian | Dalam ujian praktik, siswa wajib mengerjakan 8 dari 10 soal. Soal nomor 1 sampai 5 termasuk bagian A dan nomor 6 sampai 10 termasuk bagian B. Beberapa aturan pemilihan disajikan dalam tabel berikut. | Aturan;Keterangan / 1;bebas memilih 8 dari 10 / 2;nomor 1 sampai 3 wajib / 3;nomor 1 sampai 5 wajib / 4;minimal 4 soal dari bagian A
+Q Banyak cara memilih soal menurut aturan 1 adalah … || 45 || 90 ~ Itu P(10, 2). || 80 ~ Itu 10 × 8. || 10 ~ Hitung kembali. || C(10, 8) = 45.
+Q Banyak cara memilih soal menurut aturan 2 adalah … || 21 || 45 ~ Syarat diabaikan. || 35 ~ Itu C(7, 3). || 56 ~ Hitung kembali. || Sisa 5 dari 7: C(7, 5) = 21.
+Q Banyak cara memilih soal menurut aturan 3 adalah … || 10 || 5 ~ Hitung kembali. || 20 ~ Hitung kembali. || 45 ~ Syarat diabaikan. || Sisa 3 dari 5: C(5, 3) = 10.
+Q Banyak cara memilih soal menurut aturan 4 adalah … || 35 || 25 ~ Kasus 5 soal dari A belum dihitung. || 45 ~ Syarat diabaikan. || 10 ~ Hanya kasus 5 soal dari A. || 5 × 5 + 1 × 10 = 35.
+Q Nilai C(10, 8) sama dengan … || C(10, 2) || C(10, 4) ~ Nilainya 210. || P(10, 2) ~ Nilainya 90. || C(8, 2) ~ Nilainya 28. || C(n, r) = C(n, n − r).
+S Topping Pisang Goreng | Gerai pisang goreng di depan sekolah menawarkan 6 jenis topping berbeda: keju, cokelat, susu, kacang, gula aren, dan meses. Pembeli boleh memilih topping tanpa memperhatikan urutan. Beberapa paket disajikan dalam tabel berikut. | Paket;Ketentuan / Paket tiga;tepat 3 topping / Paket dua;tepat 2 topping / Paket keju;keju wajib ditambah 2 topping lain / Paket bebas;boleh 0 sampai 6 topping
+Q Banyak pilihan paket tiga adalah … || 20 || 120 ~ Itu permutasi. || 18 ~ Itu 6 × 3. || 15 ~ Itu C(6, 2). || C(6, 3) = 20.
+Q Banyak pilihan paket dua adalah … || 15 || 30 ~ Itu permutasi. || 12 ~ Itu 6 × 2. || 20 ~ Itu C(6, 3). || C(6, 2) = 15.
+Q Banyak pilihan paket keju adalah … || 10 || 15 ~ Keju dihitung lagi. || 20 ~ Syarat diabaikan. || 5 ~ Hitung kembali. || C(5, 2) = 10.
+Q Banyak pilihan paket bebas adalah … || 64 || 63 ~ Pilihan tanpa topping terlewat. || 720 ~ Itu 6!. || 36 ~ Itu 6 × 6. || 2⁶ = 64.
+Q Paket topping dihitung dengan kombinasi karena … || urutan topping tidak diperhatikan || urutan topping diperhatikan ~ Itu permutasi. || topping boleh berulang ~ Setiap topping sekali. || toppingnya sedikit ~ Bukan alasan. || Keju-cokelat sama dengan cokelat-keju.
+## 8
+S Dua Dadu Permainan Kelas | Dua dadu seimbang dilempar bersamaan dalam permainan kelas. Siswa mencatat pasangan mata dadu untuk beberapa jumlah mata dalam tabel berikut. Guru meminta siswa menghitung peluang dan frekuensi harapan. | Jumlah mata;Pasangan mata dadu / 7;(1,6) (2,5) (3,4) (4,3) (5,2) (6,1) / 9;(3,6) (4,5) (5,4) (6,3) / 11;(5,6) (6,5) / 12;(6,6)
+Q Banyak anggota ruang sampel pelemparan dua dadu adalah … || 36 || 12 ~ Itu jumlah mata terbesar. || 11 ~ Itu banyak jumlah mata. || 6 ~ Itu satu dadu. || 6 × 6 = 36.
+Q Peluang muncul jumlah mata 7 adalah … || 1/6 || 7/36 ~ Banyak pasangan 6, bukan 7. || 1/12 ~ Hitung kembali. || 6/12 ~ Penyebut keliru. || 6/36 = 1/6.
+Q Peluang muncul jumlah mata 9 adalah … || 1/9 || 9/36 ~ Banyak pasangan 4, bukan 9. || 1/6 ~ Itu jumlah 7. || 4/12 ~ Penyebut keliru. || 4/36 = 1/9.
+Q Peluang muncul jumlah mata lebih dari 10 adalah … || 1/12 || 1/18 ~ Jumlah 12 terlewat. || 2/11 ~ Penyebut keliru. || 1/36 ~ Hanya jumlah 12. || (2 + 1)/36 = 1/12.
+Q Frekuensi harapan jumlah mata 7 dalam 180 kali pelemparan adalah … || 30 kali || 35 kali ~ Hitung kembali. || 6 kali ~ Itu banyak pasangan. || 60 kali ~ Hitung kembali. || 180 × 1/6 = 30.
+S Kelereng dalam Kotak | Kotak permainan berisi kelereng berwarna yang sama ukurannya. Satu kelereng diambil secara acak lalu dikembalikan. Isi kotak disajikan dalam tabel berikut. Siswa diminta menghitung peluang dan frekuensi harapan beberapa kejadian. | Warna;Banyak kelereng / Merah;5 / Biru;3 / Hijau;2
+Q Peluang terambil kelereng merah adalah … || 1/2 || 5/3 ~ Dibagi biru. || 1/5 ~ Itu hijau. || 3/10 ~ Itu biru. || 5/10 = 1/2.
+Q Peluang terambil kelereng bukan biru adalah … || 7/10 || 3/10 ~ Itu peluang biru. || 1/3 ~ Hitung kembali. || 2/10 ~ Hanya hijau. || 1 − 3/10.
+Q Peluang terambil kelereng kuning adalah … || 0 || 1 ~ Itu kejadian pasti. || 1/10 ~ Tidak ada kuning. || 1/4 ~ Tidak ada kuning. || Kejadian mustahil.
+Q Frekuensi harapan terambil biru dalam 200 kali pengambilan adalah … || 60 kali || 30 kali ~ Hitung kembali. || 3 kali ~ Itu banyak kelereng biru. || 100 kali ~ Itu merah. || 200 × 3/10 = 60.
+Q Peluang terambil kelereng hijau adalah … || 1/5 || 2/8 ~ Penyebut keliru. || 1/2 ~ Itu merah. || 2/5 ~ Hitung kembali. || 2/10 = 1/5.
+S Lempar Koin Berulang | Tiga kelompok melempar koin seimbang dengan banyak lemparan berbeda dan mencatat banyak muncul angka. Hasil percobaan disajikan dalam tabel berikut. Guru meminta siswa membandingkan peluang empiris dengan peluang teoretis. | Kelompok;Banyak lemparan;Muncul angka / I;20;12 / II;100;53 / III;500;246
+Q Peluang empiris muncul angka kelompok I adalah … || 0,6 || 0,5 ~ Itu peluang teoretis. || 0,12 ~ Dibagi 100. || 0,4 ~ Itu muncul gambar. || 12/20 = 0,6.
+Q Peluang empiris muncul angka kelompok III adalah … || 0,492 || 0,246 ~ Dibagi 1.000. || 0,5 ~ Itu peluang teoretis. || 0,508 ~ Itu muncul gambar. || 246/500 = 0,492.
+Q Peluang teoretis muncul angka adalah … || 0,5 || 0,6 ~ Itu empiris kelompok I. || 0,53 ~ Itu empiris kelompok II. || 1 ~ Itu kejadian pasti. || Satu dari dua sisi.
+Q Pola hasil ketiga kelompok menunjukkan bahwa … || makin banyak lemparan, peluang empiris mendekati 0,5 || makin banyak lemparan, peluang empiris menjauhi 0,5 ~ Justru mendekat. || koin pasti tidak seimbang ~ Selisihnya kecil. || peluang empiris selalu sama dengan teoretis ~ Tidak selalu. || Hukum bilangan besar.
+Q Frekuensi harapan muncul angka dalam 1.000 lemparan adalah … || 500 kali || 492 kali ~ Itu memakai peluang empiris. || 1.000 kali ~ Itu semua lemparan. || 246 kali ~ Itu data kelompok III. || 1.000 × 0,5.
+S Roda Putar Empat Warna | Roda putar dibagi menjadi empat juring sama besar berwarna merah, kuning, hijau, dan biru. Roda diputar 200 kali dan hasilnya disajikan dalam grafik berikut. Siswa diminta membandingkan hasil dengan frekuensi harapan. | G:bar|Hasil 200 kali putaran roda empat warna|Merah,Kuning,Hijau,Biru|48,52,55,45|kali
+Q Peluang empiris muncul hijau adalah … || 0,275 || 0,25 ~ Itu peluang teoretis. || 0,55 ~ Dibagi 100. || 0,225 ~ Itu biru. || 55/200 = 0,275.
+Q Frekuensi harapan setiap warna dalam 200 putaran adalah … || 50 kali || 25 kali ~ Hitung kembali. || 4 kali ~ Itu banyak warna. || 200 kali ~ Itu semua putaran. || 200 × 1/4 = 50.
+Q Selisih hasil hijau dengan frekuensi harapannya adalah … || 5 kali || 55 kali ~ Itu hasilnya. || 10 kali ~ Hitung kembali. || 45 kali ~ Itu hasil biru. || 55 − 50 = 5.
+Q Peluang teoretis muncul biru adalah … || 1/4 || 45/200 ~ Itu empiris. || 1/2 ~ Hitung kembali. || 1/3 ~ Hitung kembali. || Satu dari empat juring sama besar.
+Q Frekuensi harapan muncul merah dalam 400 putaran adalah … || 100 kali || 96 kali ~ Memakai hasil empiris. || 48 kali ~ Itu data 200 putaran. || 200 kali ~ Hitung kembali. || 400 × 1/4 = 100.
+S Undian Kupon Bazar | Panitia bazar menyiapkan 500 kupon undian. Di antara kupon itu terdapat hadiah utama dan hadiah hiburan, sedangkan sisanya tidak berhadiah. Rincian kupon disajikan dalam tabel berikut. Setiap pengunjung mengambil satu kupon secara acak. | Jenis kupon;Banyak / Hadiah utama;5 / Hadiah hiburan;20 / Tidak berhadiah;475
+Q Peluang mendapat hadiah utama adalah … || 1/100 || 5/475 ~ Penyebut keliru. || 1/20 ~ Itu hadiah apa pun. || 1/25 ~ Itu hadiah hiburan. || 5/500.
+Q Peluang mendapat hadiah apa pun adalah … || 1/20 || 1/100 ~ Hanya hadiah utama. || 1/25 ~ Hanya hadiah hiburan. || 19/20 ~ Itu tidak berhadiah. || 25/500.
+Q Peluang tidak mendapat hadiah adalah … || 19/20 || 1/20 ~ Itu mendapat hadiah. || 475/25 ~ Bukan peluang. || 99/100 ~ Hanya hadiah utama yang dikurangi. || 475/500.
+Q Peluang mendapat hadiah hiburan adalah … || 1/25 || 1/20 ~ Itu hadiah apa pun. || 20/475 ~ Penyebut keliru. || 1/100 ~ Itu hadiah utama. || 20/500.
+Q Jika undian serupa diikuti 2.000 pengunjung, frekuensi harapan pemenang hadiah utama adalah … || 20 orang || 5 orang ~ Itu banyak kupon per 500. || 100 orang ~ Itu hadiah apa pun. || 200 orang ~ Hitung kembali. || 2.000 × 1/100 = 20.

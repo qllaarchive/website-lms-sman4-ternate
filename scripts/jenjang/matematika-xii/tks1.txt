@@ -1,0 +1,78 @@
+## fo-1
+C Ponsel dan Kualitas Tidur | Tim OSIS menyurvei 100 siswa tentang kebiasaan meletakkan ponsel di kamar saat tidur dan kualitas tidur mereka. Hasil angket disusun dalam tabel dua arah berikut (data latihan). Tim ingin mengetahui apakah kedua variabel berasosiasi. | Kategori;Tidur nyenyak;Kurang nyenyak;Total / Ponsel di kamar;18;42;60 / Ponsel di luar kamar;24;16;40 / Total;42;58;100
+P Persentase siswa yang tidur nyenyak di antara yang meletakkan ponsel di kamar adalah … || 30% || 18% || 42% || 60% || 18/60.
+K Pernyataan yang benar adalah … || *Persentase tidur nyenyak pada siswa yang meletakkan ponsel di luar kamar adalah 60% || *Terdapat asosiasi antara letak ponsel dan kualitas tidur || *Persentase baris dipakai karena ukuran kelompok berbeda || Data membuktikan ponsel menyebabkan susah tidur || Kedua kelompok memiliki persentase tidur nyenyak yang sama || 24/40 = 60%.
+C Ketuntasan Menurut Kebiasaan Sarapan | Guru menyajikan persentase siswa yang tuntas ulangan menurut kebiasaan sarapan dalam grafik berikut (data latihan). Data diambil dari 60 siswa yang sarapan dan 40 siswa yang tidak sarapan. Siswa diminta menafsirkan grafik. | G:bar|Persentase siswa tuntas menurut kebiasaan sarapan (data latihan)|Sarapan,Tidak sarapan|75,30|persen
+P Banyak siswa tidak sarapan yang tuntas adalah … || 12 siswa || 30 siswa || 45 siswa || 28 siswa || 30% × 40.
+G Tentukan Benar atau Salah. || Banyak siswa sarapan yang tuntas adalah 45 =B ;; Grafik menunjukkan tidak ada asosiasi =S || Selisih persentase besar.
+C Pertanyaan Statistik | Kelompok menuliskan beberapa pertanyaan untuk penyelidikan. Guru meminta kelas menentukan pertanyaan yang termasuk pertanyaan statistik karena jawabannya memerlukan data yang bervariasi. Daftar pertanyaan disajikan dalam tabel berikut. | No.;Pertanyaan / 1;Berapa tinggi badan saya? / 2;Apakah siswa yang aktif berolahraga cenderung lebih jarang sakit? / 3;Kapan sekolah kita berdiri? / 4;Berapa jumlah jendela di kelas ini?
+P Pertanyaan yang termasuk pertanyaan statistik adalah nomor … || 2 || 1 || 3 || 4 || Memerlukan data dari banyak siswa.
+G Tentukan Benar atau Salah. || Pertanyaan statistik dijawab dengan data yang bervariasi =B ;; Pertanyaan nomor 4 termasuk pertanyaan statistik =S || Jawabannya satu angka pasti.
+C Tidak Ada Asosiasi | Guru menyurvei 100 siswa tentang jenis kelamin dan minat pada pelajaran Matematika. Hasilnya disajikan dalam tabel dua arah berikut (data latihan). Siswa diminta menilai apakah kedua variabel berasosiasi. | Kategori;Suka Matematika;Tidak suka;Total / Laki-laki;20;20;40 / Perempuan;30;30;60 / Total;50;50;100
+P Persentase laki-laki yang suka Matematika adalah … || 50% || 20% || 40% || 30% || 20/40.
+G Tentukan Benar atau Salah. || Data tidak menunjukkan asosiasi antara jenis kelamin dan minat Matematika =B ;; Perempuan lebih suka Matematika karena jumlahnya 30 =S || Persentasenya sama 50%.
+## fo-2
+C Jarak Rumah dan Waktu Tempuh | Siswa mencatat jarak rumah ke sekolah dan waktu tempuh enam teman yang naik angkot. Data disajikan dalam tabel berikut (data latihan). Guru meminta siswa membayangkan diagram pencarnya dan mendeskripsikan asosiasi. | Siswa;Jarak (km);Waktu tempuh (menit) / A;1;5 / B;2;9 / C;3;14 / D;4;17 / E;5;22 / F;6;26
+P Arah asosiasi antara jarak dan waktu tempuh adalah … || positif || negatif || tidak ada || melingkar || Makin jauh, makin lama.
+K Pernyataan yang benar adalah … || *Pola titik mendekati garis lurus || *Asosiasinya kuat karena titik-titik rapat pada pola || *Siswa F memiliki waktu tempuh terlama || Asosiasinya negatif || Tidak ada pola dalam data || Deskripsi diagram pencar.
+C Harga dan Jumlah Pembeli | Pedagang kue di pasar mencoba beberapa harga per potong dan mencatat jumlah pembeli setiap hari. Data disajikan dalam tabel berikut (data latihan). Guru meminta siswa menentukan arah asosiasinya. | Harga (rupiah);Pembeli / 2.000;60 / 3.000;52 / 4.000;41 / 5.000;35 / 6.000;24
+P Arah asosiasi antara harga dan jumlah pembeli adalah … || negatif || positif || tidak ada || nol || Harga naik, pembeli turun.
+G Tentukan Benar atau Salah. || Jumlah pembeli cenderung turun saat harga naik =B ;; Harga Rp6.000 menghasilkan pembeli terbanyak =S || Paling sedikit.
+C Pencilan dalam Data | Guru mencatat lama belajar dan nilai ulangan tujuh siswa. Satu data terlihat tidak sesuai pola. Data disajikan dalam tabel berikut (data latihan). Siswa diminta menemukan pencilan. | Siswa;Lama belajar (jam);Nilai / A;2;58 / B;3;62 / C;4;68 / D;5;72 / E;6;40 / F;7;82 / G;8;86
+P Data yang termasuk pencilan adalah milik siswa … || E || A || D || G || Nilai jauh di bawah pola.
+G Tentukan Benar atau Salah. || Pencilan sebaiknya diperiksa penyebabnya sebelum dihapus =B ;; Tanpa siswa E, data menunjukkan asosiasi negatif =S || Positif.
+C Kekuatan Asosiasi | Guru menampilkan empat diagram pencar dan mendeskripsikannya dalam tabel berikut. Siswa diminta menentukan diagram yang menunjukkan asosiasi paling kuat. Deskripsi diagram disajikan sebagai berikut. | Diagram;Deskripsi titik / P;menyebar acak tanpa arah / Q;naik ke kanan, sangat rapat pada garis / R;naik ke kanan, agak menyebar / S;turun ke kanan, agak menyebar
+P Diagram dengan asosiasi paling kuat adalah … || Q || P || R || S || Sangat rapat pada garis.
+G Tentukan Benar atau Salah. || Diagram S menunjukkan asosiasi negatif =B ;; Diagram P menunjukkan asosiasi kuat =S || Tidak ada asosiasi.
+## fo-3
+C Garis Kecocokan Penjualan | Koperasi mencatat banyak promosi di media sosial (x) dan banyak roti terjual (y) setiap hari. Guru menarik garis kecocokan terbaik yang melalui titik (1, 30) dan (5, 50). Data pendukung disajikan dalam tabel berikut. | Titik pada garis;x;y / Titik 1;1;30 / Titik 2;5;50 / Kemiringan;…;… / Titik potong;…;…
+P Persamaan garis kecocokan terbaik adalah … || y = 5x + 25 || y = 5x + 30 || y = 20x + 10 || y = 4x + 26 || m = 20/4 = 5, c = 25.
+K Pernyataan yang benar adalah … || *Kemiringan garis adalah 5 || *Prediksi penjualan untuk 3 promosi adalah 40 roti || *Setiap tambahan 1 promosi diperkirakan menambah 5 roti || Titik potong garis adalah 30 || Prediksi untuk 3 promosi adalah 45 roti || y = 5 × 3 + 25.
+C Prediksi Model | Guru memakai model y = 5x + 25 untuk memprediksi penjualan roti. Nilai prediksi untuk beberapa banyak promosi disajikan dalam grafik berikut. Data asli hanya mencakup 1 sampai 5 promosi per hari. | G:line|Prediksi penjualan roti y = 5x + 25|x = 1,x = 2,x = 3,x = 4,x = 5|30,35,40,45,50|roti
+P Prediksi penjualan untuk 4 promosi adalah … || 45 roti || 40 roti || 50 roti || 29 roti || 5 × 4 + 25.
+G Tentukan Benar atau Salah. || Prediksi untuk 3 promosi termasuk interpolasi =B ;; Prediksi untuk 30 promosi pasti tepat =S || Ekstrapolasi jauh.
+C Interpolasi atau Ekstrapolasi | Model y = 2x + 10 memprediksi tinggi tanaman (cm) dari umur tanaman x (minggu). Data asli dikumpulkan dari minggu ke-1 sampai minggu ke-8. Siswa menentukan jenis prediksi dalam tabel berikut. | Umur (minggu);Prediksi tinggi (cm);Jenis prediksi / 3;16;interpolasi / 6;22;interpolasi / 20;50;ekstrapolasi / 7;24;ekstrapolasi
+P Penentuan jenis prediksi yang keliru adalah untuk umur … || 7 minggu || 3 minggu || 6 minggu || 20 minggu || 7 di dalam rentang 1–8.
+G Tentukan Benar atau Salah. || Prediksi umur 20 minggu kurang andal =B ;; Prediksi tinggi untuk umur 6 minggu adalah 26 cm =S || 2 × 6 + 10 = 22.
+C Menafsirkan Kemiringan | Siswa membuat model tagihan listrik bulanan sebuah rumah y = 1.500x + 20.000 rupiah, dengan x pemakaian dalam kWh. Model ini disusun dari data enam bulan. Tafsiran siswa disajikan dalam tabel berikut. | Bagian model;Tafsiran siswa / 1.500;tambahan biaya setiap 1 kWh / 20.000;biaya tetap meskipun tidak memakai listrik / x;banyak pemakaian listrik dalam kWh
+P Tagihan untuk pemakaian 100 kWh menurut model adalah … || Rp170.000 || Rp150.000 || Rp120.000 || Rp200.000 || 1.500 × 100 + 20.000.
+G Tentukan Benar atau Salah. || Kemiringan 1.500 berarti biaya naik Rp1.500 untuk setiap 1 kWh =B ;; Titik potong 20.000 adalah biaya per kWh =S || Biaya tetap.
+## fo-4
+C Klaim di Media Sosial | Siswa mengumpulkan empat klaim dari media sosial yang memakai data. Guru meminta mereka menentukan klaim yang terlalu cepat menyimpulkan sebab-akibat. Klaim-klaim itu disajikan dalam tabel berikut. | No.;Klaim / 1;Siswa yang punya laptop nilainya lebih tinggi, jadi laptop membuat pintar. / 2;Penjualan jas hujan naik pada bulan hujan. / 3;Daerah dengan banyak rumah sakit punya banyak orang sakit, jadi rumah sakit membuat orang sakit. / 4;Kota yang lebih padat cenderung lebih macet.
+P Klaim yang terlalu cepat menyimpulkan sebab-akibat adalah nomor … || 1 dan 3 || 2 dan 4 || 1 dan 2 || 3 dan 4 || Memakai kata membuat.
+K Pernyataan yang benar adalah … || *Pada klaim 1, kondisi ekonomi keluarga dapat menjadi variabel perancu || *Pada klaim 3, banyak penduduk dapat menjadi variabel perancu || *Asosiasi perlu diuji lebih lanjut sebelum disebut sebab-akibat || Klaim 3 sudah terbukti benar || Semua asosiasi adalah sebab-akibat || Variabel perancu.
+C Data Es Krim dan Tenggelam | Grafik berikut menampilkan penjualan es krim (ratusan) di sebuah kota pantai selama empat bulan (data latihan). Pada bulan yang sama, kasus tenggelam juga naik. Siswa diminta menilai hubungan kedua data. | G:bar|Penjualan es krim (ratusan) per bulan (data latihan)|Januari,April,Juli,Oktober|12,20,35,18|ratusan
+P Variabel perancu yang paling mungkin adalah … || cuaca panas || harga es krim || warna kemasan || jam buka toko || Memengaruhi keduanya.
+G Tentukan Benar atau Salah. || Penjualan es krim tertinggi terjadi pada Juli =B ;; Melarang es krim pasti mengurangi kasus tenggelam =S || Bukan penyebab.
+C Merancang Percobaan | Guru ingin menguji apakah musik instrumental saat belajar meningkatkan nilai kuis. Empat siswa mengusulkan rancangan percobaan. Usulan mereka disajikan dalam tabel berikut. | Siswa;Usulan rancangan / Ani;membagi siswa secara acak menjadi kelompok dengan musik dan tanpa musik / Budi;menanyakan siswa mana yang suka musik / Cici;hanya mengamati siswa yang biasa belajar dengan musik / Doni;memakai musik pada kelas pintar saja
+P Rancangan yang paling tepat untuk menguji sebab-akibat adalah milik … || Ani || Budi || Cici || Doni || Acak dan ada kelompok kontrol.
+G Tentukan Benar atau Salah. || Kelompok tanpa musik berfungsi sebagai kelompok kontrol =B ;; Rancangan Doni adil karena memakai kelas pintar =S || Ada perancu.
+C Membaca Studi | Sebuah studi menemukan bahwa siswa yang sarapan memiliki nilai lebih tinggi. Peneliti juga mencatat beberapa variabel lain yang berbeda antara kedua kelompok. Data tambahan disajikan dalam tabel berikut (data latihan). | Variabel;Kelompok sarapan;Kelompok tidak sarapan / Rata-rata nilai;80;68 / Rata-rata jam tidur;7,5;6 / Diantar ke sekolah;70%;40%
+P Variabel yang dapat menjadi perancu adalah … || jam tidur || rata-rata nilai || sarapan || nama sekolah || Berbeda antarkelompok.
+G Tentukan Benar atau Salah. || Perbedaan jam tidur membuat kesimpulan sebab-akibat menjadi lemah =B ;; Studi ini membuktikan sarapan satu-satunya penyebab nilai tinggi =S || Ada perancu.
+## fo-5
+C Paket Menu Bazar | Stan bazar kelas menawarkan paket berisi satu makanan, satu minuman, dan satu kue. Pilihan setiap jenis disajikan dalam tabel berikut. Panitia ingin mengetahui banyak variasi paket yang dapat ditawarkan. | Jenis;Pilihan / Makanan;nasi kuning, papeda, mi goreng, nasi jaha / Minuman;es teh, jus pala, air mineral / Kue;bagea, kue lapis
+P Banyak variasi paket adalah … || 24 || 9 || 12 || 18 || 4 × 3 × 2.
+G Tentukan Benar atau Salah. || Banyak paket dihitung dengan aturan perkalian =B ;; Jika kue tidak wajib dipilih, banyak paket tetap 24 =S || Menjadi 4 × 3 × 3 = 36.
+C Kode Loker Siswa | Sekolah merancang kode loker berisi 2 huruf dari A sampai E diikuti 2 angka dari 0 sampai 9. Banyak pilihan setiap posisi disajikan dalam tabel berikut. Panitia membandingkan aturan boleh berulang dan tidak boleh berulang. | Posisi;Pilihan boleh berulang;Pilihan tanpa pengulangan / Huruf 1;5;5 / Huruf 2;5;4 / Angka 1;10;10 / Angka 2;10;9
+P Banyak kode jika boleh berulang adalah … || 2.500 || 1.800 || 30 || 250 || 5 × 5 × 10 × 10.
+G Tentukan Benar atau Salah. || Banyak kode tanpa pengulangan adalah 1.800 =B ;; Aturan tanpa pengulangan menghasilkan kode lebih banyak =S || Lebih sedikit.
+C Bilangan dari Angka Tertentu | Siswa menyusun bilangan tiga angka dari angka 1, 2, 3, 4, 5, dan 6 tanpa pengulangan. Guru meminta mereka menghitung beberapa jenis bilangan. Langkah hitung siswa disajikan dalam tabel berikut. | Jenis bilangan;Langkah;Hasil / Semua bilangan;6 × 5 × 4;… / Bilangan genap;5 × 4 × 3;… / Bilangan lebih dari 400;3 × 5 × 4;…
+P Banyak semua bilangan tiga angka yang dapat disusun adalah … || 120 || 216 || 60 || 18 || 6 × 5 × 4.
+G Tentukan Benar atau Salah. || Banyak bilangan genap adalah 60 =B ;; Banyak bilangan lebih dari 400 adalah 120 =S || 3 × 5 × 4 = 60.
+C Nilai Faktorial | Siswa menghitung beberapa bentuk faktorial. Guru mencatat hasil perhitungan dalam tabel berikut dan meminta kelas memeriksa hasil yang keliru dengan menyederhanakan faktorial terlebih dahulu. | Bentuk;Hasil menurut siswa / 6!;720 / 7!/5!;42 / 5!/3!;2 / 4! × 2!;48
+P Hasil yang keliru adalah … || 5!/3! || 6! || 7!/5! || 4! × 2! || Seharusnya 20.
+G Tentukan Benar atau Salah. || 7!/5! = 7 × 6 = 42 =B ;; 0! bernilai 0 =S || 0! = 1.
+## fo-6
+C Pengurus Kelas | Wali kelas akan memilih ketua, wakil, dan bendahara dari 10 siswa yang mencalonkan diri. Siswa menuliskan langkah hitung dalam tabel berikut. Guru meminta kelas memeriksa langkah dan hasilnya. | Langkah;Banyak pilihan / Ketua;10 / Wakil;9 / Bendahara;8 / Total;…
+P Banyak susunan pengurus kelas adalah … || 720 || 120 || 27 || 1.000 || 10 × 9 × 8.
+G Tentukan Benar atau Salah. || Masalah ini memakai permutasi karena jabatan berbeda =B ;; Banyak susunannya sama dengan C(10, 3) =S || C(10, 3) = 120.
+C Susunan Huruf Nama Daerah | Siswa menghitung banyak susunan huruf dari beberapa nama daerah di Maluku Utara. Guru mencatat hasil perhitungan dalam tabel berikut. Kelas diminta memeriksa hasil yang keliru. | Kata;Huruf berulang;Banyak susunan menurut siswa / MOTI;tidak ada;24 / MALUKU;U dua kali;360 / BACAN;A dua kali;120 / HIRI;I dua kali;12
+P Hasil yang keliru adalah untuk kata … || BACAN || MOTI || MALUKU || HIRI || Seharusnya 5!/2! = 60.
+G Tentukan Benar atau Salah. || Banyak susunan huruf MALUKU adalah 6!/2! =B ;; Huruf berulang membuat banyak susunan bertambah =S || Berkurang.
+C Duduk Melingkar | Panitia rapat menyusun tempat duduk mengelilingi meja bundar untuk beberapa kelompok. Banyak orang dan banyak susunan menurut perhitungan siswa disajikan dalam tabel berikut. Guru meminta kelas memeriksa hasilnya. | Banyak orang;Banyak susunan menurut siswa / 4;6 / 5;24 / 6;720 / 7;720
+P Hasil yang keliru adalah untuk … orang || 6 || 4 || 5 || 7 || Seharusnya 5! = 120.
+G Tentukan Benar atau Salah. || Banyak susunan 7 orang melingkar adalah 6! =B ;; Susunan melingkar sama banyak dengan susunan berjajar =S || Lebih sedikit.
+C Final Lomba Lari | Enam pelari masuk final lomba lari tingkat kota. Panitia ingin mengetahui banyak kemungkinan susunan juara 1, 2, dan 3. Grafik berikut menunjukkan banyak susunan juara untuk beberapa banyak finalis. | G:bar|Banyak susunan juara 1, 2, dan 3|4 finalis,5 finalis,6 finalis|24,60,120|susunan
+P Banyak susunan juara untuk 6 finalis adalah … || 120 || 20 || 216 || 720 || 6 × 5 × 4.
+G Tentukan Benar atau Salah. || Untuk 5 finalis, banyak susunan juara 1, 2, dan 3 adalah 60 =B ;; Banyak susunan untuk 4 finalis adalah 4 =S || 4 × 3 × 2 = 24.

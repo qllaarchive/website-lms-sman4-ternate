@@ -1,0 +1,84 @@
+## 1
+C Kebiasaan Membaca Siswa | Guru menanyakan kepada 40 siswa Kelas XII apakah mereka membaca buku nonpelajaran setiap pekan. Jawaban dipisahkan menurut jenis kelamin dan disajikan dalam tabel berikut. Guru ingin mengetahui kemampuan awal siswa membaca tabel. | Kategori;Membaca;Tidak membaca;Total / Laki-laki;6;14;20 / Perempuan;12;8;20 / Total;18;22;40
+P Persentase siswa perempuan yang membaca adalah … || 60% || 30% || 12% || 45% || 12/20.
+K Pernyataan yang benar adalah … || *Persentase laki-laki yang membaca adalah 30% || *Jumlah seluruh siswa yang membaca adalah 18 || *Persentase membaca berbeda antara laki-laki dan perempuan || Semua siswa perempuan membaca || Persentase laki-laki yang membaca 60% || Membaca tabel.
+C Jenis Variabel | Guru menuliskan beberapa variabel dari angket siswa. Siswa diminta menentukan apakah setiap variabel kategorikal atau numerikal. Jawaban kelompok disajikan dalam tabel berikut untuk diperiksa. | Variabel;Jenis menurut kelompok / Jenis kelamin;kategorikal / Tinggi badan;numerikal / Moda transportasi;numerikal / Lama tidur;numerikal
+P Penentuan jenis variabel yang keliru adalah … || moda transportasi || jenis kelamin || tinggi badan || lama tidur || Seharusnya kategorikal.
+G Tentukan Benar atau Salah. || Tinggi badan termasuk variabel numerikal =B ;; Jenis kelamin termasuk variabel numerikal =S || Kategorikal.
+## 2
+C Tinggi dan Berat Badan | Petugas UKS mencatat tinggi dan berat badan enam siswa. Siswa diminta membayangkan diagram pencar dari data tersebut sebelum mempelajari asosiasi. Data disajikan dalam tabel berikut (data latihan). | Siswa;Tinggi (cm);Berat (kg) / A;150;45 / B;155;48 / C;160;52 / D;165;57 / E;170;60 / F;175;66
+P Pola hubungan tinggi dan berat badan dalam data adalah … || makin tinggi, makin berat || makin tinggi, makin ringan || tidak ada pola || selalu sama || Naik bersama.
+G Tentukan Benar atau Salah. || Data menunjukkan asosiasi positif =B ;; Siswa F memiliki berat badan paling ringan =S || Paling berat.
+C Membaca Titik Koordinat | Siswa menggambar titik-titik pasangan data waktu belajar dan nilai pada bidang koordinat. Guru meminta mereka memeriksa penulisan titik. Hasil kerja siswa disajikan dalam tabel berikut. | Data;Titik menurut siswa / belajar 2 jam, nilai 60;(2, 60) / belajar 4 jam, nilai 70;(70, 4) / belajar 6 jam, nilai 78;(6, 78) / belajar 8 jam, nilai 85;(8, 85)
+P Penulisan titik yang keliru adalah … || (70, 4) || (2, 60) || (6, 78) || (8, 85) || Seharusnya (4, 70).
+G Tentukan Benar atau Salah. || Koordinat pertama menyatakan waktu belajar =B ;; Koordinat kedua menyatakan waktu belajar =S || Menyatakan nilai.
+## 3
+C Persamaan Garis Lurus | Sebelum belajar garis kecocokan terbaik, siswa mengingat kembali persamaan garis lurus. Guru memberikan beberapa pasangan titik dan meminta siswa menghitung kemiringannya. Hasil siswa disajikan dalam tabel berikut. | Titik;Kemiringan menurut siswa / (0, 2) dan (2, 6);2 / (1, 5) dan (3, 1);−2 / (0, 0) dan (4, 8);2 / (2, 3) dan (6, 5);2
+P Kemiringan yang keliru adalah untuk titik … || (2, 3) dan (6, 5) || (0, 2) dan (2, 6) || (1, 5) dan (3, 1) || (0, 0) dan (4, 8) || Seharusnya ½.
+G Tentukan Benar atau Salah. || Kemiringan dihitung dengan (y₂ − y₁)/(x₂ − x₁) =B ;; Garis dengan kemiringan negatif naik ke kanan =S || Turun ke kanan.
+C Prediksi Tinggi Tanaman | Siswa mencatat tinggi tanaman kangkung selama empat hari. Data disajikan dalam grafik berikut (data latihan). Guru meminta siswa memperkirakan tinggi tanaman pada hari berikutnya. | G:line|Tinggi tanaman kangkung (cm)|Hari 1,Hari 2,Hari 3,Hari 4|3,5,7,9|cm
+P Perkiraan tinggi tanaman pada hari ke-5 adalah … || 11 cm || 10 cm || 13 cm || 9 cm || Bertambah 2 cm per hari.
+K Pernyataan yang benar adalah … || *Tinggi tanaman bertambah tetap 2 cm per hari || *Pola data dapat dimodelkan dengan garis lurus || *Persamaan polanya y = 2x + 1 || Tinggi tanaman berlipat dua setiap hari || Tinggi pada hari ke-10 pasti 100 cm || Pola linear.
+## 4
+C Judul Berita Data | Guru menampilkan beberapa judul berita yang memakai data. Siswa diminta menilai apakah judul itu menyimpulkan sebab-akibat atau hanya menyebut hubungan. Judul-judul disajikan dalam tabel berikut. | No.;Judul / 1;Kota dengan banyak taman memiliki warga lebih bahagia / 2;Minum kopi membuat nilai ujian naik / 3;Penjualan payung naik saat musim hujan / 4;Bermain gim menyebabkan rabun jauh
+P Judul yang hanya menyebut hubungan tanpa menyatakan sebab adalah nomor … || 1 dan 3 || 2 dan 4 || 1 dan 2 || 3 dan 4 || Tidak memakai kata membuat atau menyebabkan.
+G Tentukan Benar atau Salah. || Judul nomor 2 menyatakan sebab-akibat =B ;; Semua data hubungan pasti menunjukkan sebab-akibat =S || Belum tentu.
+C Hubungan Dua Hal | Siswa mendata pasangan hal yang sering terjadi bersamaan di sekitar mereka. Guru meminta mereka memikirkan apakah ada penyebab lain di balik pasangan itu. Pasangan yang ditulis siswa disajikan dalam tabel berikut. | Pasangan;Penyebab lain menurut siswa / Penjualan es dan kasus diare naik;musim panas / Ukuran sepatu dan kemampuan membaca anak;usia / Jumlah pemadam dan kerugian kebakaran;besar kebakaran
+P Penyebab lain pada pasangan ukuran sepatu dan kemampuan membaca adalah … || usia || musim panas || besar kebakaran || harga sepatu || Variabel ketiga.
+K Pernyataan yang benar adalah … || *Dua hal yang terjadi bersamaan bisa disebabkan hal ketiga || *Ukuran sepatu tidak menyebabkan kemampuan membaca || *Penyebab lain perlu dicari sebelum menyimpulkan || Pemadam kebakaran menyebabkan kerugian || Es selalu menyebabkan diare || Variabel perancu.
+## 5
+C Pilihan Pakaian Karyawisata | Seorang siswa menyiapkan pakaian untuk karyawisata ke Pulau Maitara. Ia membawa beberapa kaos, celana, dan topi. Banyak pilihan setiap jenis disajikan dalam tabel berikut. Guru meminta siswa menghitung banyak pasangan pakaian. | Jenis;Banyak pilihan / Kaos;3 / Celana;2 / Topi;2
+P Banyak pasangan kaos, celana, dan topi adalah … || 12 || 7 || 6 || 8 || 3 × 2 × 2.
+G Tentukan Benar atau Salah. || Banyak pasangan dihitung dengan aturan perkalian =B ;; Banyak pasangan kaos dan celana saja adalah 5 =S || 3 × 2 = 6.
+C Perkalian Berurutan | Siswa menghitung hasil perkalian bilangan berurutan sebelum belajar faktorial. Guru mencatat hasil perhitungan siswa dalam tabel berikut. Kelas diminta memeriksa hasil yang keliru. | Perkalian;Hasil menurut siswa / 3 × 2 × 1;6 / 4 × 3 × 2 × 1;24 / 5 × 4 × 3 × 2 × 1;100 / 2 × 1;2
+P Hasil yang keliru adalah … || 5 × 4 × 3 × 2 × 1 || 3 × 2 × 1 || 4 × 3 × 2 × 1 || 2 × 1 || Seharusnya 120.
+G Tentukan Benar atau Salah. || 4 × 3 × 2 × 1 = 24 =B ;; 5 × 4 × 3 × 2 × 1 = 100 =S || 120.
+## 6
+C Susunan Juara | Lima finalis lomba pidato akan diumumkan sebagai juara 1, 2, dan 3. Siswa mencoba mendaftar beberapa susunan juara yang mungkin. Beberapa susunan disajikan dalam tabel berikut. | Susunan;Juara 1;Juara 2;Juara 3 / A;Ani;Budi;Cici / B;Budi;Ani;Cici / C;Cici;Budi;Ani
+P Susunan A dan B dianggap … || berbeda karena posisi juara berbeda || sama karena orangnya sama || sama karena juara 3 sama || tidak sah || Urutan berpengaruh.
+G Tentukan Benar atau Salah. || Pada susunan juara, urutan berpengaruh =B ;; Banyak susunan juara 1, 2, 3 dari 5 finalis adalah 10 =S || 5 × 4 × 3 = 60.
+C Susunan Huruf | Siswa menyusun ulang huruf beberapa kata pendek dan menghitung banyak susunan yang berbeda. Guru meminta mereka memeriksa hasil hitungan. Hasil siswa disajikan dalam tabel berikut. | Kata;Banyak susunan menurut siswa / ABC;6 / ABCD;24 / AAB;6 / AB;2
+P Hasil yang keliru adalah untuk kata … || AAB || ABC || ABCD || AB || Seharusnya 3.
+G Tentukan Benar atau Salah. || Huruf yang sama membuat banyak susunan berkurang =B ;; Kata ABCD memiliki 12 susunan =S || 24.
+## 7
+C Memilih Perwakilan | Wali kelas akan memilih 2 siswa dari 4 calon (Ani, Budi, Cici, Doni) untuk mewakili kelas dalam rapat tanpa jabatan khusus. Siswa mendaftar semua pasangan yang mungkin. Daftar pasangan disajikan dalam tabel berikut. | No.;Pasangan / 1;Ani–Budi / 2;Ani–Cici / 3;Ani–Doni / 4;Budi–Cici / 5;Budi–Doni / 6;Cici–Doni
+P Banyak pasangan perwakilan yang mungkin adalah … || 6 || 12 || 4 || 8 || Pasangan tanpa urutan.
+G Tentukan Benar atau Salah. || Pasangan Ani–Budi sama dengan Budi–Ani =B ;; Jika dipilih ketua dan wakil, banyaknya tetap 6 =S || Menjadi 12.
+C Jabat Tangan | Siswa memeragakan jabat tangan dalam kelompok. Setiap orang berjabat tangan tepat satu kali dengan setiap orang lain. Banyak jabat tangan untuk beberapa ukuran kelompok disajikan dalam tabel berikut. | Banyak orang;Banyak jabat tangan / 2;1 / 3;3 / 4;6 / 5;…
+P Banyak jabat tangan pada kelompok 5 orang adalah … || 10 || 20 || 25 || 8 || Pola 1, 3, 6, 10.
+K Pernyataan yang benar adalah … || *Setiap jabat tangan melibatkan 2 orang tanpa urutan || *Banyak jabat tangan 4 orang adalah 6 || *Pola banyak jabat tangan bertambah 2, 3, 4, … || Jabat tangan memperhatikan urutan || Banyak jabat tangan 5 orang adalah 20 || Pola jabat tangan.
+## 8
+C Peluang Kejadian Sederhana | Guru menanyakan peluang beberapa kejadian sederhana sebelum belajar peluang lanjut. Siswa menuliskan jawabannya dalam tabel berikut. Kelas diminta memeriksa jawaban yang keliru. | Kejadian;Peluang menurut siswa / Angka pada satu koin;½ / Mata 3 pada satu dadu;⅙ / Mata genap pada satu dadu;⅓ / Mata 7 pada satu dadu;0
+P Jawaban yang keliru adalah untuk kejadian … || mata genap pada satu dadu || angka pada satu koin || mata 3 pada satu dadu || mata 7 pada satu dadu || Seharusnya ½.
+G Tentukan Benar atau Salah. || Peluang kejadian mustahil adalah 0 =B ;; Peluang suatu kejadian dapat lebih dari 1 =S || Paling besar 1.
+C Hasil Lemparan Koin | Lima kelompok masing-masing melempar koin 20 kali dan mencatat banyak muncul angka. Hasilnya disajikan dalam grafik berikut. Guru meminta siswa membandingkan hasil dengan harapan. | G:bar|Banyak muncul angka dari 20 lemparan|Kelompok 1,Kelompok 2,Kelompok 3,Kelompok 4,Kelompok 5|9,12,10,8,11|kali
+P Banyak angka yang diharapkan muncul dari 20 lemparan adalah … || 10 || 20 || 5 || 12 || 20 × ½.
+K Pernyataan yang benar adalah … || *Hasil setiap kelompok tidak harus tepat 10 || *Total angka dari 100 lemparan adalah 50 || *Kelompok 3 tepat sama dengan harapan || Kelompok 2 pasti curang || Semua kelompok harus mendapat 10 || 9 + 12 + 10 + 8 + 11.
+## 9
+C Minat Kegiatan Siswa | Guru menanyakan minat 30 siswa terhadap dua kegiatan: membaca dan menggambar. Hasilnya disajikan dalam tabel berikut. Guru ingin melihat kemampuan siswa membaca data yang beririsan. | Kategori;Banyak siswa / Suka membaca;14 / Suka menggambar;12 / Suka keduanya;5 / Tidak suka keduanya;…
+P Banyak siswa yang tidak suka keduanya adalah … || 9 || 4 || 26 || 21 || 30 − (14 + 12 − 5).
+G Tentukan Benar atau Salah. || Siswa yang hanya suka membaca ada 9 orang =B ;; Siswa yang suka membaca atau menggambar ada 26 orang =S || 21 orang.
+C Kejadian pada Dadu | Siswa menuliskan anggota beberapa kejadian pada pelemparan satu dadu. Guru meminta mereka menentukan pasangan kejadian yang tidak dapat terjadi bersamaan. Kejadian disajikan dalam tabel berikut. | Kejadian;Anggota / A: mata genap;2, 4, 6 / B: mata ganjil;1, 3, 5 / C: mata lebih dari 3;4, 5, 6 / D: mata 6;6
+P Pasangan kejadian yang tidak dapat terjadi bersamaan adalah … || A dan B || A dan C || C dan D || A dan D || Tidak ada irisan.
+G Tentukan Benar atau Salah. || Kejadian A dan C dapat terjadi bersamaan =B ;; Kejadian B dan D memiliki anggota yang sama =S || Tidak ada.
+## 10
+C Lemparan Berulang | Siswa melempar koin dua kali dan mencatat hasilnya. Mereka mendaftar semua kemungkinan hasil dalam tabel berikut. Guru meminta siswa menghitung peluang beberapa kejadian. | Lemparan 1;Lemparan 2 / Angka;Angka / Angka;Gambar / Gambar;Angka / Gambar;Gambar
+P Peluang muncul dua angka adalah … || ¼ || ½ || ¾ || 1 || 1 dari 4.
+G Tentukan Benar atau Salah. || Hasil lemparan pertama tidak memengaruhi lemparan kedua =B ;; Jika lemparan pertama angka, lemparan kedua pasti gambar =S || Tetap ½.
+C Kotak Kupon | Kotak berisi 3 kupon merah dan 7 kupon putih. Satu kupon diambil lalu dikembalikan, kemudian diambil lagi. Siswa menuliskan peluang setiap pengambilan dalam tabel berikut. | Pengambilan;Peluang merah / Pertama;0,3 / Kedua (setelah dikembalikan);…
+P Peluang kupon merah pada pengambilan kedua adalah … || 0,3 || 0,2 || 0,7 || 0,6 || Dikembalikan, peluang tetap.
+K Pernyataan yang benar adalah … || *Pengambilan dengan pengembalian tidak memengaruhi peluang berikutnya || *Peluang kupon putih setiap pengambilan adalah 0,7 || *Peluang dua kupon merah adalah 0,09 || Peluang merah kedua menjadi 0,2 || Peluang dua merah adalah 0,6 || 0,3 × 0,3.
+## 11
+C Ekstrakurikuler dan Jenis Kelamin | Data 50 siswa Kelas XII disajikan dalam tabel dua arah berikut. Guru meminta siswa membaca kelompok tertentu sebelum belajar peluang bersyarat. Data disajikan menurut jenis kelamin dan pilihan ekstrakurikuler. | Kategori;Olahraga;Seni;Total / Laki-laki;15;10;25 / Perempuan;8;17;25 / Total;23;27;50
+P Di antara siswa laki-laki, persentase yang memilih olahraga adalah … || 60% || 30% || 46% || 15% || 15/25.
+G Tentukan Benar atau Salah. || Di antara siswa perempuan, 17 memilih seni =B ;; Di antara siswa olahraga, semuanya laki-laki =S || Ada 8 perempuan.
+C Mengambil Kartu | Guru memegang 5 kartu bernomor 1 sampai 5. Satu kartu diambil dan tidak dikembalikan, lalu kartu kedua diambil. Siswa menuliskan banyak kartu tersisa dalam tabel berikut. | Tahap;Banyak kartu di tangan guru / Sebelum pengambilan pertama;5 / Sebelum pengambilan kedua;… / Sebelum pengambilan ketiga;…
+P Banyak kartu sebelum pengambilan kedua adalah … || 4 || 5 || 3 || 6 || Satu kartu tidak dikembalikan.
+G Tentukan Benar atau Salah. || Tanpa pengembalian membuat banyak kartu berkurang =B ;; Peluang setiap pengambilan tanpa pengembalian selalu sama =S || Berubah.
+## 12
+C Undian Kelas | Kelas mengadakan undian dengan kotak berisi 6 bola merah dan 4 bola biru. Siswa menuliskan peluang mengambil satu bola. Jawaban siswa disajikan dalam tabel berikut untuk diperiksa bersama guru. | Kejadian;Peluang menurut siswa / Bola merah;0,6 / Bola biru;0,4 / Bola hijau;0,2 / Bola merah atau biru;1
+P Jawaban yang keliru adalah untuk kejadian … || bola hijau || bola merah || bola biru || bola merah atau biru || Tidak ada bola hijau, peluang 0.
+G Tentukan Benar atau Salah. || Peluang bola merah atau biru adalah 1 =B ;; Peluang bola hijau adalah 0,2 =S || 0.
+C Permainan di Bazar | Panitia bazar mencatat banyak peserta dan pemenang permainan lempar gelang selama tiga hari. Data disajikan dalam grafik berikut. Guru meminta siswa memperkirakan peluang menang dari data. | G:bar|Peserta dan pemenang lempar gelang|Peserta hari 1,Pemenang hari 1,Peserta hari 2,Pemenang hari 2|50,5,80,8|orang
+P Peluang empiris menang pada hari 1 adalah … || 0,1 || 0,5 || 0,05 || 0,2 || 5/50.
+K Pernyataan yang benar adalah … || *Peluang empiris menang hari 2 juga 0,1 || *Jika ada 200 peserta, pemenang diperkirakan 20 orang || *Data dapat dipakai menyiapkan jumlah hadiah || Peluang menang hari 2 adalah 0,8 || Pemenang pasti tepat 10% setiap hari || 8/80 = 0,1.

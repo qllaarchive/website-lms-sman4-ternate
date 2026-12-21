@@ -1,0 +1,257 @@
+## 7
+meta: sem=2 | el=2 | emoji=👥 | model=PBL | mode=read | tp=F.2.3
+title: Kombinasi
+desc: Menghitung pemilihan yang tidak memperhatikan urutan dengan kombinasi, membedakannya dari permutasi, dan memakainya untuk pemilihan tim, menu, dan jabat tangan.
+tt: Masalah kontekstual – memilih tim cerdas cermat
+mt: Tim Cerdas Cermat Kelas XII
+text: Wali kelas akan memilih 3 siswa dari 8 calon untuk tim cerdas cermat. Tim Rina–Doni–Sari sama dengan tim Doni–Sari–Rina karena tidak ada jabatan. Pemilihan yang tidak memperhatikan urutan disebut [[kombinasi]].¶Banyak cara memilih tim adalah C(8, 3) = 8!/(3! × 5!) = (8 × 7 × 6)/(3 × 2 × 1) = [[56]] cara.¶Bandingkan dengan permutasi P(8, 3) = 336. Setiap tim berisi 3 orang dapat disusun 3! = 6 cara, sehingga 336 : 6 = 56.¶Pada acara perpisahan, 10 guru saling berjabat tangan tepat satu kali. Setiap jabat tangan melibatkan 2 orang tanpa urutan, sehingga banyaknya C(10, 2) = [[45]] jabat tangan.¶Jika tim harus terdiri atas 2 laki-laki dari 5 dan 2 perempuan dari 4, banyak caranya C(5, 2) × C(4, 2) = 10 × 6 = 60.
+focus: Kombinasi = pemilihan r unsur dari n unsur tanpa memperhatikan urutan, C(n, r) = n!/(r!(n − r)!) ;; Hubungan dengan permutasi = C(n, r) = P(n, r) : r! ;; Sifat simetri = C(n, r) = C(n, n − r)
+fex: C(8, 3) = 56 tim ;; C(10, 2) = 45 jabat tangan ;; C(5, 2) × C(4, 2) = 60
+quiz: Banyak cara memilih 3 siswa dari 8 untuk tim cerdas cermat adalah … || 56 || 336 || 24 || 512 || C(8, 3).
+quiz: Banyak jabat tangan antara 10 guru adalah … || 45 || 90 || 100 || 20 || C(10, 2).
+quiz: Hubungan permutasi dan kombinasi yang benar adalah … || C(n, r) = P(n, r) : r! || C(n, r) = P(n, r) × r! || C(n, r) = P(n, r) || C(n, r) = n! || Bagi dengan susunan dalam tim.
+quiz: Banyak cara memilih 2 laki-laki dari 5 dan 2 perempuan dari 4 adalah … || 60 || 16 || 36 || 120 || 10 × 6.
+quiz: Masalah berikut yang memakai kombinasi adalah … || memilih 4 buah untuk rujak || menyusun kode kunci || menentukan juara 1 dan 2 || menyusun huruf kata || Urutan tidak berpengaruh.
+task: Buat empat masalah pemilihan dari kegiatan sekolah. Tentukan apakah setiap masalah memakai permutasi atau kombinasi, hitung hasilnya, dan jelaskan alasanmu dengan kata “urutan berpengaruh” atau “urutan tidak berpengaruh”.
+disc: Mengapa C(10, 2) sama dengan C(10, 8)? Jelaskan dengan contoh memilih 2 siswa yang ikut lomba dan 8 siswa yang tidak ikut.
+pem: Guru bertanya: “Berapa cara memilih 3 dari 8 siswa untuk lomba?” Seorang siswa menjawab 336. Apa yang keliru dari jawaban itu? || Pemilihan tim lomba || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + person(100,178,.6,#2563c9) + person(160,178,.6,#e0425a) + person(220,178,.6,#2f7a42) + person(280,178,.6,#14306e) + txt(200,40,"tim atau jabatan?",18,#14306e) + txt(200,215,"urutan berpengaruh atau tidak",14,#e0425a)
+lead: Ketika yang penting hanya siapa yang terpilih, bukan urutannya, kita memakai kombinasi.
+sec: Rumus kombinasi || Banyak cara memilih r unsur dari n unsur tanpa memperhatikan urutan adalah C(n, r) = n!/(r!(n − r)!). Untuk menghitung, sederhanakan faktorial terlebih dahulu. || C(n, r) = n!/(r!(n − r)!)
+sec: Permutasi atau kombinasi? || Jika urutan atau jabatan membuat hasil berbeda, pakai permutasi. Jika hanya keanggotaan yang penting, pakai kombinasi. || Jabatan → permutasi, tim → kombinasi
+sec: Kombinasi bertahap || Jika pemilihan terdiri atas beberapa kelompok, hitung kombinasi setiap kelompok lalu kalikan dengan aturan perkalian. || C(5, 2) × C(4, 2)
+sec: Sifat dan segitiga Pascal || C(n, 0) = C(n, n) = 1 dan C(n, r) = C(n, n − r). Nilai-nilai kombinasi tersusun dalam segitiga Pascal. || Simetri dan Pascal
+lkpd: Permutasi atau Kombinasi? || 80 menit || Baca enam masalah pemilihan dari guru. Tentukan jenisnya, hitung hasilnya, lalu lengkapi tabel. ;; Tabel keputusan: || Memilih rumus pencacahan || Masalah;Urutan berpengaruh?;Rumus;Hasil / Memilih 2 dari 6 piket;…;…;… / Ketua dan wakil dari 6;…;…;… / 3 soal dari 10 soal pilihan;…;…;… / Jabat tangan 12 orang;…;…;…
+proj: Pembentukan Tim Kegiatan || Kelompok (3–4 orang) || Bagaimana membentuk tim kegiatan sekolah secara adil dan menghitung semua kemungkinannya? || Rancangan pembentukan tim dengan aturan komposisi, perhitungan kombinasi, simulasi undian, dan alasan keadilan aturan. || Tentukan kegiatan dan aturan tim. ;; Hitung banyak kemungkinan tim. ;; Bandingkan beberapa aturan. ;; Simulasikan undian. ;; Presentasikan usulan. || “Setiap anggota sama penting, urutan tak menjadi soal.”
+game: Pilih Tim || 👥 || rocket || Luncurkan roket dengan menghitung kombinasi dan membedakannya dari permutasi. || Rumus kombinasi ;; Permutasi atau kombinasi ;; Kombinasi bertahap
+g1: C(5, 2) = … || 10 || 20 || 5
+g1: C(6, 3) = … || 20 || 120 || 18
+g1: C(7, 1) = … || 7 || 1 || 42
+g1: C(9, 0) = … || 1 || 0 || 9
+g1: C(10, 3) = … || 120 || 720 || 30
+g2: Memilih 2 dari 6 siswa untuk piket memakai … || kombinasi || permutasi || faktorial saja
+g2: Memilih ketua dan wakil dari 6 siswa memakai … || permutasi || kombinasi || penjumlahan
+g2: Memilih 3 soal dari 10 soal pilihan ada … cara || 120 || 720 || 30
+g2: Jabat tangan antara 6 orang ada … || 15 || 30 || 36
+g2: C(10, 8) sama dengan … || C(10, 2) || C(8, 2) || C(10, 10)
+g3: Memilih 2 dari 4 laki-laki dan 1 dari 3 perempuan ada … cara || 18 || 7 || 12
+g3: Memilih 3 dari 5 rasa jus ada … cara || 10 || 60 || 15
+g3: Banyak garis yang dapat dibuat dari 6 titik tanpa tiga titik segaris adalah … || 15 || 30 || 6
+g3: Memilih 2 buah dari 5 buah dan 1 sayur dari 4 sayur ada … cara || 40 || 9 || 20
+g3: Baris ke-4 segitiga Pascal (1, 4, 6, 4, 1) memuat nilai C(4, 2) = … || 6 || 4 || 1
+info: Kombinasi || 👥:Tim:urutan tak penting ;; 🧮:C(n, r):n!/(r!(n − r)!) ;; ➗:Hubungan:P(n, r) : r! ;; 🔺:Pascal:simetri nilai || Siapa, bukan urutan
+flow: Memilih Rumus Pencacahan || io:Input: masalah pemilihan ;; p:Tentukan banyak unsur n dan yang dipilih r ;; d:Apakah urutan atau jabatan berpengaruh?|Gunakan kombinasi C(n, r) ;; p:Gunakan permutasi P(n, r) ;; p:Hitung dan periksa kewajaran ;; io:Output: banyak cara yang tepat
+
+## 8
+meta: sem=2 | el=3 | emoji=🎲 | model=DL | mode=read | tp=F.3.1
+title: Peluang dan Frekuensi Harapan
+desc: Menentukan ruang sampel, peluang teoretis dan empiris, peluang komplemen, serta frekuensi harapan dari percobaan dadu, koin, dan kejadian sehari-hari.
+tt: Percobaan peluang – dua dadu
+mt: Percobaan Dua Dadu di Kelas
+text: Kelompok siswa melempar dua dadu bersamaan. Semua hasil yang mungkin disebut [[ruang sampel]], dan banyaknya 6 × 6 = 36.¶Kejadian “jumlah mata dadu 7” terdiri atas (1, 6), (2, 5), (3, 4), (4, 3), (5, 2), dan (6, 1). Peluangnya P = 6/36 = 1/6.¶Peluang kejadian bukan jumlah 7 adalah 1 − 1/6 = 5/6. Ini disebut peluang [[komplemen]].¶Jika dua dadu dilempar 180 kali, banyak kejadian jumlah 7 yang diharapkan adalah 180 × 1/6 = [[30]] kali. Nilai ini disebut frekuensi harapan.¶Dalam percobaan nyata, kelompok memperoleh jumlah 7 sebanyak 27 kali dari 180 lemparan. Peluang empirisnya 27/180 = 0,15, mendekati peluang teoretis 1/6 ≈ 0,17. Makin banyak percobaan, peluang empiris cenderung makin dekat dengan peluang teoretis.
+focus: Ruang sampel = himpunan semua hasil yang mungkin dari suatu percobaan ;; Peluang teoretis = P(A) = n(A)/n(S), dengan 0 ≤ P(A) ≤ 1 ;; Frekuensi harapan = Fh(A) = n × P(A) untuk n kali percobaan
+fex: n(S) dua dadu = 36 ;; P(jumlah 7) = 6/36 = 1/6 ;; Fh = 180 × 1/6 = 30
+quiz: Banyak anggota ruang sampel pelemparan dua dadu adalah … || 36 || 12 || 6 || 18 || 6 × 6.
+quiz: Peluang jumlah mata dua dadu sama dengan 7 adalah … || 1/6 || 7/36 || 1/12 || 1/7 || 6/36.
+quiz: Peluang jumlah mata dua dadu bukan 7 adalah … || 5/6 || 1/6 || 7/36 || 6/36 || 1 − 1/6.
+quiz: Frekuensi harapan jumlah 7 dalam 180 lemparan adalah … || 30 || 27 || 36 || 60 || 180 × 1/6.
+quiz: Peluang empiris jumlah 7 pada percobaan kelompok adalah … || 0,15 || 0,17 || 0,27 || 0,30 || 27/180.
+task: Lakukan percobaan melempar dua koin sebanyak 40 kali bersama pasangan. Catat hasilnya, hitung peluang empiris muncul dua angka, bandingkan dengan peluang teoretis, lalu tentukan frekuensi harapannya untuk 200 lemparan.
+disc: Mengapa hasil percobaan nyata jarang tepat sama dengan frekuensi harapan? Apa yang terjadi jika banyak percobaan diperbesar?
+pem: Seorang siswa melempar koin 4 kali dan selalu muncul angka. Ia yakin lemparan kelima pasti gambar. Apakah keyakinannya benar? || Percobaan lempar koin || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + person(130,178,.7,#2563c9) + person(270,178,.7,#e0425a) + starrow(200,90,1,true,1.1) + txt(200,40,"pasti gambar?",18,#14306e) + txt(200,215,"setiap lemparan tetap ½",14,#e0425a)
+lead: Peluang mengukur seberapa mungkin suatu kejadian terjadi. Frekuensi harapan membantu kita memperkirakan hasil dari banyak percobaan.
+sec: Ruang sampel dan kejadian || Ruang sampel S memuat semua hasil yang mungkin. Kejadian A adalah himpunan bagian dari S. Ruang sampel dapat ditulis dengan tabel, diagram pohon, atau daftar. || A ⊆ S
+sec: Peluang teoretis dan komplemen || P(A) = n(A)/n(S) untuk hasil yang sama mungkin. Peluang komplemen P(Aᶜ) = 1 − P(A). Peluang bernilai 0 sampai 1. || 0 ≤ P(A) ≤ 1
+sec: Peluang empiris || Peluang empiris = banyak kejadian muncul : banyak percobaan. Makin banyak percobaan, nilainya cenderung mendekati peluang teoretis. || Dari percobaan nyata
+sec: Frekuensi harapan || Frekuensi harapan Fh(A) = n × P(A) adalah perkiraan banyak kejadian dalam n percobaan, bukan jaminan hasil pasti. || Fh = n × P(A)
+lkpd: Percobaan Dua Dadu || 80 menit || Lempar dua dadu 72 kali bersama kelompok. Catat jumlah mata dadu, lengkapi tabel, lalu bandingkan dengan peluang teoretis. ;; Tabel percobaan: || Jumlah mata dua dadu || Jumlah;Muncul (kali);Peluang empiris;Peluang teoretis / 2;…;…;1/36 / 5;…;…;… / 7;…;…;… / 10;…;…;… / 12;…;…;…
+proj: Uji Keadilan Permainan || Kelompok (3–4 orang) || Apakah permainan dadu atau undian di sekitar kita benar-benar adil? || Laporan percobaan berisi ruang sampel, peluang teoretis, hasil percobaan minimal 100 kali, perbandingan peluang empiris, dan simpulan keadilan. || Pilih permainan sederhana. ;; Tentukan ruang sampel. ;; Hitung peluang teoretis. ;; Lakukan percobaan berulang. ;; Bandingkan dan simpulkan. || “Satu lemparan tak menentukan, banyak lemparan menunjukkan pola.”
+game: Lempar Dadu || 🎲 || duel || Adu cepat menentukan ruang sampel, peluang, komplemen, dan frekuensi harapan. || Ruang sampel ;; Peluang dan komplemen ;; Frekuensi harapan
+g1: Ruang sampel pelemparan satu koin memuat … hasil || 2 || 1 || 4
+g1: Ruang sampel pelemparan tiga koin memuat … hasil || 8 || 6 || 3
+g1: Ruang sampel pelemparan satu dadu memuat … hasil || 6 || 12 || 36
+g1: Peluang muncul mata ganjil pada satu dadu adalah … || ½ || ⅓ || ⅙
+g1: Peluang muncul mata lebih dari 4 pada satu dadu adalah … || ⅓ || ½ || ⅙
+g2: Peluang jumlah dua dadu sama dengan 12 adalah … || 1/36 || 1/12 || 1/6
+g2: Peluang jumlah dua dadu sama dengan 5 adalah … || 4/36 || 5/36 || 6/36
+g2: Peluang kejadian pasti adalah … || 1 || 0 || ½
+g2: Jika P(A) = 0,3, maka P(Aᶜ) = … || 0,7 || 0,3 || 1,3
+g2: Peluang muncul dua gambar pada dua koin adalah … || ¼ || ½ || ⅓
+g3: Satu dadu dilempar 60 kali, Fh mata 6 adalah … || 10 || 6 || 60
+g3: Dua koin dilempar 100 kali, Fh dua angka adalah … || 25 || 50 || 100
+g3: Satu koin dilempar 50 kali, Fh gambar adalah … || 25 || 50 || 10
+g3: Muncul 18 kali dari 60 percobaan, peluang empirisnya … || 0,3 || 0,18 || 0,6
+g3: Frekuensi harapan adalah … || perkiraan banyak kejadian || hasil pasti || peluang empiris
+info: Peluang || 🧺:Ruang sampel:semua hasil ;; 🎯:P(A):n(A)/n(S) ;; 🔄:Komplemen:1 − P(A) ;; 📊:Fh:n × P(A) || Mengukur kemungkinan
+flow: Menghitung Peluang dan Fh || io:Input: percobaan acak ;; p:Daftar ruang sampel ;; p:Hitung banyak anggota kejadian ;; d:Apakah lebih mudah menghitung kejadian sebaliknya?|Hitung P(A) langsung ;; p:Gunakan 1 − P(Aᶜ) lalu Fh = n × P(A) ;; io:Output: peluang dan frekuensi harapan
+
+## 9
+meta: sem=2 | el=3 | emoji=⭕ | model=PBL | mode=read | tp=F.3.2
+title: Peluang Gabungan dan Kejadian Saling Lepas
+desc: Menghitung peluang kejadian A atau B dengan diagram Venn, rumus gabungan, dan mengenali kejadian saling lepas.
+tt: Masalah kontekstual – minat olahraga siswa
+mt: Voli atau Sepak Bola?
+text: Dari 36 siswa Kelas XII-2, 20 siswa suka voli, 15 siswa suka sepak bola, dan 8 siswa suka keduanya. Data ini dapat digambar dengan [[diagram Venn]].¶Seorang siswa dipilih acak. Peluang ia suka voli atau sepak bola dihitung dengan rumus gabungan P(A ∪ B) = P(A) + P(B) − P(A ∩ B) = 20/36 + 15/36 − 8/36 = [[27/36]] = 3/4.¶Irisan dikurangi sekali karena 8 siswa yang suka keduanya sudah terhitung dua kali.¶Pada pelemparan satu dadu, kejadian “muncul mata 2” dan “muncul mata 5” tidak dapat terjadi bersamaan. Kejadian seperti ini disebut saling [[lepas]], sehingga P(A ∪ B) = P(A) + P(B) = 1/6 + 1/6 = 1/3.¶Siswa yang tidak suka voli maupun sepak bola ada 36 − 27 = 9 orang.
+focus: Gabungan kejadian = A ∪ B, yaitu A atau B atau keduanya terjadi ;; Rumus gabungan = P(A ∪ B) = P(A) + P(B) − P(A ∩ B) ;; Saling lepas = A dan B tidak dapat terjadi bersamaan, P(A ∩ B) = 0
+fex: P(voli ∪ bola) = 20/36 + 15/36 − 8/36 = 27/36 ;; Mata 2 atau 5: 1/6 + 1/6 = 1/3 ;; Tidak suka keduanya: 9 siswa
+quiz: Peluang siswa suka voli atau sepak bola adalah … || 3/4 || 35/36 || 8/36 || 1/4 || 27/36.
+quiz: Banyak siswa yang hanya suka voli adalah … || 12 || 20 || 8 || 7 || 20 − 8.
+quiz: Banyak siswa yang tidak suka keduanya adalah … || 9 || 1 || 8 || 27 || 36 − 27.
+quiz: Kejadian “mata 2” dan “mata 5” pada satu dadu termasuk … || saling lepas || saling bebas || pasti || mustahil || Tidak dapat bersamaan.
+quiz: Peluang muncul mata 2 atau 5 pada satu dadu adalah … || 1/3 || 1/6 || 2/36 || 1/2 || 1/6 + 1/6.
+task: Lakukan survei minat dua kegiatan di kelasmu (misalnya membaca novel dan menonton film). Gambar diagram Venn, hitung peluang memilih siswa yang suka salah satu atau keduanya, lalu periksa hasilnya dengan rumus gabungan.
+disc: Mengapa irisan harus dikurangi pada rumus gabungan? Apa yang terjadi jika kita lupa menguranginya?
+pem: Dari 36 siswa, 20 suka voli dan 15 suka sepak bola. Seorang siswa menghitung bahwa 35 siswa suka salah satunya. Benarkah demikian jika ada siswa yang suka keduanya? || Diagram Venn di papan || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + bowl(160,140,.9) + bowl(240,140,.9) + person(320,178,.6,#2563c9) + txt(200,40,"dihitung dua kali?",18,#14306e) + txt(200,215,"kurangi irisannya",14,#e0425a)
+lead: Kata “atau” dalam peluang berarti gabungan. Kita perlu berhati-hati agar tidak menghitung kejadian yang sama dua kali.
+sec: Diagram Venn || Diagram Venn memperlihatkan kejadian A, B, irisan A ∩ B, dan daerah di luar keduanya dalam ruang sampel S. || Lingkaran yang beririsan
+sec: Rumus gabungan || P(A ∪ B) = P(A) + P(B) − P(A ∩ B). Irisan dikurangi karena terhitung dua kali saat menjumlahkan P(A) dan P(B). || Jumlah dikurangi irisan
+sec: Kejadian saling lepas || Jika A dan B tidak mungkin terjadi bersamaan, maka A ∩ B = ∅ dan P(A ∪ B) = P(A) + P(B). || Tanpa irisan
+sec: Menggunakan tabel || Data gabungan juga dapat dibaca dari tabel dua arah. Banyak anggota A ∪ B adalah semua sel yang memuat A atau B. || Venn atau tabel
+lkpd: Diagram Venn Minat Siswa || 80 menit || Survei minat dua kegiatan di kelas. Lengkapi tabel, gambar diagram Venn, lalu hitung peluang yang diminta. ;; Tabel survei: || Minat dua kegiatan || Kategori;Banyak siswa;Peluang / Suka A;…;… / Suka B;…;… / Suka A dan B;…;… / Suka A atau B;…;… / Tidak suka keduanya;…;…
+proj: Analisis Minat Ekstrakurikuler || Kelompok (3–4 orang) || Bagaimana data minat ekstrakurikuler membantu sekolah mengatur jadwal agar tidak bentrok? || Laporan survei berisi diagram Venn, perhitungan peluang gabungan, identifikasi kegiatan saling lepas, dan usulan jadwal. || Survei minat beberapa ekstrakurikuler. ;; Gambar diagram Venn. ;; Hitung peluang gabungan. ;; Identifikasi irisan besar. ;; Usulkan jadwal tidak bentrok. || “Irisan yang dihitung dua kali membuat kesimpulan keliru.”
+game: Venn Cepat || ⭕ || escape || Keluar dari ruang data dengan menghitung peluang gabungan dan mengenali kejadian saling lepas. || Diagram Venn ;; Rumus gabungan ;; Saling lepas
+g1: Simbol A ∪ B dibaca … || A atau B || A dan B || bukan A
+g1: Simbol A ∩ B dibaca … || A dan B || A atau B || A tanpa B
+g1: Daerah tumpang tindih pada diagram Venn disebut … || irisan || gabungan || komplemen
+g1: 20 suka A, 8 suka A dan B, yang hanya suka A ada … || 12 || 28 || 8
+g1: 15 suka B, 8 suka A dan B, yang hanya suka B ada … || 7 || 23 || 15
+g2: P(A) = 0,5, P(B) = 0,4, P(A ∩ B) = 0,2, maka P(A ∪ B) = … || 0,7 || 0,9 || 1,1
+g2: P(A) = ⅓, P(B) = ¼, saling lepas, maka P(A ∪ B) = … || 7/12 || 1/12 || 2/7
+g2: n(A) = 10, n(B) = 12, n(A ∩ B) = 4, maka n(A ∪ B) = … || 18 || 22 || 26
+g2: Dari 40 siswa, 30 suka A atau B, yang tidak suka keduanya ada … || 10 || 30 || 70
+g2: Peluang kartu As atau kartu hati dari 52 kartu adalah … || 16/52 || 17/52 || 4/52
+g3: Mata 1 dan mata 6 pada satu dadu adalah kejadian … || saling lepas || saling bebas || pasti
+g3: Kartu merah dan kartu hati pada satu pengambilan … || tidak saling lepas || saling lepas || mustahil
+g3: Untuk kejadian saling lepas, P(A ∩ B) = … || 0 || 1 || P(A) × P(B)
+g3: Peluang mata genap atau mata 5 pada satu dadu adalah … || 2/3 || 1/2 || 1/6
+g3: Peluang mata genap atau mata lebih dari 3 pada satu dadu adalah … || 2/3 || 1 || 1/3
+info: Gabungan || ⭕:Venn:A, B, irisan ;; ➕:A ∪ B:jumlah − irisan ;; ✂️:Saling lepas:irisan kosong ;; 🚫:Komplemen:di luar keduanya || “Atau” berarti gabungan
+flow: Menghitung Peluang Gabungan || io:Input: dua kejadian A dan B ;; p:Gambar diagram Venn atau tabel ;; d:Apakah A dan B dapat terjadi bersamaan?|Jumlahkan P(A) dan P(B) ;; p:Kurangi P(A ∩ B) dari jumlah ;; p:Periksa nilai antara 0 dan 1 ;; io:Output: peluang gabungan yang tepat
+
+## 10
+meta: sem=2 | el=3 | emoji=🪙 | model=DL | mode=read | tp=F.3.3
+title: Kejadian Saling Bebas
+desc: Menyelidiki kejadian yang tidak saling memengaruhi, menghitung peluang irisan dengan perkalian, dan membedakan kejadian saling bebas dari saling lepas.
+tt: Percobaan peluang – koin, dadu, dan pengambilan dengan pengembalian
+mt: Koin, Dadu, dan Kotak Undian
+text: Seorang siswa melempar satu koin dan satu dadu bersamaan. Hasil koin tidak memengaruhi hasil dadu. Dua kejadian seperti ini disebut saling [[bebas]].¶Peluang muncul angka pada koin dan mata 6 pada dadu adalah P(A ∩ B) = P(A) × P(B) = ½ × ⅙ = [[1/12]].¶Kotak undian berisi 4 kupon merah dan 6 kupon putih. Satu kupon diambil, dicatat, lalu dikembalikan sebelum pengambilan kedua. Karena dikembalikan, pengambilan kedua tidak terpengaruh. Peluang kedua kupon merah adalah 0,4 × 0,4 = [[0,16]].¶Saling bebas berbeda dengan saling lepas. Kejadian saling lepas tidak dapat terjadi bersamaan, sedangkan kejadian saling bebas dapat terjadi bersamaan tetapi tidak saling memengaruhi.¶Untuk menguji kebebasan dari data, periksa apakah P(A ∩ B) = P(A) × P(B).
+focus: Saling bebas = terjadinya satu kejadian tidak memengaruhi peluang kejadian lain ;; Aturan perkalian peluang = P(A ∩ B) = P(A) × P(B) untuk kejadian saling bebas ;; Dengan pengembalian = benda dikembalikan sehingga peluang tiap pengambilan tetap
+fex: P(angka dan mata 6) = ½ × ⅙ = 1/12 ;; Dua kupon merah dengan pengembalian: 0,4 × 0,4 = 0,16 ;; Uji: P(A ∩ B) = P(A) × P(B)
+quiz: Peluang muncul angka pada koin dan mata 6 pada dadu adalah … || 1/12 || 2/3 || 1/8 || 7/12 || ½ × ⅙.
+quiz: Peluang terambil dua kupon merah dengan pengembalian adalah … || 0,16 || 0,8 || 0,4 || 0,12 || 0,4 × 0,4.
+quiz: Peluang terambil merah lalu putih dengan pengembalian adalah … || 0,24 || 0,10 || 0,48 || 0,36 || 0,4 × 0,6.
+quiz: Dua kejadian saling bebas berarti … || tidak saling memengaruhi peluangnya || tidak dapat terjadi bersamaan || selalu terjadi bersamaan || peluangnya selalu ½ || Definisi.
+quiz: Jika P(A) = 0,5, P(B) = 0,3, dan A, B saling bebas, maka P(A ∩ B) adalah … || 0,15 || 0,8 || 0,2 || 0,35 || 0,5 × 0,3.
+task: Lakukan percobaan melempar koin dan dadu 60 kali. Catat hasil gabungannya dalam tabel, hitung peluang empiris “angka dan mata genap”, lalu bandingkan dengan hasil perkalian peluang masing-masing.
+disc: Mengapa dua kejadian saling lepas yang masing-masing peluangnya positif tidak mungkin saling bebas?
+pem: Peluang hujan besok 0,6 dan peluang tim sekolah menang lomba catur 0,5. Apakah peluang besok hujan dan tim menang dapat dihitung 0,6 × 0,5? Apa syaratnya? || Ramalan cuaca dan lomba catur || sky(#e8f3ff,#f9fcff) + cloud(110,60,1) + ground(178,#d8e6b0) + person(260,178,.7,#2563c9) + book(320,150,.5) + txt(200,40,"saling memengaruhi?",18,#14306e) + txt(200,215,"kalikan jika bebas",14,#e0425a)
+lead: Beberapa kejadian berlangsung tanpa saling memengaruhi. Untuk kejadian seperti ini, peluang terjadinya bersamaan diperoleh dengan perkalian.
+sec: Pengertian saling bebas || A dan B saling bebas jika terjadinya A tidak mengubah peluang B. Contoh: hasil koin dan hasil dadu, atau dua pengambilan dengan pengembalian. || Tidak saling memengaruhi
+sec: Aturan perkalian peluang || Untuk kejadian saling bebas, P(A ∩ B) = P(A) × P(B). Aturan ini dapat diperluas untuk tiga kejadian atau lebih. || P(A ∩ B) = P(A) × P(B)
+sec: Bebas berbeda dengan lepas || Saling lepas: A ∩ B kosong. Saling bebas: A ∩ B dapat terjadi, tetapi peluangnya sama dengan hasil kali peluang masing-masing. || Lepas ≠ bebas
+sec: Menguji kebebasan dengan data || Dari tabel dua arah, hitung P(A), P(B), dan P(A ∩ B). Jika P(A ∩ B) ≈ P(A) × P(B), kedua kejadian dapat dianggap saling bebas. || Bandingkan hasil kali
+lkpd: Percobaan Koin dan Dadu || 80 menit || Lempar satu koin dan satu dadu 60 kali bersama pasangan. Catat hasilnya dalam tabel dua arah, lalu uji kebebasan kedua kejadian. ;; Tabel hasil: || Hasil koin dan dadu || Koin;Mata genap;Mata ganjil;Total / Angka;…;…;… / Gambar;…;…;… / Total;…;…;60
+proj: Simulasi Peluang Berantai || Kelompok (3–4 orang) || Bagaimana menghitung peluang beberapa kejadian bebas yang terjadi berurutan, misalnya lolos beberapa babak undian? || Laporan simulasi berisi model peluang, perhitungan dengan aturan perkalian, hasil simulasi minimal 100 kali, dan perbandingannya. || Rancang kejadian berurutan yang saling bebas. ;; Hitung peluang dengan perkalian. ;; Simulasikan dengan koin atau dadu. ;; Bandingkan hasil. ;; Presentasikan temuan. || “Kejadian bebas tidak saling mengingat.”
+game: Lempar Bebas || 🪙 || duel || Adu cepat menghitung peluang kejadian saling bebas dan membedakannya dari saling lepas. || Pengertian bebas ;; Aturan perkalian ;; Bebas atau lepas
+g1: Hasil lemparan koin pertama dan kedua adalah kejadian … || saling bebas || saling lepas || mustahil
+g1: Pengambilan dengan pengembalian menghasilkan kejadian … || saling bebas || saling lepas || pasti
+g1: Pengambilan tanpa pengembalian menghasilkan kejadian … || tidak bebas || saling bebas || saling lepas
+g1: Mata dadu 3 dan mata dadu 4 pada satu lemparan adalah kejadian … || saling lepas || saling bebas || pasti
+g1: Hasil dadu merah dan dadu biru yang dilempar bersama adalah kejadian … || saling bebas || saling lepas || bergantung
+g2: Peluang dua koin sama-sama angka adalah … || ¼ || ½ || 1
+g2: Peluang tiga koin semuanya gambar adalah … || 1/8 || 1/6 || 3/8
+g2: Peluang dua dadu sama-sama mata 6 adalah … || 1/36 || 1/6 || 2/6
+g2: P(A) = 0,2 dan P(B) = 0,5 saling bebas, P(A ∩ B) = … || 0,1 || 0,7 || 0,3
+g2: Peluang mata genap pada dadu dan angka pada koin adalah … || ¼ || ½ || 1/12
+g3: Kotak 3 merah 7 putih, ambil 2 kali dengan pengembalian, P(dua merah) = … || 0,09 || 0,3 || 0,06
+g3: Kotak 5 merah 5 putih, dengan pengembalian, P(merah lalu putih) = … || 0,25 || 0,5 || 0,2
+g3: Jika A dan B saling lepas dengan peluang positif, maka keduanya … || tidak saling bebas || saling bebas || sama
+g3: P(A) = 0,4, P(B) = 0,5, P(A ∩ B) = 0,2, maka A dan B … || saling bebas || saling lepas || tidak bebas
+g3: P(A) = 0,4, P(B) = 0,5, P(A ∩ B) = 0,1, maka A dan B … || tidak saling bebas || saling bebas || saling lepas
+info: Saling Bebas || 🪙:Bebas:tidak memengaruhi ;; ✖️:Irisan:P(A) × P(B) ;; 🔁:Dikembalikan:peluang tetap ;; ⚖️:Uji:bandingkan hasil kali || Bebas bukan berarti lepas
+flow: Menentukan Peluang Irisan || io:Input: dua kejadian A dan B ;; p:Periksa apakah A memengaruhi B ;; d:Apakah kedua kejadian saling bebas?|Gunakan peluang bersyarat ;; p:Kalikan P(A) dan P(B) ;; p:Tafsirkan hasil dalam konteks ;; io:Output: peluang A dan B terjadi bersamaan
+
+## 11
+meta: sem=2 | el=3 | emoji=🧩 | model=PBL | mode=read | tp=F.3.4
+title: Peluang Bersyarat
+desc: Menghitung peluang suatu kejadian jika kejadian lain diketahui terjadi dengan tabel dua arah, diagram pohon, dan pengambilan tanpa pengembalian.
+tt: Masalah kontekstual – pilihan ekstrakurikuler
+mt: Olahraga atau Seni?
+text: Data 80 siswa Kelas XII menunjukkan: dari 35 siswa laki-laki, 21 ikut ekstrakurikuler olahraga dan 14 ikut seni; dari 45 siswa perempuan, 18 ikut olahraga dan 27 ikut seni (data latihan).¶Jika dipilih seorang siswa laki-laki, peluang ia ikut olahraga adalah P(olahraga | laki-laki) = 21/35 = [[0,6]]. Peluang ini disebut peluang [[bersyarat]] karena syaratnya sudah diketahui, yaitu siswa itu laki-laki.¶Rumusnya P(A | B) = P(A ∩ B)/P(B). Ruang sampel menyusut menjadi kelompok B saja.¶Kotak undian berisi 4 kupon merah dan 6 kupon putih. Dua kupon diambil satu per satu tanpa pengembalian. Peluang keduanya merah adalah 4/10 × 3/9 = [[12/90]] = 2/15, karena setelah pengambilan pertama tinggal 3 merah dari 9 kupon.¶Perhatikan bahwa P(olahraga | laki-laki) = 21/35 tidak sama dengan P(laki-laki | olahraga) = 21/39.
+focus: Peluang bersyarat = peluang A jika B diketahui terjadi, P(A | B) = P(A ∩ B)/P(B) ;; Tanpa pengembalian = benda tidak dikembalikan sehingga peluang pengambilan berikutnya berubah ;; Aturan perkalian umum = P(A ∩ B) = P(A) × P(B | A)
+fex: P(olahraga | laki-laki) = 21/35 = 0,6 ;; Tanpa pengembalian: 4/10 × 3/9 = 2/15 ;; P(laki-laki | olahraga) = 21/39
+quiz: Peluang siswa ikut olahraga jika diketahui laki-laki adalah … || 0,6 || 0,4 || 21/80 || 21/39 || 21/35.
+quiz: Peluang siswa ikut seni jika diketahui perempuan adalah … || 0,6 || 0,4 || 27/80 || 27/41 || 27/45.
+quiz: Peluang siswa laki-laki jika diketahui ikut olahraga adalah … || 21/39 || 21/35 || 21/80 || 35/80 || Total olahraga 39.
+quiz: Peluang dua kupon merah tanpa pengembalian adalah … || 2/15 || 4/25 || 16/100 || 12/100 || 4/10 × 3/9.
+quiz: Pada peluang bersyarat, ruang sampel … || menyusut menjadi kejadian yang diketahui || tetap seluruh data || menjadi dua kali lipat || selalu 36 || Syarat membatasi.
+task: Susun tabel dua arah dari data nyata di kelas (misalnya jenis kelamin dan moda transportasi ke sekolah). Hitung dua peluang bersyarat yang saling berkebalikan, lalu jelaskan mengapa nilainya berbeda.
+disc: Mengapa P(A | B) umumnya tidak sama dengan P(B | A)? Berikan contoh dari data sekolah yang membuat perbedaan ini terlihat jelas.
+pem: Dari dalam kotak berisi 4 kupon merah dan 6 putih, kupon pertama yang terambil ternyata merah dan tidak dikembalikan. Apakah peluang kupon kedua merah masih 4/10? || Kotak undian kelas || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + pot(200,150,1) + person(110,178,.7,#e0425a) + person(290,178,.7,#2563c9) + txt(200,40,"peluangnya berubah?",18,#14306e) + txt(200,215,"tanpa pengembalian",14,#e0425a)
+lead: Informasi baru dapat mengubah peluang. Peluang bersyarat menghitung peluang setelah kita mengetahui sesuatu yang sudah terjadi.
+sec: Konsep peluang bersyarat || P(A | B) dibaca peluang A dengan syarat B. Karena B diketahui terjadi, ruang sampel menyusut menjadi B. || Ruang sampel menyusut
+sec: Rumus dan tabel dua arah || P(A | B) = P(A ∩ B)/P(B) = n(A ∩ B)/n(B). Pada tabel dua arah, bagi frekuensi sel dengan total baris atau kolom syarat. || Sel : total syarat
+sec: Tanpa pengembalian || Jika benda tidak dikembalikan, banyak benda dan peluang pengambilan berikutnya berubah. Gunakan P(A ∩ B) = P(A) × P(B | A). || Peluang berubah tiap ambil
+sec: Diagram pohon || Diagram pohon menuliskan peluang setiap cabang. Peluang ujung jalur diperoleh dengan mengalikan peluang sepanjang cabang. || Kalikan sepanjang cabang
+lkpd: Peluang Bersyarat dari Data Kelas || 80 menit || Kumpulkan data jenis kelamin dan moda transportasi ke sekolah. Lengkapi tabel dua arah, lalu hitung peluang bersyarat yang diminta. ;; Tabel dua arah: || Jenis kelamin dan transportasi || Kategori;Jalan kaki;Angkot;Diantar;Total / Laki-laki;…;…;…;… / Perempuan;…;…;…;… / Total;…;…;…;…
+proj: Analisis Data Kesehatan Sederhana || Kelompok (3–4 orang) || Bagaimana peluang bersyarat membantu membaca data kesehatan atau kebiasaan siswa secara benar? || Laporan analisis berisi tabel dua arah, beberapa peluang bersyarat, diagram pohon, dan penjelasan perbedaan P(A | B) dan P(B | A). || Pilih dua variabel kategorikal. ;; Kumpulkan data minimal 60 siswa. ;; Susun tabel dan diagram pohon. ;; Hitung peluang bersyarat. ;; Tafsirkan dan presentasikan. || “Mengetahui sebagian informasi dapat mengubah peluang.”
+game: Syarat Rahasia || 🧩 || escape || Keluar dari ruang teka-teki dengan menghitung peluang bersyarat dari tabel dan pengambilan tanpa pengembalian. || Konsep bersyarat ;; Tabel dua arah ;; Tanpa pengembalian
+g1: P(A | B) dibaca … || peluang A dengan syarat B || peluang A atau B || peluang A dan B
+g1: Pada P(A | B), kejadian yang sudah diketahui terjadi adalah … || B || A || keduanya tidak
+g1: Rumus peluang bersyarat adalah … || P(A ∩ B)/P(B) || P(A) + P(B) || P(A) × P(B)
+g1: Jika A dan B saling bebas, maka P(A | B) = … || P(A) || P(B) || 0
+g1: Pengambilan tanpa pengembalian membuat peluang berikutnya … || berubah || tetap || nol
+g2: Dari 40 siswa IPA, 10 ikut robotik, P(robotik | IPA) = … || 0,25 || 0,1 || 0,4
+g2: Dari 50 siswa yang ikut lomba, 20 juara, P(juara | ikut) = … || 0,4 || 0,2 || 0,5
+g2: P(A ∩ B) = 0,12 dan P(B) = 0,4, maka P(A | B) = … || 0,3 || 0,048 || 0,52
+g2: Dari 35 laki-laki, 14 ikut seni, P(seni | laki-laki) = … || 0,4 || 0,14 || 0,35
+g2: P(A ∩ B) = 0,2 dan P(A) = 0,5, maka P(B | A) = … || 0,4 || 0,1 || 0,7
+g3: Kotak 3 merah 2 putih, ambil 2 tanpa pengembalian, P(dua merah) = … || 3/10 || 9/25 || 6/25
+g3: Kotak 5 merah 5 putih, tanpa pengembalian, P(merah lalu merah) = … || 2/9 || 1/4 || 1/5
+g3: Kartu 52 lembar, ambil 2 tanpa pengembalian, P(dua As) = … || 1/221 || 1/169 || 2/52
+g3: Kotak 4 merah 6 putih, tanpa pengembalian, P(merah lalu putih) = … || 4/15 || 6/25 || 2/5
+g3: Peluang ujung jalur diagram pohon diperoleh dengan … peluang cabang || mengalikan || menjumlahkan || mengurangkan
+info: Bersyarat || 🧩:P(A | B):A jika B ;; ➗:Rumus:P(A ∩ B)/P(B) ;; 🔻:Ruang sampel:menyusut ;; 🌳:Pohon:kalikan cabang || Informasi mengubah peluang
+flow: Menghitung Peluang Bersyarat || io:Input: data atau percobaan bertahap ;; p:Tentukan kejadian syarat B ;; d:Apakah data dalam tabel dua arah?|Gunakan diagram pohon dan perkalian ;; p:Bagi frekuensi irisan dengan total B ;; p:Tafsirkan dan bandingkan dengan P(B | A) ;; io:Output: peluang bersyarat yang tepat
+
+## 12
+meta: sem=2 | el=3 | emoji=🎡 | model=PjBL | mode=read | tp=F.3.5
+title: Peluang Kejadian Majemuk dalam Kehidupan
+desc: Menyelesaikan masalah kontekstual peluang kejadian majemuk dengan kombinasi dan permutasi, lalu memakai peluang untuk menilai keadilan dan mengambil keputusan.
+tt: Masalah kontekstual – undian bazar sekolah
+mt: Undian Bazar Sekolah
+text: Panitia bazar menyiapkan kotak undian berisi 5 bola merah, 3 bola biru, dan 2 bola hijau. Peserta mengambil 2 bola sekaligus.¶Banyak cara mengambil 2 bola dari 10 bola adalah C(10, 2) = 45, yaitu banyak anggota [[ruang sampel]].¶Peserta menang hadiah utama jika kedua bola merah. Banyak caranya C(5, 2) = 10, sehingga peluangnya 10/45 = [[2/9]].¶Peserta menang hadiah hiburan jika mendapat satu bola biru dan satu bola hijau. Banyak caranya C(3, 1) × C(2, 1) = 6, sehingga peluangnya 6/45 = 2/15.¶Jika 180 orang ikut undian, frekuensi harapan pemenang hadiah utama adalah 180 × 2/9 = [[40]] orang. Panitia dapat memakai angka ini untuk menyiapkan jumlah hadiah.¶Kombinasi dipakai karena kedua bola diambil sekaligus sehingga urutan tidak berpengaruh.
+focus: Kejadian majemuk = kejadian yang tersusun dari dua kejadian atau lebih ;; Peluang dengan kombinasi = P(A) = banyak cara A : banyak cara seluruhnya, dengan C(n, r) untuk pengambilan sekaligus ;; Keputusan berbasis peluang = memakai peluang dan frekuensi harapan untuk merencanakan
+fex: n(S) = C(10, 2) = 45 ;; P(dua merah) = C(5, 2)/45 = 2/9 ;; Fh hadiah utama = 180 × 2/9 = 40
+quiz: Banyak anggota ruang sampel pengambilan 2 bola dari 10 bola adalah … || 45 || 90 || 20 || 100 || C(10, 2).
+quiz: Peluang kedua bola merah adalah … || 2/9 || 1/4 || 1/2 || 5/45 || 10/45.
+quiz: Peluang mendapat satu bola biru dan satu bola hijau adalah … || 2/15 || 1/15 || 5/45 || 6/90 || 6/45.
+quiz: Frekuensi harapan pemenang hadiah utama dari 180 peserta adalah … || 40 || 20 || 45 || 90 || 180 × 2/9.
+quiz: Kombinasi dipakai pada masalah ini karena … || bola diambil sekaligus sehingga urutan tidak berpengaruh || urutan bola sangat penting || bola dikembalikan || hanya ada satu warna || Pengambilan sekaligus.
+task: Rancang satu permainan undian untuk bazar kelas dengan minimal dua jenis hadiah. Hitung peluang setiap hadiah dengan kombinasi, tentukan frekuensi harapan untuk 150 peserta, lalu simulasikan minimal 30 kali dan bandingkan hasilnya.
+disc: Bagaimana panitia bazar dapat memakai peluang dan frekuensi harapan agar hadiah cukup, tetapi panitia tidak rugi?
+pem: Panitia ingin peluang menang hadiah utama sekitar 10%. Apakah aturan “dua bola merah dari 5 merah, 3 biru, dan 2 hijau” sudah sesuai? Bagaimana cara mengubah isi kotak agar peluangnya mendekati 10%? || Stan undian bazar || sky(#ffe9d6,#fff8f0) + ground(178,#d8e6b0) + stall(200,170,1) + flags(60) + person(320,178,.6,#e0425a) + txt(200,40,"adil dan tidak rugi?",18,#14306e) + txt(200,215,"hitung peluang hadiahnya",14,#e0425a)
+lead: Peluang membantu kita merancang permainan yang adil, memperkirakan hasil, dan mengambil keputusan yang lebih bijak.
+sec: Menentukan ruang sampel dengan kombinasi || Jika r benda diambil sekaligus dari n benda, banyak anggota ruang sampel adalah C(n, r). Jika diambil berurutan dengan memperhatikan urutan, gunakan permutasi. || C(n, r) atau P(n, r)
+sec: Menghitung banyak kejadian || Uraikan kejadian menjadi pilihan dari setiap kelompok, hitung kombinasinya, lalu kalikan. Contoh: 1 biru dan 1 hijau = C(3, 1) × C(2, 1). || Kalikan pilihan tiap kelompok
+sec: Kejadian “paling sedikit” || Untuk kejadian “paling sedikit satu”, sering lebih mudah memakai komplemen: P(paling sedikit satu) = 1 − P(tidak ada sama sekali). || Pakai komplemen
+sec: Keputusan berbasis peluang || Peluang dan frekuensi harapan dipakai untuk menilai keadilan permainan, merencanakan persediaan hadiah, dan memperkirakan risiko. || Peluang untuk memutuskan
+lkpd: Merancang Undian Adil || 80 menit || Rancang isi kotak undian dan aturan hadiah. Lengkapi tabel peluang, tentukan frekuensi harapan untuk 150 peserta, lalu nilai keadilannya. ;; Tabel peluang: || Rancangan undian bazar || Hadiah;Syarat menang;Banyak cara;Peluang;Fh 150 peserta / Utama;…;…;…;… / Kedua;…;…;…;… / Hiburan;…;…;…;… / Tidak menang;…;…;…;…
+proj: Permainan Peluang Bazar Kelas || Kelompok (4–5 orang) || Bagaimana merancang permainan peluang yang menarik, adil, dan tidak merugikan panitia bazar? || Rancangan permainan berisi aturan, perhitungan peluang dengan kombinasi, frekuensi harapan, simulasi, dan laporan pelaksanaan di bazar. || Rancang aturan permainan. ;; Hitung peluang setiap hadiah. ;; Tentukan frekuensi harapan dan anggaran hadiah. ;; Simulasikan dan perbaiki. ;; Laksanakan dan evaluasi di bazar. || “Permainan yang adil dimulai dari peluang yang dihitung dengan jujur.”
+game: Bazar Peluang || 🎡 || escape || Keluar dari bazar dengan menghitung peluang kejadian majemuk dan frekuensi harapan. || Ruang sampel kombinasi ;; Peluang kejadian ;; Keputusan
+g1: Mengambil 2 bola sekaligus dari 6 bola, n(S) = … || 15 || 30 || 12
+g1: Mengambil 3 bola sekaligus dari 5 bola, n(S) = … || 10 || 60 || 15
+g1: Memilih 2 siswa dari 8 untuk perwakilan, n(S) = … || 28 || 56 || 16
+g1: Pengambilan sekaligus memakai … || kombinasi || permutasi || penjumlahan
+g1: Menyusun juara 1 dan 2 dari 5 peserta memakai … || permutasi || kombinasi || pengurangan
+g2: Kotak 3 merah 2 biru, ambil 2 sekaligus, P(dua merah) = … || 3/10 || 3/5 || 9/25
+g2: Kotak 4 merah 4 biru, ambil 2 sekaligus, P(dua biru) = … || 3/14 || 1/4 || 1/2
+g2: Dari 5 laki-laki dan 3 perempuan dipilih 2, P(keduanya perempuan) = … || 3/28 || 3/8 || 9/64
+g2: Dari 5 laki-laki dan 3 perempuan dipilih 2, P(satu laki-laki dan satu perempuan) = … || 15/28 || 15/56 || 8/28
+g2: Kotak 6 merah 4 putih, ambil 2 sekaligus, P(dua putih) = … || 2/15 || 4/25 || 1/15
+g3: P(paling sedikit satu angka) pada 3 koin = … || 7/8 || 1/8 || 3/8
+g3: P(paling sedikit satu mata 6) pada 2 dadu = … || 11/36 || 1/36 || 10/36
+g3: Peluang menang 1/20 dan 400 peserta, Fh pemenang = … || 20 || 400 || 40
+g3: Peluang menang 0,05 dengan 300 peserta, Fh pemenang = … || 15 || 30 || 5
+g3: Agar peluang menang lebih kecil, panitia dapat … || mengurangi bola pemenang || menambah bola pemenang || mengurangi bola bukan pemenang
+info: Peluang Majemuk || 🧮:n(S):C(n, r) ;; 🎯:Kejadian:kalikan pilihan ;; 🔄:Paling sedikit:1 − P(tidak) ;; 🎁:Keputusan:Fh dan anggaran || Peluang untuk keputusan bijak
+flow: Menyelesaikan Masalah Peluang Majemuk || io:Input: situasi pengambilan atau pemilihan ;; p:Tentukan n(S) dengan kombinasi atau permutasi ;; d:Apakah kejadian berbunyi “paling sedikit”?|Hitung banyak cara kejadian langsung ;; p:Gunakan komplemen 1 − P(tidak ada) ;; p:Hitung peluang dan frekuensi harapan ;; io:Output: keputusan berbasis peluang

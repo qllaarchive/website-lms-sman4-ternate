@@ -1,0 +1,257 @@
+## 1
+meta: sem=1 | el=1 | emoji=📋 | model=PBL | mode=read | tp=F.1.1
+title: Penyelidikan Statistika dan Tabel Dua Arah
+desc: Merumuskan pertanyaan statistik, mengumpulkan data dua variabel kategorikal, menyusun tabel dua arah, dan menjelaskan ada tidaknya asosiasi dengan persentase.
+tt: Penyelidikan statistika – sarapan dan ketuntasan belajar
+mt: Apakah Sarapan Berkaitan dengan Ketuntasan?
+text: Tim OSIS SMA Negeri 4 Kota Ternate ingin tahu apakah kebiasaan sarapan berkaitan dengan ketuntasan ulangan. Mereka merumuskan [[pertanyaan statistik]]: “Apakah persentase siswa yang tuntas lebih tinggi pada siswa yang biasa sarapan?”¶Data 100 siswa Kelas XII dikumpulkan dengan angket dan disusun dalam [[tabel dua arah]]: dari 60 siswa yang sarapan, 45 tuntas dan 15 belum tuntas; dari 40 siswa yang tidak sarapan, 12 tuntas dan 28 belum tuntas (data latihan).¶Karena jumlah kedua kelompok berbeda, tim membandingkan persentase baris. Siswa sarapan yang tuntas 45/60 = 75%, sedangkan siswa tidak sarapan yang tuntas 12/40 = 30%.¶Perbedaan persentase yang besar menunjukkan adanya [[asosiasi]] antara kebiasaan sarapan dan ketuntasan.¶Langkah penyelidikan statistika meliputi merumuskan pertanyaan, mengumpulkan data, menganalisis data, dan menafsirkan hasil.
+focus: Pertanyaan statistik = pertanyaan yang dijawab dengan data yang bervariasi ;; Tabel dua arah = tabel frekuensi gabungan dua variabel kategorikal ;; Asosiasi = kecenderungan nilai satu variabel berkaitan dengan nilai variabel lain
+fex: Sarapan dan tuntas: 45 dari 60 siswa ;; Persentase tuntas: 75% dibanding 30% ;; Pertanyaan → data → analisis → tafsiran
+quiz: Persentase siswa sarapan yang tuntas adalah … || 75% || 45% || 60% || 30% || 45/60.
+quiz: Persentase siswa tidak sarapan yang tuntas adalah … || 30% || 12% || 40% || 70% || 12/40.
+quiz: Jumlah seluruh siswa yang tuntas adalah … || 57 || 45 || 43 || 100 || 45 + 12.
+quiz: Persentase baris dipakai karena … || jumlah kedua kelompok berbeda || datanya kurang || agar angka lebih besar || tabelnya kecil || Membandingkan secara adil.
+quiz: Kesimpulan yang tepat dari data adalah … || terdapat asosiasi antara sarapan dan ketuntasan || sarapan pasti menyebabkan tuntas || tidak ada hubungan sama sekali || semua siswa tuntas || Asosiasi, belum tentu sebab-akibat.
+task: Rumuskan satu pertanyaan statistik tentang dua variabel kategorikal di kelasmu (misalnya jenis kelamin dan ekstrakurikuler pilihan). Kumpulkan data minimal 30 siswa, susun tabel dua arah, hitung persentase baris, lalu simpulkan ada tidaknya asosiasi.
+disc: Mengapa membandingkan banyaknya siswa (45 dan 12) dapat menyesatkan, sedangkan membandingkan persentase lebih adil?
+pem: Sebuah unggahan menulis “45 siswa yang sarapan tuntas, hanya 12 siswa yang tidak sarapan tuntas, jadi sarapan membuat pintar.” Apa yang kurang dari cara membaca data seperti itu? || Survei kebiasaan sarapan || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + cup(130,150,.8) + book(260,150,.7) + txt(200,40,"berkaitan atau menyebabkan?",16,#14306e) + txt(200,215,"bandingkan persentasenya",14,#e0425a)
+lead: Data dua variabel kategorikal dapat diringkas dalam tabel dua arah. Persentase membantu kita melihat apakah keduanya berkaitan.
+sec: Penyelidikan statistika || Siklus penyelidikan: merumuskan pertanyaan statistik, mengumpulkan data, menganalisis dengan tabel atau grafik, lalu menafsirkan hasil dalam konteks. || Tanya → kumpulkan → analisis → tafsirkan
+sec: Tabel dua arah || Baris memuat kategori variabel pertama, kolom memuat kategori variabel kedua, dan sel berisi frekuensi gabungan. Total baris dan kolom disebut frekuensi marginal. || Frekuensi gabungan dan marginal
+sec: Persentase baris dan kolom || Persentase baris = frekuensi sel : total baris. Persentase ini dipakai untuk membandingkan kelompok yang ukurannya berbeda. || Bandingkan dengan persen
+sec: Menyimpulkan asosiasi || Jika persentase pada kelompok-kelompok sangat berbeda, ada asosiasi. Jika hampir sama, asosiasinya lemah atau tidak ada. Asosiasi belum tentu sebab-akibat. || Beda besar → asosiasi
+lkpd: Tabel Dua Arah Kelas || 80 menit || Kumpulkan data jenis kelamin dan ekstrakurikuler pilihan (olahraga atau seni) dari teman sekelas. Lengkapi tabel, hitung persentase baris, lalu simpulkan. ;; Tabel dua arah: || Jenis kelamin dan ekstrakurikuler || Kategori;Olahraga;Seni;Total;% olahraga / Laki-laki;…;…;…;… / Perempuan;…;…;…;… / Total;…;…;…;…
+proj: Survei Kebiasaan Warga Sekolah || Kelompok (3–4 orang) || Apakah dua kebiasaan siswa di sekolah kita saling berkaitan? || Laporan penyelidikan statistika berisi pertanyaan, instrumen angket, tabel dua arah, persentase, diagram batang bertumpuk, dan simpulan asosiasi. || Rumuskan pertanyaan statistik. ;; Susun angket. ;; Kumpulkan data minimal 50 siswa. ;; Susun tabel dan diagram. ;; Tafsirkan dan presentasikan. || “Data yang dikumpulkan dengan jujur adalah awal kesimpulan yang adil.”
+game: Detektif Tabel || 📋 || escape || Keluar dari ruang arsip dengan membaca tabel dua arah dan menilai asosiasi. || Pertanyaan statistik ;; Membaca tabel dua arah ;; Persentase dan asosiasi
+g1: Pertanyaan statistik harus dijawab dengan … || data yang bervariasi || satu angka pasti || tebakan
+g1: Variabel jenis kelamin termasuk variabel … || kategorikal || numerikal || kontinu
+g1: Variabel tinggi badan termasuk variabel … || numerikal || kategorikal || nominal
+g1: Langkah pertama penyelidikan statistika adalah … || merumuskan pertanyaan || menggambar grafik || menyimpulkan
+g1: Data dua variabel kategorikal diringkas dalam … || tabel dua arah || diagram pencar || histogram
+g2: Total baris dan kolom tabel dua arah disebut frekuensi … || marginal || gabungan || relatif
+g2: 30 dari 50 siswa setara dengan … || 60% || 30% || 50%
+g2: 18 dari 24 siswa setara dengan … || 75% || 18% || 24%
+g2: Isi sel tabel dua arah disebut frekuensi … || gabungan || marginal || kumulatif
+g2: Jika 20 dari 40 laki-laki dan 30 dari 60 perempuan suka voli, persentasenya … || sama || berbeda jauh || tidak dapat dihitung
+g3: Persentase tuntas 75% dan 30% menunjukkan … || ada asosiasi || tidak ada asosiasi || sebab-akibat pasti
+g3: Persentase 50% dan 52% menunjukkan asosiasi … || lemah atau tidak ada || sangat kuat || sebab-akibat
+g3: Asosiasi belum tentu menunjukkan … || sebab-akibat || hubungan || pola
+g3: Membandingkan kelompok berukuran berbeda lebih adil dengan … || persentase || jumlah mentah || tebakan
+g3: Diagram yang cocok untuk tabel dua arah adalah diagram … || batang bertumpuk || pencar || garis waktu
+info: Tabel Dua Arah || ❓:Tanya:pertanyaan statistik ;; 📋:Tabel:frekuensi gabungan ;; ％:Persen:bandingkan kelompok ;; 🔗:Asosiasi:beda persentase || Data kategorikal yang bercerita
+flow: Menyelidiki Asosiasi Kategorikal || io:Input: dua variabel kategorikal ;; p:Rumuskan pertanyaan statistik ;; p:Kumpulkan data dan susun tabel dua arah ;; d:Apakah ukuran kelompok sama?|Hitung persentase baris ;; p:Bandingkan dan simpulkan asosiasi ;; io:Output: simpulan yang sesuai data
+
+## 2
+meta: sem=1 | el=1 | emoji=📉 | model=DL | mode=read | tp=F.1.2
+title: Diagram Pencar dan Asosiasi Numerikal
+desc: Menggambar diagram pencar dua variabel numerikal, mendeskripsikan arah, bentuk, dan kekuatan asosiasi, serta mengenali pencilan.
+tt: Data dua variabel – waktu belajar dan nilai ulangan
+mt: Waktu Belajar dan Nilai Ulangan
+text: Guru mencatat waktu belajar mandiri (jam per minggu) dan nilai ulangan delapan siswa: (2, 55), (3, 60), (4, 62), (5, 70), (6, 72), (7, 78), (8, 85), dan (9, 88) (data latihan).¶Setiap pasangan data digambar sebagai titik pada bidang koordinat. Grafik ini disebut [[diagram pencar]].¶Titik-titik cenderung naik dari kiri bawah ke kanan atas. Artinya, makin lama waktu belajar, nilai cenderung makin tinggi. Asosiasi seperti ini disebut asosiasi [[positif]].¶Karena titik-titik hampir membentuk garis lurus dan berdekatan, asosiasinya linear dan kuat.¶Jika ada siswa yang belajar 8 jam tetapi nilainya 40, titik itu jauh dari pola umum dan disebut [[pencilan]]. Pencilan perlu diperiksa, misalnya karena siswa sakit saat ulangan.
+focus: Diagram pencar = grafik titik pasangan data dua variabel numerikal ;; Asosiasi positif = jika satu variabel naik, variabel lain cenderung naik ;; Asosiasi negatif = jika satu variabel naik, variabel lain cenderung turun
+fex: Titik (5, 70) berarti belajar 5 jam, nilai 70 ;; Pola naik ke kanan: asosiasi positif ;; Titik (8, 40) jauh dari pola: pencilan
+quiz: Jenis asosiasi pada data waktu belajar dan nilai adalah … || positif || negatif || tidak ada || melingkar || Naik ke kanan.
+quiz: Titik yang jauh dari pola umum disebut … || pencilan || median || modus || titik potong || Menurut teks.
+quiz: Nilai siswa yang belajar 6 jam adalah … || 72 || 70 || 78 || 62 || Pasangan (6, 72).
+quiz: Asosiasi antara lama bermain gim sampai larut malam dan nilai ulangan kemungkinan … || negatif || positif || selalu nol || pasti sebab-akibat || Satu naik, lainnya turun.
+quiz: Asosiasi pada data dikatakan kuat karena … || titik-titik berdekatan dengan pola garis || nilainya tinggi || datanya delapan || ada pencilan || Kerapatan titik.
+task: Ukur dua variabel numerikal pada minimal 12 teman (misalnya tinggi badan dan panjang lengan, atau jarak rumah dan waktu tempuh). Gambar diagram pencarnya, lalu deskripsikan arah, bentuk, kekuatan, dan pencilan bila ada.
+disc: Mengapa satu pencilan dapat membuat kita salah menilai kekuatan asosiasi? Apa yang sebaiknya dilakukan terhadap pencilan?
+pem: Seorang siswa belajar 8 jam seminggu tetapi nilainya 40, jauh di bawah teman-teman yang belajar sama lama. Apakah data itu harus dibuang, atau ada cara lain untuk menanganinya? || Diagram pencar di papan || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + book(130,150,.7) + person(270,178,.7,#2563c9) + starrow(200,90,1,true,1.2) + txt(200,40,"satu titik yang berbeda",18,#14306e) + txt(200,215,"periksa sebelum menyimpulkan",14,#e0425a)
+lead: Dua variabel numerikal dapat diamati bersama dengan diagram pencar. Pola titik-titiknya bercerita tentang hubungan keduanya.
+sec: Membuat diagram pencar || Pilih variabel penjelas untuk sumbu X dan variabel respons untuk sumbu Y. Gambar setiap pasangan data sebagai satu titik dengan skala yang sesuai. || (x, y) menjadi satu titik
+sec: Arah asosiasi || Positif jika titik naik ke kanan, negatif jika turun ke kanan, dan tidak ada asosiasi jika titik menyebar tanpa arah. || Naik, turun, atau acak
+sec: Bentuk dan kekuatan || Bentuk dapat linear atau melengkung. Kekuatan dilihat dari seberapa dekat titik-titik dengan pola: makin rapat, makin kuat. || Rapat berarti kuat
+sec: Pencilan || Pencilan adalah titik yang jauh dari pola umum. Pencilan diperiksa penyebabnya, dilaporkan, dan tidak dihapus tanpa alasan yang jelas. || Periksa, jangan langsung buang
+lkpd: Diagram Pencar Tubuh Kita || 80 menit || Ukur tinggi badan dan rentang tangan 10 teman. Lengkapi tabel, gambar diagram pencar, lalu deskripsikan asosiasinya. ;; Tabel pengukuran: || Tinggi badan dan rentang tangan || Teman;Tinggi badan (cm);Rentang tangan (cm) / 1;…;… / 2;…;… / 3;…;… / 4;…;… / 5;…;…
+proj: Eksplorasi Data Dua Variabel || Kelompok (3–4 orang) || Bagaimana hubungan dua variabel numerikal dalam kehidupan siswa di sekolah kita? || Poster data berisi diagram pencar, deskripsi arah, bentuk, kekuatan, pencilan, dan pertanyaan lanjutan. || Pilih dua variabel numerikal. ;; Kumpulkan data minimal 20 siswa. ;; Gambar diagram pencar. ;; Deskripsikan pola dan pencilan. ;; Pajang dan presentasikan poster. || “Titik-titik kecil dapat membentuk cerita besar.”
+game: Titik Bercerita || 📉 || rocket || Luncurkan roket dengan membaca arah, kekuatan, dan pencilan pada diagram pencar. || Membaca titik ;; Arah asosiasi ;; Kekuatan dan pencilan
+g1: Diagram pencar dipakai untuk data … || dua variabel numerikal || satu variabel kategorikal || dua variabel kategorikal
+g1: Titik (3, 60) berarti x = 3 dan y = … || 60 || 3 || 63
+g1: Variabel yang diletakkan pada sumbu X biasanya variabel … || penjelas || respons || acak
+g1: Banyak titik pada diagram pencar sama dengan banyak … || pasangan data || variabel || sumbu
+g1: Tinggi badan dan berat badan cocok disajikan dengan diagram … || pencar || lingkaran || batang tunggal
+g2: Titik yang naik ke kanan menunjukkan asosiasi … || positif || negatif || nol
+g2: Titik yang turun ke kanan menunjukkan asosiasi … || negatif || positif || nol
+g2: Titik yang menyebar tanpa arah menunjukkan … || tidak ada asosiasi || asosiasi kuat || asosiasi positif
+g2: Harga barang dan jumlah pembeli biasanya berasosiasi … || negatif || positif || tidak ada
+g2: Luas rumah dan harga rumah biasanya berasosiasi … || positif || negatif || tidak ada
+g3: Titik-titik yang sangat rapat pada pola garis menunjukkan asosiasi … || kuat || lemah || tidak ada
+g3: Titik yang jauh dari pola disebut … || pencilan || median || kuartil
+g3: Pencilan sebaiknya … || diperiksa penyebabnya || langsung dihapus || diabaikan
+g3: Pola titik yang melengkung disebut asosiasi … || tidak linear || linear || negatif pasti
+g3: Satu pencilan dapat membuat asosiasi tampak … || lebih lemah || selalu lebih kuat || tidak berubah
+info: Diagram Pencar || 📍:Titik:pasangan (x, y) ;; ↗️:Arah:positif/negatif ;; 📏:Bentuk:linear atau lengkung ;; ⚠️:Pencilan:periksa || Lihat pola, bukan satu titik
+flow: Mendeskripsikan Diagram Pencar || io:Input: pasangan data dua variabel ;; p:Gambar titik-titik pada bidang koordinat ;; p:Tentukan arah dan bentuk ;; d:Apakah ada titik jauh dari pola?|Lanjut menilai kekuatan ;; p:Periksa pencilan dan nilai kekuatan ;; io:Output: deskripsi asosiasi yang lengkap
+
+## 3
+meta: sem=1 | el=1 | emoji=📈 | model=PBL | mode=read | tp=F.1.3
+title: Garis Kecocokan Terbaik dan Prediksi
+desc: Menarik garis kecocokan terbaik pada diagram pencar, menentukan persamaannya, menafsirkan kemiringan dan titik potong, serta menilai prediksi interpolasi dan ekstrapolasi.
+tt: Model linear – memprediksi nilai dari waktu belajar
+mt: Garis yang Mewakili Titik-titik
+text: Dari diagram pencar waktu belajar dan nilai ulangan, guru menarik garis lurus yang paling mewakili pola titik. Garis ini disebut [[garis kecocokan terbaik]].¶Garis itu melalui titik (2, 60) dan (8, 90). Kemiringannya m = (90 − 60)/(8 − 2) = 30/6 = [[5]].¶Dengan y = mx + c dan titik (2, 60), diperoleh 60 = 5 × 2 + c, sehingga c = 50. Persamaan garisnya y = 5x + 50.¶Kemiringan 5 berarti setiap tambahan 1 jam belajar per minggu diperkirakan menaikkan nilai 5 poin. Titik potong 50 adalah perkiraan nilai jika tidak belajar mandiri.¶Untuk x = 5, prediksinya y = 75. Memprediksi di dalam rentang data disebut interpolasi. Untuk x = 12, prediksinya 110, padahal nilai maksimum 100. Prediksi di luar rentang data seperti ini disebut [[ekstrapolasi]] dan perlu diwaspadai.
+focus: Garis kecocokan terbaik = garis lurus yang paling mewakili pola titik pada diagram pencar ;; Kemiringan = perubahan y untuk setiap kenaikan 1 satuan x, m = (y₂ − y₁)/(x₂ − x₁) ;; Ekstrapolasi = memprediksi di luar rentang data, hasilnya kurang andal
+fex: m = (90 − 60)/(8 − 2) = 5 ;; y = 5x + 50 ;; x = 12 memberi 110: ekstrapolasi tidak masuk akal
+quiz: Kemiringan garis yang melalui (2, 60) dan (8, 90) adalah … || 5 || 30 || 6 || 50 || 30/6.
+quiz: Persamaan garis kecocokan terbaik adalah … || y = 5x + 50 || y = 50x + 5 || y = 5x + 60 || y = 6x + 30 || c = 60 − 10.
+quiz: Prediksi nilai untuk waktu belajar 5 jam adalah … || 75 || 70 || 80 || 55 || 5 × 5 + 50.
+quiz: Prediksi untuk x = 12 disebut … || ekstrapolasi || interpolasi || pencilan || median || Di luar rentang data.
+quiz: Arti kemiringan 5 dalam konteks adalah … || tiap tambahan 1 jam belajar, nilai diperkirakan naik 5 poin || nilai awal 5 || belajar 5 jam || 5 siswa || Laju perubahan.
+task: Gunakan data diagram pencar dari kegiatan sebelumnya. Tarik garis kecocokan terbaik dengan penggaris, pilih dua titik pada garis, hitung persamaannya, lalu buat satu interpolasi dan satu ekstrapolasi beserta penilaian keandalannya.
+disc: Mengapa garis kecocokan terbaik tidak harus melalui semua titik data? Apa ciri garis yang “terbaik”?
+pem: Model menunjukkan nilai naik 5 poin setiap tambahan 1 jam belajar. Seorang siswa berencana belajar 20 jam seminggu agar nilainya 150. Apa yang keliru dari rencana itu? || Grafik prediksi nilai || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + starrow(200,100,1,true,1.4) + person(110,178,.7,#2563c9) + txt(200,40,"prediksi tanpa batas?",18,#14306e) + txt(200,215,"waspadai ekstrapolasi",14,#e0425a)
+lead: Garis lurus yang mewakili pola data membantu kita membuat prediksi. Namun, setiap model memiliki batas keandalan.
+sec: Menarik garis kecocokan terbaik || Tarik garis lurus yang mengikuti arah titik-titik, dengan banyak titik di atas dan di bawah garis kurang lebih seimbang dan jarak titik ke garis sekecil mungkin. || Seimbang di atas dan di bawah
+sec: Persamaan garis || Pilih dua titik pada garis (bukan harus titik data), hitung kemiringan m = (y₂ − y₁)/(x₂ − x₁), lalu tentukan c dari y = mx + c. || y = mx + c
+sec: Menafsirkan model || Kemiringan menyatakan perubahan rata-rata y untuk setiap kenaikan 1 satuan x. Titik potong c adalah nilai y saat x = 0, yang kadang tidak bermakna dalam konteks. || Makna m dan c
+sec: Interpolasi dan ekstrapolasi || Interpolasi memprediksi di dalam rentang data dan relatif andal. Ekstrapolasi memprediksi di luar rentang data dan bisa sangat keliru. || Di dalam atau di luar data
+lkpd: Model dan Prediksi || 80 menit || Gunakan data harga ikan cakalang per kilogram dan berat ikan dari pasar. Gambar diagram pencar, tarik garis terbaik, tentukan persamaannya, lalu lengkapi tabel prediksi. ;; Tabel prediksi: || Prediksi dengan garis kecocokan terbaik || Nilai x;Prediksi y;Interpolasi atau ekstrapolasi;Masuk akal? / …;…;…;… / …;…;…;… / …;…;…;…
+proj: Prediksi Data Sekolah || Kelompok (3–4 orang) || Seberapa baik garis lurus dapat memprediksi data nyata di sekolah kita? || Laporan pemodelan berisi diagram pencar, garis kecocokan terbaik, persamaan, tafsiran kemiringan, dua prediksi, dan penilaian keandalannya. || Kumpulkan data dua variabel. ;; Gambar diagram pencar. ;; Tentukan garis dan persamaan. ;; Uji prediksi dengan data baru. ;; Laporkan batas model. || “Model yang jujur menyebut batasnya sendiri.”
+game: Garis Jitu || 📈 || duel || Adu cepat menghitung kemiringan, persamaan garis, dan memilih prediksi yang andal. || Kemiringan ;; Persamaan garis ;; Prediksi
+g1: Kemiringan garis melalui (0, 10) dan (2, 20) adalah … || 5 || 10 || 2
+g1: Kemiringan garis melalui (1, 8) dan (3, 4) adalah … || −2 || 2 || 4
+g1: Kemiringan negatif menunjukkan asosiasi … || negatif || positif || nol
+g1: Garis kecocokan terbaik tidak harus melalui … || semua titik data || arah pola || tengah sebaran
+g1: Titik potong garis y = 3x + 7 dengan sumbu Y adalah … || 7 || 3 || 10
+g2: Garis melalui (0, 4) dengan kemiringan 2 adalah … || y = 2x + 4 || y = 4x + 2 || y = 2x − 4
+g2: Garis melalui (2, 9) dan (4, 13) adalah … || y = 2x + 5 || y = 4x + 1 || y = 2x + 9
+g2: Untuk y = 5x + 50, nilai y saat x = 4 adalah … || 70 || 54 || 90
+g2: Untuk y = −2x + 30, nilai y saat x = 5 adalah … || 20 || 40 || 25
+g2: Untuk y = 5x + 50, nilai x saat y = 80 adalah … || 6 || 5 || 16
+g3: Memprediksi di dalam rentang data disebut … || interpolasi || ekstrapolasi || pencilan
+g3: Memprediksi jauh di luar rentang data disebut … || ekstrapolasi || interpolasi || median
+g3: Prediksi yang paling andal adalah … || interpolasi || ekstrapolasi jauh || tebakan
+g3: Kemiringan 5 pada model nilai berarti nilai naik … per jam || 5 poin || 50 poin || 1 poin
+g3: Prediksi nilai 110 untuk ulangan bernilai maksimum 100 menunjukkan … || model tidak berlaku di luar data || model sempurna || data salah semua
+info: Model Linear || 📏:Garis:best fit ;; ↗️:Kemiringan:m = Δy/Δx ;; 🎯:Prediksi:interpolasi ;; ⚠️:Batas:ekstrapolasi || Model membantu, tetapi berbatas
+flow: Membuat Prediksi dengan Garis || io:Input: diagram pencar ;; p:Tarik garis kecocokan terbaik ;; p:Hitung kemiringan dan titik potong ;; d:Apakah nilai x di dalam rentang data?|Beri catatan ekstrapolasi ;; p:Hitung prediksi dan tafsirkan ;; io:Output: prediksi beserta keandalannya
+
+## 4
+meta: sem=1 | el=1 | emoji=🔍 | model=DL | mode=read | tp=F.1.4
+title: Asosiasi atau Sebab-Akibat?
+desc: Membedakan asosiasi dan sebab-akibat, mengenali variabel perancu, dan menilai klaim berita yang menyimpulkan sebab-akibat dari data asosiasi.
+tt: Literasi data – menilai klaim di media
+mt: Es Krim dan Kasus Tenggelam
+text: Sebuah artikel menampilkan data bahwa pada bulan-bulan ketika penjualan es krim tinggi, kasus orang tenggelam di pantai juga tinggi. Judulnya: “Es Krim Menyebabkan Orang Tenggelam?”¶Data memang menunjukkan [[asosiasi]] positif: kedua variabel naik bersama. Namun, asosiasi belum tentu berarti satu variabel menyebabkan variabel lain.¶Kedua variabel sebenarnya dipengaruhi oleh variabel ketiga, yaitu cuaca panas. Saat panas, orang lebih banyak membeli es krim dan lebih banyak berenang. Variabel ketiga seperti ini disebut variabel [[perancu]].¶Untuk menunjukkan [[sebab-akibat]], diperlukan percobaan terkontrol, misalnya membandingkan dua kelompok yang sama kecuali pada satu perlakuan.¶Jadi, sebelum mempercayai judul berita, tanyakan: apakah ada variabel ketiga? Apakah datanya berasal dari percobaan atau hanya pengamatan?
+focus: Asosiasi = kecenderungan dua variabel berubah bersama ;; Sebab-akibat = perubahan satu variabel benar-benar menyebabkan perubahan variabel lain ;; Variabel perancu = variabel ketiga yang memengaruhi kedua variabel sehingga tampak berhubungan
+fex: Es krim dan tenggelam naik bersama ;; Cuaca panas sebagai variabel perancu ;; Percobaan terkontrol untuk menguji sebab-akibat
+quiz: Hubungan penjualan es krim dan kasus tenggelam adalah … || asosiasi positif || sebab-akibat langsung || asosiasi negatif || tidak ada hubungan || Naik bersama.
+quiz: Variabel perancu dalam teks adalah … || cuaca panas || es krim || kasus tenggelam || judul artikel || Memengaruhi keduanya.
+quiz: Cara yang tepat untuk menguji sebab-akibat adalah … || percobaan terkontrol || menghitung rata-rata saja || melihat satu grafik || mengikuti judul berita || Bandingkan kelompok.
+quiz: Judul “Es Krim Menyebabkan Orang Tenggelam” keliru karena … || menyimpulkan sebab-akibat dari asosiasi || datanya palsu || es krim tidak dijual || tidak ada grafik || Asosiasi bukan sebab.
+quiz: Pertanyaan kritis sebelum mempercayai klaim data adalah … || apakah ada variabel ketiga? || siapa yang menulis judul paling menarik? || berapa jumlah suka? || apa warna grafiknya? || Mencari perancu.
+task: Cari satu berita atau unggahan yang menyimpulkan sebab-akibat dari data. Identifikasi kedua variabel, kemungkinan variabel perancu, dan rancang percobaan sederhana untuk menguji apakah hubungan itu benar sebab-akibat.
+disc: Data menunjukkan siswa yang les tambahan memiliki nilai lebih tinggi. Apakah les pasti penyebabnya? Variabel apa saja yang mungkin ikut berperan?
+pem: Data kota-kota menunjukkan bahwa makin banyak pemadam kebakaran yang dikirim, makin besar kerugian kebakaran. Apakah pemadam kebakaran menyebabkan kerugian membesar? || Berita data di layar || sky(#ffe9d6,#fff8f0) + ground(178,#d8e6b0) + house(200,172,.8,#ffffff,#c4473a) + smoke(200,110,1) + person(320,178,.6,#e0425a) + txt(200,40,"menyebabkan atau menyertai?",16,#14306e) + txt(200,215,"cari variabel ketiga",14,#e0425a)
+lead: Dua hal yang terjadi bersamaan belum tentu saling menyebabkan. Kemampuan membedakan asosiasi dan sebab-akibat melindungi kita dari kesimpulan keliru.
+sec: Asosiasi || Asosiasi berarti dua variabel cenderung berubah bersama. Asosiasi dapat ditemukan dari tabel dua arah atau diagram pencar. || Berubah bersama
+sec: Sebab-akibat || Sebab-akibat berarti perubahan satu variabel menimbulkan perubahan variabel lain. Bukti terbaik berasal dari percobaan terkontrol dengan pembagian kelompok secara acak. || Perlu percobaan
+sec: Variabel perancu || Variabel perancu memengaruhi kedua variabel sehingga keduanya tampak berhubungan. Contoh: usia memengaruhi ukuran sepatu dan kemampuan membaca anak. || Variabel ketiga tersembunyi
+sec: Menilai klaim di media || Periksa sumber data, jenis penelitian (pengamatan atau percobaan), kemungkinan perancu, dan apakah judul melebihi isi data. || Kritis terhadap judul
+lkpd: Memburu Variabel Perancu || 80 menit || Baca empat klaim data dari guru. Tentukan jenis hubungan dan kemungkinan variabel perancunya, lalu usulkan cara mengujinya. ;; Tabel analisis: || Asosiasi atau sebab-akibat? || Klaim;Variabel 1;Variabel 2;Perancu yang mungkin;Cara menguji / A;…;…;…;… / B;…;…;…;… / C;…;…;…;… / D;…;…;…;…
+proj: Cek Fakta Data || Kelompok (3–4 orang) || Bagaimana membantu teman sekolah membedakan asosiasi dan sebab-akibat dalam berita dan unggahan? || Infografis atau video cek fakta tentang satu klaim data, berisi analisis variabel, perancu, dan rancangan percobaan. || Pilih satu klaim data populer. ;; Identifikasi variabel dan perancu. ;; Rancang percobaan sederhana. ;; Buat infografis atau video. ;; Bagikan dan minta tanggapan. || “Sebelum percaya, tanyakan: apakah ada penyebab lain?”
+game: Detektif Data || 🔍 || escape || Keluar dari ruang redaksi dengan membedakan asosiasi, sebab-akibat, dan variabel perancu. || Asosiasi ;; Sebab-akibat ;; Variabel perancu
+g1: Dua variabel yang berubah bersama menunjukkan … || asosiasi || sebab-akibat pasti || tidak ada hubungan
+g1: Asosiasi kuat belum tentu berarti … || sebab-akibat || pola || hubungan
+g1: Diagram pencar dapat menunjukkan … || asosiasi || sebab-akibat pasti || percobaan
+g1: Tinggi anak dan kemampuan membaca berasosiasi karena … || usia || tinggi menyebabkan pintar || membaca menyebabkan tinggi
+g1: Penjualan payung dan jumlah orang basah kuyup naik bersama karena … || hujan || payung menyebabkan basah || basah menyebabkan beli payung
+g2: Variabel ketiga yang memengaruhi kedua variabel disebut variabel … || perancu || bebas || respons
+g2: Perancu dalam data es krim dan tenggelam adalah … || cuaca panas || harga es krim || warna pantai
+g2: Perancu dalam data pemadam dan kerugian kebakaran adalah … || besarnya kebakaran || warna mobil || jam kerja
+g2: Siswa les tambahan bernilai lebih tinggi, perancu yang mungkin adalah … || motivasi belajar || nama siswa || warna seragam
+g2: Variabel perancu membuat hubungan tampak … || seperti sebab-akibat || hilang sama sekali || selalu negatif
+g3: Bukti sebab-akibat terbaik berasal dari … || percobaan terkontrol || judul berita || satu pengamatan
+g3: Dalam percobaan terkontrol, kelompok dibagi secara … || acak || berdasarkan kesukaan || berdasarkan nilai saja
+g3: Kelompok yang tidak diberi perlakuan disebut kelompok … || kontrol || utama || pencilan
+g3: Judul berita yang melebihi isi data termasuk … || klaim berlebihan || laporan akurat || data valid
+g3: Sebelum membagikan berita data, kita sebaiknya … || memeriksa sumber dan perancunya || langsung membagikan || mengganti angkanya
+info: Asosiasi vs Sebab || 🔗:Asosiasi:berubah bersama ;; ➡️:Sebab-akibat:perlu percobaan ;; 🕵️:Perancu:variabel ketiga ;; 📰:Media:periksa judul || Bersama belum tentu menyebabkan
+flow: Menilai Klaim Sebab-Akibat || io:Input: klaim data dari media ;; p:Identifikasi kedua variabel ;; p:Cari kemungkinan variabel perancu ;; d:Apakah data berasal dari percobaan terkontrol?|Simpulkan hanya sebagai asosiasi ;; p:Nilai kekuatan bukti sebab-akibat ;; io:Output: tanggapan kritis terhadap klaim
+
+## 5
+meta: sem=1 | el=2 | emoji=🌳 | model=DL | mode=read | tp=F.2.1
+title: Aturan Perkalian dan Faktorial
+desc: Mencacah banyak kemungkinan dengan diagram pohon, aturan perkalian, aturan penjumlahan, dan notasi faktorial.
+tt: Masalah kontekstual – paket menu kantin dan kode loker
+mt: Paket Menu Kantin Sekolah
+text: Kantin sekolah menawarkan paket hemat: satu makanan (nasi kuning, papeda, atau mi goreng) dan satu minuman (es teh, air mineral, jus pala, atau kopi susu).¶Dengan [[diagram pohon]], setiap makanan bercabang ke empat minuman, sehingga ada 3 × 4 = 12 pilihan paket. Cara menghitung ini disebut [[aturan perkalian]].¶Loker siswa memakai kode 3 angka dari 0 sampai 9. Jika angka boleh berulang, banyak kode adalah 10 × 10 × 10 = 1.000. Jika angka tidak boleh berulang, banyaknya 10 × 9 × 8 = 720.¶Lima siswa akan berfoto berjajar. Banyak susunan mereka adalah 5 × 4 × 3 × 2 × 1 = 120. Perkalian berurutan ini ditulis [[5!]] dan dibaca lima faktorial.¶Jika seseorang memilih satu kegiatan, yaitu 4 pilihan olahraga atau 3 pilihan seni, banyak pilihannya 4 + 3 = 7. Ini disebut aturan penjumlahan.
+focus: Aturan perkalian = jika tahap pertama ada m cara dan tahap kedua n cara, seluruhnya m × n cara ;; Aturan penjumlahan = jika memilih salah satu dari dua kelompok terpisah berisi m dan n pilihan, ada m + n cara ;; Faktorial = n! = n × (n − 1) × … × 2 × 1, dengan 0! = 1
+fex: 3 makanan × 4 minuman = 12 paket ;; Kode 3 angka tanpa pengulangan: 10 × 9 × 8 = 720 ;; 5! = 120
+quiz: Banyak pilihan paket menu kantin adalah … || 12 || 7 || 3 || 4 || 3 × 4.
+quiz: Banyak kode loker 3 angka jika angka boleh berulang adalah … || 1.000 || 720 || 30 || 999 || 10 × 10 × 10.
+quiz: Banyak kode loker 3 angka jika angka tidak boleh berulang adalah … || 720 || 1.000 || 504 || 27 || 10 × 9 × 8.
+quiz: Nilai 5! adalah … || 120 || 25 || 60 || 15 || 5 × 4 × 3 × 2 × 1.
+quiz: Memilih satu kegiatan dari 4 olahraga atau 3 seni ada … cara || 7 || 12 || 1 || 4 || Aturan penjumlahan.
+task: Rancang tiga masalah pencacahan dari kehidupanmu (menu, pakaian, kode, atau rute perjalanan). Selesaikan masing-masing dengan diagram pohon dan aturan perkalian, lalu periksa apakah hasil kedua cara sama.
+disc: Kapan kita memakai aturan perkalian dan kapan aturan penjumlahan? Jelaskan perbedaan kata “dan” serta “atau” dalam masalah pencacahan.
+pem: Kamu punya 3 kaos dan 2 celana untuk karyawisata. Temanmu bilang hanya ada 5 cara berpakaian karena 3 + 2 = 5. Apakah ia benar? || Lemari pakaian || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + person(110,178,.7,#e0425a) + person(170,178,.7,#2563c9) + person(230,178,.7,#2f7a42) + bag(310,160) + txt(200,40,"tambah atau kali?",18,#14306e) + txt(200,215,"gambar pohonnya",14,#e0425a)
+lead: Sebelum menghitung peluang, kita perlu tahu cara menghitung banyak kemungkinan dengan cepat dan tanpa terlewat.
+sec: Diagram pohon || Diagram pohon menggambarkan setiap tahap sebagai cabang. Banyak ujung cabang terakhir sama dengan banyak kemungkinan seluruhnya. || Cabang demi cabang
+sec: Aturan perkalian || Jika suatu kegiatan terdiri atas beberapa tahap berurutan dengan banyak cara n₁, n₂, …, nₖ, maka banyak cara seluruhnya n₁ × n₂ × … × nₖ. || Tahap “dan” → kali
+sec: Aturan penjumlahan || Jika hanya memilih satu dari beberapa kelompok yang tidak beririsan, banyak caranya dijumlahkan. || Pilihan “atau” → tambah
+sec: Notasi faktorial || n! = n × (n − 1) × … × 1, misalnya 4! = 24. Didefinisikan 0! = 1. Faktorial muncul saat menyusun semua unsur berjajar. || n! untuk menyusun n benda
+lkpd: Diagram Pohon Pakaian dan Menu || 80 menit || Gambar diagram pohon untuk dua masalah dari guru, hitung dengan aturan perkalian, lalu lengkapi tabel faktorial. ;; Tabel faktorial: || Nilai faktorial || n;n!;Arti dalam konteks / 0;…;… / 3;…;… / 4;…;… / 5;…;… / 6;…;…
+proj: Rancang Sistem Kode Sekolah || Kelompok (3–4 orang) || Bagaimana merancang kode loker atau kode akses yang cukup banyak dan sulit ditebak? || Rancangan sistem kode berisi aturan kode, perhitungan banyak kode dengan aturan perkalian, perbandingan dengan dan tanpa pengulangan, serta rekomendasi keamanan. || Tentukan kebutuhan kode. ;; Rancang aturan kode. ;; Hitung banyak kemungkinan. ;; Bandingkan beberapa rancangan. ;; Presentasikan rekomendasi. || “Makin banyak kemungkinan, makin sulit ditebak.”
+game: Pohon Pilihan || 🌳 || rocket || Luncurkan roket dengan menghitung kemungkinan memakai aturan perkalian, penjumlahan, dan faktorial. || Diagram pohon ;; Aturan perkalian ;; Faktorial
+g1: 2 baju dan 3 celana menghasilkan … pasangan pakaian || 6 || 5 || 3
+g1: 4 rute pergi dan 3 rute pulang menghasilkan … pilihan perjalanan || 12 || 7 || 4
+g1: Melempar 2 koin menghasilkan … hasil || 4 || 2 || 3
+g1: Melempar 1 koin dan 1 dadu menghasilkan … hasil || 12 || 8 || 6
+g1: Memilih 1 buku dari 5 novel atau 4 komik ada … cara || 9 || 20 || 5
+g2: Plat nomor 2 huruf (26 huruf) boleh berulang ada … || 676 || 650 || 52
+g2: Kode 4 angka (0–9) boleh berulang ada … || 10.000 || 5.040 || 40
+g2: Kode 2 angka (0–9) tanpa pengulangan ada … || 90 || 100 || 20
+g2: Bilangan 3 angka dari 1, 2, 3, 4 tanpa pengulangan ada … || 24 || 64 || 12
+g2: Bilangan 2 angka dari 1, 2, 3 boleh berulang ada … || 9 || 6 || 3
+g3: Nilai 4! adalah … || 24 || 16 || 10
+g3: Nilai 0! adalah … || 1 || 0 || tak terdefinisi
+g3: Nilai 6!/4! adalah … || 30 || 2 || 720
+g3: Banyak susunan 4 siswa berjajar adalah … || 24 || 16 || 4
+g3: Nilai 3! × 2! adalah … || 12 || 6 || 120
+info: Pencacahan || 🌳:Pohon:cabang tahap ;; ✖️:Perkalian:tahap “dan” ;; ➕:Penjumlahan:pilihan “atau” ;; ❗:Faktorial:n! || Hitung tanpa terlewat
+flow: Mencacah Kemungkinan || io:Input: masalah pemilihan atau susunan ;; p:Uraikan menjadi tahap-tahap ;; d:Apakah semua tahap dikerjakan berurutan?|Gunakan aturan penjumlahan ;; p:Kalikan banyak cara setiap tahap ;; p:Periksa pengulangan dan sederhanakan ;; io:Output: banyak kemungkinan yang tepat
+
+## 6
+meta: sem=1 | el=2 | emoji=🏅 | model=PBL | mode=read | tp=F.2.2
+title: Permutasi
+desc: Menghitung susunan yang memperhatikan urutan dengan permutasi, permutasi dengan unsur sama, dan permutasi siklis untuk masalah pemilihan pengurus dan susunan.
+tt: Masalah kontekstual – pemilihan pengurus OSIS
+mt: Ketua, Wakil, dan Sekretaris OSIS
+text: Ada 8 calon pengurus OSIS. Dari mereka akan dipilih ketua, wakil ketua, dan sekretaris. Susunan Rina–Doni–Sari berbeda dengan Doni–Rina–Sari karena jabatannya berbeda. Susunan yang memperhatikan urutan disebut [[permutasi]].¶Banyak susunannya P(8, 3) = 8!/(8 − 3)! = 8 × 7 × 6 = [[336]] cara.¶Untuk menyusun huruf kata GAMALAMA, ada 8 huruf dengan A muncul 4 kali dan M muncul 2 kali. Banyak susunannya 8!/(4! × 2!) = 840. Ini disebut permutasi dengan unsur yang sama.¶Enam siswa duduk mengelilingi meja bundar untuk diskusi. Karena posisi diputar dianggap sama, banyak susunannya (6 − 1)! = 5! = [[120]]. Ini disebut permutasi siklis.¶Kunci memilih rumus permutasi: urutan atau posisi berpengaruh pada hasil.
+focus: Permutasi = susunan r unsur dari n unsur yang memperhatikan urutan, P(n, r) = n!/(n − r)! ;; Permutasi unsur sama = n!/(k₁! × k₂! × …) untuk unsur yang berulang ;; Permutasi siklis = susunan melingkar n unsur, (n − 1)!
+fex: P(8, 3) = 8 × 7 × 6 = 336 ;; GAMALAMA: 8!/(4! × 2!) = 840 ;; Meja bundar 6 orang: 5! = 120
+quiz: Banyak cara memilih ketua, wakil, dan sekretaris dari 8 calon adalah … || 336 || 56 || 512 || 24 || 8 × 7 × 6.
+quiz: Rumus permutasi r unsur dari n unsur adalah … || n!/(n − r)! || n!/(r!(n − r)!) || n × r || (n − 1)! || Urutan diperhatikan.
+quiz: Banyak susunan huruf kata GAMALAMA adalah … || 840 || 40.320 || 1.680 || 420 || 8!/(4! × 2!).
+quiz: Banyak susunan 6 siswa duduk melingkar adalah … || 120 || 720 || 36 || 6 || (6 − 1)!.
+quiz: Masalah berikut yang memakai permutasi adalah … || menyusun juara 1, 2, dan 3 || memilih 3 anggota tim tanpa jabatan || memilih 2 buah dari keranjang || membagi kelompok tanpa peran || Urutan berpengaruh.
+task: Susun tiga masalah permutasi dari kegiatan sekolah (pemilihan pengurus, susunan kata, dan duduk melingkar). Hitung dengan rumus yang sesuai dan jelaskan mengapa urutan berpengaruh pada setiap masalah.
+disc: Mengapa susunan enam orang duduk melingkar lebih sedikit daripada susunan enam orang duduk berjajar? Jelaskan dengan contoh memutar posisi.
+pem: Ada 5 pelari dalam final lomba lari. Berapa banyak kemungkinan susunan juara 1, 2, dan 3? Apakah sama dengan banyak cara memilih 3 pelari untuk masuk tim estafet? || Podium juara lari || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + person(140,170,.7,#2563c9) + person(200,160,.8,#e0425a) + person(260,175,.7,#2f7a42) + flags(60) + txt(200,40,"urutan penting?",18,#14306e) + txt(200,215,"juara 1, 2, 3",14,#e0425a)
+lead: Ketika urutan atau posisi membuat hasil berbeda, kita memakai permutasi.
+sec: Permutasi r dari n || Banyak susunan r unsur yang diambil dari n unsur berbeda dengan memperhatikan urutan adalah P(n, r) = n!/(n − r)!. Jika semua unsur disusun, P(n, n) = n!. || P(n, r) = n!/(n − r)!
+sec: Permutasi dengan unsur sama || Jika dari n unsur terdapat k₁ unsur sama, k₂ unsur sama, dan seterusnya, banyak susunannya n!/(k₁! × k₂! × …). || Bagi dengan faktorial pengulangan
+sec: Permutasi siklis || Susunan n unsur dalam lingkaran dianggap sama bila hanya diputar, sehingga banyaknya (n − 1)!. || (n − 1)!
+sec: Memilih rumus || Tanyakan: apakah urutan berpengaruh? apakah ada unsur yang sama? apakah susunannya melingkar? Jawaban menentukan rumus yang dipakai. || Urutan → permutasi
+lkpd: Pemilihan Pengurus dan Susunan Kata || 80 menit || Selesaikan masalah pemilihan pengurus kelas, susunan huruf nama daerah, dan duduk melingkar. Lengkapi tabel dengan rumus dan hasil. ;; Tabel permutasi: || Masalah permutasi di sekolah || Masalah;Jenis permutasi;Rumus;Hasil / Ketua, wakil, bendahara dari 10 siswa;…;…;… / Susunan huruf TIDORE;…;…;… / Susunan huruf TERNATE;…;…;… / 7 orang duduk melingkar;…;…;…
+proj: Simulasi Pemilihan Pengurus || Kelompok (4–5 orang) || Berapa banyak kemungkinan susunan pengurus kelas atau OSIS, dan bagaimana memastikan pemilihannya adil? || Laporan simulasi berisi perhitungan permutasi untuk beberapa aturan pemilihan, tabel kemungkinan, dan usulan tata cara pemilihan yang adil. || Tentukan jabatan dan calon. ;; Hitung banyak susunan. ;; Bandingkan aturan pemilihan. ;; Simulasikan undian. ;; Usulkan tata cara adil. || “Setiap posisi punya arti, setiap urutan punya cerita.”
+game: Podium Susunan || 🏅 || duel || Adu cepat menghitung permutasi, permutasi unsur sama, dan permutasi siklis. || Permutasi r dari n ;; Unsur sama ;; Siklis
+g1: P(5, 2) = … || 20 || 10 || 25
+g1: P(6, 3) = … || 120 || 20 || 216
+g1: P(4, 4) = … || 24 || 4 || 16
+g1: Juara 1 dan 2 dari 7 peserta ada … susunan || 42 || 21 || 49
+g1: P(10, 2) = … || 90 || 45 || 100
+g2: Susunan huruf kata MAMA ada … || 6 || 24 || 12
+g2: Susunan huruf kata TIDORE ada … || 720 || 360 || 120
+g2: Susunan huruf kata TERNATE ada … || 1.260 || 5.040 || 2.520
+g2: Susunan huruf kata KAKAK ada … || 10 || 120 || 20
+g2: Susunan angka 1, 1, 2, 2 ada … || 6 || 24 || 4
+g3: 5 orang duduk melingkar ada … susunan || 24 || 120 || 5
+g3: 4 orang duduk melingkar ada … susunan || 6 || 24 || 4
+g3: 8 orang duduk melingkar ada … susunan || 5.040 || 40.320 || 8
+g3: Rumus permutasi siklis n unsur adalah … || (n − 1)! || n! || n − 1
+g3: Susunan melingkar lebih sedikit karena posisi yang … dianggap sama || diputar || dicerminkan || ditukar warnanya
+info: Permutasi || 🏅:Urutan:berpengaruh ;; 🔢:P(n, r):n!/(n − r)! ;; 🔁:Unsur sama:bagi faktorial ;; ⭕:Siklis:(n − 1)! || Posisi menentukan hasil
+flow: Menyelesaikan Masalah Permutasi || io:Input: masalah susunan ;; p:Pastikan urutan berpengaruh ;; d:Apakah susunannya melingkar?|Periksa unsur yang sama ;; p:Gunakan (n − 1)! untuk siklis ;; p:Hitung dan tafsirkan hasil ;; io:Output: banyak susunan yang tepat

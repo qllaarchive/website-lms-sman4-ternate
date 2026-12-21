@@ -1,0 +1,124 @@
+## 9
+S Kartu Bridge | Satu kartu diambil secara acak dari 52 kartu bridge yang terdiri atas empat jenis: hati dan wajik berwarna merah, sekop dan keriting berwarna hitam. Setiap jenis berisi 13 kartu, termasuk As, King, dan Queen. Ringkasan isi kartu disajikan dalam tabel berikut. | Kelompok kartu;Banyak / Kartu King;4 / Kartu Queen;4 / Kartu As;4 / Kartu hati;13 / Kartu merah;26
+Q Peluang terambil kartu King atau Queen adalah … || 2/13 || 1/13 ~ Hanya satu jenis. || 1/169 ~ Peluang dikalikan. || 8/26 ~ Penyebut keliru. || (4 + 4)/52 = 8/52.
+Q Peluang terambil kartu As atau kartu hati adalah … || 4/13 || 17/52 ~ As hati terhitung dua kali. || 1/52 ~ Itu As hati saja. || 1/4 ~ Hanya kartu hati. || (4 + 13 − 1)/52 = 16/52.
+Q Peluang terambil kartu merah atau kartu King adalah … || 7/13 || 15/26 ~ King merah terhitung dua kali. || 1/2 ~ Hanya kartu merah. || 1/26 ~ Itu King merah saja. || (26 + 4 − 2)/52 = 28/52.
+Q Pasangan kejadian yang saling lepas adalah … || kartu King dan kartu Queen || kartu As dan kartu hati ~ Ada As hati. || kartu merah dan kartu King ~ Ada King merah. || kartu hati dan kartu merah ~ Hati selalu merah. || Tidak ada kartu yang King sekaligus Queen.
+Q Peluang terambil kartu sekop atau kartu hati adalah … || 1/2 || 1/4 ~ Hanya satu jenis. || 1/16 ~ Peluang dikalikan. || 3/4 ~ Hitung kembali. || (13 + 13)/52.
+S Pramuka dan PMR | Dari 40 siswa kelas XII-2, sebanyak 22 siswa ikut pramuka, 15 siswa ikut PMR, dan 7 siswa ikut keduanya. Data disajikan dalam tabel berikut. Seorang siswa dipilih secara acak untuk menjadi petugas upacara. | Kategori;Banyak siswa / Ikut pramuka;22 / Ikut PMR;15 / Ikut keduanya;7 / Seluruh siswa;40
+Q Peluang siswa terpilih ikut pramuka atau PMR adalah … || 3/4 || 37/40 ~ Irisan belum dikurangi. || 7/40 ~ Itu keduanya. || 11/20 ~ Hanya pramuka. || (22 + 15 − 7)/40 = 30/40.
+Q Banyak siswa yang hanya ikut pramuka adalah … || 15 || 22 ~ Termasuk yang ikut keduanya. || 7 ~ Itu ikut keduanya. || 8 ~ Itu hanya PMR. || 22 − 7 = 15.
+Q Banyak siswa yang tidak ikut keduanya adalah … || 10 || 3 ~ Irisan belum dikurangi. || 18 ~ Hitung kembali. || 33 ~ Hitung kembali. || 40 − 30 = 10.
+Q Peluang siswa terpilih ikut keduanya adalah … || 7/40 || 7/37 ~ Penyebut keliru. || 3/4 ~ Itu gabungan. || 1/4 ~ Itu tidak ikut keduanya. || 7 dari 40.
+Q Peluang siswa terpilih hanya ikut PMR adalah … || 1/5 || 3/8 ~ Termasuk yang ikut keduanya. || 7/40 ~ Itu keduanya. || 15/22 ~ Penyebut keliru. || (15 − 7)/40 = 8/40.
+S Kejadian pada Satu Dadu | Sebuah dadu seimbang dilempar sekali. Guru mendefinisikan tiga kejadian dan anggotanya dalam tabel berikut. Siswa diminta memeriksa irisan kejadian, menentukan pasangan yang saling lepas, dan menghitung peluang gabungannya. | Kejadian;Keterangan;Anggota / A;mata genap;2, 4, 6 / B;mata prima;2, 3, 5 / C;mata 1;1
+Q Anggota irisan A dan B adalah … || 2 || 2, 3, 4, 5, 6 ~ Itu gabungan. || tidak ada ~ Angka 2 genap dan prima. || 4 dan 6 ~ Bukan prima. || 2 genap sekaligus prima.
+Q Peluang kejadian A atau B adalah … || 5/6 || 1 ~ Irisan belum dikurangi. || 1/6 ~ Itu irisan. || 2/3 ~ Hitung kembali. || (3 + 3 − 1)/6.
+Q Pasangan kejadian yang tidak saling lepas adalah … || A dan B || A dan C ~ Tidak beririsan. || B dan C ~ Tidak beririsan. || tidak ada pasangan ~ A dan B beririsan di 2. || Angka 2 anggota A dan B.
+Q Peluang kejadian A atau C adalah … || 2/3 || 1/2 ~ Hanya A. || 1/6 ~ Hanya C. || 5/6 ~ Hitung kembali. || (3 + 1)/6 = 4/6.
+Q Peluang kejadian A dan B terjadi bersamaan adalah … || 1/6 || 1/4 ~ Peluang dikalikan. || 1/2 ~ Hanya A. || 0 ~ Ada irisan. || Hanya mata 2.
+S Pilihan Jurusan Kuliah | Guru BK mendata rencana jurusan kuliah 200 siswa kelas XII. Setiap siswa hanya memilih satu bidang. Hasil pendataan disajikan dalam grafik berikut (data latihan). Seorang siswa dipilih acak untuk diwawancarai. | G:bar|Rencana jurusan kuliah 200 siswa (data latihan)|Kedokteran,Teknik,Pendidikan,Ekonomi,Lainnya|30,50,60,40,20|siswa
+Q Peluang siswa terpilih berencana ke teknik atau kedokteran adalah … || 2/5 || 1/4 ~ Hanya teknik. || 3/20 ~ Hanya kedokteran. || 3/80 ~ Peluang dikalikan. || (50 + 30)/200.
+Q Peluang siswa terpilih berencana ke pendidikan adalah … || 3/10 || 3/5 ~ Dibagi 100. || 1/5 ~ Itu ekonomi. || 60/100 ~ Penyebut keliru. || 60/200.
+Q Peluang siswa terpilih tidak berencana ke ekonomi adalah … || 4/5 || 1/5 ~ Itu peluang ekonomi. || 3/4 ~ Hitung kembali. || 1/2 ~ Hitung kembali. || 1 − 40/200.
+Q Peluang siswa terpilih berencana ke teknik, ekonomi, atau lainnya adalah … || 11/20 || 1/2 ~ Lainnya terlewat. || 9/20 ~ Hitung kembali. || 3/5 ~ Hitung kembali. || (50 + 40 + 20)/200.
+Q Peluang pilihan jurusan dapat langsung dijumlahkan karena … || setiap siswa hanya memilih satu bidang sehingga kejadiannya saling lepas || jurusannya ada lima ~ Bukan alasan. || datanya disajikan dalam grafik ~ Bukan alasan. || semua bidang sama banyak ~ Tidak sama banyak. || Tidak ada irisan.
+S Kartu Bernomor 1 sampai 20 | Kotak berisi 20 kartu bernomor 1 sampai 20. Satu kartu diambil secara acak. Guru mendefinisikan tiga kejadian dalam tabel berikut. Siswa diminta menentukan irisan, pasangan saling lepas, dan peluang gabungan. | Kejadian;Keterangan;Banyak anggota / A;kelipatan 3;6 / B;kelipatan 5;4 / C;nomor 1 sampai 4;4
+Q Peluang kejadian A adalah … || 3/10 || 1/3 ~ Penyebut keliru. || 1/5 ~ Itu B. || 6/10 ~ Hitung kembali. || 6/20.
+Q Banyak anggota irisan A dan B adalah … || 1 || 0 ~ Angka 15 kelipatan keduanya. || 2 ~ Hitung kembali. || 10 ~ Itu gabungan tanpa dikurangi. || Hanya nomor 15.
+Q Peluang kejadian A atau B adalah … || 9/20 || 1/2 ~ Irisan belum dikurangi. || 1/20 ~ Itu irisan. || 3/10 ~ Hanya A. || (6 + 4 − 1)/20.
+Q Pasangan kejadian yang saling lepas adalah … || B dan C || A dan B ~ Beririsan di 15. || A dan C ~ Beririsan di 3. || ketiganya saling lepas ~ A beririsan dengan B dan C. || Kelipatan 5 tidak ada di 1–4.
+Q Peluang kejadian B atau C adalah … || 2/5 || 1/5 ~ Hanya satu kejadian. || 1/25 ~ Peluang dikalikan. || 7/20 ~ Dikurangi irisan yang tidak ada. || (4 + 4)/20.
+## 10
+S Koin dan Dadu | Sebuah koin dan sebuah dadu seimbang dilempar bersamaan dalam permainan kelas. Guru menyiapkan beberapa kejadian majemuk yang disajikan dalam tabel berikut. Siswa diminta menghitung peluang setiap kejadian dengan aturan perkalian peluang. | Kejadian;Keterangan / K1;angka pada koin dan mata 6 / K2;gambar pada koin dan mata genap / K3;angka pada koin dan mata kurang dari 3
+Q Banyak anggota ruang sampel adalah … || 12 || 8 ~ Pilihan dijumlahkan. || 6 ~ Hanya dadu. || 36 ~ Itu dua dadu. || 2 × 6 = 12.
+Q Peluang kejadian K1 adalah … || 1/12 || 1/6 ~ Koin belum dihitung. || 2/3 ~ Peluang dijumlahkan. || 1/2 ~ Dadu belum dihitung. || 1/2 × 1/6.
+Q Peluang kejadian K2 adalah … || 1/4 || 1/2 ~ Hanya satu kejadian. || 1 ~ Peluang dijumlahkan. || 1/12 ~ Itu K1. || 1/2 × 1/2.
+Q Peluang kejadian K3 adalah … || 1/6 || 1/3 ~ Koin belum dihitung. || 1/12 ~ Hitung kembali. || 5/6 ~ Peluang dijumlahkan. || 1/2 × 2/6.
+Q Kedua pelemparan disebut saling bebas karena … || hasil koin tidak memengaruhi hasil dadu || koin dan dadu dilempar bersamaan ~ Bersamaan bukan alasan. || keduanya tidak pernah sama ~ Itu bukan saling bebas. || ruang sampelnya 12 ~ Bukan alasan. || Tidak saling memengaruhi.
+S Dua Mesin Fotokopi | Ruang tata usaha memiliki dua mesin fotokopi yang bekerja terpisah. Peluang setiap mesin rusak pada suatu hari disajikan dalam tabel berikut. Kerusakan kedua mesin dianggap saling bebas. Kepala tata usaha ingin menilai kesiapan layanan. | Mesin;Peluang rusak;Peluang baik / A;0,1;0,9 / B;0,2;0,8
+Q Peluang kedua mesin rusak pada hari yang sama adalah … || 0,02 || 0,3 ~ Peluang dijumlahkan. || 0,1 ~ Hanya mesin A. || 0,72 ~ Itu keduanya baik. || 0,1 × 0,2.
+Q Peluang kedua mesin baik adalah … || 0,72 || 1,7 ~ Peluang dijumlahkan. || 0,02 ~ Itu keduanya rusak. || 0,8 ~ Hanya mesin B. || 0,9 × 0,8.
+Q Peluang minimal satu mesin dapat dipakai adalah … || 0,98 || 0,72 ~ Itu keduanya baik. || 0,02 ~ Itu keduanya rusak. || 0,9 ~ Hanya mesin A. || 1 − 0,02.
+Q Peluang tepat satu mesin rusak adalah … || 0,26 || 0,3 ~ Irisan diabaikan. || 0,02 ~ Itu keduanya rusak. || 0,18 ~ Hanya B rusak. || 0,1 × 0,8 + 0,9 × 0,2.
+Q Peluang mesin A baik adalah … || 0,9 || 0,1 ~ Itu peluang rusak. || 0,72 ~ Itu keduanya baik. || 0,8 ~ Itu mesin B. || 1 − 0,1.
+S Kacamata dan Olahraga | Data 100 siswa tentang pemakaian kacamata dan kegemaran berolahraga disajikan dalam tabel dua arah berikut (data latihan). Guru meminta siswa menguji apakah kejadian memakai kacamata dan gemar olahraga saling bebas. | Kategori;Gemar olahraga;Tidak gemar;Total / Berkacamata;12;18;30 / Tidak berkacamata;28;42;70 / Total;40;60;100
+Q Peluang siswa berkacamata adalah … || 0,3 || 0,12 ~ Itu irisan. || 0,7 ~ Itu tidak berkacamata. || 0,4 ~ Itu gemar olahraga. || 30/100.
+Q Peluang siswa gemar olahraga adalah … || 0,4 || 0,12 ~ Itu irisan. || 0,6 ~ Itu tidak gemar. || 0,3 ~ Itu berkacamata. || 40/100.
+Q Peluang siswa berkacamata dan gemar olahraga adalah … || 0,12 || 0,7 ~ Peluang dijumlahkan. || 0,4 ~ Itu gemar olahraga. || 0,18 ~ Itu berkacamata tidak gemar. || 12/100.
+Q Kesimpulan uji kebebasan yang tepat adalah … || saling bebas karena 0,3 × 0,4 = 0,12 || tidak saling bebas karena ada irisan ~ Irisan tidak menentukan kebebasan. || saling lepas karena irisannya 12 ~ Saling lepas berarti irisan 0. || tidak dapat diuji ~ Data cukup. || P(A ∩ B) = P(A) × P(B).
+Q Peluang gemar olahraga jika diketahui berkacamata adalah … || 0,4 || 0,12 ~ Itu irisan. || 0,3 ~ Itu peluang berkacamata. || 0,6 ~ Itu tidak gemar. || 12/30 = 0,4.
+S Tiga Tahap Seleksi Beasiswa | Seleksi beasiswa daerah terdiri atas tiga tahap. Peluang seorang peserta lolos setiap tahap disajikan dalam grafik berikut dan kelulusan tiap tahap dianggap saling bebas. Peserta harus lolos semua tahap untuk mendapat beasiswa. | G:bar|Peluang lolos setiap tahap seleksi (persen)|Tahap 1 berkas,Tahap 2 tes tertulis,Tahap 3 wawancara|80,60,50|persen
+Q Peluang lolos tahap 1 dan tahap 2 adalah … || 0,48 || 1,4 ~ Peluang dijumlahkan. || 0,6 ~ Hanya tahap 2. || 0,24 ~ Itu ketiga tahap. || 0,8 × 0,6.
+Q Peluang mendapat beasiswa adalah … || 0,24 || 0,48 ~ Tahap 3 belum dihitung. || 0,5 ~ Hanya tahap 3. || 1,9 ~ Peluang dijumlahkan. || 0,8 × 0,6 × 0,5.
+Q Peluang gagal pada tahap 1 adalah … || 0,2 || 0,8 ~ Itu peluang lolos. || 0,4 ~ Itu gagal tahap 2. || 0,5 ~ Itu tahap 3. || 1 − 0,8.
+Q Peluang lolos tahap 1 tetapi gagal tahap 2 adalah … || 0,32 || 0,48 ~ Itu lolos keduanya. || 0,08 ~ Hitung kembali. || 0,4 ~ Tahap 1 belum dihitung. || 0,8 × 0,4.
+Q Frekuensi harapan penerima beasiswa dari 200 peserta adalah … || 48 orang || 96 orang ~ Tahap 3 belum dihitung. || 100 orang ~ Hanya tahap 3. || 24 orang ~ Hitung kembali. || 200 × 0,24.
+S Kupon dengan Pengembalian | Kotak undian kelas berisi 3 kupon merah dan 7 kupon putih. Dua kupon diambil berurutan dan kupon pertama dikembalikan sebelum pengambilan kedua. Siswa mencatat beberapa kejadian dalam tabel berikut untuk dihitung peluangnya. | Kejadian;Keterangan / E1;merah lalu merah / E2;putih lalu putih / E3;merah lalu putih / E4;satu merah dan satu putih dalam urutan apa pun
+Q Peluang kejadian E1 adalah … || 0,09 || 0,6 ~ Peluang dijumlahkan. || 0,3 ~ Hanya satu pengambilan. || 0,06 ~ Itu tanpa pengembalian. || 0,3 × 0,3.
+Q Peluang kejadian E2 adalah … || 0,49 || 1,4 ~ Peluang dijumlahkan. || 0,7 ~ Hanya satu pengambilan. || 0,21 ~ Itu E3. || 0,7 × 0,7.
+Q Peluang kejadian E3 adalah … || 0,21 || 0,42 ~ Itu E4. || 1 ~ Peluang dijumlahkan. || 0,09 ~ Itu E1. || 0,3 × 0,7.
+Q Peluang kejadian E4 adalah … || 0,42 || 0,21 ~ Satu urutan saja. || 0,49 ~ Itu E2. || 0,58 ~ Hitung kembali. || 2 × 0,21.
+Q Peluang minimal satu kupon merah adalah … || 0,51 || 0,09 ~ Itu dua merah. || 0,3 ~ Hanya satu pengambilan. || 0,49 ~ Itu dua putih. || 1 − 0,49.
+## 11
+S Ekstrakurikuler Menurut Jenis Kelamin | Data 80 siswa kelas XII tentang pilihan ekstrakurikuler olahraga atau seni menurut jenis kelamin disajikan dalam tabel dua arah berikut. Seorang siswa dipilih acak untuk menjadi pembawa acara pentas sekolah. | Kategori;Olahraga;Seni;Total / Laki-laki;21;14;35 / Perempuan;18;27;45 / Total;39;41;80
+Q Peluang siswa memilih olahraga jika diketahui laki-laki adalah … || 3/5 || 21/80 ~ Itu peluang irisan. || 21/39 ~ Itu P(laki-laki | olahraga). || 39/80 ~ Itu peluang olahraga. || 21/35.
+Q Peluang siswa memilih olahraga jika diketahui perempuan adalah … || 2/5 || 18/80 ~ Itu peluang irisan. || 18/39 ~ Itu P(perempuan | olahraga). || 3/5 ~ Itu P(seni | perempuan). || 18/45.
+Q Peluang siswa laki-laki jika diketahui memilih olahraga adalah … || 7/13 || 3/5 ~ Itu P(olahraga | laki-laki). || 21/80 ~ Itu peluang irisan. || 7/16 ~ Itu peluang laki-laki. || 21/39.
+Q Peluang siswa terpilih laki-laki dan memilih olahraga adalah … || 21/80 || 3/5 ~ Itu peluang bersyarat. || 7/13 ~ Itu peluang bersyarat. || 39/80 ~ Itu peluang olahraga. || 21 dari 80.
+Q Peluang siswa perempuan jika diketahui memilih seni adalah … || 27/41 || 27/45 ~ Itu P(seni | perempuan). || 27/80 ~ Itu peluang irisan. || 14/41 ~ Itu P(laki-laki | seni). || 27 dari 41.
+S Pengambilan Tanpa Pengembalian | Kotak berisi 4 bola merah dan 6 bola putih yang sama ukurannya. Dua bola diambil satu per satu tanpa pengembalian. Keadaan kotak setelah pengambilan pertama disajikan dalam tabel berikut. Siswa diminta menghitung peluang bersyarat dan peluang irisan. | Pengambilan pertama;Sisa merah;Sisa putih;Sisa bola / Merah;3;6;9 / Putih;4;5;9
+Q Peluang bola kedua merah jika bola pertama merah adalah … || 1/3 || 2/5 ~ Itu peluang awal. || 3/10 ~ Penyebut keliru. || 4/9 ~ Itu jika pertama putih. || 3/9.
+Q Peluang kedua bola merah adalah … || 2/15 || 4/25 ~ Dihitung dengan pengembalian. || 1/3 ~ Itu peluang bersyarat. || 7/19 ~ Hitung kembali. || 4/10 × 3/9.
+Q Peluang bola kedua putih jika bola pertama merah adalah … || 2/3 || 3/5 ~ Itu peluang awal. || 5/9 ~ Itu jika pertama putih. || 1/3 ~ Itu merah. || 6/9.
+Q Peluang kedua bola putih adalah … || 1/3 || 9/25 ~ Dihitung dengan pengembalian. || 5/9 ~ Itu peluang bersyarat. || 3/5 ~ Itu peluang awal. || 6/10 × 5/9.
+Q Peluang merah lalu putih adalah … || 4/15 || 6/25 ~ Dihitung dengan pengembalian. || 2/3 ~ Itu peluang bersyarat. || 8/15 ~ Dua urutan dihitung. || 4/10 × 6/9.
+S Hujan dan Keterlambatan | Selama 50 hari sekolah, wali kelas mencatat cuaca pagi dan kedatangan seorang siswa yang rumahnya di pulau seberang. Hasil pencatatan disajikan dalam tabel dua arah berikut (data latihan). Siswa diminta menghitung peluang bersyarat dari tabel. | Cuaca;Terlambat;Tepat waktu;Total / Hujan;8;12;20 / Cerah;3;27;30 / Total;11;39;50
+Q Peluang terlambat jika diketahui hujan adalah … || 0,4 || 0,16 ~ Itu peluang irisan. || 8/11 ~ Itu P(hujan | terlambat). || 0,22 ~ Itu peluang terlambat. || 8/20.
+Q Peluang terlambat jika diketahui cerah adalah … || 0,1 || 0,06 ~ Itu peluang irisan. || 3/11 ~ Itu P(cerah | terlambat). || 0,9 ~ Itu tepat waktu. || 3/30.
+Q Peluang terlambat pada sembarang hari adalah … || 0,22 || 0,4 ~ Itu saat hujan. || 0,5 ~ Peluang bersyarat dijumlahkan. || 0,11 ~ Dibagi 100. || 11/50.
+Q Peluang hari itu hujan jika diketahui siswa terlambat adalah … || 8/11 || 0,4 ~ Itu P(terlambat | hujan). || 0,16 ~ Itu peluang irisan. || 3/11 ~ Itu cerah. || 8 dari 11 hari terlambat.
+Q Peluang hari hujan dan siswa terlambat adalah … || 0,16 || 0,4 ~ Itu peluang bersyarat. || 8/11 ~ Itu peluang bersyarat. || 0,24 ~ Hitung kembali. || 8/50.
+S Membawa Bekal Menurut Kelas | Tim UKS mendata 40 siswa dari setiap jenjang kelas tentang kebiasaan membawa bekal makan siang. Banyak siswa yang membawa bekal disajikan dalam grafik berikut (data latihan). Seorang siswa dari 120 siswa itu dipilih secara acak. | G:bar|Banyak siswa membawa bekal dari 40 siswa tiap kelas (data latihan)|Kelas X,Kelas XI,Kelas XII|24,18,14|siswa
+Q Peluang membawa bekal jika diketahui siswa kelas XII adalah … || 0,35 || 14/120 ~ Itu peluang irisan. || 1/4 ~ Itu P(XII | bekal). || 7/15 ~ Itu peluang membawa bekal. || 14/40.
+Q Peluang siswa kelas XII jika diketahui membawa bekal adalah … || 1/4 || 0,35 ~ Itu P(bekal | XII). || 1/3 ~ Itu peluang kelas XII. || 14/120 ~ Itu peluang irisan. || 14/56.
+Q Peluang siswa terpilih membawa bekal adalah … || 7/15 || 1/3 ~ Itu satu kelas. || 14/40 ~ Hanya kelas XII. || 56/100 ~ Penyebut keliru. || (24 + 18 + 14)/120 = 56/120.
+Q Peluang siswa terpilih kelas X dan membawa bekal adalah … || 1/5 || 0,6 ~ Itu peluang bersyarat. || 1/3 ~ Itu peluang kelas X. || 3/7 ~ Itu P(X | bekal). || 24/120.
+Q Peluang membawa bekal jika diketahui siswa kelas X adalah … || 0,6 || 1/5 ~ Itu peluang irisan. || 3/7 ~ Itu P(X | bekal). || 0,24 ~ Dibagi 100. || 24/40.
+S Memakai Rumus Peluang Bersyarat | Guru memberikan nilai peluang beberapa kejadian dalam satu ruang sampel, seperti tabel berikut. Siswa diminta memakai rumus peluang A dengan syarat B, yaitu P(A ∩ B) dibagi P(B), dan memeriksa apakah kejadian A dan B saling bebas. | Besaran;Nilai / P(A);0,4 / P(B);0,5 / P(A ∩ B);0,2
+Q Nilai P(A|B) adalah … || 0,4 || 0,1 ~ Peluang dikalikan. || 0,5 ~ Itu P(B|A). || 0,2 ~ Itu irisan. || 0,2 : 0,5.
+Q Nilai P(B|A) adalah … || 0,5 || 0,4 ~ Itu P(A|B). || 0,08 ~ Peluang dikalikan. || 0,2 ~ Itu irisan. || 0,2 : 0,4.
+Q Kesimpulan yang tepat tentang A dan B adalah … || saling bebas karena P(A|B) = P(A) || saling lepas karena irisannya 0,2 ~ Saling lepas jika irisan 0. || tidak saling bebas karena irisannya bukan nol ~ Bukan uji kebebasan. || tidak dapat ditentukan ~ Data cukup. || 0,4 = 0,4.
+Q Jika P(C|B) = 0,6 dengan P(B) = 0,5, nilai P(C ∩ B) adalah … || 0,3 || 1,2 ~ Peluang dibagi. || 1,1 ~ Peluang dijumlahkan. || 0,6 ~ Itu peluang bersyarat. || 0,6 × 0,5.
+Q Nilai P(bukan A | B) adalah … || 0,6 || 0,4 ~ Itu P(A|B). || 0,5 ~ Itu P(B). || 0,8 ~ Hitung kembali. || 1 − 0,4.
+## 12
+S Kotak Undian Bazar | Panitia bazar menyiapkan kotak berisi 5 bola merah, 3 bola biru, dan 2 bola hijau. Peserta mengambil 2 bola sekaligus. Banyak cara beberapa kejadian disajikan dalam tabel berikut. Siswa diminta menghitung peluang setiap kejadian. | Kejadian;Banyak cara / Seluruh pengambilan;C(10, 2) = 45 / Dua merah;C(5, 2) = 10 / Dua biru;C(3, 2) = 3 / Dua hijau;C(2, 2) = 1 / Satu biru dan satu hijau;3 × 2 = 6
+Q Peluang terambil dua bola merah adalah … || 2/9 || 1/4 ~ Dihitung dengan pengembalian. || 1/2 ~ Itu peluang satu bola merah. || 10/90 ~ Ruang sampel memakai permutasi. || 10/45.
+Q Peluang terambil dua bola biru adalah … || 1/15 || 9/100 ~ Dihitung dengan pengembalian. || 3/10 ~ Itu peluang satu bola biru. || 1/45 ~ Itu dua hijau. || 3/45.
+Q Peluang terambil satu biru dan satu hijau adalah … || 2/15 || 6/100 ~ Dihitung dengan pengembalian. || 1/15 ~ Itu dua biru. || 1/9 ~ Hitung kembali. || 6/45.
+Q Peluang kedua bola berwarna sama adalah … || 14/45 || 13/45 ~ Dua hijau terlewat. || 11/45 ~ Dua biru terlewat. || 2/9 ~ Hanya merah. || (10 + 3 + 1)/45.
+Q Peluang minimal satu bola merah adalah … || 7/9 || 2/9 ~ Itu dua merah. || 1/2 ~ Itu peluang satu bola merah. || 5/9 ~ Itu tepat satu merah. || 1 − C(5, 2)/45 = 1 − 10/45.
+S Cuaca dan Penundaan Speedboat | Seorang guru dari Sofifi naik speedboat ke Ternate setiap Senin. Peluang hujan pada Senin pagi dan peluang speedboat tertunda menurut cuaca disajikan dalam tabel berikut. Siswa diminta memakai diagram pohon untuk menghitung peluang. | Cuaca;Peluang cuaca;Peluang tertunda jika cuaca itu / Hujan;0,3;0,6 / Tidak hujan;0,7;0,1
+Q Peluang hujan dan speedboat tertunda adalah … || 0,18 || 0,9 ~ Peluang dijumlahkan. || 0,6 ~ Itu peluang bersyarat. || 0,3 ~ Itu peluang hujan. || 0,3 × 0,6.
+Q Peluang tidak hujan dan speedboat tertunda adalah … || 0,07 || 0,1 ~ Itu peluang bersyarat. || 0,8 ~ Peluang dijumlahkan. || 0,63 ~ Itu tidak hujan dan tepat waktu. || 0,7 × 0,1.
+Q Peluang speedboat tertunda pada suatu Senin adalah … || 0,25 || 0,7 ~ Peluang bersyarat dijumlahkan. || 0,18 ~ Hanya jalur hujan. || 0,35 ~ Hitung kembali. || 0,18 + 0,07.
+Q Peluang speedboat tepat waktu jika diketahui hujan adalah … || 0,4 || 0,6 ~ Itu tertunda. || 0,12 ~ Itu peluang irisan. || 0,7 ~ Itu tidak hujan. || 1 − 0,6.
+Q Peluang hujan jika diketahui speedboat tertunda adalah … || 0,72 || 0,18 ~ Itu peluang irisan. || 0,6 ~ Itu P(tertunda | hujan). || 0,3 ~ Itu peluang hujan. || 0,18 : 0,25.
+S Dua Peserta Tes Bahasa | Dua siswa mengikuti tes kemampuan bahasa Inggris secara terpisah. Peluang siswa pertama lulus 0,7 dan siswa kedua lulus 0,6, saling bebas. Peluang setiap jalur diagram pohon disajikan dalam grafik berikut dalam persen. | G:bar|Peluang setiap jalur hasil tes (persen)|Keduanya lulus,Hanya siswa pertama lulus,Hanya siswa kedua lulus,Keduanya gagal|42,28,18,12|persen
+Q Peluang tepat satu siswa lulus adalah … || 0,46 || 0,28 ~ Hanya satu jalur. || 0,42 ~ Itu keduanya lulus. || 0,54 ~ Hitung kembali. || 0,28 + 0,18.
+Q Peluang minimal satu siswa lulus adalah … || 0,88 || 0,42 ~ Itu keduanya lulus. || 0,46 ~ Itu tepat satu. || 1,3 ~ Peluang dijumlahkan. || 1 − 0,12.
+Q Peluang keduanya gagal adalah … || 0,12 || 0,7 ~ Hitung kembali. || 0,4 ~ Hanya siswa kedua gagal. || 0,3 ~ Hanya siswa pertama gagal. || 0,3 × 0,4.
+Q Jumlah peluang keempat jalur adalah … || 1 || 0,88 ~ Satu jalur terlewat. || 0,5 ~ Hitung kembali. || 1,3 ~ Itu 0,7 + 0,6. || 0,42 + 0,28 + 0,18 + 0,12.
+Q Peluang hanya siswa kedua yang lulus adalah … || 0,18 || 0,6 ~ Siswa pertama belum dihitung. || 0,28 ~ Itu hanya siswa pertama. || 0,24 ~ Hitung kembali. || 0,3 × 0,6.
+S Paling Sedikit Satu | Siswa menghitung peluang “paling sedikit satu” dengan cara komplemen pada beberapa percobaan. Langkah awal setiap percobaan disajikan dalam tabel berikut. Guru meminta kelas melengkapi hasilnya dan menjelaskan mengapa cara komplemen lebih singkat. | Percobaan;Kejadian yang ditanya;Komplemennya / Dadu dilempar 3 kali;paling sedikit satu mata 6;tidak ada mata 6 / Koin dilempar 5 kali;paling sedikit satu angka;semua gambar / Dadu dilempar 2 kali;paling sedikit satu mata 6;tidak ada mata 6
+Q Peluang tidak ada mata 6 pada 3 kali pelemparan dadu adalah … || 125/216 || 91/216 ~ Itu paling sedikit satu. || 5/6 ~ Baru satu lemparan. || 15/18 ~ Peluang dijumlahkan. || (5/6)³.
+Q Peluang paling sedikit satu mata 6 pada 3 kali pelemparan dadu adalah … || 91/216 || 125/216 ~ Itu komplemennya. || 1/2 ~ Peluang dijumlahkan. || 1/216 ~ Itu tiga kali mata 6. || 1 − 125/216.
+Q Peluang paling sedikit satu angka pada 5 kali pelemparan koin adalah … || 31/32 || 1/32 ~ Itu komplemennya. || 5/32 ~ Hitung kembali. || 1/2 ~ Satu lemparan saja. || 1 − (1/2)⁵.
+Q Peluang paling sedikit satu mata 6 pada 2 kali pelemparan dadu adalah … || 11/36 || 25/36 ~ Itu komplemennya. || 1/3 ~ Peluang dijumlahkan. || 1/36 ~ Itu dua kali mata 6. || 1 − (5/6)².
+Q Cara komplemen lebih singkat karena … || komplemennya hanya satu kasus, sedangkan kejadiannya banyak kasus || komplemen selalu bernilai nol ~ Tidak selalu. || peluangnya pasti lebih dari ½ ~ Bukan alasan. || tidak perlu ruang sampel ~ Tetap perlu. || Satu kasus lebih mudah dihitung.
+S Panitia Acak | Lima siswa putra, termasuk Andi, dan lima siswi putri dicalonkan menjadi panitia peringatan Hari Guru. Tiga orang dipilih secara acak tanpa pembagian peran. Banyak cara beberapa komposisi disajikan dalam tabel berikut. | Komposisi;Banyak cara / Seluruh pilihan;C(10, 3) = 120 / Tiga putri;C(5, 3) = 10 / Dua putra dan satu putri;10 × 5 = 50 / Andi terpilih;C(9, 2) = 36
+Q Peluang terpilih tiga putri adalah … || 1/12 || 1/8 ~ Dihitung dengan pengembalian. || 1/2 ~ Hitung kembali. || 10/720 ~ Ruang sampel memakai permutasi. || 10/120.
+Q Peluang terpilih dua putra dan satu putri adalah … || 5/12 || 1/2 ~ Hitung kembali. || 50/720 ~ Ruang sampel memakai permutasi. || 1/12 ~ Itu tiga putri. || 50/120.
+Q Peluang minimal satu putri terpilih adalah … || 11/12 || 1/12 ~ Itu komplemennya. || 5/12 ~ Hanya satu kasus. || 1/2 ~ Hitung kembali. || 1 − 10/120.
+Q Peluang ketiga orang berjenis kelamin sama adalah … || 1/6 || 1/12 ~ Hanya putri. || 1/3 ~ Hitung kembali. || 5/6 ~ Itu komplemennya. || (10 + 10)/120.
+Q Peluang Andi terpilih menjadi panitia adalah … || 3/10 || 1/10 ~ Hanya satu tempat. || 36/720 ~ Ruang sampel memakai permutasi. || 1/3 ~ Hitung kembali. || 36/120.
