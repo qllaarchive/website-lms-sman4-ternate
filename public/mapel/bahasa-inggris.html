@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<script>/* LMS portal SMAN 4 · Dibuat oleh Ibu Dewi Sartika H. Bau */var LMS_MAPEL="bing",LMS_JENJANG="X",LMS_KELAS=["X-1", "X-2", "X-3", "X-4", "X-5", "X-6", "X-7", "X-8", "X-9", "X-10"];try{var _t=localStorage.getItem("lms_theme");if(_t==="light"||_t==="dark")document.documentElement.setAttribute("data-theme",_t)}catch(e){}</script>
+<script>/* LMS portal SMAN 4 · Dibuat oleh Ibu Dewi Sartika H. Bau */var LMS_JENJANG=(function(){try{var j=(new URLSearchParams(location.search).get("j")||"X").toUpperCase();return /^(X|XI|XII)$/.test(j)?j:"X"}catch(e){return "X"}})();/*JJ*/var LMS_JJ=["XI"];if(LMS_JJ.indexOf(LMS_JENJANG)>=0)location.replace("bahasa-inggris-"+LMS_JENJANG.toLowerCase()+".html"+location.search+location.hash);/*JJ*/var LMS_MAPEL=LMS_JENJANG==="X"?"bing":"bing"+"-"+LMS_JENJANG.toLowerCase(),LMS_LS_SUFFIX=LMS_JENJANG==="X"?"":"_"+LMS_JENJANG.toLowerCase(),LMS_KELAS=Array.from({length:LMS_JENJANG==="XII"?11:10},function(_,i){return LMS_JENJANG+"-"+(i+1)});if(LMS_JENJANG!=="X")window.LMS_NO_SHEET=true;try{var _t=localStorage.getItem("lms_theme");if(_t==="light"||_t==="dark")document.documentElement.setAttribute("data-theme",_t)}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <style>
 :root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -2053,7 +2053,7 @@ const DIAG = [
  {q:"Which one is an IMPERATIVE?",o:["Save water!","Water is life.","I saved water.","Water was saved."],a:0,w:"Imperative sentences start with a base verb."}
 ];
 
-const LS_KEY = "englishlms_x_sman4ternate_v1";
+const LS_KEY = "englishlms_x_sman4ternate_v1"+(window.LMS_LS_SUFFIX||"");
 function defState(){return {student:{nama:"",kelas:"",absen:""},meet:{},quiz:{},lab:{},assign:{},forum:{},drafts:{},lk:{},refl:{},enr:{},proj:{},vid:{},cases:{},log:[],sheet:"",theme:"system"}}
 let S = (function(){try{const raw=localStorage.getItem(LS_KEY);return raw?Object.assign(defState(),JSON.parse(raw)):defState()}catch(e){return defState()}})();
 function save(){try{localStorage.setItem(LS_KEY,JSON.stringify(S))}catch(e){}}
@@ -10970,6 +10970,7 @@ render();
    Dibuat oleh Ibu Dewi Sartika H. Bau */
 (function(){
  const API_URL="https://br-spring-darkness-b3i5y0qv-englishlms.compute.c-4.ap-southeast-1.aws.neon.tech";
+ const MP=window.LMS_MAPEL||"bing", MK=k=>MP==="bing"?k:String(k||"")+"|"+MP;
  const QK=LS_KEY+"_sbq", SK=LS_KEY+"_sbsent";
  const RAWF=window.fetch.bind(window);
  async function rpc(fn,args,ms){
@@ -10986,7 +10987,7 @@ render();
  const ST={}; /* status per kiriman: wait | ok | err */
  let busy=false;
  /* salinan ke Google Sheet (Apps Script) tanpa membuka tab baru */
- function toSheet(p){try{const url=(typeof sheetURL==="function"?sheetURL():"")||SHEET_URL_DEFAULT; if(!url) return;
+ function toSheet(p){try{if(window.LMS_NO_SHEET) return; const url=(typeof sheetURL==="function"?sheetURL():"")||SHEET_URL_DEFAULT; if(!url) return;
   const q=Object.assign({},p); if(q.ket) q.ket=q.ket.slice(0,1500); delete q.link_jenis;
   RAWF(url+(url.includes("?")?"&":"?")+new URLSearchParams(q).toString(),{mode:"no-cors",cache:"no-store"}).catch(()=>{const i=new Image(); i.src=url+(url.includes("?")?"&":"?")+new URLSearchParams(q).toString()})}catch(e){}}
  function setSt(id,st){ST[id]=st; document.querySelectorAll('[data-sbk="'+id+'"]').forEach(el=>{el.outerHTML=badge(id)})}
@@ -11008,7 +11009,7 @@ render();
  window.addEventListener("online",flush);
  document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible") flush()});
  setInterval(flush,30000); setTimeout(flush,1500);
- const clean=p=>{const o={}; Object.keys(p||{}).forEach(k=>{if(p[k]!==undefined&&p[k]!==null) o[k]=String(p[k])}); if(o.kelas&&typeof normKelasJS==="function") o.kelas=normKelasJS(o.kelas); if(o.nama) o.nama=o.nama.trim(); return o};
+ const clean=p=>{const o={}; Object.keys(p||{}).forEach(k=>{if(p[k]!==undefined&&p[k]!==null) o[k]=String(p[k])}); if(o.kelas&&typeof normKelasJS==="function") o.kelas=normKelasJS(o.kelas); if(o.nama) o.nama=o.nama.trim(); if(MP!=="bing") o.mapel=MP; return o};
 
  /* 1) beacon (login, unit selesai, penggunaan) → database */
  beacon=function(params){enqueue(clean(params)); return true};
@@ -11037,7 +11038,7 @@ render();
  const DK={}; /* cache data kelas 60 detik */
  async function dataKelas(kelas,force){const k=normKelasJS(kelas), c=DK[k];
   if(!force&&c&&Date.now()-c.t<60000) return c.j;
-  const j=await rpc("lms_data_kelas",{k:GURU_KEY,kelas:k}); if(j&&j.ok) DK[k]={t:Date.now(),j}; return j}
+  const j=await rpc("lms_data_kelas",{k:GURU_KEY,kelas:MK(k)}); if(j&&j.ok) DK[k]={t:Date.now(),j}; return j}
  window.sbDataKelas=dataKelas;
  const N=s=>String(s||"").toUpperCase().replace(/[^A-Z]/g,"");
  function ratio(a,b){if(!a||!b) return 0; if(a===b) return 1; const m=a.length,n=b.length; let p=Array(n+1).fill(0).map((_,i)=>i);
@@ -11085,13 +11086,13 @@ render();
  gsGet=async function(params){const t=params&&params.type;
   try{
    if(t==="roster") return await rpc("lms_roster",{kelas:params.kelas,s:params.s||""});
-   if(t==="rekap") return await rpc("lms_rekap_akses",{k:GURU_KEY||""});
-   if(t==="pakairekap") return await rpc("lms_pakai_rekap",{k:params.k||GURU_KEY,kelas:params.kelas||""});
+   if(t==="rekap") return await rpc("lms_rekap_akses",{k:MK(GURU_KEY||"")});
+   if(t==="pakairekap") return await rpc("lms_pakai_rekap",{k:params.k||GURU_KEY,kelas:MK(params.kelas||"")});
    if(t==="kerja"){const D=await dataKelas(params.kelas,true); if(!D||!D.ok) return D||{ok:false};
     return {ok:true,kelas:D.kelas,unit:String(params.unit),siswa:kerjaFrom(D,params.unit)}}
    if(t==="siswa"){const D=await dataKelas(params.kelas,true); if(!D||!D.ok) return D||{ok:false};
     const IX=buildIndex(D); (D.login||[]).forEach(r=>IX.find(r[0],r[1],true));
-    let obs={}; if(params.unit&&params.pertemuan){const o=await rpc("lms_obs_ambil",{k:GURU_KEY,kelas:D.kelas,unit:String(params.unit),pertemuan:String(params.pertemuan)}); obs=(o&&o.obs)||{}}
+    let obs={}; if(params.unit&&params.pertemuan){const o=await rpc("lms_obs_ambil",{k:GURU_KEY,kelas:MK(D.kelas),unit:String(params.unit),pertemuan:String(params.pertemuan)}); obs=(o&&o.obs)||{}}
     return {ok:true,kelas:D.kelas,siswa:IX.list.map(s=>({nama:s.nama,absen:s.absen})),obs}}
   }catch(e){const er=new Error(navigator.onLine===false?"You are offline. Connect to the internet and try again.":"Cannot reach the database. Check your internet, then try again. ("+(e.message||"")+")"); er.gs=true; throw er}
   return _gs(params)};
@@ -11099,7 +11100,7 @@ render();
  /* 5) Simpan observasi → database (lewat fetch yang sama dengan sebelumnya) */
  window.fetch=function(url,opt){
   try{if(opt&&opt.method==="POST"&&typeof opt.body==="string"&&opt.body.indexOf('"action":"observasi"')>-1){
-   const d=JSON.parse(opt.body); try{RAWF(url,opt).catch(()=>{})}catch(_){}
+   const d=JSON.parse(opt.body); if(MP!=="bing") d.mapel=MP; try{RAWF(url,opt).catch(()=>{})}catch(_){}
    return rpc("lms_obs_simpan",{d}).then(j=>new Response(JSON.stringify(j),{status:200,headers:{"Content-Type":"application/json"}}))}}catch(e){}
   return RAWF(url,opt)};
 
@@ -11350,7 +11351,7 @@ render();
    LV.client=NeonRealtime.createRealtimeClient({url:wssOf(j.url),logLevel:"warn"});
    LV.sub=LV.client.subscribe(j.sealed);
    LV.sub.onStateChange(s=>{LV.st=s.status; badge(); if(s.status==="error"){LV.timer=setTimeout(()=>restart(0),5000)}});
-   LV.sub.onChange(snap=>{if(!snap.data) return; const now={}; snap.data.forEach(r=>now[r.kelas]=Number(r.n));
+   LV.sub.onChange(snap=>{if(!snap.data) return; const now={}; const MP=window.LMS_MAPEL||"bing"; snap.data.forEach(r=>{let k=String(r.kelas); if(k!=="SEMUA"){const i=k.indexOf("|"); if(MP==="bing"?i>=0:k.slice(i+1)!==MP||i<0) return; if(i>=0) k=k.slice(0,i)} now[k]=Number(r.n)});
     if(LV.last){const ch=new Set(); Object.keys(now).forEach(k=>{if(now[k]!==LV.last[k]) ch.add(k)}); if(ch.size) changed(ch)}
     LV.last=now; LV.at=new Date().toLocaleTimeString("id-ID",{hour:"2-digit",minute:"2-digit",second:"2-digit"}); badge()});
    const plan=s=>{clearTimeout(LV.renew); LV.renew=setTimeout(async()=>{try{const n=await sealed(); await LV.sub.renew(n.sealed); plan(n.sealed)}catch(e){restart(3000)}},Math.max(5000,(s.expiresAt||Date.now()+60000)-Date.now()-10000))};
