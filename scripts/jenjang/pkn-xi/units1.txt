@@ -1,0 +1,257 @@
+## 1
+meta: sem=1 | el=1 | emoji=📜 | model=DL | mode=read | tp=F.1.1
+title: Rumusan Pancasila dari Masa ke Masa
+desc: Mendeskripsikan perkembangan rumusan Pancasila sejak sidang BPUPK, Piagam Jakarta, Pembukaan UUD 1945, Konstitusi RIS, UUDS 1950, sampai rumusan resmi yang berlaku sekarang.
+tt: Teks eksplanasi – satu dasar negara, beberapa rumusan
+mt: Lima Sila dalam Beberapa Naskah
+text: Dalam sidang pertama [[BPUPK]] pada 29 Mei–1 Juni 1945, beberapa tokoh mengusulkan dasar negara. Pada 1 Juni 1945 Sukarno menyebut usulannya dengan nama Pancasila. Panitia Sembilan kemudian merumuskan [[Piagam Jakarta]] pada 22 Juni 1945.¶Pada 18 Agustus 1945 PPKI mengesahkan Pembukaan UUD 1945 yang memuat rumusan Pancasila, dengan sila pertama “Ketuhanan Yang Maha Esa”. Konstitusi RIS 1949 dan UUDS 1950 memuat lima sila dengan susunan kata yang sedikit berbeda.¶Setelah Dekrit Presiden 5 Juli 1959, UUD 1945 berlaku kembali. Instruksi Presiden Nomor 12 Tahun 1968 menegaskan bahwa [[rumusan yang sah]] adalah rumusan dalam Pembukaan UUD 1945 alinea keempat.
+focus: BPUPK = badan yang dibentuk untuk menyelidiki dan membahas persiapan kemerdekaan, termasuk dasar negara ;; Piagam Jakarta = rumusan dasar negara hasil Panitia Sembilan pada 22 Juni 1945 ;; Rumusan sah = rumusan Pancasila dalam Pembukaan UUD NRI 1945 alinea keempat
+fex: Sidang 29 Mei–1 Juni 1945 ;; Ditandatangani Panitia Sembilan ;; Ditegaskan Inpres Nomor 12 Tahun 1968
+quiz: Tokoh yang pertama kali memberi nama Pancasila adalah … || Sukarno || Mohammad Yamin || Soepomo || Mohammad Hatta || Disampaikan pada 1 Juni 1945.
+quiz: Piagam Jakarta dirumuskan oleh … || Panitia Sembilan || PPKI || KNIP || Konstituante || Pada 22 Juni 1945.
+quiz: Rumusan sila pertama dalam Pembukaan UUD 1945 adalah … || Ketuhanan Yang Maha Esa || Ketuhanan dengan kewajiban menjalankan syariat Islam bagi pemeluk-pemeluknya || Perikemanusiaan || Kebangsaan Indonesia || Disahkan 18 Agustus 1945.
+quiz: Rumusan Pancasila yang sah dan berlaku sekarang terdapat dalam … || Pembukaan UUD NRI 1945 alinea keempat || Mukadimah Konstitusi RIS || Mukadimah UUDS 1950 || pidato 1 Juni 1945 || Ditegaskan Inpres Nomor 12 Tahun 1968.
+quiz: Hari Lahir Pancasila diperingati setiap tanggal … || 1 Juni || 22 Juni || 18 Agustus || 1 Oktober || Merujuk pidato Sukarno 1 Juni 1945.
+task: Buat tabel perbandingan rumusan Pancasila dalam Piagam Jakarta, Pembukaan UUD 1945, Mukadimah Konstitusi RIS, dan Mukadimah UUDS 1950. Tandai kata yang berbeda, lalu tulis satu paragraf tentang alasan rumusan Pembukaan UUD 1945 ditetapkan sebagai rumusan yang sah.
+disc: Mengapa penting bagi bangsa Indonesia untuk memakai satu rumusan Pancasila yang sama dalam upacara, buku, dan dokumen resmi?
+pem: Bayangkan kelasmu menyusun aturan kelas, lalu tiga teman menuliskannya dengan kata-kata berbeda. Apa yang bisa terjadi jika setiap orang memakai versinya sendiri? || Lima naskah dasar negara di atas meja || sky(#fff6e0,#fffdf6) + ground(178,#d8e6b0) + book(130,150,.7) + book(200,150,.7) + book(270,150,.7) + starrow(200,80,1,true,1.2) + txt(200,40,"satu dasar, beberapa naskah",18,#e0425a) + txt(200,215,"1945–1968",14,#14306e)
+lead: Pancasila sudah ada sejak 1945, tetapi rumusannya pernah ditulis dengan susunan kata yang berbeda dalam beberapa naskah. Unit ini menelusuri perkembangan rumusan itu sampai rumusan sah yang berlaku sekarang.
+sec: Usulan dalam sidang BPUPK || Pada sidang pertama BPUPK (29 Mei–1 Juni 1945), Mohammad Yamin, Soepomo, dan Sukarno menyampaikan gagasan tentang dasar negara. Sukarno pada 1 Juni 1945 mengusulkan lima dasar dan menamainya Pancasila. Tanggal ini kini diperingati sebagai Hari Lahir Pancasila. || 1 Juni 1945
+sec: Piagam Jakarta dan 18 Agustus 1945 || Panitia Sembilan merumuskan Piagam Jakarta pada 22 Juni 1945. Pada 18 Agustus 1945, setelah musyawarah demi persatuan, sila pertama diubah menjadi “Ketuhanan Yang Maha Esa” dan rumusan itu dimuat dalam Pembukaan UUD 1945. || 22 Juni → 18 Agustus 1945
+sec: Rumusan dalam Konstitusi RIS dan UUDS 1950 || Mukadimah Konstitusi RIS 1949 dan UUDS 1950 memuat lima dasar yang ditulis ringkas: Ketuhanan Yang Maha Esa, perikemanusiaan, kebangsaan, kerakyatan, dan keadilan sosial. Isinya sama-sama lima dasar, tetapi susunan katanya berbeda dari Pembukaan UUD 1945. || RIS 1949 · UUDS 1950
+sec: Rumusan yang sah || Setelah Dekrit Presiden 5 Juli 1959, UUD 1945 berlaku kembali. Instruksi Presiden Nomor 12 Tahun 1968 menegaskan bahwa penulisan, pembacaan, dan pengucapan Pancasila harus sesuai rumusan dalam Pembukaan UUD 1945 alinea keempat. || Inpres 12/1968
+lkpd: Detektif Rumusan Pancasila || 60 menit || Kelompok menerima potongan naskah dasar negara dari beberapa periode. Tugasmu mencocokkan naskah dengan tahunnya, menandai perbedaan kata, dan menentukan rumusan yang sah. ;; Potongan naskah: || Perbandingan rumusan Pancasila dari masa ke masa || Naskah;Tahun;Sila pertama / Piagam Jakarta;1945;… / Pembukaan UUD 1945;1945;Ketuhanan Yang Maha Esa / Mukadimah Konstitusi RIS;1949;… / Mukadimah UUDS 1950;1950;Ketuhanan Yang Maha Esa
+proj: Linimasa Digital “Perjalanan Rumusan Pancasila” || Kelompok (3–4 orang) || Bagaimana rumusan Pancasila berkembang sampai menjadi rumusan sah yang kita ucapkan saat upacara? || Linimasa digital atau poster berisi minimal enam peristiwa, kutipan rumusan dari setiap naskah, dan penjelasan alasan perubahan. || Kumpulkan minimal tiga sumber tentang perumusan Pancasila. ;; Susun peristiwa dari 29 Mei 1945 sampai 1968. ;; Kutip rumusan dari setiap naskah dengan tepat. ;; Jelaskan alasan perubahan sila pertama. ;; Pamerkan dan jelaskan di kelas. || “18 Agustus 1945: sila pertama menjadi Ketuhanan Yang Maha Esa demi persatuan.”
+game: Jejak Lima Sila || 📜 || rocket || Jawab pertanyaan tentang perkembangan rumusan Pancasila agar roketmu sampai ke rumusan yang sah. || Tanggal dan naskah ;; Tokoh ;; Makna perubahan
+g1: Sidang pertama BPUPK berlangsung pada … || 29 Mei–1 Juni 1945 || 10–17 Juli 1945 || 18 Agustus 1945
+g1: Piagam Jakarta dirumuskan pada … || 22 Juni 1945 || 1 Juni 1945 || 18 Agustus 1945
+g1: Pembukaan UUD 1945 disahkan pada … || 18 Agustus 1945 || 22 Juni 1945 || 5 Juli 1959
+g1: Konstitusi RIS berlaku mulai … || 1949 || 1945 || 1959
+g1: Instruksi Presiden tentang rumusan Pancasila yang benar terbit pada … || 1968 || 1959 || 1999
+g2: Pemberi nama Pancasila adalah … || Sukarno || Soepomo || Yamin
+g2: Perumus Piagam Jakarta adalah … || Panitia Sembilan || PPKI || BPUPK seluruhnya
+g2: Lembaga yang mengesahkan Pembukaan UUD 1945 adalah … || PPKI || BPUPK || KNIP
+g2: Rumusan sah Pancasila terdapat dalam … || Pembukaan UUD NRI 1945 || Konstitusi RIS || UUDS 1950
+g2: Hari Lahir Pancasila jatuh pada … || 1 Juni || 1 Oktober || 22 Juni
+g3: Sila pertama diubah pada 18 Agustus 1945 agar … || seluruh rakyat tetap bersatu || sila menjadi lebih banyak || UUD lebih panjang
+g3: Satu rumusan resmi diperlukan agar … || tidak terjadi kesalahan penulisan dan pengucapan || setiap orang bebas mengubahnya || Pancasila berganti setiap tahun
+g3: Dekrit Presiden 5 Juli 1959 menyebabkan … || UUD 1945 dan Pembukaannya berlaku kembali || Konstitusi RIS berlaku lagi || Piagam Jakarta menjadi UUD
+g3: Perbedaan rumusan dalam RIS dan UUDS menunjukkan bahwa … || isi lima dasar tetap walau susunan kata berbeda || Pancasila dihapus || sila bertambah menjadi tujuh
+g3: Musyawarah 18 Agustus 1945 mengajarkan nilai … || mengutamakan persatuan || mementingkan kelompok || menolak pendapat lain
+info: Perjalanan Rumusan Pancasila || 🎤:1 Juni 1945:nama Pancasila ;; 📝:22 Juni 1945:Piagam Jakarta ;; 📜:18 Agustus 1945:Pembukaan UUD ;; ✅:Inpres 12/1968:rumusan sah || Isi tetap lima dasar · rumusan sah dalam Pembukaan alinea keempat
+flow: Membandingkan Naskah Dasar Negara || io:Input: dua naskah rumusan Pancasila ;; p:Tentukan tahun dan lembaga pembuatnya ;; p:Bandingkan kata pada setiap sila ;; d:Apakah maknanya berubah?|Catat alasan perubahan ;; p:Tentukan rumusan yang berlaku sekarang ;; io:Output: tabel perbandingan rumusan
+
+## 2
+meta: sem=1 | el=1 | emoji=🔺 | model=PBL | mode=read | tp=F.1.2
+title: Keterkaitan Sila-sila Pancasila
+desc: Menganalisis sila-sila Pancasila sebagai satu kesatuan yang hierarkis piramidal serta saling mengisi dan mengkualifikasi, lengkap dengan makna lambang dalam perisai Garuda Pancasila.
+tt: Teks eksplanasi – lima sila, satu kesatuan
+mt: Lima Lambang dalam Satu Perisai
+text: Sila-sila Pancasila tidak berdiri sendiri. Menurut Notonagoro, susunannya [[hierarkis piramidal]]: sila pertama menjadi dasar bagi sila kedua sampai kelima, dan sila kelima menjadi tujuan yang dijiwai keempat sila sebelumnya.¶Sila-sila itu juga [[saling mengisi]] dan mengkualifikasi. Misalnya, persatuan yang dimaksud sila ketiga adalah persatuan yang berketuhanan, berperikemanusiaan, berkerakyatan, dan berkeadilan sosial.¶Kesatuan ini tergambar pada perisai Garuda Pancasila: bintang, rantai, pohon beringin, kepala banteng, serta padi dan kapas berada dalam satu perisai. Karena itu, mengamalkan satu sila tanpa memperhatikan sila lain akan menghasilkan [[pengamalan yang pincang]].
+focus: Hierarkis piramidal = susunan sila yang berurutan, sila di atas menjadi dasar sila di bawahnya ;; Saling mengisi = setiap sila dilengkapi dan dibatasi maknanya oleh sila-sila lain ;; Lambang sila = gambar dalam perisai Garuda Pancasila yang melambangkan setiap sila
+fex: Sila 1 menjadi dasar sila 2–5 ;; Persatuan yang berkeadilan sosial ;; Bintang, rantai, beringin, banteng, padi-kapas
+quiz: Lambang sila kedua dalam perisai Garuda Pancasila adalah … || rantai || bintang || pohon beringin || kepala banteng || Rantai melambangkan hubungan antarmanusia.
+quiz: Susunan sila yang berurutan dengan sila pertama sebagai dasar disebut … || hierarkis piramidal || saling mengisi || sinkronis || federal || Gagasan Notonagoro.
+quiz: Lambang sila keempat adalah … || kepala banteng || padi dan kapas || bintang || rantai || Banteng melambangkan musyawarah.
+quiz: Persatuan menurut sila ketiga yang dijiwai sila lain berarti persatuan yang … || berketuhanan, berperikemanusiaan, berkerakyatan, dan berkeadilan || memaksa semua orang sama || menghapus keberagaman || hanya untuk kelompok mayoritas || Sila saling mengkualifikasi.
+quiz: Contoh pengamalan yang pincang adalah … || bermusyawarah tetapi hasilnya merugikan kelompok kecil secara tidak adil || jujur dalam ujian || menolong korban bencana tanpa membeda-bedakan || beribadah dan menghormati ibadah orang lain || Sila keempat harus dijiwai sila kelima.
+task: Buat bagan piramida sila-sila Pancasila lengkap dengan lambangnya. Pilih satu kasus di sekolah atau kampung, lalu jelaskan bagaimana kelima sila bersama-sama dipakai untuk menilai kasus itu.
+disc: Mengapa keputusan hasil musyawarah tetap harus diuji dengan nilai keadilan sosial dan kemanusiaan?
+pem: Sebuah keputusan diambil lewat suara terbanyak di kelas, tetapi membuat satu teman selalu kebagian piket paling berat. Apakah keputusan itu sudah sesuai Pancasila? || Perisai Garuda Pancasila dengan lima lambang || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + starrow(200,90,1,true,1.4) + tree(120,170,.6) + person(280,178,.7,#e0425a) + txt(200,40,"lima sila, satu kesatuan",18,#e0425a) + txt(200,215,"adilkah keputusannya?",14,#14306e)
+lead: Lima sila Pancasila membentuk satu kesatuan. Memahami keterkaitannya membantu kita menilai kasus secara utuh, bukan sepotong-sepotong.
+sec: Susunan hierarkis piramidal || Sila pertama menjiwai sila kedua sampai kelima. Sila kedua dijiwai sila pertama dan menjiwai sila ketiga sampai kelima, demikian seterusnya. Sila kelima menjadi tujuan yang dijiwai keempat sila sebelumnya. || Dasar → tujuan
+sec: Saling mengisi dan mengkualifikasi || Setiap sila dibatasi maknanya oleh sila lain. Kerakyatan yang dimaksud sila keempat adalah kerakyatan yang berketuhanan, berperikemanusiaan, mempersatukan, dan berkeadilan sosial. Karena itu, suara terbanyak tidak boleh dipakai untuk menindas kelompok kecil. || Saling membatasi makna
+sec: Lambang dalam perisai Garuda || Bintang melambangkan sila pertama, rantai sila kedua, pohon beringin sila ketiga, kepala banteng sila keempat, serta padi dan kapas sila kelima. Kelimanya berada dalam satu perisai di dada Garuda, menandakan satu kesatuan. || Bintang · rantai · beringin · banteng · padi-kapas
+sec: Menilai kasus secara utuh || Saat menilai suatu kasus, kita bertanya apakah tindakan itu sesuai dengan kelima sila sekaligus. Sebuah tindakan yang tampak baik menurut satu sila dapat keliru jika melanggar sila lain. || Satu kasus, lima sila
+lkpd: Menimbang Kasus dengan Lima Sila || 60 menit || Kelompok menerima tiga kasus di sekolah. Tugasmu menilai setiap kasus dengan kelima sila dan menemukan sila yang terabaikan. ;; Kasus dan penilaian: || Penilaian kasus dengan keterkaitan sila || Kasus;Sila yang dijalankan;Sila yang terabaikan / Voting kelas membebankan piket hanya pada satu siswa;sila keempat;… / Kerja bakti tetapi siswa lain agama dilarang ikut;sila ketiga;… / Bantuan korban banjir hanya untuk teman sekelompok;sila kedua;…
+proj: Mural Mini “Lima Sila, Satu Perisai” || Kelompok (3–4 orang) || Bagaimana menampilkan keterkaitan sila-sila Pancasila dalam satu karya yang mudah dipahami teman? || Poster atau mural mini berisi perisai Garuda, makna lambang, bagan piramida, dan satu kasus sekolah yang dianalisis dengan lima sila. || Kumpulkan sumber tentang lambang dan keterkaitan sila. ;; Rancang sketsa perisai dan bagan piramida. ;; Pilih satu kasus nyata di sekolah. ;; Analisis kasus dengan lima sila. ;; Pamerkan dan jelaskan karya. || “Padi dan kapas melambangkan keadilan sosial: sandang dan pangan untuk semua.”
+game: Perisai Lima Sila || 🔺 || duel || Adu cepat menjawab pertanyaan tentang lambang dan keterkaitan sila-sila Pancasila. || Lambang sila ;; Susunan sila ;; Analisis kasus
+g1: Lambang sila pertama adalah … || bintang || rantai || beringin
+g1: Lambang sila ketiga adalah … || pohon beringin || kepala banteng || padi dan kapas
+g1: Lambang sila kelima adalah … || padi dan kapas || bintang || rantai
+g1: Lambang sila keempat adalah … || kepala banteng || pohon beringin || bintang
+g1: Lambang sila kedua adalah … || rantai || padi dan kapas || kepala banteng
+g2: Tokoh yang menjelaskan susunan hierarkis piramidal adalah … || Notonagoro || Soepomo || Yamin
+g2: Sila yang menjadi dasar bagi semua sila lain adalah sila … || pertama || kelima || ketiga
+g2: Sila yang menjadi tujuan yang dijiwai sila lain adalah sila … || kelima || pertama || kedua
+g2: Kelima lambang sila terletak di … || perisai di dada Garuda || cakar Garuda || pita semboyan
+g2: Sifat sila yang saling membatasi makna disebut … || saling mengkualifikasi || saling meniadakan || saling bersaing
+g3: Voting yang menindas kelompok kecil melanggar keterkaitan sila keempat dengan sila … || kelima || pertama || ketiga
+g3: Menolong korban tanpa membeda-bedakan sesuai sila … || kedua || keempat || pertama
+g3: Pengamalan satu sila tanpa sila lain akan … || pincang || sempurna || wajib
+g3: Kerja bakti yang melarang warga beragama lain ikut bertentangan dengan … || persatuan dan kemanusiaan || musyawarah semata || lambang bintang saja
+g3: Satu perisai untuk lima lambang bermakna … || sila-sila merupakan satu kesatuan || sila boleh dipilih salah satu || sila bersaing satu sama lain
+info: Lima Sila, Satu Kesatuan || ⭐:Sila 1:bintang ;; ⛓️:Sila 2:rantai ;; 🌳:Sila 3:beringin ;; 🐂🌾:Sila 4–5:banteng, padi-kapas || Hierarkis piramidal · saling mengisi dan mengkualifikasi
+flow: Menilai Kasus dengan Lima Sila || io:Input: satu kasus di sekitar ;; p:Tentukan sila yang paling terkait ;; p:Uji kasus dengan keempat sila lain ;; d:Apakah ada sila yang terabaikan?|Catat sila itu dan dampaknya ;; p:Rumuskan tindakan yang sesuai kelima sila ;; io:Output: penilaian kasus secara utuh
+
+## 3
+meta: sem=1 | el=1 | emoji=🧭 | model=PBL | mode=read | tp=F.1.3
+title: Pancasila sebagai Ideologi Negara
+desc: Menganalisis makna ideologi, Pancasila sebagai ideologi terbuka dengan nilai dasar, instrumental, dan praksis, serta perbandingannya dengan liberalisme dan komunisme.
+tt: Teks eksplanasi – kompas bagi bangsa
+mt: Kompas di Tengah Badai Gagasan
+text: [[Ideologi]] adalah sistem gagasan yang menjadi pedoman suatu bangsa dalam mengatur kehidupan bernegara. Ideologi berfungsi seperti kompas: memberi arah, menyatukan, dan menjadi ukuran untuk menilai kebijakan.¶Pancasila adalah [[ideologi terbuka]]. Nilai dasarnya tetap, tetapi penjabarannya dapat disesuaikan dengan perkembangan zaman. Ada tiga lapis nilai: nilai dasar dalam Pembukaan UUD, nilai instrumental dalam undang-undang dan kebijakan, serta [[nilai praksis]] dalam perilaku sehari-hari.¶Berbeda dengan liberalisme yang menekankan kebebasan individu dan komunisme yang menekankan kepentingan kolektif dengan peran negara yang dominan, Pancasila menyeimbangkan kepentingan individu dan masyarakat dengan landasan Ketuhanan.
+focus: Ideologi = sistem gagasan yang menjadi pedoman suatu bangsa dalam bernegara ;; Ideologi terbuka = ideologi yang nilai dasarnya tetap, tetapi penjabarannya mengikuti perkembangan zaman ;; Nilai praksis = nilai Pancasila yang tampak dalam perilaku nyata sehari-hari
+fex: Arah bersama sebuah bangsa ;; UU baru tanpa mengubah Pembukaan ;; Antre dengan tertib dan jujur
+quiz: Pancasila disebut ideologi terbuka karena … || nilai dasarnya tetap tetapi penjabarannya mengikuti zaman || nilai dasarnya boleh diganti setiap tahun || tertutup dari pengaruh luar || hanya berlaku untuk pejabat || Penjabaran disesuaikan tanpa mengubah dasar.
+quiz: Nilai Pancasila yang dijabarkan dalam undang-undang disebut nilai … || instrumental || dasar || praksis || absolut || Berada dalam peraturan dan kebijakan.
+quiz: Contoh nilai praksis Pancasila adalah … || bergotong royong membersihkan lingkungan || Pembukaan UUD alinea keempat || undang-undang pemilu || Pasal 29 UUD || Tampak dalam perilaku.
+quiz: Ideologi yang menekankan kebebasan individu adalah … || liberalisme || komunisme || Pancasila || fasisme || Individu ditempatkan paling utama.
+quiz: Ciri khas Pancasila dibanding ideologi lain adalah … || menyeimbangkan individu dan masyarakat dengan landasan Ketuhanan || mengutamakan negara di atas segalanya || menolak agama || hanya mementingkan pasar bebas || Keseimbangan dan religiusitas.
+task: Buat tabel perbandingan Pancasila, liberalisme, dan komunisme dalam aspek kedudukan individu, peran negara, ekonomi, dan agama. Lalu pilih satu kebijakan pemerintah terbaru dan jelaskan nilai dasar, nilai instrumental, dan nilai praksis yang terkait dengannya.
+disc: Bagaimana Pancasila sebagai ideologi terbuka dapat menyikapi gagasan baru dari luar negeri yang masuk melalui internet?
+pem: Saat berlayar dari Ternate ke Tidore pada malam hari, nakhoda memakai kompas. Apa yang terjadi jika setiap awak kapal memakai arah yang berbeda-beda? || Perahu di laut malam dengan kompas || sky(#d9f1ff,#f7fcff) + sea(160) + boat(200,170,.7,#a86b3c) + cloud(120,60,.8) + sun(330,55,22) + txt(200,40,"ideologi = kompas",18,#e0425a) + txt(200,215,"arah bersama bangsa",14,#14306e)
+lead: Setiap bangsa memerlukan pedoman bersama. Pancasila adalah ideologi negara Indonesia yang memberi arah sekaligus terbuka terhadap perkembangan zaman.
+sec: Makna dan fungsi ideologi || Ideologi adalah sistem gagasan yang menjadi pedoman bersama. Fungsinya antara lain memberi arah tujuan, mempersatukan warga, menjadi ukuran menilai kebijakan, dan memberi semangat untuk berjuang mencapai cita-cita. || Arah · persatuan · ukuran
+sec: Pancasila sebagai ideologi terbuka || Nilai dasar Pancasila tidak berubah, tetapi penjabarannya dapat menyesuaikan kebutuhan zaman. Keterbukaan ini dibatasi: gagasan baru tidak boleh bertentangan dengan nilai dasar Pancasila. || Terbuka tetapi berbatas
+sec: Tiga lapis nilai || Nilai dasar terdapat dalam Pembukaan UUD NRI 1945. Nilai instrumental dijabarkan dalam UUD, undang-undang, dan kebijakan. Nilai praksis tampak dalam perilaku warga sehari-hari, misalnya kejujuran, toleransi, dan gotong royong. || Dasar · instrumental · praksis
+sec: Perbandingan dengan ideologi lain || Liberalisme menempatkan kebebasan individu sebagai yang utama. Komunisme menekankan kepemilikan bersama dengan peran negara yang sangat besar dan cenderung menolak agama. Pancasila menyeimbangkan hak individu dan kepentingan bersama dengan landasan Ketuhanan Yang Maha Esa. || Liberalisme · komunisme · Pancasila
+lkpd: Tiga Lapis Nilai dalam Kebijakan || 60 menit || Kelompok menerima kartu kebijakan dan contoh perilaku. Tugasmu menempatkan setiap kartu pada lapis nilai yang tepat dan menjelaskan hubungannya. ;; Kartu nilai: || Pengelompokan nilai dasar, instrumental, dan praksis || Kartu;Lapis nilai / Pembukaan UUD alinea keempat;nilai dasar / UU tentang pemilu;… / Siswa antre tertib di kantin;… / Peraturan daerah tentang kebersihan;… / Warga bermusyawarah memilih ketua RT;…
+proj: Debat “Ideologi Terbuka di Era Digital” || Kelompok (5–6 orang) || Sejauh mana Pancasila dapat terbuka terhadap gagasan baru dari luar tanpa kehilangan jati dirinya? || Debat terstruktur 15 menit dengan naskah argumen berbasis sumber dan rangkuman kesimpulan kelas. || Bagi tim pro, kontra, dan juri. ;; Kumpulkan minimal tiga sumber tentang ideologi terbuka. ;; Susun argumen dengan contoh nyata. ;; Laksanakan debat dengan santun. ;; Rumuskan kesimpulan bersama. || “Gagasan baru boleh masuk selama tidak bertentangan dengan nilai dasar Pancasila.”
+game: Kompas Ideologi || 🧭 || escape || Pecahkan teka-teki tentang ideologi untuk menemukan arah keluar dari labirin. || Makna ideologi ;; Lapis nilai ;; Perbandingan ideologi
+g1: Nilai Pancasila dalam Pembukaan UUD disebut nilai … || dasar || praksis || instrumental
+g1: Nilai Pancasila dalam undang-undang disebut nilai … || instrumental || dasar || praksis
+g1: Nilai Pancasila dalam perilaku sehari-hari disebut nilai … || praksis || instrumental || dasar
+g1: Ideologi yang menekankan kebebasan individu adalah … || liberalisme || komunisme || Pancasila
+g1: Ideologi yang menekankan kepemilikan bersama dengan negara dominan adalah … || komunisme || liberalisme || Pancasila
+g2: Fungsi ideologi sebagai pemberi arah diibaratkan … || kompas || cermin || tembok
+g2: Ideologi yang nilai dasarnya tetap tetapi penjabarannya mengikuti zaman disebut … || terbuka || tertutup || absolut
+g2: Batas keterbukaan Pancasila adalah … || tidak bertentangan dengan nilai dasar || tidak boleh ada undang-undang baru || hanya untuk pejabat
+g2: Landasan khas Pancasila adalah … || Ketuhanan Yang Maha Esa || kebebasan mutlak || kepemilikan negara atas segalanya
+g2: Contoh nilai praksis adalah … || toleransi antarteman || Pembukaan UUD || undang-undang pajak
+g3: Ideologi terbuka membuat Pancasila … || tetap relevan di setiap zaman || mudah diganti || tertutup dari dunia
+g3: Jika gagasan baru bertentangan dengan nilai dasar, gagasan itu … || ditolak || wajib diterima || menggantikan Pancasila
+g3: Kebijakan yang hanya menguntungkan sekelompok orang bertentangan dengan nilai … || keadilan sosial || bintang || kebebasan mutlak
+g3: Pancasila menyeimbangkan individu dan masyarakat sehingga … || hak individu dihormati dan kepentingan bersama dijaga || individu dihapus || negara tidak berperan
+g3: Generasi muda membiasakan nilai praksis agar … || Pancasila hidup dalam perilaku || Pancasila hanya dihafal || ideologi lain menggantikan
+info: Kompas Bangsa || 🧭:Ideologi:pedoman bersama ;; 🔓:Terbuka:dasar tetap, penjabaran mengikuti zaman ;; 🏛️:Tiga lapis nilai:dasar, instrumental, praksis ;; ⚖️:Pancasila:individu dan masyarakat seimbang || Bandingkan: liberalisme · komunisme · Pancasila
+flow: Menilai Gagasan Baru dengan Ideologi || io:Input: satu gagasan atau kebijakan baru ;; p:Tentukan nilai dasar Pancasila yang terkait ;; p:Bandingkan isi gagasan dengan nilai dasar ;; d:Apakah gagasan itu bertentangan?|Tolak atau ubah gagasan itu ;; p:Rumuskan penjabaran yang sesuai ;; io:Output: penilaian gagasan berdasarkan Pancasila
+
+## 4
+meta: sem=1 | el=1 | emoji=🇮🇩 | model=PjBL | mode=read | tp=F.1.4
+title: Pancasila sebagai Identitas Nasional dalam Keseharian
+desc: Membiasakan perilaku sesuai nilai Pancasila sebagai identitas nasional di rumah, sekolah, masyarakat, dan ruang digital, serta mengenali unsur-unsur identitas nasional.
+tt: Teks refleksi – identitas yang dihidupi
+mt: Merah Putih di Layar Gawai
+text: [[Identitas nasional]] adalah ciri khas yang membedakan bangsa Indonesia dari bangsa lain. Unsurnya antara lain Pancasila, bendera Merah Putih, bahasa Indonesia, lambang Garuda Pancasila, dan lagu kebangsaan Indonesia Raya yang diatur dalam UU Nomor 24 Tahun 2009.¶Identitas itu tidak cukup dihafal. Ia harus hidup dalam [[pembiasaan]]: jujur saat ujian, menghormati teman yang berbeda agama dan suku, bergotong royong membersihkan lingkungan, serta menggunakan bahasa Indonesia yang santun.¶Di era digital, identitas nasional juga tampak dari cara kita bermedia sosial. Menyaring informasi sebelum membagikannya, menghargai pendapat berbeda, dan tidak menghina orang lain adalah bentuk [[etika digital]] yang sesuai dengan nilai Pancasila.
+focus: Identitas nasional = ciri khas yang membedakan bangsa Indonesia dari bangsa lain ;; Pembiasaan = melakukan perilaku baik secara berulang sampai menjadi kebiasaan ;; Etika digital = sikap santun, jujur, dan bertanggung jawab saat memakai media digital
+fex: Merah Putih, Garuda, Indonesia Raya ;; Jurnal kebaikan harian ;; Saring sebelum sharing
+quiz: Undang-undang yang mengatur bendera, bahasa, lambang negara, dan lagu kebangsaan adalah … || UU Nomor 24 Tahun 2009 || UU Nomor 14 Tahun 2008 || UU Nomor 9 Tahun 1998 || UU Nomor 46 Tahun 1999 || Mengatur simbol identitas nasional.
+quiz: Contoh pembiasaan nilai sila kedua di sekolah adalah … || membantu teman yang sakit tanpa membeda-bedakan || memilih ketua kelas || berdoa sebelum belajar || memakai seragam || Kemanusiaan yang adil dan beradab.
+quiz: Sikap yang sesuai etika digital adalah … || memeriksa kebenaran informasi sebelum membagikannya || membagikan berita tanpa membaca || menghina akun yang berbeda pendapat || memakai foto orang tanpa izin || Saring sebelum sharing.
+quiz: Bahasa resmi negara sebagai unsur identitas nasional adalah … || bahasa Indonesia || bahasa Inggris || bahasa daerah tertentu || bahasa Belanda || Ditegaskan dalam UUD dan UU.
+quiz: Identitas nasional disebut hidup apabila … || dibiasakan dalam perilaku sehari-hari || hanya dihafal saat ujian || dipajang tanpa dipahami || diucapkan sekali setahun || Pembiasaan membuat nilai tertanam.
+task: Isi jurnal pembiasaan nilai Pancasila selama tujuh hari: setiap hari tulis satu perilaku di rumah, sekolah, atau media sosial, sila yang terkait, dan perasaanmu. Akhiri dengan refleksi tentang perilaku yang paling sulit dan rencanamu.
+disc: Apakah seseorang yang hafal Pancasila tetapi suka menyebar hoaks di media sosial sudah menunjukkan identitas nasional? Jelaskan.
+pem: Pelajar dari Ternate mengikuti kegiatan pertukaran pelajar di luar negeri. Apa yang akan membuat teman-teman barunya mengenal dirinya sebagai orang Indonesia, selain bendera di ranselnya? || Pelajar memegang gawai dengan bendera Merah Putih || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + person(160,178,.8,#ffffff,#c4473a) + person(240,178,.8,#e0425a,#22304f,#1b130e,#b9825a,true) + flags(60) + heart(200,90,1) + txt(200,40,"identitas yang dihidupi",18,#e0425a) + txt(200,215,"di dunia nyata dan digital",14,#14306e)
+lead: Identitas nasional bukan hanya simbol yang dipajang. Ia tampak dari cara kita bersikap setiap hari, termasuk di ruang digital.
+sec: Unsur identitas nasional || Unsur identitas nasional meliputi Pancasila sebagai dasar negara, bendera Merah Putih, bahasa Indonesia, lambang Garuda Pancasila dengan semboyan Bhinneka Tunggal Ika, dan lagu kebangsaan Indonesia Raya. Ketentuannya diatur dalam UUD NRI 1945 Pasal 35–36C dan UU Nomor 24 Tahun 2009. || Pasal 35–36C · UU 24/2009
+sec: Pembiasaan di rumah dan sekolah || Nilai Pancasila menjadi identitas jika dibiasakan: berdoa dan menghormati ibadah orang lain, menolong tanpa membeda-bedakan, bergaul lintas suku, bermusyawarah di kelas, dan berlaku adil dalam membagi tugas. || Dari kebiasaan kecil
+sec: Identitas lokal dalam identitas nasional || Budaya daerah, seperti bahasa Ternate, tradisi gotong royong, dan kearifan adat di Maluku Utara, memperkaya identitas nasional. Kebanggaan pada budaya daerah sejalan dengan persatuan Indonesia selama tidak merendahkan budaya lain. || Lokal memperkaya nasional
+sec: Etika di ruang digital || Pelajar menunjukkan identitas nasional di media sosial dengan menyaring informasi, menghargai perbedaan pendapat, memakai bahasa santun, menghormati privasi, dan memakai teknologi untuk hal yang produktif. || Saring sebelum sharing
+lkpd: Cermin Perilaku Pancasila || 60 menit || Kelompok menerima daftar perilaku pelajar di dunia nyata dan digital. Tugasmu menilai kesesuaiannya dengan sila Pancasila dan mengusulkan perilaku pengganti. ;; Daftar perilaku: || Penilaian perilaku dan sila terkait || Perilaku;Sila terkait;Sesuai atau tidak / Menyebar foto teman tanpa izin;sila kedua;… / Bergotong royong membersihkan pantai;sila ketiga;… / Mengejek logat teman dari daerah lain;…;tidak sesuai / Memeriksa berita sebelum membagikan;…;sesuai
+proj: Portofolio “Pancasila dalam Keseharianku” || Individu || Bagaimana aku membiasakan nilai-nilai Pancasila selama dua minggu? || Portofolio digital berisi jurnal pembiasaan, foto kegiatan (dengan izin), refleksi, dan tanggapan orang tua atau guru. || Tentukan satu perilaku untuk setiap sila. ;; Catat pelaksanaannya setiap hari. ;; Dokumentasikan kegiatan dengan izin. ;; Minta tanggapan orang tua atau guru. ;; Tulis refleksi akhir dan rencana lanjutan. || “Hari ke-5: aku memeriksa berita banjir sebelum membagikannya di grup kelas.”
+game: Jejak Kebiasaan || 🇮🇩 || rocket || Jawab pertanyaan tentang identitas nasional dan pembiasaan nilai Pancasila agar roket terbang tinggi. || Unsur identitas ;; Perilaku dan sila ;; Etika digital
+g1: Bendera negara Indonesia adalah … || Sang Merah Putih || Garuda Pancasila || Indonesia Raya
+g1: Lambang negara Indonesia adalah … || Garuda Pancasila || Merah Putih || beringin
+g1: Lagu kebangsaan Indonesia adalah … || Indonesia Raya || Halo-Halo Bandung || Rayuan Pulau Kelapa
+g1: Semboyan pada pita lambang negara adalah … || Bhinneka Tunggal Ika || Tut Wuri Handayani || Merdeka atau Mati
+g1: UU tentang bendera, bahasa, lambang, dan lagu kebangsaan adalah UU Nomor … || 24 Tahun 2009 || 14 Tahun 2008 || 12 Tahun 2011
+g2: Menghormati teman yang sedang beribadah sesuai sila … || pertama || kelima || keempat
+g2: Bermusyawarah memilih ketua kelas sesuai sila … || keempat || kedua || pertama
+g2: Bergaul dengan teman dari berbagai suku sesuai sila … || ketiga || kelima || pertama
+g2: Membagi tugas kelompok secara adil sesuai sila … || kelima || ketiga || pertama
+g2: Menolong teman tanpa membeda-bedakan sesuai sila … || kedua || keempat || ketiga
+g3: Membagikan berita tanpa memeriksa kebenarannya dapat … || menyebarkan hoaks || menambah persatuan || memperkuat identitas
+g3: Mengejek logat teman dari daerah lain dapat … || merusak persatuan || memperkuat persatuan || menambah wawasan
+g3: Bangga pada budaya Ternate sejalan dengan persatuan jika … || tidak merendahkan budaya lain || menolak budaya lain || memaksa orang lain mengikutinya
+g3: Pembiasaan nilai Pancasila membuat nilai itu … || tertanam menjadi karakter || hilang perlahan || hanya menjadi hafalan
+g3: Memakai foto orang lain tanpa izin melanggar nilai … || kemanusiaan dan penghormatan privasi || persatuan || kerakyatan
+info: Identitas yang Dihidupi || 🇮🇩:Simbol:Merah Putih, Garuda, Indonesia Raya ;; 🗣️:Bahasa:bahasa Indonesia ;; 🤝:Pembiasaan:jujur, toleran, gotong royong ;; 📱:Etika digital:saring sebelum sharing || Identitas nasional = simbol + perilaku sehari-hari
+flow: Menilai Perilaku Diri || io:Input: satu perilaku sehari-hari ;; p:Tentukan sila yang terkait ;; p:Nilai kesesuaiannya ;; d:Apakah perilaku itu sesuai Pancasila?|Rumuskan perilaku pengganti ;; p:Rencanakan pembiasaan ;; io:Output: catatan pembiasaan nilai Pancasila
+
+## 5
+meta: sem=1 | el=2 | emoji=🗂️ | model=DL | mode=read | tp=F.2.1
+title: Periodisasi Pemberlakuan Undang-Undang Dasar
+desc: Menganalisis pemberlakuan UUD 1945, Konstitusi RIS 1949, UUDS 1950, dan kembalinya UUD 1945 sampai amandemen, beserta bentuk negara dan sistem pemerintahan pada setiap periode.
+tt: Teks eksplanasi – empat periode konstitusi
+mt: Empat Kali Ganti Pedoman
+text: Sejak merdeka, Indonesia pernah memakai beberapa [[konstitusi]]. UUD 1945 disahkan pada 18 Agustus 1945. Setelah Konferensi Meja Bundar, berlaku Konstitusi RIS 1949 dengan bentuk negara serikat.¶Pada 17 Agustus 1950 Indonesia kembali menjadi negara kesatuan dengan UUD Sementara 1950 dan sistem parlementer. Karena Konstituante gagal menyusun UUD baru, Presiden mengeluarkan [[Dekrit Presiden 5 Juli 1959]] yang memberlakukan kembali UUD 1945.¶Pada masa reformasi, UUD 1945 diubah empat kali pada 1999–2002 sehingga kini disebut UUD Negara Republik Indonesia Tahun 1945. Memahami [[periodisasi]] ini membantu kita mengerti mengapa sistem ketatanegaraan kita seperti sekarang.
+focus: Konstitusi = hukum dasar tertulis yang menjadi pedoman tertinggi penyelenggaraan negara ;; Periodisasi = pembagian waktu berdasarkan masa berlakunya sesuatu ;; Dekrit Presiden 5 Juli 1959 = keputusan presiden yang memberlakukan kembali UUD 1945
+fex: UUD NRI 1945 ;; 1945–1949, 1949–1950, 1950–1959, 1959–kini ;; Konstituante dibubarkan
+quiz: Konstitusi yang berlaku pada 27 Desember 1949–17 Agustus 1950 adalah … || Konstitusi RIS || UUD 1945 || UUDS 1950 || UUD NRI 1945 hasil amandemen || Masa Republik Indonesia Serikat.
+quiz: Bentuk negara pada masa Konstitusi RIS adalah … || serikat || kesatuan || kerajaan || persemakmuran || Terdiri atas negara-negara bagian.
+quiz: Sistem pemerintahan pada masa UUDS 1950 adalah … || parlementer || presidensial murni || monarki || militer || Kabinet bertanggung jawab kepada parlemen.
+quiz: UUD 1945 berlaku kembali melalui … || Dekrit Presiden 5 Juli 1959 || Konferensi Meja Bundar || Maklumat X || Supersemar || Konstituante dibubarkan.
+quiz: Perubahan UUD 1945 pada masa reformasi berlangsung pada … || 1999–2002 || 1959–1965 || 1945–1949 || 2004–2009 || Empat kali perubahan.
+task: Buat linimasa periodisasi konstitusi Indonesia sejak 1945 berisi nama konstitusi, masa berlaku, bentuk negara, sistem pemerintahan, dan sebab pergantian. Tulis satu paragraf tentang pelajaran dari seringnya pergantian konstitusi pada masa awal kemerdekaan.
+disc: Mengapa negara yang baru merdeka bisa beberapa kali mengganti konstitusinya, dan apa dampaknya bagi kehidupan rakyat?
+pem: Klub sepak bola sekolahmu mengganti aturan main tiga kali dalam satu musim. Apa yang dirasakan pemain dan pelatih? || Rak buku dengan empat naskah konstitusi || sky(#fff6e0,#fffdf6) + ground(178,#d8e6b0) + book(110,150,.7) + book(170,150,.7) + book(230,150,.7) + book(290,150,.7) + txt(200,40,"1945 · 1949 · 1950 · 1959",18,#e0425a) + txt(200,215,"empat periode konstitusi",14,#14306e)
+lead: Konstitusi adalah pedoman tertinggi bernegara. Perjalanan Indonesia sejak 1945 menunjukkan bahwa konstitusi pernah berganti seiring perubahan keadaan politik.
+sec: UUD 1945 (18 Agustus 1945–27 Desember 1949) || UUD 1945 menetapkan bentuk negara kesatuan dan sistem presidensial. Namun sejak Maklumat Wakil Presiden Nomor X dan pembentukan kabinet Sjahrir pada November 1945, dalam praktiknya pemerintahan berjalan seperti sistem parlementer. || Kesatuan · presidensial (praktik parlementer)
+sec: Konstitusi RIS (27 Desember 1949–17 Agustus 1950) || Sebagai hasil KMB, Indonesia menjadi negara serikat dengan tujuh negara bagian dan sembilan daerah otonom. Sistem pemerintahannya parlementer dengan perdana menteri. Rakyat banyak menuntut kembali ke negara kesatuan. || Serikat · parlementer
+sec: UUDS 1950 (17 Agustus 1950–5 Juli 1959) || Indonesia kembali menjadi negara kesatuan dengan sistem parlementer. Kabinet sering berganti. Konstituante hasil Pemilu 1955 bertugas menyusun UUD tetap, tetapi gagal mencapai kesepakatan. || Kesatuan · parlementer
+sec: Kembali ke UUD 1945 dan amandemen || Dekrit Presiden 5 Juli 1959 memberlakukan kembali UUD 1945. UUD ini berlaku pada masa demokrasi terpimpin dan Orde Baru, lalu diubah empat kali pada 1999–2002. Hasilnya disebut UUD Negara Republik Indonesia Tahun 1945. || 1959 → amandemen 1999–2002
+lkpd: Mesin Waktu Konstitusi || 60 menit || Kelompok menerima kartu konstitusi yang tercampur. Tugasmu menyusun urutan, melengkapi bentuk negara dan sistem pemerintahan, serta menjelaskan sebab setiap pergantian. ;; Kartu konstitusi: || Periodisasi konstitusi Indonesia || Konstitusi;Masa berlaku;Bentuk negara;Sistem pemerintahan / UUD 1945;1945–1949;kesatuan;… / Konstitusi RIS;1949–1950;…;parlementer / UUDS 1950;1950–1959;kesatuan;… / UUD 1945;1959–kini;…;presidensial
+proj: Infografis “Empat Periode Konstitusi” || Kelompok (3–4 orang) || Apa yang dapat dipelajari dari pergantian konstitusi Indonesia sejak 1945? || Infografis digital berisi linimasa, perbandingan bentuk negara dan sistem pemerintahan, sebab pergantian, dan pesan bagi warga negara. || Kumpulkan minimal tiga sumber tentang periodisasi konstitusi. ;; Susun tabel perbandingan empat periode. ;; Rancang infografis yang mudah dibaca. ;; Uji keterbacaan pada teman kelas lain. ;; Presentasikan dan perbaiki. || “1950: kembali ke negara kesatuan dengan UUDS 1950.”
+game: Lorong Konstitusi || 🗂️ || escape || Pecahkan teka-teki periodisasi konstitusi untuk membuka pintu demi pintu menuju masa kini. || Masa berlaku ;; Bentuk dan sistem ;; Sebab pergantian
+g1: UUD 1945 pertama kali disahkan pada … || 18 Agustus 1945 || 17 Agustus 1945 || 27 Desember 1949
+g1: Konstitusi RIS berlaku mulai … || 27 Desember 1949 || 17 Agustus 1950 || 5 Juli 1959
+g1: UUDS 1950 berlaku mulai … || 17 Agustus 1950 || 27 Desember 1949 || 18 Agustus 1945
+g1: Dekrit Presiden dikeluarkan pada … || 5 Juli 1959 || 17 Agustus 1950 || 11 Maret 1966
+g1: Perubahan keempat UUD 1945 terjadi pada … || 2002 || 1999 || 1959
+g2: Bentuk negara masa Konstitusi RIS adalah … || serikat || kesatuan || kerajaan
+g2: Sistem pemerintahan masa UUDS 1950 adalah … || parlementer || presidensial || monarki
+g2: Lembaga yang gagal menyusun UUD tetap adalah … || Konstituante || PPKI || BPUPK
+g2: Konstitusi yang sekarang berlaku adalah … || UUD NRI 1945 || UUDS 1950 || Konstitusi RIS
+g2: Sistem pemerintahan menurut UUD NRI 1945 adalah … || presidensial || parlementer || federal
+g3: Konstitusi RIS berlaku karena … || hasil Konferensi Meja Bundar || Dekrit Presiden || Pemilu 1955
+g3: UUDS 1950 berlaku karena … || rakyat menuntut kembali ke negara kesatuan || Belanda memaksa || Konstituante berhasil
+g3: Dekrit Presiden 1959 dikeluarkan karena … || Konstituante gagal menyusun UUD || kabinet terlalu stabil || RIS terbentuk
+g3: Amandemen 1999–2002 dilakukan karena … || tuntutan reformasi || keinginan kembali ke RIS || Konstituante dibentuk lagi
+g3: Seringnya pergantian konstitusi pada masa awal menyebabkan … || pemerintahan kurang stabil || ekonomi langsung maju || konflik berhenti
+info: Empat Periode Konstitusi || 📜:1945–1949:UUD 1945 ;; 🗺️:1949–1950:Konstitusi RIS ;; 🏛️:1950–1959:UUDS 1950 ;; 🔁:1959–kini:UUD 1945 → UUD NRI 1945 || Bentuk negara dan sistem pemerintahan ikut berubah
+flow: Menganalisis Pergantian Konstitusi || io:Input: dua periode konstitusi berurutan ;; p:Tentukan masa berlaku masing-masing ;; p:Bandingkan bentuk negara dan sistem pemerintahan ;; d:Apa yang memicu pergantian?|Catat peristiwa pemicunya ;; p:Simpulkan dampaknya bagi rakyat ;; io:Output: analisis periodisasi konstitusi
+
+## 6
+meta: sem=1 | el=2 | emoji=✍️ | model=PBL | mode=read | tp=F.2.2
+title: Perubahan UUD NRI Tahun 1945
+desc: Menganalisis latar belakang, kesepakatan dasar, prosedur Pasal 37, dan hasil empat kali perubahan UUD NRI Tahun 1945.
+tt: Teks eksplanasi – mengubah tanpa mengganti
+mt: Empat Sidang yang Mengubah Konstitusi
+text: Tuntutan reformasi 1998 mencakup [[amandemen]] UUD 1945. Banyak orang menilai UUD 1945 sebelum perubahan memberi kekuasaan terlalu besar kepada presiden dan kurang tegas menjamin hak asasi manusia.¶MPR melakukan perubahan empat kali pada 1999, 2000, 2001, dan 2002. Sebelum mengubah, MPR menyepakati lima kesepakatan dasar, antara lain tidak mengubah Pembukaan, tetap mempertahankan NKRI, mempertegas sistem presidensial, dan melakukan perubahan dengan cara [[adendum]].¶Prosedurnya diatur dalam [[Pasal 37]]: usul perubahan diajukan sekurang-kurangnya sepertiga anggota MPR, sidang dihadiri sekurang-kurangnya dua pertiga anggota, dan putusan disetujui sekurang-kurangnya lima puluh persen ditambah satu dari seluruh anggota MPR.
+focus: Amandemen = perubahan pasal-pasal dalam undang-undang dasar ;; Adendum = cara mengubah dengan menambahkan naskah perubahan tanpa menghapus naskah asli ;; Pasal 37 = pasal UUD NRI 1945 yang mengatur tata cara perubahan UUD
+fex: Empat kali pada 1999–2002 ;; Naskah asli tetap disimpan ;; Usul 1/3, hadir 2/3, setuju 50% + 1
+quiz: Lembaga yang berwenang mengubah UUD adalah … || MPR || DPR || Presiden || Mahkamah Konstitusi || Pasal 3 dan Pasal 37.
+quiz: Bagian UUD yang disepakati tidak diubah adalah … || Pembukaan || Pasal 7 || Pasal 6A || Bab tentang HAM || Memuat dasar negara dan tujuan negara.
+quiz: Usul perubahan UUD diajukan sekurang-kurangnya oleh … || sepertiga anggota MPR || setengah anggota DPR || presiden || seluruh anggota DPD || Pasal 37 ayat 1.
+quiz: Perubahan dengan cara adendum berarti … || naskah perubahan ditambahkan tanpa menghapus naskah asli || naskah lama dibuang seluruhnya || UUD diganti dengan konstitusi baru || hanya Pembukaan yang diubah || Naskah asli tetap ada.
+quiz: Ketentuan yang tidak dapat diubah menurut Pasal 37 ayat 5 adalah … || bentuk Negara Kesatuan Republik Indonesia || jumlah anggota DPR || masa jabatan presiden || nama lembaga negara || NKRI final.
+task: Pilih tiga pasal yang berubah melalui amandemen (misalnya Pasal 6A, Pasal 7, dan Pasal 28I). Bandingkan bunyi sebelum dan sesudah perubahan dalam tabel, lalu jelaskan dampaknya bagi kehidupan demokrasi.
+disc: Apakah perubahan UUD sebaiknya sering dilakukan agar selalu sesuai zaman? Jelaskan dengan mempertimbangkan kesepakatan dasar dan syarat Pasal 37.
+pem: OSIS ingin memperbaiki anggaran dasarnya. Apakah lebih baik menulis ulang semuanya atau menambahkan perubahan tanpa membuang naskah lama? Apa untung-ruginya? || Naskah UUD dengan lembar tambahan || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + book(160,150,.8) + book(240,150,.6) + person(110,178,.7,#ffffff,#22304f) + person(300,178,.7,#ffffff,#22304f) + txt(200,40,"1999 · 2000 · 2001 · 2002",18,#e0425a) + txt(200,215,"mengubah tanpa mengganti",14,#14306e)
+lead: Amandemen UUD 1945 adalah salah satu agenda utama reformasi. Perubahan dilakukan dengan hati-hati melalui kesepakatan dasar dan prosedur yang ketat.
+sec: Latar belakang perubahan || Sebelum perubahan, UUD 1945 memberi kekuasaan besar kepada presiden tanpa batas masa jabatan yang tegas, pengaturan HAM masih terbatas, dan banyak hal diatur dalam Penjelasan, bukan dalam pasal. Tuntutan reformasi mendorong MPR melakukan perubahan. || Kekuasaan terpusat · HAM terbatas
+sec: Lima kesepakatan dasar || MPR sepakat: tidak mengubah Pembukaan UUD 1945; tetap mempertahankan NKRI; mempertegas sistem presidensial; meniadakan Penjelasan dan memasukkan hal normatif ke dalam pasal; serta melakukan perubahan dengan cara adendum. || Pembukaan tetap · NKRI tetap
+sec: Prosedur Pasal 37 || Usul perubahan diajukan sekurang-kurangnya 1/3 anggota MPR secara tertulis dengan alasannya. Sidang MPR untuk mengubah pasal dihadiri sekurang-kurangnya 2/3 anggota. Putusan diambil dengan persetujuan sekurang-kurangnya 50% ditambah satu dari seluruh anggota MPR. Khusus bentuk NKRI tidak dapat diubah. || 1/3 · 2/3 · 50% + 1
+sec: Hasil empat perubahan || Perubahan pertama (1999) membatasi masa jabatan presiden. Perubahan kedua (2000) mengatur pemerintahan daerah dan memperluas jaminan HAM. Perubahan ketiga (2001) mengatur pemilihan presiden secara langsung serta membentuk Mahkamah Konstitusi dan DPD. Perubahan keempat (2002) menyempurnakan perubahan sebelumnya. || 1999 · 2000 · 2001 · 2002
+lkpd: Menghitung Syarat Pasal 37 || 60 menit || Kelompok menerima data jumlah anggota MPR suatu periode (data latihan). Tugasmu menghitung batas minimal pengusul, kehadiran, dan persetujuan sesuai Pasal 37. ;; Data dan perhitungan: || Syarat perubahan UUD menurut Pasal 37 (data latihan) || Syarat;Ketentuan;Jumlah minimal (MPR 711 anggota, data latihan) / Pengusul;1/3 anggota;237 / Kehadiran sidang;2/3 anggota;… / Persetujuan;50% + 1 seluruh anggota;…
+proj: Simulasi Sidang MPR || Kelompok (seluruh kelas) || Bagaimana proses perubahan UUD dijalankan sesuai Pasal 37? || Simulasi sidang 20 menit dengan usul perubahan tertulis, daftar hadir, pemungutan suara, dan notulen. || Bentuk pimpinan sidang, fraksi, dan sekretariat. ;; Susun usul perubahan fiktif yang tidak menyentuh Pembukaan dan bentuk NKRI. ;; Hitung syarat pengusul, kehadiran, dan persetujuan. ;; Laksanakan sidang dengan tertib. ;; Tulis notulen dan refleksi. || “Usul diajukan 14 dari 36 anggota, melebihi syarat sepertiga.”
+game: Sidang Konstitusi || ✍️ || duel || Adu cepat menjawab pertanyaan tentang perubahan UUD NRI 1945. || Tahun perubahan ;; Kesepakatan dasar ;; Prosedur Pasal 37
+g1: Perubahan pertama UUD 1945 terjadi pada … || 1999 || 2000 || 2002
+g1: Perubahan kedua UUD 1945 terjadi pada … || 2000 || 1999 || 2001
+g1: Perubahan ketiga UUD 1945 terjadi pada … || 2001 || 2002 || 1999
+g1: Perubahan keempat UUD 1945 terjadi pada … || 2002 || 2001 || 2000
+g1: Jumlah perubahan UUD 1945 pada masa reformasi adalah … || 4 kali || 2 kali || 7 kali
+g2: Syarat pengusul perubahan UUD adalah … || 1/3 anggota MPR || 1/2 anggota DPR || seluruh anggota DPD
+g2: Syarat kehadiran sidang perubahan UUD adalah … || 2/3 anggota MPR || 1/3 anggota MPR || 1/4 anggota MPR
+g2: Syarat persetujuan perubahan UUD adalah … || 50% + 1 seluruh anggota MPR || 1/3 anggota hadir || suara presiden
+g2: Hal yang tidak dapat diubah menurut Pasal 37 ayat 5 adalah … || bentuk NKRI || jumlah menteri || nama provinsi
+g2: Cara perubahan yang dipakai MPR adalah … || adendum || penggantian total || referendum
+g3: Pembatasan masa jabatan presiden bertujuan … || mencegah kekuasaan terlalu lama || memperpanjang kekuasaan || menghapus pemilu
+g3: Penjelasan UUD ditiadakan sehingga … || hal normatif dimasukkan ke pasal || UUD menjadi kosong || Pembukaan dihapus
+g3: Pemilihan presiden langsung membuat … || rakyat menentukan presiden || MPR memilih presiden || presiden tidak dipilih
+g3: Perluasan jaminan HAM terutama diatur dalam … || Pasal 28A–28J || Pasal 1 || Pasal 37
+g3: Pembukaan tidak diubah karena … || memuat dasar negara dan tujuan negara || terlalu panjang || tidak penting
+info: Mengubah tanpa Mengganti || 🗓️:Empat kali:1999–2002 ;; 🤝:Kesepakatan dasar:Pembukaan dan NKRI tetap ;; 📏:Pasal 37:1/3 · 2/3 · 50% + 1 ;; ➕:Adendum:naskah asli tetap ada || Hasil: masa jabatan dibatasi, HAM diperluas, presiden dipilih langsung
+flow: Menganalisis Perubahan Pasal || io:Input: bunyi pasal sebelum dan sesudah perubahan ;; p:Tentukan perubahan ke berapa ;; p:Bandingkan isi kedua bunyi pasal ;; d:Apakah perubahan memperkuat demokrasi?|Catat alasan dan bukti ;; p:Kaitkan dengan kesepakatan dasar ;; io:Output: analisis perubahan pasal

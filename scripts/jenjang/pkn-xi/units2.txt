@@ -1,0 +1,257 @@
+## 7
+meta: sem=2 | el=2 | emoji=🔗 | model=DL | mode=read | tp=F.2.3
+title: Kesatuan Pancasila dan UUD NRI Tahun 1945
+desc: Menganalisis letak Pancasila dalam Pembukaan UUD NRI Tahun 1945 dan penjabaran setiap sila dalam pasal-pasal UUD.
+tt: Teks eksplanasi – dasar dan bangunannya
+mt: Fondasi dan Tiang Rumah Kita
+text: Pancasila dan UUD NRI Tahun 1945 tidak dapat dipisahkan. Rumusan Pancasila tercantum dalam [[Pembukaan]] UUD NRI 1945 alinea keempat, sedangkan pasal-pasal UUD merupakan [[penjabaran]] nilai-nilai Pancasila.¶Sila pertama dijabarkan antara lain dalam Pasal 29 tentang agama. Sila kedua tampak dalam Pasal 28A–28J tentang hak asasi manusia. Sila ketiga tampak dalam Pasal 1 ayat 1 dan Pasal 37 ayat 5 tentang negara kesatuan. Sila keempat tampak dalam Pasal 1 ayat 2 dan Pasal 22E tentang kedaulatan rakyat dan pemilu. Sila kelima tampak dalam Pasal 33 dan 34 tentang perekonomian dan kesejahteraan sosial.¶Karena Pembukaan memuat Pancasila dan tujuan negara, MPR sepakat tidak mengubahnya. Kesatuan ini seperti [[fondasi dan tiang]] sebuah rumah.
+focus: Pembukaan UUD = bagian UUD yang memuat dasar negara, tujuan negara, dan pernyataan kemerdekaan ;; Penjabaran = uraian lebih rinci dari nilai dasar ke dalam pasal-pasal ;; Kesatuan Pancasila dan UUD = hubungan erat antara dasar negara dan hukum dasar yang menjabarkannya
+fex: Alinea keempat memuat lima sila ;; Pasal 29 menjabarkan sila pertama ;; Fondasi dan tiang rumah
+quiz: Rumusan Pancasila tercantum dalam Pembukaan UUD NRI 1945 alinea … || keempat || pertama || kedua || ketiga || Bersama tujuan negara.
+quiz: Pasal yang menjabarkan sila pertama adalah … || Pasal 29 || Pasal 33 || Pasal 22E || Pasal 1 ayat 1 || Tentang agama.
+quiz: Pasal 28A–28J menjabarkan terutama sila … || kedua || pertama || ketiga || kelima || Tentang hak asasi manusia.
+quiz: Pasal 33 dan 34 menjabarkan terutama sila … || kelima || keempat || kedua || pertama || Perekonomian dan kesejahteraan sosial.
+quiz: Pembukaan UUD tidak diubah dalam amandemen karena … || memuat dasar negara dan tujuan negara || terlalu pendek || dibuat oleh Belanda || tidak memiliki makna hukum || Kesepakatan dasar MPR.
+task: Buat tabel lima kolom yang menjodohkan setiap sila dengan dua pasal penjabarannya. Tambahkan satu contoh kasus nyata untuk setiap sila dan jelaskan bagaimana pasal itu melindungi warga.
+disc: Jika ada undang-undang yang bertentangan dengan nilai Pancasila dalam Pembukaan, apa yang dapat dilakukan warga negara?
+pem: Sebuah rumah panggung di tepi pantai Ternate punya fondasi kuat dan tiang-tiang yang berdiri di atasnya. Apa yang terjadi jika tiangnya tidak sejalan dengan fondasi? || Rumah dengan fondasi dan lima tiang || sky(#e8f3ff,#f9fcff) + sea(165) + house(200,170,.9,#fff1d6,#7a5c3e) + palm(80,165,.6) + txt(200,40,"fondasi dan tiang",18,#e0425a) + txt(200,215,"Pancasila dan UUD",14,#14306e)
+lead: Pancasila adalah dasar, dan UUD NRI Tahun 1945 adalah bangunan hukum yang berdiri di atasnya. Keduanya satu kesatuan yang tidak boleh bertentangan.
+sec: Pancasila dalam Pembukaan || Pembukaan UUD NRI 1945 terdiri atas empat alinea. Alinea keempat memuat tujuan negara dan rumusan dasar negara Pancasila. Karena itu Pembukaan disebut bagian yang paling mendasar dari UUD. || Alinea keempat
+sec: Sila pertama dan kedua dalam pasal || Sila pertama dijabarkan dalam Pasal 29 tentang kemerdekaan memeluk agama dan beribadat menurut agamanya. Sila kedua dijabarkan dalam Pasal 27 dan Pasal 28A–28J tentang persamaan di depan hukum dan hak asasi manusia. || Pasal 29 · Pasal 28A–28J
+sec: Sila ketiga dan keempat dalam pasal || Sila ketiga tampak dalam Pasal 1 ayat 1, Pasal 30 tentang pertahanan, Pasal 36A tentang lambang negara, dan Pasal 37 ayat 5. Sila keempat tampak dalam Pasal 1 ayat 2 tentang kedaulatan rakyat, Pasal 2 tentang MPR, dan Pasal 22E tentang pemilu. || Kesatuan · kedaulatan rakyat
+sec: Sila kelima dalam pasal || Sila kelima dijabarkan dalam Pasal 33 tentang perekonomian yang disusun sebagai usaha bersama dan Pasal 34 tentang fakir miskin, jaminan sosial, dan fasilitas pelayanan umum. Pasal 31 tentang pendidikan juga mendukung keadilan sosial. || Pasal 33 · 34 · 31
+lkpd: Menjodohkan Sila dan Pasal || 60 menit || Kelompok menerima kartu sila dan kartu bunyi pasal. Tugasmu menjodohkannya dan menulis contoh kasus yang dilindungi pasal itu. ;; Kartu sila dan pasal: || Penjabaran sila dalam pasal UUD NRI 1945 || Sila;Pasal;Contoh kasus / Ketuhanan Yang Maha Esa;Pasal 29;… / Kemanusiaan yang adil dan beradab;Pasal 28I;… / Persatuan Indonesia;Pasal 1 ayat 1;… / Kerakyatan …;Pasal 22E;… / Keadilan sosial …;Pasal 34;…
+proj: Buku Saku “Sila dan Pasalku” || Kelompok (3–4 orang) || Bagaimana membuat teman-teman memahami hubungan sila Pancasila dengan pasal UUD yang melindungi mereka? || Buku saku digital atau cetak berisi lima halaman sila, pasal penjabaran, contoh kasus pelajar, dan pesan singkat. || Pilih dua pasal untuk setiap sila. ;; Kutip bunyi pasal dari naskah resmi. ;; Tulis contoh kasus yang dekat dengan pelajar. ;; Rancang tata letak yang menarik. ;; Bagikan kepada kelas lain dan minta tanggapan. || “Sila kelima → Pasal 31: setiap warga berhak mendapat pendidikan.”
+game: Jembatan Sila-Pasal || 🔗 || rocket || Jawab pertanyaan tentang kesatuan Pancasila dan UUD agar jembatan tersambung. || Letak Pancasila ;; Sila dan pasal ;; Makna kesatuan
+g1: Pancasila tercantum dalam Pembukaan alinea … || keempat || kedua || pertama
+g1: Jumlah alinea Pembukaan UUD NRI 1945 adalah … || empat || lima || tiga
+g1: Pasal tentang pemilu adalah … || Pasal 22E || Pasal 29 || Pasal 33
+g1: Pasal tentang perekonomian adalah … || Pasal 33 || Pasal 22E || Pasal 28I
+g1: Pasal tentang agama adalah … || Pasal 29 || Pasal 31 || Pasal 1
+g2: Pasal 1 ayat 1 terutama menjabarkan sila … || ketiga || kedua || kelima
+g2: Pasal 1 ayat 2 terutama menjabarkan sila … || keempat || pertama || ketiga
+g2: Pasal 34 terutama menjabarkan sila … || kelima || kedua || pertama
+g2: Pasal 28A–28J terutama menjabarkan sila … || kedua || ketiga || keempat
+g2: Pasal 29 terutama menjabarkan sila … || pertama || kelima || ketiga
+g3: Pembukaan tidak diubah sehingga … || dasar negara tetap terjaga || UUD tidak berlaku || pasal tidak bisa diubah
+g3: Undang-undang yang bertentangan dengan UUD dapat … || diuji ke Mahkamah Konstitusi || diabaikan warga || diganti presiden sendiri
+g3: Pasal-pasal UUD harus sejalan dengan Pancasila karena … || pasal adalah penjabaran nilai Pancasila || Pancasila lebih rendah dari pasal || pasal dibuat sebelum Pancasila
+g3: Jaminan pendidikan dalam Pasal 31 mendukung … || keadilan sosial || monopoli || kebebasan mutlak
+g3: Persamaan di depan hukum dalam Pasal 27 sejalan dengan nilai … || kemanusiaan yang adil || kebebasan tanpa batas || kekuasaan mutlak
+info: Fondasi dan Tiang || 📜:Pembukaan:alinea keempat memuat Pancasila ;; 🕌:Sila 1:Pasal 29 ;; 🤲:Sila 2:Pasal 28A–28J ;; 🗳️:Sila 3–5:Pasal 1, 22E, 33–34 || Pancasila = dasar · pasal UUD = penjabaran
+flow: Menguji Aturan dengan Pancasila dan UUD || io:Input: satu aturan atau kebijakan ;; p:Tentukan sila yang terkait ;; p:Cari pasal UUD yang menjabarkannya ;; d:Apakah aturan itu sejalan dengan pasal?|Catat bagian yang bertentangan ;; p:Usulkan langkah hukum yang tepat ;; io:Output: penilaian aturan berdasarkan Pancasila dan UUD
+
+## 8
+meta: sem=2 | el=2 | emoji=📢 | model=PBL | mode=read | tp=F.2.4
+title: Sikap Demokratis di Era Keterbukaan Informasi
+desc: Menunjukkan sikap demokratis berdasarkan UUD NRI 1945 dalam era keterbukaan informasi: hak berpendapat dan memperoleh informasi, batasannya, serta cara melawan hoaks.
+tt: Teks eksplanasi – bebas dan bertanggung jawab
+mt: Bebas Bicara, Bijak Berbagi
+text: UUD NRI 1945 menjamin [[kebebasan berpendapat]] dalam Pasal 28E ayat 3 dan hak memperoleh informasi dalam Pasal 28F. Hak itu diperkuat UU Nomor 9 Tahun 1998 tentang kemerdekaan menyampaikan pendapat di muka umum dan UU Nomor 14 Tahun 2008 tentang [[keterbukaan informasi publik]].¶Kebebasan itu tidak tanpa batas. Pasal 28J mewajibkan setiap orang menghormati hak orang lain dan tunduk pada pembatasan yang ditetapkan undang-undang demi ketertiban umum. Di internet, menyebarkan berita bohong, fitnah, atau ujaran kebencian dapat dikenai sanksi hukum.¶[[Sikap demokratis]] berarti berani menyampaikan pendapat dengan santun, mau mendengar pendapat berbeda, memeriksa kebenaran informasi, dan menerima keputusan bersama.
+focus: Kebebasan berpendapat = hak menyampaikan pikiran secara lisan, tulisan, atau cara lain yang dijamin UUD ;; Keterbukaan informasi publik = hak warga memperoleh informasi dari badan publik sesuai undang-undang ;; Hoaks = informasi bohong yang sengaja dibuat atau disebarkan seolah-olah benar
+fex: Pasal 28E ayat 3 ;; UU Nomor 14 Tahun 2008 ;; Foto lama disebut kejadian baru
+quiz: Pasal UUD yang menjamin hak memperoleh informasi adalah … || Pasal 28F || Pasal 29 || Pasal 33 || Pasal 7 || Hak berkomunikasi dan memperoleh informasi.
+quiz: Undang-undang tentang keterbukaan informasi publik adalah … || UU Nomor 14 Tahun 2008 || UU Nomor 9 Tahun 1998 || UU Nomor 24 Tahun 2009 || UU Nomor 12 Tahun 2011 || Badan publik wajib membuka informasi.
+quiz: Pembatasan hak demi menghormati hak orang lain diatur dalam … || Pasal 28J || Pasal 28A || Pasal 1 || Pasal 37 || Kebebasan tidak tanpa batas.
+quiz: Langkah pertama yang tepat saat menerima berita mencurigakan adalah … || memeriksa sumber dan membandingkan dengan media tepercaya || langsung membagikannya || menambahkan komentar marah || menghapus akun || Cek fakta.
+quiz: Contoh sikap demokratis adalah … || menerima keputusan bersama walau berbeda dengan pendapat sendiri || memaksakan pendapat || menghina yang berbeda pendapat || menolak semua musyawarah || Menghormati hasil musyawarah.
+task: Pilih tiga berita viral di media sosial. Lakukan cek fakta dengan membandingkan sumber, tanggal, dan media tepercaya, lalu isi tabel hasil cek fakta dan tulis satu paragraf tentang sikap demokratis saat berbeda pendapat di internet.
+disc: Bagaimana membedakan kritik yang membangun dengan ujaran kebencian di media sosial?
+pem: Grup WhatsApp kelas ramai oleh pesan berantai tentang gempa besar yang “akan terjadi besok” di Ternate. Apa yang sebaiknya kamu lakukan sebelum ikut membagikannya? || Gawai dengan tanda centang dan tanda silang || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + person(140,178,.8,#2563c9) + person(260,178,.8,#e0425a,#22304f,#1b130e,#b9825a,true) + txt(200,40,"saring sebelum sharing",18,#e0425a) + txt(200,215,"benar atau hoaks?",14,#14306e)
+lead: Di era keterbukaan informasi, setiap orang dapat bersuara dan mencari informasi. Hak itu harus dijalankan dengan tanggung jawab agar demokrasi tetap sehat.
+sec: Hak berpendapat dan memperoleh informasi || Pasal 28E ayat 3 menjamin kebebasan berserikat, berkumpul, dan mengeluarkan pendapat. Pasal 28F menjamin hak berkomunikasi dan memperoleh informasi. UU Nomor 9 Tahun 1998 mengatur cara menyampaikan pendapat di muka umum, misalnya dengan pemberitahuan kepada polisi. || Pasal 28E ayat 3 · 28F
+sec: Keterbukaan informasi publik || UU Nomor 14 Tahun 2008 mewajibkan badan publik, seperti pemerintah daerah dan sekolah negeri, menyediakan informasi publik. Warga dapat mengajukan permohonan informasi dan, bila ditolak tanpa alasan sah, mengajukan sengketa ke Komisi Informasi. || Hak tahu warga
+sec: Batas kebebasan || Pasal 28J menegaskan bahwa hak dijalankan dengan menghormati hak orang lain. Penyebaran berita bohong, fitnah, pencemaran nama baik, dan ujaran kebencian dapat dikenai sanksi berdasarkan undang-undang, termasuk UU tentang Informasi dan Transaksi Elektronik. || Bebas tetapi berbatas
+sec: Sikap demokratis di ruang digital || Sikap demokratis tampak dari kesediaan mendengar, menyampaikan pendapat dengan santun dan berdasar data, memeriksa fakta sebelum membagikan, menghormati privasi, dan menerima keputusan bersama secara dewasa. || Santun · berdasar data · menghargai
+lkpd: Laboratorium Cek Fakta || 60 menit || Kelompok menerima empat unggahan media sosial (data latihan). Tugasmu memeriksa sumber, tanggal, dan bukti, lalu menentukan apakah unggahan itu benar, menyesatkan, atau hoaks. ;; Unggahan dan pemeriksaan: || Hasil cek fakta unggahan media sosial || Unggahan;Sumber;Hasil / Foto banjir lama disebut kejadian hari ini;akun anonim;… / Pengumuman libur dari situs resmi pemerintah;situs resmi;… / Pesan berantai obat ajaib;pesan berantai;… / Jadwal ujian dari wali kelas;grup sekolah;…
+proj: Kampanye “Bijak Bermedia” || Kelompok (3–4 orang) || Bagaimana mengajak pelajar menggunakan kebebasan berpendapat secara santun dan bertanggung jawab? || Serial konten media sosial atau poster (minimal tiga konten) berisi cara cek fakta, contoh pendapat santun, dan dasar pasal UUD. || Kumpulkan minimal tiga sumber tentang hak berpendapat dan hoaks. ;; Rancang pesan kampanye yang singkat. ;; Buat konten dengan bahasa santun dan data yang benar. ;; Uji konten pada teman sebelum diunggah. ;; Unggah atau tempel dan catat tanggapan. || “Beda pendapat boleh, menghina jangan. Pasal 28J: hormati hak orang lain.”
+game: Penjaga Fakta || 📢 || duel || Adu cepat menjawab pertanyaan tentang hak berpendapat, keterbukaan informasi, dan hoaks. || Pasal dan undang-undang ;; Hoaks atau fakta ;; Sikap demokratis
+g1: Pasal tentang kebebasan mengeluarkan pendapat adalah … || Pasal 28E ayat 3 || Pasal 29 ayat 2 || Pasal 33 ayat 1
+g1: Pasal tentang hak memperoleh informasi adalah … || Pasal 28F || Pasal 28J || Pasal 22E
+g1: Pasal tentang pembatasan hak adalah … || Pasal 28J || Pasal 28F || Pasal 1
+g1: UU tentang menyampaikan pendapat di muka umum adalah UU Nomor … || 9 Tahun 1998 || 14 Tahun 2008 || 24 Tahun 2009
+g1: UU tentang keterbukaan informasi publik adalah UU Nomor … || 14 Tahun 2008 || 9 Tahun 1998 || 12 Tahun 2011
+g2: Lembaga penyelesai sengketa informasi publik adalah … || Komisi Informasi || Komisi Yudisial || KPU
+g2: Informasi bohong yang sengaja disebarkan disebut … || hoaks || opini || fakta
+g2: Menyampaikan pendapat di muka umum perlu … || pemberitahuan kepada polisi || izin dari kepala sekolah saja || persetujuan semua warga
+g2: Foto lama yang disebut kejadian baru termasuk … || konten menyesatkan || fakta || berita resmi
+g2: Sumber berita yang paling tepercaya adalah … || situs resmi lembaga dan media kredibel || pesan berantai anonim || akun tanpa identitas
+g3: Membagikan hoaks dapat menyebabkan … || kepanikan dan konflik || persatuan makin kuat || masalah selesai
+g3: Menghormati pendapat berbeda menunjukkan sikap … || demokratis || otoriter || acuh
+g3: Kritik yang disertai data dan bahasa santun termasuk … || kritik membangun || ujaran kebencian || fitnah
+g3: Keterbukaan informasi membuat warga dapat … || mengawasi kerja badan publik || menyebar hoaks || menutup informasi
+g3: Menerima hasil musyawarah walau berbeda pendapat berarti … || menghormati keputusan bersama || kalah dan malu || boleh membatalkannya sendiri
+info: Bebas Bicara, Bijak Berbagi || 🗣️:Pasal 28E ayat 3:kebebasan berpendapat ;; 📂:Pasal 28F dan UU 14/2008:hak atas informasi ;; 🚧:Pasal 28J:batas kebebasan ;; 🔍:Cek fakta:sumber, tanggal, bukti || Sikap demokratis = santun + berdasar data + menghargai perbedaan
+flow: Cek Fakta Sebelum Berbagi || io:Input: satu informasi di media sosial ;; p:Periksa sumber dan pembuatnya ;; p:Bandingkan dengan media tepercaya ;; d:Apakah informasi itu terbukti benar?|Jangan bagikan dan beri tahu dengan santun ;; p:Bagikan dengan menyebut sumbernya ;; io:Output: keputusan berbagi yang bertanggung jawab
+
+## 9
+meta: sem=2 | el=3 | emoji=🗳️ | model=PjBL | mode=read | tp=F.3.1
+title: Praktik Demokrasi Pancasila
+desc: Mendemonstrasikan praktik demokrasi berlandaskan Pancasila: ciri demokrasi Pancasila, pemilu dan asasnya, lembaga penyelenggara pemilu, serta musyawarah dalam kehidupan sehari-hari.
+tt: Teks prosedur – dari musyawarah sampai bilik suara
+mt: Dari Musyawarah Kelas ke Bilik Suara
+text: [[Demokrasi Pancasila]] adalah demokrasi yang dijiwai nilai-nilai Pancasila. Kedaulatan berada di tangan rakyat dan dilaksanakan menurut UUD. Keputusan diusahakan melalui musyawarah untuk mufakat; jika tidak tercapai, dilakukan pemungutan suara dengan tetap menghormati pihak yang kalah.¶Salah satu wujudnya adalah [[pemilihan umum]]. Pasal 22E menetapkan pemilu dilaksanakan secara langsung, umum, bebas, rahasia, jujur, dan adil setiap lima tahun sekali. Pemilu diselenggarakan oleh KPU, diawasi Bawaslu, dan kode etik penyelenggaranya dijaga DKPP.¶Demokrasi juga dipraktikkan di sekolah dan kampung, misalnya dalam pemilihan ketua OSIS, rapat kelas, atau [[musyawarah]] warga di kelurahan.
+focus: Demokrasi Pancasila = demokrasi yang dijiwai dan berlandaskan nilai-nilai Pancasila ;; Luber jurdil = asas pemilu: langsung, umum, bebas, rahasia, jujur, dan adil ;; Musyawarah untuk mufakat = cara mengambil keputusan bersama dengan mencari kesepakatan
+fex: Kedaulatan rakyat menurut UUD ;; Pasal 22E ayat 1 ;; Rapat kelas memilih kegiatan
+quiz: Asas pemilu menurut Pasal 22E adalah … || langsung, umum, bebas, rahasia, jujur, dan adil || langsung, umum, terbuka, dan cepat || bebas, terbuka, dan murah || rahasia dan berbayar || Disingkat luber jurdil.
+quiz: Lembaga penyelenggara pemilu adalah … || KPU || Mahkamah Agung || BPK || Komisi Yudisial || Komisi Pemilihan Umum.
+quiz: Lembaga yang mengawasi pelaksanaan pemilu adalah … || Bawaslu || DKPP || KPK || Komisi Informasi || Badan Pengawas Pemilu.
+quiz: Dalam demokrasi Pancasila, pemungutan suara dilakukan jika … || musyawarah untuk mufakat tidak tercapai || ada yang ingin cepat pulang || ketua ingin menang || peserta terlalu sedikit || Mufakat diutamakan.
+quiz: Pemilu nasional di Indonesia dilaksanakan setiap … || lima tahun sekali || tiga tahun sekali || tujuh tahun sekali || sepuluh tahun sekali || Pasal 22E ayat 1.
+task: Rancang dan laksanakan simulasi pemilihan ketua kelas yang menerapkan asas luber jurdil. Buat daftar pemilih, surat suara, bilik suara sederhana, dan berita acara penghitungan, lalu tulis refleksi tentang asas yang paling sulit dijaga.
+disc: Mengapa angka partisipasi pemilih penting bagi kualitas demokrasi, dan apa yang dapat dilakukan pemilih pemula?
+pem: Kelasmu harus memilih tujuan karyawisata: Benteng Oranje, Danau Tolire, atau Pantai Sulamadaha. Bagaimana cara memutuskannya agar adil dan semua merasa dihargai? || Siswa memasukkan surat suara ke kotak || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + house(200,172,.8,#ffffff,#2563c9) + person(110,178,.7,#e0425a) + person(150,178,.7,#2f7a42) + person(290,178,.7,#f08a2c) + flags(60) + txt(200,40,"luber jurdil",20,#e0425a) + txt(200,215,"suaramu menentukan",14,#14306e)
+lead: Demokrasi bukan hanya terjadi di bilik suara setiap lima tahun. Ia dipraktikkan setiap kali kita bermusyawarah dan memilih dengan jujur dan adil.
+sec: Ciri demokrasi Pancasila || Demokrasi Pancasila berlandaskan Ketuhanan, menghormati hak asasi manusia, mengutamakan musyawarah, menjunjung kedaulatan rakyat yang dijalankan menurut UUD, dan bertujuan mewujudkan keadilan sosial. Kebebasan dijalankan bersama tanggung jawab. || Musyawarah · kedaulatan rakyat
+sec: Pemilu dan asasnya || Pasal 22E mengatur pemilu untuk memilih anggota DPR, DPD, presiden dan wakil presiden, serta DPRD setiap lima tahun. Asasnya langsung, umum, bebas, rahasia, jujur, dan adil. Warga yang telah berusia 17 tahun, sudah kawin, atau pernah kawin berhak memilih. || Pasal 22E · luber jurdil
+sec: Penyelenggara pemilu || KPU menyelenggarakan pemilu, Bawaslu mengawasi pelaksanaannya, dan DKPP menangani pelanggaran kode etik penyelenggara. Perselisihan hasil pemilu diselesaikan oleh Mahkamah Konstitusi. Di daerah ada KPU dan Bawaslu provinsi serta kabupaten/kota, termasuk di Maluku Utara. || KPU · Bawaslu · DKPP
+sec: Demokrasi di sekolah dan kampung || Pemilihan ketua OSIS, rapat kelas, dan musyawarah warga di kelurahan adalah latihan demokrasi. Prinsipnya sama: semua punya hak bicara, keputusan diambil bersama, dan hasilnya dihormati serta dijalankan. || Latihan demokrasi sehari-hari
+lkpd: Simulasi Pemilihan Ketua Kelas || 60 menit || Kelompok menerima data simulasi pemilihan ketua kelas (data latihan). Tugasmu menghitung suara sah, persentase partisipasi, dan menilai penerapan asas luber jurdil. ;; Data simulasi: || Hasil simulasi pemilihan ketua kelas (data latihan) || Keterangan;Jumlah / Pemilih terdaftar;36 / Suara kandidat A;15 / Suara kandidat B;14 / Suara tidak sah;3 / Tidak memilih;…
+proj: Pemilu Mini OSIS || Kelompok (seluruh kelas) || Bagaimana menyelenggarakan pemilihan yang jujur dan adil di sekolah? || Penyelenggaraan pemilu mini lengkap dengan KPU kelas, pengawas, kampanye santun, pemungutan suara, penghitungan, dan laporan. || Bentuk KPU kelas, pengawas, dan tim kandidat. ;; Susun jadwal dan aturan main. ;; Laksanakan kampanye santun dan debat kandidat. ;; Lakukan pemungutan dan penghitungan suara terbuka. ;; Susun laporan dan refleksi. || “Penghitungan suara dilakukan terbuka di depan saksi dari setiap kandidat.”
+game: Kotak Suara Pintar || 🗳️ || rocket || Jawab pertanyaan tentang praktik demokrasi Pancasila agar suara terkumpul di kotak suara. || Asas pemilu ;; Penyelenggara ;; Musyawarah
+g1: Pemilu dilaksanakan setiap … || lima tahun || empat tahun || enam tahun
+g1: Pasal UUD tentang pemilu adalah … || Pasal 22E || Pasal 29 || Pasal 33
+g1: Usia minimal pemilih adalah … || 17 tahun || 15 tahun || 21 tahun
+g1: Pasal tentang kedaulatan rakyat adalah … || Pasal 1 ayat 2 || Pasal 29 ayat 1 || Pasal 34
+g1: Jumlah asas pemilu adalah … || enam || empat || lima
+g2: Penyelenggara pemilu adalah … || KPU || Bawaslu || DKPP
+g2: Pengawas pemilu adalah … || Bawaslu || KPU || MA
+g2: Penjaga kode etik penyelenggara pemilu adalah … || DKPP || KPU || BPK
+g2: Lembaga penyelesai perselisihan hasil pemilu adalah … || Mahkamah Konstitusi || Mahkamah Agung || DPR
+g2: Asas yang menjamin pilihan tidak diketahui orang lain adalah … || rahasia || umum || langsung
+g3: Musyawarah untuk mufakat diutamakan agar … || keputusan diterima semua pihak || cepat selesai saja || ketua selalu menang
+g3: Partisipasi pemilih yang tinggi menunjukkan … || kepedulian warga terhadap negara || warga tidak peduli || pemilu gagal
+g3: Politik uang dalam pemilu melanggar asas … || jujur dan adil || umum || langsung
+g3: Pihak yang kalah dalam pemilihan sebaiknya … || menerima hasil dan tetap bekerja sama || merusak kotak suara || menghasut massa
+g3: Pemilihan ketua OSIS melatih pelajar untuk … || berdemokrasi sejak dini || membenci lawan || menghindari tanggung jawab
+info: Dari Musyawarah ke Bilik Suara || 🤝:Musyawarah:mufakat diutamakan ;; 🗳️:Pemilu:Pasal 22E, setiap 5 tahun ;; ✅:Asas:luber jurdil ;; 🏛️:Penyelenggara:KPU, Bawaslu, DKPP || Demokrasi Pancasila = kedaulatan rakyat + musyawarah + tanggung jawab
+flow: Menyelenggarakan Pemilihan yang Adil || io:Input: rencana pemilihan di kelas ;; p:Tentukan pemilih dan kandidat ;; p:Susun aturan sesuai asas luber jurdil ;; d:Apakah ada pelanggaran asas?|Laporkan kepada pengawas ;; p:Hitung suara secara terbuka ;; io:Output: hasil pemilihan yang sah dan diterima bersama
+
+## 10
+meta: sem=2 | el=3 | emoji=🏛️ | model=DL | mode=read | tp=F.3.2
+title: Sistem Pemerintahan Indonesia
+desc: Menganalisis sistem pemerintahan presidensial Indonesia, kekuasaan dan masa jabatan presiden, kementerian negara, pemakzulan, dan prinsip saling mengawasi antarlembaga.
+tt: Teks eksplanasi – presiden dan batas kekuasaannya
+mt: Presiden yang Dibatasi Konstitusi
+text: Indonesia menganut [[sistem presidensial]]. Menurut Pasal 4, presiden memegang kekuasaan pemerintahan menurut UUD. Presiden sekaligus kepala negara dan kepala pemerintahan, dibantu wakil presiden dan menteri-menteri yang diangkat dan diberhentikan presiden (Pasal 17).¶Presiden dan wakil presiden dipilih langsung oleh rakyat dan memegang jabatan selama lima tahun. Sesudahnya mereka dapat dipilih kembali dalam jabatan yang sama hanya untuk satu kali masa jabatan (Pasal 7).¶Kekuasaan presiden dibatasi melalui [[checks and balances]]. DPR mengawasi pemerintah, Mahkamah Konstitusi menguji undang-undang, dan presiden dapat diberhentikan dalam masa jabatannya melalui proses [[pemakzulan]] yang melibatkan DPR, MK, dan MPR (Pasal 7A–7B).
+focus: Sistem presidensial = sistem pemerintahan dengan presiden sebagai kepala negara dan kepala pemerintahan yang tidak bertanggung jawab kepada parlemen ;; Checks and balances = prinsip saling mengawasi dan mengimbangi antarlembaga negara ;; Pemakzulan = proses pemberhentian presiden atau wakil presiden dalam masa jabatannya
+fex: Pasal 4 ayat 1 ;; DPR mengawasi, MK menguji UU ;; Pasal 7A–7B: DPR, MK, MPR
+quiz: Menurut Pasal 7, masa jabatan presiden adalah … || lima tahun dan dapat dipilih kembali sekali || lima tahun tanpa batas periode || tujuh tahun sekali saja || sepuluh tahun || Paling lama dua periode.
+quiz: Menteri-menteri diangkat dan diberhentikan oleh … || presiden || DPR || MPR || Mahkamah Konstitusi || Pasal 17 ayat 2.
+quiz: Dalam sistem presidensial Indonesia, menteri bertanggung jawab kepada … || presiden || DPR || MPR || rakyat langsung || Menteri pembantu presiden.
+quiz: Lembaga yang memeriksa dan memutus pendapat DPR dalam proses pemakzulan adalah … || Mahkamah Konstitusi || Mahkamah Agung || Komisi Yudisial || BPK || Pasal 7B.
+quiz: Contoh penerapan checks and balances adalah … || DPR mengawasi pelaksanaan undang-undang oleh pemerintah || presiden membubarkan DPR || MPR memilih presiden setiap tahun || menteri bertanggung jawab kepada DPR || Saling mengawasi.
+task: Buat bagan sistem pemerintahan Indonesia yang menunjukkan hubungan presiden, menteri, DPR, DPD, MPR, MK, dan MA. Tambahkan tabel perbandingan sistem presidensial dan parlementer (kepala pemerintahan, tanggung jawab kabinet, cara jatuhnya pemerintahan).
+disc: Mengapa pembatasan masa jabatan presiden penting bagi demokrasi? Kaitkan dengan sejarah Indonesia.
+pem: Ketua OSIS ingin menjabat terus selama SMA tanpa pemilihan ulang dan tanpa diawasi siapa pun. Apa risiko bagi sekolah? || Gedung pemerintahan dengan timbangan || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + palace(200,170,.8) + person(110,178,.7,#ffffff,#22304f) + person(290,178,.7,#2563c9,#22304f) + flags(60) + txt(200,40,"kekuasaan yang dibatasi",18,#e0425a) + txt(200,215,"presidensial",14,#14306e)
+lead: Sistem pemerintahan menentukan siapa memegang kekuasaan dan bagaimana kekuasaan itu diawasi. Indonesia memakai sistem presidensial dengan batasan yang tegas.
+sec: Ciri sistem presidensial Indonesia || Presiden adalah kepala negara dan kepala pemerintahan. Presiden dipilih langsung oleh rakyat, tidak bertanggung jawab kepada DPR, dan tidak dapat membekukan atau membubarkan DPR (Pasal 7C). Menteri bertanggung jawab kepada presiden. || Pasal 4 · 7C · 17
+sec: Kekuasaan dan masa jabatan presiden || Presiden memegang kekuasaan pemerintahan, mengajukan rancangan undang-undang, menetapkan peraturan pemerintah, memegang kekuasaan tertinggi atas TNI, serta dengan persetujuan DPR menyatakan perang dan membuat perjanjian internasional tertentu. Masa jabatannya lima tahun dan hanya dapat dipilih kembali sekali. || Pasal 5 · 7 · 10–11
+sec: Pemakzulan || Presiden atau wakil presiden dapat diberhentikan jika terbukti melakukan pelanggaran hukum berat seperti pengkhianatan, korupsi, penyuapan, tindak pidana berat, perbuatan tercela, atau tidak lagi memenuhi syarat. DPR mengajukan pendapat, MK memeriksa dan memutus, lalu MPR memutuskan dalam sidang. || Pasal 7A–7B
+sec: Saling mengawasi antarlembaga || DPR mengawasi pemerintah dan membahas anggaran, MK menguji undang-undang terhadap UUD, MA mengadili perkara, dan BPK memeriksa keuangan negara. Prinsip ini mencegah satu lembaga berkuasa tanpa kontrol. || Checks and balances
+lkpd: Membandingkan Dua Sistem || 60 menit || Kelompok menerima kartu ciri sistem pemerintahan yang tercampur. Tugasmu mengelompokkan ciri presidensial dan parlementer, lalu menentukan sistem yang dipakai Indonesia pada beberapa periode. ;; Kartu ciri: || Perbandingan sistem presidensial dan parlementer || Ciri;Presidensial;Parlementer / Kepala pemerintahan;presiden;… / Tanggung jawab kabinet;kepada presiden;… / Cara pemerintahan jatuh;…;mosi tidak percaya / Masa jabatan;pasti;…
+proj: Bagan Interaktif “Siapa Mengawasi Siapa” || Kelompok (3–4 orang) || Bagaimana lembaga-lembaga negara saling mengawasi agar kekuasaan tidak disalahgunakan? || Bagan interaktif atau poster besar berisi lembaga negara, panah hubungan pengawasan, dan dasar pasal UUD. || Kumpulkan pasal-pasal tentang presiden dan lembaga negara. ;; Tentukan hubungan pengawasan antarlembaga. ;; Rancang bagan dengan panah dan keterangan pasal. ;; Uji pemahaman teman dengan kuis singkat. ;; Presentasikan dan perbaiki. || “DPR → mengawasi → presiden (Pasal 20A).”
+game: Istana Konstitusi || 🏛️ || escape || Pecahkan teka-teki sistem pemerintahan untuk keluar dari istana konstitusi. || Ciri presidensial ;; Pasal tentang presiden ;; Checks and balances
+g1: Pasal tentang kekuasaan pemerintahan presiden adalah … || Pasal 4 || Pasal 29 || Pasal 33
+g1: Pasal tentang masa jabatan presiden adalah … || Pasal 7 || Pasal 17 || Pasal 22E
+g1: Pasal tentang kementerian negara adalah … || Pasal 17 || Pasal 7 || Pasal 24C
+g1: Pasal tentang larangan presiden membubarkan DPR adalah … || Pasal 7C || Pasal 7A || Pasal 20A
+g1: Pasal tentang pemberhentian presiden adalah … || Pasal 7A–7B || Pasal 28J || Pasal 37
+g2: Kepala pemerintahan di Indonesia adalah … || presiden || perdana menteri || ketua MPR
+g2: Menteri bertanggung jawab kepada … || presiden || DPR || DPD
+g2: Presiden dipilih oleh … || rakyat secara langsung || MPR || DPR
+g2: Lembaga yang memutus pendapat DPR tentang pelanggaran presiden adalah … || MK || MA || KY
+g2: Lembaga yang menjatuhkan putusan akhir pemberhentian presiden adalah … || MPR || DPR || MK
+g3: Pembatasan masa jabatan presiden mencegah … || kekuasaan terpusat terlalu lama || pemilu || pengawasan DPR
+g3: Presiden tidak dapat membubarkan DPR sehingga … || DPR tetap dapat mengawasi || DPR berkuasa mutlak || presiden menjadi raja
+g3: Dalam sistem parlementer, pemerintahan dapat jatuh karena … || mosi tidak percaya || masa jabatan habis saja || keputusan MK
+g3: Checks and balances bertujuan … || mencegah penyalahgunaan kekuasaan || menyatukan semua kekuasaan || menghapus lembaga
+g3: Menteri diangkat presiden sehingga menteri disebut … || pembantu presiden || wakil DPR || anggota MPR
+info: Presiden yang Dibatasi || 👤:Presiden:kepala negara dan pemerintahan ;; ⏳:Masa jabatan:5 tahun, maksimal 2 periode ;; 🧑‍💼:Menteri:pembantu presiden ;; ⚖️:Checks and balances:DPR, MK, MA, BPK || Pemakzulan: DPR → MK → MPR
+flow: Menganalisis Batas Kekuasaan || io:Input: satu tindakan presiden atau pemerintah ;; p:Tentukan dasar pasal kewenangannya ;; p:Tentukan lembaga yang mengawasi ;; d:Apakah tindakan itu melampaui kewenangan?|Tentukan mekanisme koreksi yang tersedia ;; p:Simpulkan peran checks and balances ;; io:Output: analisis batas kekuasaan
+
+## 11
+meta: sem=2 | el=3 | emoji=⚖️ | model=PBL | mode=read | tp=F.3.3
+title: Lembaga Negara Bidang Politik dan Hukum
+desc: Menganalisis tugas dan wewenang MPR, DPR, DPD, Presiden, Mahkamah Agung, Mahkamah Konstitusi, dan Komisi Yudisial berdasarkan UUD NRI 1945.
+tt: Teks eksplanasi – pembagian kekuasaan
+mt: Tiga Cabang, Banyak Lembaga
+text: Kekuasaan negara dibagi agar tidak menumpuk di satu tangan. [[Kekuasaan legislatif]] dijalankan DPR bersama presiden dalam membentuk undang-undang, dengan DPD ikut dalam bidang yang berkaitan dengan daerah. MPR terdiri atas anggota DPR dan DPD, berwenang mengubah dan menetapkan UUD serta melantik presiden.¶[[Kekuasaan eksekutif]] dipegang presiden. Kekuasaan kehakiman dijalankan Mahkamah Agung dan Mahkamah Konstitusi. Komisi Yudisial menjaga kehormatan dan perilaku hakim.¶Setiap lembaga memiliki dasar pasal sendiri. Misalnya, Pasal 20A menyebut fungsi DPR: legislasi, anggaran, dan pengawasan. Pasal 24C menyebut wewenang MK, antara lain menguji undang-undang terhadap UUD dan memutus [[perselisihan hasil pemilu]].
+focus: Legislatif = kekuasaan membentuk undang-undang ;; Eksekutif = kekuasaan menjalankan pemerintahan dan undang-undang ;; Yudikatif = kekuasaan kehakiman untuk menegakkan hukum dan keadilan
+fex: DPR bersama presiden ;; Presiden dan menteri ;; MA dan MK
+quiz: Tiga fungsi DPR menurut Pasal 20A adalah … || legislasi, anggaran, dan pengawasan || mengadili, memeriksa, dan memutus || memilih, melantik, dan memberhentikan || mengatur, memungut, dan membelanjakan || DPR wakil rakyat.
+quiz: Anggota MPR terdiri atas … || anggota DPR dan anggota DPD || anggota DPR dan menteri || hakim MA dan MK || presiden dan wakil presiden || Pasal 2 ayat 1.
+quiz: Lembaga yang berwenang menguji undang-undang terhadap UUD adalah … || Mahkamah Konstitusi || Mahkamah Agung || Komisi Yudisial || DPR || Pasal 24C.
+quiz: Lembaga yang mengusulkan pengangkatan hakim agung adalah … || Komisi Yudisial || Mahkamah Konstitusi || DPD || BPK || Pasal 24B.
+quiz: DPD dapat mengajukan rancangan undang-undang yang berkaitan dengan … || otonomi daerah dan hubungan pusat-daerah || pertahanan negara || politik luar negeri || agama || Pasal 22D.
+task: Buat kartu profil untuk tujuh lembaga negara (MPR, DPR, DPD, Presiden, MA, MK, KY) berisi dasar pasal, tugas utama, dan satu contoh kegiatan terbaru dari situs resmi lembaga itu. Tandai cabang kekuasaannya dengan warna berbeda.
+disc: Mengapa kekuasaan kehakiman harus merdeka dari pengaruh presiden dan DPR?
+pem: Di sekolah, siapa yang membuat aturan, siapa yang menjalankannya, dan siapa yang menyelesaikan pelanggaran? Apa jadinya jika ketiganya dipegang satu orang? || Tiga gedung lembaga dengan timbangan keadilan || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + house(110,172,.7,#ffffff,#2563c9) + palace(200,168,.7) + house(290,172,.7,#ffffff,#c4473a) + txt(200,40,"legislatif · eksekutif · yudikatif",16,#e0425a) + txt(200,215,"kekuasaan dibagi",14,#14306e)
+lead: Lembaga-lembaga negara membagi tugas membuat aturan, menjalankan pemerintahan, dan menegakkan hukum. Pembagian ini mencegah penyalahgunaan kekuasaan.
+sec: MPR, DPR, dan DPD || MPR (Pasal 2–3) mengubah dan menetapkan UUD, melantik presiden dan wakil presiden, serta memberhentikan mereka sesuai UUD. DPR (Pasal 19–22B) memegang kekuasaan membentuk undang-undang dengan fungsi legislasi, anggaran, dan pengawasan. DPD (Pasal 22C–22D) mewakili daerah dalam urusan otonomi, pemekaran, dan sumber daya daerah. || Legislatif
+sec: Presiden dan wakil presiden || Presiden menjalankan pemerintahan dibantu wakil presiden dan menteri. Presiden juga mengajukan rancangan undang-undang dan bersama DPR membahas serta menyetujuinya. || Eksekutif
+sec: Mahkamah Agung dan Mahkamah Konstitusi || MA (Pasal 24A) mengadili pada tingkat kasasi dan menguji peraturan di bawah undang-undang terhadap undang-undang. MK (Pasal 24C) menguji undang-undang terhadap UUD, memutus sengketa kewenangan lembaga negara, memutus pembubaran partai politik, memutus perselisihan hasil pemilu, dan memutus pendapat DPR dalam proses pemakzulan. || Yudikatif
+sec: Komisi Yudisial || KY (Pasal 24B) bersifat mandiri. Tugasnya mengusulkan pengangkatan hakim agung dan menjaga serta menegakkan kehormatan, keluhuran martabat, dan perilaku hakim. || Penjaga perilaku hakim
+lkpd: Peta Wewenang Lembaga || 60 menit || Kelompok menerima kartu kasus ketatanegaraan (data latihan). Tugasmu menentukan lembaga yang berwenang menanganinya beserta dasar pasalnya. ;; Kartu kasus: || Kasus dan lembaga yang berwenang || Kasus;Lembaga;Dasar pasal / Uji UU terhadap UUD;Mahkamah Konstitusi;Pasal 24C / Perselisihan hasil pemilu;…;Pasal 24C / Kasasi perkara pidana;…;Pasal 24A / Usul pengangkatan hakim agung;…;Pasal 24B / RUU tentang pemekaran daerah;DPR bersama DPD;…
+proj: Simulasi Sidang Mahkamah Konstitusi || Kelompok (seluruh kelas) || Bagaimana Mahkamah Konstitusi menguji sebuah undang-undang terhadap UUD? || Simulasi sidang 20 menit dengan permohonan fiktif, pembelaan pemerintah dan DPR, putusan hakim, dan notulen. || Bentuk majelis hakim, pemohon, pemerintah, dan DPR. ;; Susun permohonan uji undang-undang fiktif yang dekat dengan pelajar. ;; Siapkan argumen dengan pasal UUD. ;; Laksanakan sidang dengan tertib. ;; Tulis putusan dan refleksi. || “Pemohon: pasal itu bertentangan dengan Pasal 31 tentang hak pendidikan.”
+game: Mahkamah Pintar || ⚖️ || duel || Adu cepat menjawab pertanyaan tentang tugas dan wewenang lembaga negara. || Dasar pasal ;; Tugas lembaga ;; Cabang kekuasaan
+g1: Pasal tentang fungsi DPR adalah … || Pasal 20A || Pasal 24C || Pasal 2
+g1: Pasal tentang wewenang MK adalah … || Pasal 24C || Pasal 24A || Pasal 20A
+g1: Pasal tentang Mahkamah Agung adalah … || Pasal 24A || Pasal 24B || Pasal 22D
+g1: Pasal tentang Komisi Yudisial adalah … || Pasal 24B || Pasal 24C || Pasal 23E
+g1: Pasal tentang DPD adalah … || Pasal 22C–22D || Pasal 19 || Pasal 7
+g2: Lembaga yang melantik presiden adalah … || MPR || DPR || MK
+g2: Lembaga yang mengadili tingkat kasasi adalah … || Mahkamah Agung || Mahkamah Konstitusi || Komisi Yudisial
+g2: Lembaga yang memutus pembubaran partai politik adalah … || Mahkamah Konstitusi || Mahkamah Agung || KPU
+g2: Lembaga yang menjaga perilaku hakim adalah … || Komisi Yudisial || DPD || BPK
+g2: Lembaga yang mewakili daerah adalah … || DPD || DPR || MA
+g3: Kekuasaan dibagi ke beberapa lembaga agar … || tidak disalahgunakan || semua lembaga sama || pemilu tidak perlu
+g3: Kekuasaan kehakiman yang merdeka menjamin … || putusan adil tanpa tekanan || hakim dipilih presiden setiap tahun || DPR mengadili perkara
+g3: Uji peraturan daerah terhadap undang-undang dilakukan oleh … || Mahkamah Agung || Mahkamah Konstitusi || DPRD
+g3: Perselisihan hasil pemilu diselesaikan di … || Mahkamah Konstitusi || pengadilan negeri || KPU
+g3: Fungsi anggaran DPR berarti DPR … || membahas dan menyetujui APBN bersama presiden || mencetak uang || mengadili korupsi
+info: Tiga Cabang Kekuasaan || 📝:Legislatif:MPR, DPR, DPD ;; 🏛️:Eksekutif:presiden dan menteri ;; ⚖️:Yudikatif:MA dan MK ;; 🧑‍⚖️:KY:penjaga perilaku hakim || Pembagian kekuasaan mencegah penyalahgunaan
+flow: Menentukan Lembaga yang Berwenang || io:Input: satu masalah ketatanegaraan ;; p:Tentukan jenis masalahnya ;; p:Cari pasal UUD yang mengaturnya ;; d:Apakah lebih dari satu lembaga terlibat?|Urutkan peran setiap lembaga ;; p:Tentukan lembaga yang memutus ;; io:Output: lembaga berwenang dan dasar pasalnya
+
+## 12
+meta: sem=2 | el=3 | emoji=🛡️ | model=PjBL | mode=read | tp=F.3.4
+title: Lembaga Negara Bidang Ekonomi, Sosial Budaya, Pertahanan, dan Keamanan
+desc: Menganalisis peran BPK, bank sentral, kementerian bidang sosial budaya, TNI, dan Polri berdasarkan UUD NRI 1945 serta pelaksanaannya di daerah.
+tt: Teks eksplanasi – lembaga yang menjaga hidup bersama
+mt: Uang Negara, Rupiah, dan Rasa Aman
+text: Selain lembaga politik dan hukum, negara memiliki lembaga yang menjaga keuangan, kesejahteraan, dan keamanan. [[BPK]] memeriksa pengelolaan dan tanggung jawab keuangan negara (Pasal 23E), sedangkan bank sentral, yaitu Bank Indonesia, menjaga kestabilan nilai rupiah (Pasal 23D).¶Di bidang sosial budaya, pemerintah melalui kementerian dan lembaga menjalankan kewajiban konstitusi, misalnya membiayai pendidikan dasar (Pasal 31) serta memelihara fakir miskin dan menyediakan fasilitas kesehatan (Pasal 34).¶Di bidang pertahanan dan keamanan, [[TNI]] bertugas mempertahankan dan menjaga keutuhan negara, sedangkan [[Polri]] menjaga keamanan dan ketertiban masyarakat, melindungi, mengayomi, melayani, serta menegakkan hukum (Pasal 30). Keduanya bekerja dalam Sishankamrata dengan rakyat sebagai kekuatan pendukung.
+focus: BPK = Badan Pemeriksa Keuangan yang memeriksa pengelolaan dan tanggung jawab keuangan negara ;; Bank sentral = lembaga yang menjaga kestabilan nilai rupiah, dijalankan oleh Bank Indonesia ;; Sishankamrata = sistem pertahanan dan keamanan rakyat semesta
+fex: Laporan hasil pemeriksaan APBD ;; Menjaga inflasi tetap rendah ;; TNI dan Polri bersama rakyat
+quiz: Lembaga yang memeriksa pengelolaan keuangan negara adalah … || BPK || Bank Indonesia || KPU || Mahkamah Agung || Pasal 23E.
+quiz: Tugas utama bank sentral adalah … || menjaga kestabilan nilai rupiah || memeriksa keuangan daerah || menyelenggarakan pemilu || mengadili perkara || Pasal 23D.
+quiz: Pasal yang mengatur TNI dan Polri adalah … || Pasal 30 || Pasal 31 || Pasal 33 || Pasal 22E || Pertahanan dan keamanan negara.
+quiz: Tugas Polri menurut Pasal 30 ayat 4 adalah … || menjaga keamanan dan ketertiban masyarakat serta menegakkan hukum || mempertahankan kedaulatan dari serangan militer asing || memeriksa keuangan negara || membuat undang-undang || Melindungi, mengayomi, melayani.
+quiz: Kewajiban negara membiayai pendidikan dasar diatur dalam … || Pasal 31 || Pasal 30 || Pasal 23E || Pasal 7 || Setiap warga wajib mengikuti pendidikan dasar.
+task: Pilih satu lembaga (BPK, Bank Indonesia, TNI, Polri, atau dinas sosial/pendidikan di Maluku Utara). Kumpulkan informasi dari situs resmi tentang tugasnya dan satu kegiatan terbaru di daerah, lalu buat infografis dan tulis penilaianmu yang santun.
+disc: Mengapa pemeriksaan keuangan negara oleh BPK penting bagi warga biasa, termasuk pelajar?
+pem: Uang kas kelasmu dikelola bendahara. Mengapa sebaiknya ada orang lain yang memeriksa catatan kas itu secara berkala? || Buku kas, koin, dan petugas keamanan || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + book(140,150,.7) + person(240,178,.8,#2f7a42,#22304f) + house(320,172,.6,#ffffff,#2563c9) + txt(200,40,"uang negara diperiksa",18,#e0425a) + txt(200,215,"aman dan sejahtera",14,#14306e)
+lead: Kehidupan bersama memerlukan keuangan negara yang jujur, nilai uang yang stabil, layanan sosial yang adil, dan rasa aman. Beberapa lembaga negara bertugas menjaganya.
+sec: BPK dan keuangan negara || BPK bersifat bebas dan mandiri. BPK memeriksa pengelolaan keuangan pemerintah pusat, pemerintah daerah, BUMN, dan lembaga lain, lalu menyerahkan hasilnya kepada DPR, DPD, dan DPRD. BPK memiliki perwakilan di setiap provinsi, termasuk Maluku Utara. || Pasal 23E–23G
+sec: Bank sentral || Bank Indonesia sebagai bank sentral bertujuan mencapai dan memelihara kestabilan nilai rupiah, antara lain dengan menjaga inflasi dan sistem pembayaran. Kemandiriannya dijamin agar kebijakan moneter tidak mudah dipengaruhi kepentingan politik. || Pasal 23D
+sec: Lembaga bidang sosial budaya || Pemerintah melalui kementerian dan dinas menjalankan kewajiban konstitusi di bidang pendidikan (Pasal 31), kebudayaan (Pasal 32), dan kesejahteraan sosial serta kesehatan (Pasal 34). Contohnya bantuan sosial, sekolah negeri, puskesmas, dan pelestarian budaya daerah. || Pasal 31 · 32 · 34
+sec: TNI, Polri, dan Sishankamrata || TNI terdiri atas Angkatan Darat, Angkatan Laut, dan Angkatan Udara yang bertugas mempertahankan, melindungi, dan memelihara keutuhan serta kedaulatan negara. Polri menjaga keamanan dan ketertiban masyarakat. Pertahanan dan keamanan dilaksanakan melalui Sishankamrata, dengan TNI dan Polri sebagai kekuatan utama dan rakyat sebagai kekuatan pendukung. || Pasal 30
+lkpd: Lembaga Penjaga Kehidupan Bersama || 60 menit || Kelompok menerima kartu peristiwa di daerah (data latihan). Tugasmu menentukan lembaga yang paling berperan dan dasar pasalnya. ;; Kartu peristiwa: || Peristiwa dan lembaga yang berperan || Peristiwa;Lembaga;Dasar pasal / Pemeriksaan laporan keuangan pemerintah kota;BPK;Pasal 23E / Harga barang naik tajam;…;Pasal 23D / Penjagaan perbatasan laut;…;Pasal 30 / Patroli keamanan saat festival;…;Pasal 30 / Bantuan biaya pendidikan;…;Pasal 31
+proj: Liputan “Lembaga di Sekitar Kita” || Kelompok (3–4 orang) || Bagaimana lembaga negara di bidang ekonomi, sosial budaya, pertahanan, dan keamanan bekerja di Ternate dan Maluku Utara? || Video liputan 3–5 menit atau artikel bergambar berisi profil satu lembaga, wawancara (bila memungkinkan), dasar pasal, dan pesan bagi pelajar. || Pilih satu lembaga dan cari informasinya dari situs resmi. ;; Susun pertanyaan wawancara yang santun. ;; Lakukan wawancara atau kunjungan dengan izin. ;; Susun liputan dengan dasar pasal UUD. ;; Tayangkan dan minta tanggapan. || “Perwakilan BPK di Maluku Utara memeriksa laporan keuangan pemerintah daerah setiap tahun.”
+game: Penjaga Negeri || 🛡️ || rocket || Jawab pertanyaan tentang lembaga negara bidang ekonomi, sosial budaya, pertahanan, dan keamanan. || Dasar pasal ;; Tugas lembaga ;; Peran di daerah
+g1: Pasal tentang BPK adalah … || Pasal 23E || Pasal 23D || Pasal 30
+g1: Pasal tentang bank sentral adalah … || Pasal 23D || Pasal 23E || Pasal 33
+g1: Pasal tentang pertahanan dan keamanan negara adalah … || Pasal 30 || Pasal 31 || Pasal 34
+g1: Pasal tentang pendidikan adalah … || Pasal 31 || Pasal 30 || Pasal 32
+g1: Pasal tentang fakir miskin dan fasilitas kesehatan adalah … || Pasal 34 || Pasal 33 || Pasal 29
+g2: Bank sentral Indonesia adalah … || Bank Indonesia || BPK || Kementerian Keuangan
+g2: Hasil pemeriksaan BPK diserahkan kepada … || DPR, DPD, dan DPRD || Mahkamah Agung || KPU
+g2: Kekuatan utama pertahanan negara adalah … || TNI || Polri || BPK
+g2: Kekuatan utama keamanan dan ketertiban masyarakat adalah … || Polri || TNI || Bank Indonesia
+g2: Dalam Sishankamrata, rakyat berperan sebagai … || kekuatan pendukung || kekuatan utama tunggal || penonton
+g3: Pemeriksaan BPK bermanfaat bagi warga karena … || uang negara digunakan secara jujur dan tepat || pajak dihapus || harga turun otomatis
+g3: Inflasi yang terjaga membuat … || harga barang lebih stabil || harga naik tak terkendali || rupiah tidak berlaku
+g3: Bantuan sosial bagi warga miskin melaksanakan amanat … || Pasal 34 || Pasal 30 || Pasal 23D
+g3: Keamanan festival budaya di Ternate terutama dijaga oleh … || Polri || BPK || Mahkamah Konstitusi
+g3: Kemandirian bank sentral bertujuan … || kebijakan moneter tidak mudah dipengaruhi kepentingan politik || bank sentral bebas mencetak uang sesukanya || bank menjadi milik swasta
+info: Lembaga Penjaga Kehidupan Bersama || 🔎:BPK:memeriksa keuangan negara ;; 💰:Bank Indonesia:menjaga nilai rupiah ;; 🏥:Sosial budaya:Pasal 31, 32, 34 ;; 🛡️:TNI dan Polri:Pasal 30 · Sishankamrata || Keuangan jujur · rupiah stabil · rakyat sejahtera · rasa aman
+flow: Menilai Kinerja Lembaga || io:Input: satu kegiatan lembaga negara di daerah ;; p:Tentukan lembaga dan dasar pasalnya ;; p:Kumpulkan informasi dari sumber resmi ;; d:Apakah kegiatan itu sesuai tugasnya?|Catat masukan yang santun ;; p:Simpulkan manfaatnya bagi warga ;; io:Output: penilaian kinerja lembaga
