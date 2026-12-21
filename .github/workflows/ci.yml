@@ -26,14 +26,15 @@ jobs:
         run: npx prisma generate
       - name: Typecheck (syntax)
         working-directory: api
-        run: node --check src/index.js && node --check index.js
+        run: node --check _src/index.js && node --check index.js
       - name: Validasi data & uji render halaman
         run: npm test
 
   deploy:
     needs: lint-and-test
     runs-on: ubuntu-latest
-    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+    # Situs tayang lewat Vercel; jalur VPS hanya aktif jika variabel repo VPS_DEPLOY = true
+    if: github.ref == 'refs/heads/main' && github.event_name == 'push' && vars.VPS_DEPLOY == 'true'
     steps:
       - name: Deploy via SSH
         uses: appleboy/ssh-action@v1.0.3
