@@ -1,0 +1,252 @@
+## 1
+meta: sem=1 | el=1 | emoji=🏀 | model=Teaching Games for Understanding | mode=read | tp=F.1.1
+title: Evaluasi Strategi Menyerang Bola Basket
+desc: Mengevaluasi ketepatan teknik mengoper, menggiring, dan menembak di bawah tekanan lawan, serta menilai pola serangan give and go, pick and roll, dan serangan cepat dengan data pertandingan.
+tt: Laporan evaluasi – statistik serangan bola basket
+mt: Pola Serangan Tim XI-3
+text: Dalam turnamen bola basket 3 lawan 3 antarkelas di SMA Negeri 4 Kota Ternate, tim XI-3 sering kehilangan bola karena semua pemain menunggu bola di tempat. Pada babak penyisihan, mereka hanya memasukkan 9 dari 30 tembakan (30%) (data latihan).¶Guru mengajak tim merekam pertandingan dengan ponsel lalu menghitung [[persentase tembakan]], banyak umpan berhasil, dan banyak bola hilang.¶Dari video terlihat bahwa pemain jarang bergerak setelah mengoper. Tim lalu melatih pola [[give and go]]: pemain mengoper, berlari memotong ke arah ring, dan menerima bola kembali di ruang kosong.¶Mereka juga mencoba [[pick and roll]], yaitu satu pemain menghadang penjaga lawan dengan badan yang diam (screen) agar teman yang membawa bola lepas dari penjagaan.¶Pada babak berikutnya, tim XI-3 memasukkan 18 dari 40 tembakan (45%) dan bola hilang turun dari 12 menjadi 5. Evaluasi berbasis data membuat tim tahu strategi mana yang benar-benar berhasil.
+focus: Give and go = mengoper lalu bergerak ke ruang kosong untuk menerima bola kembali ;; Pick and roll = menghadang penjaga lawan untuk membebaskan teman, lalu bergerak ke arah ring ;; Persentase tembakan = banyak tembakan masuk dibagi banyak percobaan dikali 100%
+fex: Tembakan masuk 18 dari 40 = 45% ;; Bola hilang turun dari 12 menjadi 5 ;; Video membantu melihat pemain yang diam
+quiz: Persentase tembakan tim XI-3 pada babak penyisihan adalah … || 30% || 45% || 9% || 21% || 9 dari 30.
+quiz: Pola mengoper lalu memotong ke ruang kosong untuk menerima bola kembali disebut … || give and go || pick and roll || fast break || pivot || Menurut teks.
+quiz: Dalam pick and roll, pemain penghadang harus … || diam dengan badan tegak saat menghadang || mendorong penjaga lawan || berlari menabrak lawan || memegang baju lawan || Screen yang sah tidak bergerak.
+quiz: Data yang menunjukkan strategi baru berhasil adalah … || persentase tembakan naik dan bola hilang turun || tim mencetak lebih banyak pelanggaran || pemain lebih lama memegang bola || penonton lebih ramai || Bandingkan data sebelum dan sesudah.
+quiz: Alat paling sederhana untuk mengevaluasi strategi tim adalah … || rekaman video dan catatan statistik || tebakan pelatih saja || hasil undian || jumlah penonton || Evaluasi berbasis data.
+task: Bermainlah 3 lawan 3 selama 10 menit dengan pola serangan bebas, lalu 10 menit dengan pola give and go. Minta teman mencatat tembakan masuk, percobaan, dan bola hilang. Hitung persentase tembakan kedua babak dan tulis evaluasimu.
+disc: Mengapa tim yang pemainnya terus bergerak tanpa bola biasanya lebih mudah mencetak angka daripada tim yang pemainnya menunggu bola di tempat?
+pem: Tim kelasmu selalu kalah karena tembakan sering meleset dan bola mudah direbut. Apa yang perlu dicatat dan dievaluasi sebelum memutuskan strategi serangan yang baru? || Catatan pertandingan di papan || sky(#ffe8cc,#fff8ef) + ground(180,#e9a15a) + person(120,178,.75,#e0425a) + person(200,178,.75,#2563c9) + person(285,178,.75,#e0425a) + starrow(205,95,1,true,1.1) + txt(200,40,"bergerak tanpa bola",18,#14306e) + txt(200,215,"catat, hitung, evaluasi",14,#c2410c)
+lead: Strategi menyerang yang baik terlihat dari data, bukan hanya perasaan. Rekaman dan statistik membantu tim memilih pola yang berhasil.
+sec: Teknik dasar di bawah tekanan || Mengoper dada, mengoper pantul, menggiring rendah, dan menembak dengan satu tangan harus tetap akurat saat dijaga ketat. Evaluasi dilakukan dalam permainan, bukan hanya saat latihan tanpa lawan. || Akurat saat dijaga
+sec: Pola give and go || Pemain mengoper ke teman, lalu langsung memotong ke arah ring melewati penjaganya. Teman mengembalikan bola saat pemotong lepas dari penjagaan. || Oper, potong, terima
+sec: Pola pick and roll || Pemain tanpa bola menghadang penjaga lawan dengan badan diam. Pembawa bola memanfaatkan hadangan, sedangkan penghadang berputar ke arah ring untuk menerima umpan. || Hadang, lepas, putar
+sec: Evaluasi dengan statistik || Catat tembakan masuk, percobaan tembakan, umpan berhasil, dan bola hilang. Bandingkan sebelum dan sesudah strategi baru agar keputusan tim berdasar bukti. || Bukti sebelum keputusan
+lkpd: Statistik Serangan 3 lawan 3 || 90 menit || Mainkan dua babak 10 menit dengan pola serangan berbeda. Pengamat mencatat data setiap babak, lalu kelompok menghitung persentase tembakan dan menyimpulkan pola terbaik. ;; Tabel statistik serangan: || Persentase tembakan dan bola hilang || Babak;Pola serangan;Tembakan masuk;Percobaan;Bola hilang / 1;bebas;…;…;… / 2;give and go;…;…;… / 3;pick and roll;…;…;…
+proj: Analisis Video Serangan Tim || Kelompok (4–5 orang) || Pola serangan mana yang paling efektif untuk tim kelas kita menghadapi lawan yang bertahan rapat? || Laporan analisis video berisi statistik, tangkapan layar momen penting, dan rekomendasi pola serangan. || Rekam satu pertandingan 3 lawan 3. ;; Catat statistik serangan setiap pemain. ;; Pilih tiga momen penting dari video. ;; Bandingkan pola serangan yang dipakai. ;; Presentasikan rekomendasi strategi. || “Tim hebat bergerak bersama, bukan menunggu bola.”
+game: Ring Strategi || 🏀 || rocket || Luncurkan roket dengan menjawab soal teknik, pola serangan, dan statistik bola basket. || Teknik dasar ;; Pola serangan ;; Evaluasi data
+g1: Operan yang memantul ke lantai sebelum diterima teman disebut operan … || pantul || dada || atas kepala
+g1: Menggiring bola yang aman saat dijaga dilakukan dengan bola … || rendah dan dilindungi badan || tinggi di depan dada || dipegang dua tangan
+g1: Saat menembak, siku tangan penembak sebaiknya mengarah ke … || ring || samping badan || lantai
+g1: Jumlah pemain bola basket di lapangan untuk setiap tim adalah … || 5 orang || 6 orang || 7 orang
+g1: Tembakan dari luar garis tiga angka bernilai … || 3 poin || 2 poin || 1 poin
+g2: Pola mengoper lalu memotong ke arah ring disebut … || give and go || pick and roll || zona
+g2: Hadangan dengan badan diam untuk membebaskan teman disebut … || screen || travelling || double dribble
+g2: Serangan cepat sebelum lawan sempat bertahan disebut … || fast break || pressing || rebound
+g2: Pemain yang tidak membawa bola sebaiknya … || bergerak mencari ruang kosong || diam menunggu bola || berdiri di belakang lawan
+g2: Pick and roll paling berguna saat pembawa bola … || dijaga ketat satu lawan satu || sendirian tanpa penjaga || berada di luar lapangan
+g3: Tim memasukkan 12 dari 30 tembakan. Persentasenya … || 40% || 12% || 30%
+g3: Bola hilang turun dari 10 menjadi 4 berarti … || pengamanan bola membaik || serangan memburuk || tembakan makin banyak
+g3: Data yang paling tepat untuk menilai pola serangan adalah … || statistik sebelum dan sesudah || pendapat penonton || warna seragam
+g3: Persentase tembakan naik dari 30% ke 45%. Kenaikannya … || 15 poin persen || 75 poin persen || 45 poin persen
+g3: Video pertandingan membantu pemain … || melihat gerak dan posisi yang salah || menambah poin otomatis || mengganti wasit
+info: Statistik Serangan || 🎯:Tembakan:masuk ÷ percobaan ;; 🔁:Umpan:berhasil atau gagal ;; ⚠️:Bola hilang:makin kecil makin baik ;; 🎥:Video:bukti gerak || Data dulu, baru strategi
+flow: Mengevaluasi Pola Serangan || io:Input: rekaman dan catatan statistik pertandingan ;; p:Hitung persentase tembakan dan bola hilang ;; p:Bandingkan dengan babak sebelumnya ;; d:Apakah data membaik?|Ganti atau perbaiki pola serangan ;; p:Pertahankan dan latih pola yang berhasil ;; io:Output: keputusan strategi serangan berbasis data
+## 2
+meta: sem=1 | el=1 | emoji=⚽ | model=Teaching Games for Understanding | mode=read | tp=F.1.2
+title: Evaluasi Strategi Bertahan Futsal
+desc: Membandingkan pertahanan zona, pertahanan satu lawan satu, dan pressing dalam futsal, menilai posisi serta komunikasi pemain bertahan, dan memilih strategi bertahan sesuai situasi lawan.
+tt: Laporan evaluasi – strategi bertahan futsal
+mt: Gawang yang Terlalu Sering Kebobolan
+text: Tim futsal kelas XI-5 kebobolan 7 gol dalam dua pertandingan pertama. Semua pemain mengejar bola sehingga daerah di depan gawang kosong (data latihan).¶Guru mengenalkan dua cara bertahan. Pada [[pertahanan satu lawan satu]], setiap pemain menjaga satu lawan ke mana pun lawan bergerak. Pada [[pertahanan zona]], setiap pemain menjaga daerah tertentu dan menyerahkan lawan kepada teman saat lawan berpindah daerah.¶Tim juga berlatih [[pressing]], yaitu menekan lawan yang menguasai bola sejak di daerah lawan agar lawan cepat kehilangan bola.¶Pada pertandingan ketiga, tim memakai zona 2-2 saat lawan unggul dalam kecepatan, dan baru melakukan pressing ketika lawan menguasai bola di dekat garis samping. Kiper aktif memberi aba-aba posisi.¶Hasilnya, tim hanya kebobolan 1 gol dan merebut bola 14 kali. Strategi bertahan dinilai dari gol kemasukan, bola yang direbut, dan kerapian posisi pemain.
+focus: Pertahanan zona = setiap pemain menjaga daerah tertentu ;; Pertahanan satu lawan satu = setiap pemain menjaga satu lawan tertentu ;; Pressing = menekan lawan yang menguasai bola agar cepat kehilangan bola
+fex: Kebobolan 7 gol dalam dua laga, lalu 1 gol ;; Bola direbut 14 kali dengan zona dan pressing ;; Kiper memberi aba-aba posisi
+quiz: Penyebab tim XI-5 sering kebobolan adalah … || semua pemain mengejar bola sehingga depan gawang kosong || kiper terlalu tinggi || bola terlalu berat || lapangan terlalu kecil || Menurut teks.
+quiz: Pada pertahanan zona, setiap pemain bertanggung jawab atas … || daerah tertentu || satu lawan ke mana pun || bola saja || kiper lawan || Definisi zona.
+quiz: Pressing paling tepat dilakukan saat lawan … || menguasai bola di dekat garis samping || sedang menembak penalti || berada di bangku cadangan || meminta waktu habis || Ruang lawan sempit.
+quiz: Data yang paling menunjukkan strategi bertahan berhasil adalah … || gol kemasukan turun dan bola direbut naik || tembakan tim sendiri naik || jumlah kartu kuning naik || waktu bermain bertambah || Ukuran pertahanan.
+quiz: Peran kiper dalam pertahanan zona yang disebut dalam teks adalah … || memberi aba-aba posisi kepada teman || menggiring bola ke depan || berdiam tanpa suara || mengganti pemain || Komunikasi.
+task: Mainkan futsal mini 4 lawan 4 dua babak: babak pertama dengan satu lawan satu, babak kedua dengan zona 2-2. Catat gol kemasukan dan bola yang direbut. Tulis evaluasi strategi mana yang lebih cocok untuk timmu dan alasannya.
+disc: Kapan pertahanan satu lawan satu lebih menguntungkan daripada pertahanan zona? Berikan contoh situasi pertandingan.
+pem: Timmu berisi pemain yang tidak terlalu cepat, sedangkan lawan punya pemain penggiring bola yang sangat lincah. Strategi bertahan apa yang akan kamu usulkan dan data apa yang akan kamu pakai untuk menilainya? || Papan taktik futsal || sky(#e2f5e9,#f6fdf8) + ground(178,#6cc08a) + person(110,178,.7,#2563c9) + person(170,178,.7,#2563c9) + person(240,178,.7,#e0425a) + person(300,178,.7,#2563c9) + flags(60) + txt(200,40,"jaga daerah atau jaga orang?",18,#14306e) + txt(200,215,"pilih sesuai lawan",14,#15803d)
+lead: Bertahan bukan sekadar mengejar bola. Posisi, komunikasi, dan pilihan strategi menentukan gawang tetap aman.
+sec: Pertahanan satu lawan satu || Setiap pemain menempel satu lawan. Cocok bila pemain bertahan cepat dan kuat, tetapi melelahkan dan mudah terbuka bila satu pemain kalah duel. || Satu pemain, satu lawan
+sec: Pertahanan zona || Pemain menjaga daerah, misalnya pola 2-2 atau 1-2-1, dan saling menyerahkan lawan. Cocok untuk menutup ruang tembak dan menghemat tenaga. || Jaga ruang, serahkan lawan
+sec: Pressing dan perangkap || Pressing dilakukan serempak oleh dua pemain atau lebih di daerah sempit seperti dekat garis samping. Pressing yang tidak serempak justru membuka ruang. || Tekan bersama di ruang sempit
+sec: Menilai strategi bertahan || Catat gol kemasukan, tembakan lawan ke gawang, dan bola yang direbut. Bandingkan antarbabak untuk memilih strategi yang paling cocok dengan kemampuan tim. || Ukur dengan angka
+lkpd: Uji Dua Pola Bertahan || 90 menit || Mainkan dua babak futsal mini dengan pola bertahan berbeda. Pengamat mencatat data, lalu kelompok memilih pola terbaik dan menjelaskan alasannya. ;; Tabel data bertahan: || Gol kemasukan dan bola yang direbut || Babak;Pola bertahan;Tembakan lawan;Gol kemasukan;Bola direbut / 1;satu lawan satu;…;…;… / 2;zona 2-2;…;…;… / 3;zona dan pressing;…;…;…
+proj: Buku Taktik Bertahan Tim || Kelompok (4–5 orang) || Strategi bertahan apa yang paling cocok untuk kemampuan tim futsal kelas kita? || Buku taktik digital berisi gambar posisi, data uji coba, dan aturan komunikasi tim saat bertahan. || Amati kekuatan dan kelemahan tim. ;; Uji dua atau tiga pola bertahan. ;; Catat data setiap pola. ;; Gambar posisi pemain untuk pola terbaik. ;; Presentasikan buku taktik. || “Gawang dijaga lima orang, bukan hanya kiper.”
+game: Benteng Futsal || ⚽ || duel || Adu cepat menjawab soal pola bertahan, pressing, dan evaluasi data futsal. || Aturan dan posisi ;; Pola bertahan ;; Evaluasi bertahan
+g1: Jumlah pemain futsal di lapangan untuk setiap tim adalah … || 5 orang termasuk kiper || 6 orang || 11 orang
+g1: Bola futsal dimainkan terutama dengan … || kaki || tangan || kepala saja
+g1: Pemain yang boleh memegang bola di daerah penalti sendiri adalah … || kiper || kapten || pemain belakang
+g1: Saat bertahan, posisi badan pemain sebaiknya … || rendah dan siap bergerak || tegak dan kaku || membelakangi bola
+g1: Berbicara memberi aba-aba saat bertahan disebut … || komunikasi || pelanggaran || pressing
+g2: Pemain menjaga daerah tertentu dalam pertahanan … || zona || satu lawan satu || individu
+g2: Pemain menempel satu lawan ke mana pun dalam pertahanan … || satu lawan satu || zona || bebas
+g2: Menekan lawan pembawa bola agar cepat kehilangan bola disebut … || pressing || dribbling || passing
+g2: Pressing sebaiknya dilakukan … || serempak oleh beberapa pemain || oleh satu pemain sendirian || saat lawan menembak penalti
+g2: Pola zona 2-2 menempatkan … || dua pemain depan dan dua belakang || empat pemain sejajar || semua pemain di depan
+g3: Gol kemasukan turun dari 4 menjadi 1 menunjukkan pertahanan … || membaik || memburuk || tidak berubah
+g3: Lawan unggul kecepatan, pemain kita lambat. Pilihan yang tepat … || pertahanan zona || satu lawan satu penuh || tanpa pertahanan
+g3: Bola direbut 14 kali dibanding 6 kali berarti … || pressing lebih efektif || serangan lebih buruk || kiper lebih lelah
+g3: Data paling tepat untuk menilai pertahanan adalah … || gol kemasukan dan bola direbut || banyak penonton || warna sepatu
+g3: Pressing yang tidak serempak dapat … || membuka ruang bagi lawan || menutup semua ruang || menambah gol sendiri
+info: Pilihan Bertahan || 👤:Satu lawan satu:jaga orang ;; 🧱:Zona:jaga daerah ;; ⚡:Pressing:tekan bersama ;; 📢:Komunikasi:aba-aba kiper || Pilih sesuai lawan
+flow: Memilih Strategi Bertahan || io:Input: kemampuan tim dan pola serangan lawan ;; p:Coba pola satu lawan satu dan zona ;; p:Catat gol kemasukan dan bola direbut ;; d:Apakah lawan unggul kecepatan?|Gunakan zona dan tutup ruang ;; p:Gunakan satu lawan satu atau pressing ;; io:Output: strategi bertahan yang paling cocok
+## 3
+meta: sem=1 | el=1 | emoji=🏐 | model=Teaching Games for Understanding | mode=read | tp=F.1.3
+title: Evaluasi Servis dan Pola Serangan Bola Voli
+desc: Menilai keberhasilan servis bawah, servis atas, dan servis mengapung, menganalisis rangkaian passing, umpan, dan smash, serta memperbaiki pola serangan berdasarkan data rotasi.
+tt: Laporan evaluasi – data servis dan serangan bola voli
+mt: Servis yang Mengubah Skor
+text: Tim bola voli putri kelas XI-2 sering tertinggal di awal set karena servis mereka mudah diterima lawan. Guru meminta tim mencatat hasil 20 servis dari setiap jenis (data latihan).¶Servis bawah masuk 18 kali tetapi hanya 2 yang langsung menghasilkan poin. [[Servis atas]] masuk 15 kali dan menghasilkan 4 poin. Servis atas tanpa putaran, yang disebut [[servis mengapung]], masuk 14 kali tetapi menghasilkan 6 poin langsung karena arah bolanya sulit ditebak.¶Tim juga mencatat rangkaian serangan: passing bawah yang baik ke pengumpan, umpan ke pemain depan, lalu smash. Saat passing pertama buruk, smash sering gagal.¶Setelah merebut hak servis, pemain melakukan [[rotasi]] searah jarum jam. Data menunjukkan tim paling sering kehilangan poin pada rotasi ketika pengumpan berada di belakang dan pemain terkuat sedang di posisi servis.¶Dari data itu, tim memutuskan berlatih servis mengapung dan menyusun ulang urutan pemain. Evaluasi membantu mereka berlatih dengan tujuan yang jelas.
+focus: Servis mengapung = servis atas tanpa putaran sehingga arah bola sulit ditebak ;; Rotasi = perpindahan posisi pemain searah jarum jam setelah merebut servis ;; Rangkaian serangan = passing, umpan, dan smash yang saling terhubung
+fex: Servis bawah: 18 masuk, 2 poin langsung ;; Servis mengapung: 14 masuk, 6 poin langsung ;; Passing buruk membuat smash sering gagal
+quiz: Jenis servis yang paling sering masuk menurut data adalah … || servis bawah || servis atas || servis mengapung || servis lompat || 18 dari 20.
+quiz: Servis mengapung menghasilkan poin langsung paling banyak karena … || arah bolanya sulit ditebak || bolanya paling pelan || dilakukan dari bawah || selalu mengenai net || Tanpa putaran.
+quiz: Rotasi dalam bola voli dilakukan … || searah jarum jam setelah merebut hak servis || berlawanan jarum jam setiap poin || hanya di awal set || sesuai keinginan pelatih || Aturan rotasi.
+quiz: Smash sering gagal ketika … || passing pertama buruk || servis lawan keluar || pengumpan berada di depan || bola tidak menyentuh net || Rangkaian serangan.
+quiz: Keputusan tim setelah membaca data adalah … || berlatih servis mengapung dan menyusun ulang urutan pemain || berhenti melakukan servis atas || mengganti semua pemain || bermain tanpa pengumpan || Menurut teks.
+task: Lakukan masing-masing 10 servis bawah dan 10 servis atas. Catat servis yang masuk dan yang sulit diterima teman. Hitung persentase keberhasilan setiap jenis servis, lalu tulis jenis servis yang akan kamu pakai dalam pertandingan beserta alasannya.
+disc: Mengapa servis yang paling sering masuk belum tentu servis yang paling menguntungkan tim? Jelaskan dengan data.
+pem: Servis bawahmu hampir selalu masuk, tetapi lawan mudah menerimanya dan langsung menyerang balik. Apakah kamu tetap memakai servis bawah atau mulai mencoba servis atas? Data apa yang kamu perlukan untuk memutuskan? || Lembar catatan servis || sky(#e8f0ff,#f9fbff) + ground(180,#f2c879) + person(110,178,.75,#7c3aed) + person(290,178,.75,#2563c9) + flags(110) + starrow(200,80,1,true,1.1) + txt(200,40,"masuk saja belum cukup",18,#14306e) + txt(200,215,"hitung poin langsung",14,#7c3aed)
+lead: Bola voli adalah permainan rangkaian. Servis, passing, umpan, dan smash dinilai bersama agar latihan tepat sasaran.
+sec: Jenis servis || Servis bawah mudah masuk, servis atas lebih cepat, dan servis mengapung sulit ditebak. Setiap servis dinilai dari persentase masuk dan poin langsung yang dihasilkan. || Masuk dan menyulitkan
+sec: Rangkaian passing, umpan, smash || Passing bawah diarahkan ke pengumpan, umpan dibuat tinggi di dekat net, dan smash dipukul dari atas. Kesalahan di awal rangkaian menurunkan peluang di akhir. || Awal yang baik, akhir yang tajam
+sec: Rotasi dan posisi || Enam pemain berotasi searah jarum jam setiap tim merebut hak servis. Urutan pemain dirancang agar selalu ada penyerang kuat di depan. || Urutan menentukan kekuatan
+sec: Evaluasi dengan data || Catat servis masuk, poin langsung, passing yang sampai ke pengumpan, dan smash yang berhasil. Bandingkan antarrotasi untuk menemukan titik lemah tim. || Temukan rotasi terlemah
+lkpd: Data Servis dan Serangan || 90 menit || Setiap anggota melakukan 10 servis dari tiga jenis. Pencatat merekam hasilnya, lalu kelompok menghitung persentase dan memilih servis andalan tim. ;; Tabel data servis: || Persentase servis masuk dan poin langsung || Jenis servis;Percobaan;Masuk;Poin langsung;Persentase masuk / Servis bawah;10;…;…;… / Servis atas;10;…;…;… / Servis mengapung;10;…;…;…
+proj: Peta Rotasi Tim Voli || Kelompok (6 orang) || Bagaimana urutan rotasi dan jenis servis yang paling menguntungkan tim voli kelas kita? || Peta rotasi bergambar dengan data poin per rotasi dan rencana latihan dua pekan. || Rekam satu set pertandingan. ;; Catat poin menang dan kalah di setiap rotasi. ;; Temukan rotasi terlemah. ;; Susun ulang urutan pemain dan jenis servis. ;; Uji dan presentasikan hasilnya. || “Satu servis tajam bisa mengubah irama satu set.”
+game: Net Cerdas || 🏐 || escape || Buka pintu demi pintu dengan menjawab soal servis, rotasi, dan rangkaian serangan bola voli. || Servis dan aturan ;; Rangkaian serangan ;; Evaluasi data
+g1: Jumlah pemain bola voli di lapangan untuk setiap tim adalah … || 6 orang || 5 orang || 7 orang
+g1: Banyak sentuhan maksimal satu tim sebelum bola diseberangkan adalah … || 3 kali || 2 kali || 4 kali
+g1: Servis yang dipukul dari bawah setinggi pinggang disebut servis … || bawah || atas || lompat
+g1: Set pertama sampai keempat dimenangkan tim yang mencapai … || 25 poin dengan selisih 2 || 15 poin || 21 poin tanpa selisih
+g1: Passing bawah dilakukan dengan … || kedua lengan yang dirapatkan || satu jari || telapak kaki
+g2: Pemain yang bertugas mengumpan bola untuk smash disebut … || pengumpan (tosser) || libero || wasit
+g2: Rotasi dilakukan saat tim … || merebut hak servis dari lawan || kehilangan servis || meminta waktu
+g2: Arah rotasi pemain bola voli adalah … || searah jarum jam || berlawanan jarum jam || bebas
+g2: Smash biasanya dilakukan oleh pemain … || depan || belakang || cadangan
+g2: Rangkaian serangan yang benar adalah … || passing, umpan, smash || smash, passing, umpan || umpan, servis, passing
+g3: Servis masuk 14 dari 20. Persentasenya … || 70% || 14% || 60%
+g3: Servis bawah 18 masuk tetapi 2 poin langsung; servis mengapung 14 masuk dan 6 poin. Yang lebih menyulitkan lawan … || servis mengapung || servis bawah || keduanya sama
+g3: Tim kalah poin terbanyak pada satu rotasi. Langkah evaluasi tepat … || menyusun ulang urutan pemain || berhenti servis || mengganti bola
+g3: Passing yang tidak sampai ke pengumpan menyebabkan … || serangan sulit dibangun || poin otomatis || rotasi berhenti
+g3: Data terbaik untuk menilai servis adalah … || persentase masuk dan poin langsung || tinggi pemain || warna bola
+info: Data Bola Voli || 🎯:Servis:masuk dan poin ;; 🙌:Passing:sampai ke pengumpan ;; 💥:Smash:berhasil atau gagal ;; 🔄:Rotasi:titik lemah || Latih yang datanya lemah
+flow: Mengevaluasi Pola Serangan Voli || io:Input: catatan servis, passing, dan smash per rotasi ;; p:Hitung persentase setiap teknik ;; p:Bandingkan poin di setiap rotasi ;; d:Ada rotasi yang sering kalah?|Susun ulang urutan atau ganti jenis servis ;; p:Pertahankan pola dan latih teknik terlemah ;; io:Output: rencana latihan dan urutan rotasi baru
+## 4
+meta: sem=1 | el=1 | emoji=🏃 | model=Problem Based Learning | mode=read | tp=F.1.4
+title: Evaluasi Lari Jarak Menengah dan Estafet
+desc: Mengevaluasi teknik langkah, irama napas, dan pembagian kecepatan pada lari 800 meter, serta menilai teknik pergantian tongkat estafet 4 × 100 meter di zona pergantian.
+tt: Laporan evaluasi – catatan waktu lari dan estafet
+mt: Delapan Ratus Meter yang Lebih Cepat
+text: Rani, siswi kelas XI-1, berlari 800 meter dalam waktu 3 menit 40 detik. Catatan waktunya setiap 200 meter adalah 45, 55, 60, dan 60 detik (data latihan). Ia berlari terlalu cepat di awal sehingga kehabisan tenaga.¶Pelatih mengenalkan [[pacing]], yaitu pengaturan kecepatan agar tenaga cukup sampai garis akhir. Rani berlatih dengan target 52 detik setiap 200 meter dan napas yang berirama.¶Dua pekan kemudian, waktunya menjadi 3 menit 29 detik dengan catatan 52, 53, 52, dan 52 detik. Kecepatannya lebih merata dan ia masih mampu mempercepat di akhir.¶Tim estafet 4 × 100 meter kelasnya juga dievaluasi. Tongkat harus berpindah tangan di dalam [[zona pergantian]] sepanjang 30 meter. Dalam uji coba, tongkat dua kali terjatuh karena penerima mulai berlari terlambat.¶Tim memasang tanda di lintasan sebagai titik mulai lari penerima dan memakai pergantian tanpa melihat ke belakang. Waktu tim turun dari 58,4 menjadi 55,9 detik.
+focus: Pacing = pengaturan kecepatan agar tenaga cukup sampai garis akhir ;; Zona pergantian = daerah sepanjang 30 meter tempat tongkat estafet harus berpindah tangan ;; Pergantian tanpa melihat = penerima berlari tanpa menoleh dan menerima tongkat dengan tangan yang dijulurkan ke belakang
+fex: Waktu per 200 m: 45, 55, 60, 60 detik ;; Setelah pacing: 52, 53, 52, 52 detik ;; Estafet turun dari 58,4 ke 55,9 detik
+quiz: Penyebab Rani kehabisan tenaga adalah … || berlari terlalu cepat di awal || sepatunya terlalu ringan || lintasannya basah || ia berlari terlalu pelan di awal || Menurut data 45 detik.
+quiz: Waktu 800 meter Rani setelah berlatih pacing adalah … || 3 menit 29 detik || 3 menit 40 detik || 3 menit 52 detik || 3 menit 20 detik || 52 + 53 + 52 + 52 = 209 detik.
+quiz: Panjang zona pergantian estafet menurut teks adalah … || 30 meter || 20 meter || 10 meter || 50 meter || Menurut teks.
+quiz: Tongkat terjatuh dalam uji coba karena … || penerima mulai berlari terlambat || pelari terlalu cepat di tikungan || tongkatnya terlalu panjang || garis start salah || Menurut teks.
+quiz: Selisih waktu estafet sebelum dan sesudah perbaikan adalah … || 2,5 detik || 3,5 detik || 1,5 detik || 2,9 detik || 58,4 − 55,9.
+task: Lari 800 meter bersama pasangan yang mencatat waktumu setiap 200 meter. Hitung selisih tercepat dan terlambat. Rancang target pacing untuk percobaan berikutnya, lakukan, lalu bandingkan kedua catatan waktu.
+disc: Mengapa berlari secepat-cepatnya sejak awal tidak selalu menghasilkan waktu 800 meter terbaik?
+pem: Kamu selalu memimpin di 200 meter pertama lari 800 meter, tetapi disalip teman di 200 meter terakhir. Apa yang perlu kamu catat dan ubah agar hasilmu membaik? || Catatan waktu di lintasan || sky(#fff1e0,#fffaf3) + ground(182,#d96c4a) + person(110,180,.7,#f59e0b) + person(200,180,.7,#2563c9) + person(290,180,.7,#16a34a) + starrow(200,92,1,true,1.1) + txt(200,40,"atur tenaga, atur napas",18,#14306e) + txt(200,215,"catat waktu tiap 200 meter",14,#c2410c)
+lead: Kecepatan bukan satu-satunya kunci. Teknik, irama, dan pembagian tenaga menentukan hasil lari jarak menengah dan estafet.
+sec: Teknik lari jarak menengah || Badan sedikit condong ke depan, langkah ringan dengan pendaratan pada bagian depan telapak kaki, dan lengan diayun rileks. Napas diatur berirama, misalnya dua langkah tarik dan dua langkah buang. || Rileks dan berirama
+sec: Pacing dan catatan waktu || Catatan waktu setiap 200 meter menunjukkan cara pelari membagi tenaga. Waktu yang merata biasanya lebih baik daripada start terlalu cepat lalu melambat. || Merata lebih hemat
+sec: Teknik pergantian tongkat || Penerima mulai berlari saat pemberi melewati tanda, lalu menjulurkan tangan ke belakang tanpa menoleh. Pemberi memberi aba-aba dan menyerahkan tongkat dengan gerak dari bawah ke atas atau dari atas ke bawah. || Tanda, aba-aba, serahkan
+sec: Evaluasi kinerja lari || Bandingkan waktu sebelum dan sesudah latihan, banyak kegagalan pergantian, dan perasaan lelah. Perbaikan kecil yang terukur lebih bermakna daripada tebakan. || Ukur sebelum dan sesudah
+lkpd: Catatan Pacing 800 Meter || 90 menit || Berlari 800 meter berpasangan dengan pencatat. Catat waktu setiap 200 meter dua kali: sebelum dan sesudah memakai target pacing. ;; Tabel catatan waktu: || Pembagian kecepatan dan total waktu || Percobaan;200 m pertama;200 m kedua;200 m ketiga;200 m keempat;Total / Tanpa target;…;…;…;…;… / Dengan target;…;…;…;…;…
+proj: Rencana Latihan Lari Kelas || Kelompok (4 orang) || Bagaimana rencana latihan yang membuat catatan waktu 800 meter dan estafet kelas kita membaik dalam empat pekan? || Rencana latihan empat pekan beserta grafik catatan waktu awal dan akhir. || Ukur waktu awal 800 meter dan estafet. ;; Tentukan target pacing dan tanda pergantian. ;; Jalankan latihan empat pekan. ;; Catat waktu setiap pekan dalam grafik. ;; Evaluasi dan presentasikan hasilnya. || “Lari yang cerdas adalah lari yang terukur.”
+game: Lintasan Tempo || 🏃 || rocket || Luncurkan roket dengan menjawab soal teknik lari, pacing, dan estafet. || Teknik lari ;; Pacing ;; Estafet
+g1: Lari 800 meter termasuk lari jarak … || menengah || pendek || jauh
+g1: Pendaratan kaki yang tepat pada lari jarak menengah adalah bagian … || depan telapak kaki || tumit saja || sisi luar kaki
+g1: Posisi badan saat lari jarak menengah adalah … || sedikit condong ke depan || condong ke belakang || membungkuk sekali
+g1: Ayunan lengan yang baik saat berlari adalah … || rileks searah lari || kaku di samping badan || menyilang di depan dada
+g1: Pernapasan saat lari jarak menengah sebaiknya … || berirama || ditahan lama || tidak teratur
+g2: Pengaturan kecepatan agar tenaga cukup disebut … || pacing || sprint || start jongkok
+g2: Waktu per 200 m: 45, 55, 60, 60. Polanya … || terlalu cepat di awal || merata || makin cepat
+g2: Waktu per 200 m: 52, 53, 52, 52. Polanya … || merata || melambat tajam || tidak teratur
+g2: Lari estafet 4 × 100 meter dilakukan oleh … || 4 pelari || 2 pelari || 8 pelari
+g2: Tongkat estafet harus berpindah tangan di … || zona pergantian || garis start || tikungan bebas
+g3: Waktu 800 m 3 menit 40 detik sama dengan … || 220 detik || 340 detik || 240 detik
+g3: Waktu turun dari 220 ke 209 detik. Peningkatannya … || 11 detik || 9 detik || 29 detik
+g3: Tongkat sering jatuh karena penerima terlambat. Perbaikannya … || memasang tanda titik mulai lari || mengganti tongkat || berlari mundur
+g3: Penerima tongkat pada pergantian tanpa melihat … || menjulurkan tangan ke belakang tanpa menoleh || berhenti lalu menoleh || berlari ke arah pemberi
+g3: Data terbaik untuk menilai pacing adalah … || waktu setiap 200 meter || warna sepatu || jumlah penonton
+info: Lari Terukur || ⏱️:Split:waktu per 200 m ;; 🫁:Napas:berirama ;; 🪄:Tongkat:zona 30 m ;; 📈:Evaluasi:sebelum-sesudah || Merata, rileks, terukur
+flow: Mengevaluasi Lari 800 Meter || io:Input: catatan waktu setiap 200 meter ;; p:Bandingkan waktu setiap bagian ;; p:Temukan bagian paling lambat ;; d:Apakah awal jauh lebih cepat daripada akhir?|Tetapkan target pacing yang merata ;; p:Pertahankan pola dan latih daya tahan ;; io:Output: target pacing untuk lari berikutnya
+## 5
+meta: sem=1 | el=1 | emoji=🥋 | model=Project Based Learning | mode=read | tp=F.1.5
+title: Evaluasi Rangkaian Gerak Pencak Silat
+desc: Menilai ketepatan sikap pasang, langkah, pukulan, tendangan, dan tangkisan dalam rangkaian jurus seni tunggal pencak silat, serta menilai kebenaran, kemantapan, dan penghayatan gerak dengan rubrik dan video.
+tt: Laporan evaluasi – penilaian rangkaian jurus dengan rubrik
+mt: Jurus yang Direkam Ulang
+text: Kelompok pencak silat kelas XI-4 menyiapkan penampilan seni tunggal untuk pentas budaya sekolah. Mereka merekam rangkaian jurus dengan ponsel dari depan dan samping.¶Saat menonton rekaman, mereka menilai tiga aspek. Pertama, kebenaran gerak: apakah urutan dan bentuk pukulan, tendangan, dan tangkisan sesuai jurus. Kedua, [[kemantapan]]: apakah kuda-kuda kokoh dan gerak bertenaga. Ketiga, [[penghayatan]]: apakah ekspresi dan pandangan mata sesuai makna jurus.¶Rekaman menunjukkan kuda-kuda Dimas goyah setiap kali berpindah dari [[sikap pasang]] ke tendangan samping. Pandangan Sari sering turun ke lantai sehingga gerak terlihat ragu.¶Mereka menyusun rubrik skor 1–4 untuk setiap aspek dan saling menilai. Dimas berlatih kekuatan tungkai dan perpindahan berat badan, sedangkan Sari berlatih menatap arah serangan.¶Pada rekaman kedua, rata-rata skor kelompok naik dari 2,4 menjadi 3,3. Pencak silat yang diakui UNESCO sebagai warisan budaya takbenda sejak 2019 kini juga mereka pelajari dengan cara mengevaluasi geraknya sendiri.
+focus: Sikap pasang = sikap siap yang menyatukan kuda-kuda dan posisi tangan ;; Kemantapan = kekokohan kuda-kuda dan ketegasan gerak ;; Penghayatan = ekspresi dan keyakinan gerak sesuai makna jurus
+fex: Kuda-kuda goyah saat berpindah ke tendangan ;; Pandangan turun membuat gerak tampak ragu ;; Skor rata-rata naik dari 2,4 ke 3,3
+quiz: Tiga aspek yang dinilai kelompok adalah … || kebenaran, kemantapan, dan penghayatan || kecepatan, jarak, dan tinggi || warna, kostum, dan musik || jumlah penonton, waktu, dan tempat || Menurut teks.
+quiz: Masalah gerak Dimas menurut rekaman adalah … || kuda-kuda goyah saat berpindah ke tendangan || pandangan turun ke lantai || urutan jurus terbalik || tidak memakai seragam || Menurut teks.
+quiz: Latihan yang tepat untuk masalah Dimas adalah … || kekuatan tungkai dan perpindahan berat badan || menatap arah serangan || menghafal musik || mempercepat pukulan saja || Sesuai penyebab.
+quiz: Rekaman dari depan dan samping berguna untuk … || melihat bentuk gerak dari dua arah || menambah durasi jurus || mengganti penilai || mempercantik video || Evaluasi gerak.
+quiz: Pencak silat diakui UNESCO sebagai warisan budaya takbenda pada tahun … || 2019 || 2009 || 2015 || 2021 || Menurut teks.
+task: Rekam rangkaian jurus yang kamu kuasai dari depan dan samping. Nilai dirimu dengan rubrik kebenaran, kemantapan, dan penghayatan (skor 1–4). Pilih satu gerak dengan skor terendah, latih selama satu pekan, lalu rekam ulang dan bandingkan.
+disc: Mengapa penghayatan ikut dinilai dalam seni pencak silat, padahal yang terlihat hanya gerak tubuh?
+pem: Rangkaian jurusmu sudah hafal urutannya, tetapi teman berkata gerakanmu tampak lemah dan ragu. Bagaimana cara membuktikan dan memperbaiki penilaian itu secara adil? || Rekaman jurus di ponsel || sky(#fdf0e6,#fffaf5) + ground(180,#b45309) + person(150,178,.8,#111827) + person(260,178,.8,#b91c1c) + flags(100) + txt(200,40,"kokoh, tegas, berjiwa",18,#14306e) + txt(200,215,"rekam, nilai, perbaiki",14,#b91c1c)
+lead: Rangkaian jurus yang baik bukan hanya hafal, tetapi juga benar, mantap, dan dihayati. Rubrik dan video membantu menilainya dengan adil.
+sec: Unsur gerak dasar || Kuda-kuda, sikap pasang, pola langkah, pukulan, tendangan, tangkisan, dan elakan menjadi bahan rangkaian jurus. Setiap unsur dinilai bentuk dan arahnya. || Bentuk dan arah tepat
+sec: Kebenaran dan kemantapan || Kebenaran dinilai dari urutan dan bentuk gerak. Kemantapan dinilai dari kuda-kuda yang kokoh, keseimbangan, dan tenaga yang tersalur ke ujung gerak. || Benar lalu mantap
+sec: Penghayatan dan stamina || Pandangan mata mengikuti arah serangan, ekspresi tegas, dan napas teratur menjaga gerak tetap kuat sampai akhir rangkaian. || Mata dan napas ikut bergerak
+sec: Menilai dengan rubrik dan video || Rubrik skor 1–4 untuk setiap aspek membuat penilaian lebih adil. Video memungkinkan murid melihat ulang dan membandingkan rekaman awal dan akhir. || Adil karena terukur
+lkpd: Rubrik Rangkaian Jurus || 90 menit || Peragakan rangkaian jurus berpasangan. Penilai mengisi rubrik untuk setiap aspek, lalu pasangan berdiskusi tentang gerak yang perlu diperbaiki. ;; Tabel penilaian jurus: || Skor kebenaran, kemantapan, dan penghayatan || Aspek;Skor awal (1–4);Catatan gerak;Skor akhir (1–4) / Kebenaran gerak;…;…;… / Kemantapan;…;…;… / Penghayatan;…;…;…
+proj: Pentas Jurus Berbasis Evaluasi || Kelompok (3–4 orang) || Bagaimana menampilkan rangkaian jurus pencak silat yang benar, mantap, dan dihayati untuk pentas budaya sekolah? || Video penampilan rangkaian jurus disertai lembar rubrik awal dan akhir serta refleksi kelompok. || Pilih rangkaian jurus yang akan ditampilkan. ;; Rekam penampilan awal dan isi rubrik. ;; Latih gerak dengan skor terendah. ;; Rekam penampilan akhir. ;; Tampilkan di pentas dan presentasikan perubahan skor. || “Silat menjaga diri, menjaga budaya, menjaga sesama.”
+game: Jurus Bertingkat || 🥋 || escape || Buka gerbang perguruan dengan menjawab soal unsur gerak, rubrik, dan evaluasi pencak silat. || Unsur gerak ;; Aspek penilaian ;; Evaluasi rekaman
+g1: Sikap kaki yang menjadi tumpuan dalam pencak silat disebut … || kuda-kuda || elakan || guling
+g1: Gerak menahan serangan lawan dengan lengan disebut … || tangkisan || tendangan || bantingan
+g1: Gerak menghindari serangan dengan memindahkan badan disebut … || elakan || pukulan || kuncian
+g1: Sikap siap yang menyatukan kuda-kuda dan posisi tangan disebut … || sikap pasang || sikap hormat || sikap lilin
+g1: Pola langkah berbentuk huruf L, S, atau Z melatih … || perpindahan posisi || kekuatan genggaman || kelenturan jari
+g2: Aspek yang menilai urutan dan bentuk gerak disebut … || kebenaran || penghayatan || stamina
+g2: Aspek yang menilai kekokohan kuda-kuda disebut … || kemantapan || kebenaran || kostum
+g2: Ekspresi dan pandangan mata termasuk aspek … || penghayatan || kemantapan || kecepatan
+g2: Pandangan mata yang tepat saat menyerang adalah … || mengikuti arah serangan || menatap lantai || menatap penonton
+g2: Napas yang teratur membantu menjaga … || stamina sampai akhir jurus || warna seragam || urutan musik
+g3: Skor naik dari 2,4 menjadi 3,3. Kenaikannya … || 0,9 || 1,1 || 0,7
+g3: Kuda-kuda goyah saat menendang. Latihan yang tepat … || kekuatan tungkai dan keseimbangan || ekspresi wajah || menghafal urutan
+g3: Rekaman dari dua arah membantu … || melihat bentuk gerak lebih lengkap || mempercepat jurus || menambah nilai otomatis
+g3: Penilaian dengan rubrik dianggap adil karena … || kriterianya jelas dan sama || penilainya teman dekat || nilainya selalu tinggi
+g3: Pandangan sering turun ke lantai menunjukkan aspek … perlu diperbaiki || penghayatan || kebenaran || stamina
+info: Menilai Jurus || ✅:Kebenaran:urutan dan bentuk ;; 🪨:Kemantapan:kuda-kuda kokoh ;; 👁️:Penghayatan:mata dan ekspresi ;; 🎥:Video:rekam ulang || Benar, mantap, berjiwa
+flow: Mengevaluasi Rangkaian Jurus || io:Input: rekaman rangkaian jurus dari dua arah ;; p:Nilai setiap aspek dengan rubrik 1–4 ;; p:Temukan gerak dengan skor terendah ;; d:Apakah penyebabnya kekuatan atau keseimbangan?|Latih kekuatan tungkai dan perpindahan berat ;; p:Latih pandangan, ekspresi, dan napas ;; io:Output: rekaman akhir dengan skor yang meningkat
+## 6
+meta: sem=1 | el=2 | emoji=🤝 | model=Sport Education Model | mode=read | tp=F.2.1
+title: Fair Play dan Perilaku Etis dalam Pertandingan
+desc: Mengamati perilaku sportif dan tidak sportif dalam turnamen kelas, menghubungkannya dengan hasil tim, serta merefleksikan pengaruh perilaku etis terhadap capaian aktivitas jasmani bagi individu dan kelompok.
+tt: Refleksi – catatan fair play turnamen kelas
+mt: Kartu Hijau di Turnamen Kelas
+text: OSIS SMA Negeri 4 Kota Ternate menggelar turnamen futsal antarkelas dengan aturan tambahan: setiap tim mendapat poin [[fair play]] dari wasit dan pengamat. Poin itu dijumlahkan dengan poin pertandingan untuk menentukan juara umum.¶Pengamat mencatat perilaku sportif seperti membantu lawan yang terjatuh, mengakui bola keluar, dan menyalami wasit. Perilaku tidak sportif seperti memprotes keras, pura-pura cedera, dan mengejek lawan juga dicatat.¶Tim XI-6 menerima 9 catatan protes di dua pertandingan awal. Setelah setiap protes, pemain mereka sering kehilangan konsentrasi dan kebobolan dalam dua menit berikutnya (data latihan).¶Kapten tim mengajak teman membuat [[kesepakatan tim]]: hanya kapten yang berbicara kepada wasit, dan setiap pemain memberi semangat setelah kesalahan teman. Wasit memberi mereka [[kartu hijau]] sebagai tanda apresiasi perilaku sportif.¶Pada pertandingan berikutnya, catatan protes turun menjadi 1 dan tim lebih fokus. Mereka menyadari bahwa perilaku etis tidak hanya membuat pertandingan menyenangkan, tetapi juga menjaga kinerja tim.
+focus: Fair play = bermain jujur, adil, dan menghormati aturan, lawan, serta wasit ;; Kesepakatan tim = aturan perilaku yang disusun dan ditaati bersama anggota tim ;; Perilaku etis = tindakan yang sesuai nilai kejujuran, hormat, dan tanggung jawab
+fex: 9 catatan protes, lalu turun menjadi 1 ;; Kebobolan sering terjadi setelah protes ;; Hanya kapten berbicara kepada wasit
+quiz: Poin juara umum dalam turnamen dihitung dari … || poin pertandingan dan poin fair play || jumlah gol saja || banyak penonton || kostum tim || Menurut teks.
+quiz: Contoh perilaku sportif yang dicatat pengamat adalah … || mengakui bola keluar || pura-pura cedera || mengejek lawan || memprotes keras || Menurut teks.
+quiz: Dampak protes pada tim XI-6 menurut data adalah … || pemain kehilangan konsentrasi dan sering kebobolan || tim makin banyak mencetak gol || wasit mengubah keputusan || pertandingan dihentikan || Menurut teks.
+quiz: Isi kesepakatan tim XI-6 adalah … || hanya kapten yang berbicara kepada wasit || semua pemain boleh memprotes || pemain cadangan memimpin tim || pemain tidak boleh berbicara sama sekali || Menurut teks.
+quiz: Kesimpulan tim XI-6 tentang perilaku etis adalah … || perilaku etis menjaga kinerja tim || perilaku etis memperlambat permainan || sportivitas hanya penting untuk wasit || protes selalu menguntungkan || Menurut teks.
+task: Amati satu pertandingan di sekolah atau di video. Catat minimal lima perilaku sportif dan tidak sportif beserta menitnya. Jelaskan pengaruh setiap perilaku terhadap konsentrasi pemain dan hasil pertandingan.
+disc: Apakah kemenangan yang diraih dengan cara tidak jujur tetap berharga? Jelaskan pengaruhnya bagi pemain, tim, dan penonton.
+pem: Temanmu sengaja menjatuhkan diri agar timmu mendapat tendangan bebas, dan timmu akhirnya menang. Bagaimana kamu menilai kemenangan itu dan apa yang akan kamu katakan kepada temanmu? || Lembar pengamatan fair play || sky(#eaf7ee,#f8fdf9) + ground(178,#7ccf95) + person(140,178,.75,#2563c9) + person(260,178,.75,#e0425a) + heart(200,110,1,#16a34a) + txt(200,40,"menang dengan jujur",18,#14306e) + txt(200,215,"hormati lawan dan wasit",14,#15803d)
+lead: Fair play bukan hanya aturan tertulis. Perilaku etis memengaruhi suasana, konsentrasi, dan hasil pertandingan.
+sec: Makna fair play || Fair play berarti menaati aturan, bermain jujur, menghormati lawan, wasit, dan penonton, serta menerima hasil dengan lapang dada. || Jujur dan hormat
+sec: Perilaku sportif dan tidak sportif || Membantu lawan, mengakui kesalahan, dan memberi semangat termasuk sportif. Protes berlebihan, pura-pura cedera, dan mengejek termasuk tidak sportif. || Kenali dan catat
+sec: Pengaruh etika pada kinerja || Pemain yang sibuk memprotes mudah kehilangan konsentrasi. Tim yang saling menghargai lebih tenang, kompak, dan mampu bangkit setelah tertinggal. || Tenang membuat fokus
+sec: Refleksi perilaku etis || Refleksi dilakukan dengan data pengamatan dan pertanyaan seperti: apa yang kulakukan, apa dampaknya, dan apa yang akan kuubah. || Data lalu refleksi
+lkpd: Lembar Pengamatan Fair Play || 90 menit || Saat turnamen kelas, setiap kelompok mengamati satu tim. Catat perilaku sportif dan tidak sportif beserta dampaknya, lalu tulis refleksi bersama. ;; Tabel pengamatan: || Perilaku dan dampaknya bagi tim || Menit;Perilaku;Sportif atau tidak;Dampak yang terlihat / …;…;…;… / …;…;…;… / …;…;…;…
+proj: Turnamen Kelas Berpoin Fair Play || Kelompok peran (kapten, wasit, pencatat, publikasi) || Bagaimana merancang turnamen kelas yang menghargai perilaku sportif sama pentingnya dengan kemenangan? || Pedoman turnamen, lembar poin fair play, dan laporan refleksi setelah turnamen. || Susun aturan dan poin fair play. ;; Bagi peran pemain, wasit, dan pencatat. ;; Jalankan turnamen kelas. ;; Hitung poin pertandingan dan fair play. ;; Tulis refleksi dan umumkan juara fair play. || “Kemenangan sejati lahir dari permainan yang jujur.”
+game: Arena Sportif || 🤝 || duel || Adu cepat menilai perilaku sportif, aturan, dan dampak etika dalam pertandingan. || Mengenal fair play ;; Menilai perilaku ;; Refleksi etis
+g1: Bermain jujur dan menghormati aturan disebut … || fair play || pressing || offside
+g1: Menyalami lawan setelah pertandingan termasuk perilaku … || sportif || curang || pasif
+g1: Pura-pura cedera untuk mendapat keuntungan termasuk … || tidak sportif || sportif || taktik sah
+g1: Pemimpin tim di lapangan disebut … || kapten || wasit || pencatat
+g1: Orang yang memimpin dan menegakkan aturan pertandingan adalah … || wasit || kapten || penonton
+g2: Mengakui bola menyentuh tangan sendiri adalah contoh … || kejujuran || kecurangan || kelalaian
+g2: Mengejek lawan yang kalah termasuk … || tidak menghormati lawan || bentuk semangat || taktik bertahan
+g2: Membantu lawan yang terjatuh menunjukkan sikap … || peduli || lemah || curang
+g2: Menerima keputusan wasit dengan tenang menunjukkan … || sportivitas || kekalahan || ketakutan
+g2: Kesepakatan tim tentang perilaku sebaiknya disusun … || bersama oleh anggota tim || oleh penonton || oleh tim lawan
+g3: Protes 9 kali turun menjadi 1 kali. Artinya … || perilaku tim membaik || tim makin kalah || wasit berganti
+g3: Setelah protes, tim sering kebobolan. Penyebab yang mungkin … || konsentrasi terganggu || bola terlalu ringan || lapangan sempit
+g3: Kemenangan dengan cara curang membuat … || kepercayaan dan rasa hormat hilang || tim lebih dihargai || aturan tidak penting
+g3: Refleksi etis yang baik dimulai dari … || data perilaku yang diamati || tebakan || nilai rapor
+g3: Poin fair play dalam turnamen bertujuan … || menghargai perilaku sportif || menambah gol || menghukum penonton
+info: Fair Play || ⚖️:Jujur:akui kesalahan ;; 🙏:Hormat:lawan dan wasit ;; 🧠:Fokus:tenang setelah salah ;; 🟩:Kartu hijau:apresiasi || Menang dengan martabat
+flow: Merefleksikan Perilaku Etis || io:Input: catatan perilaku selama pertandingan ;; p:Kelompokkan perilaku sportif dan tidak sportif ;; p:Hubungkan perilaku dengan kejadian setelahnya ;; d:Apakah ada perilaku yang merugikan tim?|Susun kesepakatan tim yang baru ;; p:Pertahankan perilaku sportif yang ada ;; io:Output: refleksi dan komitmen perilaku etis

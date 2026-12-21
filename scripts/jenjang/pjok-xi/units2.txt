@@ -1,0 +1,252 @@
+## 7
+meta: sem=2 | el=2 | emoji=🤾 | model=Sport Education Model | mode=read | tp=F.2.2
+title: Kepemimpinan dan Keputusan Tim dalam Bola Tangan
+desc: Menjalankan peran kapten, pelatih, dan pencatat dalam permainan bola tangan, membandingkan cara mengambil keputusan tim, serta menilai pengaruh kepemimpinan dan kolaborasi terhadap hasil pertandingan.
+tt: Laporan evaluasi – catatan keputusan tim bola tangan
+mt: Satu Menit yang Mengubah Permainan
+text: Dalam musim kompetisi bola tangan kelas, setiap tim memiliki kapten, pelatih murid, dan pencatat. Bola tangan dimainkan oleh tujuh pemain, termasuk penjaga gawang, dan pemain hanya boleh melangkah paling banyak tiga langkah sambil memegang bola.¶Pada babak pertama, tim XI-1 tertinggal 4–9. Lawan selalu menutup pemain penembak terbaik mereka. Pencatat menunjukkan bahwa 8 dari 12 serangan tim berakhir dengan bola direbut (data latihan).¶Kapten meminta [[jeda waktu]] selama satu menit. Pelatih murid menunjukkan data, lalu tim berdiskusi singkat. Mereka memutuskan memindahkan bola lebih cepat ke sayap dan memakai penembak lain sebagai umpan tipuan.¶Keputusan itu diambil dengan [[musyawarah singkat]]: setiap pemain boleh mengusulkan satu ide dalam sepuluh detik, lalu kapten memilih. Cara ini menunjukkan [[kepemimpinan]] yang mendengar dan bertindak cepat.¶Di babak kedua, tim XI-1 mencetak 8 gol dan hanya kebobolan 3 gol sehingga skor akhir 12–12. Setelah pertandingan, tim mengevaluasi cara mengambil keputusan, bukan hanya skor akhir.
+focus: Jeda waktu = waktu singkat yang diminta tim untuk membahas strategi saat pertandingan ;; Kepemimpinan = kemampuan mengarahkan, mendengar, dan menggerakkan anggota tim ;; Kolaborasi = kerja sama setiap anggota sesuai peran untuk tujuan tim
+fex: Tertinggal 4–9 di babak pertama ;; 8 dari 12 serangan berakhir bola direbut ;; Skor akhir 12–12 setelah keputusan baru
+quiz: Banyak pemain bola tangan di lapangan untuk setiap tim adalah … || tujuh termasuk penjaga gawang || enam tanpa penjaga gawang || lima termasuk penjaga gawang || sebelas pemain || Menurut teks.
+quiz: Masalah utama tim XI-1 di babak pertama adalah … || penembak terbaik selalu ditutup lawan || penjaga gawang cedera || bola terlalu kecil || pemain tidak hafal aturan || Menurut teks.
+quiz: Keputusan tim saat jeda waktu adalah … || memindahkan bola lebih cepat ke sayap dan memakai umpan tipuan || bertahan di daerah sendiri sepanjang babak || mengganti semua pemain || meminta wasit mengubah aturan || Menurut teks.
+quiz: Cara mengambil keputusan tim XI-1 disebut … || musyawarah singkat lalu kapten memilih || undian koin || keputusan penonton || pelatih lawan memilih || Menurut teks.
+quiz: Skor babak kedua tim XI-1 adalah … || mencetak 8 dan kebobolan 3 || mencetak 4 dan kebobolan 9 || mencetak 12 dan kebobolan 12 || mencetak 3 dan kebobolan 8 || 12 − 4 dan 12 − 9.
+task: Dalam satu permainan bola tangan mini, bergiliranlah menjadi kapten selama lima menit. Catat satu keputusan yang kamu ambil, cara mengambilnya, dan dampaknya pada tim. Tulis evaluasi diri tentang kepemimpinanmu.
+disc: Mana yang lebih baik dalam pertandingan: keputusan cepat oleh kapten atau diskusi seluruh anggota tim? Kapan masing-masing cocok dipakai?
+pem: Timmu tertinggal jauh dan semua pemain saling menyalahkan. Kamu adalah kapten dan punya satu menit jeda waktu. Apa yang akan kamu lakukan agar tim bisa mengambil keputusan bersama dengan cepat? || Papan strategi saat jeda waktu || sky(#eef2ff,#fafbff) + ground(178,#93c5fd) + person(130,178,.75,#1d4ed8) + person(200,178,.8,#f59e0b) + person(270,178,.75,#1d4ed8) + starrow(200,88,1,true,1.1) + txt(200,40,"dengar, putuskan, bergerak",18,#14306e) + txt(200,215,"satu menit, satu rencana",14,#1d4ed8)
+lead: Tim yang hebat tidak hanya terampil bergerak, tetapi juga mampu mengambil keputusan bersama dengan cepat dan tepat.
+sec: Aturan pokok bola tangan || Setiap tim terdiri atas tujuh pemain di lapangan. Pemain boleh melangkah paling banyak tiga langkah dan memegang bola paling lama tiga detik. Hanya penjaga gawang yang boleh berada di daerah gawang. || Tiga langkah, tiga detik
+sec: Peran dalam tim || Kapten memimpin di lapangan, pelatih murid membaca data, pencatat mencatat statistik, dan setiap pemain menjalankan tugas posisinya. Peran yang jelas mempercepat keputusan. || Setiap orang punya tugas
+sec: Cara mengambil keputusan || Keputusan dapat diambil oleh kapten, melalui musyawarah singkat, atau dengan pemungutan suara. Situasi mendesak butuh cara cepat, sedangkan perencanaan sebelum laga cocok dengan diskusi. || Cocokkan cara dengan waktu
+sec: Mengevaluasi kepemimpinan || Nilai apakah pemimpin mendengar ide, menjelaskan rencana dengan singkat, dan menjaga semangat tim. Bandingkan data sebelum dan sesudah keputusan. || Dengar, jelaskan, semangati
+lkpd: Catatan Keputusan Tim || 90 menit || Setiap anggota bergiliran menjadi kapten dalam permainan bola tangan mini. Pencatat menulis keputusan, cara mengambilnya, dan dampaknya. ;; Tabel keputusan tim: || Cara mengambil keputusan dan dampaknya || Kapten;Situasi;Keputusan;Cara mengambil;Dampak / …;…;…;…;… / …;…;…;…;… / …;…;…;…;…
+proj: Musim Kompetisi Bola Tangan Kelas || Tim dengan peran kapten, pelatih, pencatat, dan humas || Bagaimana gaya kepemimpinan dan cara mengambil keputusan memengaruhi hasil tim selama satu musim kompetisi? || Portofolio tim berisi jadwal, statistik setiap laga, catatan keputusan, dan refleksi kepemimpinan. || Bentuk tim dan bagi peran. ;; Susun jadwal kompetisi. ;; Catat statistik dan keputusan setiap laga. ;; Evaluasi kepemimpinan setelah setiap laga. ;; Presentasikan portofolio di akhir musim. || “Pemimpin terbaik mendengar sebelum memutuskan.”
+game: Kapten Jitu || 🤾 || rocket || Luncurkan roket dengan menjawab soal aturan bola tangan, peran tim, dan pengambilan keputusan. || Aturan pokok ;; Peran dan kepemimpinan ;; Menilai keputusan
+g1: Batas langkah sambil memegang bola dalam bola tangan adalah … || 3 langkah || 5 langkah || bebas
+g1: Batas waktu memegang bola dalam bola tangan adalah … || 3 detik || 10 detik || 1 menit
+g1: Pemain yang boleh berada di daerah gawang adalah … || penjaga gawang || kapten || semua pemain
+g1: Bola tangan dimainkan terutama dengan … || tangan || kaki || kepala
+g1: Jumlah pemain bola tangan di lapangan untuk setiap tim adalah … || 7 orang || 5 orang || 9 orang
+g2: Pemimpin tim di lapangan disebut … || kapten || pencatat || wasit
+g2: Murid yang bertugas mencatat statistik disebut … || pencatat || kapten || pemain sayap
+g2: Waktu singkat untuk membahas strategi saat laga disebut … || jeda waktu || turun minum || adu penalti
+g2: Keputusan dalam situasi mendesak sebaiknya diambil … || cepat oleh kapten setelah mendengar ide singkat || dengan rapat panjang || oleh penonton
+g2: Kolaborasi berarti setiap anggota … || menjalankan peran untuk tujuan bersama || bermain sendiri-sendiri || menunggu perintah lawan
+g3: 8 dari 12 serangan berakhir bola direbut. Persentasenya sekitar … || 67% || 8% || 40%
+g3: Tertinggal 4–9 lalu imbang 12–12. Babak kedua tim mencetak … || 8 gol || 12 gol || 4 gol
+g3: Pemimpin yang baik saat jeda waktu … || mendengar ide lalu menjelaskan rencana singkat || memarahi pemain || diam saja
+g3: Keputusan dinilai berhasil jika … || data setelah keputusan membaik || kapten senang || lawan protes
+g3: Diskusi panjang lebih cocok dilakukan … || sebelum pertandingan || saat bola sedang dimainkan || saat lemparan 7 meter
+info: Keputusan Tim || 👑:Kapten:memimpin ;; 📋:Pencatat:data ;; ⏸️:Jeda waktu:rencana cepat ;; 🤝:Kolaborasi:peran jelas || Dengar, putuskan, bergerak
+flow: Mengambil Keputusan Tim || io:Input: data serangan dan situasi skor ;; p:Pencatat menyampaikan data penting ;; p:Pemain mengusulkan ide singkat ;; d:Apakah waktunya mendesak?|Kapten memilih ide terbaik dengan cepat ;; p:Tim berdiskusi atau memungut suara ;; io:Output: rencana tim yang dipahami semua pemain
+## 8
+meta: sem=2 | el=2 | emoji=🎯 | model=Teaching Games for Understanding | mode=read | tp=F.2.3
+title: Transfer Strategi ke Permainan Tradisional
+desc: Memindahkan strategi menghindar, menjaga ruang, dan menipu lawan dari permainan bola ke permainan tradisional gobak sodor dan bentengan, lalu menilai strategi mana yang tetap efektif dan mana yang perlu diubah.
+tt: Laporan evaluasi – transfer strategi dalam permainan tradisional
+mt: Strategi Futsal di Lapangan Gobak Sodor
+text: Pada Hari Olahraga Nasional, kelas XI-2 memainkan [[gobak sodor]] di halaman sekolah. Regu penyerang berusaha menembus garis-garis jaga sampai garis belakang lalu kembali tanpa disentuh penjaga.¶Regu penjaga mula-mula hanya berdiri di tengah garis dan mengejar penyerang ke mana-mana, sehingga sering kebobolan. Mereka lalu mencoba [[transfer strategi]] dari futsal: menjaga ruang seperti pertahanan zona dan saling memberi aba-aba.¶Regu penyerang juga memakai strategi dari bola basket, yaitu [[gerak tipu]]. Seorang penyerang berpura-pura lari ke kiri agar penjaga bergeser, lalu teman menembus sisi kanan.¶Hasil pencatatan menunjukkan regu penjaga hanya kebobolan 2 kali dalam 10 menit dengan strategi zona, dibanding 6 kali sebelumnya (data latihan). Namun, strategi menunggu dari futsal kurang cocok karena penjaga gobak sodor hanya boleh bergerak di atas garisnya.¶Pada permainan bentengan, kelas itu menemukan bahwa strategi serangan cepat dari futsal tetap efektif. Evaluasi membuat mereka tahu bahwa tidak semua strategi dapat dipindahkan begitu saja.
+focus: Transfer strategi = memakai strategi yang sudah dikuasai pada situasi gerak yang berbeda ;; Gerak tipu = gerakan pura-pura untuk mengecoh lawan ;; Gobak sodor = permainan menembus garis jaga yang dimainkan dua regu
+fex: Kebobolan 6 kali, lalu 2 kali dengan zona ;; Gerak tipu ke kiri, tembus di kanan ;; Penjaga hanya boleh bergerak di atas garis
+quiz: Tujuan regu penyerang dalam gobak sodor adalah … || menembus semua garis jaga lalu kembali tanpa disentuh || menyentuh tiang lawan || memasukkan bola ke gawang || menjaga garis tengah || Menurut teks.
+quiz: Strategi futsal yang dipindahkan regu penjaga adalah … || menjaga ruang seperti pertahanan zona || serangan balik cepat || tendangan sudut || pressing di daerah lawan || Menurut teks.
+quiz: Strategi bola basket yang dipakai regu penyerang adalah … || gerak tipu || pick and roll || tembakan tiga angka || pantulan bola || Menurut teks.
+quiz: Strategi yang kurang cocok dipindahkan ke gobak sodor menurut teks adalah … || strategi menunggu dari futsal || menjaga ruang || gerak tipu || memberi aba-aba || Penjaga terikat garis.
+quiz: Kesimpulan kelas XI-2 dari evaluasi adalah … || tidak semua strategi dapat dipindahkan begitu saja || semua strategi pasti cocok || permainan tradisional tidak butuh strategi || strategi hanya penting di futsal || Menurut teks.
+task: Mainkan satu permainan tradisional (gobak sodor, bentengan, atau permainan daerah lain) dua kali: tanpa strategi khusus dan dengan satu strategi dari cabang olahraga lain. Catat hasilnya dan jelaskan mengapa strategi itu berhasil atau tidak.
+disc: Mengapa strategi yang berhasil di futsal belum tentu berhasil di gobak sodor? Faktor apa saja yang perlu diperhatikan saat memindahkan strategi?
+pem: Regumu selalu kalah dalam bentengan karena semua pemain menyerang dan benteng sendiri kosong. Strategi dari cabang olahraga apa yang bisa kamu coba, dan bagaimana menilai keberhasilannya? || Lapangan permainan tradisional || sky(#fef9e7,#fffdf5) + ground(178,#e5c07b) + person(110,178,.7,#dc2626) + person(200,178,.7,#2563c9) + person(290,178,.7,#dc2626) + flags(70) + txt(200,40,"strategi lama, situasi baru",18,#14306e) + txt(200,215,"uji dulu, baru pakai",14,#b45309)
+lead: Strategi yang sudah dikuasai dapat dipindahkan ke permainan baru, tetapi harus diuji dan disesuaikan dengan aturan permainan itu.
+sec: Permainan tradisional || Gobak sodor dan bentengan dimainkan dua regu dan menuntut kecepatan, kelincahan, serta kerja sama. Aturan setiap permainan membatasi gerak pemain dengan cara berbeda. || Aturan membentuk strategi
+sec: Strategi yang dapat dipindahkan || Menjaga ruang, gerak tipu, serangan cepat, dan komunikasi tim dapat dipakai di banyak permainan. Strategi ini berasal dari permainan invasi seperti futsal dan bola basket. || Strategi lintas permainan
+sec: Menyesuaikan dengan aturan || Sebelum memindahkan strategi, periksa batas gerak, cara mencetak poin, dan jumlah pemain. Strategi yang melanggar atau tidak sesuai aturan harus diubah. || Periksa batas dan tujuan
+sec: Menilai keberhasilan transfer || Bandingkan hasil sebelum dan sesudah strategi dipakai, misalnya banyak kebobolan atau poin yang diraih, lalu simpulkan strategi yang tetap efektif. || Bukti dari hasil
+lkpd: Uji Transfer Strategi || 90 menit || Setiap regu memilih satu strategi dari cabang olahraga lain, memainkannya dalam permainan tradisional, lalu mencatat hasil sebelum dan sesudah. ;; Tabel uji strategi: || Strategi yang dipindahkan dan hasilnya || Permainan;Strategi asal;Hasil sebelum;Hasil sesudah;Tetap efektif? / Gobak sodor;…;…;…;… / Bentengan;…;…;…;… / Permainan daerah lain;…;…;…;…
+proj: Festival Permainan Tradisional Kelas || Kelompok (5–6 orang) || Bagaimana memadukan strategi olahraga modern dengan permainan tradisional agar festival kelas menarik dan tetap sesuai aturan aslinya? || Panduan permainan bergambar, data uji strategi, dan video dokumentasi festival. || Pilih dua permainan tradisional. ;; Tuliskan aturan aslinya. ;; Uji strategi dari cabang olahraga lain. ;; Catat hasilnya dan pilih strategi terbaik. ;; Pandu permainan saat festival kelas. || “Permainan lama, pikiran baru, kebersamaan tetap.”
+game: Tembus Garis || 🎯 || escape || Buka pintu demi pintu dengan menjawab soal permainan tradisional dan transfer strategi. || Aturan permainan ;; Strategi lintas cabang ;; Menilai transfer
+g1: Gobak sodor dimainkan oleh … || dua regu || satu regu || empat regu
+g1: Dalam bentengan, tim menang jika … || menyentuh benteng lawan || mencetak gol || menembus garis
+g1: Penjaga dalam gobak sodor bergerak di … || atas garisnya || seluruh lapangan bebas || luar lapangan
+g1: Permainan tradisional melatih … || kelincahan dan kerja sama || kemampuan berenang || kekuatan lempar cakram
+g1: Gobak sodor dikenal juga dengan nama … || galah asin || kasti || egrang
+g2: Memakai strategi lama pada permainan baru disebut … || transfer strategi || pelanggaran || pemanasan
+g2: Gerakan pura-pura untuk mengecoh lawan disebut … || gerak tipu || gerak dasar || gerak berirama
+g2: Menjaga daerah tertentu berasal dari strategi … || pertahanan zona || serangan cepat || servis atas
+g2: Sebelum memindahkan strategi, kita perlu memeriksa … || aturan permainan baru || warna kaus || jumlah penonton
+g2: Strategi serangan cepat cocok dipakai saat … || pertahanan lawan belum siap || tim sedang lelah semua || permainan berhenti
+g3: Kebobolan turun dari 6 menjadi 2 kali menunjukkan strategi … || efektif || tidak berpengaruh || melanggar aturan
+g3: Strategi menunggu kurang cocok di gobak sodor karena … || penjaga terikat pada garis || lapangannya terlalu luas || waktu permainan singkat
+g3: Benteng sendiri sering kosong. Strategi yang tepat … || membagi peran penyerang dan penjaga || semua menyerang || semua bertahan
+g3: Transfer strategi dinilai berhasil jika … || hasil sesudah lebih baik dari sebelum || strategi terdengar keren || pelatih menyukainya
+g3: Strategi yang melanggar aturan permainan sebaiknya … || diubah atau tidak dipakai || tetap dipakai diam-diam || dipakai hanya saat menang
+info: Transfer Strategi || 🔁:Asal:cabang lain ;; 📏:Aturan:periksa batas ;; 🧪:Uji:sebelum-sesudah ;; ✅:Simpulkan:pakai atau ubah || Uji sebelum dipakai
+flow: Memindahkan Strategi || io:Input: strategi yang dikuasai dan aturan permainan baru ;; p:Bandingkan tujuan dan batas gerak kedua permainan ;; p:Coba strategi dalam permainan baru ;; d:Apakah hasilnya membaik dan sesuai aturan?|Ubah atau ganti strategi ;; p:Pertahankan strategi dan latih bersama ;; io:Output: strategi yang cocok untuk permainan baru
+## 9
+meta: sem=2 | el=3 | emoji=❤️ | model=Project Based Learning | mode=read | tp=F.3.1
+title: Program Kebugaran Pribadi dan Dampaknya
+desc: Menjalankan program kebugaran pribadi dengan prinsip FITT selama beberapa pekan, mencatat denyut nadi istirahat dan jurnal latihan, serta mengevaluasi dampak latihan teratur bagi kesehatan jasmani dan mental.
+tt: Jurnal latihan – program kebugaran enam pekan
+mt: Enam Pekan Bersama Jurnal Latihan
+text: Fikri, siswa kelas XI-3, sering merasa cepat lelah saat menaiki tangga sekolah. Ia menyusun program kebugaran pribadi selama enam pekan dengan prinsip FITT: frekuensi tiga kali seminggu, intensitas sedang, waktu 40 menit, dan tipe latihan lari ringan, latihan beban tubuh, serta peregangan.¶Untuk menentukan intensitas, Fikri menghitung [[denyut nadi maksimal]] dengan rumus 220 dikurangi usia. Pada usia 16 tahun, denyut nadi maksimalnya 204 kali per menit, sehingga zona latihan 60–80% berada pada sekitar 122–163 kali per menit.¶Setiap pagi sebelum bangun dari tempat tidur, Fikri mengukur [[denyut nadi istirahat]] selama satu menit. Ia juga menulis [[jurnal latihan]]: jenis latihan, lama latihan, dan rasa lelah dengan skala 1–10.¶Di awal program, denyut nadi istirahatnya 80 kali per menit. Setelah enam pekan, angkanya turun menjadi 72 kali per menit. Ia juga mencatat tidur lebih nyenyak dan lebih fokus belajar (data latihan).¶Fikri menyimpulkan bahwa latihan yang teratur memberi dampak nyata, asalkan dicatat dan dijalankan dengan disiplin.
+focus: Denyut nadi istirahat = banyak denyut jantung per menit saat tubuh benar-benar santai ;; Denyut nadi maksimal = perkiraan denyut tertinggi, yaitu 220 dikurangi usia ;; Jurnal latihan = catatan jenis, waktu, dan rasa lelah setiap sesi latihan
+fex: DNM usia 16 = 220 − 16 = 204 ;; Zona latihan 60–80% ≈ 122–163 kali per menit ;; Nadi istirahat turun dari 80 ke 72
+quiz: Frekuensi latihan Fikri dalam program FITT adalah … || tiga kali seminggu || setiap hari dua kali || sekali seminggu || lima kali sehari || Menurut teks.
+quiz: Denyut nadi maksimal Fikri yang berusia 16 tahun adalah … || 204 kali per menit || 220 kali per menit || 236 kali per menit || 180 kali per menit || 220 − 16.
+quiz: Waktu terbaik mengukur denyut nadi istirahat menurut teks adalah … || pagi hari sebelum bangun dari tempat tidur || sesudah lari 2 km || saat bermain futsal || setelah makan siang || Menurut teks.
+quiz: Penurunan denyut nadi istirahat Fikri setelah enam pekan adalah … || 8 kali per menit || 72 kali per menit || 80 kali per menit || 6 kali per menit || 80 − 72.
+quiz: Dampak latihan teratur selain fisik yang dicatat Fikri adalah … || tidur lebih nyenyak dan lebih fokus belajar || nilai rapor otomatis naik || tinggi badan bertambah 10 cm || tidak perlu sarapan || Menurut teks.
+task: Susun program kebugaran pribadi dua pekan dengan prinsip FITT. Ukur denyut nadi istirahatmu setiap pagi dan isi jurnal latihan setiap sesi. Di akhir pekan kedua, buat grafik sederhana dan tulis dampak yang kamu rasakan.
+disc: Mengapa denyut nadi istirahat dapat menjadi petunjuk kebugaran jantung? Apa saja faktor lain yang dapat memengaruhinya?
+pem: Kamu ingin lebih bugar, tetapi waktu luangmu hanya 30 menit setelah pulang sekolah dan tidak ada alat olahraga di rumah. Bagaimana kamu menyusun program yang realistis dan cara membuktikan programmu berhasil? || Jurnal latihan pribadi || sky(#ffe4e6,#fff7f8) + ground(180,#86efac) + person(150,178,.8,#e11d48) + heart(270,110,1.1,#e11d48) + book(80,150,.7) + txt(200,40,"rutin, terukur, tercatat",18,#14306e) + txt(200,215,"nadi istirahat sebagai petunjuk",14,#be123c)
+lead: Program kebugaran yang baik dijalankan dengan teratur, diukur, dan dicatat, sehingga dampaknya dapat dibuktikan.
+sec: Prinsip FITT || Frekuensi (berapa kali seminggu), intensitas (seberapa berat), waktu (berapa lama), dan tipe (jenis latihan) menjadi kerangka program kebugaran. || Empat kunci program
+sec: Mengukur intensitas || Denyut nadi maksimal diperkirakan dengan 220 dikurangi usia. Zona latihan sedang sampai berat berada pada sekitar 60–80% dari angka itu. Skala rasa lelah 1–10 juga dapat dipakai. || Nadi dan rasa lelah
+sec: Denyut nadi istirahat || Diukur pagi hari dalam keadaan santai selama satu menit. Latihan aerobik yang teratur biasanya menurunkan denyut nadi istirahat karena jantung bekerja lebih efisien. || Jantung makin efisien
+sec: Dampak bagi jasmani dan mental || Latihan teratur meningkatkan daya tahan, kekuatan, dan kelenturan, serta membantu tidur, suasana hati, dan konsentrasi. Dampak dicatat agar tidak hanya berdasarkan perasaan. || Catat agar terbukti
+lkpd: Jurnal Kebugaran Dua Pekan || 90 menit || Hitung zona latihanmu, susun program FITT, lalu isi jurnal setiap sesi selama dua pekan. Diskusikan perubahan data dengan kelompok. ;; Tabel jurnal latihan: || Denyut nadi istirahat dan rasa lelah || Hari;Jenis latihan;Lama (menit);Nadi istirahat pagi;Rasa lelah (1–10) / 1;…;…;…;… / 3;…;…;…;… / 5;…;…;…;…
+proj: Program Kebugaran Pribadi Enam Pekan || Individu dengan pendamping teman || Bagaimana program kebugaran pribadi yang realistis dapat meningkatkan kebugaran dan kesejahteraanku dalam enam pekan? || Portofolio program FITT, jurnal latihan, grafik denyut nadi istirahat, dan refleksi dampak. || Ukur kondisi awal. ;; Susun program FITT yang realistis. ;; Jalankan dan isi jurnal setiap sesi. ;; Buat grafik perkembangan setiap pekan. ;; Tulis refleksi dan rencana lanjutan. || “Sedikit tetapi rutin lebih baik daripada banyak tetapi sekali.”
+game: Detak Sehat || ❤️ || duel || Adu cepat menjawab soal FITT, denyut nadi, dan dampak latihan teratur. || Prinsip FITT ;; Menghitung nadi ;; Dampak latihan
+g1: Huruf F pertama dalam FITT berarti … || frekuensi || fleksibilitas || fokus
+g1: Huruf T terakhir dalam FITT berarti … || tipe latihan || tenaga || target
+g1: Denyut nadi dapat diraba di … || pergelangan tangan || siku || lutut
+g1: Lari ringan dan bersepeda termasuk latihan … || aerobik || kelenturan || keseimbangan
+g1: Peregangan melatih … || kelenturan || kecepatan || daya ledak
+g2: Rumus denyut nadi maksimal adalah … || 220 dikurangi usia || 200 ditambah usia || usia dikali 10
+g2: Denyut nadi maksimal usia 17 tahun adalah … || 203 || 237 || 170
+g2: Zona latihan sedang sampai berat sekitar … dari denyut nadi maksimal || 60–80% || 10–20% || 95–100%
+g2: Nadi 18 kali dalam 15 detik setara dengan … per menit || 72 kali || 18 kali || 33 kali
+g2: Skala rasa lelah 1–10 membantu menilai … || intensitas latihan || tinggi badan || jarak tempuh
+g3: Nadi istirahat turun dari 80 ke 72 menunjukkan … || jantung bekerja lebih efisien || jantung melemah || alat ukur rusak
+g3: Data paling tepat untuk membuktikan dampak latihan adalah … || catatan sebelum dan sesudah program || perasaan sehari || pendapat teman
+g3: Waktu mengukur nadi istirahat yang tepat adalah … || pagi sebelum beraktivitas || setelah lari || setelah minum kopi
+g3: Program yang realistis untuk siswa sibuk adalah … || 30 menit tiga kali seminggu dengan beban tubuh || 3 jam setiap hari || latihan sekali sebulan
+g3: Manfaat mental latihan teratur adalah … || suasana hati dan konsentrasi membaik || nilai pasti sempurna || tidak perlu tidur
+info: Program Kebugaran || 📅:Frekuensi:3 kali/pekan ;; 💓:Intensitas:60–80% DNM ;; ⏱️:Waktu:30–60 menit ;; 🏃:Tipe:aerobik, kekuatan, kelenturan || Rutin, terukur, tercatat
+flow: Menjalankan Program Kebugaran || io:Input: kondisi awal dan waktu luang ;; p:Susun program dengan prinsip FITT ;; p:Jalankan latihan dan isi jurnal ;; d:Apakah nadi istirahat dan rasa lelah membaik?|Sesuaikan frekuensi atau intensitas ;; p:Pertahankan program dan tambah tantangan bertahap ;; io:Output: bukti dampak latihan teratur
+## 10
+meta: sem=2 | el=3 | emoji=📈 | model=Problem Based Learning | mode=read | tp=F.3.2
+title: Evaluasi Efektivitas Strategi Kebugaran
+desc: Membandingkan hasil tes kebugaran sebelum dan sesudah program, menghitung persentase peningkatan, menilai strategi latihan yang paling efektif, dan merevisi program kebugaran.
+tt: Laporan evaluasi – perbandingan dua strategi latihan
+mt: Lari Santai atau Latihan Interval?
+text: Dua kelompok di kelas XI-5 ingin meningkatkan daya tahan jantung paru. Kelompok A memakai strategi lari santai 30 menit, sedangkan kelompok B memakai [[latihan interval]]: lari cepat 1 menit diselingi jalan 2 menit selama 30 menit. Keduanya berlatih tiga kali seminggu selama enam pekan.¶Sebelum dan sesudah program, setiap kelompok melakukan tes lari 12 menit untuk mengukur jarak tempuh. Rata-rata kelompok A naik dari 1.800 meter menjadi 1.890 meter, sedangkan kelompok B naik dari 1.800 meter menjadi 2.070 meter (data latihan).¶Untuk membandingkan secara adil, mereka menghitung [[persentase peningkatan]]: selisih hasil akhir dan awal dibagi hasil awal, dikali 100%. Kelompok A meningkat 5%, kelompok B meningkat 15%.¶Kelompok A juga menemukan bahwa banyak anggota sering melewatkan latihan karena bosan. Mereka menyimpulkan bahwa [[efektivitas]] strategi bergantung pada jenis latihan dan juga kepatuhan menjalankannya.¶Kelompok A merevisi programnya dengan menambah sesi interval sekali seminggu dan berlatih bersama agar lebih bersemangat.
+focus: Latihan interval = latihan berselang antara intensitas tinggi dan pemulihan ;; Persentase peningkatan = selisih hasil akhir dan awal dibagi hasil awal dikali 100% ;; Efektivitas = seberapa besar strategi berhasil mencapai tujuan latihan
+fex: Kelompok A: 1.800 → 1.890 m (5%) ;; Kelompok B: 1.800 → 2.070 m (15%) ;; Kepatuhan latihan memengaruhi hasil
+quiz: Tes yang dipakai untuk mengukur daya tahan jantung paru dalam teks adalah … || lari 12 menit || push-up 1 menit || lompat jauh || duduk berlutut || Menurut teks.
+quiz: Persentase peningkatan kelompok B adalah … || 15% || 270% || 5% || 2,7% || (2.070 − 1.800) : 1.800.
+quiz: Strategi latihan kelompok B adalah … || lari cepat 1 menit diselingi jalan 2 menit || lari santai 30 menit || berenang 1 jam || angkat beban berat || Menurut teks.
+quiz: Faktor selain jenis latihan yang memengaruhi hasil kelompok A adalah … || kepatuhan menjalankan latihan || warna sepatu || tinggi badan anggota || cuaca di Jakarta || Banyak yang melewatkan latihan.
+quiz: Revisi program kelompok A adalah … || menambah sesi interval sekali seminggu dan berlatih bersama || berhenti berlatih || hanya berlatih saat ujian || mengganti tes menjadi lompat tali || Menurut teks.
+task: Lakukan satu tes kebugaran (misalnya push-up 1 menit atau lari 12 menit) sekarang. Pilih satu strategi latihan selama tiga pekan, lalu ulangi tes. Hitung persentase peningkatanmu dan tulis apakah strategimu efektif.
+disc: Mengapa membandingkan persentase peningkatan lebih adil daripada membandingkan selisih jarak saja ketika hasil awal setiap orang berbeda?
+pem: Dua temanmu berdebat: satu berkata lari santai setiap hari paling baik, yang lain berkata latihan interval lebih efektif. Bagaimana kamu merancang uji sederhana untuk membuktikan mana yang lebih efektif bagi kelasmu? || Grafik hasil tes dua kelompok || sky(#e0f2fe,#f5fbff) + ground(180,#86efac) + person(120,178,.75,#0284c7) + person(280,178,.75,#16a34a) + starrow(200,92,1,true,1.2) + txt(200,40,"uji, ukur, bandingkan",18,#14306e) + txt(200,215,"persentase membuat adil",14,#0369a1)
+lead: Strategi kebugaran dinilai dari bukti. Tes sebelum dan sesudah serta persentase peningkatan membantu memilih strategi yang paling efektif.
+sec: Tes kebugaran || Lari 12 menit mengukur daya tahan jantung paru, push-up dan sit-up 1 menit mengukur daya tahan otot, dan duduk raih mengukur kelenturan. Tes dilakukan dengan cara yang sama di awal dan akhir. || Cara tes harus sama
+sec: Menghitung peningkatan || Persentase peningkatan = (hasil akhir − hasil awal) : hasil awal × 100%. Cara ini adil untuk orang yang hasil awalnya berbeda. || Dibagi hasil awal
+sec: Membandingkan strategi || Bandingkan dua strategi dengan frekuensi, waktu, dan lama program yang sama. Perbedaan hasil menunjukkan strategi yang lebih efektif untuk tujuan tertentu. || Kondisi sama, strategi beda
+sec: Kepatuhan dan revisi || Strategi terbaik tidak berguna bila tidak dijalankan. Catat kehadiran latihan, cari penyebab bolos, dan revisi program agar tetap menantang dan menyenangkan. || Dijalankan baru berhasil
+lkpd: Uji Dua Strategi Latihan || 90 menit || Bagi kelompok menjadi dua strategi. Lakukan tes awal, jalankan program tiga pekan, lalu tes akhir. Hitung persentase peningkatan dan bandingkan. ;; Tabel hasil tes: || Persentase peningkatan setiap strategi || Anggota;Strategi;Hasil awal;Hasil akhir;Peningkatan (%) / 1;…;…;…;… / 2;…;…;…;… / 3;…;…;…;…
+proj: Penelitian Mini Strategi Kebugaran || Kelompok (4–5 orang) || Strategi latihan mana yang paling efektif meningkatkan kebugaran siswa kelas kita dalam empat pekan? || Laporan penelitian mini berisi rancangan, data tes, grafik, persentase peningkatan, dan rekomendasi program. || Rumuskan pertanyaan dan pilih tes. ;; Bagi dua strategi dengan kondisi sama. ;; Lakukan tes awal dan jalankan program. ;; Lakukan tes akhir dan hitung peningkatan. ;; Presentasikan rekomendasi strategi. || “Yang terukur bisa diperbaiki.”
+game: Grafik Bugar || 📈 || rocket || Luncurkan roket dengan menjawab soal tes kebugaran, persentase peningkatan, dan efektivitas strategi. || Jenis tes ;; Menghitung peningkatan ;; Menilai strategi
+g1: Lari 12 menit mengukur … || daya tahan jantung paru || kelenturan || kecepatan reaksi
+g1: Push-up 1 menit mengukur … || daya tahan otot lengan || kelenturan punggung || keseimbangan
+g1: Duduk raih mengukur … || kelenturan || kekuatan genggam || daya tahan jantung
+g1: Sit-up 1 menit mengukur daya tahan otot … || perut || betis || leher
+g1: Tes awal dan akhir harus dilakukan dengan … || cara yang sama || cara berbeda || alat yang berbeda
+g2: Hasil awal 20 push-up, akhir 25. Peningkatannya … || 25% || 5% || 20%
+g2: Jarak 1.800 m menjadi 1.890 m. Peningkatannya … || 5% || 90% || 9%
+g2: Latihan berselang cepat dan pemulihan disebut latihan … || interval || kontinu || statis
+g2: Rumus persentase peningkatan dibagi dengan … || hasil awal || hasil akhir || banyak anggota
+g2: Hasil awal 40 sit-up, akhir 46. Peningkatannya … || 15% || 6% || 46%
+g3: Strategi A naik 5%, strategi B naik 15%. Yang lebih efektif … || strategi B || strategi A || keduanya sama
+g3: Banyak anggota bolos latihan. Revisi yang tepat … || membuat latihan bersama yang menyenangkan || menghapus tes akhir || menambah hukuman
+g3: Membandingkan strategi secara adil memerlukan … || frekuensi dan lama program yang sama || anggota yang berbeda-beda aturan || tes yang berbeda
+g3: Persentase lebih adil daripada selisih karena … || hasil awal setiap orang berbeda || angkanya lebih besar || lebih mudah ditebak
+g3: Efektivitas strategi bergantung pada jenis latihan dan … || kepatuhan menjalankannya || harga sepatu || jumlah penonton
+info: Efektivitas Latihan || 🧪:Tes:awal dan akhir ;; ➗:Peningkatan:dibagi hasil awal ;; ⚖️:Bandingkan:kondisi sama ;; 🔄:Revisi:sesuai data || Bukti menentukan strategi
+flow: Mengevaluasi Strategi Kebugaran || io:Input: hasil tes awal dan akhir ;; p:Hitung persentase peningkatan setiap anggota ;; p:Bandingkan rata-rata antarstrategi ;; d:Apakah peningkatan sesuai target?|Revisi jenis, intensitas, atau cara menjalankan latihan ;; p:Pertahankan strategi dan naikkan target bertahap ;; io:Output: program kebugaran yang direvisi
+## 11
+meta: sem=2 | el=3 | emoji=🥗 | model=Project Based Learning | mode=read | tp=F.3.3
+title: Advokasi Hidup Aktif dan Gizi Seimbang
+desc: Mengumpulkan data kebiasaan aktivitas fisik dan pola makan, menyusun pesan ajakan hidup aktif dan makan bergizi seimbang berdasarkan pedoman Isi Piringku, memilih media yang tepat, dan menilai tanggapan sasaran.
+tt: Teks kampanye – ajakan hidup aktif dan gizi seimbang
+mt: Kampanye Bekal Isi Piringku
+text: Tim UKS kelas XI-4 menyurvei 120 siswa. Hasilnya, hanya 30 siswa yang beraktivitas fisik minimal 60 menit sehari, dan 72 siswa lebih sering membeli gorengan dan minuman manis di kantin daripada membawa bekal (data latihan).¶WHO menganjurkan remaja usia 5–17 tahun melakukan aktivitas fisik intensitas sedang sampai berat rata-rata minimal 60 menit sehari. Pedoman [[Isi Piringku]] menganjurkan separuh piring berisi sayur dan buah, separuh lagi makanan pokok dan lauk-pauk, serta membatasi gula, garam, dan lemak.¶Tim memutuskan melakukan [[advokasi]], yaitu mempromosikan, mengajak, dan memengaruhi teman untuk hidup aktif dan makan bergizi seimbang. Mereka membuat video pendek tantangan “Bekal Isi Piringku” dan poster di dekat kantin.¶Pesan disusun singkat, berdasarkan data, dan menawarkan langkah mudah, misalnya berjalan kaki ke sekolah atau mengganti minuman manis dengan air putih. Tim juga menyesuaikan saran dengan [[kebutuhan gizi]] siswa yang aktif berolahraga.¶Setelah dua pekan, survei ulang menunjukkan siswa yang membawa bekal naik dari 48 menjadi 66 orang. Tim menyimpulkan bahwa kampanye yang memakai data dan contoh nyata lebih mudah diikuti.
+focus: Advokasi = upaya mempromosikan, mengajak, dan memengaruhi orang lain melakukan hal positif ;; Isi Piringku = pedoman porsi makan: separuh piring sayur dan buah, separuh lagi makanan pokok dan lauk-pauk ;; Aktivitas fisik remaja = minimal rata-rata 60 menit sehari dengan intensitas sedang sampai berat
+fex: 30 dari 120 siswa aktif 60 menit sehari ;; Pembawa bekal naik dari 48 menjadi 66 ;; Ganti minuman manis dengan air putih
+quiz: Banyak siswa yang beraktivitas fisik minimal 60 menit sehari menurut survei adalah … || 30 siswa || 72 siswa || 48 siswa || 120 siswa || Menurut teks.
+quiz: Anjuran WHO untuk aktivitas fisik remaja adalah … || rata-rata minimal 60 menit sehari intensitas sedang sampai berat || 10 menit seminggu || 3 jam sehari intensitas ringan || sekali sebulan || Menurut teks.
+quiz: Menurut Isi Piringku, separuh piring diisi … || sayur dan buah || nasi saja || gorengan || lauk-pauk saja || Menurut teks.
+quiz: Media kampanye yang dibuat tim UKS adalah … || video pendek dan poster || surat kabar nasional || iklan televisi || spanduk jalan raya || Menurut teks.
+quiz: Kenaikan banyak siswa yang membawa bekal adalah … || 18 orang || 66 orang || 48 orang || 12 orang || 66 − 48.
+task: Lakukan survei singkat kepada 20 teman tentang lama aktivitas fisik harian dan kebiasaan sarapan atau membawa bekal. Sajikan hasilnya dalam grafik, lalu buat satu media ajakan (poster, video 30 detik, atau unggahan) yang memakai data itu.
+disc: Mengapa pesan ajakan yang memakai data dan langkah kecil lebih mudah diikuti daripada pesan yang hanya berisi larangan?
+pem: Banyak temanmu berkata, “Olahraga itu capek dan makan sehat itu mahal.” Pesan dan media seperti apa yang akan kamu buat agar mereka mau mencoba hidup aktif dan makan bergizi seimbang? || Poster kampanye di dekat kantin || sky(#ecfccb,#fbfff2) + ground(182,#a3e635) + bowl(130,150,1) + cup(270,150,1,#38bdf8,#e0f2fe) + person(200,178,.7,#65a30d) + txt(200,40,"ajak dengan data dan contoh",18,#14306e) + txt(200,215,"separuh piring sayur dan buah",14,#4d7c0f)
+lead: Pengetahuan hidup sehat menjadi bermakna ketika dibagikan. Advokasi mengajak orang lain bergerak dan makan bergizi seimbang dengan cara yang menarik dan terukur.
+sec: Anjuran aktivitas fisik || Remaja dianjurkan beraktivitas fisik sedang sampai berat rata-rata minimal 60 menit sehari, termasuk latihan penguatan otot dan tulang beberapa kali seminggu, serta mengurangi waktu duduk lama. || Sehari minimal 60 menit
+sec: Gizi seimbang dan Isi Piringku || Separuh piring berisi sayur dan buah, separuh lagi makanan pokok dan lauk-pauk. Batasi gula, garam, dan lemak, minum air putih cukup, dan sesuaikan porsi dengan kebutuhan aktivitas. || Seimbang dan cukup
+sec: Menyusun pesan advokasi || Pesan yang baik singkat, jujur, berdasarkan data, mengajak dengan langkah kecil yang mudah, dan memakai bahasa yang dekat dengan sasaran. || Data, ajakan, langkah kecil
+sec: Memilih media dan mengukur dampak || Pilih media yang sering dilihat sasaran, seperti video pendek, poster, atau grup pesan. Ukur dampak dengan survei sebelum dan sesudah kampanye. || Ukur sebelum dan sesudah
+lkpd: Rancangan Kampanye Hidup Sehat || 90 menit || Kelompok mengolah data survei, menyusun pesan advokasi, memilih media, dan merencanakan cara mengukur dampaknya. ;; Tabel rancangan kampanye: || Pesan, media, dan cara mengukur dampak || Masalah;Data awal;Pesan utama;Media;Cara mengukur dampak / Aktivitas fisik;…;…;…;… / Sarapan dan bekal;…;…;…;… / Minuman manis;…;…;…;…
+proj: Kampanye Sekolah Aktif dan Bergizi || Kelompok (4–5 orang) || Bagaimana kampanye berbasis data dapat mengubah kebiasaan aktivitas fisik dan pola makan teman sekolah dalam dua pekan? || Media kampanye, data survei awal dan akhir, grafik perubahan, dan refleksi strategi advokasi. || Lakukan survei awal. ;; Tentukan masalah utama dan sasaran. ;; Buat pesan dan media kampanye. ;; Jalankan kampanye dua pekan. ;; Survei ulang dan presentasikan dampaknya. || “Ajak dengan contoh, bukan hanya dengan kata.”
+game: Piring Juara || 🥗 || escape || Buka pintu kantin sehat dengan menjawab soal aktivitas fisik, Isi Piringku, dan advokasi. || Anjuran gerak ;; Isi Piringku ;; Strategi advokasi
+g1: Anjuran aktivitas fisik remaja setiap hari adalah minimal … || 60 menit || 10 menit || 5 jam
+g1: Separuh piring menurut Isi Piringku diisi … || sayur dan buah || nasi || gorengan
+g1: Minuman terbaik pengganti minuman manis adalah … || air putih || sirup || minuman bersoda
+g1: Tiga hal yang perlu dibatasi dalam makanan adalah … || gula, garam, dan lemak || sayur, buah, dan air || protein, serat, dan vitamin
+g1: Contoh lauk-pauk sumber protein adalah … || ikan dan tempe || keripik dan permen || teh manis
+g2: Mempromosikan dan mengajak orang lain berbuat positif disebut … || advokasi || diagnosis || kompetisi
+g2: Pesan advokasi yang baik berisi … || data dan langkah kecil yang mudah || ancaman dan ejekan || informasi tanpa sumber
+g2: Media yang sering dilihat remaja adalah … || video pendek di media sosial || surat dinas || papan nama gedung
+g2: Siswa yang aktif berolahraga membutuhkan … || asupan energi dan cairan yang cukup || tidak makan sebelum latihan || minuman manis sebanyak mungkin
+g2: Langkah kecil untuk hidup aktif adalah … || berjalan kaki ke sekolah bila dekat || duduk lima jam tanpa jeda || naik kendaraan untuk jarak 100 m
+g3: 30 dari 120 siswa aktif 60 menit. Persentasenya … || 25% || 30% || 40%
+g3: Pembawa bekal naik dari 48 ke 66. Kenaikannya … || 18 orang || 66 orang || 114 orang
+g3: Cara mengukur dampak kampanye adalah … || survei sebelum dan sesudah || menghitung jumlah poster || menebak perasaan
+g3: Pesan “Jangan jajan!” saja kurang efektif karena … || tidak memberi pilihan pengganti || terlalu panjang || terlalu banyak data
+g3: Kampanye dinilai berhasil jika … || kebiasaan sasaran membaik || posternya paling besar || videonya paling mahal
+info: Advokasi Sehat || 🏃:Gerak:60 menit/hari ;; 🍽️:Isi Piringku:separuh sayur buah ;; 💧:Minum:air putih ;; 📣:Ajak:data dan contoh || Ajak dengan data dan contoh
+flow: Menyusun Kampanye Hidup Sehat || io:Input: data survei kebiasaan teman ;; p:Tentukan masalah utama dan sasaran ;; p:Susun pesan dan pilih media ;; d:Apakah sasaran berubah setelah kampanye?|Perbaiki pesan atau ganti media ;; p:Lanjutkan kampanye dan bagikan cerita sukses ;; io:Output: perubahan kebiasaan yang terukur
+## 12
+meta: sem=2 | el=3 | emoji=🩺 | model=Problem Based Learning | mode=read | tp=F.3.4
+title: Bantuan Hidup Dasar sesuai POS
+desc: Mempraktikkan langkah bantuan hidup dasar sesuai prosedur operasional standar: memastikan keamanan, memeriksa respons, memanggil bantuan, melakukan kompresi dada pada manekin, serta menolong korban tersedak.
+tt: Teks prosedur – langkah bantuan hidup dasar
+mt: Saat Peserta Jalan Sehat Terjatuh
+text: Saat kegiatan jalan sehat, seorang peserta dewasa tiba-tiba terjatuh dan tidak bergerak. Siswa yang sudah berlatih [[bantuan hidup dasar]] di sekolah segera bertindak sesuai prosedur operasional standar (POS).¶Pertama, mereka memastikan lingkungan aman. Kedua, mereka menepuk bahu korban dan memanggilnya dengan keras untuk memeriksa respons. Korban tidak menjawab. Ketiga, satu siswa menelepon layanan darurat 112 atau 119 dan meminta orang lain mencari alat AED bila tersedia.¶Korban tidak bernapas normal, sehingga petugas kesehatan yang datang melakukan [[kompresi dada]] di tengah dada dengan kecepatan 100–120 kali per menit dan kedalaman sekitar 5–6 cm. Dada dibiarkan mengembang penuh di antara kompresi. Penolong terlatih memberi 30 kompresi dan 2 bantuan napas, yang disebut [[RJP]] atau resusitasi jantung paru.¶Di sekolah, siswa berlatih langkah ini pada manekin, bukan pada teman. Mereka juga berlatih menolong orang tersedak yang tidak bisa bicara: tepukan punggung dan hentakan perut sampai benda keluar atau bantuan datang.¶Guru menekankan bahwa langkah yang benar dan cepat dapat menyelamatkan nyawa sambil menunggu petugas kesehatan tiba.
+focus: Bantuan hidup dasar = pertolongan awal untuk menjaga aliran darah dan napas korban henti jantung sampai petugas datang ;; Kompresi dada = tekanan berirama di tengah dada untuk memompa darah ;; RJP = resusitasi jantung paru: kompresi dada dan bantuan napas
+fex: Aman, respons, panggil bantuan 112 atau 119 ;; Kompresi 100–120 kali per menit, dalam 5–6 cm ;; 30 kompresi : 2 bantuan napas
+quiz: Langkah pertama bantuan hidup dasar menurut teks adalah … || memastikan lingkungan aman || langsung memberi minum || mengangkat korban ke mobil || memotret korban || Menurut teks.
+quiz: Nomor layanan darurat yang disebut dalam teks adalah … || 112 atau 119 || 911 atau 999 || 110 atau 113 || 108 atau 147 || Menurut teks.
+quiz: Kecepatan kompresi dada yang dianjurkan adalah … || 100–120 kali per menit || 30–40 kali per menit || 200 kali per menit || 60 kali per jam || Menurut teks.
+quiz: Perbandingan kompresi dan bantuan napas oleh penolong terlatih adalah … || 30 : 2 || 15 : 1 || 2 : 30 || 10 : 10 || Menurut teks.
+quiz: Latihan kompresi dada di sekolah dilakukan pada … || manekin || teman sekelas || guru || boneka kain kecil tanpa ukuran || Menurut teks.
+task: Bersama kelompok dan didampingi guru atau petugas kesehatan, latih urutan bantuan hidup dasar pada manekin. Teman mengamati dengan daftar periksa: keamanan, respons, panggil bantuan, posisi tangan, kecepatan, dan kedalaman kompresi.
+disc: Mengapa memastikan keamanan diri dan lingkungan harus dilakukan sebelum menolong korban, padahal waktu sangat berharga?
+pem: Seorang teman tiba-tiba memegang lehernya saat makan di kantin, tidak bisa bicara, dan wajahnya panik. Apa yang harus kamu lakukan pertama kali, dan bagaimana memastikan kamu menolong sesuai prosedur? || Poster langkah pertolongan di UKS || sky(#fee2e2,#fff7f7) + ground(182,#fca5a5) + person(140,178,.8,#dc2626) + heart(260,110,1.1,#dc2626) + txt(200,40,"aman, respons, panggil, tekan",18,#14306e) + txt(200,215,"latihan pada manekin",14,#b91c1c)
+lead: Dalam keadaan darurat, setiap detik berarti. Langkah yang benar dan berurutan membantu menjaga nyawa sampai petugas kesehatan datang.
+sec: Pastikan aman dan periksa respons || Periksa bahaya di sekitar korban, lalu tepuk bahu dan panggil korban dengan keras. Jangan menolong di tempat yang membahayakan penolong. || Aman dulu, lalu periksa
+sec: Panggil bantuan || Hubungi layanan darurat 112 atau 119, sebutkan lokasi dan keadaan korban, serta minta orang lain mengambil AED bila tersedia. || Telepon dan minta AED
+sec: Kompresi dada berkualitas || Letakkan pangkal telapak tangan di tengah dada, lengan lurus, tekan 100–120 kali per menit sedalam sekitar 5–6 cm, dan biarkan dada mengembang penuh. Gantian penolong setiap dua menit bila memungkinkan. || Cepat, dalam, mengembang penuh
+sec: Menolong korban tersedak || Bila korban tersedak tidak bisa bicara atau batuk, berikan tepukan punggung dan hentakan perut bergantian sampai benda keluar. Bila korban tidak sadar, panggil bantuan dan mulai RJP. || Tepuk dan hentak
+lkpd: Daftar Periksa Bantuan Hidup Dasar || 90 menit || Setiap murid mempraktikkan urutan bantuan hidup dasar pada manekin. Pengamat mengisi daftar periksa, lalu memberi masukan. ;; Tabel daftar periksa: || Ketepatan urutan dan kualitas kompresi || Langkah;Dilakukan (ya atau tidak);Catatan pengamat / Memastikan keamanan;…;… / Memeriksa respons;…;… / Memanggil bantuan;…;… / Kompresi 100–120 per menit;…;…
+proj: Duta Penyelamat Sekolah || Kelompok (4–5 orang) bersama petugas kesehatan || Bagaimana menyiapkan warga sekolah agar mampu memberi bantuan hidup dasar yang benar saat keadaan darurat? || Video tutorial langkah bantuan hidup dasar, poster daftar periksa, dan laporan pelatihan untuk adik kelas. || Pelajari POS dari petugas kesehatan. ;; Latih langkah pada manekin hingga tepat. ;; Buat video tutorial dan poster. ;; Latih satu kelas adik tingkat. ;; Evaluasi dengan daftar periksa. || “Tangan yang terlatih dapat menyelamatkan nyawa.”
+game: Misi Penyelamat || 🩺 || duel || Adu cepat menjawab soal urutan bantuan hidup dasar, kompresi dada, dan penanganan tersedak. || Urutan langkah ;; Kompresi dada ;; Tersedak dan darurat
+g1: Langkah pertama sebelum menolong korban adalah … || memastikan keamanan || memberi minum || memindahkan korban
+g1: Memeriksa respons dilakukan dengan … || menepuk bahu dan memanggil keras || menyiram air || menggoyang kepala kuat
+g1: Nomor layanan darurat di Indonesia adalah … || 112 || 911 || 999
+g1: Alat yang membantu memulihkan irama jantung disebut … || AED || termometer || tensimeter
+g1: Latihan kompresi dada dilakukan pada … || manekin || teman || hewan
+g2: Posisi tangan saat kompresi dada berada di … || tengah dada || perut bawah || leher
+g2: Kecepatan kompresi dada adalah … per menit || 100–120 kali || 50 kali || 200 kali
+g2: Kedalaman kompresi pada orang dewasa sekitar … || 5–6 cm || 1 cm || 10 cm
+g2: Di antara kompresi, dada harus … || mengembang penuh || ditahan tertekan || dipijat
+g2: Perbandingan kompresi dan napas bantuan oleh penolong terlatih … || 30 : 2 || 5 : 5 || 2 : 30
+g3: Korban tersedak masih bisa batuk keras. Tindakan tepat … || dorong korban terus batuk || lakukan kompresi dada || beri minum banyak
+g3: Korban tersedak tidak bisa bicara. Tindakan tepat … || tepukan punggung dan hentakan perut || menunggu saja || memberi makanan lain
+g3: Saat menelepon layanan darurat, sebutkan … || lokasi dan keadaan korban || nama sekolah lama || hobi korban
+g3: Penolong kompresi sebaiknya bergantian setiap … || 2 menit || 20 menit || 1 jam
+g3: Korban tersedak menjadi tidak sadar. Langkah berikutnya … || panggil bantuan dan mulai RJP || terus menepuk punggung saja || meninggalkan korban
+info: Bantuan Hidup Dasar || ⚠️:Aman:cek lingkungan ;; 👋:Respons:tepuk dan panggil ;; 📞:Panggil:112 atau 119 ;; 🫀:Kompresi:100–120/menit || Tenang, cepat, sesuai POS
+flow: Langkah Bantuan Hidup Dasar || io:Input: seseorang terjatuh dan tidak bergerak ;; p:Pastikan lingkungan aman ;; p:Periksa respons dan panggil bantuan ;; d:Apakah korban bernapas normal?|Mulai kompresi dada dan minta AED ;; p:Pantau korban dalam posisi aman sampai bantuan datang ;; io:Output: korban mendapat pertolongan sampai petugas tiba
