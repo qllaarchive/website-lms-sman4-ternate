@@ -1,0 +1,257 @@
+## 7
+meta: sem=2 | el=2 | emoji=🗳️ | model=DL | mode=read | tp=F.2.1
+title: Masa Demokrasi Liberal 1950–1959
+desc: Menganalisis sistem parlementer, pergantian kabinet, Pemilu 1955, kebijakan ekonomi, dan Konferensi Asia Afrika pada masa demokrasi liberal.
+tt: Narasi sejarah – tujuh kabinet dan pemilu pertama
+mt: Kabinet Datang, Kabinet Pergi
+text: Setelah kembali menjadi negara kesatuan, Indonesia memakai UUD Sementara 1950 dengan [[sistem parlementer]]. Presiden menjadi kepala negara, sedangkan pemerintahan dijalankan kabinet yang dipimpin perdana menteri. Dalam sembilan tahun terdapat tujuh kabinet karena koalisi partai di parlemen mudah pecah.¶Pada 1955 Indonesia menyelenggarakan [[Pemilu 1955]], pemilihan umum pertama, untuk memilih anggota DPR dan Konstituante. Empat partai memperoleh suara terbanyak: PNI, Masyumi, NU, dan PKI.¶Pada tahun yang sama Indonesia menjadi tuan rumah [[Konferensi Asia Afrika]] di Bandung yang menghasilkan Dasasila Bandung. Namun di dalam negeri, [[Konstituante]] gagal menyepakati undang-undang dasar baru, sehingga masa demokrasi liberal berakhir pada 1959.
+focus: Sistem parlementer = sistem pemerintahan yang dijalankan kabinet dan bertanggung jawab kepada parlemen ;; Pemilu 1955 = pemilihan umum pertama Indonesia untuk memilih anggota DPR dan Konstituante ;; Konferensi Asia Afrika = pertemuan negara-negara Asia dan Afrika di Bandung pada April 1955
+fex: Kabinet Natsir sampai Djuanda ;; 29 September dan 15 Desember 1955 ;; Dasasila Bandung
+quiz: UUD yang berlaku pada masa demokrasi liberal adalah … || UUD Sementara 1950 || UUD 1945 || Konstitusi RIS || UUD hasil amandemen || Sistemnya parlementer.
+quiz: Jumlah kabinet pada masa demokrasi liberal adalah … || tujuh || tiga || dua belas || satu || Kabinet sering jatuh-bangun.
+quiz: Pemilu 1955 memilih anggota … || DPR dan Konstituante || presiden dan wakil presiden || gubernur || MPR dan DPD || Presiden belum dipilih langsung.
+quiz: Konferensi Asia Afrika 1955 diselenggarakan di … || Bandung || Jakarta || Ternate || Yogyakarta || KAA menghasilkan Dasasila Bandung.
+quiz: Penyebab utama kabinet sering jatuh adalah … || koalisi partai di parlemen mudah pecah || presiden memilih sendiri setiap bulan || tidak ada partai politik || wilayah terlalu luas || Kabinet bergantung pada dukungan parlemen.
+task: Buat linimasa tujuh kabinet masa demokrasi liberal berisi nama perdana menteri, masa kerja, dan satu program atau masalah utama. Tulis satu paragraf tentang akibat pergantian kabinet yang terlalu sering bagi pembangunan.
+disc: Pemilu 1955 sering disebut pemilu yang demokratis. Mengapa demikian, dan mengapa pemerintahan tetap tidak stabil sesudahnya?
+pem: Bayangkan ketua kelasmu berganti tujuh kali dalam satu tahun. Apa yang terjadi dengan program kelas, misalnya piket dan kas kelas? || Kotak suara dan antrean pemilih || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + house(200,172,.8,#ffffff,#2563c9) + person(110,178,.7,#e0425a) + person(150,178,.7,#2f7a42) + person(290,178,.7,#f08a2c) + flags(60) + txt(200,40,"Pemilu 1955",20,#e0425a) + txt(200,215,"suara rakyat",14,#14306e)
+lead: Masa 1950–1959 adalah percobaan demokrasi parlementer. Indonesia berhasil menyelenggarakan pemilu dan konferensi internasional, tetapi pemerintahannya sering berganti.
+sec: Sistem parlementer dan kabinet || Kabinet yang menjalankan pemerintahan adalah Natsir, Sukiman, Wilopo, Ali Sastroamidjojo I, Burhanuddin Harahap, Ali Sastroamidjojo II, dan Djuanda. Kabinet harus didukung mayoritas parlemen, sehingga perbedaan pendapat partai mudah menjatuhkan kabinet. || 7 kabinet dalam 9 tahun
+sec: Pemilu 1955 || Pemilu untuk DPR diadakan pada 29 September 1955 dan untuk Konstituante pada 15 Desember 1955. Diikuti banyak partai dan perseorangan, pemilu ini dinilai berjalan tertib. Empat besar perolehan kursi DPR adalah PNI, Masyumi, NU, dan PKI. || 4 besar: PNI, Masyumi, NU, PKI
+sec: Kebijakan ekonomi || Pemerintah menghadapi ekonomi yang masih bergantung pada ekspor bahan mentah. Kebijakan yang dicoba antara lain Gunting Syafruddin, Sistem Ekonomi Gerakan Benteng untuk membina pengusaha pribumi, dan nasionalisasi De Javasche Bank menjadi Bank Indonesia. || Gerakan Benteng · Bank Indonesia
+sec: Konferensi Asia Afrika dan akhir demokrasi liberal || KAA di Bandung pada 18–24 April 1955 dihadiri 29 negara dan menghasilkan Dasasila Bandung yang mendukung perdamaian dan kemerdekaan bangsa-bangsa terjajah. Di dalam negeri, Konstituante gagal menyepakati UUD baru setelah bersidang bertahun-tahun. || 18–24 April 1955 KAA
+lkpd: Membaca Hasil Pemilu 1955 || 60 menit || Kelompok menerima data perolehan kursi DPR hasil Pemilu 1955. Tugasmu menghitung persentase kursi, menilai apakah ada partai yang menang mutlak, dan menghubungkannya dengan seringnya kabinet berganti. ;; Data kursi DPR: || Perolehan kursi empat partai terbesar Pemilu 1955 || Partai;Kursi DPR / PNI;57 / Masyumi;57 / NU;45 / PKI;39 / Partai lain;…
+proj: Pameran “Pemilu Pertama Kita” || Kelompok (3–4 orang) || Apa yang dapat dipelajari dari Pemilu 1955 untuk pemilu masa kini? || Infografis atau video 3–5 menit yang membandingkan Pemilu 1955 dengan pemilu terakhir, termasuk wawancara pemilih pemula. || Kumpulkan data Pemilu 1955 dari minimal tiga sumber. ;; Kumpulkan data pemilu terakhir dari KPU. ;; Wawancarai dua pemilih pemula di sekolah. ;; Susun perbandingan dan pesan untuk pemilih pemula. ;; Pamerkan dan diskusikan. || “Pemilu 1955 memilih DPR dan Konstituante; presiden belum dipilih langsung.”
+game: Kotak Suara || 🗳️ || rocket || Jawab pertanyaan tentang masa demokrasi liberal agar suara rakyat terkumpul di kotak suara. || Kabinet dan tokoh ;; Pemilu 1955 ;; KAA dan ekonomi
+g1: Pemilu DPR 1955 diadakan pada … || 29 September 1955 || 15 Desember 1955 || 17 Agustus 1950
+g1: Pemilu Konstituante diadakan pada … || 15 Desember 1955 || 29 September 1955 || 5 Juli 1959
+g1: KAA diselenggarakan pada … || 18–24 April 1955 || 17 Agustus 1950 || 1 Oktober 1965
+g1: Negara kesatuan kembali pada … || 17 Agustus 1950 || 27 Desember 1949 || 29 September 1955
+g1: Masa demokrasi liberal berlangsung … || 1950–1959 || 1945–1949 || 1959–1965
+g2: Kabinet pertama masa demokrasi liberal adalah … || Natsir || Djuanda || Wilopo
+g2: Kabinet terakhir masa demokrasi liberal adalah … || Djuanda || Natsir || Sukiman
+g2: Hasil KAA adalah … || Dasasila Bandung || Piagam Jakarta || Trikora
+g2: Lembaga yang bertugas menyusun UUD baru adalah … || Konstituante || PPKI || KNIP
+g2: Kebijakan untuk membina pengusaha pribumi adalah … || Gerakan Benteng || Repelita || Tanam Paksa
+g3: Kabinet sering jatuh karena … || koalisi partai mudah pecah || presiden membubarkan || pemilu setiap tahun
+g3: Tidak ada partai menang mutlak pada Pemilu 1955 sehingga … || kabinet harus berkoalisi || presiden dipilih rakyat || DPR dibubarkan
+g3: KAA membuat Indonesia … || dikenal sebagai pemimpin negara Asia Afrika || keluar dari PBB || bergabung dengan blok Barat
+g3: Konstituante gagal menyusun UUD sehingga … || demokrasi liberal berakhir pada 1959 || Pemilu 1955 diulang || RIS dibentuk lagi
+g3: Pergantian kabinet yang sering menyebabkan … || program pembangunan tidak berjalan tuntas || ekonomi tumbuh pesat || partai berkurang
+info: Kabinet Datang, Kabinet Pergi || 📘:UUDS 1950:sistem parlementer ;; 🔄:7 kabinet:Natsir sampai Djuanda ;; 🗳️:Pemilu 1955:DPR dan Konstituante ;; 🌏:KAA 1955:Dasasila Bandung || Demokrasi berjalan, pemerintahan tidak stabil
+flow: Menilai Sebuah Sistem Pemerintahan || io:Input: data kabinet dan hasil pemilu ;; p:Tentukan cara kerja sistem pemerintahan ;; p:Catat keberhasilan yang dicapai ;; d:Apakah pemerintahan stabil?|Cari sebab ketidakstabilan ;; p:Simpulkan kelebihan dan kelemahannya ;; io:Output: penilaian sistem pemerintahan
+
+## 8
+meta: sem=2 | el=2 | emoji=🏛️ | model=PBL | mode=read | tp=F.2.2
+title: Masa Demokrasi Terpimpin 1959–1965
+desc: Menganalisis Dekrit Presiden 5 Juli 1959, kebijakan politik dan ekonomi demokrasi terpimpin, perjuangan Irian Barat, dan konfrontasi dengan Malaysia.
+tt: Narasi sejarah – dekrit, Irian Barat, dan inflasi
+mt: Dekrit di Istana Merdeka
+text: Karena Konstituante gagal menyusun UUD baru, Presiden Sukarno mengeluarkan [[Dekrit Presiden 5 Juli 1959]]. Isinya membubarkan Konstituante, memberlakukan kembali UUD 1945, dan membentuk MPRS dan DPAS. Masa ini disebut [[demokrasi terpimpin]] karena kekuasaan berpusat pada presiden.¶Pemerintah berjuang membebaskan Irian Barat. Pada 19 Desember 1961 Presiden mengumumkan [[Trikora]], lalu dibentuk Komando Mandala. Dalam Pertempuran Laut Aru, Komodor Yos Sudarso gugur. Melalui Perjanjian New York 1962, Irian Barat diserahkan kepada PBB lalu kepada Indonesia pada 1 Mei 1963.¶Indonesia juga berkonfrontasi dengan Malaysia dan keluar dari PBB pada 1965. Sementara itu [[inflasi]] membubung tinggi dan harga kebutuhan pokok sulit dijangkau rakyat.
+focus: Dekrit Presiden = keputusan Presiden Sukarno pada 5 Juli 1959 yang memberlakukan kembali UUD 1945 ;; Demokrasi terpimpin = sistem demokrasi 1959–1965 yang berpusat pada kepemimpinan presiden ;; Trikora = Tri Komando Rakyat untuk membebaskan Irian Barat yang diumumkan 19 Desember 1961
+fex: Konstituante dibubarkan ;; Nasakom dan Manipol ;; Komando Mandala dan Laut Aru
+quiz: Dekrit Presiden dikeluarkan pada … || 5 Juli 1959 || 17 Agustus 1950 || 19 Desember 1961 || 11 Maret 1966 || Konstituante dibubarkan.
+quiz: Salah satu isi Dekrit Presiden adalah … || berlakunya kembali UUD 1945 || pembentukan RIS || pemilu langsung presiden || pembubaran TNI || UUDS 1950 tidak berlaku lagi.
+quiz: Trikora diumumkan di … || Yogyakarta || Jakarta || Ternate || Bandung || Pada 19 Desember 1961.
+quiz: Pahlawan yang gugur dalam Pertempuran Laut Aru adalah … || Yos Sudarso || I Gusti Ngurah Rai || Ahmad Yani || Bung Tomo || Ia gugur pada Januari 1962.
+quiz: Irian Barat resmi diserahkan kepada Indonesia pada … || 1 Mei 1963 || 15 Agustus 1962 || 19 Desember 1961 || 1 Oktober 1962 || Setelah masa pemerintahan sementara PBB (UNTEA).
+task: Buat bagan sebab-akibat masa demokrasi terpimpin: mulai dari kegagalan Konstituante, Dekrit 5 Juli 1959, kebijakan politik, perjuangan Irian Barat, konfrontasi Malaysia, sampai kesulitan ekonomi. Tulis satu paragraf tentang kebijakan yang menurutmu paling berhasil dan paling bermasalah.
+disc: Pembebasan Irian Barat dianggap keberhasilan besar, tetapi ekonomi rakyat makin sulit. Bagaimana menilai masa demokrasi terpimpin secara adil?
+pem: Kelasmu ingin mengadakan pentas seni besar, tetapi uang kas tidak cukup sehingga iuran naik terus. Apakah pentas tetap dilanjutkan atau ditunda? Apa yang dipertimbangkan? || Peta Indonesia dengan Irian Barat ditandai bintang || sky(#e8f3ff,#f9fcff) + sea(165) + boat(110,175,.6,#a86b3c) + boat(300,175,.6,#a86b3c) + starrow(260,100,1,true,1.2) + txt(200,40,"Irian Barat 1961–1963",18,#e0425a) + txt(200,215,"politik dan ekonomi",14,#14306e)
+lead: Dekrit 5 Juli 1959 membuka masa baru. Kekuasaan presiden makin besar, Irian Barat berhasil dibebaskan, tetapi ekonomi rakyat mengalami kesulitan berat.
+sec: Dekrit Presiden 5 Juli 1959 || Isi dekrit: pembubaran Konstituante, berlakunya kembali UUD 1945 dan tidak berlakunya UUDS 1950, serta pembentukan MPRS dan DPAS dalam waktu sesingkat-singkatnya. Dekrit didukung TNI dan sebagian besar partai. || 5 Juli 1959
+sec: Kebijakan politik dalam negeri || Presiden menetapkan Manipol-USDEK sebagai haluan negara dan mengembangkan gagasan Nasakom (nasionalis, agama, komunis). DPR hasil pemilu dibubarkan pada 1960 dan diganti DPR Gotong Royong yang anggotanya diangkat presiden. || Manipol-USDEK · Nasakom · DPR-GR
+sec: Pembebasan Irian Barat || Setelah perundingan gagal, Trikora diumumkan pada 19 Desember 1961 dan Komando Mandala dibentuk. Pertempuran Laut Aru terjadi pada 15 Januari 1962. Perjanjian New York (15 Agustus 1962) menyerahkan Irian Barat kepada UNTEA, lalu kepada Indonesia pada 1 Mei 1963. || Trikora → Perjanjian New York
+sec: Politik luar negeri dan ekonomi || Indonesia menentang pembentukan Malaysia melalui Dwikora (1964) dan keluar dari PBB pada 1965. Pengeluaran besar untuk proyek politik dan militer membuat inflasi sangat tinggi. Pemerintah melakukan pemotongan nilai uang, tetapi harga barang tetap naik. || Dwikora · inflasi tinggi
+lkpd: Menimbang Masa Demokrasi Terpimpin || 60 menit || Kelompok menerima data peristiwa dan perkiraan inflasi 1960–1965. Tugasmu menghubungkan kebijakan dengan keadaan ekonomi dan menilai keberhasilan serta masalahnya. ;; Data peristiwa: || Kebijakan dan dampak masa demokrasi terpimpin || Tahun;Peristiwa;Bidang / 1959;Dekrit Presiden;politik / 1961;Trikora;… / 1963;Irian Barat diserahkan ke Indonesia;… / 1964;Dwikora;… / 1965;inflasi sangat tinggi;…
+proj: Linimasa Digital “Dari Dekrit ke Irian Barat” || Kelompok (3–4 orang) || Bagaimana masa demokrasi terpimpin memengaruhi kehidupan rakyat? || Linimasa digital interaktif 1959–1965 berisi peristiwa politik, ekonomi, dan luar negeri dengan sumber, serta wawancara satu warga lanjut usia. || Kumpulkan minimal tiga sumber tentang masa 1959–1965. ;; Kelompokkan peristiwa per bidang. ;; Wawancarai warga lanjut usia tentang harga barang saat itu. ;; Susun linimasa digital lengkap dengan sumber. ;; Presentasikan dan nilai masa itu secara adil. || “1963: Irian Barat resmi menjadi bagian Indonesia.”
+game: Komando Mandala || ⚓ || duel || Adu cepat menjawab pertanyaan tentang demokrasi terpimpin dan pembebasan Irian Barat. || Dekrit dan politik ;; Irian Barat ;; Ekonomi dan luar negeri
+g1: Dekrit Presiden dikeluarkan pada … || 5 Juli 1959 || 19 Desember 1961 || 1 Mei 1963
+g1: Trikora diumumkan pada … || 19 Desember 1961 || 15 Agustus 1962 || 5 Juli 1959
+g1: Pertempuran Laut Aru terjadi pada … || 15 Januari 1962 || 19 Desember 1961 || 1 Mei 1963
+g1: Perjanjian New York ditandatangani pada … || 15 Agustus 1962 || 1 Mei 1963 || 7 Mei 1949
+g1: Irian Barat diserahkan kepada Indonesia pada … || 1 Mei 1963 || 1 Oktober 1962 || 17 Agustus 1950
+g2: Gugur di Laut Aru adalah … || Yos Sudarso || Soedirman || Ngurah Rai
+g2: Lembaga yang dibubarkan dekrit adalah … || Konstituante || KNIP || PPKI
+g2: Lembaga PBB yang memerintah Irian Barat sementara adalah … || UNTEA || UNCI || KTN
+g2: Gagasan persatuan nasionalis, agama, dan komunis disebut … || Nasakom || Tritura || Trikora
+g2: Komando untuk menentang pembentukan Malaysia adalah … || Dwikora || Trikora || Supersemar
+g3: Kegagalan Konstituante menyebabkan … || Dekrit Presiden 5 Juli 1959 || Pemilu 1955 || KAA
+g3: Dekrit menyebabkan UUD yang berlaku adalah … || UUD 1945 || UUDS 1950 || Konstitusi RIS
+g3: Trikora bertujuan … || membebaskan Irian Barat || membentuk Malaysia || membubarkan Konstituante
+g3: Pengeluaran besar untuk proyek politik dan militer menyebabkan … || inflasi tinggi || harga turun || ekspor melonjak
+g3: Penolakan terhadap Malaysia menyebabkan Indonesia … || keluar dari PBB pada 1965 || masuk ASEAN || menjadi tuan rumah KAA
+info: Masa Demokrasi Terpimpin || 📜:Dekrit:5 Juli 1959 ;; 🏛️:Politik:Manipol-USDEK, Nasakom ;; ⚓:Irian Barat:Trikora → 1 Mei 1963 ;; 📈:Ekonomi:inflasi sangat tinggi || Keberhasilan Irian Barat · kesulitan ekonomi rakyat
+flow: Menimbang Kebijakan Secara Adil || io:Input: satu kebijakan masa demokrasi terpimpin ;; p:Tentukan tujuan kebijakan ;; p:Kumpulkan bukti hasilnya ;; d:Apakah rakyat merasakan manfaatnya?|Catat beban yang ditanggung rakyat ;; p:Susun penilaian dari dua sisi ;; io:Output: penilaian kebijakan yang berimbang
+
+## 9
+meta: sem=2 | el=2 | emoji=🧩 | model=IL | mode=read | tp=F.2.3
+title: Pergolakan dan Ancaman Disintegrasi Bangsa
+desc: Menganalisis pergolakan dalam negeri 1948–1966 berdasarkan latar belakangnya dan cara pemerintah menghadapinya, termasuk Gerakan 30 September 1965.
+tt: Teks sejarah – persatuan yang diuji
+mt: Persatuan yang Diuji
+text: Pada tahun-tahun awal kemerdekaan, persatuan bangsa diuji oleh berbagai pergolakan. Ada yang dilatarbelakangi [[ideologi]], seperti peristiwa PKI Madiun 1948 dan gerakan DI/TII. Ada yang berasal dari kepentingan kelompok bentukan Belanda, seperti APRA, Andi Azis, dan Republik Maluku Selatan. Ada pula yang dipicu ketidakpuasan daerah terhadap pusat, seperti PRRI dan Permesta.¶Pada 1 Oktober 1965 dini hari, sekelompok pasukan yang menamakan diri [[Gerakan 30 September]] menculik dan membunuh enam jenderal dan seorang perwira pertama Angkatan Darat. Gerakan itu ditumpas pimpinan Angkatan Darat di bawah Mayor Jenderal Suharto, dan PKI dituduh mendalanginya.¶Sesudahnya terjadi penangkapan dan pembunuhan massal terhadap orang-orang yang dituduh terlibat PKI pada 1965–1966. Perkiraan jumlah korban berbeda-beda di antara para peneliti. Peristiwa ini mengingatkan bahwa [[disintegrasi]] dan kekerasan merusak kehidupan bangsa.
+focus: Disintegrasi = keadaan terpecah-belahnya persatuan bangsa ;; Ideologi = pandangan dasar tentang bagaimana negara dan masyarakat seharusnya diatur ;; Gerakan separatis = gerakan yang ingin memisahkan suatu wilayah dari negara
+fex: Pemberontakan bersenjata di beberapa daerah ;; DI/TII dan PKI Madiun ;; Republik Maluku Selatan 1950
+quiz: Pergolakan yang dilatarbelakangi ideologi adalah … || PKI Madiun 1948 || Permesta || APRA || Andi Azis || Juga DI/TII.
+quiz: Republik Maluku Selatan diproklamasikan pada … || 25 April 1950 || 17 Agustus 1950 || 18 September 1948 || 15 Februari 1958 || Dipimpin Soumokil di Ambon.
+quiz: PRRI dan Permesta dipicu oleh … || ketidakpuasan daerah terhadap pemerintah pusat || keinginan kembali ke Jepang || pembentukan Malaysia || Pemilu 1955 diulang || Daerah merasa pembangunan tidak adil.
+quiz: Gerakan 30 September ditumpas di bawah pimpinan … || Mayor Jenderal Suharto || Jenderal Soedirman || Kolonel Ahmad Yani || Sjafruddin Prawiranegara || Ia saat itu Panglima Kostrad.
+quiz: Sikap paling tepat dalam mempelajari peristiwa 1965 adalah … || membandingkan beberapa sumber dan menghormati semua korban || membaca satu sumber saja || menghindari topik itu sama sekali || menyalahkan seluruh keluarga pelaku || Sejarah dipelajari dengan kritis dan empati.
+task: Buat tabel pergolakan 1948–1966 yang dikelompokkan menjadi tiga: berlatar ideologi, berlatar kepentingan kelompok bentukan Belanda, dan berlatar sistem pemerintahan atau ketidakpuasan daerah. Isi waktu, tempat, tokoh, dan cara penumpasan. Tulis satu paragraf tentang pelajaran untuk menjaga persatuan.
+disc: Mengapa ketidakpuasan daerah terhadap pusat dapat berkembang menjadi pergolakan bersenjata, dan bagaimana mencegahnya pada masa kini?
+pem: Puzzle peta Indonesia yang sudah tersusun tiba-tiba digoyang sehingga beberapa kepingnya lepas. Apa yang menyatukan kembali kepingan itu, dan apa yang membuatnya mudah lepas? || Kepingan peta yang terlepas dan tangan yang menyatukannya || sky(#fff6e0,#fffdf6) + sea(165) + hill(185,#cfe3a8) + person(200,178,.8,#2f7a42) + heart(200,90,1) + txt(200,40,"persatuan diuji",18,#e0425a) + txt(200,215,"1948–1966",14,#14306e)
+lead: Persatuan Indonesia tidak lahir sekali jadi. Pada 1948–1966 berbagai pergolakan menguji keutuhan bangsa, dan cara menghadapinya meninggalkan pelajaran penting hingga kini.
+sec: Pergolakan berlatar ideologi || Pada 18 September 1948 terjadi pemberontakan PKI di Madiun yang dipimpin Musso dan ditumpas pasukan pemerintah. Gerakan DI/TII yang dipimpin Kartosoewirjo di Jawa Barat (1949) ingin mendirikan negara berdasar agama dan menyebar ke Jawa Tengah, Sulawesi Selatan, Kalimantan Selatan, dan Aceh. Kartosoewirjo tertangkap pada 1962. || Madiun 1948 · DI/TII
+sec: Pergolakan kelompok bentukan Belanda || Pada masa RIS muncul APRA pimpinan Westerling di Bandung (Januari 1950), pemberontakan Andi Azis di Makassar (April 1950), dan Republik Maluku Selatan yang diproklamasikan Soumokil di Ambon pada 25 April 1950. Pemerintah menumpasnya melalui operasi militer. || APRA · Andi Azis · RMS
+sec: Pergolakan karena ketidakpuasan daerah || Sejumlah perwira dan tokoh daerah kecewa dengan kebijakan pemerintah pusat. Permesta diumumkan di Makassar pada 2 Maret 1957 dan PRRI di Sumatra Barat pada 15 Februari 1958. Pemerintah pusat menumpasnya melalui operasi militer. || Permesta 1957 · PRRI 1958
+sec: Gerakan 30 September 1965 || Pada 1 Oktober 1965 enam jenderal dan Lettu Pierre Tendean dibunuh dan jenazahnya ditemukan di Lubang Buaya. Gerakan itu ditumpas Angkatan Darat di bawah Mayjen Suharto. Pemerintah Orde Baru menetapkan PKI sebagai dalangnya, sedangkan sejumlah sejarawan mengajukan tafsiran yang berbeda. Sesudahnya terjadi kekerasan massal 1965–1966 yang memakan banyak korban. || 1 Oktober 1965
+lkpd: Memetakan Ujian Persatuan || 60 menit || Kelompok menerima kartu pergolakan 1948–1966. Tugasmu mengelompokkan berdasarkan latar belakang, menandai lokasinya di peta, dan menyimpulkan cara menjaga persatuan. ;; Kartu pergolakan: || Pergolakan dan ancaman disintegrasi 1948–1966 || Pergolakan;Tahun;Latar belakang / PKI Madiun;1948;ideologi / DI/TII;1949;… / RMS;1950;… / Permesta;1957;… / PRRI;1958;…
+proj: Kampanye “Rawat Persatuan” || Kelompok (3–4 orang) || Pelajaran apa dari pergolakan 1948–1966 yang berguna untuk menjaga persatuan di Maluku Utara hari ini? || Kampanye media sosial atau poster berisi peta pergolakan, pelajaran sejarah, dan ajakan menjaga persatuan berbasis data. || Kumpulkan minimal tiga sumber dari pihak yang berbeda. ;; Petakan pergolakan dan latar belakangnya. ;; Rumuskan tiga pelajaran untuk masa kini. ;; Buat konten kampanye yang santun dan tidak menyalahkan kelompok tertentu. ;; Unggah atau tempel dan nilai tanggapan pembaca. || “Ketidakadilan dibiarkan bisa memecah bangsa; dialog dan keadilan merawat persatuan.”
+game: Kepingan Nusantara || 🧩 || escape || Pecahkan teka-teki tentang pergolakan dalam negeri untuk menyatukan kembali kepingan peta Nusantara. || Pergolakan dan tahun ;; Latar belakang ;; Pelajaran persatuan
+g1: Peristiwa PKI Madiun terjadi pada … || 1948 || 1950 || 1958
+g1: RMS diproklamasikan pada … || 25 April 1950 || 2 Maret 1957 || 1 Oktober 1965
+g1: Permesta diumumkan pada … || 2 Maret 1957 || 15 Februari 1958 || 23 Januari 1950
+g1: PRRI diumumkan pada … || 15 Februari 1958 || 2 Maret 1957 || 25 April 1950
+g1: Gerakan 30 September terjadi pada malam … || 30 September–1 Oktober 1965 || 11 Maret 1966 || 17 Agustus 1965
+g2: Pemimpin DI/TII di Jawa Barat adalah … || Kartosoewirjo || Soumokil || Westerling
+g2: Pemimpin APRA adalah … || Westerling || Andi Azis || Musso
+g2: Pemimpin RMS adalah … || Soumokil || Kartosoewirjo || Ventje Sumual
+g2: Pemimpin peristiwa Madiun 1948 adalah … || Musso || Kahar Muzakkar || Andi Azis
+g2: Perwira pertama yang menjadi korban 1 Oktober 1965 adalah … || Pierre Tendean || Yos Sudarso || Mallaby
+g3: PKI Madiun dan DI/TII sama-sama berlatar … || ideologi || ekonomi pasar || olahraga
+g3: RMS dan APRA berkaitan dengan … || kelompok bentukan masa Belanda || Konferensi Asia Afrika || Pemilu 1955
+g3: PRRI dan Permesta dipicu … || ketidakpuasan daerah terhadap pusat || kedatangan Jepang || Sumpah Pemuda
+g3: Cara pemerintah menghadapi pergolakan saat itu umumnya … || operasi militer || pemilu ulang || menyerahkan wilayah
+g3: Pelajaran dari pergolakan bagi masa kini adalah … || keadilan dan dialog merawat persatuan || kekerasan menyelesaikan masalah || daerah tidak perlu didengar
+info: Persatuan yang Diuji || 💭:Ideologi:Madiun 1948, DI/TII ;; 🏳️:Bentukan Belanda:APRA, Andi Azis, RMS ;; 🗺️:Ketidakpuasan daerah:Permesta, PRRI ;; ⚠️:1965:G30S dan kekerasan massal || Keadilan + dialog = persatuan terjaga
+flow: Menganalisis Ancaman Persatuan || io:Input: satu peristiwa pergolakan ;; p:Tentukan waktu, tempat, dan tokoh ;; p:Cari latar belakang dari beberapa sumber ;; d:Apakah sumber-sumber itu sepakat?|Catat perbedaan tafsiran dengan adil ;; p:Rumuskan pelajaran untuk masa kini ;; io:Output: analisis dan pelajaran persatuan
+
+## 10
+meta: sem=2 | el=3 | emoji=🌾 | model=PBL | mode=read | tp=F.3.1
+title: Pemerintahan Suharto dan Pembangunan
+desc: Menganalisis lahirnya pemerintahan Suharto, kebijakan politik, ekonomi, sosial, dan luar negeri Orde Baru, serta keberhasilan dan masalahnya.
+tt: Narasi sejarah – pembangunan dan stabilitas
+mt: Dari Supersemar ke Swasembada
+text: Setelah peristiwa 1965, mahasiswa dan pelajar mengajukan [[Tritura]]. Pada 11 Maret 1966 Presiden Sukarno mengeluarkan [[Supersemar]] yang memberi wewenang kepada Letjen Suharto untuk memulihkan keamanan. Suharto menjadi pejabat presiden pada 1967 dan presiden pada 1968.¶Pemerintahan yang disebut Orde Baru ini menjalankan pembangunan melalui [[Repelita]]. Sekolah dasar Inpres dan puskesmas dibangun, program keluarga berencana dijalankan, dan Indonesia mencapai swasembada beras pada 1984. Di luar negeri, Indonesia kembali ke PBB dan ikut mendirikan ASEAN pada 1967.¶Namun, stabilitas dijaga dengan membatasi kebebasan. Partai politik disederhanakan menjadi tiga, ABRI berperan di bidang politik melalui [[dwifungsi ABRI]], sejumlah media dibredel, dan korupsi, kolusi, serta nepotisme (KKN) makin meluas.
+focus: Supersemar = Surat Perintah Sebelas Maret 1966 dari Presiden Sukarno kepada Letjen Suharto untuk memulihkan keamanan ;; Repelita = Rencana Pembangunan Lima Tahun yang dimulai pada 1969 ;; Dwifungsi ABRI = peran ABRI di bidang pertahanan sekaligus sosial politik
+fex: 11 Maret 1966 ;; Repelita I mulai 1 April 1969 ;; Perwira ABRI menjabat di pemerintahan
+quiz: Tritura diajukan oleh … || mahasiswa dan pelajar || Konstituante || PPKI || Komando Mandala || Diajukan pada Januari 1966.
+quiz: Supersemar dikeluarkan pada … || 11 Maret 1966 || 1 Oktober 1965 || 5 Juli 1959 || 27 Maret 1968 || Memberi wewenang memulihkan keamanan.
+quiz: Rencana pembangunan Orde Baru disebut … || Repelita || Trikora || Dasasila || Gerakan Benteng || Repelita I dimulai 1969.
+quiz: Indonesia mencapai swasembada beras pada tahun … || 1984 || 1969 || 1998 || 1955 || Indonesia mendapat penghargaan FAO.
+quiz: Penyederhanaan partai pada 1973 menghasilkan … || PPP, Golkar, dan PDI || PNI, Masyumi, NU || 48 partai || satu partai tunggal || Pemilu Orde Baru diikuti tiga peserta.
+task: Buat tabel dua kolom “keberhasilan” dan “masalah” pemerintahan Suharto di bidang politik, ekonomi, sosial, dan luar negeri. Isi minimal tiga bukti untuk setiap kolom, lalu tulis satu paragraf penilaian yang berimbang.
+disc: Apakah pembangunan ekonomi dapat dibenarkan jika kebebasan berpendapat dibatasi? Kemukakan bukti dari masa Orde Baru.
+pem: Sekolahmu dibangun sangat rapi dan tertib, tetapi siswa tidak boleh menyampaikan kritik di mading. Apa untung-ruginya sekolah seperti itu? || Sawah menguning dan sekolah dasar baru di desa || sky(#fff1d6,#fffaf0) + sun(330,55,22) + ground(175,#d8e6b0) + house(120,172,.8,#ffffff,#c4473a) + tree(260,170,.6) + person(200,178,.7,#2f7a42) + txt(200,40,"1966–1998",20,#e0425a) + txt(200,215,"pembangunan dan stabilitas",14,#14306e)
+lead: Pemerintahan Suharto berlangsung lebih dari tiga puluh tahun. Masa ini membawa pembangunan ekonomi yang pesat sekaligus pembatasan kebebasan yang kelak memicu tuntutan reformasi.
+sec: Lahirnya pemerintahan Suharto || Pada 10 Januari 1966 KAMI dan KAPPI mengajukan Tritura: bubarkan PKI, rombak kabinet, dan turunkan harga. Supersemar 11 Maret 1966 memberi wewenang kepada Letjen Suharto. Sidang Istimewa MPRS mengangkatnya sebagai pejabat presiden pada Maret 1967, lalu sebagai presiden pada Maret 1968. || Tritura → Supersemar → presiden
+sec: Pembangunan ekonomi dan sosial || Pembangunan dijalankan melalui Repelita sejak 1969 dengan Trilogi Pembangunan: stabilitas, pertumbuhan, dan pemerataan. Inflasi dapat ditekan, sekolah dasar Inpres dan puskesmas dibangun di banyak desa, program keluarga berencana dijalankan, dan swasembada beras tercapai pada 1984. || Repelita · swasembada 1984
+sec: Kebijakan politik || Pada 1973 partai disederhanakan menjadi PPP, Golkar, dan PDI. Golkar selalu memenangkan pemilu sejak 1971. ABRI menjalankan dwifungsi, Pancasila ditetapkan sebagai satu-satunya asas organisasi, dan pemerintah membredel sejumlah media yang kritis. Praktik KKN makin meluas. || Fusi partai · dwifungsi · pembredelan
+sec: Politik luar negeri || Indonesia mengakhiri konfrontasi dengan Malaysia (1966), kembali menjadi anggota PBB (1966), dan ikut mendirikan ASEAN pada 8 Agustus 1967 di Bangkok bersama Malaysia, Filipina, Singapura, dan Thailand. Indonesia juga menjadi Ketua Gerakan Nonblok pada 1992. || ASEAN 1967
+lkpd: Neraca Pembangunan Orde Baru || 60 menit || Kelompok menerima data pembangunan dan catatan politik masa Orde Baru. Tugasmu mengelompokkan data ke kolom keberhasilan dan masalah, lalu menyusun penilaian berimbang. ;; Data pembangunan: || Keberhasilan dan masalah pemerintahan Suharto || Bidang;Keberhasilan;Masalah / Ekonomi;swasembada beras 1984;… / Pendidikan;SD Inpres;… / Politik;stabilitas;… / Luar negeri;ASEAN 1967;…
+proj: Wawancara “Hidup di Masa Orde Baru” || Kelompok (3–4 orang) || Bagaimana orang tua atau kakek-nenek kita mengalami masa Orde Baru? || Laporan wawancara dan infografis yang membandingkan ingatan narasumber dengan data sejarah. || Susun pedoman wawancara 8–10 pertanyaan. ;; Wawancarai dua narasumber dengan latar berbeda. ;; Cocokkan cerita narasumber dengan minimal dua sumber tertulis. ;; Susun infografis keberhasilan dan masalah. ;; Presentasikan dengan adil dan santun. || “Narasumber: ‘SD Inpres dibangun di kampung kami pada 1970-an.’”
+game: Ladang Repelita || 🌾 || rocket || Jawab pertanyaan tentang masa Orde Baru agar panen pembangunan berhasil. || Tokoh dan tahun ;; Kebijakan ;; Keberhasilan dan masalah
+g1: Tritura diajukan pada … || 10 Januari 1966 || 11 Maret 1966 || 1 April 1969
+g1: Supersemar dikeluarkan pada … || 11 Maret 1966 || 10 Januari 1966 || 8 Agustus 1967
+g1: ASEAN didirikan pada … || 8 Agustus 1967 || 11 Maret 1966 || 18 April 1955
+g1: Repelita I dimulai pada … || 1969 || 1966 || 1984
+g1: Swasembada beras dicapai pada … || 1984 || 1973 || 1998
+g2: Penerima Supersemar adalah … || Letjen Suharto || Adam Malik || Hatta
+g2: Isi Tritura antara lain … || turunkan harga || bentuk RIS || bebaskan Irian Barat
+g2: Peserta pemilu Orde Baru sejak 1977 adalah … || PPP, Golkar, PDI || PNI, Masyumi, NU || PKB, PAN, PDI-P
+g2: Kota tempat ASEAN didirikan adalah … || Bangkok || Jakarta || Kuala Lumpur
+g2: Trilogi Pembangunan terdiri atas … || stabilitas, pertumbuhan, pemerataan || irigasi, edukasi, emigrasi || gold, glory, gospel
+g3: Repelita menyebabkan … || pembangunan berjalan terencana || kabinet sering jatuh || inflasi ratusan persen
+g3: SD Inpres menyebabkan … || banyak anak desa bisa bersekolah || sekolah ditutup || guru berkurang
+g3: Fusi partai 1973 menyebabkan … || pilihan politik rakyat makin terbatas || partai bertambah banyak || pemilu dihapus
+g3: Pembredelan media menyebabkan … || kritik terhadap pemerintah terbatas || pers makin bebas || ekonomi runtuh
+g3: KKN yang meluas kelak menjadi salah satu sebab … || tuntutan reformasi 1998 || Dekrit 1959 || Sumpah Pemuda
+info: Dari Supersemar ke Swasembada || 📄:Supersemar:11 Maret 1966 ;; 🌾:Pembangunan:Repelita, swasembada 1984 ;; 🏛️:Politik:3 partai, dwifungsi ABRI ;; 🌏:Luar negeri:PBB, ASEAN 1967 || Pertumbuhan ekonomi · kebebasan dibatasi · KKN
+flow: Menilai Sebuah Masa Pemerintahan || io:Input: data kebijakan satu masa pemerintahan ;; p:Kelompokkan kebijakan per bidang ;; p:Cari bukti keberhasilan ;; d:Apakah ada pihak yang dirugikan?|Catat masalah dan korbannya ;; p:Susun penilaian dua sisi ;; io:Output: penilaian berimbang suatu masa pemerintahan
+
+## 11
+meta: sem=2 | el=3 | emoji=📣 | model=PBL | mode=read | tp=F.3.2
+title: Krisis 1997–1998 dan Lahirnya Reformasi
+desc: Menganalisis krisis moneter, tuntutan reformasi mahasiswa, peristiwa Mei 1998, dan berhentinya Presiden Suharto.
+tt: Narasi sejarah – dari krisis rupiah ke gedung DPR
+mt: Mei 1998
+text: Pada Juli 1997 [[krisis moneter]] melanda Asia. Nilai rupiah jatuh dari sekitar Rp2.400 menjadi lebih dari Rp10.000 per dolar Amerika dalam beberapa bulan. Banyak perusahaan bangkrut, pekerja kehilangan pekerjaan, dan harga kebutuhan pokok naik tajam.¶Mahasiswa di berbagai kota berdemonstrasi menuntut [[reformasi]]. Pada 12 Mei 1998 empat mahasiswa Universitas Trisakti tewas tertembak dalam aksi damai. Kerusuhan besar terjadi di Jakarta dan beberapa kota pada 13–15 Mei 1998. Mahasiswa kemudian menduduki gedung DPR/MPR.¶Pada 21 Mei 1998 Presiden Suharto menyatakan berhenti dan Wakil Presiden B.J. Habibie disumpah menjadi presiden. Peristiwa ini membuka [[masa reformasi]] dengan enam agenda yang diperjuangkan mahasiswa.
+focus: Krisis moneter = krisis akibat jatuhnya nilai mata uang yang menyebabkan ekonomi terguncang ;; Reformasi = perubahan menyeluruh dalam bidang politik, ekonomi, dan hukum secara bertahap ;; KKN = korupsi, kolusi, dan nepotisme
+fex: Rupiah jatuh pada 1997–1998 ;; Enam agenda reformasi ;; Penyalahgunaan jabatan untuk keluarga dan kroni
+quiz: Krisis moneter di Asia mulai melanda pada … || Juli 1997 || Mei 1998 || Maret 1966 || Juli 1959 || Dimulai dari Thailand.
+quiz: Tragedi Trisakti terjadi pada … || 12 Mei 1998 || 21 Mei 1998 || 13 Mei 1998 || 11 Maret 1998 || Empat mahasiswa tewas.
+quiz: Presiden Suharto menyatakan berhenti pada … || 21 Mei 1998 || 12 Mei 1998 || 20 Oktober 1999 || 7 Juni 1999 || Habibie disumpah menjadi presiden.
+quiz: Salah satu agenda reformasi adalah … || amandemen UUD 1945 || kembali ke RIS || membubarkan semua partai || memperpanjang dwifungsi ABRI || Juga pemberantasan KKN.
+quiz: Tempat yang diduduki mahasiswa pada Mei 1998 adalah … || gedung DPR/MPR || Istana Bogor || Lapangan Ikada || Monas || Mahasiswa menuntut Suharto mundur.
+task: Susun linimasa Juli 1997–Mei 1998 berisi minimal delapan peristiwa ekonomi dan politik. Hubungkan setiap peristiwa dengan panah sebab-akibat, lalu tulis satu paragraf tentang peran mahasiswa dalam reformasi.
+disc: Mengapa krisis ekonomi pada 1997–1998 berubah menjadi krisis politik yang mengakhiri pemerintahan selama 32 tahun?
+pem: Harga jajanan di kantin naik tiga kali lipat dalam beberapa minggu, sedangkan uang sakumu tetap. Apa yang akan kamu dan teman-temanmu lakukan? || Mahasiswa berjaket almamater membawa spanduk di depan gedung || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + palace(200,165,.8) + person(110,178,.7,#f08a2c) + person(150,178,.7,#2563c9) + person(250,178,.7,#e0425a) + person(290,178,.7,#2f7a42) + txt(200,40,"Mei 1998",20,#e0425a) + txt(200,215,"tuntutan reformasi",14,#14306e)
+lead: Krisis ekonomi 1997 berkembang menjadi krisis kepercayaan terhadap pemerintah. Gerakan mahasiswa mendorong perubahan besar yang dikenal sebagai reformasi.
+sec: Krisis moneter || Krisis bermula di Thailand pada Juli 1997 dan menyebar ke Indonesia. Rupiah merosot tajam, utang luar negeri perusahaan membengkak, dan banyak bank ditutup. Pemerintah meminta bantuan IMF, tetapi kepercayaan masyarakat terus menurun. || Juli 1997 krisis dimulai
+sec: Gerakan mahasiswa || Pada Maret 1998 MPR kembali memilih Suharto sebagai presiden untuk ketujuh kalinya. Mahasiswa di berbagai kota menuntut reformasi dan pemberantasan KKN. Pada 12 Mei 1998 empat mahasiswa Trisakti tewas tertembak: Elang Mulia Lesmana, Hafidhin Royan, Hendriawan Sie, dan Heri Hertanto. || 12 Mei 1998 Tragedi Trisakti
+sec: Kerusuhan Mei dan pendudukan DPR || Pada 13–15 Mei 1998 terjadi kerusuhan, penjarahan, dan pembakaran di Jakarta dan beberapa kota yang menelan banyak korban. Mulai 18 Mei mahasiswa menduduki gedung DPR/MPR. Pimpinan DPR meminta presiden mengundurkan diri. || 13–15 Mei · pendudukan DPR
+sec: Suharto berhenti dan agenda reformasi || Pada 21 Mei 1998 Suharto menyatakan berhenti dan B.J. Habibie disumpah menjadi presiden. Agenda reformasi: amandemen UUD 1945, penghapusan dwifungsi ABRI, penegakan hukum, HAM, dan pemberantasan KKN, otonomi daerah, kebebasan pers, serta mengadili Suharto dan kroninya. || 21 Mei 1998
+lkpd: Linimasa Krisis ke Reformasi || 60 menit || Kelompok menerima data kurs rupiah dan kartu peristiwa 1997–1998. Tugasmu menyusun linimasa, menghitung perubahan kurs, dan menghubungkan krisis ekonomi dengan krisis politik. ;; Data dan peristiwa: || Dari krisis moneter ke reformasi || Waktu;Peristiwa / Juli 1997;krisis moneter melanda / Maret 1998;Suharto dipilih lagi oleh MPR / 12 Mei 1998;… / 18 Mei 1998;… / 21 Mei 1998;…
+proj: Pameran “Suara Mahasiswa dari Masa ke Masa” || Kelompok (3–4 orang) || Apa persamaan dan perbedaan gerakan mahasiswa 1966 dan 1998? || Pameran poster atau video yang membandingkan tuntutan, cara, dan hasil gerakan mahasiswa 1966 dan 1998 dengan sumber. || Kumpulkan minimal tiga sumber untuk setiap gerakan. ;; Bandingkan tuntutan, cara, dan hasil. ;; Tambahkan kutipan sumber primer seperti foto atau berita. ;; Rumuskan pesan untuk pelajar masa kini. ;; Pamerkan dan jelaskan. || “1966: Tritura · 1998: enam agenda reformasi.”
+game: Jalan Reformasi || 📣 || duel || Adu cepat menjawab pertanyaan tentang krisis 1997–1998 dan lahirnya reformasi. || Tanggal penting ;; Tokoh dan peristiwa ;; Agenda reformasi
+g1: Krisis moneter mulai melanda pada … || Juli 1997 || Mei 1998 || Januari 1966
+g1: Tragedi Trisakti terjadi pada … || 12 Mei 1998 || 21 Mei 1998 || 18 Mei 1998
+g1: Mahasiswa mulai menduduki gedung DPR/MPR pada … || 18 Mei 1998 || 12 Mei 1998 || 21 Mei 1998
+g1: Suharto menyatakan berhenti pada … || 21 Mei 1998 || 13 Mei 1998 || 10 Maret 1998
+g1: Kerusuhan besar di Jakarta terjadi pada … || 13–15 Mei 1998 || 21 Mei 1998 || Juli 1997
+g2: Presiden pengganti Suharto adalah … || B.J. Habibie || Abdurrahman Wahid || Megawati
+g2: Lembaga keuangan internasional yang dimintai bantuan adalah … || IMF || ASEAN || UNTEA
+g2: Krisis moneter Asia bermula di … || Thailand || Jepang || Belanda
+g2: KKN adalah singkatan dari … || korupsi, kolusi, nepotisme || komisi, kabinet, negara || kongres, kampus, nasional
+g2: Universitas tempat empat mahasiswa tewas pada 12 Mei 1998 adalah … || Trisakti || Universitas Khairun || Universitas Indonesia
+g3: Jatuhnya rupiah menyebabkan … || harga barang naik tajam || ekspor berhenti total || inflasi hilang
+g3: Tragedi Trisakti menyebabkan … || gerakan mahasiswa makin kuat || mahasiswa berhenti berdemo || MPR memilih Suharto
+g3: Pendudukan gedung DPR/MPR mendorong … || pimpinan DPR meminta presiden mundur || Pemilu 1955 diulang || RIS dibentuk
+g3: Agenda amandemen UUD 1945 bertujuan … || membatasi kekuasaan dan memperkuat demokrasi || mengembalikan UUDS 1950 || menghapus Pancasila
+g3: Agenda otonomi daerah bertujuan … || daerah lebih leluasa mengatur urusannya || pusat makin berkuasa || provinsi dihapus
+info: Mei 1998 || 📉:Krisis moneter:Juli 1997 ;; 🎓:Mahasiswa:tuntut reformasi ;; 🕯️:Trisakti:12 Mei 1998 ;; 🏛️:Suharto berhenti:21 Mei 1998 || Krisis ekonomi → krisis kepercayaan → reformasi
+flow: Menghubungkan Krisis dan Perubahan || io:Input: data ekonomi dan peristiwa politik ;; p:Susun peristiwa secara kronologis ;; p:Tandai hubungan sebab-akibat ;; d:Apakah krisis ekonomi memicu peristiwa politik?|Cari faktor politik lainnya ;; p:Simpulkan sebab utama perubahan ;; io:Output: bagan sebab-akibat reformasi
+
+## 12
+meta: sem=2 | el=3 | emoji=🌱 | model=PjBL | mode=read | tp=F.3.3
+title: Indonesia pada Masa Reformasi
+desc: Mengevaluasi kebijakan presiden-presiden masa reformasi, amandemen UUD 1945, otonomi daerah, lahirnya Provinsi Maluku Utara, dan peran pemuda dari masa ke masa.
+tt: Teks sejarah – perubahan yang masih berlangsung
+mt: Reformasi Belum Selesai
+text: Masa reformasi membawa perubahan besar. Presiden Habibie membuka [[kebebasan pers]] dan menyelenggarakan Pemilu 1999 yang diikuti 48 partai. MPR melakukan [[amandemen UUD 1945]] empat kali pada 1999–2002 sehingga masa jabatan presiden dibatasi dan presiden dipilih langsung oleh rakyat.¶Melalui [[otonomi daerah]], daerah mendapat kewenangan lebih besar. Pada 1999 Provinsi Maluku Utara dibentuk dengan Ternate sebagai ibu kota sementara sebelum pindah ke Sofifi. Pada 2004 rakyat untuk pertama kalinya memilih presiden secara langsung.¶Sejarah Indonesia menunjukkan peran pemuda pada 1908, 1928, 1945, 1966, dan 1998. Kini tantangan pemuda berbeda: menjaga persatuan di media sosial, melawan korupsi, dan ikut membangun daerahnya.
+focus: Amandemen = perubahan terhadap pasal-pasal undang-undang dasar ;; Otonomi daerah = kewenangan daerah untuk mengatur dan mengurus urusan pemerintahannya sendiri ;; Pemilu langsung = pemilihan umum ketika rakyat memilih presiden secara langsung
+fex: Empat kali pada 1999–2002 ;; Provinsi Maluku Utara 1999 ;; Pertama kali pada 2004
+quiz: Pemilu pertama masa reformasi diadakan pada … || 1999 || 1998 || 2004 || 1997 || Diikuti 48 partai.
+quiz: Amandemen UUD 1945 dilakukan sebanyak … || empat kali || satu kali || dua kali || tujuh kali || Pada 1999, 2000, 2001, dan 2002.
+quiz: Provinsi Maluku Utara dibentuk pada tahun … || 1999 || 1945 || 2004 || 1950 || Ibu kota sementara di Ternate.
+quiz: Presiden pertama yang dipilih langsung oleh rakyat adalah … || Susilo Bambang Yudhoyono || B.J. Habibie || Abdurrahman Wahid || Megawati Soekarnoputri || Dipilih pada Pemilu 2004.
+quiz: Kebijakan Presiden Habibie yang membuka kebebasan media adalah … || kebebasan pers || fusi partai || dwifungsi ABRI || Supersemar || UU Pers 1999 menjamin kebebasan pers.
+task: Buat tabel presiden masa reformasi berisi masa jabatan, cara terpilih, dan dua kebijakan atau peristiwa penting. Tambahkan satu baris tentang lahirnya Provinsi Maluku Utara, lalu tulis satu paragraf tentang agenda reformasi yang sudah dan belum tercapai menurut bukti.
+disc: Dari 1908 sampai 1998 pemuda selalu berperan dalam perubahan bangsa. Peran apa yang paling dibutuhkan dari pemuda Ternate hari ini?
+pem: Sejak reformasi, kamu bebas menulis pendapat di media sosial. Apa tanggung jawab yang datang bersama kebebasan itu? || Pemuda dengan gawai dan bibit pohon di depan kantor gubernur || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + house(200,172,.8,#ffffff,#2f7a42) + person(120,178,.7,#e0425a,#22304f,#1b130e,#b9825a,true) + person(280,178,.7,#2563c9) + tree(330,170,.5) + txt(200,40,"1998–kini",20,#e0425a) + txt(200,215,"reformasi belum selesai",14,#14306e)
+lead: Reformasi mengubah cara bangsa Indonesia mengatur negara: kekuasaan dibatasi, rakyat memilih langsung, dan daerah mendapat kewenangan lebih besar. Perubahan itu masih berlangsung sampai sekarang.
+sec: Habibie dan Abdurrahman Wahid || Presiden B.J. Habibie (1998–1999) membebaskan tahanan politik, menjamin kebebasan pers, menyelenggarakan Pemilu 1999, dan menyetujui jajak pendapat di Timor Timur yang hasilnya Timor Timur berpisah dari Indonesia. Abdurrahman Wahid (1999–2001) dipilih MPR, menghapus larangan perayaan Imlek di depan umum, dan diberhentikan MPR pada 2001. || 1998–2001
+sec: Megawati, SBY, dan Jokowi || Megawati Soekarnoputri (2001–2004) mendorong lahirnya Komisi Pemberantasan Korupsi. Susilo Bambang Yudhoyono (2004–2014) menjadi presiden pertama hasil pemilu langsung; pada masanya tercapai perdamaian Aceh melalui perjanjian Helsinki 2005. Joko Widodo (2014–2024) menekankan pembangunan infrastruktur dan dana desa. Sejak 2024 presiden dijabat Prabowo Subianto. || Presiden pilihan rakyat sejak 2004
+sec: Amandemen UUD dan otonomi daerah || Amandemen UUD 1945 (1999–2002) membatasi masa jabatan presiden paling lama dua periode, mengatur pemilihan presiden secara langsung, dan membentuk lembaga baru seperti Mahkamah Konstitusi dan DPD. Otonomi daerah memberi kewenangan lebih besar kepada kabupaten, kota, dan provinsi. || 1999–2002 empat kali amandemen
+sec: Maluku Utara dan peran pemuda || Provinsi Maluku Utara dibentuk melalui UU Nomor 46 Tahun 1999, dengan Ternate sebagai ibu kota sementara sebelum pusat pemerintahan pindah ke Sofifi. Dari Budi Utomo 1908, Sumpah Pemuda 1928, proklamasi 1945, gerakan 1966, sampai reformasi 1998, pemuda selalu menjadi penggerak perubahan. || UU 46/1999 · pemuda penggerak
+lkpd: Rapor Reformasi || 60 menit || Kelompok menerima kartu agenda reformasi dan data perubahan sejak 1998. Tugasmu menilai setiap agenda: sudah tercapai, sebagian tercapai, atau belum, dengan bukti. ;; Kartu agenda: || Penilaian agenda reformasi dengan bukti || Agenda;Bukti perubahan;Penilaian / Amandemen UUD 1945;empat kali 1999–2002;… / Penghapusan dwifungsi ABRI;…;… / Otonomi daerah;Provinsi Maluku Utara 1999;… / Kebebasan pers;UU Pers 1999;… / Pemberantasan KKN;KPK dibentuk;…
+proj: Aksi Pemuda “Ternate Bergerak” || Kelompok (3–4 orang) || Apa aksi nyata yang bisa dilakukan pelajar untuk meneruskan semangat pemuda 1908–1998? || Rencana dan dokumentasi aksi kecil di sekolah atau kelurahan (misalnya literasi digital, antikorupsi, atau lingkungan) beserta laporan yang mengaitkannya dengan sejarah peran pemuda. || Pelajari peran pemuda pada 1908, 1928, 1945, 1966, dan 1998. ;; Temukan satu masalah nyata di sekolah atau kelurahan. ;; Rancang aksi kecil yang aman dan terukur. ;; Lakukan dan dokumentasikan aksi. ;; Presentasikan laporan dan refleksi. || “Kelas XII-2 mengadakan kelas literasi digital melawan hoaks bagi warga Kelurahan Kalumpang.”
+game: Estafet Pemuda || 🌱 || rocket || Jawab pertanyaan tentang masa reformasi dan peran pemuda untuk meneruskan tongkat estafet perjuangan. || Presiden dan tahun ;; Perubahan reformasi ;; Pemuda dari masa ke masa
+g1: Pemilu multipartai pertama masa reformasi diadakan pada … || 1999 || 2004 || 1955
+g1: Amandemen UUD 1945 berlangsung pada … || 1999–2002 || 1998–1999 || 2004–2009
+g1: Provinsi Maluku Utara dibentuk pada … || 1999 || 2004 || 1945
+g1: Pemilu presiden langsung pertama diadakan pada … || 2004 || 1999 || 1955
+g1: Perjanjian damai Aceh di Helsinki ditandatangani pada … || 2005 || 1999 || 2014
+g2: Presiden pertama masa reformasi adalah … || B.J. Habibie || Megawati || Joko Widodo
+g2: Presiden yang menghapus larangan perayaan Imlek di depan umum adalah … || Abdurrahman Wahid || Habibie || SBY
+g2: Ibu kota Provinsi Maluku Utara saat ini adalah … || Sofifi || Ternate || Tidore
+g2: Lembaga baru hasil amandemen UUD adalah … || Mahkamah Konstitusi || Konstituante || KNIP
+g2: Pemuda berperan dalam Sumpah Pemuda pada tahun … || 1928 || 1908 || 1966
+g3: Amandemen UUD menyebabkan masa jabatan presiden … || dibatasi paling lama dua periode || tanpa batas || dipilih MPR seumur hidup
+g3: Otonomi daerah menyebabkan … || daerah mengatur lebih banyak urusannya || provinsi dihapus || pusat mengurus semua hal
+g3: Kebebasan pers menyebabkan … || media bebas mengkritik pemerintah || media dibredel || berita dilarang
+g3: Pembentukan KPK bertujuan … || memberantas korupsi || membentuk partai || memindahkan ibu kota
+g3: Kebebasan di media sosial menuntut pemuda … || bertanggung jawab dan menolak hoaks || bebas menghina || menyebar berita tanpa cek
+info: Reformasi Belum Selesai || 📰:Kebebasan pers:UU Pers 1999 ;; 📜:Amandemen UUD:1999–2002 ;; 🏝️:Maluku Utara:provinsi 1999 ;; 🗳️:Pemilu langsung:sejak 2004 || Pemuda 1908 · 1928 · 1945 · 1966 · 1998 · kini
+flow: Menilai Agenda Perubahan || io:Input: satu agenda reformasi ;; p:Tuliskan tujuan agenda itu ;; p:Kumpulkan bukti perubahan sejak 1998 ;; d:Apakah agenda sudah tercapai?|Catat hambatan yang masih ada ;; p:Usulkan peran pemuda untuk melanjutkannya ;; io:Output: rapor agenda reformasi

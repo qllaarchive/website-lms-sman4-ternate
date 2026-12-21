@@ -1,0 +1,257 @@
+## 1
+meta: sem=1 | el=1 | emoji=📻 | model=PBL | mode=read | tp=F.1.1
+title: Detik-detik Menjelang Proklamasi
+desc: Menganalisis peristiwa Agustus 1945: pembentukan PPKI, kekalahan Jepang, perbedaan pendapat golongan tua dan muda, serta peristiwa Rengasdengklok.
+tt: Narasi sejarah – hari-hari menegangkan Agustus 1945
+mt: Radio, Rahasia, dan Rengasdengklok
+text: Pada 7 Agustus 1945 Jepang membentuk [[PPKI]] untuk menyiapkan kemerdekaan Indonesia. Dua hari kemudian Sukarno, Hatta, dan Radjiman Wedyodiningrat terbang ke Dalat, Vietnam, untuk menemui Marsekal Terauchi yang menjanjikan kemerdekaan dalam waktu dekat.¶Setelah bom atom dijatuhkan di Hiroshima dan Nagasaki, Jepang menyerah kepada Sekutu pada 15 Agustus 1945. Sutan Sjahrir mendengar kabar itu dari siaran radio luar negeri. [[Golongan muda]] mendesak agar kemerdekaan segera diproklamasikan tanpa menunggu Jepang, sedangkan [[golongan tua]] ingin membicarakannya dulu dalam rapat PPKI.¶Pada dini hari 16 Agustus 1945 para pemuda membawa Sukarno dan Hatta ke [[Rengasdengklok]]. Ahmad Subardjo kemudian menjemput keduanya kembali ke Jakarta dengan jaminan proklamasi dilaksanakan keesokan harinya.
+focus: Vakum kekuasaan = keadaan tanpa penguasa setelah Jepang menyerah dan Sekutu belum tiba ;; Golongan muda = pemuda seperti Sukarni, Wikana, dan Chaerul Saleh yang mendesak proklamasi segera ;; Peristiwa Rengasdengklok = pengamanan Sukarno dan Hatta oleh para pemuda ke Rengasdengklok pada 16 Agustus 1945
+fex: 15–17 Agustus 1945 ;; Sukarni dan Wikana ;; Sukarno dan Hatta dibawa ke Karawang
+quiz: PPKI dibentuk pada tanggal … || 7 Agustus 1945 || 17 Agustus 1945 || 15 Agustus 1945 || 1 Juni 1945 || PPKI dibentuk untuk menyiapkan kemerdekaan.
+quiz: Jepang menyerah kepada Sekutu pada … || 15 Agustus 1945 || 6 Agustus 1945 || 16 Agustus 1945 || 9 Agustus 1945 || Penyerahan terjadi setelah dua bom atom.
+quiz: Tokoh yang pertama mendengar berita kekalahan Jepang dari siaran radio luar negeri adalah … || Sutan Sjahrir || Sukarno || Ahmad Subardjo || Laksamana Maeda || Sjahrir lalu menyampaikannya kepada para pemuda.
+quiz: Perbedaan utama golongan tua dan golongan muda adalah soal … || waktu dan cara memproklamasikan kemerdekaan || perlu tidaknya merdeka || siapa yang menjadi raja || bahasa yang dipakai || Keduanya sama-sama ingin merdeka.
+quiz: Tokoh yang menjemput Sukarno dan Hatta dari Rengasdengklok adalah … || Ahmad Subardjo || Sukarni || Sayuti Melik || Latief Hendraningrat || Ia menjamin proklamasi dilakukan esok harinya.
+task: Susun linimasa 6–17 Agustus 1945 berisi minimal delapan peristiwa lengkap dengan tanggal dan tempat. Tandai peristiwa yang terjadi di luar negeri dengan warna berbeda, lalu tulis satu paragraf tentang peristiwa yang menurutmu paling menentukan dan alasannya.
+disc: Jika kamu hidup pada 15 Agustus 1945, apakah kamu akan berada di pihak golongan tua atau golongan muda? Jelaskan alasanmu dengan bukti.
+pem: Bayangkan kelasmu mendengar kabar bahwa guru piket tidak datang dan tidak ada yang mengatur. Sebagian teman ingin langsung bertindak, sebagian ingin menunggu rapat. Apa untung-ruginya masing-masing pilihan? || Siaran radio dan para pemuda yang berdiskusi || sky(#fff1d6,#fffaf0) + ground(178,#d8e6b0) + house(110,172,.8,#fff1d6,#7a5c3e) + person(220,178,.7,#e0425a) + person(270,178,.7,#2f7a42) + person(320,178,.7) + txt(200,40,"15 Agustus 1945",18,#e0425a) + txt(200,215,"tunggu atau segera?",14,#14306e)
+lead: Proklamasi kemerdekaan tidak terjadi tiba-tiba. Ada hari-hari menegangkan ketika kabar kekalahan Jepang datang dan para pemimpin bangsa harus memutuskan kapan dan bagaimana kemerdekaan dinyatakan.
+sec: Janji kemerdekaan dan PPKI || Setelah BPUPKI menyelesaikan rancangan dasar negara dan UUD, Jepang membentuk PPKI pada 7 Agustus 1945 dengan ketua Sukarno dan wakil ketua Hatta. Anggotanya berasal dari berbagai daerah, termasuk Mr. J. Latuharhary dari Maluku. Pada 9–14 Agustus Sukarno, Hatta, dan Radjiman pergi ke Dalat untuk menemui Marsekal Terauchi. || 7 Agustus 1945 PPKI dibentuk
+sec: Jepang menyerah || Bom atom dijatuhkan di Hiroshima pada 6 Agustus dan di Nagasaki pada 9 Agustus 1945. Jepang menyerah kepada Sekutu pada 15 Agustus 1945. Indonesia berada dalam vakum kekuasaan karena Sekutu belum tiba, sedangkan tentara Jepang masih bersenjata dan diperintahkan menjaga keadaan seperti semula. || 15 Agustus 1945 Jepang menyerah
+sec: Golongan tua dan golongan muda || Golongan muda, antara lain Sukarni, Wikana, dan Chaerul Saleh, ingin proklamasi segera dilakukan agar kemerdekaan tidak terkesan hadiah Jepang. Golongan tua, antara lain Sukarno dan Hatta, ingin membahasnya dalam rapat PPKI agar tidak terjadi bentrokan dengan tentara Jepang yang masih bersenjata. || Sama-sama ingin merdeka, berbeda cara
+sec: Peristiwa Rengasdengklok || Pada 16 Agustus 1945 dini hari para pemuda membawa Sukarno dan Hatta ke Rengasdengklok, Karawang, agar jauh dari pengaruh Jepang. Di sana tidak terjadi kekerasan. Ahmad Subardjo datang dan menjamin proklamasi dilakukan esok harinya, lalu keduanya dibawa kembali ke Jakarta pada malam hari. || 16 Agustus 1945 Rengasdengklok
+lkpd: Menyusun Hari-hari Menentukan || 60 menit || Kelompok menerima kartu peristiwa Agustus 1945 yang tercampur. Tugasmu menyusun urutan, menentukan tempatnya, dan menandai peristiwa yang memicu perbedaan pendapat golongan tua dan muda. ;; Kartu peristiwa: || Kronologi dan sebab-akibat menjelang proklamasi || Tanggal;Peristiwa;Tempat / 7 Agustus 1945;PPKI dibentuk;Jakarta / 9 Agustus 1945;bom atom kedua;Nagasaki / 12 Agustus 1945;pertemuan dengan Marsekal Terauchi;… / 15 Agustus 1945;Jepang menyerah;… / 16 Agustus 1945;Sukarno dan Hatta dibawa pemuda;…
+proj: Siaran Radio “Agustus 1945” || Kelompok (3–4 orang) || Bagaimana para pemimpin dan pemuda mengambil keputusan besar dalam waktu sangat singkat? || Rekaman sandiwara radio 4–6 menit yang memerankan dialog golongan tua dan muda berdasarkan sumber sejarah. || Kumpulkan minimal tiga sumber tentang 15–16 Agustus 1945. ;; Tentukan tokoh dan pembagian peran. ;; Tulis naskah dialog berdasarkan fakta, bukan karangan bebas. ;; Rekam dan sunting siaran. ;; Putar di kelas dan jelaskan sumber yang dipakai. || “Sukarni: Bung, Jepang sudah menyerah. Kita tidak boleh menunggu lagi!”
+game: Gelombang Radio || 📻 || rocket || Jawab pertanyaan tentang hari-hari menjelang proklamasi agar sinyal radiomu sampai ke seluruh negeri. || Tanggal dan tempat ;; Tokoh ;; Sebab dan akibat
+g1: PPKI dibentuk pada tanggal … || 7 Agustus 1945 || 17 Agustus 1945 || 1 Juni 1945
+g1: Bom atom di Hiroshima dijatuhkan pada … || 6 Agustus 1945 || 9 Agustus 1945 || 15 Agustus 1945
+g1: Jepang menyerah kepada Sekutu pada … || 15 Agustus 1945 || 17 Agustus 1945 || 7 Agustus 1945
+g1: Peristiwa Rengasdengklok terjadi pada … || 16 Agustus 1945 || 15 Agustus 1945 || 18 Agustus 1945
+g1: Sukarno, Hatta, dan Radjiman menemui Terauchi di … || Dalat || Tokyo || Rengasdengklok
+g2: Ketua PPKI adalah … || Sukarno || Hatta || Sjahrir
+g2: Tokoh golongan muda adalah … || Sukarni || Ahmad Subardjo || Radjiman
+g2: Panglima Jepang yang ditemui di Dalat adalah … || Marsekal Terauchi || Laksamana Maeda || Jenderal Imamura
+g2: Anggota PPKI dari Maluku adalah … || Mr. J. Latuharhary || Chaerul Saleh || Sayuti Melik
+g2: Penjamin proklamasi dilakukan esok hari adalah … || Ahmad Subardjo || Wikana || Sjahrir
+g3: Kekalahan Jepang menyebabkan … || vakum kekuasaan di Indonesia || Belanda langsung berkuasa || PPKI dibubarkan Sukarno
+g3: Golongan muda ingin segera merdeka agar … || kemerdekaan tidak terkesan hadiah Jepang || Jepang tetap berkuasa || PPKI bekerja lebih lama
+g3: Golongan tua ingin menunggu rapat PPKI agar … || tidak terjadi bentrokan dengan tentara Jepang || kemerdekaan dibatalkan || Belanda menyetujui
+g3: Pemuda membawa Sukarno-Hatta ke Rengasdengklok agar … || jauh dari pengaruh Jepang || mereka berlibur || bertemu Sekutu
+g3: Jaminan Ahmad Subardjo menyebabkan … || Sukarno-Hatta kembali ke Jakarta || proklamasi ditunda setahun || pemuda ditangkap
+info: Agustus yang Menentukan || 🏛️:PPKI:dibentuk 7 Agustus 1945 ;; 💥:Jepang menyerah:15 Agustus 1945 ;; ⚖️:Beda pendapat:golongan tua dan muda ;; 🚙:Rengasdengklok:16 Agustus 1945 || Vakum kekuasaan · tunggu atau segera · jaminan Ahmad Subardjo
+flow: Menganalisis Keputusan Sejarah || io:Input: satu peristiwa menjelang proklamasi ;; p:Tentukan tokoh, waktu, dan tempat ;; p:Catat pilihan yang ada saat itu ;; d:Apakah ada perbedaan pendapat?|Catat alasan tiap pihak ;; p:Hubungkan dengan peristiwa berikutnya ;; io:Output: kronologi dan analisis keputusan
+
+## 2
+meta: sem=1 | el=1 | emoji=🇮🇩 | model=PjBL | mode=read | tp=F.1.2
+title: Proklamasi Kemerdekaan dan Penyebarannya
+desc: Menjelaskan perumusan teks proklamasi, pembacaannya pada 17 Agustus 1945, penyebaran beritanya, dan sambutan rakyat di berbagai daerah termasuk Maluku.
+tt: Narasi sejarah – dari rumah Laksamana Maeda ke Pegangsaan Timur
+mt: Satu Malam, Satu Teks, Satu Bangsa
+text: Malam 16 Agustus 1945 Sukarno, Hatta, dan Ahmad Subardjo merumuskan teks proklamasi di rumah [[Laksamana Maeda]], Jalan Imam Bonjol 1, Jakarta. Sukarno menulis konsepnya, lalu Sayuti Melik mengetik dengan beberapa perubahan sehingga lahir [[teks autentik]] yang ditandatangani Sukarno-Hatta atas nama bangsa Indonesia.¶Pada Jumat 17 Agustus 1945 pukul 10.00, Sukarno membacakan [[proklamasi]] di Jalan Pegangsaan Timur 56. Bendera Merah Putih jahitan Fatmawati dikibarkan oleh Latief Hendraningrat dan Suhud.¶Berita proklamasi disebarkan lewat kantor berita Domei, radio, surat kabar, pamflet, dan utusan PPKI ke daerah. Di Maluku berita itu dibawa Mr. J. Latuharhary, sehingga rakyat di pulau-pulau yang jauh pun mengetahui bahwa Indonesia telah [[merdeka]].
+focus: Proklamasi = pernyataan resmi kepada dunia bahwa bangsa Indonesia merdeka ;; Teks klad = konsep teks proklamasi tulisan tangan Sukarno ;; Teks autentik = teks proklamasi hasil ketikan Sayuti Melik yang ditandatangani Sukarno-Hatta
+fex: 17 Agustus 1945 pukul 10.00 ;; Tulisan tangan dengan coretan ;; Ditandatangani atas nama bangsa Indonesia
+quiz: Teks proklamasi dirumuskan di rumah … || Laksamana Maeda || Sukarno || Hatta || Ahmad Subardjo || Rumahnya di Jalan Imam Bonjol 1.
+quiz: Pengetik naskah proklamasi adalah … || Sayuti Melik || Sukarni || B.M. Diah || Fatmawati || Sayuti Melik mengetik dengan beberapa perubahan.
+quiz: Proklamasi dibacakan di … || Jalan Pegangsaan Timur 56 || Jalan Imam Bonjol 1 || Rengasdengklok || Lapangan Ikada || Kediaman Sukarno.
+quiz: Bendera pusaka dijahit oleh … || Fatmawati || Dewi Sartika || Martha Tiahahu || Rasuna Said || Bendera dikibarkan Latief Hendraningrat dan Suhud.
+quiz: Tokoh yang menyebarkan berita proklamasi ke Maluku adalah … || Mr. J. Latuharhary || Sam Ratulangi || Teuku Mohammad Hasan || Ir. Pangeran Noor || Ia anggota PPKI dari Maluku.
+task: Bandingkan teks klad dan teks autentik proklamasi. Buat tabel berisi minimal tiga perubahan kata, jelaskan alasan setiap perubahan, lalu tulis satu paragraf tentang makna kalimat “atas nama bangsa Indonesia”.
+disc: Mengapa berita proklamasi perlu disebarkan secepat mungkin ke seluruh daerah dan ke luar negeri, padahal alat komunikasi saat itu sangat terbatas?
+pem: Pada 1945 belum ada telepon genggam dan internet. Jika kamu harus mengabarkan berita penting ke Ternate dari Jakarta, cara apa yang bisa dipakai dan berapa lama kira-kira kabar itu sampai? || Bendera Merah Putih berkibar di tiang depan rumah || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + house(200,172,.9,#ffffff,#c4473a) + person(120,178,.7,#ffffff,#22304f) + person(280,178,.7,#2f7a42) + flags(60) + txt(200,40,"17-8-1945",20,#e0425a) + txt(200,215,"kabar ke seluruh negeri",14,#14306e)
+lead: Proklamasi adalah puncak perjuangan bangsa Indonesia. Unit ini menelusuri bagaimana teksnya dirumuskan, bagaimana dibacakan, dan bagaimana kabarnya sampai ke berbagai daerah.
+sec: Perumusan teks proklamasi || Di rumah Laksamana Maeda, Sukarno menulis konsep teks, Hatta dan Ahmad Subardjo menyumbang gagasan, dan Sukarni, B.M. Diah, serta Sudiro ikut menyaksikan. Atas usul Sukarni, teks ditandatangani Sukarno dan Hatta atas nama bangsa Indonesia. || Malam 16 Agustus 1945
+sec: Dari klad ke autentik || Sayuti Melik mengetik konsep itu dengan perubahan: kata “tempoh” menjadi “tempo”, “wakil-wakil bangsa Indonesia” menjadi “atas nama bangsa Indonesia, Soekarno-Hatta”, dan penulisan tanggal menjadi “Djakarta, hari 17 boelan 8 tahoen 05”. Tahun 05 mengikuti kalender Jepang (2605). || Klad → autentik
+sec: Pembacaan proklamasi || Pada 17 Agustus 1945 pukul 10.00 Sukarno membacakan teks proklamasi didampingi Hatta di Pegangsaan Timur 56. Upacara dilanjutkan dengan pengibaran bendera Merah Putih dan sambutan Wali Kota Jakarta Soewirjo serta dr. Muwardi. || 17 Agustus 1945 pukul 10.00
+sec: Penyebaran dan sambutan daerah || Berita disiarkan lewat kantor berita Domei, radio, surat kabar seperti Soeara Asia, pamflet, dan coretan di dinding. PPKI mengirim utusan ke daerah: Teuku Mohammad Hasan ke Sumatra, Sam Ratulangi ke Sulawesi, Ir. Pangeran Noor ke Kalimantan, dan Mr. J. Latuharhary ke Maluku. Rakyat menyambutnya dengan rapat-rapat raksasa, seperti di Lapangan Ikada pada 19 September 1945. || Domei · radio · utusan PPKI
+lkpd: Menelusuri Jejak Kabar Merdeka || 60 menit || Kelompok menerima data utusan PPKI dan media penyebaran berita proklamasi. Tugasmu memetakan daerah tujuan, menilai kecepatan setiap media, dan menyimpulkan tantangan menyebarkan berita pada 1945. ;; Data utusan dan media: || Penyebaran berita proklamasi ke daerah || Utusan atau media;Daerah atau cara / Teuku Mohammad Hasan;Sumatra / Sam Ratulangi;Sulawesi / Ir. Pangeran Noor;Kalimantan / Mr. J. Latuharhary;… / Kantor berita Domei;…
+proj: Pameran Mini “Kabar Merdeka” || Kelompok (3–4 orang) || Bagaimana berita proklamasi sampai ke daerah-daerah, termasuk Maluku Utara? || Infografis atau peta digital penyebaran berita proklamasi lengkap dengan tokoh, media, dan kisah sambutan daerah. || Kumpulkan minimal tiga sumber tentang penyebaran berita proklamasi. ;; Petakan utusan PPKI dan daerah tujuannya. ;; Wawancarai tetua tentang kisah keluarga saat mendengar kemerdekaan. ;; Susun infografis berisi peta, linimasa, dan kutipan wawancara. ;; Pamerkan dan jelaskan sumbermu. || “Maluku: berita dibawa Mr. J. Latuharhary, anggota PPKI dari Maluku.”
+game: Kurir Merdeka || 🇮🇩 || duel || Adu cepat menjawab pertanyaan tentang proklamasi agar kabar merdeka lebih dulu sampai ke daerahmu. || Tokoh ;; Teks proklamasi ;; Penyebaran berita
+g1: Penulis konsep teks proklamasi adalah … || Sukarno || Sayuti Melik || Sukarni
+g1: Pengetik teks proklamasi adalah … || Sayuti Melik || B.M. Diah || Hatta
+g1: Pengusul tanda tangan Sukarno-Hatta adalah … || Sukarni || Ahmad Subardjo || Sudiro
+g1: Pengibar bendera pada 17 Agustus 1945 adalah … || Latief Hendraningrat dan Suhud || Sukarni dan Wikana || Hatta dan Subardjo
+g1: Penjahit bendera pusaka adalah … || Fatmawati || Rahmi Hatta || Fatimah
+g2: Kata “tempoh” diubah menjadi … || tempo || waktu || segera
+g2: Tahun “05” pada teks autentik berarti tahun … || 2605 kalender Jepang || 1905 Masehi || 2005 Masehi
+g2: Teks yang ditandatangani Sukarno-Hatta disebut teks … || autentik || klad || konsep
+g2: Proklamasi dibacakan pukul … || 10.00 || 08.00 || 12.00
+g2: Proklamasi dibacakan pada hari … || Jumat || Senin || Minggu
+g3: Berita proklamasi disiarkan lewat kantor berita … || Domei || Antara Ternate || BBC
+g3: Utusan PPKI untuk Sulawesi adalah … || Sam Ratulangi || Teuku Mohammad Hasan || Pangeran Noor
+g3: Utusan PPKI untuk Sumatra adalah … || Teuku Mohammad Hasan || Sam Ratulangi || Latuharhary
+g3: Rapat raksasa di Lapangan Ikada terjadi pada … || 19 September 1945 || 17 Agustus 1945 || 10 November 1945
+g3: Berita proklamasi perlu cepat disebarkan agar … || rakyat dan dunia tahu Indonesia sudah merdeka || Jepang kembali berkuasa || Sekutu membatalkannya
+info: Dari Teks ke Seluruh Negeri || 🏠:Rumah Maeda:teks dirumuskan ;; ⌨️:Sayuti Melik:mengetik teks autentik ;; 🎙️:Pegangsaan Timur 56:17 Agustus pukul 10.00 ;; 📡:Penyebaran:Domei, radio, utusan PPKI || Klad → autentik · atas nama bangsa Indonesia · Maluku: Latuharhary
+flow: Menelusuri Sebuah Dokumen Sejarah || io:Input: teks proklamasi klad dan autentik ;; p:Tentukan penulis, waktu, dan tempat pembuatan ;; p:Bandingkan isi kedua teks ;; d:Apakah ada perubahan kata?|Catat alasan setiap perubahan ;; p:Jelaskan makna dokumen bagi bangsa ;; io:Output: analisis dokumen proklamasi
+
+## 3
+meta: sem=1 | el=1 | emoji=🏛️ | model=DL | mode=read | tp=F.1.3
+title: Sidang PPKI dan Lahirnya Negara
+desc: Menganalisis hasil sidang PPKI 18, 19, dan 22 Agustus 1945 serta langkah awal membentuk kelengkapan negara.
+tt: Narasi sejarah – tiga sidang yang membangun negara
+mt: Negara Baru dalam Lima Hari
+text: Sehari setelah proklamasi, PPKI bersidang pada 18 Agustus 1945. Sidang itu mengesahkan [[UUD 1945]], memilih Sukarno dan Hatta sebagai presiden dan wakil presiden, serta menetapkan bahwa presiden dibantu sebuah komite nasional. Sebelum UUD disahkan, rumusan sila pertama diubah menjadi “Ketuhanan Yang Maha Esa” demi persatuan seluruh rakyat.¶Pada 19 Agustus PPKI membagi wilayah Indonesia menjadi delapan provinsi, salah satunya [[Provinsi Maluku]] dengan gubernur Mr. J. Latuharhary, serta membentuk 12 kementerian. Pada 22 Agustus PPKI membentuk Komite Nasional, Partai Nasional Indonesia, dan [[Badan Keamanan Rakyat]].¶Dalam lima hari, bangsa yang baru merdeka itu sudah memiliki dasar negara, pemimpin, wilayah, dan alat kelengkapan pemerintahan.
+focus: UUD 1945 = undang-undang dasar yang disahkan PPKI pada 18 Agustus 1945 ;; KNIP = Komite Nasional Indonesia Pusat yang membantu presiden dan kemudian berfungsi sebagai badan legislatif ;; BKR = Badan Keamanan Rakyat yang dibentuk pada 22 Agustus 1945 sebagai cikal bakal tentara
+fex: Disahkan 18 Agustus 1945 ;; Dilantik 29 Agustus 1945 ;; Menjadi TKR pada 5 Oktober 1945
+quiz: Hasil sidang PPKI 18 Agustus 1945 adalah … || mengesahkan UUD 1945 || membentuk 8 provinsi || membentuk BKR || membacakan proklamasi || Presiden dan wakil presiden juga dipilih.
+quiz: Rumusan sila pertama yang disahkan adalah … || Ketuhanan Yang Maha Esa || Kemanusiaan yang adil dan beradab || Persatuan Indonesia || Kerakyatan yang dipimpin hikmat || Perubahan dilakukan demi persatuan.
+quiz: Jumlah provinsi yang dibentuk PPKI pada 19 Agustus 1945 adalah … || 8 || 12 || 34 || 5 || Termasuk Provinsi Maluku.
+quiz: Gubernur pertama Provinsi Maluku adalah … || Mr. J. Latuharhary || Sam Ratulangi || Teuku Mohammad Hasan || Sutardjo || Ia juga anggota PPKI.
+quiz: BKR dibentuk pada … || 22 Agustus 1945 || 18 Agustus 1945 || 5 Oktober 1945 || 10 November 1945 || BKR cikal bakal TKR.
+task: Buat bagan tiga sidang PPKI berisi tanggal, hasil, dan makna setiap hasil bagi berdirinya negara. Tambahkan peta delapan provinsi pertama dan tandai Provinsi Maluku beserta gubernurnya.
+disc: Mengapa perubahan rumusan sila pertama pada 18 Agustus 1945 dianggap penting bagi persatuan bangsa?
+pem: Bayangkan kelasmu baru dibentuk. Hal apa saja yang harus segera disepakati agar kelas bisa berjalan: aturan, ketua, pembagian tugas, atau yang lain? Mana yang paling dulu? || Gedung pemerintahan dengan bendera dan para pemimpin || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + palace(200,170,.8) + person(110,178,.7,#ffffff,#22304f) + person(290,178,.7,#ffffff,#22304f) + flags(60) + txt(200,40,"18–22 Agustus 1945",18,#e0425a) + txt(200,215,"membangun negara",14,#14306e)
+lead: Proklamasi baru langkah awal. Sebuah negara memerlukan dasar hukum, pemimpin, wilayah, dan alat pemerintahan. PPKI menyiapkan semua itu hanya dalam beberapa hari.
+sec: Sidang 18 Agustus 1945 || PPKI mengesahkan UUD 1945, memilih Sukarno sebagai presiden dan Hatta sebagai wakil presiden secara aklamasi, dan menetapkan bahwa sementara presiden dibantu sebuah komite nasional. Rumusan sila pertama pada Piagam Jakarta diubah menjadi “Ketuhanan Yang Maha Esa” setelah musyawarah dengan para tokoh. || UUD · presiden · wakil presiden
+sec: Sidang 19 Agustus 1945 || PPKI membagi wilayah menjadi delapan provinsi: Sumatra, Jawa Barat, Jawa Tengah, Jawa Timur, Borneo, Sulawesi, Maluku, dan Sunda Kecil. PPKI juga membentuk 12 kementerian. Mr. J. Latuharhary diangkat menjadi gubernur Maluku. || 8 provinsi · 12 kementerian
+sec: Sidang 22 Agustus 1945 || PPKI membentuk Komite Nasional di pusat dan daerah, Partai Nasional Indonesia sebagai partai tunggal (rencana ini kemudian dibatalkan), dan Badan Keamanan Rakyat. KNIP dilantik pada 29 Agustus 1945. || KNI · PNI · BKR
+sec: Langkah lanjutan || Pada 5 Oktober 1945 BKR diubah menjadi Tentara Keamanan Rakyat (TKR) yang kini diperingati sebagai Hari TNI. Maklumat 16 Oktober 1945 memberi KNIP fungsi legislatif, dan Maklumat 3 November 1945 membuka jalan berdirinya partai-partai politik. || 5 Oktober 1945 Hari TNI
+lkpd: Membangun Negara dalam Lima Hari || 60 menit || Kelompok menerima kartu hasil sidang PPKI yang tercampur. Tugasmu mengelompokkan hasil per sidang dan menilai unsur negara yang dipenuhi setiap hasil. ;; Kartu hasil sidang: || Hasil sidang PPKI dan unsur negara || Tanggal sidang;Hasil;Unsur negara / 18 Agustus;UUD 1945 disahkan;dasar hukum / 18 Agustus;presiden dan wakil presiden dipilih;… / 19 Agustus;8 provinsi;… / 19 Agustus;12 kementerian;… / 22 Agustus;BKR dibentuk;…
+proj: Dokumenter Mini “Lima Hari Membangun Negara” || Kelompok (3–4 orang) || Bagaimana PPKI menyiapkan kelengkapan negara dalam waktu sangat singkat? || Video dokumenter 4–6 menit dengan narasi, linimasa sidang, peta provinsi, dan tokoh dari Maluku. || Kumpulkan minimal tiga sumber tentang sidang PPKI. ;; Susun naskah narasi berurutan sesuai tanggal. ;; Buat peta delapan provinsi pertama. ;; Rekam narasi dan susun gambar. ;; Putar dan diskusikan di kelas. || “19 Agustus 1945: Maluku menjadi salah satu dari delapan provinsi pertama.”
+game: Pembangun Negara || 🏛️ || escape || Pecahkan teka-teki sidang PPKI untuk membuka setiap ruang gedung negara. || Hasil sidang ;; Tokoh dan tanggal ;; Makna bagi negara
+g1: UUD 1945 disahkan pada … || 18 Agustus 1945 || 17 Agustus 1945 || 22 Agustus 1945
+g1: Delapan provinsi dibentuk pada … || 19 Agustus 1945 || 18 Agustus 1945 || 5 Oktober 1945
+g1: BKR dibentuk pada … || 22 Agustus 1945 || 19 Agustus 1945 || 10 November 1945
+g1: KNIP dilantik pada … || 29 Agustus 1945 || 17 Agustus 1945 || 1 Juni 1945
+g1: TKR dibentuk pada … || 5 Oktober 1945 || 22 Agustus 1945 || 29 Agustus 1945
+g2: Presiden pertama RI dipilih secara … || aklamasi || pemilu langsung || undian
+g2: Gubernur pertama Maluku adalah … || Mr. J. Latuharhary || Sam Ratulangi || Soewirjo
+g2: Jumlah kementerian yang dibentuk PPKI adalah … || 12 || 8 || 20
+g2: Cikal bakal TNI adalah … || BKR || KNIP || PNI
+g2: Sila pertama diubah menjadi … || Ketuhanan Yang Maha Esa || Persatuan Indonesia || Keadilan sosial
+g3: Pengesahan UUD 1945 membuat negara memiliki … || dasar hukum || tentara || wilayah
+g3: Pembentukan provinsi membuat pemerintahan … || menjangkau daerah || berhenti || dipindah ke Jepang
+g3: Perubahan sila pertama bertujuan … || menjaga persatuan seluruh rakyat || mengurangi jumlah sila || menyenangkan Jepang
+g3: Maklumat 3 November 1945 menyebabkan … || partai-partai politik berdiri || TKR dibubarkan || UUD dicabut
+g3: Hari TNI diperingati tanggal 5 Oktober karena … || TKR dibentuk pada tanggal itu || proklamasi dibacakan || BKR dibubarkan Jepang
+info: Lima Hari Membangun Negara || 📜:18 Agustus:UUD, presiden, wapres ;; 🗺️:19 Agustus:8 provinsi, 12 kementerian ;; 🛡️:22 Agustus:KNI, BKR ;; 🏝️:Maluku:gubernur J. Latuharhary || Dasar hukum · pemimpin · wilayah · keamanan
+flow: Menilai Langkah Membangun Negara || io:Input: satu hasil sidang PPKI ;; p:Tentukan tanggal dan isi keputusan ;; p:Tentukan unsur negara yang dipenuhi ;; d:Apakah keputusan itu masih berlaku sampai sekarang?|Catat perubahan dan alasannya ;; p:Simpulkan makna bagi bangsa ;; io:Output: tabel hasil sidang dan maknanya
+
+## 4
+meta: sem=1 | el=1 | emoji=🔥 | model=PBL | mode=read | tp=F.1.4
+title: Pertempuran Mempertahankan Kemerdekaan
+desc: Menganalisis perjuangan fisik di Surabaya, Ambarawa, Medan, Bandung, dan Bali setelah Sekutu dan NICA datang ke Indonesia.
+tt: Narasi sejarah – kota-kota yang bertahan
+mt: Ketika Kapal Sekutu Berlabuh
+text: Pada 29 September 1945 pasukan [[Sekutu]] yang tergabung dalam AFNEI mendarat di Jakarta untuk melucuti tentara Jepang. Bersama mereka datang pegawai [[NICA]] yang ingin mengembalikan kekuasaan Belanda. Rakyat yang baru merdeka curiga dan siap mempertahankan kemerdekaan.¶Bentrokan pecah di banyak kota. Di Surabaya, pertempuran besar terjadi pada 10 November 1945 setelah Brigadir Mallaby tewas dan Sekutu mengeluarkan ultimatum. Arek-arek Surabaya bertahan berminggu-minggu, sehingga 10 November diperingati sebagai [[Hari Pahlawan]].¶Perlawanan juga terjadi di Ambarawa, Medan, Bandung, dan Bali. Semua menunjukkan bahwa rakyat siap berkorban agar [[kedaulatan]] tidak direbut kembali.
+focus: AFNEI = pasukan Sekutu di bawah komando Inggris yang bertugas melucuti tentara Jepang di Indonesia ;; NICA = pemerintahan sipil Hindia Belanda yang ikut datang bersama Sekutu ;; Perjuangan fisik = perjuangan bersenjata mempertahankan kemerdekaan
+fex: Mendarat 29 September 1945 ;; Membonceng pasukan Sekutu ;; Pertempuran Surabaya 10 November 1945
+quiz: Pasukan Sekutu yang datang ke Indonesia tergabung dalam … || AFNEI || PETA || KNIL || BKR || AFNEI dipimpin Inggris.
+quiz: Tujuan NICA datang bersama Sekutu adalah … || mengembalikan kekuasaan Belanda || melucuti tentara Jepang saja || membantu Republik || mendirikan sekolah || Inilah yang memicu perlawanan.
+quiz: Pertempuran besar di Surabaya terjadi pada … || 10 November 1945 || 17 Agustus 1945 || 24 Maret 1946 || 20 November 1946 || Diperingati sebagai Hari Pahlawan.
+quiz: Peristiwa Bandung Lautan Api terjadi pada … || 24 Maret 1946 || 10 November 1945 || 15 Desember 1945 || 13 Oktober 1945 || Rakyat membakar kota sebelum meninggalkannya.
+quiz: Puputan Margarana dipimpin oleh … || I Gusti Ngurah Rai || Bung Tomo || Soedirman || Ahmad Tahir || Terjadi di Bali pada 20 November 1946.
+task: Buat tabel perbandingan lima pertempuran mempertahankan kemerdekaan (Surabaya, Ambarawa, Medan Area, Bandung Lautan Api, Margarana) berisi waktu, sebab, tokoh, dan nilai yang dapat diteladani. Tulis satu paragraf tentang persamaan semua pertempuran itu.
+disc: Mengapa rakyat yang baru merdeka bersedia mengorbankan nyawa dan harta, bahkan membakar kotanya sendiri, untuk mempertahankan kemerdekaan?
+pem: Rumah yang baru kamu bangun bersama keluarga tiba-tiba diklaim orang lain yang mengaku pemilik lama. Apa yang akan kamu lakukan untuk mempertahankannya? || Kota yang terbakar dan para pejuang membawa bendera || sky(#ffe3d1,#fff6ef) + smoke(200,90) + ground(178,#cfe3a8) + house(120,172,.8,#fff1d6,#7a5c3e) + house(290,178,.7) + person(200,178,.8,#2f7a42) + flags(60) + txt(200,40,"10 November 1945",18,#e0425a) + txt(200,215,"merdeka atau mati",14,#14306e)
+lead: Kemerdekaan yang telah diproklamasikan harus dipertahankan. Kedatangan Sekutu yang diboncengi NICA memicu pertempuran di banyak kota di Indonesia.
+sec: Kedatangan Sekutu dan NICA || Pasukan AFNEI di bawah Letnan Jenderal Christison mendarat di Jakarta pada 29 September 1945. Tugas resminya melucuti dan memulangkan tentara Jepang serta membebaskan tawanan perang. Namun, kedatangan pegawai NICA menimbulkan kecurigaan bahwa Belanda ingin kembali berkuasa. || 29 September 1945 Sekutu mendarat
+sec: Pertempuran Surabaya || Insiden perobekan bendera di Hotel Yamato pada 19 September 1945 memanaskan suasana. Setelah Brigadir Mallaby tewas pada 30 Oktober 1945, Sekutu mengultimatum rakyat Surabaya untuk menyerahkan senjata. Rakyat menolak dan pertempuran besar terjadi mulai 10 November 1945, dengan Bung Tomo membakar semangat lewat siaran radio. || 10 November · Hari Pahlawan
+sec: Ambarawa dan Medan Area || Di Ambarawa, pasukan TKR di bawah Kolonel Soedirman memukul mundur Sekutu ke Semarang pada 15 Desember 1945 dengan siasat supit urang. Di Medan, insiden 13 Oktober 1945 berkembang menjadi Pertempuran Medan Area yang melibatkan Ahmad Tahir dan para pemuda. || 15 Desember 1945 Palagan Ambarawa
+sec: Bandung Lautan Api dan Margarana || Pada 24 Maret 1946 rakyat dan pejuang membakar Bandung selatan sebelum mundur karena tidak mau kota itu dipakai Sekutu dan NICA. Di Bali, I Gusti Ngurah Rai dan pasukannya bertempur sampai titik darah penghabisan dalam Puputan Margarana pada 20 November 1946. || Membakar kota · puputan
+lkpd: Peta Kota-kota yang Bertahan || 60 menit || Kelompok menerima data lima pertempuran mempertahankan kemerdekaan. Tugasmu melengkapi tabel, menandai lokasinya di peta, dan menemukan persamaan sebab pertempuran. ;; Data pertempuran: || Perbandingan pertempuran mempertahankan kemerdekaan || Pertempuran;Waktu;Tokoh / Surabaya;10 November 1945;Bung Tomo / Ambarawa;Oktober–Desember 1945;… / Medan Area;mulai 13 Oktober 1945;Ahmad Tahir / Bandung Lautan Api;24 Maret 1946;… / Margarana;20 November 1946;…
+proj: Pameran “Kota-kota yang Bertahan” || Kelompok (3–4 orang) || Apa yang membuat rakyat di berbagai kota bertahan melawan pasukan yang lebih kuat? || Poster atau pameran digital satu pertempuran berisi kronologi, peta, tokoh, kutipan sumber, dan nilai yang diteladani. || Pilih satu pertempuran dan kumpulkan minimal tiga sumber. ;; Susun kronologi dan peta lokasi. ;; Tulis profil singkat dua tokoh. ;; Tambahkan kutipan sumber primer seperti pidato atau foto. ;; Pamerkan dan jelaskan nilai perjuangannya. || “Surabaya, 10 November 1945: rakyat menolak ultimatum menyerahkan senjata.”
+game: Benteng Kemerdekaan || 🔥 || duel || Adu cepat menjawab pertanyaan tentang pertempuran mempertahankan kemerdekaan. || Waktu dan tempat ;; Tokoh ;; Sebab dan nilai
+g1: Sekutu mendarat di Jakarta pada … || 29 September 1945 || 17 Agustus 1945 || 10 November 1945
+g1: Pertempuran Surabaya terjadi pada … || 10 November 1945 || 24 Maret 1946 || 20 November 1946
+g1: Palagan Ambarawa berakhir pada … || 15 Desember 1945 || 10 November 1945 || 13 Oktober 1945
+g1: Bandung Lautan Api terjadi pada … || 24 Maret 1946 || 15 Desember 1945 || 19 September 1945
+g1: Puputan Margarana terjadi pada … || 20 November 1946 || 10 November 1945 || 24 Maret 1946
+g2: Pembakar semangat lewat radio di Surabaya adalah … || Bung Tomo || Soedirman || Ngurah Rai
+g2: Pemimpin TKR di Ambarawa adalah … || Kolonel Soedirman || Bung Tomo || Ahmad Tahir
+g2: Tokoh Puputan Margarana adalah … || I Gusti Ngurah Rai || Mohammad Toha || Mallaby
+g2: Perwira Sekutu yang tewas di Surabaya adalah … || Brigadir Mallaby || Christison || Van Mook
+g2: Pemimpin AFNEI adalah … || Letjen Christison || Laksamana Maeda || Jenderal Spoor
+g3: Insiden Hotel Yamato dipicu … || pengibaran bendera Belanda || kedatangan Jepang || pembacaan proklamasi
+g3: Pertempuran meletus di banyak kota karena … || NICA ingin mengembalikan kekuasaan Belanda || Sekutu membawa bantuan pangan || Jepang kembali menyerang
+g3: Rakyat Bandung membakar kotanya agar … || tidak dipakai Sekutu dan NICA || membuka lahan baru || mengusir Jepang
+g3: Siasat Soedirman di Ambarawa disebut … || supit urang || benteng stelsel || puputan
+g3: Tanggal 10 November diperingati sebagai … || Hari Pahlawan || Hari TNI || Hari Kebangkitan Nasional
+info: Kota-kota yang Bertahan || 🚢:Sekutu dan NICA:29 September 1945 ;; 🔥:Surabaya:10 November 1945 ;; 🛡️:Ambarawa:15 Desember 1945 ;; 🏙️:Bandung dan Bali:1946 || NICA membonceng · rakyat melawan · Hari Pahlawan
+flow: Menganalisis Sebuah Pertempuran || io:Input: kisah satu pertempuran ;; p:Tentukan waktu, tempat, dan pihak yang terlibat ;; p:Cari sebab langsung dan sebab umum ;; d:Apakah rakyat berhasil bertahan?|Cari makna perjuangan walaupun kalah ;; p:Rumuskan nilai yang dapat diteladani ;; io:Output: analisis pertempuran dan nilainya
+
+## 5
+meta: sem=1 | el=1 | emoji=🤝 | model=PBL | mode=read | tp=F.1.5
+title: Diplomasi dan Agresi Militer Belanda
+desc: Menganalisis perundingan Linggarjati, Renville, Roem-Royen, dan KMB serta Agresi Militer Belanda I dan II dan peran dunia internasional.
+tt: Narasi sejarah – meja perundingan dan medan gerilya
+mt: Berunding sambil Bertahan
+text: Indonesia mempertahankan kemerdekaan dengan dua cara: bertempur dan berunding. Melalui [[Perjanjian Linggarjati]] (1947), Belanda mengakui kekuasaan de facto Republik atas Jawa, Madura, dan Sumatra. Namun Belanda melanggarnya dengan [[agresi militer]] pertama pada 21 Juli 1947.¶Dunia internasional bereaksi. PBB membentuk Komisi Tiga Negara yang menengahi [[Perjanjian Renville]] di atas kapal perang Amerika Serikat. Wilayah Republik makin sempit. Pada 19 Desember 1948 Belanda melancarkan agresi militer kedua, menduduki Yogyakarta, dan menangkap Sukarno-Hatta. Pemerintahan dilanjutkan oleh PDRI di Sumatra, sedangkan Jenderal Soedirman memimpin perang gerilya.¶Tekanan dunia memaksa Belanda kembali berunding lewat Roem-Royen dan [[Konferensi Meja Bundar]] (KMB) yang berakhir dengan penyerahan kedaulatan pada 27 Desember 1949.
+focus: Diplomasi = perjuangan melalui perundingan dengan pihak lawan atau dunia internasional ;; Agresi militer = serangan militer Belanda terhadap wilayah Republik Indonesia ;; KMB = Konferensi Meja Bundar di Den Haag tahun 1949 yang berakhir dengan pengakuan kedaulatan
+fex: Linggarjati, Renville, Roem-Royen ;; 21 Juli 1947 dan 19 Desember 1948 ;; 23 Agustus–2 November 1949
+quiz: Isi Perjanjian Linggarjati adalah Belanda mengakui de facto RI atas … || Jawa, Madura, dan Sumatra || seluruh Indonesia || Jawa saja || Maluku dan Papua || Wilayah lain masih diperebutkan.
+quiz: Agresi Militer Belanda I terjadi pada … || 21 Juli 1947 || 19 Desember 1948 || 25 Maret 1947 || 17 Januari 1948 || Belanda menyebutnya aksi polisionil.
+quiz: Perjanjian Renville ditandatangani di atas … || kapal perang Amerika Serikat || rumah Laksamana Maeda || gedung PBB || istana Bogor || Kapal itu bernama USS Renville.
+quiz: Saat Agresi Militer II, pemerintahan dilanjutkan oleh … || PDRI di Sumatra || KNIP di Jakarta || PPKI || BPUPKI || PDRI dipimpin Sjafruddin Prawiranegara.
+quiz: Penyerahan kedaulatan dari Belanda terjadi pada … || 27 Desember 1949 || 17 Agustus 1950 || 2 November 1949 || 7 Mei 1949 || Hasil Konferensi Meja Bundar.
+task: Buat tabel perbandingan empat perundingan (Linggarjati, Renville, Roem-Royen, KMB) berisi waktu, tokoh Indonesia, isi pokok, dan akibat bagi wilayah Republik. Tulis satu paragraf tentang mengapa diplomasi dan perjuangan bersenjata saling memperkuat.
+disc: Apakah perjuangan diplomasi atau perjuangan bersenjata yang lebih menentukan pengakuan kedaulatan Indonesia? Kemukakan bukti dari kedua sisi.
+pem: Saat berselisih dengan teman, kamu bisa berdebat keras atau berunding dengan penengah. Kapan berunding lebih berhasil, dan apa yang terjadi jika satu pihak melanggar kesepakatan? || Dua kelompok duduk berhadapan di meja perundingan || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + person(120,178,.8,#ffffff,#22304f) + person(160,178,.8,#ffffff,#22304f) + person(240,178,.8,#2563c9,#22304f) + person(280,178,.8,#2563c9,#22304f) + txt(200,40,"berunding atau bertempur?",18,#e0425a) + txt(200,215,"1946–1949",14,#14306e)
+lead: Setelah proklamasi, Belanda berusaha kembali menguasai Indonesia. Bangsa Indonesia menghadapinya lewat perundingan di meja diplomasi sekaligus perlawanan bersenjata.
+sec: Perjanjian Linggarjati || Perundingan di Linggarjati, Kuningan, pada November 1946 dipimpin Sutan Sjahrir dan Schermerhorn dengan penengah Lord Killearn dari Inggris. Perjanjian ditandatangani 25 Maret 1947: Belanda mengakui de facto RI atas Jawa, Madura, dan Sumatra, serta kedua pihak sepakat membentuk Republik Indonesia Serikat. || 25 Maret 1947 ditandatangani
+sec: Agresi Militer I dan Renville || Pada 21 Juli 1947 Belanda menyerang wilayah Republik. India dan Australia membawa masalah ini ke PBB, lalu dibentuk Komisi Tiga Negara (Australia, Belgia, Amerika Serikat). Perjanjian Renville (Januari 1948) menetapkan garis Van Mook sehingga wilayah RI menyempit dan pasukan Siliwangi harus hijrah ke Jawa Tengah. || Garis Van Mook · hijrah
+sec: Agresi Militer II dan perang gerilya || Pada 19 Desember 1948 Belanda menduduki Yogyakarta dan menangkap Sukarno, Hatta, dan beberapa menteri. Sjafruddin Prawiranegara membentuk Pemerintah Darurat Republik Indonesia (PDRI) di Sumatra Barat. Jenderal Soedirman memimpin perang gerilya. Serangan Umum 1 Maret 1949 membuktikan kepada dunia bahwa TNI masih ada. || PDRI · gerilya · 1 Maret 1949
+sec: Roem-Royen dan KMB || Perjanjian Roem-Royen (7 Mei 1949) mengembalikan pemerintah RI ke Yogyakarta. KMB di Den Haag (23 Agustus–2 November 1949) dipimpin Hatta. Hasilnya Belanda menyerahkan kedaulatan kepada Republik Indonesia Serikat pada 27 Desember 1949, sedangkan masalah Irian Barat ditunda. || KMB → 27 Desember 1949
+lkpd: Meja Perundingan 1946–1949 || 60 menit || Kelompok menerima kartu isi perjanjian dan peta wilayah RI. Tugasmu mencocokkan isi dengan perjanjiannya dan menilai perubahan luas wilayah Republik. ;; Kartu perjanjian: || Perbandingan perundingan Indonesia–Belanda || Perjanjian;Tahun;Tokoh Indonesia / Linggarjati;1946–1947;Sutan Sjahrir / Renville;1948;… / Roem-Royen;1949;Mohamad Roem / KMB;1949;…
+proj: Simulasi Konferensi Meja Bundar || Kelompok (5–6 orang) || Bagaimana delegasi Indonesia memperjuangkan kedaulatan di meja perundingan? || Simulasi perundingan 10 menit dengan naskah berbasis sumber, notulen, dan refleksi tertulis. || Bagi peran: delegasi Indonesia, Belanda, BFO, dan UNCI. ;; Kumpulkan isi pokok KMB dari minimal tiga sumber. ;; Susun naskah perundingan berdasarkan fakta. ;; Lakukan simulasi dan buat notulen. ;; Tulis refleksi tentang nilai diplomasi. || “Delegasi Indonesia menuntut pengakuan kedaulatan penuh dan tanpa syarat.”
+game: Meja Diplomasi || 🤝 || rocket || Jawab pertanyaan tentang perundingan dan agresi militer untuk membawa delegasimu ke Den Haag. || Perjanjian dan tahun ;; Tokoh ;; Akibat
+g1: Perjanjian Linggarjati ditandatangani pada … || 25 Maret 1947 || 17 Januari 1948 || 7 Mei 1949
+g1: Agresi Militer I terjadi pada … || 21 Juli 1947 || 19 Desember 1948 || 1 Maret 1949
+g1: Agresi Militer II terjadi pada … || 19 Desember 1948 || 21 Juli 1947 || 27 Desember 1949
+g1: Perjanjian Roem-Royen terjadi pada … || 7 Mei 1949 || 25 Maret 1947 || 2 November 1949
+g1: Penyerahan kedaulatan terjadi pada … || 27 Desember 1949 || 17 Agustus 1950 || 23 Agustus 1949
+g2: Wakil Indonesia di Linggarjati adalah … || Sutan Sjahrir || Mohamad Roem || Hatta
+g2: Pemimpin PDRI adalah … || Sjafruddin Prawiranegara || Soedirman || Amir Sjarifuddin
+g2: Pemimpin perang gerilya adalah … || Jenderal Soedirman || Bung Tomo || Van Mook
+g2: Ketua delegasi Indonesia di KMB adalah … || Hatta || Sjahrir || Latuharhary
+g2: Anggota Komisi Tiga Negara pilihan Indonesia adalah … || Australia || Belgia || Belanda
+g3: Agresi Militer I menyebabkan … || masalah Indonesia dibawa ke PBB || Belanda mengakui RI penuh || PDRI dibentuk
+g3: Perjanjian Renville menyebabkan … || wilayah RI menyempit || Belanda pergi selamanya || Irian Barat kembali
+g3: Penangkapan Sukarno-Hatta menyebabkan … || PDRI dibentuk di Sumatra || perang berhenti || KMB dimulai
+g3: Serangan Umum 1 Maret 1949 membuktikan bahwa … || TNI masih ada || Belanda menang || RI sudah bubar
+g3: Masalah yang ditunda dalam KMB adalah … || Irian Barat || Jawa || Sumatra
+info: Berunding sambil Bertahan || 📝:Linggarjati:1947, de facto Jawa-Madura-Sumatra ;; ⚓:Renville:1948, garis Van Mook ;; 🌲:Gerilya:Soedirman dan PDRI ;; 🏛️:KMB:kedaulatan 27 Desember 1949 || Diplomasi + perjuangan bersenjata = pengakuan kedaulatan
+flow: Menilai Sebuah Perundingan || io:Input: isi satu perjanjian ;; p:Tentukan waktu, tempat, tokoh, dan penengah ;; p:Catat keuntungan dan kerugian bagi RI ;; d:Apakah perjanjian ditaati?|Catat pelanggaran dan akibatnya ;; p:Bandingkan dengan perjanjian sebelumnya ;; io:Output: penilaian perundingan
+
+## 6
+meta: sem=1 | el=1 | emoji=⚖️ | model=IL | mode=read | tp=F.1.6
+title: Pengakuan Kedaulatan, RIS, dan Dua Sudut Pandang
+desc: Mengevaluasi masa Republik Indonesia Serikat, kembalinya negara kesatuan, dan perbedaan cara Indonesia dan Belanda memandang masa 1945–1949.
+tt: Teks sejarah multiperspektif – satu masa, dua cerita
+mt: Satu Masa, Dua Cerita
+text: Setelah KMB, Indonesia berbentuk [[Republik Indonesia Serikat]] (RIS) dengan Sukarno sebagai presiden dan Hatta sebagai perdana menteri. Maluku, termasuk Ternate, menjadi bagian Negara Indonesia Timur. Banyak rakyat ingin kembali ke negara kesatuan, sehingga pada 17 Agustus 1950 RIS dibubarkan dan Indonesia kembali menjadi [[NKRI]].¶Indonesia dan Belanda lama memandang masa 1945–1949 secara berbeda. Indonesia menyebutnya revolusi dan agresi militer, sedangkan Belanda lama menyebutnya “aksi polisionil” dan menganggap Indonesia baru berdaulat pada 27 Desember 1949. Dalam ingatan Belanda masa awal itu juga disebut masa bersiap.¶Pandangan itu berubah. Raja Belanda meminta maaf pada 2020, Perdana Menteri Mark Rutte meminta maaf atas [[kekerasan ekstrem]] pada 2022, dan pada 14 Juni 2023 Rutte menyatakan Belanda mengakui 17 Agustus 1945 sepenuhnya dan tanpa syarat. Cara membaca sejarah seperti ini disebut [[multiperspektif]].
+focus: RIS = Republik Indonesia Serikat, bentuk negara federal hasil KMB yang berlaku 1949–1950 ;; Multiperspektif = cara memahami peristiwa sejarah dari beberapa sudut pandang ;; Aksi polisionil = sebutan Belanda untuk serangan militernya yang di Indonesia disebut agresi militer
+fex: Sukarno presiden, Hatta perdana menteri ;; Sumber Indonesia dan Belanda dibandingkan ;; Operasi militer 1947 dan 1948
+quiz: Dalam RIS, Hatta menjabat sebagai … || perdana menteri || presiden || ketua KNIP || gubernur Maluku || Sukarno menjadi presiden RIS.
+quiz: Pada masa RIS, Maluku termasuk dalam … || Negara Indonesia Timur || Negara Pasundan || Negara Sumatra Timur || Negara Jawa Timur || NIT salah satu negara bagian RIS.
+quiz: Indonesia kembali menjadi negara kesatuan pada … || 17 Agustus 1950 || 27 Desember 1949 || 17 Agustus 1945 || 5 Juli 1959 || RIS dibubarkan.
+quiz: Belanda menyatakan mengakui 17 Agustus 1945 sepenuhnya dan tanpa syarat pada tahun … || 2023 || 1949 || 2005 || 1950 || Dinyatakan PM Mark Rutte di parlemen Belanda.
+quiz: Melihat peristiwa dari sudut pandang Indonesia dan Belanda disebut … || multiperspektif || kronologis || sinkronis || propaganda || Sejarah menjadi lebih utuh dan adil.
+task: Bandingkan dua sumber: satu dari sudut pandang Indonesia dan satu dari sudut pandang Belanda tentang masa 1945–1949. Buat tabel perbedaan istilah, tanggal kedaulatan, dan penilaian peristiwa, lalu tulis satu paragraf tentang manfaat membaca sejarah secara multiperspektif.
+disc: Mengapa sebuah peristiwa yang sama dapat diberi nama berbeda oleh dua bangsa, dan bagaimana kita sebaiknya menyikapinya?
+pem: Kamu dan temanmu bertengkar. Kamu menyebutnya “membela diri”, temanmu menyebutnya “menyerang duluan”. Bagaimana guru bisa mengetahui yang sebenarnya terjadi? || Dua orang memegang buku sejarah dengan judul berbeda || sky(#fff6e0,#fffdf6) + ground(178,#d8e6b0) + person(120,178,.8,#e0425a) + book(160,150,.7) + person(280,178,.8,#2563c9) + book(240,150,.7) + txt(200,40,"satu masa, dua cerita",18,#e0425a) + txt(200,215,"1945–1949",14,#14306e)
+lead: Pengakuan kedaulatan tidak langsung menyelesaikan semua masalah. Indonesia harus menata bentuk negaranya, sementara cara Indonesia dan Belanda mengingat masa 1945–1949 terus berubah hingga kini.
+sec: Republik Indonesia Serikat || RIS terdiri atas tujuh negara bagian dan sembilan daerah otonom, dengan Republik Indonesia berpusat di Yogyakarta sebagai salah satu negara bagian. Sukarno menjadi presiden dan Hatta perdana menteri. Maluku, termasuk Ternate, berada dalam Negara Indonesia Timur. || 27 Desember 1949 RIS
+sec: Kembali ke negara kesatuan || Banyak negara bagian bergabung kembali ke Republik Indonesia karena rakyat menganggap bentuk federal sebagai warisan Belanda. Melalui UUD Sementara 1950, Indonesia kembali menjadi Negara Kesatuan Republik Indonesia pada 17 Agustus 1950. || 17 Agustus 1950 NKRI
+sec: Dua sudut pandang || Indonesia memandang 1945–1949 sebagai revolusi mempertahankan kemerdekaan dan menyebut serangan Belanda sebagai agresi militer. Belanda lama menyebutnya aksi polisionil dan menganggap kedaulatan baru ada sejak 27 Desember 1949. Masa awal revolusi yang penuh kekerasan juga dikenang di Belanda sebagai masa bersiap. || Agresi militer ↔ aksi polisionil
+sec: Pengakuan dan permintaan maaf || Pengadilan Belanda pada 2011 memerintahkan ganti rugi bagi para janda korban pembantaian Rawagede. Raja Willem-Alexander meminta maaf pada 2020. Setelah penelitian besar tentang masa 1945–1949, PM Mark Rutte meminta maaf pada 2022 atas kekerasan ekstrem yang sistematis, dan pada 14 Juni 2023 menyatakan Belanda mengakui 17 Agustus 1945 sepenuhnya dan tanpa syarat. || 2011 · 2020 · 2022 · 2023
+lkpd: Membaca Dua Cerita || 60 menit || Kelompok menerima dua kutipan tentang masa 1945–1949: satu dari buku sejarah Indonesia dan satu dari pernyataan pemerintah Belanda. Tugasmu menemukan perbedaan istilah dan menilai perubahan sikap Belanda dari masa ke masa. ;; Data perbandingan: || Sudut pandang Indonesia dan Belanda tentang 1945–1949 || Aspek;Indonesia;Belanda (dahulu) / Sebutan serangan;agresi militer;… / Tanggal kedaulatan;17 Agustus 1945;… / Sebutan masa awal;revolusi;… / Sikap Belanda 2023;-;…
+proj: Majalah Dinding “Satu Masa, Dua Cerita” || Kelompok (3–4 orang) || Bagaimana cara membaca sejarah 1945–1949 secara adil dari beberapa sudut pandang? || Majalah dinding atau e-magazine berisi perbandingan sumber, linimasa pengakuan Belanda, dan opini kelompok berbasis bukti. || Kumpulkan sumber Indonesia dan sumber Belanda atau internasional. ;; Bandingkan istilah dan penilaian peristiwa. ;; Susun linimasa pengakuan dan permintaan maaf Belanda. ;; Tulis opini kelompok dengan bukti. ;; Tempel atau unggah dan diskusikan. || “2023: Belanda mengakui 17 Agustus 1945 sepenuhnya dan tanpa syarat.”
+game: Dua Lensa || ⚖️ || escape || Pecahkan teka-teki tentang RIS dan dua sudut pandang sejarah untuk membuka pintu kebenaran. || RIS dan NKRI ;; Istilah dua sudut pandang ;; Pengakuan Belanda
+g1: RIS berdiri pada … || 27 Desember 1949 || 17 Agustus 1950 || 17 Agustus 1945
+g1: Indonesia kembali menjadi NKRI pada … || 17 Agustus 1950 || 27 Desember 1949 || 5 Juli 1959
+g1: Raja Belanda meminta maaf pada tahun … || 2020 || 2011 || 2023
+g1: PM Rutte meminta maaf atas kekerasan ekstrem pada tahun … || 2022 || 2005 || 1950
+g1: Belanda mengakui 17 Agustus 1945 sepenuhnya pada tahun … || 2023 || 2020 || 1949
+g2: Presiden RIS adalah … || Sukarno || Hatta || Sjahrir
+g2: Perdana menteri RIS adalah … || Hatta || Sukarno || Natsir
+g2: Negara bagian RIS yang mencakup Maluku adalah … || Negara Indonesia Timur || Negara Pasundan || Negara Madura
+g2: Sebutan Belanda untuk agresi militer adalah … || aksi polisionil || revolusi || puputan
+g2: Dasar hukum kembali ke NKRI adalah … || UUD Sementara 1950 || UUD RIS || Dekrit 1959
+g3: Rakyat ingin kembali ke negara kesatuan karena … || bentuk federal dianggap warisan Belanda || ingin kembali ke Jepang || RIS terlalu kecil
+g3: Membaca sumber Indonesia dan Belanda bersama bertujuan … || memperoleh gambaran yang lebih utuh || mencari pihak yang harus dibenci || menghapus fakta
+g3: Pengakuan Belanda tahun 2023 bermakna … || tindakan militer 1947–1949 terjadi atas negara merdeka || RIS dibentuk lagi || Belanda berkuasa lagi
+g3: Putusan pengadilan Belanda 2011 berkaitan dengan … || korban Rawagede || Pertempuran Surabaya || Sumpah Pemuda
+g3: Sikap terbaik menghadapi dua cerita sejarah adalah … || membandingkan bukti dengan kritis || menerima satu cerita saja || menolak semua sumber
+info: Satu Masa, Dua Cerita || 🗂️:RIS:1949–1950 ;; 🇮🇩:NKRI:17 Agustus 1950 ;; 🔍:Dua sudut pandang:agresi ↔ aksi polisionil ;; 🕊️:Pengakuan Belanda:2020, 2022, 2023 || Multiperspektif = membandingkan bukti dari beberapa pihak
+flow: Membaca Sejarah dari Dua Sisi || io:Input: dua sumber tentang satu peristiwa ;; p:Tentukan penulis dan asal setiap sumber ;; p:Bandingkan istilah dan fakta yang dipakai ;; d:Apakah faktanya sama tetapi penilaiannya berbeda?|Cari bukti tambahan dari sumber ketiga ;; p:Susun kesimpulan yang adil ;; io:Output: narasi multiperspektif
