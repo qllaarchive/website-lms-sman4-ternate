@@ -2067,7 +2067,7 @@ function quizBlock(id,qs,title){
   return `<div class="card pad stack" id="qz-${id}"><div class="row" style="justify-content:space-between"><h3 style="font-size:19px">⚡ ${esc(title)}</h3>
     ${best?`<span class="pill ${best.best>=70?"good":""}">Nilai terbaik: ${best.best}</span>`:`<span class="pill">${qs.length} soal · umpan balik langsung</span>`}</div>
     ${qs.map((q,i)=>{const a=ans[i];const got=a!==undefined;return `<div class="q"><h4>${i+1}. ${esc(q.q)}</h4><div class="opts">
-      ${q.o.map((o,j)=>`<button type="button" class="opt ${got&&j===q.a?"right":""} ${got&&j===a&&a!==q.a?"wrong":""}" ${got?"disabled":""} data-act="ans" data-qz="${id}" data-i="${i}" data-o="${j}"><span class="k">${"ABCD"[j]}</span>${esc(o)}</button>`).join("")}</div>
+      ${optOrd(q.o.length,q.q).map((j,k,_,o=q.o[j])=>`<button type="button" class="opt ${got&&j===q.a?"right":""} ${got&&j===a&&a!==q.a?"wrong":""}" ${got?"disabled":""} data-act="ans" data-qz="${id}" data-i="${i}" data-o="${j}"><span class="k">${"ABCD"[k]}</span>${esc(o)}</button>`).join("")}</div>
       ${got?`<div class="fb ${a===q.a?"good":"bad"}"><b>${a===q.a?"Benar! 🎉":"Belum tepat."}</b> <span>${esc(q.w)}</span></div>`:""}</div>`}).join("")}
     ${finished?`<div class="result"><span class="sc">${score}</span><div style="flex:1;min-width:200px"><b>${score>=70?"Hebat! Kamu mencapai KKTP.":"Terus berlatih! Pelajari lagi materinya lalu ulangi."}</b><div class="small muted">${correct} dari ${qs.length} benar · KKTP 70</div></div><button class="btn ghost sm" data-act="retry" data-qz="${id}">↺ Ulangi</button></div>
       ${sendBox({aktivitas:title,unit:id,skor:score})}`:`<p class="small muted">Terjawab ${n}/${qs.length}</p>`}
@@ -2287,6 +2287,7 @@ function itemScore(it,a){
 function itemDone(it,a){if(a==null) return false; if(it.t==="pg") return true; if(it.t==="pgk") return a.length>0; const n=it.t==="kat"?it.s.length:it.p.length; for(let i=0;i<n;i++) if(a[i]==null) return false; return true}
 const ast = id=>AS[id]||(AS[id]={ans:{},chk:{},done:false,started:false,end:null,confirm:false});
 
+function optOrd(n,key){let h=2166136261;for(const c of String(key))h=Math.imul(h^c.charCodeAt(0),16777619)>>>0;const o=[...Array(n).keys()];for(let i=n-1;i>0;i--){h=(Math.imul(h,1103515245)+12345)>>>0;const r=h%(i+1);[o[i],o[r]]=[o[r],o[i]]}return o}
 function renderItem(id,it,i,st,mode,showStim){
   const a=st.ans[i], lock=st.done||(mode==="instant"&&st.chk[i]), show=lock;
   let h="";
@@ -2294,8 +2295,8 @@ function renderItem(id,it,i,st,mode,showStim){
   h+=`<div class="q"><div class="row" style="justify-content:space-between;margin-bottom:6px"><span class="pill ${it.t==="pg"?"e2":it.t==="pgk"?"e1":it.t==="kat"?"e3":"lab"}">${TYPE_LBL[it.t]}</span>${show?`<span class="pill ${itemScore(it,a)===1?"good":itemScore(it,a)>0?"":"bad"}">Skor ${Math.round(itemScore(it,a)*100)}</span>`:""}</div><h4>${i+1}. ${esc(it.q)}</h4>`;
   if(it.t==="pg"||it.t==="pgk"){
     const multi=it.t==="pgk"; const sel=j=>multi?(a||[]).includes(j):a===j;
-    h+=`<div class="opts">${it.o.map((o,j)=>{const ok=multi?it.a.includes(j):j===it.a;let c=sel(j)?"sel":"";if(show){if(ok)c="right";else if(sel(j))c="wrong"}
-      return `<button type="button" class="opt ${c}" ${lock?"disabled":""} data-act="aPick" data-id="${id}" data-i="${i}" data-o="${j}" aria-pressed="${sel(j)}"><span class="k">${multi?(sel(j)?"☑":"☐"):"ABCDE"[j]}</span>${esc(o)}</button>`}).join("")}</div>`;
+    h+=`<div class="opts">${optOrd(it.o.length,it.q).map((j,k,_,o=it.o[j])=>{const ok=multi?it.a.includes(j):j===it.a;let c=sel(j)?"sel":"";if(show){if(ok)c="right";else if(sel(j))c="wrong"}
+      return `<button type="button" class="opt ${c}" ${lock?"disabled":""} data-act="aPick" data-id="${id}" data-i="${i}" data-o="${j}" aria-pressed="${sel(j)}"><span class="k">${multi?(sel(j)?"☑":"☐"):"ABCDE"[k]}</span>${esc(o)}</button>`}).join("")}</div>`;
   } else if(it.t==="kat"){
     h+=`<div class="tbl-wrap"><table class="kat"><thead><tr><th>Pernyataan</th>${it.c.map(c=>`<th style="text-align:center">${esc(c)}</th>`).join("")}</tr></thead><tbody>${it.s.map((s,r)=>`<tr><td>${esc(s[0])}</td>${it.c.map((c,ci)=>{const on=a&&a[r]===ci;let cl=on?"on":"";if(show){if(ci===s[1])cl="okc";else if(on)cl="noc"}return `<td style="text-align:center"><button type="button" class="radio ${cl}" ${lock?"disabled":""} data-act="aKat" data-id="${id}" data-i="${i}" data-r="${r}" data-c="${ci}" aria-label="${esc(c)}">${show&&ci===s[1]?"✓":on?"●":""}</button></td>`}).join("")}</tr>`).join("")}</tbody></table></div>`;
   } else {
@@ -3355,7 +3356,7 @@ function caseCard(u,k){
   const correct=c.qs.filter((q,i)=>st.ans[i]===q[2]).length;
   return `<div class="card pad stack case"><div class="row" style="justify-content:space-between"><div><span class="eyebrow">Studi Kasus Interaktif ${k}</span><h3 style="font-size:21px">${esc(c.t)}</h3></div>${sv?`<span class="pill good">Tersimpan · skor ${sv.score}</span>`:""}</div>
    <div class="stim"><span class="eyebrow">📍 Situation</span><div>${esc(c.sit)}</div></div>
-   ${c.qs.map((q,i)=>{const a=st.ans[i],got=a!=null;return `<div class="q"><h4>${i+1}. ${esc(q[0])}</h4><div class="opts">${q[1].map((o,j)=>`<button type="button" class="opt ${got&&j===q[2]?"right":""} ${got&&j===a&&a!==q[2]?"wrong":""}" ${got?"disabled":""} data-act="csPick" data-k="${key}" data-i="${i}" data-o="${j}"><span class="k">${"ABCD"[j]}</span>${esc(o)}</button>`).join("")}</div>
+   ${c.qs.map((q,i)=>{const a=st.ans[i],got=a!=null;return `<div class="q"><h4>${i+1}. ${esc(q[0])}</h4><div class="opts">${optOrd(q[1].length,q[0]).map((j,k,_,o=q[1][j])=>`<button type="button" class="opt ${got&&j===q[2]?"right":""} ${got&&j===a&&a!==q[2]?"wrong":""}" ${got?"disabled":""} data-act="csPick" data-k="${key}" data-i="${i}" data-o="${j}"><span class="k">${"ABCD"[k]}</span>${esc(o)}</button>`).join("")}</div>
      ${got?`<div class="fb ${a===q[2]?"good":"bad"}"><b>${a===q[2]?"Benar!":"Belum tepat."}</b> <span>${esc(q[3])}</span></div>`:""}</div>`}).join("")}
    <label class="f" for="cs-${key}"><span style="color:var(--ink);font-size:15px">${c.qs.length+1}. ✍️ ${esc(c.essay)}</span>
     <textarea id="cs-${key}" data-in="draft" data-k="cs${key}" placeholder="Tulis jawaban dan langkah penyelesaianmu…">${esc(S.drafts["cs"+key]||"")}</textarea></label>
