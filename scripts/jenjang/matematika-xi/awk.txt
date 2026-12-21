@@ -1,0 +1,84 @@
+## 1
+C Pola Anak Tangga Kantin | Siswa mengamati anak tangga menuju kantin sekolah. Tinggi setiap anak tangga dari lantai dasar diukur dan dicatat untuk mengetahui apakah polanya bertambah tetap. Hasil pengukuran disajikan dalam tabel berikut. | Anak tangga ke-;Tinggi dari lantai (cm) / 1;18 / 2;36 / 3;54 / 4;72
+P Pertambahan tinggi setiap anak tangga adalah … || 18 cm || 36 cm || 54 cm || 9 cm || Selisih tetap.
+K Pernyataan yang benar adalah … || *Pola tinggi anak tangga bertambah tetap || *Tinggi anak tangga ke-5 adalah 90 cm || *Pola ini dapat ditulis Un = 18n || Tinggi anak tangga ke-5 adalah 100 cm || Pola ini berlipat dua setiap anak tangga || Barisan aritmetika.
+C Tabungan Mingguan Siswa | Guru menanyakan cara siswa menabung untuk kegiatan kelas. Empat siswa mencatat tabungan mereka selama empat minggu pertama. Data tabungan disajikan dalam tabel berikut dalam ribuan rupiah. | Siswa;Minggu 1;Minggu 2;Minggu 3;Minggu 4 / Ani;10;15;20;25 / Budi;5;10;20;40 / Cici;8;8;8;8 / Doni;12;14;16;18
+P Siswa yang tabungannya bertambah dengan pola berlipat adalah … || Budi || Ani || Cici || Doni || Dikali 2.
+G Tentukan Benar atau Salah. || Tabungan Ani bertambah tetap 5 ribu setiap minggu =B ;; Tabungan Cici bertambah setiap minggu =S || Tetap 8 ribu.
+## 2
+C Pembelahan Sel Ragi | Dalam praktikum Biologi, siswa mengamati jumlah sel ragi dalam satu tetes larutan gula setiap jam. Hasil pengamatan disajikan dalam grafik berikut (data latihan). Guru meminta siswa menentukan pola pertumbuhannya. | G:line|Jumlah sel ragi per jam (data latihan)|Jam 0,Jam 1,Jam 2,Jam 3,Jam 4|5,10,20,40,80|sel
+P Pola pertumbuhan sel ragi adalah … || berlipat dua setiap jam || bertambah 5 setiap jam || bertambah 10 setiap jam || tetap || Rasio 2.
+K Pernyataan yang benar adalah … || *Jumlah sel pada jam ke-5 diperkirakan 160 || *Rasio pertumbuhannya 2 || *Pertumbuhan makin cepat dari jam ke jam || Selisih jumlah sel setiap jam selalu 5 || Jumlah sel jam 4 adalah 40 || Barisan geometri.
+C Selisih dan Rasio | Guru memberikan empat barisan bilangan. Siswa diminta menghitung selisih dan rasio suku berurutan untuk menentukan jenis setiap barisan. Barisan-barisan itu disajikan dalam tabel berikut. | Barisan;Suku-suku / P;3, 6, 9, 12 / Q;3, 6, 12, 24 / R;100, 50, 25, 12,5 / S;1, 4, 9, 16
+P Barisan yang termasuk barisan aritmetika adalah … || P || Q || R || S || Selisih tetap 3.
+G Tentukan Benar atau Salah. || Barisan R memiliki rasio 1/2 =B ;; Barisan S memiliki selisih tetap =S || Selisihnya 3, 5, 7.
+## 3
+C Pengalaman Menabung | Guru menanyakan tempat 36 siswa menabung sebelum mempelajari bunga. Setiap siswa memilih satu tempat yang paling sering dipakai. Hasil survei disajikan dalam grafik berikut (data latihan). | G:bar|Tempat menabung siswa (data latihan)|Celengan di rumah,Bank,Koperasi sekolah,Belum menabung|18,8,6,4|siswa
+P Tempat menabung yang paling banyak dipakai siswa adalah … || celengan di rumah || bank || koperasi sekolah || belum menabung || 18 siswa.
+K Pernyataan yang benar adalah … || *Separuh siswa menabung di celengan || *Siswa yang menabung di lembaga keuangan berjumlah 14 orang || *Celengan tidak memberikan bunga || Semua siswa menabung di bank || Koperasi paling banyak dipilih || 8 + 6 = 14.
+C Persen dalam Kehidupan | Sebelum belajar bunga, siswa menghitung persentase dari beberapa nilai uang. Guru meminta mereka memeriksa hasil perhitungan teman. Hasil perhitungan disajikan dalam tabel berikut. | Soal;Hasil siswa / 10% dari Rp500.000;Rp50.000 / 5% dari Rp2.000.000;Rp100.000 / 6% dari Rp1.000.000;Rp6.000 / 12% dari Rp300.000;Rp36.000
+P Hasil perhitungan yang keliru adalah … || 6% dari Rp1.000.000 || 10% dari Rp500.000 || 5% dari Rp2.000.000 || 12% dari Rp300.000 || Seharusnya Rp60.000.
+G Tentukan Benar atau Salah. || 10% dari Rp500.000 adalah Rp50.000 =B ;; 6% dari Rp1.000.000 adalah Rp6.000 =S || Rp60.000.
+## 4
+C Cicilan di Sekitar Kita | Guru menanyakan barang yang pernah dibeli keluarga siswa secara cicilan. Siswa boleh memilih lebih dari satu jenis barang. Hasil dari 36 siswa disajikan dalam grafik berikut (data latihan). | G:bar|Barang yang pernah dibeli secara cicilan (data latihan)|Sepeda motor,Ponsel,Perabot rumah,Tidak pernah|20,12,9,8|keluarga
+P Barang yang paling banyak dibeli secara cicilan adalah … || sepeda motor || ponsel || perabot rumah || tidak pernah || 20 keluarga.
+G Tentukan Benar atau Salah. || Sebagian besar keluarga pernah membeli barang secara cicilan =B ;; Jumlah pilihan sama dengan jumlah siswa =S || Boleh lebih dari satu.
+C Harga Tunai dan Cicilan | Sebuah toko menawarkan ponsel dengan harga tunai Rp3.000.000 atau cicilan Rp300.000 per bulan selama 12 bulan. Guru meminta siswa membandingkan kedua cara bayar. Rincian tawaran disajikan dalam tabel berikut. | Cara bayar;Rincian / Tunai;Rp3.000.000 sekali bayar / Cicilan;Rp300.000 × 12 bulan / Uang muka cicilan;tidak ada / Biaya administrasi;tidak ada
+P Total pembayaran dengan cicilan adalah … || Rp3.600.000 || Rp3.000.000 || Rp3.300.000 || Rp300.000 || 300.000 × 12.
+K Pernyataan yang benar adalah … || *Cicilan lebih mahal Rp600.000 daripada tunai || *Selisih harga menunjukkan adanya biaya bunga || *Angsuran kecil belum tentu berarti murah || Cicilan lebih murah daripada tunai || Total cicilan sama dengan harga tunai || 3.600.000 − 3.000.000.
+## 5
+C Mesin Fungsi Sederhana | Siswa memasukkan beberapa bilangan ke dalam mesin fungsi f(x) = 2x + 3. Guru meminta mereka memeriksa hasil yang dicatat teman. Hasil catatan disajikan dalam tabel berikut. | x;f(x) menurut siswa / 0;3 / 1;5 / 4;11 / 5;10
+P Hasil yang keliru adalah untuk x = … || 5 || 0 || 1 || 4 || Seharusnya 13.
+G Tentukan Benar atau Salah. || f(4) = 11 =B ;; f(0) = 0 =S || f(0) = 3.
+C Dua Tahap Harga | Toko alat tulis menaikkan harga semua barang Rp1.000, lalu memberi diskon 10%. Siswa menghitung harga akhir beberapa barang. Hasil perhitungan disajikan dalam tabel berikut. | Barang;Harga awal;Setelah naik Rp1.000;Setelah diskon 10% / Pulpen;Rp4.000;Rp5.000;Rp4.500 / Buku;Rp9.000;Rp10.000;Rp9.000 / Penggaris;Rp5.000;Rp6.000;Rp5.400 / Map;Rp2.000;Rp3.000;Rp2.700
+P Harga akhir buku setelah dua tahap adalah … || Rp9.000 || Rp10.000 || Rp8.100 || Rp9.900 || 0,9 × 10.000.
+K Pernyataan yang benar adalah … || *Proses ini terdiri atas dua fungsi berurutan || *Harga akhir pulpen Rp4.500 || *Hasil tahap pertama menjadi masukan tahap kedua || Diskon diberikan sebelum kenaikan harga || Harga akhir penggaris Rp6.000 || Fungsi komposisi.
+## 6
+C Membalik Operasi | Guru memberi teka-teki: “Pikirkan sebuah bilangan, kalikan 3, lalu tambah 4. Hasilnya 19.” Siswa menuliskan cara mereka menemukan bilangan awal. Cara siswa disajikan dalam tabel berikut. | Siswa;Langkah membalik / Eka;19 − 4 = 15, lalu 15 : 3 = 5 / Fani;19 : 3, lalu dikurangi 4 / Gilang;19 + 4 = 23, lalu 23 : 3 / Hana;19 − 3 = 16, lalu 16 : 4 = 4
+P Cara membalik operasi yang benar adalah milik … || Eka || Fani || Gilang || Hana || Urutan dan operasi dibalik.
+G Tentukan Benar atau Salah. || Bilangan awal teka-teki adalah 5 =B ;; Membalik operasi dimulai dari operasi pertama =S || Dari operasi terakhir.
+C Konversi Suhu | Siswa membaca termometer ganda yang menunjukkan skala Celsius dan Fahrenheit. Beberapa pasangan nilai dicatat dalam tabel berikut. Guru meminta siswa menemukan hubungan kedua skala. | °C;°F / 0;32 / 10;50 / 20;68 / 100;212
+P Suhu 30°C setara dengan … || 86°F || 62°F || 96°F || 54°F || 9/5 × 30 + 32.
+K Pernyataan yang benar adalah … || *Setiap kenaikan 10°C setara dengan kenaikan 18°F || *Air mendidih pada 212°F || *Hubungan kedua skala berbentuk fungsi linear || 0°C setara dengan 0°F || Kenaikan 10°C setara dengan 10°F || Membaca tabel.
+## 7
+C Titik pada Bidang Koordinat | Siswa menggeser titik-titik pada bidang koordinat sesuai perintah guru. Hasil pergeseran ditulis dalam tabel berikut. Guru meminta kelas memeriksa hasil yang keliru. | Titik awal;Perintah;Hasil siswa / (2, 3);geser 4 ke kanan;(6, 3) / (1, 5);geser 2 ke bawah;(1, 3) / (−3, 2);geser 5 ke kanan;(2, 2) / (4, −1);cermin sumbu X;(−4, −1)
+P Hasil yang keliru adalah untuk titik … || (4, −1) || (2, 3) || (1, 5) || (−3, 2) || Seharusnya (4, 1).
+G Tentukan Benar atau Salah. || Pergeseran ke kanan menambah koordinat x =B ;; Pencerminan terhadap sumbu X mengubah tanda koordinat x =S || Mengubah tanda y.
+C Grafik Fungsi Kuadrat | Siswa menghitung nilai y = x² untuk beberapa nilai x sebelum menggambar grafik. Guru meminta mereka memeriksa tabel nilai yang sudah dibuat. Tabel nilai disajikan berikut. | x;−2;−1;0;1;2 / y = x²;4;1;0;1;4
+P Titik puncak grafik y = x² adalah … || (0, 0) || (1, 1) || (2, 4) || (−2, 4) || Nilai y terkecil.
+K Pernyataan yang benar adalah … || *Grafik y = x² simetris terhadap sumbu Y || *Nilai y tidak pernah negatif || *Grafik terbuka ke atas || Titik puncaknya (2, 4) || Grafik terbuka ke bawah || Sifat parabola.
+## 8
+C Pertumbuhan Tanaman | Siswa mencatat tinggi dua tanaman cabai setiap minggu di kebun sekolah. Data disajikan dalam tabel berikut. Guru meminta siswa menentukan pola pertumbuhan masing-masing tanaman. | Minggu;Tanaman A (cm);Tanaman B (cm) / 1;4;2 / 2;6;4 / 3;8;8 / 4;10;16
+P Tanaman yang tumbuh dengan pola berlipat adalah … || tanaman B || tanaman A || keduanya || tidak ada || Rasio 2.
+G Tentukan Benar atau Salah. || Tanaman A bertambah tetap 2 cm setiap minggu =B ;; Pada minggu ke-5 tanaman B diperkirakan 18 cm =S || Diperkirakan 32 cm.
+C Memperbesar Gambar | Siswa memperbesar gambar segitiga pada kertas berpetak dengan faktor 2. Koordinat titik sebelum dan sesudah diperbesar disajikan dalam tabel berikut. Guru meminta siswa memeriksa hasilnya. | Titik;Sebelum;Sesudah / A;(1, 1);(2, 2) / B;(3, 1);(6, 2) / C;(2, 4);(4, 6)
+P Koordinat titik yang keliru setelah diperbesar adalah … || C || A || B || semuanya benar || Seharusnya (4, 8).
+G Tentukan Benar atau Salah. || Pembesaran faktor 2 mengalikan koordinat x dan y dengan 2 =B ;; Pembesaran faktor 2 menambah koordinat dengan 2 =S || Dikali, bukan ditambah.
+## 9
+C Benda Berbentuk Lingkaran | Guru meminta siswa mendata benda berbentuk lingkaran di rumah. Setiap siswa menyebut satu benda yang paling mudah ditemukan. Hasil dari 36 siswa disajikan dalam grafik berikut (data latihan). | G:bar|Benda berbentuk lingkaran di rumah (data latihan)|Piring,Jam dinding,Tampah,Tutup panci|14,8,6,8|siswa
+P Benda yang paling banyak disebut adalah … || piring || jam dinding || tampah || tutup panci || 14 siswa.
+G Tentukan Benar atau Salah. || Jam dinding dan tutup panci disebut sama banyak =B ;; Tampah paling banyak disebut =S || Paling sedikit.
+C Teorema Pythagoras | Sebelum belajar apotema, siswa menghitung sisi miring segitiga siku-siku. Guru meminta kelas memeriksa hasil perhitungan. Hasil perhitungan siswa disajikan dalam tabel berikut. | Sisi siku-siku;Sisi miring menurut siswa / 3 dan 4;5 / 6 dan 8;10 / 5 dan 12;17 / 8 dan 15;17
+P Hasil perhitungan yang keliru adalah untuk sisi … || 5 dan 12 || 3 dan 4 || 6 dan 8 || 8 dan 15 || Seharusnya 13.
+K Pernyataan yang benar adalah … || *Sisi miring dihitung dengan √(a² + b²) || *Sisi miring untuk 6 dan 8 adalah 10 || *Sisi miring selalu terpanjang || Sisi miring sama dengan a + b || Sisi miring untuk 5 dan 12 adalah 17 || Teorema Pythagoras.
+## 10
+C Mengukur Sudut | Siswa mengukur sudut dengan busur derajat dan menentukan jenisnya. Guru meminta kelas memeriksa penentuan jenis sudut. Hasil pengukuran disajikan dalam tabel berikut. | Sudut;Besar;Jenis menurut siswa / P;45°;lancip / Q;90°;siku-siku / R;120°;tumpul / S;180°;siku-siku
+P Penentuan jenis sudut yang keliru adalah sudut … || S || P || Q || R || 180° adalah sudut lurus.
+G Tentukan Benar atau Salah. || Sudut 120° termasuk sudut tumpul =B ;; Sudut 45° termasuk sudut tumpul =S || Sudut lancip.
+C Sudut pada Segitiga | Siswa menghitung sudut ketiga beberapa segitiga. Guru meminta mereka memeriksa hasilnya dengan sifat jumlah sudut segitiga. Hasil kerja siswa disajikan dalam tabel berikut. | Segitiga;Dua sudut diketahui;Sudut ketiga menurut siswa / 1;60° dan 60°;60° / 2;90° dan 30°;60° / 3;50° dan 50°;80° / 4;100° dan 40°;50°
+P Hasil yang keliru adalah segitiga … || 4 || 1 || 2 || 3 || Seharusnya 40°.
+K Pernyataan yang benar adalah … || *Jumlah sudut segitiga 180° || *Segitiga 1 adalah segitiga sama sisi || *Segitiga 2 adalah segitiga siku-siku || Jumlah sudut segitiga 360° || Segitiga 4 memiliki sudut 50° || Sifat segitiga.
+## 11
+C Membagi Pizza | Kelompok membagi pizza bundar menjadi beberapa potong sama besar untuk acara kelas. Mereka mencatat sudut pusat setiap potong. Data disajikan dalam tabel berikut. Guru meminta siswa memeriksa perhitungan sudut. | Banyak potong;Sudut pusat per potong / 4;90° / 6;60° / 8;45° / 12;36°
+P Sudut pusat yang keliru adalah untuk pembagian … || 12 potong || 4 potong || 6 potong || 8 potong || Seharusnya 30°.
+G Tentukan Benar atau Salah. || Sudut pusat setiap potong dihitung 360° dibagi banyak potong =B ;; Makin banyak potongan, makin besar sudut pusatnya =S || Makin kecil.
+C Keliling dan Luas Lingkaran | Siswa menghitung keliling dan luas beberapa lingkaran dengan π = 22/7. Guru meminta mereka memeriksa hasilnya. Hasil perhitungan siswa disajikan dalam tabel berikut. | Jari-jari;Keliling;Luas / 7 cm;44 cm;154 cm² / 14 cm;88 cm;616 cm² / 21 cm;132 cm;1.386 cm² / 3,5 cm;22 cm;77 cm²
+P Hasil luas yang keliru adalah untuk jari-jari … || 3,5 cm || 7 cm || 14 cm || 21 cm || Seharusnya 38,5 cm².
+K Pernyataan yang benar adalah … || *Keliling lingkaran berjari-jari 14 cm adalah 88 cm || *Jika jari-jari dua kali lipat, keliling juga dua kali lipat || *Jika jari-jari dua kali lipat, luas menjadi empat kali lipat || Luas lingkaran berjari-jari 3,5 cm adalah 77 cm² || Keliling dihitung dengan πr² || Membandingkan hasil.
+## 12
+C Sabuk dan Rantai di Sekitar | Guru menanyakan alat bersabuk atau berantai yang pernah dilihat siswa. Siswa boleh memilih lebih dari satu alat. Hasil dari 36 siswa disajikan dalam grafik berikut (data latihan). | G:bar|Alat bersabuk atau berantai yang dikenal siswa (data latihan)|Sepeda,Mesin jahit,Mesin parut kelapa,Sepeda motor|32,15,12,28|siswa
+P Alat yang paling banyak dikenal siswa adalah … || sepeda || mesin jahit || mesin parut kelapa || sepeda motor || 32 siswa.
+G Tentukan Benar atau Salah. || Sepeda motor dikenal oleh lebih dari tiga perempat siswa =B ;; Mesin parut kelapa paling banyak dikenal =S || Paling sedikit.
+C Segitiga Siku-siku dan Lingkaran | Siswa menggambar lingkaran berjari-jari 5 cm dan titik P di luarnya. Mereka mengukur jarak P ke pusat dan panjang garis singgung dari P. Hasil pengukuran disajikan dalam tabel berikut. | Jarak OP;Jari-jari;Garis singgung terukur / 13 cm;5 cm;12 cm / 10 cm;5 cm;8,7 cm / 5 cm;5 cm;0 cm
+P Jika OP = 13 cm dan r = 5 cm, panjang garis singgung menurut perhitungan adalah … || 12 cm || 8 cm || 18 cm || 13 cm || √(169 − 25).
+K Pernyataan yang benar adalah … || *Jika titik P tepat pada lingkaran, panjang garis singgungnya 0 || *Hasil ukur 8,7 cm mendekati √75 || *Garis singgung, jari-jari, dan OP membentuk segitiga siku-siku || Garis singgung selalu lebih panjang daripada OP || Jari-jari tidak tegak lurus garis singgung || Pythagoras.

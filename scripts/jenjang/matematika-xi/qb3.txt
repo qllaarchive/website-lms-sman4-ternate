@@ -1,0 +1,124 @@
+## 9
+S Tampah dan Bilah Penguat | Ibu Sarifa membuat tiga tampah anyaman dengan ukuran berbeda. Pada setiap tampah ia memasang bilah bambu lurus sebagai tali busur. Data ukuran disajikan dalam tabel berikut untuk menghitung jarak bilah ke pusat. | Tampah;Jari-jari;Panjang bilah / A;15 cm;24 cm / B;20 cm;32 cm / C;13 cm;10 cm
+Q Apotema tampah A adalah … || 9 cm || 12 cm ~ Setengah tali busur. || 15 cm ~ Jari-jari. || 3 cm ~ Keliru. || √(225 − 144).
+Q Apotema tampah B adalah … || 12 cm || 16 cm ~ Setengah tali busur. || 4 cm ~ Keliru. || 20 cm ~ Jari-jari. || √(400 − 256).
+Q Apotema tampah C adalah … || 12 cm || 5 cm ~ Setengah tali busur. || 8 cm ~ Keliru. || 13 cm ~ Jari-jari. || √(169 − 25).
+Q Diameter tampah B adalah … || 40 cm || 20 cm ~ Jari-jari. || 32 cm ~ Tali busur. || 10 cm ~ Keliru. || 2 × 20.
+Q Bilah yang paling dekat ke pusat tampahnya adalah bilah tampah … || A || B ~ 12 cm. || C ~ 12 cm. || semuanya sama ~ Berbeda. || Apotema 9 cm.
+S Unsur pada Jam Dinding | Siswa mengamati jam dinding berbentuk lingkaran dengan jari-jari 14 cm. Mereka menyebut unsur lingkaran yang tampak pada bagian jam. Hasil pengamatan disajikan dalam tabel berikut untuk diperiksa bersama. | Bagian jam;Unsur menurut siswa / Jarum dari pusat ke angka 12;jari-jari / Garis angka 9 ke angka 3;diameter / Garis angka 1 ke angka 5;tali busur / Daerah antara garis angka 1–5 dan tepi jam;juring
+Q Penamaan yang keliru adalah … || daerah antara garis angka 1–5 dan tepi jam || jarum dari pusat ke angka 12 ~ Benar. || garis angka 9 ke angka 3 ~ Benar. || garis angka 1 ke angka 5 ~ Benar. || Seharusnya tembereng.
+Q Panjang garis dari angka 9 ke angka 3 adalah … || 28 cm || 14 cm ~ Jari-jari. || 44 cm ~ Keliru. || 88 cm ~ Keliling. || Diameter.
+Q Keliling jam dinding adalah … (π = 22/7) || 88 cm || 44 cm ~ Setengah. || 616 cm ~ Luas. || 28 cm ~ Diameter. || 2 × 22/7 × 14.
+Q Luas permukaan jam dinding adalah … (π = 22/7) || 616 cm² || 88 cm² ~ Keliling. || 154 cm² ~ r = 7. || 196 cm² ~ Lupa π. || 22/7 × 196.
+Q Daerah antara jarum angka 12 dan jarum angka 3 membentuk … || juring 90° || tembereng ~ Dibatasi jari-jari. || juring 30° ~ Keliru. || tali busur ~ Bukan daerah. || Seperempat lingkaran.
+S Roda Gerobak Pasar | Pedagang di Pasar Gamalama memakai gerobak dengan roda berdiameter 70 cm. Siswa menghitung jarak tempuh roda untuk beberapa putaran dengan π = 22/7. Hasil perhitungan disajikan dalam grafik berikut. | G:bar|Jarak tempuh roda gerobak (meter)|1 putaran,10 putaran,50 putaran,100 putaran|2.2,22,110,220|meter
+Q Keliling roda gerobak adalah … || 220 cm || 110 cm ~ Memakai jari-jari. || 70 cm ~ Diameter. || 440 cm ~ Keliru. || 22/7 × 70.
+Q Jarak tempuh 100 putaran adalah … || 220 m || 22 m ~ 10 putaran. || 2.200 m ~ Keliru. || 110 m ~ 50 putaran. || 100 × 2,2 m.
+Q Banyak putaran untuk menempuh 440 m adalah … || 200 || 100 ~ Hanya 220 m. || 400 ~ Keliru. || 2.000 ~ Keliru. || 440 : 2,2.
+Q Jari-jari roda gerobak adalah … || 35 cm || 70 cm ~ Diameter. || 22 cm ~ Keliru. || 140 cm ~ Keliru. || 70 : 2.
+Q Jika diameter roda diganti 35 cm, jarak tempuh satu putaran menjadi … || 110 cm || 220 cm ~ Roda lama. || 55 cm ~ Keliru. || 35 cm ~ Diameter. || Setengah keliling lama.
+S Taplak Meja Bundar | Sekolah memesan taplak untuk meja bundar dengan jari-jari berbeda. Penjahit menghitung luas setiap taplak dengan π = 22/7 untuk menentukan kebutuhan kain. Data jari-jari meja disajikan dalam tabel berikut. | Meja;Jari-jari / A;7 cm / B;14 cm / C;21 cm / D;28 cm
+Q Luas taplak meja C adalah … || 1.386 cm² || 616 cm² ~ Meja B. || 132 cm² ~ Keliling. || 441 cm² ~ Lupa π. || 22/7 × 441.
+Q Luas taplak meja D adalah … || 2.464 cm² || 1.386 cm² ~ Meja C. || 176 cm² ~ Keliling. || 784 cm² ~ Lupa π. || 22/7 × 784.
+Q Luas taplak meja B dibanding meja A adalah … kali || 4 || 2 ~ Jari-jari 2 kali. || 8 ~ Keliru. || 3 ~ Keliru. || Luas sebanding r².
+Q Keliling taplak meja D adalah … || 176 cm || 88 cm ~ Meja B. || 2.464 cm ~ Luas. || 56 cm ~ Diameter. || 2 × 22/7 × 28.
+Q Total luas taplak keempat meja adalah … || 4.620 cm² || 4.466 cm² ~ Hitung kembali. || 2.464 cm² ~ Satu meja. || 3.080 cm² ~ Hitung kembali. || 154 + 616 + 1.386 + 2.464.
+S Menentukan Jari-jari dari Apotema | Tukang kayu mengukur papan penguat (tali busur) dan jaraknya ke pusat pada beberapa meja bundar lama. Ia ingin mengetahui jari-jari setiap meja tanpa mengukur dari pusat ke tepi. Data pengukuran disajikan dalam tabel berikut. | Meja;Tali busur;Apotema / P;16 cm;6 cm / Q;24 cm;5 cm / R;30 cm;8 cm
+Q Jari-jari meja P adalah … || 10 cm || 22 cm ~ Dijumlahkan. || 8 cm ~ Setengah tali busur. || 14 cm ~ Keliru. || √(64 + 36).
+Q Jari-jari meja Q adalah … || 13 cm || 12 cm ~ Setengah tali busur. || 17 cm ~ Keliru. || 29 cm ~ Keliru. || √(144 + 25).
+Q Jari-jari meja R adalah … || 17 cm || 15 cm ~ Setengah tali busur. || 23 cm ~ Keliru. || 38 cm ~ Keliru. || √(225 + 64).
+Q Diameter meja Q adalah … || 26 cm || 13 cm ~ Jari-jari. || 24 cm ~ Tali busur. || 10 cm ~ Keliru. || 2 × 13.
+Q Rumus yang dipakai untuk menghitung jari-jari adalah … || r = √(a² + (½t)²) || r = √(a² − (½t)²) ~ Tanda keliru. || r = a + ½t ~ Bukan Pythagoras. || r = t − a ~ Keliru. || Teorema Pythagoras.
+## 10
+S Sudut Pandang Penonton | Panggung pertunjukan diletakkan sebagai tali busur AB pada lingkaran tempat duduk penonton. Sudut pusat yang menghadap panggung adalah 120°. Sudut pandang beberapa penonton diukur dan dicatat dalam tabel berikut. | Penonton;Posisi;Sudut pandang / P;busur besar;60° / Q;busur besar;60° / R;busur kecil;… / S;busur besar;60°
+Q Sudut pandang penonton di busur besar adalah … || 60° || 120° ~ Sudut pusat. || 240° ~ Keliru. || 30° ~ Keliru. || ½ × 120°.
+Q Sudut pandang penonton R di busur kecil adalah … || 120° || 60° ~ Busur besar. || 240° ~ Busur besar. || 180° ~ Keliru. || ½ × 240°.
+Q Besar busur besar AB adalah … || 240° || 120° ~ Busur kecil. || 180° ~ Keliru. || 60° ~ Keliru. || 360° − 120°.
+Q Penonton P, Q, dan S melihat dengan sudut sama karena … || menghadap busur yang sama || duduk sama jauh dari panggung ~ Tidak perlu. || duduk di pusat ~ Tidak. || panggungnya diameter ~ Tidak. || Sifat sudut keliling.
+Q Jika panggung dipasang sepanjang diameter, sudut pandang penonton menjadi … || 90° || 180° ~ Sudut pusat. || 60° ~ Keliru. || 45° ~ Keliru. || Menghadap diameter.
+S Hubungan Sudut Pusat dan Keliling | Siswa mengukur sudut pusat dan sudut keliling yang menghadap busur yang sama pada beberapa lingkaran. Rata-rata hasil pengukuran kelas disajikan dalam grafik berikut. Guru meminta siswa menyimpulkan hubungan keduanya. | G:bar|Sudut keliling hasil ukur rata-rata (derajat)|Pusat 50°,Pusat 90°,Pusat 130°,Pusat 170°|25,45,65,85|derajat
+Q Hubungan yang tampak dari grafik adalah … || sudut keliling = ½ sudut pusat || sudut keliling = 2 × sudut pusat ~ Terbalik. || sudut keliling = sudut pusat − 25° ~ Tidak berlaku umum. || tidak ada hubungan ~ Ada. || 25 = ½ × 50.
+Q Sudut keliling untuk sudut pusat 150° adalah … || 75° || 150° ~ Sudut pusat. || 300° ~ Keliru. || 30° ~ Keliru. || ½ × 150°.
+Q Sudut pusat untuk sudut keliling 40° adalah … || 80° || 20° ~ Terbalik. || 40° ~ Keliru. || 140° ~ Keliru. || 2 × 40°.
+Q Sudut keliling yang menghadap diameter besarnya … || 90° || 180° ~ Sudut pusat. || 45° ~ Keliru. || 360° ~ Keliru. || ½ × 180°.
+Q Sudut keliling 85° pada grafik berasal dari sudut pusat … || 170° || 85° ~ Keliru. || 42,5° ~ Terbalik. || 130° ~ Data lain. || 2 × 85°.
+S Segi Empat Tali Busur | Empat lampu taman diletakkan pada tepi kolam bundar dan membentuk segi empat ABCD. Siswa mengukur beberapa sudut dan menghitung sisanya. Hasil kerja siswa disajikan dalam tabel berikut. | Sudut;Besar / ∠A;112° / ∠B;74° / ∠C;… / ∠D;…
+Q Besar ∠C adalah … || 68° || 112° ~ Sama dengan ∠A. || 106° ~ Itu ∠D. || 78° ~ Keliru. || 180° − 112°.
+Q Besar ∠D adalah … || 106° || 74° ~ Sama dengan ∠B. || 68° ~ Itu ∠C. || 116° ~ Keliru. || 180° − 74°.
+Q Jumlah keempat sudut segi empat ABCD adalah … || 360° || 180° ~ Sepasang sudut. || 540° ~ Segi lima. || 270° ~ Keliru. || Sifat segi empat.
+Q Pasangan sudut yang berjumlah 180° adalah … || ∠A dan ∠C || ∠A dan ∠B ~ Bersebelahan. || ∠B dan ∠C ~ Bersebelahan. || ∠C dan ∠D ~ Bersebelahan. || Sudut berhadapan.
+Q Jika ∠A diubah menjadi 90°, maka ∠C menjadi … || 90° || 112° ~ Nilai lama. || 180° ~ Keliru. || 68° ~ Nilai lama ∠C. || 180° − 90°.
+S Sudut Keliling Sebusur | Guru menggambar lingkaran dengan titik A, B, C, D, dan E. Sudut ∠ACB, ∠ADB, dan ∠AEB menghadap busur AB yang sama, sedangkan O pusat lingkaran. Data sudut yang diketahui disajikan dalam tabel berikut. | Sudut;Besar / ∠AOB;… / ∠ACB;38° / ∠ADB;… / ∠AEB;…
+Q Besar ∠ADB adalah … || 38° || 76° ~ Sudut pusat. || 19° ~ Keliru. || 142° ~ Keliru. || Sebusur dengan ∠ACB.
+Q Besar sudut pusat ∠AOB adalah … || 76° || 38° ~ Sudut keliling. || 19° ~ Keliru. || 152° ~ Keliru. || 2 × 38°.
+Q Jumlah ∠ACB + ∠ADB + ∠AEB adalah … || 114° || 76° ~ Keliru. || 38° ~ Satu sudut. || 180° ~ Keliru. || 3 × 38°.
+Q Besar busur kecil AB adalah … || 76° || 38° ~ Sudut keliling. || 284° ~ Busur besar. || 152° ~ Keliru. || Sama dengan sudut pusat.
+Q Sudut keliling yang menghadap busur besar AB adalah … || 142° || 38° ~ Busur kecil. || 76° ~ Keliru. || 284° ~ Busur besar. || ½ × 284°.
+S Segitiga dalam Setengah Lingkaran | Siswa membuat segitiga ABC dengan AB sebagai diameter lingkaran dan C pada lingkaran. Mereka mengukur sudut-sudut segitiga untuk beberapa posisi titik C. Hasil pengukuran disajikan dalam tabel berikut. | Posisi C;∠A;∠B;∠C / 1;30°;60°;90° / 2;45°;45°;90° / 3;50°;…;90°
+Q Besar ∠B pada posisi 3 adalah … || 40° || 50° ~ Itu ∠A. || 90° ~ Itu ∠C. || 130° ~ Keliru. || 180° − 90° − 50°.
+Q ∠C selalu 90° karena … || sudut keliling menghadap diameter || segitiga selalu sama kaki ~ Tidak. || C berada di pusat ~ Di lingkaran. || ∠A selalu 45° ~ Berubah. || Sifat sudut keliling.
+Q Jumlah ∠A dan ∠B pada setiap posisi adalah … || 90° || 180° ~ Termasuk ∠C. || 45° ~ Keliru. || 60° ~ Keliru. || 180° − 90°.
+Q Segitiga pada posisi 2 termasuk segitiga … || siku-siku sama kaki || sama sisi ~ Ada sudut 90°. || tumpul ~ Tidak ada sudut tumpul. || lancip ~ Ada sudut siku. || 45°, 45°, 90°.
+Q Jika AB = 10 cm dan AC = 6 cm, maka BC = … || 8 cm || 4 cm ~ Dikurangi. || 16 cm ~ Dijumlah. || 12 cm ~ Keliru. || √(100 − 36).
+## 11
+S Potongan Kue Bika | Kue bika berjari-jari 21 cm dipotong menjadi juring dengan sudut pusat berbeda untuk acara kelas. Siswa menghitung panjang busur dan luas setiap potong dengan π = 22/7. Data sudut pusat disajikan dalam tabel berikut. | Potong;Sudut pusat / A;60° / B;90° / C;120° / D;90°
+Q Panjang busur potong C adalah … || 44 cm || 22 cm ~ Potong A. || 33 cm ~ Potong B. || 132 cm ~ Keliling. || ⅓ × 132.
+Q Luas potong A adalah … || 231 cm² || 462 cm² ~ Potong C. || 346,5 cm² ~ Potong B. || 22 cm² ~ Panjang busur. || ⅙ × 1.386.
+Q Luas potong B adalah … || 346,5 cm² || 231 cm² ~ Potong A. || 693 cm² ~ Setengah kue. || 33 cm² ~ Panjang busur. || ¼ × 1.386.
+Q Jumlah sudut pusat keempat potong adalah … || 360° || 300° ~ Hitung kembali. || 180° ~ Keliru. || 420° ~ Keliru. || 60 + 90 + 120 + 90.
+Q Potong C dibanding potong A luasnya … kali || 2 || 3 ~ Keliru. || 1,5 ~ Keliru. || 4 ~ Keliru. || 120° : 60°.
+S Petak Taman Bundar | Taman bundar sekolah berjari-jari 14 meter dibagi menjadi empat petak bunga berbentuk juring. Sudut pusat setiap petak disajikan dalam grafik berikut. Guru meminta siswa menghitung luas setiap petak dengan π = 22/7. | G:bar|Sudut pusat petak taman (derajat)|Melati,Mawar,Anggrek,Kembang sepatu|135,90,90,45|derajat
+Q Luas seluruh taman adalah … || 616 m² || 88 m² ~ Keliling. || 154 m² ~ r = 7. || 196 m² ~ Lupa π. || 22/7 × 196.
+Q Luas petak melati adalah … || 231 m² || 154 m² ~ Petak 90°. || 77 m² ~ Petak 45°. || 308 m² ~ Setengah taman. || ⅜ × 616.
+Q Luas petak kembang sepatu adalah … || 77 m² || 154 m² ~ Petak 90°. || 231 m² ~ Melati. || 45 m² ~ Itu sudut. || ⅛ × 616.
+Q Panjang pagar busur petak mawar adalah … || 22 m || 44 m ~ Setengah keliling. || 11 m ~ Petak 45°. || 154 m ~ Luas. || ¼ × 88.
+Q Petak yang luasnya sama adalah … || mawar dan anggrek || melati dan mawar ~ Berbeda. || anggrek dan kembang sepatu ~ Berbeda. || melati dan kembang sepatu ~ Berbeda. || Sama-sama 90°.
+S Sudut Dalam Jalan Setapak | Dua jalan setapak berupa tali busur berpotongan di dalam taman bundar. Siswa mengukur busur-busur yang diapit sudut perpotongan dan menghitung besar sudutnya. Data pengukuran disajikan dalam tabel berikut. | Perpotongan;Busur 1;Busur 2 / P;70°;90° / Q;100°;40° / R;120°;80° / S;50°;30°
+Q Besar sudut perpotongan P adalah … || 80° || 160° ~ Lupa dibagi 2. || 10° ~ Selisih dibagi 2. || 20° ~ Selisih. || ½(70° + 90°).
+Q Besar sudut perpotongan Q adalah … || 70° || 30° ~ Rumus sudut luar. || 140° ~ Lupa dibagi 2. || 60° ~ Selisih. || ½(100° + 40°).
+Q Besar sudut perpotongan R adalah … || 100° || 20° ~ Rumus sudut luar. || 200° ~ Lupa dibagi 2. || 40° ~ Selisih. || ½(120° + 80°).
+Q Perpotongan dengan sudut terkecil adalah … || S || P ~ 80°. || Q ~ 70°. || R ~ 100°. || ½(50° + 30°) = 40°.
+Q Rumus sudut antara dua tali busur yang berpotongan di dalam lingkaran adalah … || setengah jumlah busur yang diapit || setengah selisih busur ~ Untuk sudut luar. || jumlah busur ~ Lupa dibagi 2. || selisih busur ~ Keliru. || Sudut dalam.
+S Sudut Luar dari Titik Pengamat | Dari titik P di luar lingkaran, dua garis memotong lingkaran dan mengapit busur jauh dan busur dekat. Siswa menghitung sudut di P untuk beberapa keadaan. Data busur disajikan dalam tabel berikut. | Keadaan;Busur jauh;Busur dekat / 1;140°;40° / 2;160°;60° / 3;110°;50° / 4;200°;20°
+Q Sudut di P pada keadaan 1 adalah … || 50° || 90° ~ Rumus sudut dalam. || 100° ~ Lupa dibagi 2. || 180° ~ Keliru. || ½(140° − 40°).
+Q Sudut di P pada keadaan 2 adalah … || 50° || 110° ~ Rumus sudut dalam. || 100° ~ Lupa dibagi 2. || 220° ~ Keliru. || ½(160° − 60°).
+Q Sudut di P pada keadaan 3 adalah … || 30° || 80° ~ Rumus sudut dalam. || 60° ~ Lupa dibagi 2. || 160° ~ Keliru. || ½(110° − 50°).
+Q Sudut di P pada keadaan 4 adalah … || 90° || 110° ~ Rumus sudut dalam. || 180° ~ Lupa dibagi 2. || 220° ~ Keliru. || ½(200° − 20°).
+Q Keadaan yang sudut di P-nya sama adalah … || 1 dan 2 || 2 dan 3 ~ 50° dan 30°. || 3 dan 4 ~ 30° dan 90°. || 1 dan 4 ~ 50° dan 90°. || Keduanya 50°.
+S Tikungan Lintasan Lari | Lintasan lari di lapangan memiliki tikungan berbentuk busur lingkaran berjari-jari 35 meter. Siswa menghitung panjang tikungan untuk beberapa sudut pusat dengan π = 22/7. Hasil perhitungan disajikan dalam grafik berikut. | G:bar|Panjang busur tikungan (meter)|Sudut 36°,Sudut 90°,Sudut 180°|22,55,110|meter
+Q Keliling lingkaran lintasan adalah … || 220 m || 110 m ~ Setengah. || 3.850 m ~ Luas. || 70 m ~ Diameter. || 2 × 22/7 × 35.
+Q Panjang busur untuk sudut pusat 72° adalah … || 44 m || 22 m ~ Sudut 36°. || 55 m ~ Sudut 90°. || 72 m ~ Keliru. || ⅕ × 220.
+Q Panjang busur untuk sudut pusat 270° adalah … || 165 m || 110 m ~ Sudut 180°. || 220 m ~ Satu putaran. || 55 m ~ Sudut 90°. || ¾ × 220.
+Q Sudut pusat untuk tikungan sepanjang 11 meter adalah … || 18° || 36° ~ 22 m. || 9° ~ Keliru. || 11° ~ Keliru. || 11/220 × 360°.
+Q Luas juring dengan sudut pusat 90° pada lintasan ini adalah … || 962,5 m² || 3.850 m² ~ Luas lingkaran. || 55 m² ~ Panjang busur. || 1.925 m² ~ Setengah lingkaran. || ¼ × 3.850.
+## 12
+S Garis Singgung dari Titik Luar | Siswa menggambar lingkaran dengan jari-jari tertentu dan titik P di luarnya. Mereka menghitung panjang garis singgung dari P ke lingkaran. Data jarak OP dan jari-jari disajikan dalam tabel berikut. | Keadaan;OP;Jari-jari / 1;10 cm;6 cm / 2;17 cm;8 cm / 3;25 cm;24 cm / 4;26 cm;10 cm
+Q Panjang garis singgung pada keadaan 1 adalah … || 8 cm || 4 cm ~ Dikurangi langsung. || 16 cm ~ Dijumlah. || 11,7 cm ~ Memakai penjumlahan kuadrat. || √(100 − 36).
+Q Panjang garis singgung pada keadaan 2 adalah … || 15 cm || 9 cm ~ Dikurangi langsung. || 25 cm ~ Dijumlah. || 19 cm ~ Keliru. || √(289 − 64).
+Q Panjang garis singgung pada keadaan 3 adalah … || 7 cm || 1 cm ~ Dikurangi langsung. || 49 cm ~ Dijumlah. || 12 cm ~ Keliru. || √(625 − 576).
+Q Panjang garis singgung pada keadaan 4 adalah … || 24 cm || 16 cm ~ Dikurangi langsung. || 36 cm ~ Dijumlah. || 28 cm ~ Keliru. || √(676 − 100).
+Q Keadaan dengan garis singgung terpanjang adalah … || 4 || 1 ~ 8 cm. || 2 ~ 15 cm. || 3 ~ 7 cm. || 24 cm.
+S Sabuk Tidak Menyilang | Bengkel merakit beberapa mesin dengan dua roda yang dihubungkan sabuk tidak menyilang. Teknisi menghitung panjang bagian lurus sabuk dengan rumus garis singgung persekutuan luar. Data roda disajikan dalam tabel berikut. | Mesin;R;r;d / A;8 cm;3 cm;13 cm / B;10 cm;4 cm;10 cm / C;12 cm;5 cm;25 cm / D;9 cm;9 cm;20 cm
+Q Panjang garis singgung persekutuan luar mesin A adalah … || 12 cm || 13 cm ~ Jarak pusat. || 5 cm ~ Selisih jari-jari. || 10 cm ~ Keliru. || √(169 − 25).
+Q Panjang garis singgung persekutuan luar mesin B adalah … || 8 cm || 6 cm ~ Selisih jari-jari. || 10 cm ~ Jarak pusat. || 14 cm ~ Jumlah jari-jari. || √(100 − 36).
+Q Panjang garis singgung persekutuan luar mesin C adalah … || 24 cm || 7 cm ~ Selisih jari-jari. || 25 cm ~ Jarak pusat. || 17 cm ~ Jumlah jari-jari. || √(625 − 49).
+Q Panjang garis singgung persekutuan luar mesin D adalah … || 20 cm || 18 cm ~ Jumlah jari-jari. || 0 cm ~ Keliru. || 9 cm ~ Jari-jari. || R − r = 0.
+Q Rumus garis singgung persekutuan luar adalah … || √(d² − (R − r)²) || √(d² − (R + r)²) ~ Persekutuan dalam. || √(d² + (R − r)²) ~ Tanda keliru. || d − (R − r) ~ Bukan Pythagoras. || Memakai selisih jari-jari.
+S Sabuk Menyilang | Mesin jahit tua memakai sabuk yang dipasang menyilang agar kedua roda berputar berlawanan arah. Teknisi menghitung panjang bagian lurus sabuk dengan rumus garis singgung persekutuan dalam. Data roda disajikan dalam tabel berikut. | Mesin;R;r;d / P;5 cm;4 cm;15 cm / Q;7 cm;5 cm;20 cm / R;3 cm;2 cm;13 cm / S;6 cm;2 cm;10 cm
+Q Panjang garis singgung persekutuan dalam mesin P adalah … || 12 cm || 9 cm ~ Jumlah jari-jari. || 14,97 cm ~ Memakai selisih. || 15 cm ~ Jarak pusat. || √(225 − 81).
+Q Panjang garis singgung persekutuan dalam mesin Q adalah … || 16 cm || 12 cm ~ Jumlah jari-jari. || 19,9 cm ~ Memakai selisih. || 20 cm ~ Jarak pusat. || √(400 − 144).
+Q Panjang garis singgung persekutuan dalam mesin R adalah … || 12 cm || 5 cm ~ Jumlah jari-jari. || 13 cm ~ Jarak pusat. || 8 cm ~ Keliru. || √(169 − 25).
+Q Panjang garis singgung persekutuan dalam mesin S adalah … || 6 cm || 8 cm ~ Jumlah jari-jari. || 9,2 cm ~ Memakai selisih. || 10 cm ~ Jarak pusat. || √(100 − 64).
+Q Syarat dua lingkaran memiliki garis singgung persekutuan dalam adalah … || d > R + r || d < R − r ~ Lingkaran di dalam. || d = 0 ~ Sepusat. || R = r ~ Tidak syarat. || Lingkaran saling lepas.
+S Perbandingan Hitung dan Ukur | Empat kelompok membuat model sabuk dari karton dan membandingkan panjang garis singgung hasil hitung dengan hasil ukur. Selisih keduanya disajikan dalam grafik berikut. Guru meminta siswa menilai ketelitian. | G:bar|Selisih hasil hitung dan hasil ukur (mm)|Kelompok 1,Kelompok 2,Kelompok 3,Kelompok 4|3,1,6,2|mm
+Q Kelompok dengan pengukuran paling teliti adalah … || kelompok 2 || kelompok 1 ~ 3 mm. || kelompok 3 ~ Paling besar. || kelompok 4 ~ 2 mm. || Selisih 1 mm.
+Q Rata-rata selisih keempat kelompok adalah … || 3 mm || 2 mm ~ Hitung kembali. || 4 mm ~ Hitung kembali. || 12 mm ~ Jumlah. || 12 : 4.
+Q Kelompok yang selisihnya di atas rata-rata adalah … || kelompok 3 || kelompok 1 ~ Sama dengan rata-rata. || kelompok 2 ~ Di bawah. || kelompok 4 ~ Di bawah. || 6 mm.
+Q Penyebab selisih hasil hitung dan ukur yang paling mungkin adalah … || ketidaktelitian mengukur dan memotong karton || rumus Pythagoras salah ~ Rumus benar. || lingkaran tidak memiliki garis singgung ~ Keliru. || jari-jari selalu berubah ~ Keliru. || Kesalahan ukur.
+Q Selisih kelompok 3 dalam sentimeter adalah … || 0,6 cm || 6 cm ~ Satuan keliru. || 0,06 cm ~ Keliru. || 60 cm ~ Keliru. || 6 mm = 0,6 cm.
+S Jalan Menyinggung Bundaran | Sebuah jalan lurus menyinggung bundaran kota berbentuk lingkaran berjari-jari 15 meter. Petugas mengukur jarak dari titik-titik di jalan ke pusat bundaran. Data pengukuran disajikan dalam tabel berikut. | Titik di jalan;Jarak ke pusat / Titik singgung T;15 m / A;17 m / B;25 m / C;39 m
+Q Jarak titik A ke titik singgung T sepanjang jalan adalah … || 8 m || 2 m ~ Dikurangi langsung. || 32 m ~ Dijumlah. || 17 m ~ Jarak ke pusat. || √(289 − 225).
+Q Jarak titik B ke titik singgung T adalah … || 20 m || 10 m ~ Dikurangi langsung. || 40 m ~ Dijumlah. || 25 m ~ Jarak ke pusat. || √(625 − 225).
+Q Jarak titik C ke titik singgung T adalah … || 36 m || 24 m ~ Dikurangi langsung. || 54 m ~ Dijumlah. || 39 m ~ Jarak ke pusat. || √(1.521 − 225).
+Q Jarak titik singgung T ke pusat sama dengan jari-jari karena … || jalan menyentuh bundaran di titik T || T berada di pusat ~ Di tepi. || jalan melalui pusat ~ Tidak. || T sangat jauh ~ Keliru. || Sifat titik singgung.
+Q Sudut antara jalan dan garis dari pusat ke T adalah … || 90° || 45° ~ Keliru. || 180° ~ Keliru. || 60° ~ Keliru. || Garis singgung tegak lurus jari-jari.

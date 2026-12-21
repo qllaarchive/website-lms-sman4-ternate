@@ -1,0 +1,124 @@
+## 5
+S Diskon Toko Seragam | Toko seragam memberi diskon 10% dan potongan tunai Rp10.000 untuk pembelian di atas Rp150.000. Misalkan g(x) = 0,9x dan f(x) = x − 10.000. Siswa menghitung harga akhir beberapa belanjaan dengan dua urutan dalam tabel berikut. | Belanja;(f ∘ g)(x);(g ∘ f)(x) / Rp200.000;Rp170.000;Rp171.000 / Rp300.000;…;Rp261.000 / Rp500.000;Rp440.000;…
+Q Nilai (f ∘ g)(300.000) adalah … || Rp260.000 || Rp261.000 ~ Itu (g ∘ f). || Rp270.000 ~ Belum dipotong. || Rp290.000 ~ Belum didiskon. || 0,9 × 300.000 − 10.000.
+Q Nilai (g ∘ f)(500.000) adalah … || Rp441.000 || Rp440.000 ~ Itu (f ∘ g). || Rp450.000 ~ Belum dipotong. || Rp490.000 ~ Belum didiskon. || 0,9 × 490.000.
+Q Rumus (f ∘ g)(x) adalah … || 0,9x − 10.000 || 0,9x − 9.000 ~ Itu (g ∘ f). || 0,9(x + 10.000) ~ Keliru. || x − 9.000 ~ Keliru. || f(0,9x).
+Q Selisih harga kedua urutan untuk setiap belanjaan adalah … || Rp1.000 || Rp10.000 ~ Itu potongan. || Rp9.000 ~ Keliru. || Rp0 ~ Berbeda. || 0,1 × 10.000.
+Q Urutan yang lebih menguntungkan pembeli adalah … || diskon 10% dahulu, lalu potongan Rp10.000 || potongan dahulu, lalu diskon ~ Lebih mahal Rp1.000. || keduanya sama ~ Berbeda. || tanpa diskon ~ Keliru. || Harga lebih rendah.
+S Mesin Fungsi Aljabar | Guru memberikan f(x) = 2x + 1 dan g(x) = x². Siswa memasukkan beberapa nilai x ke dalam mesin fungsi dua tahap. Hasil perhitungan disajikan dalam tabel berikut. | x;g(x);f(g(x));f(x);g(f(x)) / 1;1;3;3;9 / 2;4;9;5;25 / 3;9;…;7;…
+Q Nilai (f ∘ g)(3) adalah … || 19 || 49 ~ Itu (g ∘ f)(3). || 18 ~ Lupa tambah 1. || 10 ~ Keliru. || 2 × 9 + 1.
+Q Nilai (g ∘ f)(3) adalah … || 49 || 19 ~ Itu (f ∘ g)(3). || 14 ~ Keliru. || 36 ~ Keliru. || 7².
+Q Rumus (f ∘ g)(x) adalah … || 2x² + 1 || (2x + 1)² ~ Itu (g ∘ f). || 2x + 1 ~ Itu f. || 4x² + 1 ~ Keliru. || 2(x²) + 1.
+Q Rumus (g ∘ f)(x) adalah … || 4x² + 4x + 1 || 2x² + 1 ~ Itu (f ∘ g). || 4x² + 1 ~ Kurang suku tengah. || 2x² + 2x + 1 ~ Keliru. || (2x + 1)².
+Q Kesimpulan dari tabel adalah … || komposisi fungsi tidak komutatif || (f ∘ g)(x) selalu sama dengan (g ∘ f)(x) ~ Berbeda. || g dikerjakan terakhir pada f(g(x)) ~ g dahulu. || komposisi selalu menghasilkan fungsi linear ~ Keliru. || Urutan memengaruhi hasil.
+S Produksi Keripik | Satu kilogram singkong menghasilkan 5 bungkus keripik, sehingga g(x) = 5x bungkus untuk x kg singkong. Keuntungan dari b bungkus adalah f(b) = 2.000b − 5.000 rupiah. Data produksi beberapa hari disajikan dalam tabel berikut. | Hari;Singkong (kg);Bungkus;Keuntungan / Senin;4;20;Rp35.000 / Selasa;6;30;… / Rabu;10;50;…
+Q Keuntungan hari Selasa adalah … || Rp55.000 || Rp60.000 ~ Lupa dikurangi. || Rp25.000 ~ Keliru. || Rp30.000 ~ Itu bungkus. || 2.000 × 30 − 5.000.
+Q Model keuntungan dari x kg singkong adalah … || 10.000x − 5.000 || 2.000x − 5.000 ~ Belum dikomposisikan. || 10.000x − 25.000 ~ Keliru. || 5x − 5.000 ~ Keliru. || f(5x).
+Q Keuntungan dari 10 kg singkong adalah … || Rp95.000 || Rp100.000 ~ Lupa dikurangi. || Rp50.000 ~ Itu bungkus. || Rp75.000 ~ Keliru. || 10.000 × 10 − 5.000.
+Q Agar keuntungan Rp75.000, singkong yang diolah adalah … || 8 kg || 7,5 kg ~ Lupa biaya tetap. || 10 kg ~ Keliru. || 40 kg ~ Itu bungkus. || 10.000x − 5.000 = 75.000.
+Q Fungsi yang dikerjakan lebih dahulu dalam model keuntungan adalah … || g, mengubah kilogram menjadi bungkus || f, mengubah bungkus menjadi rupiah ~ Dikerjakan kedua. || keduanya bersamaan ~ Berurutan. || tidak ada ~ Ada urutan. || Fungsi dalam.
+S Memeriksa Rumus Komposisi | Guru memberikan f(x) = 3x − 4 dan g(x) = x + 2. Empat siswa menuliskan rumus (f ∘ g)(x) dan (g ∘ f)(x). Jawaban mereka disajikan dalam tabel berikut untuk diperiksa. | Siswa;(f ∘ g)(x);(g ∘ f)(x) / Arif;3x + 2;3x − 2 / Bela;3x − 2;3x + 2 / Cahya;3x + 6;3x − 4 / Dimas;3x + 2;3x + 2
+Q Jawaban yang benar untuk kedua rumus adalah milik … || Arif || Bela ~ Tertukar. || Cahya ~ Keliru. || Dimas ~ (g ∘ f) keliru. || 3(x + 2) − 4 dan (3x − 4) + 2.
+Q Nilai (f ∘ g)(5) adalah … || 17 || 13 ~ Itu (g ∘ f)(5). || 21 ~ Keliru. || 11 ~ Itu f(5). || 3 × 7 − 4.
+Q Nilai (g ∘ f)(5) adalah … || 13 || 17 ~ Itu (f ∘ g)(5). || 11 ~ Itu f(5). || 7 ~ Itu g(5). || 11 + 2.
+Q Jawaban Bela keliru karena … || kedua rumus tertukar || salah menghitung angka 3 ~ Bukan masalahnya. || tidak memakai substitusi ~ Memakai, tetapi tertukar. || seharusnya hasilnya sama ~ Tidak sama. || Urutan fungsi.
+Q Nilai x yang membuat (f ∘ g)(x) = 20 adalah … || 6 || 7 ~ Hitung kembali. || 18 ~ Keliru. || 22 ~ Keliru. || 3x + 2 = 20.
+S Konversi Berantai | Sebuah resep kue memakai takaran gelas. Satu gelas setara dengan 250 mL, sehingga g(x) = 250x mL untuk x gelas. Untuk menghitung massa santan, dipakai f(v) = 1,04v gram untuk v mL. Data takaran disajikan dalam grafik berikut (data latihan). | G:bar|Volume santan untuk beberapa takaran (mL)|1 gelas,2 gelas,3 gelas,4 gelas|250,500,750,1000|mL
+Q Massa santan untuk 2 gelas adalah … || 520 gram || 500 gram ~ Itu volume. || 260 gram ~ Satu gelas. || 1.040 gram ~ Empat gelas. || 1,04 × 500.
+Q Model massa santan dari x gelas adalah … || 260x gram || 250x gram ~ Itu volume. || 1,04x gram ~ Belum dikomposisikan. || 251,04x gram ~ Keliru. || f(250x).
+Q Massa santan untuk 4 gelas adalah … || 1.040 gram || 1.000 gram ~ Itu volume. || 1.004 gram ~ Keliru. || 260 gram ~ Satu gelas. || 260 × 4.
+Q Banyak gelas untuk 780 gram santan adalah … || 3 gelas || 3,12 gelas ~ Keliru. || 4 gelas ~ Terlalu banyak. || 2 gelas ~ Terlalu sedikit. || 780 : 260.
+Q Model ini merupakan komposisi … || f ∘ g || g ∘ f ~ Urutan terbalik. || f + g ~ Bukan penjumlahan. || f × g ~ Bukan perkalian. || g dahulu, lalu f.
+## 6
+S Tarif Ojek Daring | Aplikasi ojek di Ternate (fiktif) memasang tarif f(x) = 3.000x + 5.000 rupiah untuk perjalanan x kilometer. Beberapa penumpang mencatat tarif yang dibayar dalam tabel berikut. Guru meminta siswa menentukan jarak tempuh dari tarif. | Penumpang;Tarif / A;Rp11.000 / B;Rp20.000 / C;Rp29.000 / D;Rp35.000
+Q Rumus invers tarif ojek adalah … || f⁻¹(x) = (x − 5.000)/3.000 || f⁻¹(x) = (x + 5.000)/3.000 ~ Tanda keliru. || f⁻¹(x) = 3.000x − 5.000 ~ Bukan invers. || f⁻¹(x) = x/3.000 − 5.000 ~ Urutan keliru. || Balik operasi.
+Q Jarak perjalanan penumpang B adalah … || 5 km || 6 km ~ Hitung kembali. || 4 km ~ Hitung kembali. || 15 km ~ Lupa dibagi. || 15.000 : 3.000.
+Q Jarak perjalanan penumpang D adalah … || 10 km || 12 km ~ Hitung kembali. || 9 km ~ Hitung kembali. || 30 km ~ Lupa dibagi. || 30.000 : 3.000.
+Q Penumpang yang menempuh 8 km adalah … || C || A ~ 2 km. || B ~ 5 km. || D ~ 10 km. || (29.000 − 5.000) : 3.000.
+Q Pemeriksaan yang benar untuk invers adalah … || f(f⁻¹(x)) = x || f(f⁻¹(x)) = 0 ~ Keliru. || f⁻¹(x) = f(x) ~ Keliru. || f(x) × f⁻¹(x) = 1 ~ Bukan definisi invers. || Saling membalik.
+S Konversi Suhu Dua Arah | Siswa membuat tabel konversi suhu dengan F = 9/5 C + 32 dan inversnya. Beberapa hasil perhitungan disajikan dalam tabel berikut. Guru meminta siswa memeriksa dan melengkapi tabel. | °C;°F / 0;32 / 15;59 / 37;… / …;140
+Q Suhu tubuh normal 37°C setara dengan … || 98,6°F || 66,6°F ~ Lupa tambah 32. || 99,6°F ~ Hitung kembali. || 105°F ~ Keliru. || 9/5 × 37 + 32.
+Q Rumus invers untuk mengubah °F ke °C adalah … || C = 5/9 (F − 32) || C = 9/5 (F − 32) ~ Pecahan terbalik. || C = 5/9 F − 32 ~ Urutan keliru. || C = F − 32 ~ Kurang dikali. || Balik operasi.
+Q Suhu 140°F setara dengan … || 60°C || 108°C ~ Lupa dikali 5/9. || 77,8°C ~ Hitung kembali. || 50°C ~ Hitung kembali. || 5/9 × 108.
+Q Suhu ketika angka °C dan °F sama adalah … || −40 || 0 ~ 0°C = 32°F. || 40 ~ 40°C = 104°F. || 32 ~ 32°C = 89,6°F. || C = 9/5 C + 32.
+Q Grafik fungsi konversi dan inversnya simetris terhadap … || garis y = x || sumbu X ~ Keliru. || sumbu Y ~ Keliru. || titik (0, 0) ~ Keliru. || Sifat invers.
+S Memeriksa Rumus Invers | Empat siswa menentukan invers fungsi yang diberikan guru. Guru meminta kelas memeriksa jawaban dengan komposisi f(f⁻¹(x)) = x. Jawaban siswa disajikan dalam tabel berikut. | f(x);f⁻¹(x) menurut siswa / 4x − 8;(x + 8)/4 / (x + 3)/2;2x − 3 / 5 − x;x − 5 / x/3 + 1;3x − 3
+Q Jawaban invers yang keliru adalah untuk f(x) = … || 5 − x || 4x − 8 ~ Jawabannya benar. || (x + 3)/2 ~ Jawabannya benar. || x/3 + 1 ~ Jawabannya benar. || Seharusnya 5 − x.
+Q Invers dari f(x) = 5 − x adalah … || 5 − x || x − 5 ~ Tanda keliru. || x + 5 ~ Keliru. || −x − 5 ~ Keliru. || y = 5 − x → x = 5 − y.
+Q Nilai f⁻¹(12) untuk f(x) = 4x − 8 adalah … || 5 || 1 ~ Tanda keliru. || 40 ~ Itu f(12). || 3 ~ Keliru. || (12 + 8) : 4.
+Q Nilai f⁻¹(4) untuk f(x) = x/3 + 1 adalah … || 9 || 3 ~ Lupa kurangi 1. || 12 ~ Keliru. || 2,3 ~ Itu f(4). || 3 × 4 − 3.
+Q Fungsi yang inversnya sama dengan dirinya sendiri adalah … || f(x) = 5 − x || f(x) = 4x − 8 ~ Berbeda. || f(x) = (x + 3)/2 ~ Berbeda. || f(x) = x/3 + 1 ~ Berbeda. || f⁻¹ = f.
+S Tagihan Listrik Sederhana | Sebuah simulasi tagihan listrik (fiktif) menetapkan biaya beban Rp20.000 ditambah Rp1.500 per kWh. Tagihan untuk x kWh adalah f(x) = 1.500x + 20.000. Tagihan lima rumah disajikan dalam grafik berikut dalam ribuan rupiah. | G:bar|Tagihan listrik lima rumah (ribu rupiah)|Rumah A,Rumah B,Rumah C,Rumah D,Rumah E|170,245,320,200,395|ribu rupiah
+Q Pemakaian listrik rumah A adalah … || 100 kWh || 113 kWh ~ Lupa kurangi beban. || 150 kWh ~ Keliru. || 170 kWh ~ Itu tagihan. || (170.000 − 20.000) : 1.500.
+Q Pemakaian listrik rumah C adalah … || 200 kWh || 213 kWh ~ Lupa kurangi beban. || 320 kWh ~ Itu tagihan. || 180 kWh ~ Keliru. || 300.000 : 1.500.
+Q Rumah dengan pemakaian 250 kWh adalah … || E || B ~ 150 kWh. || D ~ 120 kWh. || C ~ 200 kWh. || 1.500 × 250 + 20.000 = 395.000.
+Q Rumus invers tagihan listrik adalah … || f⁻¹(x) = (x − 20.000)/1.500 || f⁻¹(x) = 1.500x − 20.000 ~ Bukan invers. || f⁻¹(x) = (x + 20.000)/1.500 ~ Tanda keliru. || f⁻¹(x) = x/1.500 ~ Lupa beban. || Balik operasi.
+Q Selisih pemakaian rumah E dan rumah B adalah … || 100 kWh || 150 kWh ~ Itu selisih tagihan dalam ribu. || 250 kWh ~ Itu E. || 50 kWh ~ Keliru. || 250 − 150.
+S Fungsi Kuadrat dan Domain | Siswa menyelidiki f(x) = x² untuk menentukan inversnya. Mereka mencatat beberapa pasangan masukan dan keluaran dalam tabel berikut. Guru meminta siswa menjelaskan syarat agar fungsi memiliki invers. | x;−3;−2;0;2;3 / f(x);9;4;0;4;9
+Q Masalah utama f(x) = x² untuk memiliki invers pada semua bilangan real adalah … || dua masukan berbeda menghasilkan keluaran sama || keluarannya negatif ~ Tidak negatif. || tidak memiliki nilai nol ~ Ada. || rumusnya terlalu sederhana ~ Bukan alasan. || Tidak satu-satu.
+Q Agar f(x) = x² memiliki invers, domain dapat dibatasi menjadi … || x ≥ 0 || semua bilangan real ~ Tidak satu-satu. || x = 2 dan x = −2 ~ Keliru. || x ≤ 9 ~ Masih tidak satu-satu. || Bagian kanan saja.
+Q Invers f(x) = x² dengan domain x ≥ 0 adalah … || √x || x² ~ Bukan invers. || x/2 ~ Keliru. || −√x ~ Untuk domain x ≤ 0. || Akar kuadrat.
+Q Nilai f⁻¹(16) dengan domain x ≥ 0 adalah … || 4 || −4 ~ Di luar domain. || 8 ~ Keliru. || 256 ~ Itu f(16). || √16.
+Q Uji yang dipakai untuk mengetahui fungsi satu-satu dari grafiknya adalah uji … || garis mendatar || garis tegak ~ Untuk menguji fungsi. || titik potong sumbu Y ~ Keliru. || luas daerah ~ Keliru. || Garis mendatar memotong sekali.
+## 7
+S Translasi Grafik Kuadrat | Siswa memindahkan grafik y = x² untuk membuat pola hiasan dinding kelas. Persamaan setiap grafik hasil translasi dicatat dalam tabel berikut. Guru meminta kelas menentukan arah pergeseran dan titik puncaknya. | Grafik;Persamaan / P;y = (x − 1)² + 3 / Q;y = (x + 4)² / R;y = x² − 5 / S;y = (x − 2)² − 2
+Q Titik puncak grafik P adalah … || (1, 3) || (−1, 3) ~ Tanda keliru. || (3, 1) ~ Tertukar. || (1, −3) ~ Tanda keliru. || Geser kanan 1, atas 3.
+Q Grafik Q diperoleh dari y = x² dengan menggeser … || 4 satuan ke kiri || 4 satuan ke kanan ~ Tanda keliru. || 4 satuan ke atas ~ Keliru. || 4 satuan ke bawah ~ Keliru. || x + 4.
+Q Titik puncak grafik S adalah … || (2, −2) || (−2, 2) ~ Tanda keliru. || (2, 2) ~ Keliru. || (−2, −2) ~ Keliru. || Geser kanan 2, bawah 2.
+Q Grafik yang titik puncaknya pada sumbu Y adalah … || R || P ~ x = 1. || Q ~ x = −4. || S ~ x = 2. || Puncak (0, −5).
+Q Nilai y pada grafik P untuk x = 3 adalah … || 7 || 13 ~ Keliru. || 4 ~ Lupa tambah 3. || 12 ~ Keliru. || (3 − 1)² + 3.
+S Refleksi Titik | Siswa mencerminkan titik-titik pada grafik terhadap sumbu X dan sumbu Y. Hasil pencerminan dicatat dalam tabel berikut. Guru meminta kelas memeriksa hasil yang keliru. | Titik;Cermin sumbu X;Cermin sumbu Y / (3, 4);(3, −4);(−3, 4) / (−2, 5);(−2, −5);(2, 5) / (1, −6);(−1, −6);(−1, −6) / (0, 2);(0, −2);(0, 2)
+Q Hasil pencerminan yang keliru adalah titik (1, −6) terhadap … || sumbu X || sumbu Y ~ Benar. || keduanya ~ Satu benar. || tidak ada ~ Ada yang keliru. || Seharusnya (1, 6).
+Q Cermin terhadap sumbu X mengubah … || tanda koordinat y || tanda koordinat x ~ Itu sumbu Y. || kedua koordinat ~ Hanya y. || tidak ada ~ Ada perubahan. || (x, y) → (x, −y).
+Q Titik (0, 2) tidak berubah saat dicerminkan terhadap sumbu Y karena … || terletak pada sumbu Y || terletak pada sumbu X ~ Keliru. || koordinatnya positif ~ Bukan alasan. || selalu tetap ~ Keliru. || x = 0.
+Q Jika grafik y = x³ dicerminkan terhadap sumbu X, persamaannya menjadi … || y = −x³ || y = (−x)² ~ Keliru. || y = x³ − 1 ~ Itu translasi. || y = 1/x³ ~ Keliru. || −f(x).
+Q Refleksi y = 2x + 1 terhadap sumbu Y adalah … || y = −2x + 1 || y = −2x − 1 ~ Itu cermin sumbu X lalu Y. || y = 2x − 1 ~ Keliru. || y = 2x + 1 ~ Tidak berubah. || f(−x).
+S Lintasan Air Mancur | Lintasan air dari pancuran taman dimodelkan dengan y = −x² yang ditransformasi. Persamaan lintasan untuk tiga pancuran disajikan dalam tabel berikut. Guru meminta siswa menentukan tinggi maksimum dan posisinya. | Pancuran;Persamaan lintasan / 1;y = −(x − 2)² + 4 / 2;y = −(x − 3)² + 9 / 3;y = −x² + 1
+Q Tinggi maksimum air pancuran 2 adalah … || 9 || 3 ~ Itu posisi x. || 4 ~ Pancuran 1. || 1 ~ Pancuran 3. || Puncak (3, 9).
+Q Posisi mendatar titik tertinggi pancuran 1 adalah … || x = 2 || x = 4 ~ Itu tinggi. || x = −2 ~ Tanda keliru. || x = 0 ~ Pancuran 3. || Puncak (2, 4).
+Q Pancuran 1 menyentuh tanah (y = 0) pada x = 0 dan x = … || 4 || 2 ~ Itu puncak. || 8 ~ Keliru. || −4 ~ Keliru. || (x − 2)² = 4.
+Q Ketiga lintasan terbuka ke bawah karena … || ada tanda negatif di depan bentuk kuadrat || puncaknya di atas sumbu X ~ Bukan alasan. || x dikurangi angka ~ Itu translasi. || ada konstanta positif ~ Bukan alasan. || Refleksi sumbu X.
+Q Lintasan pancuran 3 diperoleh dari y = −x² dengan … || menggeser 1 satuan ke atas || menggeser 1 satuan ke kanan ~ Keliru. || mencerminkan terhadap sumbu Y ~ Keliru. || meregangkan 1 kali ~ Keliru. || f(x) + 1.
+S Nilai Grafik Hasil Transformasi | Grafik f(x) = x² digeser menjadi g(x) = (x + 1)² − 4. Nilai g untuk beberapa x disajikan dalam grafik berikut. Guru meminta siswa membaca sifat grafik g dari data. | G:line|Nilai g(x) = (x + 1)² − 4|x = 1,x = 2,x = 3,x = 4|0,5,12,21|g(x)
+Q Titik puncak grafik g adalah … || (−1, −4) || (1, −4) ~ Tanda keliru. || (−1, 4) ~ Tanda keliru. || (0, 0) ~ Itu grafik awal. || Geser kiri 1, bawah 4.
+Q Nilai g(0) adalah … || −3 || −4 ~ Itu puncak. || 1 ~ Lupa kurangi 4. || 0 ~ Itu g(1). || 1 − 4.
+Q Grafik g memotong sumbu X di x = 1 dan x = … || −3 || 3 ~ Keliru. || −1 ~ Itu puncak. || 4 ~ Keliru. || (x + 1)² = 4.
+Q Nilai g(5) adalah … || 32 || 21 ~ Itu g(4). || 36 ~ Lupa kurangi 4. || 25 ~ Keliru. || 36 − 4.
+Q Sumbu simetri grafik g adalah … || x = −1 || x = 1 ~ Tanda keliru. || x = −4 ~ Itu nilai y puncak. || y = −4 ~ Bukan sumbu simetri. || Melalui puncak.
+S Translasi Fungsi Eksponensial | Siswa menggambar y = 2ˣ dan beberapa hasil transformasinya. Nilai y pada x = 1 untuk setiap grafik dicatat dalam tabel berikut. Guru meminta siswa mencocokkan persamaan dengan transformasinya. | Grafik;Persamaan;Nilai di x = 1 / Awal;y = 2ˣ;2 / A;y = 2ˣ + 3;5 / B;y = 2ˣ⁻²;… / C;y = −2ˣ;−2
+Q Nilai grafik B pada x = 1 adalah … || ½ || 2 ~ Itu grafik awal. || −1 ~ Keliru. || 4 ~ Keliru. || 2⁻¹.
+Q Grafik A diperoleh dengan menggeser y = 2ˣ … || 3 satuan ke atas || 3 satuan ke kanan ~ Keliru. || 3 satuan ke kiri ~ Keliru. || 3 satuan ke bawah ~ Tanda keliru. || f(x) + 3.
+Q Grafik B diperoleh dengan menggeser y = 2ˣ … || 2 satuan ke kanan || 2 satuan ke kiri ~ Tanda keliru. || 2 satuan ke bawah ~ Keliru. || 2 satuan ke atas ~ Keliru. || f(x − 2).
+Q Grafik C merupakan … || refleksi terhadap sumbu X || refleksi terhadap sumbu Y ~ Itu 2⁻ˣ. || translasi ke bawah ~ Keliru. || dilatasi ~ Keliru. || −f(x).
+Q Garis yang didekati grafik A tetapi tidak pernah dipotong adalah … || y = 3 || y = 0 ~ Untuk grafik awal. || x = 3 ~ Keliru. || y = 5 ~ Keliru. || Asimtot ikut naik 3.
+## 8
+S Dilatasi Grafik Kuadrat | Siswa menggambar y = ax² untuk beberapa nilai a dan mencatat nilai y pada x = 3. Hasilnya disajikan dalam tabel berikut. Guru meminta siswa membandingkan bentuk grafik. | Persamaan;y pada x = 3 / y = x²;9 / y = 2x²;18 / y = ⅓x²;3 / y = −x²;−9
+Q Grafik yang paling sempit adalah … || y = 2x² || y = x² ~ Lebih lebar. || y = ⅓x² ~ Paling lebar. || y = −x² ~ Sama lebar dengan y = x². || Nilai a terbesar.
+Q Grafik yang paling lebar adalah … || y = ⅓x² || y = 2x² ~ Paling sempit. || y = x² ~ Lebih sempit. || y = −x² ~ Sama dengan y = x². || Nilai a terkecil.
+Q Grafik y = −x² merupakan … || refleksi y = x² terhadap sumbu X || dilatasi dengan faktor 2 ~ Keliru. || translasi ke bawah ~ Keliru. || refleksi terhadap sumbu Y ~ Tetap sama. || a negatif.
+Q Nilai y pada x = 3 untuk y = 4x² adalah … || 36 || 12 ~ Lupa kuadrat. || 18 ~ Itu 2x². || 81 ~ Keliru. || 4 × 9.
+Q Titik puncak semua grafik dalam tabel adalah … || (0, 0) || (3, 9) ~ Itu titik lain. || (1, a) ~ Keliru. || berbeda-beda ~ Sama. || Dilatasi tidak menggeser puncak.
+S Model Pengguna Aplikasi | Jumlah pengguna aplikasi baca digital sekolah dimodelkan P(t) = 100 × 2ᵗ, dengan t dalam bulan. Nilai model untuk beberapa bulan disajikan dalam grafik berikut. Guru meminta siswa menyusun model untuk keadaan baru. | G:line|Model pengguna P(t) = 100 × 2ᵗ|Bulan 0,Bulan 1,Bulan 2,Bulan 3,Bulan 4|100,200,400,800,1600|pengguna
+Q Jumlah pengguna pada bulan ke-5 menurut model adalah … || 3.200 || 1.700 ~ Aritmetika. || 1.600 ~ Bulan 4. || 6.400 ~ Bulan 6. || 100 × 2⁵.
+Q Model jika setiap saat pengguna menjadi 3 kali lipat adalah … || 300 × 2ᵗ || 100 × 6ᵗ ~ Rasio berubah. || 100 × 2ᵗ + 3 ~ Translasi. || 100 × 2³ᵗ ~ Dilatasi horizontal. || 3P(t).
+Q Model jika aplikasi diluncurkan 2 bulan lebih awal adalah … || 100 × 2ᵗ⁺² || 100 × 2ᵗ⁻² ~ Lebih lambat. || 102 × 2ᵗ ~ Keliru. || 100 × 2ᵗ + 2 ~ Translasi vertikal. || Geser ke kiri.
+Q Nilai 300 × 2ᵗ pada t = 3 adalah … || 2.400 || 800 ~ Model awal. || 1.800 ~ Keliru. || 7.200 ~ Keliru. || 300 × 8.
+Q Jenis model P(t) adalah fungsi … || eksponensial || linear ~ Rasio tetap. || kuadrat ~ Rasio tetap. || konstan ~ Berubah. || Berlipat tetap.
+S Memilih Model dari Data | Guru memberikan empat kelompok data berjarak sama dari pengamatan siswa. Siswa menghitung selisih pertama, selisih kedua, atau rasio untuk menentukan jenis model. Data disajikan dalam tabel berikut. | Data;Nilai / Biaya fotokopi (rupiah);500, 1.000, 1.500, 2.000 / Luas kebun persegi (m²);4, 9, 16, 25 / Jumlah sel;2, 8, 32, 128 / Jarak pengereman (m);2, 8, 18, 32
+Q Data biaya fotokopi cocok dengan model … || linear || kuadrat ~ Selisih pertama tetap. || eksponensial ~ Rasio tidak tetap. || konstan ~ Berubah. || Selisih tetap 500.
+Q Data jumlah sel cocok dengan model … || eksponensial || linear ~ Selisih tidak tetap. || kuadrat ~ Selisih kedua tidak tetap. || konstan ~ Berubah. || Rasio 4.
+Q Selisih kedua data jarak pengereman adalah … || 4 || 6 ~ Itu selisih pertama awal. || 2 ~ Keliru. || 10 ~ Keliru. || 6, 10, 14 → selisih 4.
+Q Model yang cocok untuk jarak pengereman adalah … || y = 2x² || y = 2x ~ Linear. || y = 2ˣ ~ Eksponensial. || y = x² + 1 ~ Tidak cocok. || 2, 8, 18, 32.
+Q Data luas kebun persegi berasal dari sisi 2, 3, 4, 5 meter, sehingga modelnya … || y = x² || y = 2x ~ Linear. || y = 2ˣ ~ Keliru. || y = x + 2 ~ Keliru. || Luas persegi.
+S Dilatasi Horizontal | Siswa menyelidiki grafik y = f(bx) untuk f(x) = x². Titik pada grafik f dan pada grafik hasil dilatasi dicatat dalam tabel berikut. Guru meminta siswa menjelaskan perubahan koordinat. | Titik pada y = x²;Titik pada y = (3x)² / (3, 9);(1, 9) / (6, 36);(2, 36) / (−3, 9);(−1, 9)
+Q Rumus y = (3x)² dapat ditulis … || y = 9x² || y = 3x² ~ Lupa kuadrat 3. || y = x² + 3 ~ Translasi. || y = 6x² ~ Keliru. || 3² = 9.
+Q Pada y = f(3x), koordinat x setiap titik … || dibagi 3 || dikali 3 ~ Terbalik. || ditambah 3 ~ Translasi. || tidak berubah ~ Berubah. || (3, 9) → (1, 9).
+Q Grafik y = f(3x) dibanding y = f(x) tampak … || menyusut horizontal || meregang horizontal ~ Terbalik. || bergeser ke kanan ~ Keliru. || terbalik ~ Keliru. || b > 1.
+Q Titik (12, 144) pada y = x² berpindah ke … pada y = (3x)² || (4, 144) || (36, 144) ~ Dikali. || (12, 432) ~ Keliru. || (4, 48) ~ Keliru. || x dibagi 3.
+Q Pada y = f(½x), grafik … || meregang horizontal dua kali || menyusut horizontal ~ Terbalik. || meregang vertikal ~ Keliru. || bergeser ke kiri ~ Keliru. || b < 1.
+S Model Biaya Pentas Seni | Panitia pentas seni memodelkan biaya sewa sound system dengan B(x) = 50.000x + 200.000 rupiah untuk x jam. Panitia menyusun model baru untuk beberapa perubahan keadaan. Data biaya awal disajikan dalam grafik berikut dalam ribuan rupiah. | G:line|Biaya sewa sound system (ribu rupiah)|1 jam,2 jam,3 jam,4 jam|250,300,350,400|ribu rupiah
+Q Biaya sewa 6 jam menurut model awal adalah … || Rp500.000 || Rp450.000 ~ Lima jam. || Rp300.000 ~ Lupa biaya tetap. || Rp1.200.000 ~ Keliru. || 50.000 × 6 + 200.000.
+Q Jika semua harga naik dua kali lipat, model biaya menjadi … || 2B(x) = 100.000x + 400.000 || B(2x) = 100.000x + 200.000 ~ Itu dilatasi horizontal. || B(x) + 2 ~ Keliru. || B(x − 2) ~ Keliru. || Dilatasi vertikal.
+Q Jika ada tambahan biaya angkut tetap Rp75.000, model biaya menjadi … || B(x) + 75.000 || B(x + 75.000) ~ Keliru. || 75.000B(x) ~ Keliru. || B(x) − 75.000 ~ Tanda keliru. || Translasi vertikal.
+Q Biaya 4 jam dengan model 2B(x) adalah … || Rp800.000 || Rp400.000 ~ Model awal. || Rp600.000 ~ Keliru. || Rp1.000.000 ~ Keliru. || 2 × 400.000.
+Q Jenis fungsi model biaya sewa adalah … || linear || kuadrat ~ Selisih pertama tetap. || eksponensial ~ Rasio tidak tetap. || konstan ~ Berubah. || Bertambah 50.000 per jam.

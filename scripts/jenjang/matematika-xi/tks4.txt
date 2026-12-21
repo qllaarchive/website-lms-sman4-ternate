@@ -1,0 +1,83 @@
+## uts-2
+C Translasi Parabola | Siswa memindahkan grafik y = x² dengan aplikasi grafik untuk membuat logo kelas. Setiap persamaan hasil translasi dicatat dalam tabel berikut. Guru meminta kelas menentukan titik puncak setiap grafik. | Grafik;Persamaan / A;y = (x − 2)² + 1 / B;y = (x + 3)² − 2 / C;y = x² + 4 / D;y = (x − 5)²
+P Titik puncak grafik B adalah … || (−3, −2) || (3, −2) || (−3, 2) || (3, 2) || Geser kiri 3, bawah 2.
+K Pernyataan yang benar adalah … || *Grafik A berpuncak di (2, 1) || *Grafik C diperoleh dengan geser 4 ke atas || *Grafik D berpuncak di (5, 0) || Grafik B berpuncak di (3, −2) || Grafik C digeser 4 ke kanan || Membaca persamaan.
+C Refleksi pada Lintasan | Kelompok merancang lintasan bola dalam gim dengan mencerminkan y = x² dan menggesernya. Persamaan setiap lintasan disajikan dalam tabel berikut. Guru meminta siswa menentukan arah bukaan dan puncaknya. | Lintasan;Persamaan / 1;y = −x² / 2;y = −(x − 2)² + 6 / 3;y = −x² + 9
+P Titik puncak lintasan 2 adalah … || (2, 6) || (−2, 6) || (2, −6) || (6, 2) || Geser kanan 2, atas 6.
+G Tentukan Benar atau Salah. || Ketiga lintasan terbuka ke bawah =B ;; Lintasan 3 memotong sumbu X di x = 9 =S || Di x = −3 dan x = 3.
+C Nilai Fungsi Hasil Transformasi | Grafik f(x) = x² dicerminkan terhadap sumbu X lalu digeser 8 satuan ke atas sehingga g(x) = −x² + 8. Nilai g untuk beberapa x disajikan dalam grafik berikut. Guru meminta siswa membaca nilai terbesarnya. | G:line|Nilai g(x) = −x² + 8|x = 0,x = 1,x = 2|8,7,4|g(x)
+P Nilai terbesar g(x) adalah … || 8 || 7 || 4 || 0 || Puncak di x = 0.
+G Tentukan Benar atau Salah. || Nilai g(2) sama dengan nilai g(−2) =B ;; Nilai g(3) adalah 17 =S || g(3) = −1.
+C Model Eksponensial yang Digeser | Jumlah pengunjung situs sekolah dimodelkan P(t) = 50 × 3ᵗ, dengan t dalam pekan. Siswa membuat model baru untuk beberapa keadaan. Model dan keadaannya disajikan dalam tabel berikut. | Keadaan;Model baru / Situs dibuka 1 pekan lebih lambat;50 × 3ᵗ⁻¹ / Pengunjung dua kali lipat;100 × 3ᵗ / Ditambah 20 pengunjung tetap;50 × 3ᵗ + 20 / Dicerminkan terhadap sumbu X;50 × 3ᵗ
+P Model yang keliru adalah untuk keadaan … || dicerminkan terhadap sumbu X || dibuka 1 pekan lebih lambat || pengunjung dua kali lipat || ditambah 20 pengunjung || Seharusnya −50 × 3ᵗ.
+G Tentukan Benar atau Salah. || Nilai P(2) adalah 450 =B ;; Model 100 × 3ᵗ merupakan translasi horizontal =S || Dilatasi vertikal.
+C Dilatasi dan Lebar Grafik | Siswa membandingkan grafik y = ax² untuk beberapa nilai a dengan aplikasi grafik. Nilai y pada x = 2 dicatat untuk setiap grafik. Data disajikan dalam grafik berikut untuk dibandingkan. | G:bar|Nilai y pada x = 2 untuk y = ax²|a = ¼,a = ½,a = 1,a = 2,a = 3|1,2,4,8,12|y
+P Grafik yang paling lebar adalah untuk a = … || ¼ || 3 || 2 || 1 || Nilai y naik paling lambat.
+G Tentukan Benar atau Salah. || Makin besar a positif, makin sempit grafik =B ;; Nilai y pada x = 2 untuk a = 3 adalah 6 =S || 3 × 4 = 12.
+C Apotema Meja Bundar | Tukang kayu memasang papan penguat lurus di bawah meja bundar. Ia mencatat jari-jari meja, panjang papan sebagai tali busur, dan jarak papan ke pusat. Data disajikan dalam tabel berikut. | Meja;Jari-jari;Tali busur;Apotema / A;25 cm;40 cm;15 cm / B;17 cm;30 cm;… / C;10 cm;12 cm;8 cm
+P Apotema meja B adalah … || 8 cm || 15 cm || 12 cm || 13 cm || √(289 − 225).
+G Tentukan Benar atau Salah. || Apotema meja A dihitung dengan √(25² − 20²) =B ;; Apotema meja C dihitung dengan √(10² + 6²) =S || Dikurangi, bukan ditambah.
+C Unsur Lingkaran pada Jam | Siswa mengamati jam dinding berbentuk lingkaran dengan jari-jari 14 cm. Mereka menuliskan unsur lingkaran yang tampak pada jam. Hasil pengamatan disajikan dalam tabel berikut. | Bagian jam;Unsur lingkaran / Jarum dari pusat ke angka 12;jari-jari / Garis dari angka 12 ke angka 6;diameter / Daerah antara jarum jam 12 dan jam 3;juring / Garis dari angka 1 ke angka 3;apotema
+P Penamaan unsur yang keliru adalah … || garis dari angka 1 ke angka 3 || jarum dari pusat ke angka 12 || garis dari angka 12 ke angka 6 || daerah antara jam 12 dan jam 3 || Seharusnya tali busur.
+G Tentukan Benar atau Salah. || Juring antara jam 12 dan jam 3 memiliki sudut pusat 90° =B ;; Diameter jam adalah 14 cm =S || 28 cm.
+C Keliling dan Luas Lingkaran | Siswa menghitung keliling dan luas tiga piring berbeda dengan π = 22/7. Hasil perhitungan dicatat dalam tabel berikut. Guru meminta kelas memeriksa hasil yang keliru. | Piring;Jari-jari;Keliling;Luas / A;7 cm;44 cm;154 cm² / B;10,5 cm;66 cm;346,5 cm² / C;14 cm;88 cm;308 cm²
+P Hasil luas yang keliru adalah piring … || C || A || B || semuanya benar || Seharusnya 616 cm².
+G Tentukan Benar atau Salah. || Keliling piring B adalah 66 cm =B ;; Luas lingkaran dihitung dengan 2πr =S || πr².
+## uas-2
+C Sudut Pusat dan Keliling | Siswa menghitung sudut keliling yang menghadap busur yang sama dengan sudut pusat tertentu. Hasil perhitungan dicatat dalam tabel berikut. Guru meminta kelas memeriksa jawaban yang keliru. | Sudut pusat;Sudut keliling menurut siswa / 70°;35° / 130°;65° / 90°;180° / 180°;90°
+P Jawaban yang keliru adalah untuk sudut pusat … || 90° || 70° || 130° || 180° || Seharusnya 45°.
+K Pernyataan yang benar adalah … || *Sudut keliling yang menghadap diameter 90° || *Sudut keliling setengah sudut pusat sebusur || *Sudut keliling yang menghadap busur sama besarnya sama || Sudut keliling dua kali sudut pusat || Sudut keliling selalu 90° || Hubungan sudut.
+C Segi Empat Tali Busur Taman | Empat lampu taman diletakkan pada tepi kolam bundar dan membentuk segi empat PQRS. Siswa mengukur dua sudut dan menghitung sudut lainnya. Hasil kerja siswa disajikan dalam tabel berikut. | Sudut;Besar / ∠P;98° / ∠Q;75° / ∠R;… / ∠S;…
+P Besar ∠R adalah … || 82° || 98° || 105° || 75° || 180° − 98°.
+G Tentukan Benar atau Salah. || Besar ∠S adalah 105° =B ;; ∠P dan ∠Q berjumlah 180° =S || 173°.
+C Potongan Kue Ulang Tahun | Kue ulang tahun berjari-jari 14 cm dipotong menjadi juring dengan sudut pusat berbeda untuk tamu dan panitia. Siswa menghitung luas setiap potong dengan π = 22/7. Data disajikan dalam grafik berikut. | G:bar|Luas potongan kue (cm²)|Potong 90°,Potong 60°,Potong 45°,Potong 30°|154,102.67,77,51.33|cm²
+P Luas potongan 45° adalah … || 77 cm² || 154 cm² || 51,3 cm² || 102,7 cm² || ⅛ × 616.
+G Tentukan Benar atau Salah. || Luas potongan 90° dua kali luas potongan 45° =B ;; Luas seluruh kue adalah 308 cm² =S || 616 cm².
+C Panjang Busur Lintasan | Lintasan lari di lapangan sekolah memiliki tikungan berbentuk busur lingkaran berjari-jari 35 meter. Siswa menghitung panjang tikungan untuk beberapa sudut pusat dengan π = 22/7. Hasil perhitungan disajikan dalam tabel berikut. | Sudut pusat;Panjang busur / 180°;110 m / 90°;55 m / 60°;… / 36°;22 m
+P Panjang busur untuk sudut pusat 60° adalah … || 36⅔ m || 55 m || 110 m || 22 m || ⅙ × 220.
+G Tentukan Benar atau Salah. || Keliling lingkaran lintasan adalah 220 m =B ;; Panjang busur tidak bergantung pada sudut pusat =S || Sebanding sudut pusat.
+C Sudut Dalam dan Sudut Luar | Siswa menghitung sudut antara dua garis yang berpotongan di dalam atau di luar lingkaran. Busur yang diapit setiap sudut dicatat dalam tabel berikut. Guru meminta kelas memeriksa hasilnya. | Letak perpotongan;Busur;Sudut menurut siswa / Di dalam;60° dan 100°;80° / Di dalam;40° dan 80°;60° / Di luar;130° dan 50°;40° / Di luar;110° dan 30°;70°
+P Hasil yang keliru adalah perpotongan … || di luar dengan busur 110° dan 30° || di dalam dengan busur 60° dan 100° || di dalam dengan busur 40° dan 80° || di luar dengan busur 130° dan 50° || Seharusnya 40°.
+K Pernyataan yang benar adalah … || *Sudut dalam memakai setengah jumlah busur || *Sudut luar memakai setengah selisih busur || *Sudut luar untuk busur 130° dan 50° adalah 40° || Sudut dalam memakai selisih busur || Sudut luar untuk busur 110° dan 30° adalah 70° || Rumus sudut.
+C Garis Singgung dari Menara | Dari puncak menara P, seorang petugas melihat tepi tangki air berbentuk lingkaran dengan jari-jari 9 meter. Jarak P ke pusat tangki adalah 15 meter. Data dan langkah perhitungan disajikan dalam tabel berikut. | Unsur;Nilai / OP;15 m / Jari-jari;9 m / Garis singgung;√(15² − 9²)
+P Panjang garis singgung dari P adalah … || 12 m || 6 m || 24 m || 17 m || √(225 − 81).
+G Tentukan Benar atau Salah. || Jari-jari tegak lurus garis singgung di titik singgung =B ;; Panjang garis singgung lebih dari 15 meter =S || 12 meter.
+C Sabuk Dua Roda | Siswa merancang model mesin dengan dua roda. Mereka menghitung bagian lurus sabuk untuk pemasangan tidak menyilang dan menyilang. Data roda disajikan dalam tabel berikut. Guru meminta siswa memeriksa hasil. | Pemasangan;R;r;d;Garis singgung / Tidak menyilang;9 cm;4 cm;13 cm;12 cm / Menyilang;5 cm;3 cm;10 cm;…
+P Panjang bagian lurus sabuk yang menyilang adalah … || 6 cm || 8 cm || 10 cm || 4 cm || √(100 − 64).
+G Tentukan Benar atau Salah. || Pemasangan tidak menyilang memakai selisih jari-jari =B ;; Pemasangan menyilang memakai selisih jari-jari =S || Memakai jumlah.
+C Desain Logo Lingkaran | Kelompok merancang logo kelas dari lingkaran berjari-jari 7 cm yang dibagi menjadi beberapa juring berwarna. Sudut pusat setiap warna disajikan dalam grafik berikut. Guru meminta siswa menghitung luas setiap warna dengan π = 22/7. | G:bar|Sudut pusat warna logo (derajat)|Biru,Kuning,Merah,Hijau|180,90,45,45|derajat
+P Luas bagian biru adalah … || 77 cm² || 154 cm² || 38,5 cm² || 19,25 cm² || ½ × 154.
+G Tentukan Benar atau Salah. || Luas bagian merah sama dengan luas bagian hijau =B ;; Luas bagian kuning adalah 77 cm² =S || 38,5 cm².
+## rem-uts-2
+C Arah Translasi | Siswa remedial menentukan arah translasi dari persamaan grafik hasil geser y = x². Guru mencatat jawaban siswa dalam tabel berikut. Kelas memeriksa jawaban yang keliru bersama guru. | Persamaan;Arah menurut siswa / y = x² + 2;2 ke atas / y = (x − 4)²;4 ke kiri / y = x² − 1;1 ke bawah / y = (x + 3)²;3 ke kiri
+P Jawaban yang keliru adalah untuk persamaan … || y = (x − 4)² || y = x² + 2 || y = x² − 1 || y = (x + 3)² || Seharusnya 4 ke kanan.
+G Tentukan Benar atau Salah. || y = x² − 1 digeser 1 satuan ke bawah =B ;; y = (x + 3)² digeser 3 satuan ke kanan =S || Ke kiri.
+C Refleksi Titik | Siswa remedial mencerminkan titik terhadap sumbu X dan sumbu Y. Guru mencatat hasil pencerminan dalam tabel berikut. Siswa diminta menemukan hasil yang keliru bersama pasangannya. | Titik;Cermin sumbu X;Cermin sumbu Y / (2, 5);(2, −5);(−2, 5) / (−1, 3);(−1, −3);(1, 3) / (4, −2);(−4, −2);(−4, −2)
+P Hasil yang keliru adalah pencerminan titik (4, −2) terhadap … || sumbu X || sumbu Y || keduanya benar || tidak ada || Seharusnya (4, 2).
+G Tentukan Benar atau Salah. || Cermin sumbu Y mengubah tanda koordinat x =B ;; Cermin sumbu X mengubah tanda koordinat x =S || Mengubah tanda y.
+C Diameter dan Jari-jari | Siswa remedial menghitung diameter atau jari-jari benda berbentuk lingkaran. Guru mencatat hasil perhitungan dalam tabel berikut. Kelas memeriksa hasil yang keliru dengan rumus d = 2r. | Benda;Diketahui;Jawaban siswa / Piring;r = 12 cm;d = 24 cm / Roda;d = 60 cm;r = 30 cm / Tampah;r = 18 cm;d = 9 cm / Jam;d = 28 cm;r = 14 cm
+P Jawaban yang keliru adalah untuk benda … || tampah || piring || roda || jam || Seharusnya d = 36 cm.
+G Tentukan Benar atau Salah. || Diameter dua kali jari-jari =B ;; Jari-jari dua kali diameter =S || Setengahnya.
+C Apotema Sederhana | Siswa remedial menghitung apotema dengan teorema Pythagoras dari jari-jari dan setengah tali busur. Guru mencatat hasil perhitungan dalam tabel berikut. Kelas memeriksa hasil yang keliru. | Jari-jari;Tali busur;Apotema menurut siswa / 5 cm;8 cm;3 cm / 13 cm;10 cm;12 cm / 10 cm;12 cm;6 cm
+P Hasil apotema yang keliru adalah untuk jari-jari … || 10 cm || 5 cm || 13 cm || semuanya benar || Seharusnya 8 cm.
+G Tentukan Benar atau Salah. || Apotema tegak lurus tali busur =B ;; Apotema dihitung dengan √(r² + (½t)²) =S || Dikurangi.
+## rem-uas-2
+C Sudut Keliling Sederhana | Siswa remedial menghitung sudut keliling dari sudut pusat yang menghadap busur yang sama. Guru mencatat jawaban siswa dalam tabel berikut. Kelas memeriksa jawaban yang keliru bersama guru. | Sudut pusat;Sudut keliling menurut siswa / 60°;30° / 100°;50° / 160°;320°
+P Jawaban yang keliru adalah untuk sudut pusat … || 160° || 60° || 100° || semuanya benar || Seharusnya 80°.
+G Tentukan Benar atau Salah. || Sudut keliling setengah sudut pusat =B ;; Sudut keliling dua kali sudut pusat =S || Setengahnya.
+C Luas Juring Sederhana | Siswa remedial menghitung luas juring pada lingkaran berjari-jari 7 cm dengan π = 22/7. Guru mencatat hasil perhitungan dalam tabel berikut. Kelas memeriksa hasil yang keliru bersama. | Sudut pusat;Luas juring menurut siswa / 360°;154 cm² / 180°;77 cm² / 90°;38,5 cm² / 45°;77 cm²
+P Hasil yang keliru adalah untuk sudut pusat … || 45° || 360° || 180° || 90° || Seharusnya 19,25 cm².
+G Tentukan Benar atau Salah. || Luas juring 180° setengah luas lingkaran =B ;; Luas juring tidak bergantung pada sudut pusat =S || Sebanding.
+C Panjang Busur Sederhana | Siswa remedial menghitung panjang busur pada lingkaran berjari-jari 14 cm dengan π = 22/7. Guru mencatat hasil perhitungan dalam tabel berikut. Kelas memeriksa hasil yang keliru bersama. | Sudut pusat;Panjang busur menurut siswa / 360°;88 cm / 180°;44 cm / 90°;11 cm
+P Hasil yang keliru adalah untuk sudut pusat … || 90° || 360° || 180° || semuanya benar || Seharusnya 22 cm.
+G Tentukan Benar atau Salah. || Keliling lingkaran berjari-jari 14 cm adalah 88 cm =B ;; Panjang busur 90° adalah setengah keliling =S || Seperempat.
+C Garis Singgung Sederhana | Siswa remedial menghitung panjang garis singgung dari titik di luar lingkaran. Guru mencatat hasil perhitungan dalam tabel berikut. Kelas memeriksa hasil yang keliru dengan teorema Pythagoras. | OP;Jari-jari;Garis singgung menurut siswa / 5 cm;3 cm;4 cm / 10 cm;6 cm;8 cm / 13 cm;5 cm;18 cm
+P Hasil yang keliru adalah untuk OP = … || 13 cm || 5 cm || 10 cm || semuanya benar || Seharusnya 12 cm.
+G Tentukan Benar atau Salah. || Garis singgung dihitung dengan √(OP² − r²) =B ;; Garis singgung dihitung dengan OP + r =S || Teorema Pythagoras.
+## enr-2
+C Rancangan Taman Berpetak | Siswa pengayaan merancang taman bundar berjari-jari 21 meter dengan petak juring dan kolam lingkaran di tengah berjari-jari 7 meter. Luas setiap bagian dihitung dengan π = 22/7 dan disajikan dalam tabel berikut. | Bagian;Luas / Seluruh taman;1.386 m² / Kolam tengah;154 m² / Area tanam;…
+P Luas area tanam (taman dikurangi kolam) adalah … || 1.232 m² || 1.540 m² || 1.386 m² || 1.200 m² || 1.386 − 154.
+K Pernyataan yang benar adalah … || *Jika area tanam dibagi 4 juring sama besar, setiap petak 308 m² || *Luas taman 9 kali luas kolam || *Jari-jari taman 3 kali jari-jari kolam || Luas taman 3 kali luas kolam || Setiap petak dari 4 juring luasnya 346,5 m² || 1.232 : 4 = 308.
+C Transformasi Pembentuk Motif | Siswa pengayaan membuat motif dari grafik y = x² yang ditransformasi berkali-kali. Titik puncak setiap grafik disajikan dalam grafik berikut sebagai koordinat y. Guru meminta siswa menemukan pola persamaan. | G:bar|Koordinat y titik puncak motif|Grafik 1,Grafik 2,Grafik 3,Grafik 4|0,2,4,6|y
+P Jika setiap grafik digeser 2 satuan ke atas dari grafik sebelumnya, persamaan grafik 4 adalah … || y = x² + 6 || y = x² + 4 || y = (x − 6)² || y = 6x² || Puncak (0, 6).
+G Tentukan Benar atau Salah. || Pola puncak membentuk barisan aritmetika dengan beda 2 =B ;; Grafik 3 merupakan dilatasi dari grafik 1 =S || Translasi vertikal.

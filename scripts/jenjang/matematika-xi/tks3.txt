@@ -1,0 +1,83 @@
+## uts-1
+C Panen Cengkih Bertahap | Seorang petani di Ternate mencatat hasil panen cengkih harian pada musim panen. Hari pertama 12 kg, dan setiap hari bertambah 3 kg karena makin banyak bunga yang siap petik. Catatan beberapa hari pertama disajikan dalam tabel berikut. | Hari ke-;Hasil panen (kg) / 1;12 / 2;15 / 3;18 / 4;21
+P Hasil panen pada hari ke-10 adalah … || 39 kg || 42 kg || 36 kg || 30 kg || 12 + 9 × 3.
+K Pernyataan yang benar adalah … || *Total panen 10 hari pertama adalah 255 kg || *Rumus suku ke-n adalah Un = 3n + 9 || *Hasil panen membentuk barisan aritmetika || Total panen 10 hari adalah 390 kg || Hasil panen berlipat dua setiap hari || S10 = 5 × (12 + 39).
+C Kursi Lapangan Upacara | Panitia menyusun kursi tamu berbentuk setengah lingkaran berundak. Baris pertama 30 kursi dan setiap baris bertambah 5 kursi. Panitia ingin mengetahui jumlah kursi yang diperlukan untuk 8 baris. | Baris ke-;Banyak kursi / 1;30 / 2;35 / 3;40 / 8;…
+P Banyak kursi pada baris ke-8 adalah … || 65 || 70 || 60 || 40 || 30 + 7 × 5.
+G Tentukan Benar atau Salah. || Jumlah kursi 8 baris adalah 380 =B ;; Beda barisan banyak kursi adalah 30 =S || Beda 5.
+C Penyebaran Informasi | Pengumuman lomba disebarkan secara berantai. Setiap siswa yang menerima pengumuman meneruskannya kepada 2 siswa lain pada hari berikutnya. Jumlah penerima baru setiap hari disajikan dalam grafik berikut. | G:line|Penerima baru pengumuman per hari|Hari 1,Hari 2,Hari 3,Hari 4,Hari 5|3,6,12,24,48|siswa
+P Penerima baru pada hari ke-7 adalah … || 192 || 96 || 384 || 54 || 3 × 2⁶.
+K Pernyataan yang benar adalah … || *Total penerima selama 5 hari adalah 93 siswa || *Rasio barisan adalah 2 || *Penerima baru tumbuh makin cepat || Penerima baru bertambah 3 setiap hari || Total penerima 5 hari adalah 48 || 3(2⁵ − 1).
+C Pantulan Bola Voli | Bola voli dijatuhkan dari ketinggian 27 meter di gedung olahraga untuk percobaan. Setiap pantulan mencapai ⅔ tinggi sebelumnya. Siswa mencatat tinggi beberapa pantulan dalam tabel berikut. | Pantulan ke-;Tinggi (m) / 0;27 / 1;18 / 2;12 / 3;…
+P Tinggi pantulan ke-3 adalah … || 8 m || 6 m || 9 m || 4 m || 12 × ⅔.
+G Tentukan Benar atau Salah. || Barisan tinggi pantulan memiliki rasio ⅔ =B ;; Tinggi pantulan berkurang 9 meter setiap kali =S || Selisihnya 9, 6, 4.
+C Tabungan Pendidikan | Pak Rahman menabung Rp5.000.000 untuk biaya kuliah anaknya. Ia membandingkan bunga tunggal 8% per tahun di koperasi dan bunga majemuk 8% per tahun di bank. Nilai tabungan setelah 2 tahun disajikan dalam tabel berikut. | Tempat;Setelah 1 tahun;Setelah 2 tahun / Koperasi;Rp5.400.000;Rp5.800.000 / Bank;Rp5.400.000;…
+P Nilai tabungan di bank setelah 2 tahun adalah … || Rp5.832.000 || Rp5.800.000 || Rp5.864.000 || Rp5.400.000 || 5.000.000 × 1,08².
+G Tentukan Benar atau Salah. || Selisih kedua tabungan setelah 2 tahun adalah Rp32.000 =B ;; Bunga tunggal per tahun di koperasi adalah Rp800.000 =S || Rp400.000.
+C Grafik Dua Jenis Bunga | Siswa menggambar grafik nilai tabungan Rp1.000.000 dengan bunga 20% per tahun selama 4 tahun. Nilai tabungan bunga majemuk disajikan dalam grafik berikut dalam ribuan rupiah. Guru meminta siswa membandingkannya dengan bunga tunggal. | G:line|Nilai tabungan bunga majemuk 20% (ribu rupiah)|Tahun 0,Tahun 1,Tahun 2,Tahun 3,Tahun 4|1000,1200,1440,1728,2073.6|ribu rupiah
+P Nilai tabungan bunga tunggal 20% setelah 4 tahun adalah … || Rp1.800.000 || Rp2.073.600 || Rp1.200.000 || Rp2.000.000 || 1.000.000 + 4 × 200.000.
+K Pernyataan yang benar adalah … || *Setelah 4 tahun, bunga majemuk unggul Rp273.600 || *Grafik bunga majemuk makin curam || *Nilai bunga majemuk tahun ke-3 adalah Rp1.728.000 || Grafik bunga tunggal melengkung ke atas || Kedua jenis bunga selalu sama || 2.073.600 − 1.800.000.
+C Suku Pertama dan Beda | Guru memberikan informasi tentang barisan aritmetika: U4 = 17 dan U9 = 37. Empat siswa menghitung suku pertama dan beda. Jawaban mereka disajikan dalam tabel berikut. | Siswa;Beda;Suku pertama / Ani;4;5 / Budi;5;2 / Cici;4;1 / Dodi;20;−43
+P Jawaban yang benar adalah milik … || Ani || Budi || Cici || Dodi || 5b = 20, a = 17 − 12.
+G Tentukan Benar atau Salah. || U15 barisan tersebut adalah 61 =B ;; Beda dihitung dengan (37 − 17) : 4 =S || Dibagi 5.
+C Deret Geometri Tabungan | Rafi menabung di celengan Rp1.000 pada hari pertama dan menggandakan tabungannya setiap hari selama 8 hari. Guru meminta siswa menghitung total tabungan Rafi. Rincian beberapa hari disajikan dalam tabel berikut. | Hari ke-;Setoran / 1;Rp1.000 / 2;Rp2.000 / 3;Rp4.000 / 8;…
+P Setoran Rafi pada hari ke-8 adalah … || Rp128.000 || Rp256.000 || Rp64.000 || Rp16.000 || 1.000 × 2⁷.
+G Tentukan Benar atau Salah. || Total tabungan Rafi selama 8 hari adalah Rp255.000 =B ;; Pola setoran Rafi adalah barisan aritmetika =S || Barisan geometri.
+## uas-1
+C Anuitas Pinjaman Usaha | Ibu Nur meminjam Rp10.000.000 untuk usaha katering dengan bunga 1% per bulan selama 12 bulan. Anuitasnya Rp888.488 per bulan (dibulatkan). Tabel dua bulan pertama disajikan berikut. | Bulan;Bunga;Angsuran pokok;Sisa utang / 1;Rp100.000;Rp788.488;Rp9.211.512 / 2;Rp92.115;Rp796.373;…
+P Sisa utang setelah bulan kedua adalah … || Rp8.415.139 || Rp8.423.024 || Rp9.119.397 || Rp8.411.512 || 9.211.512 − 796.373.
+K Pernyataan yang benar adalah … || *Bunga bulan kedua dihitung dari sisa utang Rp9.211.512 || *Total pembayaran 12 bulan sekitar Rp10.661.856 || *Bagian bunga makin kecil setiap bulan || Bunga setiap bulan tetap Rp100.000 || Angsuran pokok makin kecil setiap bulan || 12 × 888.488.
+C Lama Pinjaman dan Total Bunga | Ibu Nur menyimulasikan pinjaman Rp10.000.000 berbunga 1% per bulan dengan lama berbeda. Total bunga setiap pilihan disajikan dalam grafik berikut dalam ribuan rupiah (dibulatkan). Ia ingin memilih lama pinjaman yang bijak. | G:bar|Total bunga pinjaman Rp10 juta bunga 1% (ribu rupiah)|12 bulan,24 bulan,36 bulan|662,1298,1957|ribu rupiah
+P Pilihan dengan total bunga paling kecil adalah … || 12 bulan || 24 bulan || 36 bulan || semuanya sama || Rp662 ribu.
+G Tentukan Benar atau Salah. || Makin lama pinjaman, makin besar total bunga =B ;; Total bunga 36 bulan tepat tiga kali total bunga 12 bulan =S || 1.957 tidak sama dengan 1.986.
+C Promo Dua Tahap | Toko sepatu memberi diskon 20% lalu potongan Rp20.000 untuk pembelian di atas Rp200.000. Misalkan g(x) = 0,8x dan f(x) = x − 20.000. Siswa menghitung harga akhir beberapa sepatu dalam tabel berikut. | Harga awal;(f ∘ g)(x);(g ∘ f)(x) / Rp250.000;Rp180.000;Rp184.000 / Rp300.000;Rp220.000;… / Rp400.000;Rp300.000;Rp304.000
+P Nilai (g ∘ f)(300.000) adalah … || Rp224.000 || Rp220.000 || Rp240.000 || Rp216.000 || 0,8 × 280.000.
+G Tentukan Benar atau Salah. || Diskon persen lebih dulu selalu lebih murah Rp4.000 pada promo ini =B ;; (f ∘ g)(x) = 0,8x − 16.000 =S || 0,8x − 20.000.
+C Komposisi Aljabar | Guru memberikan f(x) = 3x + 2 dan g(x) = x² − 1. Empat siswa menuliskan rumus (f ∘ g)(x). Jawaban mereka disajikan dalam tabel berikut untuk diperiksa bersama. | Siswa;Jawaban / Eka;3x² − 1 / Fani;3x² + 1 / Gilang;9x² + 12x + 3 / Hana;3x² − 3
+P Jawaban yang benar adalah milik … || Eka || Fani || Gilang || Hana || 3(x² − 1) + 2.
+G Tentukan Benar atau Salah. || Jawaban Gilang merupakan rumus (g ∘ f)(x) =B ;; Nilai (f ∘ g)(2) adalah 13 =S || 3 × 3 + 2 = 11.
+C Invers Tarif Air | PDAM sebuah kota (fiktif) menetapkan tagihan Rp15.000 biaya beban ditambah Rp4.000 per meter kubik. Tagihan untuk x meter kubik adalah f(x) = 4.000x + 15.000. Beberapa tagihan pelanggan disajikan dalam tabel berikut. | Pelanggan;Tagihan / A;Rp55.000 / B;Rp71.000 / C;Rp95.000 / D;Rp35.000
+P Pemakaian air pelanggan C adalah … || 20 m³ || 25 m³ || 19 m³ || 23 m³ || (95.000 − 15.000) : 4.000.
+G Tentukan Benar atau Salah. || Rumus invers tagihan adalah (x − 15.000)/4.000 =B ;; Pelanggan D memakai 8 m³ =S || 5 m³.
+C Memeriksa Invers dengan Grafik | Grafik fungsi linear f(x) = 2x − 4 digambar untuk x = 2 sampai x = 6. Nilai f(x) disajikan dalam grafik berikut. Siswa diminta menentukan nilai invers dan rumusnya. | G:line|Nilai f(x) = 2x − 4|x = 2,x = 3,x = 4,x = 6|0,2,4,8|f(x)
+P Nilai f⁻¹(8) adalah … || 6 || 12 || 2 || 4 || f(6) = 8.
+G Tentukan Benar atau Salah. || f⁻¹(x) = (x + 4)/2 =B ;; f⁻¹(0) = −4 =S || f⁻¹(0) = 2.
+C Pinjaman atau Menabung | Doni ingin membeli laptop seharga Rp6.000.000. Pilihan A: meminjam dengan anuitas Rp533.093 selama 12 bulan. Pilihan B: menabung Rp500.000 per bulan selama 12 bulan tanpa bunga, lalu membeli tunai. Rincian disajikan dalam tabel berikut. | Pilihan;Pembayaran per bulan;Lama;Total keluar / A;Rp533.093;12 bulan;… / B;Rp500.000;12 bulan;Rp6.000.000
+P Total pembayaran pilihan A adalah sekitar … || Rp6.397.116 || Rp6.000.000 || Rp6.533.093 || Rp5.330.930 || 12 × 533.093.
+G Tentukan Benar atau Salah. || Pilihan B lebih hemat sekitar Rp397.000 =B ;; Pilihan A membuat laptop diperoleh lebih lambat =S || A diperoleh lebih cepat.
+C Model Pertumbuhan dan Bunga | Siswa membandingkan tiga barisan dari kehidupan sehari-hari. Mereka menentukan jenis barisan dan rumus suku ke-n. Data disajikan dalam tabel berikut untuk dianalisis bersama. | Situasi;Suku-suku / Tabungan bertambah tetap;100, 150, 200, 250 / Bunga majemuk 10%;100, 110, 121, 133,1 / Penurunan harga ponsel 20% per tahun;100, 80, 64, 51,2
+P Rumus suku ke-n situasi penurunan harga ponsel adalah … || 100 × 0,8ⁿ⁻¹ || 100 − 20(n − 1) || 100 × 1,2ⁿ⁻¹ || 80n || Rasio 0,8.
+K Pernyataan yang benar adalah … || *Tabungan bertambah tetap membentuk barisan aritmetika || *Bunga majemuk 10% memiliki rasio 1,1 || *Penurunan harga ponsel termasuk peluruhan || Ketiga situasi membentuk barisan aritmetika || Penurunan harga ponsel memiliki rasio 1,2 || Jenis barisan.
+## rem-uts-1
+C Beda Barisan | Siswa remedial menentukan beda empat barisan aritmetika. Guru memeriksa jawaban dan mencatatnya dalam tabel berikut. Siswa diminta menemukan jawaban yang keliru lalu memperbaikinya. | Barisan;Beda menurut siswa / 2, 5, 8, 11;3 / 10, 7, 4, 1;3 / 6, 12, 18, 24;6 / 1, 1,5, 2, 2,5;0,5
+P Beda yang keliru adalah untuk barisan … || 10, 7, 4, 1 || 2, 5, 8, 11 || 6, 12, 18, 24 || 1, 1,5, 2, 2,5 || Seharusnya −3.
+G Tentukan Benar atau Salah. || Barisan yang menurun memiliki beda negatif =B ;; Beda dihitung dari suku pertama dikurangi suku kedua =S || U2 − U1.
+C Suku ke-n Sederhana | Siswa remedial menghitung suku ke-10 barisan aritmetika dengan rumus Un = a + (n − 1)b. Guru mencatat langkah dan hasil dalam tabel berikut. Kelas memeriksa hasil yang keliru bersama. | a;b;U10 menurut siswa / 3;2;21 / 5;4;41 / 10;5;60 / 1;3;28
+P Hasil yang keliru adalah untuk a = … || 10 || 3 || 5 || 1 || 10 + 9 × 5 = 55.
+G Tentukan Benar atau Salah. || Untuk a = 3 dan b = 2, U10 = 21 =B ;; Rumus suku ke-n aritmetika adalah a + nb =S || a + (n − 1)b.
+C Rasio Barisan | Siswa remedial menentukan rasio barisan geometri. Guru mencatat jawaban siswa dalam tabel berikut untuk diperiksa bersama. Siswa diminta menemukan rasio yang keliru dan alasannya. | Barisan;Rasio menurut siswa / 2, 6, 18;3 / 5, 10, 20;2 / 64, 16, 4;4 / 1, 10, 100;10
+P Rasio yang keliru adalah untuk barisan … || 64, 16, 4 || 2, 6, 18 || 5, 10, 20 || 1, 10, 100 || Seharusnya ¼.
+G Tentukan Benar atau Salah. || Rasio dihitung dengan membagi suku dengan suku sebelumnya =B ;; Barisan 64, 16, 4 termasuk pertumbuhan =S || Peluruhan.
+C Bunga Tunggal Sederhana | Siswa remedial menghitung bunga tunggal per tahun dari beberapa tabungan. Guru mencatat hasil perhitungan siswa dalam tabel berikut. Kelas memeriksa hasil yang keliru. | Modal;Suku bunga;Bunga per tahun / Rp1.000.000;5%;Rp50.000 / Rp2.000.000;10%;Rp200.000 / Rp3.000.000;4%;Rp12.000 / Rp500.000;8%;Rp40.000
+P Hasil yang keliru adalah untuk modal … || Rp3.000.000 || Rp1.000.000 || Rp2.000.000 || Rp500.000 || Seharusnya Rp120.000.
+G Tentukan Benar atau Salah. || Bunga tunggal dihitung dari modal awal =B ;; Bunga tunggal 10% dari Rp2.000.000 selama 2 tahun adalah Rp200.000 =S || Rp400.000.
+## rem-uas-1
+C Nilai Bunga Majemuk | Siswa remedial menghitung nilai tabungan Rp1.000.000 berbunga majemuk 10% per tahun. Guru mencatat hasil perhitungan dalam tabel berikut. Siswa diminta menemukan hasil yang keliru. | Tahun ke-;Nilai menurut siswa / 1;Rp1.100.000 / 2;Rp1.200.000 / 3;Rp1.331.000
+P Nilai yang keliru adalah pada tahun ke- … || 2 || 1 || 3 || semuanya benar || Seharusnya Rp1.210.000.
+G Tentukan Benar atau Salah. || Bunga majemuk dihitung dari modal ditambah bunga sebelumnya =B ;; Nilai bunga majemuk bertambah tetap setiap tahun =S || Makin besar.
+C Angsuran Pokok | Siswa remedial menghitung angsuran pokok dari anuitas dan bunga. Guru mencatat hasil perhitungan dalam tabel berikut. Siswa diminta memeriksa hasil yang keliru bersama pasangannya. | Anuitas;Bunga;Angsuran pokok / Rp500.000;Rp80.000;Rp420.000 / Rp900.000;Rp100.000;Rp800.000 / Rp1.000.000;Rp150.000;Rp1.150.000
+P Hasil angsuran pokok yang keliru adalah untuk anuitas … || Rp1.000.000 || Rp500.000 || Rp900.000 || semuanya benar || Seharusnya Rp850.000.
+G Tentukan Benar atau Salah. || Angsuran pokok sama dengan anuitas dikurangi bunga =B ;; Angsuran pokok sama dengan anuitas ditambah bunga =S || Dikurangi.
+C Nilai Komposisi | Siswa remedial menghitung nilai fungsi komposisi untuk f(x) = x + 5 dan g(x) = 2x. Guru mencatat jawaban siswa dalam tabel berikut. Kelas memeriksa jawaban yang keliru bersama guru. | Bentuk;Jawaban siswa / (f ∘ g)(3);11 / (g ∘ f)(3);16 / (f ∘ g)(0);5 / (g ∘ f)(0);5
+P Jawaban yang keliru adalah … || (g ∘ f)(0) || (f ∘ g)(3) || (g ∘ f)(3) || (f ∘ g)(0) || Seharusnya 10.
+G Tentukan Benar atau Salah. || Pada (g ∘ f)(x), fungsi f dikerjakan lebih dulu =B ;; (f ∘ g)(3) dan (g ∘ f)(3) bernilai sama =S || 11 dan 16.
+C Invers Sederhana | Siswa remedial menentukan invers fungsi linear sederhana. Guru mencatat jawaban siswa dalam tabel berikut. Kelas memeriksa jawaban yang keliru dengan membalik operasi satu per satu. | f(x);f⁻¹(x) menurut siswa / x + 6;x − 6 / 4x;x/4 / x − 9;x − 9 / 3x + 3;(x − 3)/3
+P Jawaban invers yang keliru adalah untuk f(x) = … || x − 9 || x + 6 || 4x || 3x + 3 || Seharusnya x + 9.
+G Tentukan Benar atau Salah. || Invers dari 3x + 3 adalah (x − 3)/3 =B ;; Invers dari 4x adalah 4x =S || x/4.
+## enr-1
+C Rencana Investasi Rutin | Siswa pengayaan menyimulasikan setoran Rp1.000.000 setiap awal tahun selama 3 tahun dengan bunga majemuk 10% per tahun. Nilai setiap setoran pada akhir tahun ke-3 dihitung dan disajikan dalam tabel berikut. | Setoran;Lama berbunga;Nilai akhir tahun ke-3 / Tahun 1;3 tahun;Rp1.331.000 / Tahun 2;2 tahun;Rp1.210.000 / Tahun 3;1 tahun;Rp1.100.000
+P Total nilai investasi pada akhir tahun ke-3 adalah … || Rp3.641.000 || Rp3.000.000 || Rp3.300.000 || Rp3.310.000 || Deret geometri 1.100.000 + 1.210.000 + 1.331.000.
+K Pernyataan yang benar adalah … || *Nilai setoran membentuk barisan geometri dengan rasio 1,1 || *Hasil investasi lebih besar Rp641.000 daripada total setoran || *Setoran yang lebih awal berbunga lebih lama || Total investasi sama dengan Rp3.000.000 || Setoran tahun 3 berbunga 3 tahun || Deret geometri dalam investasi.
+C Komposisi dan Invers | Siswa pengayaan menyelidiki f(x) = 2x + 1 dan g(x) = (x − 1)/2. Nilai komposisi untuk beberapa x disajikan dalam grafik berikut. Guru meminta siswa menyimpulkan hubungan kedua fungsi. | G:line|Nilai (f ∘ g)(x) untuk beberapa x|x = 1,x = 3,x = 5,x = 7|1,3,5,7|(f ∘ g)(x)
+P Kesimpulan yang tepat dari grafik adalah … || g merupakan invers dari f || g sama dengan f || f ∘ g selalu bernilai 1 || f dan g tidak berhubungan || (f ∘ g)(x) = x.
+G Tentukan Benar atau Salah. || (g ∘ f)(x) juga sama dengan x =B ;; Grafik (f ∘ g)(x) adalah garis y = 2x =S || Garis y = x.

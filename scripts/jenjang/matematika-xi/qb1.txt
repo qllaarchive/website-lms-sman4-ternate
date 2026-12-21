@@ -1,0 +1,124 @@
+## 1
+S Kursi Aula Sekolah | Aula SMA Negeri 4 Kota Ternate menyusun kursi untuk acara wisuda. Baris pertama berisi 20 kursi dan setiap baris berikutnya bertambah 2 kursi. Panitia mencatat banyak kursi beberapa baris dalam tabel berikut. | Baris ke-;Banyak kursi / 1;20 / 2;22 / 3;24 / 4;26
+Q Beda barisan banyak kursi adalah … || 2 || 20 ~ Itu suku pertama. || 22 ~ Itu U2. || 4 ~ Selisih dua baris. || 22 − 20.
+Q Banyak kursi pada baris ke-10 adalah … || 38 || 40 ~ Memakai 20 + 10 × 2. || 36 ~ Hitung kembali. || 30 ~ Hitung kembali. || 20 + 9 × 2.
+Q Rumus suku ke-n barisan tersebut adalah … || Un = 2n + 18 || Un = 20n + 2 ~ Terbalik. || Un = 2n + 20 ~ Tanpa (n − 1). || Un = 18n + 2 ~ Keliru. || 20 + (n − 1)2.
+Q Jumlah kursi 10 baris pertama adalah … || 290 || 380 ~ Hitung kembali. || 200 ~ Tanpa beda. || 300 ~ Hitung kembali. || 5 × (20 + 38).
+Q Baris yang berisi 50 kursi adalah baris ke- … || 16 || 15 ~ Hitung kembali. || 25 ~ Hitung kembali. || 17 ~ Hitung kembali. || 2n + 18 = 50.
+S Tabungan Kelas Bertahap | Bendahara kelas mencatat setoran tabungan kelas setiap pekan untuk kegiatan akhir tahun. Setoran pekan pertama Rp30.000 dan selalu bertambah tetap. Setoran lima pekan pertama disajikan dalam grafik berikut dalam ribuan rupiah. | G:bar|Setoran tabungan kelas per pekan (ribu rupiah)|Pekan 1,Pekan 2,Pekan 3,Pekan 4,Pekan 5|30,35,40,45,50|ribu rupiah
+Q Pertambahan setoran setiap pekan adalah … || Rp5.000 || Rp30.000 ~ Itu U1. || Rp10.000 ~ Selisih dua pekan. || Rp35.000 ~ Itu U2. || 35 − 30.
+Q Setoran pada pekan ke-12 adalah … || Rp85.000 || Rp90.000 ~ Memakai n, bukan n − 1. || Rp80.000 ~ Hitung kembali. || Rp60.000 ~ Hitung kembali. || 30.000 + 11 × 5.000.
+Q Total setoran lima pekan pertama adalah … || Rp200.000 || Rp150.000 ~ Tanpa pertambahan. || Rp250.000 ~ Hitung kembali. || Rp50.000 ~ Itu U5. || 30 + 35 + 40 + 45 + 50.
+Q Total setoran 12 pekan pertama adalah … || Rp690.000 || Rp720.000 ~ Hitung kembali. || Rp360.000 ~ Tanpa pertambahan. || Rp1.020.000 ~ Hitung kembali. || 6 × (30.000 + 85.000).
+Q Jika target dana Rp690.000, target tercapai pada pekan ke- … || 12 || 10 ~ Belum cukup. || 14 ~ Melebihi. || 23 ~ Keliru. || Sesuai S12.
+S Stok Air Mineral Koperasi | Koperasi sekolah memiliki 240 botol air mineral di awal pekan. Setiap hari terjual tetap 18 botol tanpa tambahan stok. Petugas mencatat sisa stok pada akhir beberapa hari dalam tabel berikut. | Akhir hari ke-;Sisa stok (botol) / 1;222 / 2;204 / 3;186 / 4;168
+Q Beda barisan sisa stok adalah … || −18 || 18 ~ Tanda keliru. || 222 ~ Itu U1. || −240 ~ Keliru. || Stok berkurang.
+Q Sisa stok pada akhir hari ke-8 adalah … || 96 botol || 114 botol ~ Hitung kembali. || 78 botol ~ Hitung kembali. || 144 botol ~ Hitung kembali. || 240 − 8 × 18.
+Q Rumus sisa stok pada akhir hari ke-n adalah … || 240 − 18n || 222 − 18n ~ Hitung kembali. || 240 + 18n ~ Tanda keliru. || 18n − 240 ~ Terbalik. || Stok awal dikurangi pemakaian.
+Q Stok tersisa kurang dari 50 botol untuk pertama kali pada akhir hari ke- … || 11 || 10 ~ Masih 60. || 13 ~ Terlalu jauh. || 12 ~ Sudah di bawah 50 sejak hari 11. || 240 − 18 × 11 = 42.
+Q Banyak botol yang terjual selama 10 hari adalah … || 180 botol || 240 botol ~ Itu stok awal. || 60 botol ~ Itu sisa. || 162 botol ~ Hitung kembali. || 10 × 18.
+S Menemukan Barisan dari Dua Suku | Guru memberi tantangan: suatu barisan aritmetika memiliki U5 = 23 dan U12 = 51. Siswa diminta menentukan unsur-unsur barisan itu. Langkah pertama salah satu siswa disajikan dalam tabel berikut. | Langkah;Hasil / U12 − U5;51 − 23 = 28 / 7b;28 / b;… / a = U5 − 4b;…
+Q Beda barisan tersebut adalah … || 4 || 7 ~ Itu banyak langkah. || 28 ~ Itu selisih suku. || 5 ~ Hitung kembali. || 28 : 7.
+Q Suku pertama barisan tersebut adalah … || 7 || 3 ~ Hitung kembali. || 23 ~ Itu U5. || 11 ~ Hitung kembali. || 23 − 16.
+Q Suku ke-20 barisan tersebut adalah … || 83 || 87 ~ Hitung kembali. || 80 ~ Hitung kembali. || 79 ~ Hitung kembali. || 7 + 19 × 4.
+Q Jumlah 20 suku pertama barisan tersebut adalah … || 900 || 830 ~ Hitung kembali. || 1.800 ~ Lupa dibagi 2. || 860 ~ Hitung kembali. || 10 × (7 + 83).
+Q Bilangan 99 merupakan suku ke- … || 24 || 25 ~ Hitung kembali. || 23 ~ Hitung kembali. || bukan suku barisan ~ Termasuk. || 4n + 3 = 99.
+S Membandingkan Dua Pola Tabungan | Dua siswa membuat rencana tabungan. Lala menabung Rp10.000 di bulan pertama dan bertambah Rp4.000 setiap bulan, sedangkan Miko menabung tetap Rp25.000 setiap bulan. Rencana tiga bulan pertama disajikan dalam tabel berikut. | Bulan;Lala;Miko / 1;Rp10.000;Rp25.000 / 2;Rp14.000;Rp25.000 / 3;Rp18.000;Rp25.000
+Q Setoran Lala pada bulan ke-6 adalah … || Rp30.000 || Rp34.000 ~ Memakai n. || Rp26.000 ~ Hitung kembali. || Rp24.000 ~ Hitung kembali. || 10.000 + 5 × 4.000.
+Q Total tabungan Miko selama 6 bulan adalah … || Rp150.000 || Rp125.000 ~ Lima bulan. || Rp175.000 ~ Tujuh bulan. || Rp25.000 ~ Satu bulan. || 6 × 25.000.
+Q Total tabungan Lala selama 6 bulan adalah … || Rp120.000 || Rp150.000 ~ Itu Miko. || Rp180.000 ~ Hitung kembali. || Rp90.000 ~ Hitung kembali. || 3 × (10.000 + 30.000).
+Q Setoran Lala melebihi setoran Miko mulai bulan ke- … || 5 || 4 ~ Masih Rp22.000. || 6 ~ Sudah lebih sejak bulan 5. || 3 ~ Masih Rp18.000. || Rp26.000 > Rp25.000.
+Q Pernyataan yang tepat tentang kedua pola adalah … || setoran Lala barisan aritmetika dengan beda 4.000, setoran Miko barisan konstan || keduanya barisan geometri ~ Keliru. || setoran Miko bertambah tetap 25.000 ~ Setoran tetap. || setoran Lala berlipat dua ~ Bertambah tetap. || Jenis barisan.
+## 2
+S Pertumbuhan Ragi Roti | Dalam praktikum membuat roti, jumlah sel ragi dalam sampel adonan diamati setiap jam. Jumlah sel berlipat tiga setiap jam. Data hasil pengamatan disajikan dalam grafik berikut (data latihan). | G:line|Jumlah sel ragi dalam sampel (data latihan)|Jam 0,Jam 1,Jam 2,Jam 3|20,60,180,540|sel
+Q Rasio pertumbuhan sel ragi adalah … || 3 || 40 ~ Itu selisih pertama. || 20 ~ Itu suku awal. || 2 ~ Hitung kembali. || 60 : 20.
+Q Jumlah sel ragi pada jam ke-5 adalah … || 4.860 || 1.620 ~ Itu jam 4. || 14.580 ~ Itu jam 6. || 2.700 ~ Hitung kembali. || 20 × 3⁵.
+Q Rumus jumlah sel pada jam ke-t adalah … || 20 × 3ᵗ || 3 × 20ᵗ ~ Terbalik. || 20 + 3t ~ Aritmetika. || 60 × 3ᵗ ~ Suku awal keliru. || Mulai dari jam 0.
+Q Pertumbuhan dari jam 2 ke jam 3 adalah … || 360 sel || 180 sel ~ Itu jam 2. || 540 sel ~ Itu jam 3. || 120 sel ~ Itu jam 1 ke 2. || 540 − 180.
+Q Jenis pertumbuhan sel ragi adalah … || geometri karena rasionya tetap || aritmetika karena selisihnya tetap ~ Selisih tidak tetap. || konstan ~ Bertambah. || peluruhan ~ Rasio lebih dari 1. || Rasio 3.
+S Penyusutan Harga Laptop | Harga laptop baru Rp8.000.000 dan nilainya menyusut 25% setiap tahun. Siswa mencatat nilai laptop pada awal beberapa tahun pertama dalam tabel berikut. Guru meminta mereka menentukan pola penyusutan. | Tahun ke-;Nilai laptop / 0;Rp8.000.000 / 1;Rp6.000.000 / 2;Rp4.500.000 / 3;…
+Q Rasio penyusutan nilai laptop adalah … || 0,75 || 0,25 ~ Itu persentase susut. || 1,25 ~ Bertambah. || 2.000.000 ~ Itu selisih. || Sisa 75%.
+Q Nilai laptop setelah 3 tahun adalah … || Rp3.375.000 || Rp3.000.000 ~ Mengurangi tetap. || Rp2.000.000 ~ Keliru. || Rp3.500.000 ~ Hitung kembali. || 4.500.000 × 0,75.
+Q Penyusutan dari tahun 1 ke tahun 2 adalah … || Rp1.500.000 || Rp2.000.000 ~ Tahun 0 ke 1. || Rp1.125.000 ~ Tahun 2 ke 3. || Rp4.500.000 ~ Nilai tahun 2. || 6.000.000 − 4.500.000.
+Q Rumus nilai laptop setelah n tahun adalah … || 8.000.000 × 0,75ⁿ || 8.000.000 × 0,25ⁿ ~ Itu bagian yang susut. || 8.000.000 − 2.000.000n ~ Aritmetika. || 8.000.000 × 1,25ⁿ ~ Pertumbuhan. || Sisa 75% per tahun.
+Q Pola nilai laptop termasuk … || peluruhan geometri || pertumbuhan geometri ~ Nilai turun. || barisan aritmetika ~ Selisih tidak tetap. || barisan konstan ~ Berubah. || 0 < r < 1.
+S Pesan Berantai Kegiatan Bersih Pantai | Panitia kegiatan bersih Pantai Sulamadaha mengirim undangan berantai. Hari pertama 4 orang menerima pesan, lalu setiap penerima meneruskan kepada 2 orang baru keesokan harinya. Penerima baru setiap hari disajikan dalam tabel berikut. | Hari ke-;Penerima baru / 1;4 / 2;8 / 3;16 / 4;32
+Q Rasio barisan penerima baru adalah … || 2 || 4 ~ Itu suku pertama. || 8 ~ Itu U2. || 16 ~ Itu U3. || 8 : 4.
+Q Penerima baru pada hari ke-6 adalah … || 128 || 64 ~ Hari ke-5. || 256 ~ Hari ke-7. || 48 ~ Aritmetika. || 4 × 2⁵.
+Q Total penerima selama 6 hari adalah … || 252 || 128 ~ Hanya hari 6. || 256 ~ Hitung kembali. || 124 ~ Lima hari. || 4(2⁶ − 1).
+Q Rumus penerima baru pada hari ke-n adalah … || 4 × 2ⁿ⁻¹ || 2 × 4ⁿ⁻¹ ~ Terbalik. || 4n ~ Aritmetika. || 2ⁿ ~ Suku awal keliru. || a = 4, r = 2.
+Q Hari pertama ketika penerima baru melebihi 500 orang adalah hari ke- … || 8 || 7 ~ Masih 256. || 9 ~ Sudah lebih sejak hari 8. || 6 ~ Masih 128. || U8 = 512.
+S Jenis Barisan dari Data | Guru memberikan lima barisan dari berbagai situasi. Siswa diminta menentukan apakah setiap barisan aritmetika, geometri, atau bukan keduanya. Barisan-barisan itu disajikan dalam tabel berikut. | Barisan;Suku-suku / A;5, 15, 45, 135 / B;5, 15, 25, 35 / C;400, 200, 100, 50 / D;2, 6, 12, 20 / E;1, 1, 1, 1
+Q Barisan yang termasuk barisan aritmetika adalah … || B || A ~ Rasio 3. || C ~ Rasio ½. || D ~ Selisih tidak tetap. || Selisih tetap 10.
+Q Barisan yang termasuk peluruhan geometri adalah … || C || A ~ Pertumbuhan. || B ~ Aritmetika. || E ~ Konstan. || Rasio ½.
+Q Barisan yang bukan aritmetika dan bukan geometri adalah … || D || A ~ Geometri. || B ~ Aritmetika. || C ~ Geometri. || Selisih 4, 6, 8.
+Q Suku berikutnya barisan A adalah … || 405 || 145 ~ Aritmetika. || 270 ~ Dikali 2. || 225 ~ Hitung kembali. || 135 × 3.
+Q Barisan E dapat dipandang sebagai … || aritmetika dengan beda 0 dan geometri dengan rasio 1 || bukan barisan ~ Tetap barisan. || geometri dengan rasio 0 ~ Rasio 1. || aritmetika dengan beda 1 ~ Beda 0. || Barisan konstan.
+S Hadiah Tetap atau Berlipat | Seorang kakak menawarkan dua pilihan hadiah selama 10 hari kepada adiknya. Pilihan A memberi Rp10.000 setiap hari. Pilihan B memberi Rp100 pada hari pertama lalu dua kali lipat setiap hari. Rincian beberapa hari disajikan dalam tabel berikut. | Hari ke-;Pilihan A;Pilihan B / 1;Rp10.000;Rp100 / 2;Rp10.000;Rp200 / 3;Rp10.000;Rp400 / 10;Rp10.000;…
+Q Hadiah pilihan B pada hari ke-10 adalah … || Rp51.200 || Rp102.400 ~ Hari ke-11. || Rp25.600 ~ Hari ke-9. || Rp1.000 ~ Aritmetika. || 100 × 2⁹.
+Q Total hadiah pilihan A selama 10 hari adalah … || Rp100.000 || Rp10.000 ~ Satu hari. || Rp102.300 ~ Itu pilihan B. || Rp110.000 ~ Hitung kembali. || 10 × 10.000.
+Q Total hadiah pilihan B selama 10 hari adalah … || Rp102.300 || Rp51.200 ~ Hanya hari 10. || Rp102.400 ~ Lupa dikurangi. || Rp100.000 ~ Itu pilihan A. || 100(2¹⁰ − 1).
+Q Hadiah harian pilihan B pertama kali melebihi pilihan A pada hari ke- … || 8 || 7 ~ Masih Rp6.400. || 9 ~ Sudah sejak hari 8. || 10 ~ Sudah sejak hari 8. || Rp12.800 > Rp10.000.
+Q Kesimpulan yang tepat adalah … || pilihan B sedikit lebih menguntungkan dalam 10 hari || pilihan A selalu lebih menguntungkan ~ Tidak dalam 10 hari. || keduanya sama persis ~ Berbeda Rp2.300. || pilihan B rugi besar ~ Keliru. || 102.300 > 100.000.
+## 3
+S Simpanan di Koperasi | Pak Udin menyimpan Rp3.000.000 di koperasi dengan bunga tunggal 5% per tahun. Ia mencatat nilai simpanan pada akhir setiap tahun dalam tabel berikut. Pak Udin ingin membandingkannya dengan simpanan berbunga majemuk. | Tahun ke-;Nilai simpanan / 0;Rp3.000.000 / 1;Rp3.150.000 / 2;Rp3.300.000 / 3;…
+Q Bunga tunggal yang diterima setiap tahun adalah … || Rp150.000 || Rp300.000 ~ Dua tahun. || Rp15.000 ~ Hitung kembali. || Rp3.150.000 ~ Nilai simpanan. || 5% × 3.000.000.
+Q Nilai simpanan setelah 3 tahun adalah … || Rp3.450.000 || Rp3.472.875 ~ Bunga majemuk. || Rp3.300.000 ~ Tahun 2. || Rp3.500.000 ~ Hitung kembali. || 3.000.000 + 3 × 150.000.
+Q Jika berbunga majemuk 5%, nilai setelah 2 tahun adalah … || Rp3.307.500 || Rp3.300.000 ~ Bunga tunggal. || Rp3.150.000 ~ Satu tahun. || Rp3.315.000 ~ Hitung kembali. || 3.000.000 × 1,05².
+Q Selisih bunga majemuk dan bunga tunggal setelah 3 tahun adalah … || Rp22.875 || Rp7.500 ~ Selisih tahun 2. || Rp450.000 ~ Total bunga tunggal. || Rp0 ~ Berbeda. || 3.472.875 − 3.450.000.
+Q Nilai simpanan bunga tunggal membentuk barisan … || aritmetika dengan beda Rp150.000 || geometri dengan rasio 1,05 ~ Itu majemuk. || aritmetika dengan beda 5% ~ Beda dalam rupiah. || konstan ~ Bertambah. || Pertambahan tetap.
+S Pertumbuhan Tabungan Majemuk | Tabungan Rp1.000.000 berbunga majemuk 10% per tahun. Nilai tabungan pada akhir setiap tahun disajikan dalam grafik berikut dalam ribuan rupiah. Guru meminta siswa membaca grafik dan menghitung nilai berikutnya. | G:line|Nilai tabungan bunga majemuk 10% (ribu rupiah)|Tahun 0,Tahun 1,Tahun 2,Tahun 3,Tahun 4|1000,1100,1210,1331,1464.1|ribu rupiah
+Q Nilai tabungan setelah 5 tahun adalah … || Rp1.610.510 || Rp1.500.000 ~ Bunga tunggal. || Rp1.564.100 ~ Hitung kembali. || Rp1.464.100 ~ Tahun 4. || 1.464.100 × 1,1.
+Q Pertambahan nilai dari tahun 2 ke tahun 3 adalah … || Rp121.000 || Rp100.000 ~ Tahun 0 ke 1. || Rp110.000 ~ Tahun 1 ke 2. || Rp133.100 ~ Tahun 3 ke 4. || 1.331.000 − 1.210.000.
+Q Pertambahan nilai setiap tahun … || makin besar || tetap ~ Itu bunga tunggal. || makin kecil ~ Keliru. || nol ~ Keliru. || Bunga dari bunga.
+Q Rasio nilai tabungan dari tahun ke tahun adalah … || 1,1 || 0,1 ~ Itu suku bunga. || 10 ~ Persen. || 100.000 ~ Selisih tahun pertama. || 1 + 10%.
+Q Total bunga yang diperoleh setelah 4 tahun adalah … || Rp464.100 || Rp400.000 ~ Bunga tunggal. || Rp1.464.100 ~ Nilai akhir. || Rp133.100 ~ Satu tahun. || 1.464.100 − 1.000.000.
+S Bunga Bulanan | Lembaga keuangan (fiktif) menawarkan bunga majemuk 24% per tahun yang dihitung setiap bulan. Seorang pedagang menyimpan Rp4.000.000. Ia mencatat nilai simpanan beberapa bulan pertama dalam tabel berikut. | Bulan ke-;Nilai simpanan / 0;Rp4.000.000 / 1;Rp4.080.000 / 2;Rp4.161.600 / 3;…
+Q Suku bunga per bulan adalah … || 2% || 24% ~ Per tahun. || 12% ~ Keliru. || 0,2% ~ Keliru. || 24% : 12.
+Q Nilai simpanan setelah 3 bulan adalah … || Rp4.244.832 || Rp4.240.000 ~ Bunga tunggal. || Rp4.241.600 ~ Hitung kembali. || Rp4.320.000 ~ Keliru. || 4.000.000 × 1,02³.
+Q Bunga bulan pertama adalah … || Rp80.000 || Rp960.000 ~ Bunga setahun tunggal. || Rp81.600 ~ Bulan kedua. || Rp8.000 ~ Hitung kembali. || 2% × 4.000.000.
+Q Bunga bulan kedua adalah … || Rp81.600 || Rp80.000 ~ Bulan pertama. || Rp83.232 ~ Bulan ketiga. || Rp161.600 ~ Dua bulan. || 2% × 4.080.000.
+Q Rumus nilai simpanan setelah n bulan adalah … || 4.000.000 × 1,02ⁿ || 4.000.000 × 1,24ⁿ ~ Periode keliru. || 4.000.000 × (1 + 0,02n) ~ Bunga tunggal. || 4.000.000 × 0,02ⁿ ~ Keliru. || Bunga majemuk bulanan.
+S Membandingkan Tiga Tawaran | Tiga lembaga (fiktif) menawarkan simpanan Rp2.000.000 selama 2 tahun. Siswa menghitung nilai akhir setiap tawaran. Rincian tawaran disajikan dalam tabel berikut. | Lembaga;Jenis bunga;Suku bunga per tahun / A;tunggal;8% / B;majemuk;7% / C;majemuk;8%
+Q Nilai akhir tawaran A setelah 2 tahun adalah … || Rp2.320.000 || Rp2.332.800 ~ Itu C. || Rp2.160.000 ~ Satu tahun. || Rp2.289.800 ~ Itu B. || 2.000.000 + 2 × 160.000.
+Q Nilai akhir tawaran B setelah 2 tahun adalah … || Rp2.289.800 || Rp2.280.000 ~ Bunga tunggal. || Rp2.140.000 ~ Satu tahun. || Rp2.320.000 ~ Itu A. || 2.000.000 × 1,07².
+Q Nilai akhir tawaran C setelah 2 tahun adalah … || Rp2.332.800 || Rp2.320.000 ~ Bunga tunggal. || Rp2.160.000 ~ Satu tahun. || Rp2.345.600 ~ Hitung kembali. || 2.000.000 × 1,08².
+Q Tawaran yang paling menguntungkan adalah … || C || A ~ Lebih kecil. || B ~ Paling kecil. || semuanya sama ~ Berbeda. || Rp2.332.800.
+Q Selisih tawaran C dan A adalah … || Rp12.800 || Rp32.800 ~ Hitung kembali. || Rp43.000 ~ Hitung kembali. || Rp30.200 ~ Hitung kembali. || 2.332.800 − 2.320.000.
+S Waktu Menggandakan Uang | Siswa menyelidiki berapa lama uang Rp1.000.000 menjadi dua kali lipat dengan bunga majemuk berbeda. Hasil simulasi lembar kerja disajikan dalam grafik berikut (dibulatkan ke atas dalam tahun). Guru meminta siswa menyimpulkan pengaruh suku bunga. | G:bar|Lama uang menjadi dua kali lipat (tahun)|Bunga 4%,Bunga 6%,Bunga 8%,Bunga 12%|18,12,10,7|tahun
+Q Uang paling cepat berlipat dua pada suku bunga … || 12% || 4% ~ Paling lama. || 6% ~ 12 tahun. || 8% ~ 10 tahun. || 7 tahun.
+Q Selisih waktu berlipat dua antara bunga 4% dan 8% adalah … || 8 tahun || 10 tahun ~ Itu 8%. || 18 tahun ~ Itu 4%. || 4 tahun ~ Hitung kembali. || 18 − 10.
+Q Kesimpulan yang tepat dari grafik adalah … || makin tinggi suku bunga, makin cepat uang berlipat dua || suku bunga tidak berpengaruh ~ Berpengaruh. || makin tinggi bunga, makin lama berlipat ~ Terbalik. || semua butuh 10 tahun ~ Berbeda. || Membaca grafik.
+Q Pada bunga majemuk 12%, nilai Rp1.000.000 setelah 7 tahun paling dekat dengan … || Rp2.200.000 || Rp1.840.000 ~ Bunga tunggal. || Rp1.120.000 ~ Satu tahun. || Rp7.000.000 ~ Keliru. || 1,12⁷ ≈ 2,21.
+Q Dengan bunga tunggal 8%, uang menjadi dua kali lipat setelah … || 12,5 tahun || 10 tahun ~ Itu majemuk. || 8 tahun ~ Keliru. || 25 tahun ~ Keliru. || 100% : 8%.
+## 4
+S Tabel Angsuran Pinjaman Koperasi | Pak Hasan meminjam Rp12.000.000 di koperasi dengan bunga 1% per bulan selama 12 bulan. Anuitasnya Rp1.066.185 per bulan (dibulatkan). Tabel angsuran tiga bulan pertama disajikan berikut. | Bulan;Bunga;Angsuran pokok;Sisa utang / 1;Rp120.000;Rp946.185;Rp11.053.815 / 2;Rp110.538;Rp955.647;Rp10.098.168 / 3;Rp100.982;…;…
+Q Angsuran pokok bulan ketiga adalah … || Rp965.203 || Rp955.647 ~ Bulan kedua. || Rp1.066.185 ~ Itu anuitas. || Rp100.982 ~ Itu bunga. || 1.066.185 − 100.982.
+Q Sisa utang setelah bulan ketiga adalah … || Rp9.132.965 || Rp9.098.168 ~ Hitung kembali. || Rp9.032.965 ~ Hitung kembali. || Rp9.997.186 ~ Keliru. || 10.098.168 − 965.203.
+Q Bunga bulan pertama dihitung dari … || 1% × Rp12.000.000 || 1% × Rp1.066.185 ~ Itu anuitas. || 12% × Rp12.000.000 ~ Per tahun. || 1% × Rp946.185 ~ Itu pokok. || Sisa utang awal.
+Q Total pembayaran selama 12 bulan sekitar … || Rp12.794.220 || Rp12.000.000 ~ Tanpa bunga. || Rp13.440.000 ~ Bunga tunggal 12%. || Rp1.066.185 ~ Satu bulan. || 12 × 1.066.185.
+Q Pola angsuran pokok dari bulan ke bulan adalah … || makin besar || makin kecil ~ Itu bunga. || tetap ~ Itu anuitas. || nol ~ Keliru. || Bunga turun.
+S Pengaruh Lama Pinjaman | Siswa menyimulasikan pinjaman Rp20.000.000 dengan bunga 1% per bulan untuk tiga pilihan lama pinjaman. Anuitas dan total bunga setiap pilihan (dibulatkan) disajikan dalam tabel berikut. | Lama;Anuitas;Total bunga / 24 bulan;Rp941.469;Rp2.595.267 / 36 bulan;Rp664.286;Rp3.914.303 / 48 bulan;Rp526.677;…
+Q Total bunga pinjaman 48 bulan adalah sekitar … || Rp5.280.482 || Rp3.914.303 ~ 36 bulan. || Rp4.800.000 ~ Keliru. || Rp25.280.482 ~ Total bayar. || 48 × 526.677 − 20.000.000.
+Q Pilihan dengan anuitas paling kecil adalah … || 48 bulan || 24 bulan ~ Paling besar. || 36 bulan ~ Di tengah. || semuanya sama ~ Berbeda. || Rp526.677.
+Q Pilihan dengan total bunga paling kecil adalah … || 24 bulan || 48 bulan ~ Paling besar. || 36 bulan ~ Di tengah. || semuanya sama ~ Berbeda. || Rp2.595.267.
+Q Kesimpulan yang tepat adalah … || makin lama pinjaman, angsuran turun tetapi total bunga naik || makin lama pinjaman, total bunga turun ~ Terbalik. || lama pinjaman tidak berpengaruh ~ Berpengaruh. || angsuran naik jika pinjaman lebih lama ~ Terbalik. || Pengaruh parameter.
+Q Selisih total bunga pilihan 24 dan 36 bulan sekitar … || Rp1.319.036 || Rp277.183 ~ Selisih anuitas. || Rp2.595.267 ~ Total 24 bulan. || Rp1.000.000 ~ Keliru. || 3.914.303 − 2.595.267.
+S Pengaruh Suku Bunga | Siswa menyimulasikan pinjaman Rp10.000.000 selama 12 bulan dengan suku bunga berbeda. Total bunga setiap pilihan (dibulatkan) disajikan dalam grafik berikut dalam ribuan rupiah. Guru meminta siswa menilai pengaruh suku bunga. | G:bar|Total bunga pinjaman Rp10 juta 12 bulan (ribu rupiah)|Bunga 1%,Bunga 2%,Bunga 3%|662,1347,2055|ribu rupiah
+Q Total bunga pada suku bunga 2% sekitar … || Rp1.347.000 || Rp662.000 ~ Bunga 1%. || Rp2.055.000 ~ Bunga 3%. || Rp2.400.000 ~ Bunga tunggal. || Membaca grafik.
+Q Selisih total bunga antara bunga 1% dan 3% sekitar … || Rp1.393.000 || Rp685.000 ~ 1% ke 2%. || Rp708.000 ~ 2% ke 3%. || Rp2.055.000 ~ Itu total 3%. || 2.055 − 662.
+Q Total bunga pada bunga 2% kira-kira … kali total bunga pada bunga 1% || 2 || 3 ~ Keliru. || 1,5 ~ Keliru. || 4 ~ Keliru. || 1.347 : 662 ≈ 2.
+Q Kesimpulan yang tepat dari grafik adalah … || makin tinggi suku bunga, makin besar total bunga || suku bunga tidak berpengaruh ~ Berpengaruh. || makin tinggi suku bunga, makin kecil total bunga ~ Terbalik. || total bunga selalu Rp1 juta ~ Keliru. || Grafik naik.
+Q Saran yang tepat bagi peminjam adalah … || membandingkan suku bunga sebelum meminjam || memilih bunga tertinggi ~ Merugikan. || mengabaikan suku bunga ~ Berisiko. || meminjam sebanyak mungkin ~ Tidak bijak. || Keputusan bijak.
+S Kredit Ponsel | Toko ponsel (fiktif) menawarkan ponsel seharga Rp4.200.000 dengan tiga cara bayar. Siswa menghitung total pembayaran setiap cara. Rincian tawaran disajikan dalam tabel berikut. | Cara bayar;Rincian / Tunai;Rp4.200.000 / Cicilan A;Rp400.000 × 12 bulan / Cicilan B;Rp250.000 × 24 bulan
+Q Total pembayaran cicilan A adalah … || Rp4.800.000 || Rp4.200.000 ~ Harga tunai. || Rp6.000.000 ~ Itu cicilan B. || Rp400.000 ~ Satu bulan. || 400.000 × 12.
+Q Total pembayaran cicilan B adalah … || Rp6.000.000 || Rp4.800.000 ~ Cicilan A. || Rp5.000.000 ~ Hitung kembali. || Rp250.000 ~ Satu bulan. || 250.000 × 24.
+Q Tambahan biaya cicilan B dibanding tunai adalah … || Rp1.800.000 || Rp600.000 ~ Cicilan A. || Rp1.200.000 ~ Selisih A dan B. || Rp6.000.000 ~ Total B. || 6.000.000 − 4.200.000.
+Q Cara bayar dengan angsuran per bulan paling ringan adalah … || cicilan B || cicilan A ~ Rp400.000. || tunai ~ Sekali bayar besar. || semuanya sama ~ Berbeda. || Rp250.000.
+Q Kesimpulan yang tepat adalah … || angsuran paling ringan justru menghasilkan total bayar paling mahal || cicilan B paling murah ~ Paling mahal. || tunai paling mahal ~ Paling murah. || semua cara sama ~ Berbeda. || Perbandingan total.
+S Investasi Berkala | Bu Sari menyetor Rp1.000.000 setiap awal tahun selama 3 tahun dengan bunga majemuk 10% per tahun. Nilai setiap setoran pada akhir tahun ke-3 dihitung dan disajikan dalam tabel berikut. | Setoran;Lama berbunga;Nilai akhir tahun ke-3 / Tahun 1;3 tahun;Rp1.331.000 / Tahun 2;2 tahun;Rp1.210.000 / Tahun 3;1 tahun;Rp1.100.000
+Q Total nilai investasi pada akhir tahun ke-3 adalah … || Rp3.641.000 || Rp3.000.000 ~ Total setoran. || Rp3.310.000 ~ Hitung kembali. || Rp3.300.000 ~ Bunga tunggal. || Jumlah ketiga nilai.
+Q Keuntungan investasi dibanding total setoran adalah … || Rp641.000 || Rp331.000 ~ Satu setoran. || Rp300.000 ~ Keliru. || Rp3.641.000 ~ Nilai akhir. || 3.641.000 − 3.000.000.
+Q Nilai akhir setoran membentuk barisan … || geometri dengan rasio 1,1 || aritmetika dengan beda 100.000 ~ Selisih tidak tetap. || geometri dengan rasio 10 ~ Keliru. || konstan ~ Berbeda. || 1.100.000, 1.210.000, 1.331.000.
+Q Setoran yang berbunga paling lama adalah setoran … || tahun 1 || tahun 2 ~ 2 tahun. || tahun 3 ~ 1 tahun. || semuanya sama ~ Berbeda. || 3 tahun.
+Q Jika setoran dilanjutkan pada tahun ke-4, nilai setoran tahun 1 pada akhir tahun ke-4 adalah … || Rp1.464.100 || Rp1.331.000 ~ Akhir tahun 3. || Rp1.400.000 ~ Bunga tunggal. || Rp1.100.000 ~ Keliru. || 1.000.000 × 1,1⁴.

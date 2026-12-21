@@ -1,0 +1,78 @@
+## fo-7
+C Hasil Translasi Grafik | Siswa menerapkan beberapa translasi pada grafik y = x². Guru meminta kelas memeriksa persamaan dan titik puncak hasil translasi yang ditulis siswa. Hasil kerja siswa disajikan dalam tabel berikut. | Perintah;Persamaan;Titik puncak / Geser 2 ke kanan;y = (x − 2)²;(2, 0) / Geser 3 ke atas;y = x² + 3;(0, 3) / Geser 1 ke kiri;y = (x − 1)²;(−1, 0) / Geser 4 ke bawah;y = x² − 4;(0, −4)
+P Persamaan yang keliru adalah untuk perintah … || geser 1 ke kiri || geser 2 ke kanan || geser 3 ke atas || geser 4 ke bawah || Seharusnya y = (x + 1)².
+K Pernyataan yang benar adalah … || *f(x − h) menggeser grafik ke kanan bila h positif || *f(x) + k menggeser grafik ke atas bila k positif || *Translasi tidak mengubah bentuk grafik || Translasi mengubah lebar parabola || y = (x − 1)² adalah hasil geser ke kiri || Aturan translasi.
+C Refleksi Titik dan Grafik | Siswa mencerminkan beberapa titik pada grafik y = 2ˣ terhadap sumbu X dan sumbu Y. Hasil pencerminan dicatat dalam tabel berikut. Guru meminta kelas menentukan persamaan grafik hasil pencerminan. | Titik asal;Cermin sumbu X;Cermin sumbu Y / (0, 1);(0, −1);(0, 1) / (1, 2);(1, −2);(−1, 2) / (2, 4);(2, −4);(−2, 4)
+P Persamaan grafik hasil pencerminan terhadap sumbu Y adalah … || y = 2⁻ˣ || y = −2ˣ || y = 2ˣ − 1 || y = −2⁻ˣ || f(−x).
+G Tentukan Benar atau Salah. || Pencerminan terhadap sumbu X menghasilkan y = −2ˣ =B ;; Titik (0, 1) berpindah saat dicerminkan terhadap sumbu Y =S || Tetap (0, 1).
+C Lintasan dalam Gim | Kelompok merancang tiga level gim dengan lintasan berbentuk parabola. Setiap lintasan diperoleh dari y = x² dengan transformasi tertentu. Persamaan lintasan disajikan dalam tabel berikut. | Level;Persamaan lintasan / 1;y = (x − 4)² / 2;y = −(x − 4)² + 9 / 3;y = (x + 2)² − 1
+P Titik puncak lintasan level 2 adalah … || (4, 9) || (−4, 9) || (4, −9) || (9, 4) || Geser kanan 4, atas 9.
+G Tentukan Benar atau Salah. || Lintasan level 2 terbuka ke bawah =B ;; Lintasan level 3 berpuncak di (2, −1) =S || Puncak (−2, −1).
+C Nilai Fungsi Hasil Translasi | Grafik f(x) = x² digeser menjadi g(x) = (x − 3)² + 2. Siswa menghitung nilai g untuk beberapa x dan menyajikannya dalam grafik berikut. Guru meminta siswa menemukan nilai terkecil g. | G:line|Nilai g(x) = (x − 3)² + 2|x = 1,x = 2,x = 3,x = 4,x = 5|6,3,2,3,6|g(x)
+P Nilai terkecil g(x) adalah … || 2 || 3 || 0 || 6 || Pada x = 3.
+G Tentukan Benar atau Salah. || Grafik g simetris terhadap garis x = 3 =B ;; Nilai g(5) sama dengan 3 =S || g(5) = 6.
+## fo-8
+C Dilatasi Grafik Kuadrat | Siswa menggambar y = x², y = 3x², dan y = ½x² pada satu bidang koordinat. Nilai y untuk beberapa x dicatat dalam tabel berikut. Guru meminta siswa membandingkan lebar ketiga grafik. | x;y = x²;y = 3x²;y = ½x² / 1;1;3;0,5 / 2;4;12;2 / 3;9;27;4,5
+P Grafik yang paling sempit adalah … || y = 3x² || y = x² || y = ½x² || semuanya sama || Nilai y naik paling cepat.
+G Tentukan Benar atau Salah. || y = ½x² lebih lebar daripada y = x² =B ;; Dilatasi vertikal mengubah titik puncak y = x² =S || Puncak tetap (0, 0).
+C Model Pengguna Aplikasi | Jumlah pengguna aplikasi perpustakaan digital dimodelkan dengan P(t) = 100 × 2ᵗ, dengan t dalam bulan. Data model disajikan dalam grafik berikut. Guru meminta siswa menyusun model untuk keadaan baru. | G:line|Model pengguna P(t) = 100 × 2ᵗ|Bulan 0,Bulan 1,Bulan 2,Bulan 3,Bulan 4|100,200,400,800,1600|pengguna
+P Model jika aplikasi diluncurkan 2 bulan lebih lambat adalah … || 100 × 2ᵗ⁻² || 100 × 2ᵗ − 2 || 98 × 2ᵗ || 100 × 2ᵗ⁺² || Geser 2 ke kanan.
+K Pernyataan yang benar adalah … || *Model 3P(t) menggambarkan pengguna tiga kali lipat || *Pada bulan ke-4 model memberi 1.600 pengguna || *Model ini berupa fungsi eksponensial || Model ini berupa fungsi linear || Pengguna bertambah 100 setiap bulan || Rasio tetap 2.
+C Memilih Jenis Model | Guru memberikan tiga kelompok data berjarak sama dari pengamatan siswa. Siswa menghitung selisih dan rasio untuk menentukan jenis model. Data disajikan dalam tabel berikut. | Data;Nilai / Tinggi tanaman (cm);5, 8, 11, 14 / Jumlah sel;3, 6, 12, 24 / Luas persegi (cm²);1, 4, 9, 16
+P Data jumlah sel cocok dengan model … || eksponensial || linear || kuadrat || konstan || Rasio tetap 2.
+G Tentukan Benar atau Salah. || Data tinggi tanaman cocok dengan model linear =B ;; Data luas persegi memiliki selisih pertama yang tetap =S || Selisih kedua yang tetap.
+C Dilatasi Horizontal | Siswa menyelidiki y = f(2x) untuk f(x) = x². Beberapa titik pada grafik f dan grafik baru dicatat dalam tabel berikut. Guru meminta siswa menjelaskan perubahan grafik. | Titik pada y = x²;Titik pada y = (2x)² / (1, 1);(½, 1) / (2, 4);(1, 4) / (4, 16);(2, 16)
+P Rumus y = f(2x) untuk f(x) = x² adalah … || y = 4x² || y = 2x² || y = x² + 2 || y = (x + 2)² || (2x)² = 4x².
+G Tentukan Benar atau Salah. || Grafik y = f(2x) menyusut secara horizontal =B ;; Setiap koordinat x dikali 2 pada y = f(2x) =S || Dibagi 2.
+## fo-9
+C Mengukur Tampah | Siswa mengukur tiga tampah anyaman yang berbeda ukuran. Mereka memasang tali busur dan menghitung apotema. Hasil pengukuran disajikan dalam tabel berikut. Guru meminta siswa melengkapi dan memeriksa hasilnya. | Tampah;Jari-jari;Tali busur;Apotema / A;10 cm;16 cm;6 cm / B;13 cm;24 cm;5 cm / C;25 cm;48 cm;…
+P Apotema tampah C adalah … || 7 cm || 24 cm || 12 cm || 1 cm || √(625 − 576).
+K Pernyataan yang benar adalah … || *Diameter tampah B adalah 26 cm || *Apotema membagi tali busur menjadi dua bagian sama panjang || *Apotema tampah A dapat dihitung dengan Pythagoras || Apotema selalu sama dengan jari-jari || Diameter tampah A adalah 10 cm || Unsur lingkaran.
+C Unsur dalam Gambar | Guru menggambar lingkaran berpusat O dengan beberapa garis dan daerah. Siswa menamai setiap unsur dan hasilnya disajikan dalam tabel berikut. Guru meminta kelas memeriksa penamaan. | Bagian;Nama menurut siswa / OA;jari-jari / AB melalui O;diameter / CD tidak melalui O;tali busur / Daerah antara CD dan busurnya;juring
+P Penamaan yang keliru adalah … || daerah antara CD dan busurnya || OA || AB melalui O || CD tidak melalui O || Seharusnya tembereng.
+G Tentukan Benar atau Salah. || Diameter adalah tali busur yang melalui pusat =B ;; Juring dibatasi tali busur dan busur =S || Dibatasi dua jari-jari dan busur.
+C Keliling Roda Gerobak | Pedagang di pasar memakai gerobak dengan roda berdiameter 56 cm. Siswa menghitung keliling roda dan jarak tempuh untuk beberapa putaran. Hasil perhitungan disajikan dalam grafik berikut (π = 22/7). | G:bar|Jarak tempuh roda gerobak (cm)|1 putaran,5 putaran,10 putaran|176,880,1760|cm
+P Keliling roda gerobak adalah … || 176 cm || 88 cm || 56 cm || 352 cm || 22/7 × 56.
+G Tentukan Benar atau Salah. || Roda menempuh 17,6 meter dalam 10 putaran =B ;; Jari-jari roda gerobak adalah 56 cm =S || Jari-jari 28 cm.
+C Luas Meja Bundar | Sekolah membeli taplak untuk empat meja bundar dengan jari-jari berbeda. Siswa menghitung luas permukaan setiap meja dengan π = 22/7. Hasil perhitungan disajikan dalam tabel berikut. | Meja;Jari-jari;Luas menurut siswa / A;7 cm;154 cm² / B;14 cm;616 cm² / C;21 cm;1.386 cm² / D;35 cm;3.500 cm²
+P Hasil luas yang keliru adalah meja … || D || A || B || C || Seharusnya 3.850 cm².
+G Tentukan Benar atau Salah. || Luas meja B empat kali luas meja A =B ;; Luas meja C tiga kali luas meja A =S || Jari-jari dua kali, luas empat kali.
+## fo-10
+C Sudut Pandang ke Papan | Siswa duduk pada tepi lingkaran dan melihat papan tulis yang dipasang sebagai tali busur. Sudut pusat yang menghadap papan adalah 110°. Sudut pandang beberapa siswa diukur dan dicatat dalam tabel berikut. | Siswa;Posisi;Sudut pandang terukur / Ana;busur besar;55° / Beni;busur besar;55° / Caca;busur besar;54° / Dedi;busur besar;56°
+P Sudut pandang teoretis setiap siswa adalah … || 55° || 110° || 220° || 35° || ½ × 110°.
+K Pernyataan yang benar adalah … || *Sudut keliling yang menghadap busur sama besarnya sama || *Perbedaan 54° dan 56° dapat terjadi karena kesalahan ukur || *Sudut keliling setengah sudut pusat || Siswa yang lebih jauh selalu melihat dengan sudut lebih kecil || Sudut pandang sama dengan sudut pusat || Sifat sudut keliling.
+C Menghitung Sudut Keliling | Guru memberikan empat soal hubungan sudut pusat dan sudut keliling yang menghadap busur yang sama. Siswa menuliskan jawabannya dalam tabel berikut. Kelas diminta memeriksa jawaban yang keliru. | Sudut pusat;Sudut keliling menurut siswa / 80°;40° / 140°;70° / 60°;120° / 180°;90°
+P Jawaban yang keliru adalah untuk sudut pusat … || 60° || 80° || 140° || 180° || Seharusnya 30°.
+G Tentukan Benar atau Salah. || Sudut keliling yang menghadap diameter besarnya 90° =B ;; Sudut keliling selalu dua kali sudut pusat =S || Setengah.
+C Segi Empat Tali Busur | Empat kursi diletakkan pada tepi meja bundar dan membentuk segi empat ABCD. Siswa mengukur dua sudutnya dan menghitung sudut lainnya. Hasil kerja siswa disajikan dalam tabel berikut. | Sudut;Besar / ∠A;105° / ∠B;80° / ∠C;… / ∠D;…
+P Besar ∠C adalah … || 75° || 105° || 80° || 100° || 180° − 105°.
+G Tentukan Benar atau Salah. || Besar ∠D adalah 100° =B ;; Jumlah keempat sudut segi empat tali busur adalah 180° =S || Jumlahnya 360°.
+C Pola Sudut Keliling | Siswa membuat beberapa sudut pusat dan mengukur sudut keliling yang menghadap busur yang sama. Hasil rata-rata pengukuran kelas disajikan dalam grafik berikut. Guru meminta siswa menemukan pola. | G:bar|Sudut keliling rata-rata hasil ukur (derajat)|Pusat 40°,Pusat 80°,Pusat 120°,Pusat 160°|20,40,60,80|derajat
+P Pola yang ditemukan dari grafik adalah … || sudut keliling = ½ sudut pusat || sudut keliling = 2 × sudut pusat || sudut keliling = sudut pusat − 20° || tidak ada pola || 20 = ½ × 40.
+G Tentukan Benar atau Salah. || Jika sudut pusat 200°, sudut keliling yang sesuai 100° =B ;; Sudut keliling untuk sudut pusat 120° adalah 120° =S || 60°.
+## fo-11
+C Potongan Kue Bika | Kue bika berjari-jari 21 cm dipotong dengan beberapa cara. Siswa menghitung panjang busur dan luas setiap potong dengan π = 22/7. Hasil perhitungan disajikan dalam tabel berikut. | Banyak potong;Sudut pusat;Panjang busur;Luas potong / 3;120°;44 cm;462 cm² / 6;60°;22 cm;231 cm² / 4;90°;33 cm;…
+P Luas setiap potong jika kue dibagi 4 adalah … || 346,5 cm² || 462 cm² || 231 cm² || 693 cm² || ¼ × 1.386.
+K Pernyataan yang benar adalah … || *Panjang busur untuk 4 potong adalah 33 cm || *Luas seluruh kue adalah 1.386 cm² || *Makin banyak potong, makin kecil luas setiap potong || Panjang busur untuk 3 potong adalah 22 cm || Luas potong tidak bergantung pada sudut pusat || Juring sebanding sudut.
+C Taman Bundar Sekolah | Taman bundar sekolah dibagi menjadi petak bunga berbentuk juring dengan sudut pusat berbeda. Jari-jari taman 14 meter. Sudut pusat setiap petak disajikan dalam grafik berikut. | G:bar|Sudut pusat petak bunga (derajat)|Melati,Mawar,Anggrek,Kembang sepatu|90,120,60,90|derajat
+P Luas petak mawar adalah … (π = 22/7) || 205⅓ m² || 154 m² || 102⅔ m² || 616 m² || ⅓ × 616.
+G Tentukan Benar atau Salah. || Jumlah sudut pusat semua petak 360° =B ;; Petak anggrek lebih luas daripada petak melati =S || 60° lebih kecil dari 90°.
+C Sudut Dalam di Taman | Dua jalan setapak berupa tali busur berpotongan di dalam taman bundar. Siswa mengukur busur-busur yang diapit sudut perpotongan dan menghitung besar sudutnya. Hasil kerja siswa disajikan dalam tabel berikut. | Pasangan busur;Sudut menurut siswa / 80° dan 40°;60° / 100° dan 60°;80° / 70° dan 50°;120° / 90° dan 30°;60°
+P Hasil yang keliru adalah untuk busur … || 70° dan 50° || 80° dan 40° || 100° dan 60° || 90° dan 30° || Seharusnya 60°.
+G Tentukan Benar atau Salah. || Sudut dalam sama dengan setengah jumlah busur =B ;; Sudut dalam sama dengan jumlah busur tanpa dibagi dua =S || Dibagi dua.
+C Sudut Luar Lingkaran | Dua garis dari satu titik di luar lingkaran memotong lingkaran dan mengapit dua busur. Siswa menghitung sudut di titik luar untuk beberapa pasangan busur. Hasil perhitungan disajikan dalam tabel berikut. | Busur jauh;Busur dekat;Sudut luar / 100°;30°;35° / 120°;40°;40° / 150°;50°;… / 140°;20°;60°
+P Sudut luar untuk busur 150° dan 50° adalah … || 50° || 100° || 200° || 25° || ½(150° − 50°).
+G Tentukan Benar atau Salah. || Sudut luar dihitung dari setengah selisih busur =B ;; Sudut luar untuk busur 140° dan 20° adalah 80° =S || 60°.
+## fo-12
+C Garis Singgung dari Titik Luar | Siswa menggambar lingkaran dengan jari-jari tertentu dan titik P di luarnya. Mereka menghitung panjang garis singgung dari P. Hasil perhitungan disajikan dalam tabel berikut. | OP;Jari-jari;Garis singgung / 10 cm;6 cm;8 cm / 17 cm;8 cm;15 cm / 25 cm;7 cm;… / 13 cm;5 cm;12 cm
+P Panjang garis singgung untuk OP = 25 cm dan r = 7 cm adalah … || 24 cm || 18 cm || 32 cm || 26 cm || √(625 − 49).
+K Pernyataan yang benar adalah … || *Garis singgung tegak lurus jari-jari di titik singgung || *Panjang garis singgung = √(OP² − r²) || *Dua garis singgung dari P sama panjang || Garis singgung lebih panjang daripada OP || Garis singgung = OP + r || Sifat garis singgung.
+C Sabuk Dua Roda | Kelompok mengukur alat dengan dua roda dan sabuk tidak menyilang. Mereka menghitung panjang bagian lurus sabuk dengan rumus garis singgung persekutuan luar. Hasil pengukuran disajikan dalam tabel berikut. | Alat;R;r;d;Garis singgung / Mesin parut;8 cm;3 cm;13 cm;12 cm / Model karton;10 cm;4 cm;10 cm;8 cm / Mesin jahit;6 cm;2 cm;5 cm;…
+P Panjang garis singgung pada mesin jahit adalah … || 3 cm || 4 cm || 5 cm || 1 cm || √(25 − 16).
+G Tentukan Benar atau Salah. || Persekutuan luar memakai selisih jari-jari =B ;; Sabuk yang tidak menyilang memakai rumus persekutuan dalam =S || Persekutuan luar.
+C Sabuk Menyilang | Pada mesin tertentu, sabuk dipasang menyilang agar kedua roda berputar berlawanan arah. Siswa menghitung bagian lurus sabuk dengan rumus garis singgung persekutuan dalam. Data alat disajikan dalam tabel berikut. | Alat;R;r;d / P;5 cm;4 cm;15 cm / Q;7 cm;5 cm;20 cm / R;3 cm;2 cm;13 cm
+P Panjang garis singgung persekutuan dalam alat P adalah … || 12 cm || 9 cm || 14 cm || 15 cm || √(225 − 81).
+G Tentukan Benar atau Salah. || Panjang garis singgung persekutuan dalam alat Q adalah 16 cm =B ;; Persekutuan dalam memakai selisih jari-jari =S || Memakai jumlah.
+C Perbandingan Hitung dan Ukur | Empat kelompok membandingkan panjang garis singgung hasil hitung dan hasil ukur pada model karton. Selisih keduanya disajikan dalam grafik berikut. Guru meminta siswa menilai ketelitian pengukuran. | G:bar|Selisih hasil hitung dan hasil ukur (mm)|Kelompok 1,Kelompok 2,Kelompok 3,Kelompok 4|2,5,1,8|mm
+P Kelompok dengan pengukuran paling teliti adalah … || kelompok 3 || kelompok 1 || kelompok 2 || kelompok 4 || Selisih 1 mm.
+G Tentukan Benar atau Salah. || Kelompok 4 perlu mengulang pengukuran =B ;; Rata-rata selisih keempat kelompok adalah 5 mm =S || 16 : 4 = 4 mm.

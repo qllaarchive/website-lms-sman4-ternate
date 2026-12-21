@@ -1,0 +1,257 @@
+## 7
+meta: sem=2 | el=2 | emoji=↔️ | model=DL | mode=read | tp=F.2.3
+title: Transformasi Fungsi: Translasi dan Refleksi
+desc: Menyelidiki pengaruh f(x) + k, f(x − h), −f(x), dan f(−x) pada grafik fungsi linear, kuadrat, dan eksponensial, lalu menentukan persamaan hasil transformasi.
+tt: Masalah kontekstual – menggeser lintasan dalam gim
+mt: Lintasan Bola di Gim Buatan Siswa
+text: Siswa Kelas XI membuat gim sederhana. Lintasan bola mula-mula mengikuti grafik y = x² dengan titik puncak di (0, 0).¶Agar bola melambung dari posisi lain, grafik digeser 3 satuan ke kanan. Persamaannya menjadi y = (x − 3)². Pergeseran tanpa mengubah bentuk ini disebut [[translasi]].¶Grafik kemudian digeser lagi 2 satuan ke atas sehingga persamaannya y = (x − 3)² + 2 dan titik puncaknya pindah ke [[(3, 2)]].¶Untuk membuat lintasan melengkung ke bawah seperti lemparan, grafik y = x² dicerminkan terhadap sumbu X menjadi y = −x². Pencerminan ini disebut [[refleksi]].¶Aturannya: f(x) + k menggeser ke atas sejauh k, f(x − h) menggeser ke kanan sejauh h, −f(x) mencerminkan terhadap sumbu X, dan f(−x) mencerminkan terhadap sumbu Y.
+focus: Translasi = pergeseran grafik tanpa mengubah bentuk dan ukuran ;; Refleksi = pencerminan grafik terhadap sumbu X atau sumbu Y ;; f(x − h) + k = grafik f digeser h satuan ke kanan dan k satuan ke atas
+fex: y = x² → y = (x − 3)² ;; y = (x − 3)² + 2 berpuncak di (3, 2) ;; y = x² → y = −x²
+quiz: Grafik y = x² digeser 3 satuan ke kanan menjadi … || y = (x − 3)² || y = (x + 3)² || y = x² + 3 || y = x² − 3 || f(x − h) dengan h = 3.
+quiz: Titik puncak y = (x − 3)² + 2 adalah … || (3, 2) || (−3, 2) || (2, 3) || (3, −2) || Geser kanan 3, atas 2.
+quiz: Grafik y = −x² merupakan hasil … || refleksi y = x² terhadap sumbu X || translasi ke bawah || refleksi terhadap sumbu Y || dilatasi || Tanda negatif di depan f(x).
+quiz: Grafik y = x² − 4 merupakan hasil translasi y = x² sejauh … || 4 satuan ke bawah || 4 satuan ke atas || 4 satuan ke kanan || 4 satuan ke kiri || f(x) + k dengan k = −4.
+quiz: Refleksi y = 2ˣ terhadap sumbu Y menghasilkan … || y = 2⁻ˣ || y = −2ˣ || y = 2ˣ + 1 || y = 2ˣ⁻¹ || f(−x).
+task: Dengan aplikasi grafik atau kertas berpetak, gambar y = x², lalu terapkan empat transformasi: geser kanan 2, geser bawah 3, cermin sumbu X, dan cermin sumbu Y. Tulis persamaan dan titik puncak setiap hasil, lalu jelaskan polanya.
+disc: Mengapa f(x − 3) menggeser grafik ke kanan, bukan ke kiri, padahal tandanya negatif? Jelaskan dengan memeriksa satu titik.
+pem: Dalam gim, lintasan bola dipindah ke kanan layar tanpa mengubah bentuknya. Apa yang berubah pada persamaan grafiknya, dan apa yang tetap? || Layar gim siswa || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + person(110,178,.7,#2563c9) + starrow(250,110,1,true,1.2) + txt(200,40,"bentuk tetap, posisi berubah",16,#14306e) + txt(200,215,"geser atau cerminkan",14,#e0425a)
+lead: Grafik fungsi dapat dipindah dan dicerminkan dengan mengubah sedikit rumusnya. Memahami aturannya membuat kita bisa menebak grafik tanpa menggambar ulang.
+sec: Translasi vertikal || y = f(x) + k menggeser grafik sejauh k satuan ke atas jika k > 0 dan ke bawah jika k < 0. Setiap titik (x, y) berpindah ke (x, y + k). || f(x) + k
+sec: Translasi horizontal || y = f(x − h) menggeser grafik sejauh h satuan ke kanan jika h > 0 dan ke kiri jika h < 0. Setiap titik (x, y) berpindah ke (x + h, y). || f(x − h)
+sec: Refleksi || y = −f(x) mencerminkan grafik terhadap sumbu X, titik (x, y) menjadi (x, −y). y = f(−x) mencerminkan terhadap sumbu Y, titik (x, y) menjadi (−x, y). || −f(x) dan f(−x)
+sec: Gabungan transformasi || Transformasi dapat digabung, misalnya y = −(x − 1)² + 4 adalah y = x² yang dicerminkan terhadap sumbu X lalu digeser 1 ke kanan dan 4 ke atas. || Urutkan langkahnya
+lkpd: Menggeser dan Mencerminkan Grafik || 80 menit || Gambar y = x² dan hasil transformasinya pada kertas berpetak atau aplikasi grafik. Lengkapi tabel persamaan dan titik puncak. ;; Tabel transformasi: || Hasil transformasi y = x² || Transformasi;Persamaan;Titik puncak / Geser kanan 2;…;… / Geser bawah 3;…;… / Geser kiri 1 dan atas 4;…;… / Cermin sumbu X;…;… / Cermin sumbu X lalu geser atas 5;…;…
+proj: Desain Lintasan Gim || Kelompok (3–4 orang) || Bagaimana merancang lintasan objek dalam gim sederhana dengan transformasi fungsi? || Rancangan tiga lintasan gim berupa grafik, persamaan, dan penjelasan transformasi, ditampilkan dengan aplikasi grafik. || Tentukan lintasan dasar. ;; Rancang transformasi setiap level. ;; Tulis persamaannya. ;; Uji dengan aplikasi grafik. ;; Presentasikan desain. || “Satu rumus sederhana dapat menjadi banyak lintasan.”
+game: Geser Cermin || ↔️ || rocket || Luncurkan roket dengan menebak persamaan grafik hasil translasi dan refleksi. || Translasi vertikal ;; Translasi horizontal ;; Refleksi
+g1: y = x² + 5 adalah y = x² digeser … || 5 ke atas || 5 ke bawah || 5 ke kanan
+g1: y = 2x − 1 digeser 3 ke atas menjadi … || y = 2x + 2 || y = 2x − 4 || y = 2x + 3
+g1: Titik (1, 4) digeser 2 ke atas menjadi … || (1, 6) || (3, 4) || (1, 2)
+g1: y = x² − 7 berpuncak di … || (0, −7) || (−7, 0) || (7, 0)
+g1: Translasi vertikal mengubah koordinat … || y || x || keduanya tetap
+g2: y = (x + 2)² adalah y = x² digeser … || 2 ke kiri || 2 ke kanan || 2 ke atas
+g2: y = x² digeser 4 ke kanan menjadi … || y = (x − 4)² || y = (x + 4)² || y = x² − 4
+g2: Puncak y = (x − 5)² adalah … || (5, 0) || (−5, 0) || (0, 5)
+g2: Puncak y = (x + 1)² − 3 adalah … || (−1, −3) || (1, −3) || (−1, 3)
+g2: Titik (2, 3) digeser 4 ke kiri menjadi … || (−2, 3) || (6, 3) || (2, −1)
+g3: Refleksi titik (3, 5) terhadap sumbu X adalah … || (3, −5) || (−3, 5) || (5, 3)
+g3: Refleksi titik (3, 5) terhadap sumbu Y adalah … || (−3, 5) || (3, −5) || (−3, −5)
+g3: y = −x² terbuka ke … || bawah || atas || kanan
+g3: Refleksi y = x + 2 terhadap sumbu X adalah … || y = −x − 2 || y = x − 2 || y = −x + 2
+g3: Refleksi y = 3ˣ terhadap sumbu Y adalah … || y = 3⁻ˣ || y = −3ˣ || y = 3ˣ − 1
+info: Translasi & Refleksi || ⬆️:f(x) + k:atas/bawah ;; ➡️:f(x − h):kanan/kiri ;; 🪞:−f(x):cermin sumbu X ;; 🔁:f(−x):cermin sumbu Y || Bentuk tetap, posisi berubah
+flow: Menentukan Persamaan Hasil Transformasi || io:Input: fungsi awal dan transformasi ;; p:Urutkan transformasi yang diminta ;; p:Terapkan refleksi bila ada ;; d:Apakah ada pergeseran?|Tulis hasil refleksi saja ;; p:Ganti x dengan x − h dan tambah k ;; io:Output: persamaan dan titik penting baru
+
+## 8
+meta: sem=2 | el=2 | emoji=📈 | model=PjBL | mode=read | tp=F.2.4
+title: Dilatasi dan Pemodelan dengan Fungsi
+desc: Menyelidiki pengaruh a·f(x) dan f(bx) pada grafik, memilih jenis fungsi yang sesuai data, dan menyusun model hasil transformasi untuk masalah nyata.
+tt: Masalah kontekstual – pertumbuhan pengguna aplikasi sekolah
+mt: Pengguna Aplikasi Perpustakaan Digital
+text: Perpustakaan sekolah meluncurkan aplikasi baca digital. Jumlah pengguna pada bulan ke-t dimodelkan dengan P(t) = 100 × 2ᵗ, yaitu fungsi [[eksponensial]] karena jumlahnya berlipat dua setiap bulan.¶Sekolah lain meluncurkan aplikasi yang sama satu bulan lebih lambat. Modelnya adalah P(t − 1) = 100 × 2ᵗ⁻¹, yaitu grafik P digeser 1 satuan ke kanan.¶Jika promosi membuat jumlah pengguna setiap saat menjadi tiga kali lipat, modelnya menjadi 3P(t) = 300 × 2ᵗ. Peregangan grafik secara vertikal ini disebut [[dilatasi]].¶Pada fungsi kuadrat, y = 3x² lebih sempit daripada y = x², sedangkan y = ½x² lebih lebar. Pada y = f(2x), grafik menyusut secara horizontal menjadi setengah lebarnya.¶Memilih model yang tepat dimulai dari data: selisih tetap menunjukkan fungsi [[linear]], selisih kedua tetap menunjukkan fungsi kuadrat, dan rasio tetap menunjukkan fungsi eksponensial.
+focus: Dilatasi vertikal = y = a·f(x) meregangkan grafik jika a > 1 dan menyusutkan jika 0 < a < 1 ;; Dilatasi horizontal = y = f(bx) menyusutkan grafik secara horizontal jika b > 1 ;; Memilih model = selisih tetap untuk linear, selisih kedua tetap untuk kuadrat, rasio tetap untuk eksponensial
+fex: P(t) = 100 × 2ᵗ ;; 3P(t) = 300 × 2ᵗ ;; y = 3x² lebih sempit daripada y = x²
+quiz: Jumlah pengguna pada bulan ke-3 menurut P(t) = 100 × 2ᵗ adalah … || 800 || 600 || 400 || 300 || 100 × 2³.
+quiz: Model aplikasi yang diluncurkan satu bulan lebih lambat adalah … || 100 × 2ᵗ⁻¹ || 100 × 2ᵗ − 1 || 99 × 2ᵗ || 100 × 2ᵗ⁺¹ || Geser 1 ke kanan.
+quiz: Grafik y = 3x² dibanding y = x² tampak … || lebih sempit || lebih lebar || sama || terbalik || Dilatasi vertikal dengan a = 3.
+quiz: Jika data 2, 6, 18, 54 memiliki rasio tetap, model yang sesuai adalah fungsi … || eksponensial || linear || kuadrat || konstan || Rasio tetap 3.
+quiz: Jika semua harga naik dua kali lipat, model biaya y = f(x) menjadi … || y = 2f(x) || y = f(2x) || y = f(x) + 2 || y = f(x − 2) || Setiap keluaran dikali 2.
+task: Kumpulkan data sederhana di sekitarmu (misalnya jumlah pengunjung perpustakaan per pekan atau tinggi tanaman). Tentukan apakah data lebih cocok dengan model linear, kuadrat, atau eksponensial, lalu tulis modelnya dan satu transformasi yang menggambarkan perubahan keadaan.
+disc: Mengapa memilih jenis fungsi yang salah dapat membuat ramalan menjadi sangat keliru, misalnya saat meramalkan penyebaran penyakit?
+pem: Dua tanaman cabai diukur setiap minggu. Tinggi tanaman A bertambah 2 cm setiap minggu, sedangkan tinggi tanaman B menjadi 1,5 kali setiap minggu. Model fungsi apa yang cocok untuk masing-masing? || Kebun cabai sekolah || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + tree(120,170,.5) + tree(270,170,.7) + person(200,178,.6,#2f7a42) + txt(200,40,"bertambah atau berlipat?",18,#14306e) + txt(200,215,"pilih model yang tepat",14,#e0425a)
+lead: Selain digeser dan dicerminkan, grafik dapat diregangkan dan disusutkan. Transformasi ini membantu kita menyesuaikan model dengan keadaan nyata.
+sec: Dilatasi vertikal || y = a·f(x) mengalikan setiap nilai y dengan a. Jika a > 1 grafik meregang, jika 0 < a < 1 grafik menyusut, dan jika a < 0 terjadi juga refleksi terhadap sumbu X. || Titik (x, y) → (x, ay)
+sec: Dilatasi horizontal || y = f(bx) membagi setiap nilai x dengan b. Jika b > 1 grafik menyusut ke arah sumbu Y, jika 0 < b < 1 grafik meregang. || Titik (x, y) → (x/b, y)
+sec: Memilih jenis fungsi || Periksa data berjarak sama: selisih tetap berarti linear, selisih kedua tetap berarti kuadrat, rasio tetap berarti eksponensial. || Selisih atau rasio
+sec: Menyusun dan menguji model || Tulis model dasar, sesuaikan dengan transformasi, lalu bandingkan nilai model dengan data. Model yang baik memberi selisih kecil dan masuk akal dalam konteks. || Model → uji → perbaiki
+lkpd: Mencocokkan Data dengan Model || 80 menit || Guru memberikan tiga kelompok data. Hitung selisih dan rasionya, tentukan jenis fungsi, lalu tulis modelnya. ;; Tabel data: || Menentukan jenis model dari data || Data;Selisih pertama;Selisih kedua atau rasio;Jenis model / 3, 7, 11, 15;…;…;… / 1, 4, 9, 16;…;…;… / 5, 10, 20, 40;…;…;… / 2, 5, 10, 17;…;…;…
+proj: Ramalan Data Sekolah || Kelompok (3–4 orang) || Bagaimana memodelkan data nyata di sekolah dengan fungsi dan transformasinya untuk membuat ramalan sederhana? || Laporan pemodelan berisi data, grafik, pilihan jenis fungsi, model hasil transformasi, uji kecocokan, dan ramalan. || Kumpulkan data minimal 6 titik. ;; Tentukan jenis fungsi. ;; Susun dan transformasikan model. ;; Uji dengan data. ;; Sajikan ramalan dan batasannya. || “Model yang baik lahir dari data yang jujur.”
+game: Regang Susut || 📈 || duel || Adu cepat mengenali dilatasi grafik dan memilih jenis model dari data. || Dilatasi vertikal ;; Dilatasi horizontal ;; Memilih model
+g1: y = 4f(x) membuat grafik … || meregang vertikal || menyusut horizontal || bergeser kanan
+g1: y = ½x² dibanding y = x² tampak … || lebih lebar || lebih sempit || terbalik
+g1: Titik (2, 3) pada y = f(x) menjadi … pada y = 2f(x) || (2, 6) || (4, 3) || (1, 3)
+g1: y = −2x² terbuka ke … || bawah || atas || kanan
+g1: Jika f(1) = 5, maka 3f(1) = … || 15 || 8 || 5
+g2: y = f(2x) membuat grafik … || menyusut horizontal || meregang vertikal || bergeser atas
+g2: Titik (4, 1) pada y = f(x) menjadi … pada y = f(2x) || (2, 1) || (8, 1) || (4, 2)
+g2: Jika f(x) = x², maka f(3x) = … || 9x² || 3x² || x² + 3
+g2: Jika f(x) = x + 1, maka f(2x) = … || 2x + 1 || 2x + 2 || x + 2
+g2: y = f(½x) membuat grafik … || meregang horizontal || menyusut horizontal || bercermin
+g3: Data 4, 7, 10, 13 cocok dengan model … || linear || eksponensial || kuadrat
+g3: Data 3, 6, 12, 24 cocok dengan model … || eksponensial || linear || konstan
+g3: Data 1, 4, 9, 16 cocok dengan model … || kuadrat || linear || eksponensial
+g3: P(t) = 100 × 2ᵗ, nilai P(4) = … || 1.600 || 800 || 400
+g3: Selisih kedua yang tetap menunjukkan fungsi … || kuadrat || linear || eksponensial
+info: Dilatasi & Model || ↕️:a·f(x):regang vertikal ;; ↔️:f(bx):susut horizontal ;; 📊:Data:selisih atau rasio ;; 🧪:Uji:bandingkan dengan data || Sesuaikan model dengan kenyataan
+flow: Memodelkan Situasi Nyata || io:Input: data berjarak sama ;; p:Hitung selisih pertama dan kedua ;; d:Apakah selisihnya tetap?|Hitung rasio untuk model eksponensial ;; p:Tulis model dan sesuaikan dengan transformasi ;; p:Uji model dengan data ;; io:Output: model dan ramalan yang masuk akal
+
+## 9
+meta: sem=2 | el=3 | emoji=⭕ | model=DL | mode=read | tp=F.3.1
+title: Unsur-unsur Lingkaran
+desc: Mengenali titik pusat, jari-jari, diameter, tali busur, busur, apotema, juring, dan tembereng, serta memakai hubungan apotema dan tali busur untuk menghitung panjang.
+tt: Masalah kontekstual – meja bundar dan tampah anyaman
+mt: Tampah Anyaman Ibu Sarifa
+text: Ibu Sarifa membuat tampah anyaman bambu berbentuk lingkaran dengan jari-jari 10 cm. Garis yang melalui pusat dan menghubungkan dua titik pada lingkaran disebut [[diameter]], panjangnya 2 × 10 = 20 cm.¶Untuk memperkuat tampah, ia memasang bilah bambu lurus yang menghubungkan dua titik pada tepi tampah. Bilah ini disebut [[tali busur]] dan panjangnya 16 cm.¶Jarak terpendek dari pusat ke tali busur disebut apotema. Apotema tegak lurus tali busur dan membagi tali busur menjadi dua bagian sama panjang, yaitu 8 cm.¶Dengan teorema Pythagoras, panjang apotema = √(10² − 8²) = √36 = [[6]] cm.¶Daerah yang dibatasi dua jari-jari dan sebuah busur disebut juring, sedangkan daerah yang dibatasi tali busur dan busurnya disebut tembereng.
+focus: Tali busur = ruas garis yang menghubungkan dua titik pada lingkaran ;; Apotema = ruas garis terpendek dari pusat ke tali busur, tegak lurus tali busur ;; Tembereng = daerah yang dibatasi tali busur dan busur
+fex: d = 2r = 20 cm ;; Apotema membagi tali busur 16 cm menjadi 8 cm dan 8 cm ;; Apotema = √(10² − 8²) = 6 cm
+quiz: Diameter tampah dengan jari-jari 10 cm adalah … || 20 cm || 10 cm || 5 cm || 31,4 cm || d = 2r.
+quiz: Bilah bambu yang menghubungkan dua titik pada tepi tampah disebut … || tali busur || jari-jari || apotema || juring || Menurut teks.
+quiz: Panjang apotema pada tampah adalah … || 6 cm || 8 cm || 10 cm || 4 cm || √(100 − 64).
+quiz: Daerah yang dibatasi dua jari-jari dan busur disebut … || juring || tembereng || apotema || tali busur || Seperti potongan kue.
+quiz: Tali busur terpanjang pada suatu lingkaran adalah … || diameter || apotema || jari-jari || busur || Melalui pusat.
+task: Cari tiga benda berbentuk lingkaran di rumah atau sekolah. Ukur diameternya, gambar satu tali busur, ukur panjangnya, lalu hitung apotema dengan teorema Pythagoras dan bandingkan dengan hasil pengukuran langsung.
+disc: Mengapa apotema selalu membagi tali busur menjadi dua bagian sama panjang? Jelaskan dengan segitiga yang terbentuk dari dua jari-jari.
+pem: Sebuah bilah bambu dipasang melintang pada tampah, tetapi tidak melalui pusatnya. Bagaimana cara mengetahui jarak bilah itu ke pusat tampah tanpa mengukurnya langsung? || Tampah anyaman || sky(#ffe9d6,#fff8f0) + ground(178,#d8e6b0) + bowl(200,150,1) + person(320,178,.6,#e0425a) + txt(200,40,"seberapa jauh dari pusat?",16,#14306e) + txt(200,215,"jari-jari, tali busur, apotema",14,#e0425a)
+lead: Lingkaran ada di mana-mana: roda, tampah, piring, dan jam dinding. Mengenali unsurnya adalah langkah pertama memecahkan masalah lingkaran.
+sec: Unsur berupa titik dan garis || Titik pusat, jari-jari (r), diameter (d = 2r), tali busur, dan apotema. Diameter adalah tali busur terpanjang. || d = 2r
+sec: Unsur berupa lengkung dan daerah || Busur adalah bagian keliling lingkaran. Juring dibatasi dua jari-jari dan busur. Tembereng dibatasi tali busur dan busur. || Busur · juring · tembereng
+sec: Hubungan apotema dan tali busur || Apotema tegak lurus tali busur dan membagi tali busur sama panjang, sehingga terbentuk segitiga siku-siku dengan sisi apotema, setengah tali busur, dan jari-jari. || r² = a² + (½t)²
+sec: Keliling dan luas || Keliling lingkaran K = 2πr dan luas L = πr². Gunakan π = 22/7 bila jari-jari kelipatan 7 dan π = 3,14 untuk lainnya. || K = 2πr, L = πr²
+lkpd: Mengukur Lingkaran di Sekitar || 80 menit || Ukur tiga benda berbentuk lingkaran. Gambar satu tali busur pada setiap benda, lalu hitung apotemanya dan bandingkan dengan hasil ukur. ;; Tabel pengukuran: || Unsur lingkaran benda di sekitar || Benda;Jari-jari;Tali busur;Apotema hitung;Apotema ukur / Piring;…;…;…;… / Tutup panci;…;…;…;… / Jam dinding;…;…;…;…
+proj: Katalog Benda Melingkar Ternate || Kelompok (3–4 orang) || Bagaimana menampilkan unsur-unsur lingkaran pada benda budaya dan sehari-hari di Ternate? || Katalog foto benda melingkar (tampah, tifa, roda, piring) dengan penandaan unsur lingkaran dan perhitungan sederhana. || Kumpulkan foto benda melingkar. ;; Ukur jari-jari dan tali busur. ;; Tandai unsur lingkaran. ;; Hitung apotema dan luas. ;; Susun katalog. || “Matematika tersembunyi di anyaman dan tabuhan.”
+game: Roda Unsur || ⭕ || rocket || Luncurkan roket dengan mengenali unsur lingkaran dan menghitung apotema. || Unsur garis ;; Unsur daerah ;; Apotema dan Pythagoras
+g1: Jari-jari 7 cm, maka diameter … || 14 cm || 7 cm || 3,5 cm
+g1: Diameter 30 cm, maka jari-jari … || 15 cm || 30 cm || 60 cm
+g1: Tali busur yang melalui pusat disebut … || diameter || apotema || busur
+g1: Jarak terpendek pusat ke tali busur disebut … || apotema || jari-jari || juring
+g1: Ruas garis dari pusat ke titik pada lingkaran disebut … || jari-jari || tali busur || tembereng
+g2: Bagian keliling lingkaran disebut … || busur || juring || apotema
+g2: Daerah antara tali busur dan busur disebut … || tembereng || juring || diameter
+g2: Potongan kue berbentuk lingkaran menyerupai … || juring || tembereng || apotema
+g2: Keliling lingkaran berjari-jari 7 cm dengan π = 22/7 adalah … || 44 cm || 22 cm || 154 cm
+g2: Luas lingkaran berjari-jari 7 cm dengan π = 22/7 adalah … || 154 cm² || 44 cm² || 49 cm²
+g3: r = 5 cm dan tali busur 8 cm, apotema … || 3 cm || 4 cm || 6 cm
+g3: r = 13 cm dan tali busur 24 cm, apotema … || 5 cm || 12 cm || 10 cm
+g3: r = 10 cm dan apotema 6 cm, tali busur … || 16 cm || 8 cm || 12 cm
+g3: Apotema membagi tali busur menjadi … || dua bagian sama panjang || tiga bagian || dua bagian tidak sama
+g3: Sudut antara apotema dan tali busur adalah … || 90° || 45° || 180°
+info: Unsur Lingkaran || 📍:Pusat:titik tengah ;; 📏:Jari-jari:r, d = 2r ;; ➖:Tali busur:dua titik tepi ;; 📐:Apotema:tegak lurus tali busur || Kenali, lalu hitung
+flow: Menghitung Apotema || io:Input: jari-jari dan tali busur ;; p:Bagi dua panjang tali busur ;; p:Bentuk segitiga siku-siku ;; d:Apakah jari-jari lebih panjang dari setengah tali busur?|Periksa kembali data ;; p:Hitung √(r² − (½t)²) ;; io:Output: panjang apotema
+
+## 10
+meta: sem=2 | el=3 | emoji=📐 | model=PBL | mode=read | tp=F.3.2
+title: Sudut Pusat dan Sudut Keliling
+desc: Menemukan dan membuktikan hubungan sudut pusat dan sudut keliling, sudut keliling yang menghadap diameter, serta sifat segi empat tali busur.
+tt: Masalah kontekstual – sudut pandang ke papan tulis
+mt: Kursi Mana yang Melihat Papan Sama Lebar?
+text: Kelas XI-3 menata kursi melingkar untuk diskusi. Papan tulis kecil diletakkan sebagai tali busur AB, dan guru duduk di pusat lingkaran O.¶Sudut yang titik sudutnya di pusat, yaitu ∠AOB, disebut sudut [[pusat]]. Sudut yang titik sudutnya pada lingkaran, misalnya ∠ACB dari kursi C, disebut sudut keliling.¶Jika ∠AOB = 100°, setiap siswa yang duduk pada busur besar melihat papan dengan sudut ∠ACB = ½ × 100° = [[50°]]. Sudut keliling yang menghadap busur yang sama selalu sama besar.¶Jika papan dipasang sepanjang diameter, sudut keliling yang menghadapnya selalu [[90°]].¶Empat kursi yang terletak pada lingkaran membentuk segi empat tali busur. Jumlah dua sudut yang berhadapan selalu 180°.
+focus: Sudut pusat = sudut yang titik sudutnya di pusat lingkaran ;; Sudut keliling = sudut yang titik sudutnya pada lingkaran dan kakinya tali busur ;; Hubungan = sudut keliling = ½ × sudut pusat yang menghadap busur yang sama
+fex: ∠AOB = 100° maka ∠ACB = 50° ;; Sudut keliling menghadap diameter = 90° ;; Segi empat tali busur: ∠A + ∠C = 180°
+quiz: Jika sudut pusat 100°, sudut keliling yang menghadap busur sama adalah … || 50° || 100° || 200° || 80° || Setengah sudut pusat.
+quiz: Sudut keliling yang menghadap diameter besarnya … || 90° || 180° || 45° || 60° || Sudut pusatnya 180°.
+quiz: Jika sudut keliling 35°, sudut pusat yang menghadap busur sama adalah … || 70° || 35° || 17,5° || 145° || Dua kali sudut keliling.
+quiz: Pada segi empat tali busur, jika ∠A = 110°, maka sudut di hadapannya … || 70° || 110° || 90° || 250° || 180° − 110°.
+quiz: Dua sudut keliling yang menghadap busur yang sama besarnya … || sama || berbeda dua kali || saling berpelurus || selalu 90° || Sifat sudut keliling.
+task: Gambar lingkaran dengan jangka, buat satu sudut pusat, lalu tiga sudut keliling yang menghadap busur yang sama. Ukur semuanya dengan busur derajat, catat dalam tabel, dan tuliskan pola yang kamu temukan beserta alasannya.
+disc: Mengapa sudut keliling yang menghadap diameter selalu siku-siku? Jelaskan dengan hubungan sudut pusat dan sudut keliling.
+pem: Beberapa siswa duduk di tepi lingkaran dan melihat papan yang sama. Apakah siswa yang duduk lebih jauh melihat papan dengan sudut yang lebih kecil? Bagaimana cara membuktikannya? || Kursi diskusi melingkar || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + person(100,178,.6,#e0425a) + person(200,178,.6,#2563c9) + person(300,178,.6,#2f7a42) + book(200,120,.6) + txt(200,40,"sudut pandang sama?",18,#14306e) + txt(200,215,"ukur dan buktikan",14,#e0425a)
+lead: Sudut-sudut dalam lingkaran memiliki hubungan yang tetap. Sekali ditemukan, hubungan ini memudahkan banyak perhitungan.
+sec: Sudut pusat dan busur || Besar sudut pusat sama dengan besar busur yang dihadapinya. Satu putaran penuh adalah 360°. || Sudut pusat = besar busur
+sec: Sudut keliling || Sudut keliling besarnya setengah sudut pusat yang menghadap busur yang sama. Hubungan ini dapat dibuktikan dengan segitiga sama kaki yang dibentuk jari-jari. || Keliling = ½ pusat
+sec: Akibat hubungan || Sudut keliling yang menghadap busur sama besarnya sama. Sudut keliling yang menghadap diameter besarnya 90°. || Sama busur, sama sudut
+sec: Segi empat tali busur || Segi empat yang keempat titik sudutnya pada lingkaran memiliki sudut berhadapan yang jumlahnya 180°. || ∠A + ∠C = ∠B + ∠D = 180°
+lkpd: Menemukan Hubungan Sudut || 80 menit || Lukis lingkaran berjari-jari 6 cm. Buat sudut pusat dan beberapa sudut keliling yang menghadap busur yang sama, ukur, lalu lengkapi tabel. ;; Tabel pengukuran: || Sudut pusat dan sudut keliling || Percobaan;Sudut pusat;Sudut keliling 1;Sudut keliling 2;Pola / 1;60°;…;…;… / 2;100°;…;…;… / 3;140°;…;…;… / 4;180°;…;…;…
+proj: Penataan Ruang Diskusi Melingkar || Kelompok (3–4 orang) || Bagaimana menata kursi diskusi agar setiap siswa melihat papan dengan sudut pandang yang sama? || Denah penataan kursi berbasis lingkaran, perhitungan sudut pandang, dan bukti hubungan sudut keliling. || Ukur ruang dan papan. ;; Rancang lingkaran kursi. ;; Hitung sudut pandang. ;; Uji di kelas. ;; Presentasikan denah. || “Duduk melingkar, pandangan setara.”
+game: Busur Sudut || 📐 || escape || Keluar dari ruang lingkaran dengan menghitung sudut pusat, sudut keliling, dan segi empat tali busur. || Sudut pusat ;; Sudut keliling ;; Segi empat tali busur
+g1: Sudut yang titik sudutnya di pusat disebut sudut … || pusat || keliling || luar
+g1: Besar sudut pusat sama dengan besar … || busur yang dihadapi || tali busur || jari-jari
+g1: Busur setengah lingkaran besarnya … || 180° || 90° || 360°
+g1: Sudut pusat seperempat lingkaran besarnya … || 90° || 45° || 180°
+g1: Satu putaran penuh besarnya … || 360° || 180° || 90°
+g2: Sudut pusat 80°, sudut keliling sebusur … || 40° || 80° || 160°
+g2: Sudut keliling 25°, sudut pusat sebusur … || 50° || 25° || 12,5°
+g2: Sudut pusat 150°, sudut keliling sebusur … || 75° || 150° || 30°
+g2: Sudut keliling menghadap diameter … || 90° || 180° || 60°
+g2: Dua sudut keliling 40° dan x menghadap busur sama, x = … || 40° || 80° || 20°
+g3: Segi empat tali busur ∠A = 95°, sudut hadapannya … || 85° || 95° || 265°
+g3: Segi empat tali busur ∠B = 120°, sudut hadapannya … || 60° || 120° || 30°
+g3: Jumlah sudut berhadapan segi empat tali busur … || 180° || 360° || 90°
+g3: Segitiga dalam setengah lingkaran dengan alas diameter selalu … || siku-siku || sama sisi || tumpul
+g3: Sudut keliling 2x dan sudut pusat sebusur 100°, x = … || 25° || 50° || 100°
+info: Sudut Lingkaran || 🎯:Pusat:= busur ;; 👁️:Keliling:½ pusat ;; 📏:Diameter:sudut 90° ;; 🔲:Segi empat:berhadapan 180° || Hubungan yang selalu berlaku
+flow: Menghitung Sudut Lingkaran || io:Input: gambar dan sudut yang diketahui ;; p:Tentukan busur yang dihadapi ;; d:Apakah titik sudutnya di pusat?|Gunakan sudut keliling = ½ sudut pusat ;; p:Gunakan sudut pusat = besar busur ;; p:Periksa dengan sifat diameter atau segi empat ;; io:Output: besar sudut yang dicari
+
+## 11
+meta: sem=2 | el=3 | emoji=🍰 | model=PBL | mode=read | tp=F.3.3
+title: Sudut Dalam, Sudut Luar, Busur, dan Juring
+desc: Menghitung sudut yang dibentuk dua tali busur berpotongan di dalam dan di luar lingkaran, panjang busur, dan luas juring untuk masalah nyata.
+tt: Masalah kontekstual – kue bika dan taman bundar
+mt: Kue Bika dan Taman Bundar
+text: Ibu kantin memotong kue bika berbentuk lingkaran berjari-jari 21 cm menjadi 6 potong sama besar. Setiap potong membentuk juring dengan sudut pusat 360° : 6 = 60°.¶Panjang busur setiap potong adalah 60/360 × 2 × 22/7 × 21 = [[22]] cm, sedangkan luas juringnya 60/360 × 22/7 × 21² = [[231]] cm².¶Di taman sekolah yang berbentuk lingkaran, dua jalan setapak berupa tali busur berpotongan di dalam lingkaran. Besar sudut di antara keduanya adalah setengah jumlah busur yang diapitnya. Jika busurnya 80° dan 40°, sudutnya ½(80° + 40°) = 60°.¶Jika dua garis berpotongan di luar lingkaran, sudutnya adalah setengah [[selisih]] busur yang diapit. Untuk busur 100° dan 30°, sudutnya ½(100° − 30°) = 35°.
+focus: Panjang busur = α/360° × 2πr ;; Luas juring = α/360° × πr² ;; Sudut dalam dan luar = ½(jumlah busur) untuk perpotongan di dalam, ½(selisih busur) untuk perpotongan di luar
+fex: Juring 60° pada r = 21 cm: busur 22 cm ;; Luas juring 231 cm² ;; Sudut dalam ½(80° + 40°) = 60°
+quiz: Sudut pusat setiap potong kue bika adalah … || 60° || 30° || 90° || 45° || 360° : 6.
+quiz: Panjang busur setiap potong kue adalah … || 22 cm || 44 cm || 21 cm || 132 cm || 1/6 × 132.
+quiz: Luas setiap potong kue adalah … || 231 cm² || 1.386 cm² || 22 cm² || 462 cm² || 1/6 × 1.386.
+quiz: Sudut antara dua tali busur yang berpotongan di dalam dengan busur 80° dan 40° adalah … || 60° || 120° || 40° || 20° || ½(80° + 40°).
+quiz: Sudut luar dengan busur 100° dan 30° adalah … || 35° || 65° || 70° || 130° || ½(100° − 30°).
+task: Ukur satu benda berbentuk lingkaran yang dibagi menjadi beberapa bagian (kue, pizza, atau taman). Hitung sudut pusat, panjang busur, dan luas setiap bagian, lalu periksa apakah jumlah luas semua bagian sama dengan luas lingkaran.
+disc: Mengapa rumus panjang busur dan luas juring sama-sama memakai perbandingan α/360°? Apa arti perbandingan itu?
+pem: Kue bika dipotong 8 bagian sama besar, sedangkan kue lain berukuran sama dipotong 6 bagian. Berapa banyak luas yang hilang dari satu potong jika kamu memilih kue yang dipotong 8? || Kue bika di kantin || sky(#ffe9d6,#fff8f0) + ground(178,#d8e6b0) + bowl(140,150,.8) + bowl(270,150,.8) + txt(200,40,"potongan mana yang lebih besar?",16,#14306e) + txt(200,215,"bandingkan sudut pusatnya",14,#e0425a)
+lead: Juring, busur, dan sudut antara tali busur sering muncul saat membagi benda bundar atau merancang taman. Semuanya berpangkal pada sudut pusat.
+sec: Panjang busur || Panjang busur sebanding dengan sudut pusatnya: panjang busur = α/360° × 2πr. || Busur = α/360° × keliling
+sec: Luas juring || Luas juring sebanding dengan sudut pusatnya: luas juring = α/360° × πr². Luas tembereng = luas juring − luas segitiga. || Juring = α/360° × luas lingkaran
+sec: Sudut dalam || Jika dua tali busur berpotongan di dalam lingkaran, besar sudutnya setengah jumlah busur yang diapit sudut itu dan sudut bertolak belakangnya. || ½(busur 1 + busur 2)
+sec: Sudut luar || Jika dua garis potong berpotongan di luar lingkaran, besar sudutnya setengah selisih busur jauh dan busur dekat yang diapitnya. || ½(busur jauh − busur dekat)
+lkpd: Membagi Kue dan Taman || 80 menit || Lengkapi tabel untuk lingkaran berjari-jari 14 cm yang dibagi menjadi beberapa juring sama besar. Gunakan π = 22/7. ;; Tabel juring: || Panjang busur dan luas juring r = 14 cm || Banyak potong;Sudut pusat;Panjang busur;Luas juring / 2;…;…;… / 4;…;…;… / 7;…;…;… / 8;…;…;…
+proj: Rancangan Taman Bundar Sekolah || Kelompok (3–4 orang) || Bagaimana merancang taman bundar sekolah dengan petak bunga berbentuk juring dan jalan setapak berupa tali busur? || Denah taman berskala dengan perhitungan luas setiap petak, panjang pagar busur, dan sudut antarjalan. || Ukur lahan. ;; Rancang pembagian juring. ;; Hitung luas dan panjang busur. ;; Hitung sudut antarjalan. ;; Sajikan denah dan anggaran sederhana. || “Taman yang indah dimulai dari pembagian yang adil.”
+game: Potong Kue || 🍰 || duel || Adu cepat menghitung panjang busur, luas juring, sudut dalam, dan sudut luar. || Panjang busur ;; Luas juring ;; Sudut dalam dan luar
+g1: Busur 90° pada r = 14 cm dengan π = 22/7 panjangnya … || 22 cm || 44 cm || 88 cm
+g1: Busur 180° pada r = 7 cm dengan π = 22/7 panjangnya … || 22 cm || 44 cm || 11 cm
+g1: Busur 120° pada r = 21 cm dengan π = 22/7 panjangnya … || 44 cm || 22 cm || 66 cm
+g1: Panjang busur sebanding dengan … || sudut pusat || tali busur || apotema
+g1: Keliling lingkaran r = 21 cm dengan π = 22/7 adalah … || 132 cm || 66 cm || 1.386 cm
+g2: Juring 90° pada r = 14 cm luasnya … || 154 cm² || 616 cm² || 44 cm²
+g2: Juring 180° pada r = 7 cm luasnya … || 77 cm² || 154 cm² || 22 cm²
+g2: Juring 60° pada r = 21 cm luasnya … || 231 cm² || 462 cm² || 22 cm²
+g2: Luas lingkaran r = 14 cm dengan π = 22/7 adalah … || 616 cm² || 154 cm² || 88 cm²
+g2: Luas tembereng = luas juring dikurangi luas … || segitiga || lingkaran || busur
+g3: Sudut dalam dengan busur 70° dan 50° adalah … || 60° || 120° || 10°
+g3: Sudut dalam dengan busur 100° dan 60° adalah … || 80° || 160° || 20°
+g3: Sudut luar dengan busur 120° dan 40° adalah … || 40° || 80° || 160°
+g3: Sudut luar dengan busur 150° dan 50° adalah … || 50° || 100° || 200°
+g3: Sudut dalam memakai ½ dari … busur || jumlah || selisih || hasil kali
+info: Busur & Juring || 🌀:Busur:α/360° × 2πr ;; 🍰:Juring:α/360° × πr² ;; ✖️:Sudut dalam:½ jumlah busur ;; 🔺:Sudut luar:½ selisih busur || Semua dari sudut pusat
+flow: Menghitung Bagian Lingkaran || io:Input: jari-jari dan sudut atau busur ;; p:Tentukan perbandingan α/360° ;; d:Yang dicari panjang atau luas?|Gunakan rumus luas juring ;; p:Gunakan rumus panjang busur ;; p:Periksa satuan dan kewajaran ;; io:Output: ukuran bagian lingkaran
+
+## 12
+meta: sem=2 | el=3 | emoji=⚙️ | model=PjBL | mode=read | tp=F.3.4
+title: Garis Singgung dan Masalah Lingkaran
+desc: Memakai sifat garis singgung yang tegak lurus jari-jari, menghitung panjang garis singgung dari titik di luar lingkaran dan garis singgung persekutuan dua lingkaran untuk masalah nyata.
+tt: Masalah kontekstual – sabuk mesin parut kelapa
+mt: Sabuk Mesin Parut Kelapa
+text: Pak Arman merakit mesin parut kelapa. Dua roda sabuk berjari-jari 8 cm dan 3 cm dipasang dengan jarak kedua pusatnya 13 cm. Sabuk yang lurus di antara kedua roda menyentuh setiap roda tepat di satu titik.¶Garis yang menyentuh lingkaran tepat di satu titik disebut garis [[singgung]]. Garis singgung selalu tegak lurus jari-jari di titik singgungnya.¶Karena sabuk tidak menyilang, bagian lurusnya adalah garis singgung persekutuan [[luar]]. Panjangnya √(d² − (R − r)²) = √(13² − 5²) = √144 = 12 cm.¶Jika sabuk dipasang menyilang, panjangnya dihitung dengan garis singgung persekutuan dalam: √(d² − (R + r)²).¶Untuk satu lingkaran, panjang garis singgung dari titik P di luar lingkaran adalah √(OP² − r²). Jika OP = 13 cm dan r = 5 cm, panjangnya [[12]] cm.
+focus: Garis singgung = garis yang menyentuh lingkaran tepat di satu titik dan tegak lurus jari-jari di titik itu ;; Garis singgung persekutuan luar = √(d² − (R − r)²) ;; Garis singgung persekutuan dalam = √(d² − (R + r)²)
+fex: Persekutuan luar: √(13² − 5²) = 12 cm ;; Garis singgung dari titik luar: √(OP² − r²) ;; Sabuk menyilang memakai rumus persekutuan dalam
+quiz: Sudut antara garis singgung dan jari-jari di titik singgung adalah … || 90° || 45° || 180° || 60° || Selalu tegak lurus.
+quiz: Panjang bagian lurus sabuk mesin parut adalah … || 12 cm || 13 cm || 5 cm || 11 cm || √(169 − 25).
+quiz: Sabuk yang dipasang menyilang dihitung dengan rumus garis singgung persekutuan … || dalam || luar || tunggal || diameter || R + r.
+quiz: Panjang garis singgung dari P dengan OP = 13 cm dan r = 5 cm adalah … || 12 cm || 8 cm || 18 cm || 14 cm || √(169 − 25).
+quiz: Dua lingkaran berjari-jari 5 cm dan 4 cm berjarak pusat 15 cm. Panjang garis singgung persekutuan dalamnya adalah … || 12 cm || 9 cm || 14 cm || 15 cm || √(225 − 81).
+task: Amati satu alat yang memakai sabuk atau rantai pada dua roda (sepeda, mesin jahit, atau mesin parut). Ukur jari-jari kedua roda dan jarak pusatnya, hitung panjang bagian lurus sabuk, lalu bandingkan dengan hasil pengukuran langsung.
+disc: Mengapa garis singgung harus tegak lurus jari-jari? Apa yang terjadi jika sebuah garis tidak tegak lurus jari-jari di titik pertemuannya dengan lingkaran?
+pem: Sabuk mesin parut kelapa putus. Pak Arman ingin membeli sabuk baru, tetapi tidak mau membongkar mesin untuk mengukurnya. Bagaimana cara menghitung panjang bagian lurus sabuk hanya dari ukuran roda dan jaraknya? || Bengkel mesin parut || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + house(200,172,.8,#ffffff,#c4473a) + person(120,178,.7,#2563c9) + bowl(280,150,.6) + txt(200,40,"ukur tanpa membongkar?",18,#14306e) + txt(200,215,"gunakan garis singgung",14,#e0425a)
+lead: Sabuk mesin, rantai sepeda, dan jalan yang menyinggung bundaran semuanya memakai sifat garis singgung lingkaran.
+sec: Sifat garis singgung || Garis singgung menyentuh lingkaran di satu titik dan tegak lurus jari-jari di titik itu. Dari satu titik di luar lingkaran dapat ditarik dua garis singgung yang sama panjang. || Singgung ⊥ jari-jari
+sec: Garis singgung dari titik luar || Jari-jari, garis singgung, dan ruas OP membentuk segitiga siku-siku, sehingga panjang garis singgung = √(OP² − r²). || √(OP² − r²)
+sec: Garis singgung persekutuan || Untuk dua lingkaran dengan jarak pusat d: persekutuan luar = √(d² − (R − r)²) dan persekutuan dalam = √(d² − (R + r)²). || Luar memakai R − r, dalam memakai R + r
+sec: Menyelesaikan masalah nyata || Gambar sketsa, tandai pusat, jari-jari, dan titik singgung, tentukan jenis garis singgung, lalu hitung dengan teorema Pythagoras. || Sketsa → jenis → hitung
+lkpd: Menghitung Sabuk dan Rantai || 80 menit || Ukur roda pada sepeda atau alat sabuk di sekolah. Lengkapi tabel, hitung panjang garis singgung persekutuan, lalu bandingkan dengan hasil ukur. ;; Tabel pengukuran: || Garis singgung persekutuan pada alat nyata || Alat;R;r;d;Hitungan;Hasil ukur / Sepeda;…;…;…;…;… / Mesin jahit;…;…;…;…;… / Model karton;…;…;…;…;…
+proj: Rancang Bangun Alat Sabuk || Kelompok (3–4 orang) || Bagaimana merancang model alat dengan dua roda dan sabuk yang ukurannya tepat? || Model alat dari karton atau kayu dengan perhitungan garis singgung, panjang sabuk, dan laporan uji coba. || Tentukan ukuran dua roda. ;; Tentukan jarak pusat. ;; Hitung garis singgung persekutuan. ;; Buat dan uji model. ;; Laporkan selisih hitung dan ukur. || “Ukuran yang tepat membuat mesin berputar lancar.”
+game: Sabuk Putar || ⚙️ || escape || Keluar dari bengkel dengan menghitung garis singgung dan garis singgung persekutuan. || Sifat garis singgung ;; Garis singgung titik luar ;; Garis singgung persekutuan
+g1: Garis singgung menyentuh lingkaran di … titik || satu || dua || tiga
+g1: Garis singgung tegak lurus … || jari-jari || tali busur || diameter lain
+g1: Dari titik di luar lingkaran dapat ditarik … garis singgung || dua || satu || tak hingga
+g1: Dua garis singgung dari satu titik luar panjangnya … || sama || berbeda || selalu nol
+g1: Segitiga dari pusat, titik singgung, dan titik luar adalah segitiga … || siku-siku || sama sisi || tumpul
+g2: OP = 10 cm, r = 6 cm, garis singgung … || 8 cm || 4 cm || 16 cm
+g2: OP = 17 cm, r = 8 cm, garis singgung … || 15 cm || 9 cm || 25 cm
+g2: OP = 25 cm, r = 7 cm, garis singgung … || 24 cm || 18 cm || 32 cm
+g2: Garis singgung 12 cm dan r = 5 cm, OP = … || 13 cm || 17 cm || 7 cm
+g2: OP = 5 cm, r = 3 cm, garis singgung … || 4 cm || 2 cm || 8 cm
+g3: Persekutuan luar memakai selisih … || jari-jari || diameter || jarak
+g3: R = 8, r = 3, d = 13, persekutuan luar … || 12 || 5 || 10
+g3: R = 5, r = 4, d = 15, persekutuan dalam … || 12 || 9 || 14
+g3: R = 6, r = 2, d = 5, persekutuan luar … || 3 || 4 || 1
+g3: Sabuk yang menyilang memakai rumus persekutuan … || dalam || luar || tunggal
+info: Garis Singgung || ✋:Singgung:tegak lurus jari-jari ;; 📍:Titik luar:√(OP² − r²) ;; 🔗:Luar:√(d² − (R − r)²) ;; ❌:Dalam:√(d² − (R + r)²) || Pythagoras di balik lingkaran
+flow: Menghitung Garis Singgung Persekutuan || io:Input: R, r, dan jarak pusat d ;; p:Gambar sketsa kedua lingkaran ;; d:Apakah sabuknya menyilang?|Gunakan R − r untuk persekutuan luar ;; p:Gunakan R + r untuk persekutuan dalam ;; p:Hitung dengan Pythagoras ;; io:Output: panjang garis singgung

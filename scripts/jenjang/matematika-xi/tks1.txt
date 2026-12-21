@@ -1,0 +1,78 @@
+## fo-1
+C Kursi Gedung Pertunjukan | Gedung pertunjukan di Ternate (fiktif) menyusun kursi penonton berundak. Baris pertama berisi 24 kursi dan setiap baris di belakangnya bertambah 4 kursi. Panitia mencatat banyak kursi beberapa baris pertama dalam tabel berikut. | Baris ke-;Banyak kursi / 1;24 / 2;28 / 3;32 / 4;36
+P Banyak kursi pada baris ke-15 adalah … || 80 || 84 || 76 || 60 || 24 + 14 × 4.
+K Pernyataan yang benar adalah … || *Beda barisan banyak kursi adalah 4 || *Jumlah kursi 15 baris pertama adalah 780 || *Rumus suku ke-n adalah Un = 4n + 20 || Jumlah kursi 15 baris adalah 1.200 || Banyak kursi baris ke-10 adalah 64 || S15 = 15/2 × (24 + 80).
+C Tabungan Bertambah Tetap | Nisa menabung Rp5.000 pada minggu pertama dan menambah setoran Rp2.000 lebih banyak setiap minggu. Setoran lima minggu pertama disajikan dalam grafik berikut dalam ribuan rupiah. Nisa ingin mengetahui total tabungannya setelah 10 minggu. | G:bar|Setoran tabungan Nisa per minggu (ribu rupiah)|Minggu 1,Minggu 2,Minggu 3,Minggu 4,Minggu 5|5,7,9,11,13|ribu rupiah
+P Setoran Nisa pada minggu ke-10 adalah … || Rp23.000 || Rp25.000 || Rp21.000 || Rp20.000 || 5.000 + 9 × 2.000.
+G Tentukan Benar atau Salah. || Total tabungan Nisa selama 10 minggu adalah Rp140.000 =B ;; Setoran Nisa berlipat dua setiap minggu =S || Bertambah tetap 2.000.
+C Stok Gula Kantin | Kantin sekolah memiliki stok gula 96 kg pada awal bulan. Setiap hari kantin memakai 8 kg gula untuk membuat minuman. Petugas mencatat sisa stok pada akhir beberapa hari pertama dalam tabel berikut. | Akhir hari ke-;Sisa stok (kg) / 1;88 / 2;80 / 3;72 / 4;64
+P Stok gula habis pada akhir hari ke- … || 12 || 11 || 10 || 13 || 96 : 8.
+G Tentukan Benar atau Salah. || Barisan sisa stok memiliki beda −8 =B ;; Sisa stok pada akhir hari ke-6 adalah 50 kg =S || 96 − 48 = 48 kg.
+C Menemukan Suku Pertama | Guru memberi informasi bahwa suatu barisan aritmetika memiliki suku ke-3 sama dengan 14 dan suku ke-7 sama dengan 30. Siswa diminta menentukan suku pertama, beda, dan suku ke-20. Langkah salah satu siswa disajikan dalam tabel berikut. | Langkah;Hasil / U7 − U3 = 4b;30 − 14 = 16 / b;4 / a = U3 − 2b;6 / U20 = a + 19b;…
+P Nilai U20 barisan tersebut adalah … || 82 || 86 || 80 || 76 || 6 + 19 × 4.
+G Tentukan Benar atau Salah. || Beda barisan adalah 4 =B ;; Suku pertama barisan adalah 14 =S || a = 6.
+## fo-2
+C Pertumbuhan Bakteri | Dalam percobaan Biologi, jumlah bakteri awal 50 sel dan menjadi dua kali lipat setiap 30 menit. Siswa mencatat jumlah bakteri pada beberapa waktu pertama dalam tabel berikut. Guru meminta mereka meramalkan jumlah bakteri setelah 3 jam. | Waktu;Jumlah bakteri / 0 menit;50 / 30 menit;100 / 60 menit;200 / 90 menit;400
+P Jumlah bakteri setelah 3 jam adalah … || 3.200 || 1.600 || 6.400 || 800 || 6 kali berlipat: 50 × 2⁶.
+K Pernyataan yang benar adalah … || *Rasio pertumbuhan bakteri adalah 2 || *Dalam 3 jam terjadi 6 kali pembelahan || *Pola jumlah bakteri membentuk barisan geometri || Jumlah bakteri bertambah 50 setiap 30 menit || Setelah 2 jam ada 400 bakteri || 2 jam = 4 periode, 800 bakteri.
+C Pantulan Bola | Bola dijatuhkan dari ketinggian 16 meter dan setiap kali memantul mencapai setengah tinggi sebelumnya. Siswa mencatat tinggi pantulan dalam grafik berikut. Guru meminta siswa menentukan pola dan tinggi pantulan berikutnya. | G:line|Tinggi pantulan bola (meter)|Awal,Pantulan 1,Pantulan 2,Pantulan 3|16,8,4,2|meter
+P Tinggi pantulan ke-4 adalah … || 1 meter || 2 meter || 0,5 meter || 4 meter || 2 × ½.
+G Tentukan Benar atau Salah. || Pola tinggi pantulan merupakan peluruhan dengan rasio ½ =B ;; Tinggi pantulan berkurang 4 meter setiap kali =S || Berkurang setengahnya.
+C Pengikut Akun Usaha | Akun media sosial usaha kue siswa mencatat jumlah pengikut baru setiap pekan setelah promosi. Jumlah pengikut baru disajikan dalam tabel berikut (data latihan). Pemilik akun ingin mengetahui total pengikut baru selama empat pekan. | Pekan;Pengikut baru / 1;100 / 2;300 / 3;900 / 4;2.700
+P Total pengikut baru selama empat pekan adalah … || 4.000 || 2.700 || 3.900 || 4.100 || 100 + 300 + 900 + 2.700.
+G Tentukan Benar atau Salah. || Rasio pertumbuhan pengikut baru adalah 3 =B ;; Pengikut baru pada pekan ke-5 diperkirakan 3.000 =S || 2.700 × 3 = 8.100.
+C Jenis Barisan | Guru memberikan empat barisan bilangan dari berbagai situasi. Siswa diminta menentukan apakah setiap barisan aritmetika, geometri, atau bukan keduanya. Barisan disajikan dalam tabel berikut. | Barisan;Suku-suku / A;7, 14, 28, 56 / B;7, 14, 21, 28 / C;81, 27, 9, 3 / D;1, 3, 6, 10
+P Barisan yang bukan aritmetika dan bukan geometri adalah … || D || A || B || C || Selisih 2, 3, 4 dan rasio tidak tetap.
+G Tentukan Benar atau Salah. || Barisan C merupakan barisan geometri dengan rasio 1/3 =B ;; Barisan A merupakan barisan aritmetika =S || Rasio 2.
+## fo-3
+C Bunga Tunggal Koperasi | Bu Lina menyimpan Rp4.000.000 di koperasi dengan bunga tunggal 5% per tahun. Ia mencatat bunga yang diterima setiap tahun dalam tabel berikut. Bu Lina ingin mengetahui nilai simpanannya setelah 4 tahun. | Tahun ke-;Bunga diterima;Nilai simpanan / 1;Rp200.000;Rp4.200.000 / 2;Rp200.000;Rp4.400.000 / 3;Rp200.000;Rp4.600.000
+P Nilai simpanan Bu Lina setelah 4 tahun adalah … || Rp4.800.000 || Rp4.862.025 || Rp4.200.000 || Rp5.000.000 || 4.000.000 + 4 × 200.000.
+G Tentukan Benar atau Salah. || Bunga tunggal yang diterima setiap tahun sama besar =B ;; Nilai simpanan bunga tunggal membentuk barisan geometri =S || Barisan aritmetika.
+C Pertumbuhan Bunga Majemuk | Tabungan Rp1.000.000 berbunga majemuk 10% per tahun. Nilai tabungan pada awal dan akhir setiap tahun disajikan dalam grafik berikut dalam ribuan rupiah. Guru meminta siswa membaca pertambahan nilainya. | G:line|Nilai tabungan bunga majemuk 10% (ribu rupiah)|Tahun 0,Tahun 1,Tahun 2,Tahun 3,Tahun 4|1000,1100,1210,1331,1464.1|ribu rupiah
+P Nilai tabungan setelah 3 tahun adalah … || Rp1.331.000 || Rp1.300.000 || Rp1.210.000 || Rp1.464.100 || 1.000.000 × 1,1³.
+K Pernyataan yang benar adalah … || *Pertambahan nilai makin besar setiap tahun || *Pertambahan dari tahun 3 ke tahun 4 adalah Rp133.100 || *Rasio nilai tabungan setiap tahun adalah 1,1 || Pertambahan setiap tahun selalu Rp100.000 || Nilai tahun 4 adalah Rp1.400.000 || 1.464.100 − 1.331.000.
+C Tunggal atau Majemuk | Dua bank (fiktif) menawarkan bunga 10% per tahun untuk tabungan Rp2.000.000. Bank A memakai bunga tunggal dan Bank B memakai bunga majemuk. Nilai tabungan selama 3 tahun disajikan dalam tabel berikut. | Tahun ke-;Bank A;Bank B / 1;Rp2.200.000;Rp2.200.000 / 2;Rp2.400.000;Rp2.420.000 / 3;Rp2.600.000;Rp2.662.000
+P Selisih nilai tabungan kedua bank setelah 3 tahun adalah … || Rp62.000 || Rp20.000 || Rp60.000 || Rp262.000 || 2.662.000 − 2.600.000.
+G Tentukan Benar atau Salah. || Pada tahun pertama nilai kedua tabungan sama =B ;; Bank A lebih menguntungkan dalam jangka panjang =S || Bank B lebih besar.
+C Bunga Bulanan | Sebuah lembaga keuangan (fiktif) menawarkan bunga majemuk 12% per tahun yang dihitung setiap bulan. Siswa menghitung nilai simpanan Rp5.000.000 setelah beberapa bulan. Hasil perhitungan disajikan dalam tabel berikut. | Bulan ke-;Nilai simpanan / 0;Rp5.000.000 / 1;Rp5.050.000 / 2;…
+P Nilai simpanan setelah 2 bulan adalah … || Rp5.100.500 || Rp5.100.000 || Rp5.600.000 || Rp5.050.000 || 5.000.000 × 1,01².
+G Tentukan Benar atau Salah. || Suku bunga per bulan adalah 1% =B ;; Suku bunga per bulan adalah 12% =S || 12% : 12.
+## fo-4
+C Tabel Angsuran Pinjaman | Ibu Rosa meminjam Rp6.000.000 di koperasi dengan bunga 2% per bulan selama 6 bulan. Anuitasnya dibulatkan menjadi Rp1.071.155 per bulan. Tabel angsuran dua bulan pertama disajikan berikut. | Bulan;Bunga;Angsuran pokok;Sisa utang / 1;Rp120.000;Rp951.155;Rp5.048.845 / 2;Rp100.977;Rp970.178;Rp4.078.667
+P Bunga bulan pertama dihitung dari … || 2% × Rp6.000.000 || 2% × Rp1.071.155 || 2% × Rp951.155 || 6% × Rp6.000.000 || Sisa utang awal.
+K Pernyataan yang benar adalah … || *Bunga bulan kedua lebih kecil daripada bunga bulan pertama || *Angsuran pokok bulan kedua lebih besar daripada bulan pertama || *Angsuran pokok = anuitas − bunga || Bunga setiap bulan selalu Rp120.000 || Sisa utang bertambah setiap bulan || Pola tabel anuitas.
+C Membandingkan Skenario | Ibu Rosa membandingkan tiga skenario pinjaman Rp6.000.000. Anuitas dan total bunga setiap skenario dihitung dengan lembar kerja dan dibulatkan. Hasilnya disajikan dalam tabel berikut. | Skenario;Bunga per bulan;Lama;Anuitas;Total bunga / A;2%;6 bulan;Rp1.071.155;Rp426.930 / B;1%;6 bulan;Rp1.035.290;Rp211.741 / C;2%;12 bulan;Rp567.358;Rp808.291
+P Skenario dengan total bunga paling kecil adalah … || B || A || C || semuanya sama || Bunga per bulan lebih rendah.
+G Tentukan Benar atau Salah. || Memperpanjang pinjaman dari 6 menjadi 12 bulan membuat anuitas turun =B ;; Memperpanjang pinjaman membuat total bunga turun =S || Total bunga naik.
+C Pengaruh Suku Bunga | Siswa menyimulasikan pinjaman Rp10.000.000 selama 12 bulan dengan suku bunga berbeda. Anuitas setiap suku bunga disajikan dalam grafik berikut dalam ribuan rupiah (dibulatkan). Guru meminta siswa menyimpulkan pengaruh suku bunga. | G:bar|Anuitas pinjaman Rp10 juta selama 12 bulan (ribu rupiah)|Bunga 1%,Bunga 2%,Bunga 3%|888,946,1005|ribu rupiah
+P Kesimpulan yang tepat dari grafik adalah … || makin tinggi suku bunga, makin besar anuitas || makin tinggi suku bunga, makin kecil anuitas || suku bunga tidak berpengaruh || anuitas selalu Rp1.000.000 || Grafik naik.
+G Tentukan Benar atau Salah. || Anuitas pada bunga 3% lebih dari Rp1.000.000 =B ;; Selisih anuitas bunga 1% dan 3% kurang dari Rp100.000 =S || Selisihnya lebih dari Rp100.000.
+C Iklan Kredit Motor | Sebuah dealer (fiktif) menawarkan motor dengan dua pilihan cicilan tanpa uang muka. Siswa menghitung total pembayaran setiap pilihan. Rincian tawaran disajikan dalam tabel berikut. | Pilihan;Angsuran per bulan;Lama / A;Rp700.000;24 bulan / B;Rp450.000;48 bulan
+P Total pembayaran pilihan B adalah … || Rp21.600.000 || Rp16.800.000 || Rp18.000.000 || Rp10.800.000 || 450.000 × 48.
+G Tentukan Benar atau Salah. || Pilihan A lebih murah secara keseluruhan =B ;; Angsuran yang lebih kecil selalu berarti total bayar lebih kecil =S || B lebih mahal.
+## fo-5
+C Tabel Fungsi Komposisi | Siswa memakai f(x) = x + 2 dan g(x) = 3x. Mereka menghitung nilai kedua urutan komposisi untuk beberapa x. Hasil perhitungan disajikan dalam tabel berikut. | x;(f ∘ g)(x);(g ∘ f)(x) / 0;2;6 / 1;5;9 / 2;8;12 / 3;11;…
+P Nilai (g ∘ f)(3) adalah … || 15 || 11 || 13 || 9 || 3 × (3 + 2).
+K Pernyataan yang benar adalah … || *(f ∘ g)(x) = 3x + 2 || *(g ∘ f)(x) = 3x + 6 || *Kedua urutan komposisi memberi hasil berbeda || (f ∘ g)(x) = (g ∘ f)(x) untuk semua x || (g ∘ f)(x) = 3x + 2 || Komposisi tidak komutatif.
+C Produksi Roti | Satu kilogram tepung menghasilkan 4 roti, sehingga banyak roti dari x kg tepung adalah g(x) = 4x. Keuntungan dari r roti adalah f(r) = 500r − 2.000 rupiah. Data beberapa hari produksi disajikan dalam tabel berikut. | Hari;Tepung (kg);Roti;Keuntungan / Senin;3;12;Rp4.000 / Selasa;5;20;… / Rabu;8;32;Rp14.000
+P Keuntungan hari Selasa adalah … || Rp8.000 || Rp10.000 || Rp2.000 || Rp12.000 || 500 × 20 − 2.000.
+G Tentukan Benar atau Salah. || Model keuntungan dari tepung adalah (f ∘ g)(x) = 2.000x − 2.000 =B ;; Keuntungan dari 8 kg tepung adalah Rp16.000 =S || Rp14.000.
+C Komposisi Fungsi Kuadrat | Guru memberikan f(x) = x² dan g(x) = x + 3. Siswa menghitung nilai komposisi untuk x = 2 dan menuliskan rumusnya. Hasil kerja seorang siswa disajikan dalam tabel berikut. | Bentuk;Hasil siswa / (f ∘ g)(2);25 / (g ∘ f)(2);7 / (f ∘ g)(x);x² + 3 / (g ∘ f)(x);x² + 3
+P Rumus (f ∘ g)(x) yang benar adalah … || (x + 3)² || x² + 3 || x² + 9 || x + 9 || Substitusi g ke f.
+G Tentukan Benar atau Salah. || Nilai (f ∘ g)(2) = 25 =B ;; Rumus (f ∘ g)(x) dan (g ∘ f)(x) sama =S || Berbeda.
+C Memeriksa Jawaban Komposisi | Guru memberikan f(x) = 2x − 1 dan g(x) = x + 4. Empat siswa menuliskan rumus (f ∘ g)(x). Jawaban mereka disajikan dalam tabel berikut untuk diperiksa bersama. | Siswa;Jawaban (f ∘ g)(x) / Arif;2x + 7 / Bela;2x + 3 / Cahya;2x + 8 / Dimas;x + 3
+P Jawaban yang benar adalah milik … || Arif || Bela || Cahya || Dimas || 2(x + 4) − 1.
+G Tentukan Benar atau Salah. || Jawaban Bela sebenarnya rumus (g ∘ f)(x) =B ;; Jawaban Dimas diperoleh dengan substitusi yang benar =S || Keliru.
+## fo-6
+C Memeriksa Rumus Invers | Siswa menentukan invers empat fungsi linear. Guru meminta kelas memeriksa setiap jawaban dengan komposisi f(f⁻¹(x)) = x. Jawaban siswa disajikan dalam tabel berikut. | f(x);f⁻¹(x) menurut siswa / x + 7;x − 7 / 5x;x/5 / 2x − 4;(x − 4)/2 / (x + 1)/3;3x − 1
+P Rumus invers yang keliru adalah untuk f(x) = … || 2x − 4 || x + 7 || 5x || (x + 1)/3 || Seharusnya (x + 4)/2.
+G Tentukan Benar atau Salah. || Invers dari (x + 1)/3 adalah 3x − 1 =B ;; Invers dari 5x adalah x − 5 =S || x/5.
+C Tarif Parkir | Tempat parkir di pelabuhan (fiktif) menarik Rp1.000 untuk karcis ditambah Rp2.000 per jam. Tarif untuk t jam adalah f(t) = 2.000t + 1.000. Beberapa pengendara mencatat tarif yang mereka bayar dalam tabel berikut. | Pengendara;Tarif dibayar / A;Rp5.000 / B;Rp9.000 / C;Rp13.000 / D;Rp3.000
+P Lama parkir pengendara B adalah … || 4 jam || 5 jam || 3 jam || 9 jam || (9.000 − 1.000) : 2.000.
+G Tentukan Benar atau Salah. || Rumus invers tarif parkir adalah (x − 1.000)/2.000 =B ;; Pengendara C parkir selama 7 jam =S || 6 jam.
+C Konversi Suhu Dua Arah | Siswa membuat tabel konversi suhu dengan F = 9/5 C + 32 dan inversnya C = 5/9 (F − 32). Beberapa hasil perhitungan disajikan dalam tabel berikut. Guru meminta siswa memeriksa hasil yang keliru. | °C;°F menurut siswa / 0;32 / 25;77 / 40;104 / 100;180
+P Hasil konversi yang keliru adalah untuk … || 100°C || 0°C || 25°C || 40°C || Seharusnya 212°F.
+G Tentukan Benar atau Salah. || Suhu 104°F setara dengan 40°C =B ;; Rumus invers konversi adalah C = 9/5 (F − 32) =S || 5/9.
+C Grafik Fungsi dan Inversnya | Grafik f(x) = 3x + 1 digambar untuk x = 0 sampai x = 4. Nilai f(x) disajikan dalam grafik berikut. Guru meminta siswa menggunakan grafik untuk menentukan nilai invers. | G:line|Nilai f(x) = 3x + 1|x = 0,x = 1,x = 2,x = 3,x = 4|1,4,7,10,13|f(x)
+P Nilai f⁻¹(10) adalah … || 3 || 10 || 31 || 4 || f(3) = 10.
+G Tentukan Benar atau Salah. || f⁻¹(x) = (x − 1)/3 =B ;; Grafik f dan f⁻¹ simetris terhadap sumbu X =S || Terhadap y = x.

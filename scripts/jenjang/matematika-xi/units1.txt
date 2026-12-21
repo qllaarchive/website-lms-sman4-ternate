@@ -1,0 +1,257 @@
+## 1
+meta: sem=1 | el=1 | emoji=🪜 | model=PBL | mode=read | tp=F.1.1
+title: Barisan dan Deret Aritmetika
+desc: Menemukan pola bertambah tetap, menurunkan rumus suku ke-n dan jumlah n suku pertama, lalu memakainya untuk masalah penjualan, tabungan, dan susunan benda.
+tt: Masalah kontekstual – penjualan roti koperasi
+mt: Roti Koperasi yang Makin Laris
+text: Koperasi SMA Negeri 4 Kota Ternate mulai menjual roti isi. Hari pertama terjual 15 roti, hari kedua 18 roti, hari ketiga 21 roti, dan seterusnya bertambah tetap.¶Barisan 15, 18, 21, … disebut barisan aritmetika karena selisih dua suku berurutan selalu sama. Selisih tetap ini disebut [[beda]], yaitu b = 3.¶Suku ke-n dihitung dengan Un = a + (n − 1)b. Penjualan hari ke-10 adalah U10 = 15 + 9 × 3 = [[42]] roti.¶Jumlah roti yang terjual selama 10 hari adalah deret aritmetika Sn = n/2 × (2a + (n − 1)b), sehingga S10 = 5 × (30 + 27) = [[285]] roti.¶Rumus suku ke-n barisan ini dapat disederhanakan menjadi Un = 3n + 12. Jadi, koperasi dapat memperkirakan bahwa penjualan mencapai 60 roti pada hari ke-16.
+focus: Barisan aritmetika = barisan bilangan dengan selisih tetap antara dua suku berurutan ;; Beda = selisih tetap dua suku berurutan, b = Un − Un−1 ;; Deret aritmetika = jumlah suku-suku barisan aritmetika, Sn = n/2 × (2a + (n − 1)b)
+fex: 15, 18, 21, 24, … dengan b = 3 ;; U10 = 15 + 9 × 3 = 42 ;; S10 = 5 × (30 + 27) = 285
+quiz: Beda barisan 15, 18, 21, … adalah … || 3 || 15 || 18 || 6 || 18 − 15 = 3.
+quiz: Penjualan roti pada hari ke-10 adalah … || 42 roti || 45 roti || 39 roti || 30 roti || U10 = 15 + 9 × 3.
+quiz: Jumlah roti terjual selama 10 hari adalah … || 285 roti || 420 roti || 270 roti || 300 roti || S10 = 5 × 57.
+quiz: Rumus suku ke-n barisan tersebut adalah … || Un = 3n + 12 || Un = 15n + 3 || Un = 3n + 15 || Un = 12n + 3 || 15 + (n − 1)3.
+quiz: Penjualan mencapai 60 roti pada hari ke- … || 16 || 15 || 17 || 20 || 3n + 12 = 60.
+task: Cari satu pola bertambah tetap di sekitarmu (tabungan mingguan, anak tangga, atau susunan kursi). Tulis lima suku pertamanya, tentukan beda, rumus Un, nilai U20, dan S20, lalu jelaskan arti setiap angka dalam konteks.
+disc: Mengapa rumus Un = a + (n − 1)b memakai (n − 1), bukan n? Jelaskan dengan contoh penjualan roti.
+pem: Tabungan Sinta bertambah Rp5.000 setiap minggu, sedangkan tabungan Tono bertambah Rp1.000 lebih banyak dari minggu sebelumnya. Pola mana yang termasuk barisan aritmetika, dan bagaimana cara mengetahuinya tanpa menghitung semuanya? || Tabel tabungan mingguan || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + book(140,150,.7) + person(260,178,.7,#2563c9) + txt(200,40,"bertambah tetap?",18,#14306e) + txt(200,215,"cari selisihnya",14,#e0425a)
+lead: Banyak kejadian sehari-hari bertambah dengan jumlah yang sama setiap langkah. Pola seperti ini dapat ditulis dengan rumus sederhana.
+sec: Barisan aritmetika || Barisan aritmetika adalah barisan yang selisih dua suku berurutannya tetap. Suku pertama ditulis a dan selisih tetap ditulis b. || b = U2 − U1 = U3 − U2
+sec: Suku ke-n || Dari U1 = a, U2 = a + b, U3 = a + 2b, diperoleh pola Un = a + (n − 1)b. Banyaknya b selalu satu kurang dari nomor suku. || Un = a + (n − 1)b
+sec: Deret aritmetika || Jumlah n suku pertama dapat dihitung dengan menjumlahkan barisan maju dan mundur: Sn = n/2 × (a + Un) atau Sn = n/2 × (2a + (n − 1)b). || Sn = n/2 × (a + Un)
+sec: Menyelesaikan masalah || Tentukan a dan b dari situasi, tulis rumus Un, lalu tentukan apakah yang ditanyakan suku tertentu atau jumlah. Tafsirkan jawaban dalam konteks. || Suku atau jumlah?
+lkpd: Pola Kursi Aula || 80 menit || Aula sekolah menyusun kursi: baris pertama 20 kursi dan setiap baris bertambah 2 kursi. Lengkapi tabel, lalu tentukan rumus dan jumlah kursi 15 baris. ;; Tabel pola: || Pola kursi aula sekolah || Baris ke-;Banyak kursi;Jumlah kursi sampai baris itu / 1;20;20 / 2;…;… / 3;…;… / 5;…;… / 10;…;… / 15;…;…
+proj: Rencana Tabungan Kelas || Kelompok (3–4 orang) || Bagaimana merancang tabungan kelas yang bertambah tetap agar cukup untuk kegiatan akhir tahun? || Rencana tabungan 20 minggu berupa tabel, grafik, rumus Un dan Sn, serta rekomendasi besar setoran. || Tentukan target dana. ;; Pilih setoran awal dan pertambahan. ;; Hitung dengan rumus Un dan Sn. ;; Buat tabel dan grafik. ;; Presentasikan rekomendasi. || “Sedikit demi sedikit, lama-lama menjadi bukit.”
+game: Tangga Beda || 🪜 || rocket || Luncurkan roket dengan menjawab soal beda, suku ke-n, dan jumlah deret aritmetika. || Beda dan pola ;; Suku ke-n ;; Jumlah deret
+g1: Beda barisan 4, 9, 14, 19, … adalah … || 5 || 4 || 9
+g1: Beda barisan 30, 26, 22, … adalah … || −4 || 4 || 26
+g1: Barisan 2, 5, 8, 11 termasuk barisan … || aritmetika || geometri || acak
+g1: Suku berikutnya dari 7, 12, 17, … adalah … || 22 || 21 || 24
+g1: Suku pertama barisan 6, 10, 14, … adalah … || 6 || 4 || 10
+g2: U10 barisan 3, 7, 11, … adalah … || 39 || 40 || 43
+g2: U20 barisan 5, 8, 11, … adalah … || 62 || 65 || 60
+g2: Rumus Un barisan 4, 6, 8, … adalah … || 2n + 2 || 4n + 2 || 2n + 4
+g2: Jika a = 10 dan b = 5, maka U6 = … || 35 || 40 || 30
+g2: Suku ke berapa bernilai 50 pada barisan 2, 5, 8, …? || 17 || 16 || 18
+g3: Jumlah 1 + 2 + 3 + … + 10 adalah … || 55 || 50 || 45
+g3: S5 dari 2, 4, 6, … adalah … || 30 || 20 || 10
+g3: S10 jika a = 3 dan b = 2 adalah … || 120 || 110 || 100
+g3: Sn = n/2 × (a + Un). Jika n = 8, a = 5, U8 = 33, maka S8 = … || 152 || 132 || 160
+g3: Menabung Rp2.000 lalu bertambah Rp2.000 setiap hari, total 5 hari adalah … || Rp30.000 || Rp10.000 || Rp20.000
+info: Aritmetika || ➕:Beda:selisih tetap ;; 🔢:Suku ke-n:a + (n − 1)b ;; Σ:Deret:n/2 × (a + Un) ;; 🧭:Makna:tafsirkan dalam konteks || Bertambah tetap, mudah diramal
+flow: Menyelesaikan Masalah Aritmetika || io:Input: situasi yang bertambah tetap ;; p:Tentukan a dan b ;; p:Tulis rumus Un ;; d:Apakah yang ditanya jumlah?|Gunakan rumus Un saja ;; p:Hitung Sn dan tafsirkan ;; io:Output: jawaban dalam konteks
+
+## 2
+meta: sem=1 | el=1 | emoji=🦠 | model=DL | mode=read | tp=F.1.2
+title: Barisan dan Deret Geometri
+desc: Mengenali pertumbuhan dan peluruhan berlipat tetap, menentukan rasio, suku ke-n, dan jumlah n suku pertama, serta membandingkannya dengan pola aritmetika.
+tt: Masalah kontekstual – pesan berantai promosi
+mt: Promosi Cakalang Fufu yang Menyebar
+text: Kelompok kewirausahaan mempromosikan cakalang fufu khas Maluku Utara melalui pesan berantai. Hari pertama 2 orang menerima pesan, hari kedua 6 orang, hari ketiga 18 orang, dan seterusnya.¶Barisan 2, 6, 18, … disebut barisan geometri karena perbandingan dua suku berurutan selalu sama. Perbandingan tetap ini disebut [[rasio]], yaitu r = 6 : 2 = 3.¶Suku ke-n barisan geometri adalah Un = a × rⁿ⁻¹. Penerima pesan pada hari ke-5 adalah U5 = 2 × 3⁴ = [[162]] orang.¶Jumlah penerima selama 5 hari adalah Sn = a(rⁿ − 1)/(r − 1), sehingga S5 = 2(3⁵ − 1)/2 = [[242]] orang.¶Jika rasio kurang dari 1, nilai suku makin kecil. Pola seperti itu disebut peluruhan, misalnya bola yang memantul dengan tinggi ¾ dari pantulan sebelumnya.
+focus: Barisan geometri = barisan dengan perbandingan tetap antara dua suku berurutan ;; Rasio = hasil bagi tetap r = Un : Un−1 ;; Deret geometri = jumlah suku barisan geometri, Sn = a(rⁿ − 1)/(r − 1) untuk r > 1
+fex: 2, 6, 18, 54, … dengan r = 3 ;; U5 = 2 × 3⁴ = 162 ;; S5 = 2(243 − 1)/2 = 242
+quiz: Rasio barisan 2, 6, 18, … adalah … || 3 || 4 || 2 || 6 || 6 : 2 = 3.
+quiz: Penerima pesan pada hari ke-5 adalah … || 162 orang || 54 orang || 486 orang || 120 orang || 2 × 3⁴.
+quiz: Jumlah penerima selama 5 hari adalah … || 242 orang || 162 orang || 240 orang || 486 orang || 2(3⁵ − 1)/2.
+quiz: Rumus suku ke-n barisan tersebut adalah … || Un = 2 × 3ⁿ⁻¹ || Un = 3 × 2ⁿ⁻¹ || Un = 2 + 3(n − 1) || Un = 6n − 4 || a = 2 dan r = 3.
+quiz: Barisan yang termasuk peluruhan adalah … || 64, 48, 36, … || 2, 6, 18, … || 5, 10, 15, … || 1, 2, 4, … || Rasio ¾ kurang dari 1.
+task: Selidiki satu pola berlipat (pembelahan sel, penyebaran informasi, atau pantulan bola). Tentukan rasio, rumus Un, dan Sn untuk 6 suku, lalu bandingkan dengan pola aritmetika yang suku pertamanya sama.
+disc: Mengapa penyebaran pesan berantai atau hoaks bisa sangat cepat? Jelaskan dengan konsep rasio pada barisan geometri.
+pem: Pilihan A: kamu diberi Rp10.000 setiap hari selama 10 hari. Pilihan B: kamu diberi Rp100 pada hari pertama, lalu dua kali lipat setiap hari selama 10 hari. Pilihan mana yang lebih menguntungkan? || Dua pilihan hadiah || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + person(130,178,.7,#2563c9) + person(270,178,.7,#e0425a) + txt(200,40,"tetap atau berlipat?",18,#14306e) + txt(200,215,"hitung sebelum memilih",14,#e0425a)
+lead: Ada pertumbuhan yang bertambah sama, ada pula yang berlipat sama. Pola berlipat tumbuh atau menyusut jauh lebih cepat.
+sec: Barisan geometri || Barisan geometri memiliki rasio tetap r = U2 : U1 = U3 : U2. Jika r > 1 terjadi pertumbuhan, jika 0 < r < 1 terjadi peluruhan. || r = U2 : U1
+sec: Suku ke-n || Dari U1 = a, U2 = ar, U3 = ar², diperoleh Un = a × rⁿ⁻¹. Pangkat r selalu satu kurang dari nomor suku. || Un = a × rⁿ⁻¹
+sec: Deret geometri || Jumlah n suku pertama adalah Sn = a(rⁿ − 1)/(r − 1) untuk r > 1 atau Sn = a(1 − rⁿ)/(1 − r) untuk r < 1. || Dua bentuk rumus Sn
+sec: Aritmetika atau geometri? || Periksa selisih dan rasio suku berurutan. Jika selisih tetap, barisannya aritmetika. Jika rasio tetap, barisannya geometri. || Selisih atau rasio
+lkpd: Pantulan Bola Basket || 80 menit || Jatuhkan bola dari ketinggian 2 meter dan ukur tinggi tiga pantulan pertama. Tentukan rasio rata-rata, lalu ramalkan tinggi pantulan ke-6. ;; Tabel pengamatan: || Tinggi pantulan bola || Pantulan ke-;Tinggi terukur (cm);Rasio terhadap sebelumnya / 0;200;– / 1;…;… / 2;…;… / 3;…;… / 6 (ramalan);…;…
+proj: Simulasi Penyebaran Informasi || Kelompok (3–4 orang) || Bagaimana menunjukkan kepada teman sekolah betapa cepat hoaks menyebar dengan model barisan geometri? || Infografis simulasi penyebaran informasi berisi tabel, grafik, rumus Un dan Sn, serta ajakan cek fakta. || Tentukan rasio penyebaran. ;; Hitung penerima setiap hari. ;; Buat grafik pertumbuhan. ;; Bandingkan dengan pola aritmetika. ;; Rancang infografis ajakan. || “Satu pesan bisa menjadi ribuan dalam sepekan.”
+game: Lipat Ganda || 🦠 || duel || Adu cepat menentukan rasio, suku ke-n, dan jumlah deret geometri. || Rasio ;; Suku ke-n ;; Jumlah deret
+g1: Rasio barisan 3, 6, 12, … adalah … || 2 || 3 || 6
+g1: Rasio barisan 81, 27, 9, … adalah … || 1/3 || 3 || 27
+g1: Barisan 5, 10, 20, 40 termasuk barisan … || geometri || aritmetika || acak
+g1: Suku berikutnya dari 4, 12, 36, … adalah … || 108 || 48 || 72
+g1: Rasio kurang dari 1 menunjukkan … || peluruhan || pertumbuhan || tetap
+g2: U6 barisan 1, 2, 4, … adalah … || 32 || 64 || 16
+g2: U4 barisan 5, 15, 45, … adalah … || 135 || 145 || 90
+g2: Rumus Un barisan 3, 6, 12, … adalah … || 3 × 2ⁿ⁻¹ || 2 × 3ⁿ⁻¹ || 3n
+g2: Jika a = 2 dan r = 5, maka U3 = … || 50 || 25 || 10
+g2: U5 barisan 64, 32, 16, … adalah … || 4 || 8 || 2
+g3: Jumlah 1 + 2 + 4 + 8 + 16 adalah … || 31 || 32 || 30
+g3: S4 dari 3, 9, 27, … adalah … || 120 || 117 || 81
+g3: S5 jika a = 1 dan r = 3 adalah … || 121 || 81 || 243
+g3: Hadiah Rp100 berlipat dua selama 10 hari berjumlah … || Rp102.300 || Rp51.200 || Rp100.000
+g3: Hadiah Rp10.000 setiap hari selama 10 hari berjumlah … || Rp100.000 || Rp102.300 || Rp10.000
+info: Geometri || ✖️:Rasio:perbandingan tetap ;; 🔢:Suku ke-n:a × rⁿ⁻¹ ;; Σ:Deret:a(rⁿ − 1)/(r − 1) ;; 📈:Makna:tumbuh atau meluruh || Berlipat, cepat berubah
+flow: Mengenali Barisan || io:Input: beberapa suku barisan ;; p:Hitung selisih suku berurutan ;; d:Apakah selisihnya tetap?|Hitung rasio suku berurutan ;; p:Pilih rumus aritmetika atau geometri ;; p:Hitung suku atau jumlah yang ditanya ;; io:Output: jawaban dengan alasan pola
+
+## 3
+meta: sem=1 | el=1 | emoji=🏦 | model=PBL | mode=read | tp=F.1.3
+title: Bunga Tunggal dan Bunga Majemuk
+desc: Menghitung bunga tunggal dan bunga majemuk, menyusun tabel pertumbuhan modal, serta menjelaskan mengapa bunga majemuk tumbuh lebih cepat.
+tt: Masalah kontekstual – memilih tempat menabung
+mt: Tabungan Rina di Koperasi dan di Bank
+text: Rina mempunyai uang Rp2.000.000 hasil menjual kue. Ia membandingkan dua tempat menabung dengan suku bunga yang sama, yaitu 6% per tahun.¶Di koperasi, bunga dihitung dari modal awal saja. Bunga setiap tahun adalah 6% × 2.000.000 = Rp120.000. Cara ini disebut bunga [[tunggal]]. Setelah 3 tahun, tabungannya menjadi 2.000.000 + 3 × 120.000 = Rp2.360.000.¶Di bank, bunga tahun berikutnya dihitung dari modal ditambah bunga sebelumnya. Cara ini disebut bunga [[majemuk]]. Nilai akhirnya Mn = M(1 + i)ⁿ, sehingga setelah 3 tahun menjadi 2.000.000 × 1,06³ = Rp[[2.382.032]].¶Pola bunga tunggal membentuk barisan aritmetika dengan beda Rp120.000, sedangkan pola bunga majemuk membentuk barisan geometri dengan rasio 1,06.¶Selisih kedua tabungan setelah 3 tahun memang hanya Rp22.032, tetapi selisih itu makin besar jika waktunya makin lama.
+focus: Bunga tunggal = bunga yang dihitung dari modal awal saja, B = M × i × n ;; Bunga majemuk = bunga yang dihitung dari modal ditambah bunga sebelumnya ;; Nilai akhir majemuk = Mn = M(1 + i)ⁿ
+fex: Bunga per tahun 6% × 2.000.000 = 120.000 ;; Tunggal 3 tahun: Rp2.360.000 ;; Majemuk 3 tahun: 2.000.000 × 1,06³ = Rp2.382.032
+quiz: Bunga tunggal per tahun pada tabungan Rina adalah … || Rp120.000 || Rp60.000 || Rp200.000 || Rp12.000 || 6% × 2.000.000.
+quiz: Tabungan Rina di koperasi setelah 3 tahun adalah … || Rp2.360.000 || Rp2.120.000 || Rp2.382.032 || Rp2.240.000 || 2.000.000 + 360.000.
+quiz: Tabungan bunga majemuk setelah 2 tahun adalah … || Rp2.247.200 || Rp2.240.000 || Rp2.120.000 || Rp2.382.032 || 2.000.000 × 1,06².
+quiz: Pola bunga majemuk membentuk barisan … || geometri dengan rasio 1,06 || aritmetika dengan beda 120.000 || aritmetika dengan beda 6 || geometri dengan rasio 6 || Dikali 1,06 setiap tahun.
+quiz: Selisih tabungan bank dan koperasi setelah 3 tahun adalah … || Rp22.032 || Rp20.000 || Rp120.000 || Rp2.032 || 2.382.032 − 2.360.000.
+task: Kumpulkan informasi suku bunga tabungan dari dua lembaga keuangan resmi (atau gunakan data dari guru). Hitung nilai tabungan Rp1.000.000 selama 1–5 tahun dengan bunga tunggal dan majemuk, buat tabel dan grafik, lalu simpulkan pilihan yang lebih menguntungkan.
+disc: Mengapa selisih bunga tunggal dan bunga majemuk kecil pada tahun-tahun awal, tetapi makin besar dalam jangka panjang?
+pem: Dua orang menabung uang yang sama dengan suku bunga yang sama. Setelah 20 tahun, tabungan yang satu jauh lebih besar. Apa yang membedakan cara bunga keduanya dihitung? || Dua buku tabungan || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + house(200,172,.8,#ffffff,#2f7a42) + book(120,150,.6) + book(290,150,.6) + txt(200,40,"bunga yang sama, hasil berbeda?",16,#14306e) + txt(200,215,"tunggal atau majemuk",14,#e0425a)
+lead: Bunga adalah imbalan karena uang disimpan atau dipinjamkan. Cara menghitungnya menentukan seberapa cepat uang bertambah.
+sec: Bunga tunggal || Bunga tunggal dihitung dari modal awal: B = M × i × n. Nilai akhir Mn = M(1 + n × i). Pertambahannya tetap setiap periode. || Mn = M(1 + ni)
+sec: Bunga majemuk || Bunga majemuk dihitung dari modal ditambah bunga periode sebelumnya. Nilai akhir Mn = M(1 + i)ⁿ. Pertambahannya makin besar setiap periode. || Mn = M(1 + i)ⁿ
+sec: Periode bunga || Jika bunga 12% per tahun dibayar setiap bulan, maka i = 1% per bulan dan n dihitung dalam bulan. Periode harus sama satuannya dengan suku bunga. || Samakan satuan i dan n
+sec: Membandingkan pilihan || Susun tabel tahun demi tahun, gambar grafik, dan perhatikan juga biaya administrasi, keamanan lembaga, dan kebutuhan uang. || Hitung, bandingkan, putuskan
+lkpd: Tabel Pertumbuhan Tabungan || 80 menit || Modal Rp1.000.000 ditabung dengan bunga 10% per tahun. Lengkapi tabel bunga tunggal dan bunga majemuk, lalu gambar kedua grafiknya pada satu bidang koordinat. ;; Tabel pertumbuhan: || Bunga tunggal dan bunga majemuk 10% per tahun || Tahun ke-;Bunga tunggal (Rp);Bunga majemuk (Rp) / 0;1.000.000;1.000.000 / 1;…;… / 2;…;… / 3;…;… / 4;…;… / 5;…;…
+proj: Panduan Menabung Pelajar || Kelompok (3–4 orang) || Bagaimana membantu teman sekolah memilih cara menabung yang paling menguntungkan dan aman? || Panduan menabung berisi perbandingan perhitungan bunga, grafik, dan tips memilih lembaga keuangan resmi. || Kumpulkan data suku bunga resmi. ;; Hitung tabungan 1–5 tahun. ;; Buat grafik perbandingan. ;; Tambahkan tips keamanan. ;; Bagikan panduan di mading. || “Waktu adalah sahabat terbaik bunga majemuk.”
+game: Celengan Pintar || 🏦 || escape || Keluar dari ruang brankas dengan menghitung bunga tunggal dan bunga majemuk dengan tepat. || Bunga tunggal ;; Bunga majemuk ;; Membandingkan pilihan
+g1: Bunga tunggal 5% per tahun dari Rp1.000.000 adalah … || Rp50.000 || Rp5.000 || Rp500.000
+g1: Bunga tunggal dihitung dari … || modal awal saja || modal dan bunga || bunga saja
+g1: Bunga tunggal Rp100.000 per tahun selama 4 tahun berjumlah … || Rp400.000 || Rp100.000 || Rp500.000
+g1: Pola nilai tabungan bunga tunggal membentuk barisan … || aritmetika || geometri || acak
+g1: Rp2.000.000 dengan bunga tunggal 10% per tahun selama 2 tahun menjadi … || Rp2.400.000 || Rp2.420.000 || Rp2.200.000
+g2: Rp1.000.000 dengan bunga majemuk 10% setelah 2 tahun menjadi … || Rp1.210.000 || Rp1.200.000 || Rp1.100.000
+g2: Rumus nilai akhir bunga majemuk adalah … || M(1 + i)ⁿ || M(1 + ni) || M × i × n
+g2: Pola nilai tabungan bunga majemuk membentuk barisan … || geometri || aritmetika || konstan
+g2: Bunga majemuk 10% per tahun berarti rasio pertumbuhan … || 1,1 || 0,1 || 10
+g2: Rp500.000 dengan bunga majemuk 20% setelah 2 tahun menjadi … || Rp720.000 || Rp700.000 || Rp600.000
+g3: Bunga 12% per tahun dibayar bulanan berarti i per bulan … || 1% || 12% || 0,12%
+g3: Pada tahun pertama, bunga tunggal dan majemuk menghasilkan nilai … || sama || berbeda jauh || nol
+g3: Dalam jangka panjang, yang tumbuh lebih cepat adalah bunga … || majemuk || tunggal || keduanya sama
+g3: Selain bunga, saat memilih tempat menabung perlu dipertimbangkan … || keamanan lembaga || warna buku tabungan || jarak ke kantin
+g3: 1,06³ dibulatkan tiga desimal adalah … || 1,191 || 1,180 || 1,216
+info: Bunga || 📏:Tunggal:M × i × n ;; 📈:Majemuk:M(1 + i)ⁿ ;; 🗓️:Periode:samakan satuan ;; ⚖️:Pilih:hitung dan bandingkan || Waktu membuat perbedaan
+flow: Menghitung Nilai Tabungan || io:Input: modal, suku bunga, waktu ;; p:Samakan satuan periode ;; d:Apakah bunganya majemuk?|Gunakan M(1 + ni) ;; p:Gunakan M(1 + i)ⁿ ;; p:Bandingkan dan tafsirkan ;; io:Output: keputusan menabung yang beralasan
+
+## 4
+meta: sem=1 | el=1 | emoji=💳 | model=PjBL | mode=read | tp=F.1.4
+title: Anuitas: Pinjaman dan Investasi
+desc: Menghitung anuitas, menyusun tabel angsuran, dan menyelidiki pengaruh suku bunga serta lama pinjaman terhadap angsuran dan total bunga.
+tt: Masalah kontekstual – pinjaman modal usaha
+mt: Pinjaman Modal Pak Arman
+text: Pak Arman meminjam Rp10.000.000 di koperasi untuk membeli mesin pemarut kelapa. Bunganya 1% per bulan dan pinjaman dilunasi dalam 12 bulan dengan pembayaran tetap setiap bulan.¶Pembayaran tetap yang terdiri atas bunga dan angsuran pokok disebut [[anuitas]]. Rumusnya A = M × i / (1 − (1 + i)⁻ⁿ), sehingga A = 10.000.000 × 0,01 / (1 − 1,01⁻¹²) ≈ Rp888.488 per bulan.¶Pada bulan pertama, bunga = 1% × 10.000.000 = Rp100.000, sehingga angsuran pokok = 888.488 − 100.000 = Rp[[788.488]]. Sisa utang menjadi Rp9.211.512.¶Pada bulan kedua, bunga dihitung dari sisa utang, yaitu Rp92.115. Karena bunga makin kecil, angsuran pokok makin [[besar]].¶Jika lama pinjaman diubah menjadi 24 bulan, anuitas turun menjadi sekitar Rp470.735, tetapi total bunga naik dari sekitar Rp661.855 menjadi sekitar Rp1.297.633.
+focus: Anuitas = pembayaran tetap per periode yang terdiri atas bunga dan angsuran pokok ;; Angsuran pokok = bagian anuitas yang mengurangi utang, yaitu A − bunga ;; Total bunga = n × A − M, yaitu seluruh pembayaran dikurangi pinjaman awal
+fex: A ≈ Rp888.488 per bulan ;; Bulan 1: bunga Rp100.000, pokok Rp788.488 ;; 24 bulan: angsuran turun, total bunga naik
+quiz: Bunga bulan pertama pinjaman Pak Arman adalah … || Rp100.000 || Rp888.488 || Rp10.000 || Rp1.000.000 || 1% × 10.000.000.
+quiz: Angsuran pokok bulan pertama adalah … || Rp788.488 || Rp888.488 || Rp100.000 || Rp911.512 || 888.488 − 100.000.
+quiz: Sisa utang setelah pembayaran pertama adalah … || Rp9.211.512 || Rp9.111.512 || Rp9.900.000 || Rp9.000.000 || 10.000.000 − 788.488.
+quiz: Dari bulan ke bulan, bagian bunga dalam anuitas … || makin kecil || makin besar || tetap || nol || Dihitung dari sisa utang.
+quiz: Jika lama pinjaman diperpanjang menjadi 24 bulan, maka … || angsuran turun tetapi total bunga naik || angsuran dan bunga turun || angsuran naik dan bunga turun || tidak ada perubahan || Menurut teks.
+task: Dengan lembar kerja, buat tabel angsuran pinjaman Rp6.000.000 berbunga 2% per bulan selama 6 bulan. Ubah suku bunga menjadi 1% dan lama menjadi 12 bulan, lalu tulis simpulan tentang pengaruh setiap parameter.
+disc: Iklan pinjaman sering menonjolkan angsuran per bulan yang kecil. Informasi apa lagi yang perlu diperiksa sebelum memutuskan meminjam?
+pem: Dua tawaran kredit motor: angsuran Rp700.000 selama 24 bulan atau Rp450.000 selama 48 bulan untuk harga motor yang sama. Mana yang lebih murah secara keseluruhan? || Brosur kredit motor || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + house(200,172,.8,#ffffff,#c4473a) + person(130,178,.7,#2563c9) + book(280,150,.6) + txt(200,40,"angsuran kecil = murah?",18,#14306e) + txt(200,215,"hitung total bayar",14,#e0425a)
+lead: Pinjaman dan cicilan ada di sekitar kita. Dengan matematika, kita dapat melihat berapa sebenarnya biaya yang dibayar.
+sec: Rumus anuitas || Untuk pinjaman M, bunga i per periode, dan n periode, anuitas A = M × i / (1 − (1 + i)⁻ⁿ). Nilai (1 + i)⁻ⁿ dihitung dengan kalkulator atau lembar kerja. || A = M × i / (1 − (1 + i)⁻ⁿ)
+sec: Tabel angsuran || Setiap periode: bunga = i × sisa utang, angsuran pokok = A − bunga, sisa utang baru = sisa lama − angsuran pokok. Pada periode terakhir sisa utang menjadi nol. || Bunga ↓, pokok ↑
+sec: Pengaruh parameter || Suku bunga lebih tinggi membuat anuitas dan total bunga naik. Lama pinjaman lebih panjang membuat anuitas turun, tetapi total bunga naik. || Selidiki dengan tabel dan grafik
+sec: Investasi berkala || Anuitas juga dipakai untuk investasi: setoran tetap setiap periode yang berbunga majemuk akan tumbuh menjadi dana yang besar. || Menabung rutin juga anuitas
+lkpd: Simulasi Angsuran dengan Lembar Kerja || 80 menit || Gunakan lembar kerja untuk pinjaman Rp6.000.000 dengan tiga skenario. Lengkapi tabel, lalu tulis simpulan pengaruh suku bunga dan lama pinjaman. ;; Tabel skenario: || Simulasi tiga skenario pinjaman || Skenario;Bunga per bulan;Lama;Anuitas;Total bunga / A;2%;6 bulan;…;… / B;1%;6 bulan;…;… / C;2%;12 bulan;…;…
+proj: Konsultan Keuangan Remaja || Kelompok (3–4 orang) || Bagaimana membantu keluarga memilih pinjaman atau rencana investasi yang paling bijak? || Laporan simulasi berisi tabel angsuran, grafik pengaruh parameter, dan rekomendasi untuk satu kasus keluarga atau usaha kecil. || Pilih kasus pinjaman atau investasi. ;; Kumpulkan data suku bunga resmi. ;; Buat simulasi lembar kerja. ;; Bandingkan skenario. ;; Sajikan rekomendasi. || “Cicilan ringan belum tentu murah; hitung totalnya.”
+game: Cicilan Cermat || 💳 || escape || Keluar dari kantor koperasi dengan menghitung bunga, angsuran pokok, dan sisa utang dengan tepat. || Rumus anuitas ;; Tabel angsuran ;; Pengaruh parameter
+g1: Pembayaran tetap yang terdiri atas bunga dan pokok disebut … || anuitas || diskon || pajak
+g1: Bunga periode pertama dihitung dari … || pinjaman awal || anuitas || angsuran pokok
+g1: Angsuran pokok sama dengan … || anuitas dikurangi bunga || bunga dikurangi anuitas || anuitas ditambah bunga
+g1: Pinjaman Rp5.000.000 bunga 2% per bulan, bunga bulan pertama … || Rp100.000 || Rp10.000 || Rp1.000.000
+g1: Pada akhir periode terakhir, sisa utang menjadi … || nol || sama dengan pinjaman || dua kali pinjaman
+g2: Anuitas Rp500.000 dan bunga Rp80.000, angsuran pokok … || Rp420.000 || Rp580.000 || Rp80.000
+g2: Sisa utang Rp4.000.000, angsuran pokok Rp600.000, sisa baru … || Rp3.400.000 || Rp4.600.000 || Rp3.000.000
+g2: Dari periode ke periode, angsuran pokok … || makin besar || makin kecil || tetap
+g2: Total bayar 12 × Rp900.000 untuk pinjaman Rp10.000.000, total bunga … || Rp800.000 || Rp900.000 || Rp10.800.000
+g2: Bunga 12% per tahun pada pinjaman bulanan berarti i = … || 1% || 12% || 0,1%
+g3: Lama pinjaman diperpanjang membuat anuitas … || turun || naik || tetap
+g3: Lama pinjaman diperpanjang membuat total bunga … || naik || turun || nol
+g3: Suku bunga naik membuat anuitas … || naik || turun || tetap
+g3: Alat yang memudahkan simulasi angsuran adalah … || lembar kerja || penggaris || jangka
+g3: Sebelum meminjam, yang perlu dibandingkan adalah … || total bunga yang dibayar || warna brosur || jumlah huruf iklan
+info: Anuitas || 💳:Anuitas:bayar tetap ;; 💸:Bunga:i × sisa utang ;; 🧱:Pokok:A − bunga ;; 🔍:Parameter:bunga dan lama || Lihat total, bukan cicilan saja
+flow: Menganalisis Pinjaman || io:Input: pinjaman, bunga, lama ;; p:Hitung anuitas dengan rumus ;; p:Susun tabel bunga, pokok, sisa ;; d:Apakah total bunga wajar?|Ubah lama atau cari bunga lebih rendah ;; p:Bandingkan skenario ;; io:Output: keputusan pinjaman yang bijak
+
+## 5
+meta: sem=1 | el=2 | emoji=⚙️ | model=DL | mode=read | tp=F.2.1
+title: Fungsi Komposisi
+desc: Memodelkan proses dua tahap dengan fungsi komposisi, menghitung (f ∘ g)(x) dan (g ∘ f)(x), serta menunjukkan bahwa urutan komposisi berpengaruh.
+tt: Masalah kontekstual – diskon dan potongan harga
+mt: Diskon Toko Seragam
+text: Menjelang tahun ajaran baru, sebuah toko seragam di Ternate memberi dua potongan untuk pembelian di atas Rp150.000: diskon 10% dan potongan tunai Rp10.000.¶Misalkan g(x) = 0,9x adalah harga setelah diskon 10% dan f(x) = x − 10.000 adalah harga setelah potongan tunai. Jika diskon diberikan lebih dulu, harga akhirnya (f ∘ g)(x) = f(g(x)) = [[0,9x − 10.000]].¶Untuk belanja Rp200.000, harga akhirnya 0,9 × 200.000 − 10.000 = Rp170.000.¶Jika potongan tunai diberikan lebih dulu, harga akhirnya (g ∘ f)(x) = g(f(x)) = 0,9(x − 10.000) = 0,9x − 9.000, sehingga belanja Rp200.000 menjadi Rp171.000.¶Karena (f ∘ g)(x) ≠ (g ∘ f)(x), komposisi fungsi umumnya tidak bersifat [[komutatif]]. Urutan proses memengaruhi hasil.¶Komposisi juga dapat dipakai pada fungsi aljabar: jika f(x) = 2x + 1 dan g(x) = x², maka (f ∘ g)(x) = [[2x² + 1]].
+focus: Fungsi komposisi = penggabungan dua fungsi berurutan, (f ∘ g)(x) = f(g(x)) ;; Tidak komutatif = (f ∘ g)(x) umumnya tidak sama dengan (g ∘ f)(x) ;; Fungsi dalam = fungsi yang dikerjakan lebih dulu, yaitu g pada f(g(x))
+fex: (f ∘ g)(x) = 0,9x − 10.000 ;; (g ∘ f)(x) = 0,9x − 9.000 ;; Jika f(x) = 2x + 1 dan g(x) = x², maka (f ∘ g)(x) = 2x² + 1
+quiz: Harga akhir belanja Rp200.000 jika diskon diberikan lebih dulu adalah … || Rp170.000 || Rp171.000 || Rp180.000 || Rp190.000 || 0,9 × 200.000 − 10.000.
+quiz: Rumus (g ∘ f)(x) pada teks adalah … || 0,9x − 9.000 || 0,9x − 10.000 || x − 9.000 || 0,9x + 9.000 || 0,9(x − 10.000).
+quiz: Urutan yang lebih menguntungkan pembeli adalah … || diskon 10% dulu, baru potongan Rp10.000 || potongan Rp10.000 dulu, baru diskon || keduanya sama || tidak memakai diskon || 170.000 lebih murah.
+quiz: Jika f(x) = 2x + 1 dan g(x) = x², maka (g ∘ f)(x) adalah … || 4x² + 4x + 1 || 2x² + 1 || 4x² + 1 || 2x² + 2x + 1 || (2x + 1)².
+quiz: Pada (f ∘ g)(x), fungsi yang dikerjakan lebih dulu adalah … || g || f || keduanya bersamaan || tidak ada || Fungsi dalam.
+task: Temukan satu proses dua tahap di sekitarmu (konversi mata uang lalu biaya kirim, atau resep yang digandakan lalu ditambah bahan). Tulis kedua fungsi, tentukan (f ∘ g)(x) dan (g ∘ f)(x), lalu jelaskan urutan mana yang sesuai dengan kenyataan.
+disc: Mengapa urutan “pakai kaos kaki lalu sepatu” tidak sama dengan “pakai sepatu lalu kaos kaki”? Hubungkan dengan sifat tidak komutatif pada fungsi komposisi.
+pem: Kasir A memberi diskon 10% lalu memotong Rp10.000. Kasir B memotong Rp10.000 lalu memberi diskon 10%. Untuk belanjaan yang sama, kasir mana yang lebih menguntungkan pembeli? || Dua kasir toko seragam || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + house(200,172,.8,#ffffff,#2563c9) + person(130,178,.7,#e0425a) + person(270,178,.7,#2f7a42) + txt(200,40,"urutan mengubah hasil?",18,#14306e) + txt(200,215,"f(g(x)) atau g(f(x))",14,#e0425a)
+lead: Banyak proses terjadi bertahap: keluaran tahap pertama menjadi masukan tahap kedua. Matematika menyebutnya fungsi komposisi.
+sec: Mesin fungsi berantai || Pada (f ∘ g)(x), nilai x masuk ke g terlebih dahulu. Hasil g(x) lalu masuk ke f. Jadi (f ∘ g)(x) dibaca “f bundaran g dari x”. || x → g → f
+sec: Menentukan rumus komposisi || Ganti setiap x pada fungsi luar dengan rumus fungsi dalam, lalu sederhanakan. Contoh: f(x) = 3x − 2 dan g(x) = x + 4, maka (f ∘ g)(x) = 3(x + 4) − 2 = 3x + 10. || Substitusi fungsi dalam
+sec: Sifat komposisi || Komposisi umumnya tidak komutatif, tetapi bersifat asosiatif: (f ∘ g) ∘ h = f ∘ (g ∘ h). || Urutan penting
+sec: Domain komposisi || Hasil fungsi dalam harus termasuk domain fungsi luar. Misalnya f(x) = √x hanya terdefinisi jika g(x) ≥ 0. || Periksa domain
+lkpd: Mesin Fungsi Dua Tahap || 80 menit || Gunakan f(x) = 2x − 1 dan g(x) = x + 3. Lengkapi tabel nilai untuk beberapa x, lalu bandingkan hasil kedua urutan komposisi. ;; Tabel mesin fungsi: || Hasil dua urutan komposisi || x;g(x);f(g(x));f(x);g(f(x)) / 0;…;…;…;… / 1;…;…;…;… / 2;…;…;…;… / 5;…;…;…;…
+proj: Strategi Promo Koperasi || Kelompok (3–4 orang) || Bagaimana koperasi sekolah menyusun promo dua tahap yang adil dan tetap menguntungkan? || Proposal promo berisi model fungsi komposisi, tabel perbandingan urutan, grafik, dan rekomendasi untuk pengurus koperasi. || Pilih dua jenis potongan. ;; Tulis fungsi setiap potongan. ;; Bandingkan kedua urutan. ;; Hitung dampak pada keuntungan. ;; Presentasikan rekomendasi. || “Urutan yang tepat membuat promo adil bagi semua.”
+game: Mesin Berantai || ⚙️ || duel || Adu cepat menghitung nilai dan rumus fungsi komposisi. || Nilai komposisi ;; Rumus komposisi ;; Sifat komposisi
+g1: Jika g(2) = 5 dan f(5) = 11, maka (f ∘ g)(2) = … || 11 || 5 || 2
+g1: Pada f(g(x)), fungsi yang dikerjakan lebih dulu adalah … || g || f || x
+g1: Jika f(x) = x + 1 dan g(x) = 2x, maka (f ∘ g)(3) = … || 7 || 8 || 6
+g1: Jika f(x) = x + 1 dan g(x) = 2x, maka (g ∘ f)(3) = … || 8 || 7 || 6
+g1: Simbol ∘ pada f ∘ g dibaca … || bundaran || kali || tambah
+g2: f(x) = 3x − 2 dan g(x) = x + 4, maka (f ∘ g)(x) = … || 3x + 10 || 3x + 2 || 3x − 6
+g2: f(x) = x² dan g(x) = x − 1, maka (f ∘ g)(x) = … || (x − 1)² || x² − 1 || x − 1
+g2: f(x) = x² dan g(x) = x − 1, maka (g ∘ f)(x) = … || x² − 1 || (x − 1)² || x − 1
+g2: f(x) = 2x dan g(x) = x + 5, maka (f ∘ g)(1) = … || 12 || 7 || 10
+g2: f(x) = 5x dan g(x) = 2x, maka (f ∘ g)(x) = … || 10x || 7x || 5x
+g3: Komposisi fungsi umumnya tidak bersifat … || komutatif || asosiatif || terdefinisi
+g3: (f ∘ g) ∘ h = f ∘ (g ∘ h) menunjukkan sifat … || asosiatif || komutatif || invers
+g3: Diskon 10% lalu potongan Rp10.000 pada Rp100.000 menghasilkan … || Rp80.000 || Rp81.000 || Rp90.000
+g3: Potongan Rp10.000 lalu diskon 10% pada Rp100.000 menghasilkan … || Rp81.000 || Rp80.000 || Rp90.000
+g3: f(x) = √x terdefinisi bila nilai di dalam akar … || tidak negatif || negatif || nol saja
+info: Komposisi || ⚙️:f ∘ g:f(g(x)) ;; ➡️:Urutan:g dahulu ;; 🔁:Sifat:tidak komutatif ;; 🧱:Domain:periksa syarat || Proses bertahap
+flow: Menentukan Fungsi Komposisi || io:Input: dua fungsi dan urutannya ;; p:Tentukan fungsi dalam dan fungsi luar ;; p:Substitusikan fungsi dalam ke fungsi luar ;; d:Apakah hasil fungsi dalam masuk domain fungsi luar?|Batasi domain ;; p:Sederhanakan dan uji dengan nilai x ;; io:Output: rumus komposisi yang benar
+
+## 6
+meta: sem=1 | el=2 | emoji=🔄 | model=PBL | mode=read | tp=F.2.2
+title: Fungsi Invers
+desc: Membalik kerja suatu fungsi, menentukan rumus fungsi invers, memeriksanya dengan komposisi, dan menafsirkan invers dalam konteks konversi dan tarif.
+tt: Masalah kontekstual – tarif ojek dan konversi suhu
+mt: Membalik Tarif Ojek Daring
+text: Sebuah aplikasi ojek di Ternate (fiktif) memasang tarif Rp5.000 untuk biaya awal ditambah Rp3.000 per kilometer. Tarif untuk x kilometer adalah f(x) = 3.000x + 5.000.¶Fungsi ini menjawab pertanyaan “berapa tarifnya jika jaraknya x km?”. Sebaliknya, penumpang kadang ingin tahu “berapa jauh perjalanan jika tarifnya Rp23.000?”. Untuk itu diperlukan fungsi [[invers]].¶Caranya, tulis y = 3.000x + 5.000, lalu nyatakan x dalam y: x = (y − 5.000)/3.000. Jadi f⁻¹(x) = (x − 5.000)/3.000.¶Untuk tarif Rp23.000, jaraknya f⁻¹(23.000) = 18.000/3.000 = [[6]] km.¶Pemeriksaan: f(f⁻¹(x)) = 3.000 × (x − 5.000)/3.000 + 5.000 = x. Hasil ini menunjukkan bahwa f dan f⁻¹ saling [[membalik]].¶Konversi suhu juga memakai invers: F = 9/5 C + 32, sehingga C = 5/9 (F − 32).
+focus: Fungsi invers = fungsi yang membalik kerja fungsi asal, ditulis f⁻¹ ;; Menentukan invers = ubah y = f(x) menjadi x dalam y, lalu tukar namanya ;; Syarat invers = fungsi harus satu-satu (bijektif) agar inversnya juga fungsi
+fex: f(x) = 3.000x + 5.000 ;; f⁻¹(x) = (x − 5.000)/3.000 ;; f⁻¹(23.000) = 6 km
+quiz: Tarif ojek untuk jarak 4 km adalah … || Rp17.000 || Rp12.000 || Rp20.000 || Rp15.000 || 3.000 × 4 + 5.000.
+quiz: Rumus invers tarif ojek adalah … || f⁻¹(x) = (x − 5.000)/3.000 || f⁻¹(x) = 3.000x − 5.000 || f⁻¹(x) = (x + 5.000)/3.000 || f⁻¹(x) = x/3.000 + 5.000 || Nyatakan x dalam y.
+quiz: Jarak perjalanan dengan tarif Rp23.000 adalah … || 6 km || 7 km || 5 km || 8 km || 18.000 : 3.000.
+quiz: Jika f(x) = 2x + 3, maka f⁻¹(x) adalah … || (x − 3)/2 || (x + 3)/2 || 2x − 3 || x/2 + 3 || Balik operasi.
+quiz: Suhu 77°F setara dengan … || 25°C || 45°C || 20°C || 32°C || 5/9 × (77 − 32).
+task: Pilih satu rumus konversi atau tarif di sekitarmu (kurs mata uang, tarif listrik sederhana, atau konversi satuan). Tentukan fungsi inversnya, periksa dengan komposisi, lalu buat tabel dua arah untuk lima nilai.
+disc: Mengapa fungsi f(x) = x² pada semua bilangan real tidak memiliki invers yang berupa fungsi? Bagaimana cara membatasi domainnya agar memiliki invers?
+pem: Termometer di rumah menunjukkan 30°C, sedangkan aplikasi cuaca temanmu di luar negeri menampilkan 86°F. Bagaimana cara memastikan keduanya menunjukkan suhu yang sama? || Dua termometer || sky(#ffe9d6,#fff8f0) + ground(178,#d8e6b0) + sun(320,60,22) + person(150,178,.7,#2563c9) + book(260,150,.6) + txt(200,40,"°C atau °F?",18,#14306e) + txt(200,215,"balik rumusnya",14,#e0425a)
+lead: Jika suatu fungsi mengubah masukan menjadi keluaran, fungsi invers mengembalikan keluaran menjadi masukan semula.
+sec: Konsep invers || Jika f memetakan x ke y, maka f⁻¹ memetakan y kembali ke x. Grafik f dan f⁻¹ simetris terhadap garis y = x. || x → y → x
+sec: Menentukan rumus invers || Tulis y = f(x), nyatakan x dalam y dengan membalik operasi satu per satu, lalu ganti y dengan x. Contoh: y = (x − 4)/5 menghasilkan f⁻¹(x) = 5x + 4. || Balik urutan dan operasi
+sec: Memeriksa invers || Invers benar jika f(f⁻¹(x)) = x dan f⁻¹(f(x)) = x. Pemeriksaan dengan satu nilai x juga membantu menemukan kesalahan hitung. || f(f⁻¹(x)) = x
+sec: Syarat memiliki invers || Fungsi memiliki invers jika satu-satu, yaitu setiap keluaran berasal dari tepat satu masukan. Fungsi kuadrat perlu dibatasi domainnya, misalnya x ≥ 0. || Uji garis mendatar
+lkpd: Tabel Dua Arah || 80 menit || Gunakan rumus konversi suhu F = 9/5 C + 32. Tentukan rumus inversnya, lalu lengkapi tabel konversi dua arah dan periksa dengan komposisi. ;; Tabel konversi: || Konversi suhu dua arah || °C;°F;°C kembali dari °F / 0;…;… / 20;…;… / 25;…;… / 30;…;… / 100;…;…
+proj: Kalkulator Konversi Kelas || Kelompok (3–4 orang) || Bagaimana membuat alat konversi dua arah yang membantu warga sekolah sehari-hari? || Kalkulator konversi di lembar kerja atau kartu cetak berisi fungsi, invers, tabel, grafik simetris terhadap y = x, dan petunjuk pakai. || Pilih jenis konversi. ;; Tulis fungsi dan inversnya. ;; Buat tabel dan grafik. ;; Uji dengan komposisi. ;; Bagikan alat kepada teman. || “Setiap langkah yang benar dapat ditelusuri kembali.”
+game: Jalan Pulang || 🔄 || rocket || Luncurkan roket dengan menentukan dan memeriksa fungsi invers. || Konsep invers ;; Rumus invers ;; Pemeriksaan dan syarat
+g1: Invers dari “tambah 5” adalah … || kurang 5 || kali 5 || bagi 5
+g1: Invers dari “kali 3” adalah … || bagi 3 || kurang 3 || tambah 3
+g1: Jika f(2) = 7, maka f⁻¹(7) = … || 2 || 7 || 9
+g1: Grafik f dan f⁻¹ simetris terhadap garis … || y = x || y = 0 || x = 0
+g1: Fungsi yang memiliki invers harus bersifat … || satu-satu || konstan || kosong
+g2: f(x) = x + 8, maka f⁻¹(x) = … || x − 8 || x + 8 || 8x
+g2: f(x) = 4x, maka f⁻¹(x) = … || x/4 || 4x || x − 4
+g2: f(x) = 2x − 6, maka f⁻¹(x) = … || (x + 6)/2 || (x − 6)/2 || 2x + 6
+g2: f(x) = (x − 4)/5, maka f⁻¹(x) = … || 5x + 4 || 5x − 4 || (x + 4)/5
+g2: f(x) = 3x + 1, maka f⁻¹(10) = … || 3 || 31 || 9
+g3: Invers benar jika f(f⁻¹(x)) sama dengan … || x || 0 || 1
+g3: f(x) = x² dapat memiliki invers jika domainnya dibatasi … || x ≥ 0 || semua bilangan real || x = 0 saja
+g3: Suhu 0°C setara dengan … || 32°F || 0°F || 100°F
+g3: Suhu 212°F setara dengan … || 100°C || 212°C || 180°C
+g3: Tarif f(x) = 3.000x + 5.000, jarak dengan tarif Rp14.000 adalah … || 3 km || 4 km || 2 km
+info: Invers || 🔄:f⁻¹:membalik f ;; 🧮:Cara:x dalam y ;; ✅:Cek:f(f⁻¹(x)) = x ;; 🪞:Grafik:simetris y = x || Kembali ke asal
+flow: Menentukan Fungsi Invers || io:Input: rumus f(x) ;; p:Tulis y = f(x) ;; d:Apakah f satu-satu?|Batasi domain terlebih dahulu ;; p:Nyatakan x dalam y lalu tukar nama ;; p:Periksa dengan f(f⁻¹(x)) = x ;; io:Output: rumus invers yang teruji
