@@ -1,0 +1,257 @@
+## 1
+meta: sem=1 | el=1 | emoji=🎙️ | model=DL | mode=read | tp=F.1.1
+title: Apresiasi Pantun dan Puisi yang Dibacakan
+desc: Menyimak pembacaan pantun dan puisi, menemukan rima, irama, diksi, imaji, majas, dan amanatnya, lalu menanggapinya secara lisan dan tertulis.
+tt: Pantun dan puisi lisan – alam dan kehidupan Ternate
+mt: Pantun Maitara dan Puisi “Gamalama Pagi”
+text: Pantun:¶Pergi ke Tidore naik perahu, / singgah sebentar di Pulau Maitara. / Rajin belajar sejak dahulu, / kelak berguna bagi negara.¶Dua larik pertama disebut [[sampiran]], dua larik berikutnya disebut isi. Bunyi akhir larik berpola [[a-b-a-b]]: perahu–dahulu dan Maitara–negara.¶Puisi “Gamalama Pagi”:¶Gunung menyibak selimut kabut, / menyapa pasar yang mulai riuh. / Di dermaga, ombak bercerita / tentang perahu yang pulang membawa harap.¶Larik “gunung menyibak selimut kabut” memakai majas [[personifikasi]], seolah gunung dapat bertindak seperti manusia. Kata “riuh” dan “ombak bercerita” menghadirkan imaji pendengaran.
+focus: Rima = persamaan bunyi di akhir larik ;; Majas = gaya bahasa untuk memperindah dan mempertajam makna ;; Imaji = kata-kata yang membuat pembaca seolah melihat, mendengar, atau merasakan
+fex: perahu–dahulu, Maitara–negara ;; Gunung menyibak selimut kabut ;; Pasar yang mulai riuh
+quiz: Pola rima pantun dalam teks adalah … || a-b-a-b || a-a-a-a || a-a-b-b || a-b-b-a || perahu–dahulu, Maitara–negara.
+quiz: Dua larik pertama pantun disebut … || sampiran || isi || bait || amanat || Pengantar bunyi.
+quiz: Larik “gunung menyibak selimut kabut” memakai majas … || personifikasi || hiperbola || litotes || ironi || Benda bertindak seperti manusia.
+quiz: Kata “riuh” dalam puisi menghadirkan imaji … || pendengaran || penglihatan || perabaan || penciuman || Berhubungan dengan suara.
+quiz: Amanat pantun dalam teks adalah … || belajar dengan rajin agar berguna bagi negara || pergi ke Tidore naik perahu || singgah di Pulau Maitara || menikmati laut || Ada pada larik isi.
+task: Simak rekaman pembacaan satu pantun dan satu puisi. Catat rima, majas, imaji, dan amanatnya, lalu tulis tanggapan pribadi 1 paragraf dengan mengutip minimal dua larik sebagai bukti.
+disc: Mengapa pembacaan puisi dengan jeda dan nada yang tepat membuat maknanya lebih mudah dirasakan pendengar?
+pem: Dua teman membacakan puisi yang sama. Yang satu cepat dan datar, yang lain pelan dengan jeda dan tekanan. Mengapa kesan pendengarnya berbeda? || Pembaca puisi di panggung sekolah || sky(#e8f3ff,#f9fcff) + sea(165) + person(200,178,.8,#e0425a) + cloud(110,60,.8) + txt(200,40,"puisi yang dibacakan",18,#14306e) + txt(200,215,"jeda, nada, tekanan",14,#e0425a)
+lead: Puisi dan pantun hidup ketika dilisankan. Menyimak dengan cermat membantu kita merasakan bunyi dan maknanya.
+sec: Ciri pantun || Pantun terdiri atas empat larik dalam satu bait, bersajak a-b-a-b, dua larik pertama berupa sampiran dan dua larik terakhir berupa isi. Di Ternate, tradisi lisan seperti dola bololo juga memakai bahasa berirama dan penuh kiasan. || Sampiran → isi
+sec: Unsur bunyi puisi || Rima adalah persamaan bunyi, irama adalah naik turunnya suara saat dibacakan, dan jeda adalah perhentian sejenak. Ketiganya memengaruhi suasana puisi. || Rima · irama · jeda
+sec: Diksi, imaji, dan majas || Diksi adalah pilihan kata. Imaji menghadirkan pengalaman indrawi. Majas seperti personifikasi, metafora, dan hiperbola memperkaya makna. || Bahasa yang hidup
+sec: Menanggapi pembacaan puisi || Tanggapan yang baik menyebut kesan pribadi, unsur yang menarik, dan bukti larik. Nilai juga cara pembaca memakai vokal, ekspresi, dan jeda. || Kesan + bukti
+lkpd: Menyimak dan Menanggapi Puisi || 60 menit || Simak dua pembacaan puisi yang diputar guru. Isi tabel unsur puisi, lalu tulis tanggapan singkat dengan bukti larik. ;; Tabel analisis: || Analisis unsur puisi yang disimak || Unsur;Puisi 1;Puisi 2 / Rima;…;… / Majas dan contohnya;…;… / Imaji;…;… / Amanat;…;… / Penilaian cara membaca;…;…
+proj: Musikalisasi Puisi Daerah || Kelompok (3–4 orang) || Bagaimana menghidupkan puisi tentang Maluku Utara melalui musikalisasi yang menyentuh pendengar? || Rekaman musikalisasi puisi 2–3 menit beserta lembar analisis unsur puisi dan alasan pilihan musik. || Pilih puisi tentang alam atau budaya daerah. ;; Analisis rima, majas, dan suasananya. ;; Rancang nada dan iringan. ;; Latih dan rekam. ;; Tampilkan dan minta tanggapan. || “Puisi yang dibacakan dengan jiwa akan sampai ke hati pendengar.”
+game: Larik Bergema || 🎙️ || duel || Adu cepat mengenali rima, majas, dan imaji dari larik pantun dan puisi. || Rima dan pantun ;; Majas ;; Imaji dan amanat
+g1: Pantun terdiri atas … larik setiap bait. || empat || dua || enam
+g1: Rima pantun yang umum adalah … || a-b-a-b || a-a-a-a || a-b-c-d
+g1: Larik isi pantun terletak pada larik … || ketiga dan keempat || pertama dan kedua || pertama saja
+g1: Persamaan bunyi di akhir larik disebut … || rima || bait || tema
+g1: Tradisi lisan Ternate yang berirama dan penuh kiasan adalah … || dola bololo || ngaben || reog
+g2: “Angin berbisik di jendela” memakai majas … || personifikasi || hiperbola || litotes
+g2: “Tangisnya membanjiri seisi rumah” memakai majas … || hiperbola || personifikasi || litotes
+g2: “Dia bintang kelas kami” memakai majas … || metafora || personifikasi || ironi
+g2: Pilihan kata dalam puisi disebut … || diksi || rima || bait
+g2: Naik turunnya suara saat membaca puisi disebut … || irama || rima || amanat
+g3: “Wangi cengkih memenuhi kebun” menghadirkan imaji … || penciuman || pendengaran || perabaan
+g3: “Ombak berdebur keras” menghadirkan imaji … || pendengaran || penciuman || pengecapan
+g3: “Pasir panas membakar telapak kaki” menghadirkan imaji … || perabaan || pendengaran || penciuman
+g3: Pesan yang ingin disampaikan puisi disebut … || amanat || rima || sampiran
+g3: Tanggapan yang baik terhadap puisi disertai … || bukti larik || ejekan || gosip
+info: Menyimak Puisi || 🎵:Rima:bunyi akhir ;; 🎭:Majas:gaya bahasa ;; 👁️:Imaji:pengalaman indra ;; 💌:Amanat:pesan || Dengar, rasakan, tanggapi
+flow: Menanggapi Puisi yang Disimak || io:Input: rekaman pembacaan puisi ;; p:Catat larik yang berkesan ;; p:Tandai rima, majas, dan imaji ;; d:Apakah amanatnya sudah jelas?|Simak ulang bagian penutup ;; p:Tulis kesan dan bukti larik ;; io:Output: tanggapan puisi yang berdasar
+
+## 2
+meta: sem=1 | el=1 | emoji=📻 | model=PjBL | mode=read | tp=F.1.2
+title: Cerita Audio dan Sandiwara Radio
+desc: Menyimak cerita audio dan sandiwara radio, menganalisis tokoh, konflik, latar, dan sudut pandang dari suara, lalu membuat sandiwara radio pendek.
+tt: Naskah sandiwara radio – kisah nelayan muda
+mt: Naskah “Lampu di Ujung Dermaga”
+text: [[Narator]]: Malam itu angin laut berembus kencang. Raka, nelayan muda, berdiri di dermaga menatap laut gelap.¶[Efek suara: ombak memecah, angin menderu]¶Ibu: Raka, jangan melaut malam ini. Radio bilang gelombang tinggi.¶Raka: (ragu) Tapi utang solar harus dibayar besok, Bu.¶[[Konflik]] muncul ketika Raka harus memilih antara keselamatan dan kebutuhan keluarga. [[Efek suara]] ombak dan angin membuat pendengar membayangkan latar tanpa melihat gambar.¶Narator: Raka menatap lampu kecil di ujung dermaga. Ia teringat ayahnya yang selalu berkata, laut tidak pernah memaksa, hanya manusia yang memaksa laut.
+focus: Narator = pencerita yang menjelaskan suasana dan peristiwa kepada pendengar ;; Efek suara = bunyi tambahan yang menghidupkan latar dan suasana ;; Konflik = pertentangan yang menggerakkan cerita
+fex: Malam itu angin laut berembus kencang ;; Ombak memecah, angin menderu ;; Keselamatan atau utang solar
+quiz: Konflik utama dalam naskah adalah … || Raka bimbang antara keselamatan dan kebutuhan keluarga || Raka bertengkar dengan nelayan lain || ibu Raka sakit || perahu Raka hilang || Batin tokoh diuji.
+quiz: Fungsi efek suara ombak dan angin adalah … || menghadirkan latar dan suasana bagi pendengar || menggantikan dialog || mengakhiri cerita || memperkenalkan tokoh baru || Pendengar tidak melihat gambar.
+quiz: Sudut pandang naskah dibawakan oleh … || narator orang ketiga || tokoh Raka sebagai aku || ibu sebagai aku || pendengar || Narator menyebut “Raka”.
+quiz: Latar waktu cerita adalah … || malam hari || pagi hari || siang hari || sore hari || “Malam itu”.
+quiz: Amanat yang tersirat dari ucapan ayah Raka adalah … || jangan memaksakan diri melawan keadaan alam || laut harus dikalahkan || utang harus dibayar apa pun caranya || nelayan tidak perlu radio || “Hanya manusia yang memaksa laut.”
+task: Dengarkan satu cerita audio. Buat peta cerita yang memuat tokoh dan wataknya, latar, konflik, sudut pandang, dan amanat. Tunjukkan dua bagian suara (dialog, nada, atau efek suara) yang paling membantu kamu memahami cerita.
+disc: Apa kelebihan dan kekurangan cerita audio dibandingkan cerita yang dibaca atau ditonton?
+pem: Seorang pendengar sandiwara radio bisa membayangkan badai hanya dari bunyi ombak dan angin. Bagaimana suara dapat menggantikan gambar dalam bercerita? || Studio radio dan mikrofon || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + house(200,172,.8,#ffffff,#2563c9) + person(140,178,.7,#e0425a) + person(260,178,.7,#2f7a42) + txt(200,40,"bercerita lewat suara",18,#14306e) + txt(200,215,"dengar, lalu bayangkan",14,#e0425a)
+lead: Cerita audio menghidupkan tokoh dan latar hanya dengan suara. Menyimaknya melatih imajinasi dan ketelitian.
+sec: Unsur cerita yang disimak || Tokoh, watak, alur, latar, konflik, sudut pandang, dan amanat tetap ada dalam cerita audio, tetapi semuanya dikenali lewat narasi, dialog, nada suara, dan efek suara. || Unsur intrinsik
+sec: Ciri naskah sandiwara radio || Naskah memuat narator, dialog tokoh, petunjuk efek suara, dan musik. Petunjuk ditulis dalam kurung siku agar pengisi suara dan penata suara tahu kapan bunyi dimainkan. || Narasi · dialog · efek
+sec: Menilai pembawaan suara || Intonasi, tempo, jeda, dan warna suara menunjukkan watak dan emosi tokoh. Suara bergetar dapat menandakan takut, suara tegas menandakan yakin. || Suara menunjukkan watak
+sec: Menanggapi cerita audio || Sampaikan kesan, unsur yang paling kuat, dan saran perbaikan. Dukung tanggapan dengan menyebut bagian cerita yang kamu dengar. || Tanggapan berdasar
+lkpd: Peta Cerita Audio || 60 menit || Dengarkan cerita audio yang disiapkan guru. Lengkapi peta cerita dan catat bunyi yang membantu imajinasimu. ;; Peta cerita: || Analisis cerita audio || Unsur;Temuan;Bukti dari suara / Tokoh dan watak;…;… / Latar;…;… / Konflik;…;… / Sudut pandang;…;… / Amanat;…;…
+proj: Sandiwara Radio “Kisah dari Pesisir” || Kelompok (4–5 orang) || Bagaimana membuat cerita audio yang membuat pendengar ikut merasakan suasana pesisir Maluku Utara? || Rekaman sandiwara radio 3–5 menit beserta naskah lengkap dengan narator, dialog, dan petunjuk efek suara. || Tentukan tema dan konflik. ;; Tulis naskah dengan petunjuk efek suara. ;; Bagi peran dan latih suara. ;; Rekam dan sunting audio. ;; Perdengarkan dan minta tanggapan. || “Suara yang tepat bisa melukis gambar di kepala pendengar.”
+game: Gelombang Suara || 📻 || escape || Keluar dari studio radio dengan menjawab benar soal unsur cerita dan naskah sandiwara radio. || Unsur cerita ;; Naskah radio ;; Pembawaan suara
+g1: Pertentangan yang menggerakkan cerita disebut … || konflik || latar || amanat
+g1: Tempat, waktu, dan suasana cerita disebut … || latar || tokoh || alur
+g1: Pesan yang ingin disampaikan cerita disebut … || amanat || konflik || sudut pandang
+g1: Rangkaian peristiwa dalam cerita disebut … || alur || latar || diksi
+g1: Pencerita yang menyebut tokoh dengan “dia” memakai sudut pandang … || orang ketiga || orang pertama || orang kedua
+g2: Pencerita dalam sandiwara radio disebut … || narator || sutradara || penonton
+g2: Bunyi tambahan seperti ombak dalam naskah disebut … || efek suara || dialog || prolog
+g2: Petunjuk efek suara biasanya ditulis dalam … || kurung siku || tanda kutip || huruf kapital semua
+g2: Percakapan antartokoh disebut … || dialog || narasi || monolog
+g2: Media yang menyiarkan sandiwara radio adalah … || radio atau siniar || koran || baliho
+g3: Suara bergetar dapat menunjukkan tokoh sedang … || takut || gembira || tegas
+g3: Cepat lambatnya ucapan disebut … || tempo || rima || diksi
+g3: Perhentian sejenak saat berbicara disebut … || jeda || irama || konflik
+g3: Tanggapan yang baik terhadap cerita audio menyebut … || bagian cerita sebagai bukti || nama penyiar saja || harga radio
+g3: Watak tokoh dalam cerita audio dikenali dari … || dialog dan nada suara || warna kostum || gambar sampul
+info: Cerita Lewat Suara || 🎙️:Narator:pencerita ;; 💬:Dialog:suara tokoh ;; 🌊:Efek suara:latar ;; 🎼:Musik:suasana || Dengar dan bayangkan
+flow: Menyimak Cerita Audio || io:Input: satu cerita audio ;; p:Catat tokoh dan latar dari narasi ;; p:Kenali konflik dari dialog dan nada ;; d:Apakah amanat sudah ditemukan?|Simak ulang bagian akhir cerita ;; p:Tulis tanggapan dengan bukti ;; io:Output: peta cerita yang lengkap
+
+## 3
+meta: sem=1 | el=1 | emoji=🎧 | model=PBL | mode=read | tp=F.1.3
+title: Mengevaluasi Ceramah dan Siniar
+desc: Menyimak ceramah dan siniar (podcast), membedakan fakta dan opini, menilai kredibilitas pembicara dan sumber, lalu menyimpulkan pesan utamanya.
+tt: Transkrip siniar edukatif – keselamatan di laut
+mt: Siniar “Laut Kita” Episode Cuaca Ekstrem
+text: [[Pembuka]]: Halo, pendengar “Laut Kita”! Hari ini kita membahas cuaca ekstrem di perairan Maluku Utara bersama seorang prakirawan cuaca.¶[[Isi]]: Menurut prakirawan, gelombang di perairan utara Halmahera dapat mencapai 2,5 meter saat angin kencang. Ini adalah [[fakta]] karena berasal dari pengukuran dan sumber resmi.¶Pembawa acara menambahkan, “Menurut saya, perahu kecil sebaiknya tidak berlayar saat peringatan dini dikeluarkan.” Kalimat ini termasuk opini karena berisi pendapat pribadi.¶[[Penutup]]: Pantau selalu informasi resmi sebelum berlayar. Keselamatan lebih penting daripada tangkapan hari ini.
+focus: Fakta = informasi yang dapat dibuktikan kebenarannya ;; Opini = pendapat, penilaian, atau saran seseorang ;; Kredibilitas = tingkat kepercayaan terhadap pembicara dan sumber informasi
+fex: Gelombang dapat mencapai 2,5 meter ;; Menurut saya, perahu kecil sebaiknya tidak berlayar ;; Prakirawan cuaca dari lembaga resmi
+quiz: Kalimat yang termasuk fakta dalam teks adalah … || gelombang dapat mencapai 2,5 meter saat angin kencang || perahu kecil sebaiknya tidak berlayar || keselamatan lebih penting || halo pendengar || Berasal dari pengukuran.
+quiz: Penanda opini dalam teks adalah … || menurut saya || berdasarkan pengukuran || hari ini || bersama prakirawan || Menunjukkan pendapat pribadi.
+quiz: Narasumber siniar dapat dipercaya karena … || ia prakirawan cuaca yang memakai data resmi || suaranya merdu || ia terkenal di media sosial || ia berbicara paling lama || Kredibilitas sumber.
+quiz: Struktur ceramah atau siniar terdiri atas … || pembuka, isi, penutup || orientasi, komplikasi, resolusi || tesis, antitesis, sintesis || sampiran, isi, rima || Menurut teks.
+quiz: Pesan utama siniar adalah … || pantau informasi resmi demi keselamatan berlayar || nelayan harus melaut setiap hari || gelombang tidak berbahaya || siniar lebih penting dari radio || Ada pada penutup.
+task: Simak satu siniar atau ceramah edukatif berdurasi 5–10 menit. Catat tiga fakta, tiga opini, identitas dan keahlian pembicara, sumber yang disebut, lalu tulis simpulan dan penilaianmu tentang kredibilitasnya.
+disc: Bagaimana cara menilai apakah seorang pembicara siniar layak dipercaya, padahal kita tidak bisa melihatnya langsung?
+pem: Dua siniar membahas topik kesehatan. Yang satu menghadirkan dokter dan menyebut hasil penelitian, yang lain hanya cerita pengalaman pembawa acara. Mana yang lebih kredibel? || Pendengar memakai penyuara telinga || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + person(140,178,.8,#2563c9) + book(260,150,.7) + txt(200,40,"siapa yang bicara?",18,#14306e) + txt(200,215,"fakta atau opini?",14,#e0425a)
+lead: Banyak informasi kini datang lewat suara. Pendengar yang kritis memeriksa siapa yang berbicara dan apa buktinya.
+sec: Struktur ceramah dan siniar || Pembuka berisi salam dan topik, isi berisi uraian dan contoh, penutup berisi simpulan dan ajakan. Siniar sering berbentuk bincang-bincang antara pembawa acara dan narasumber. || Pembuka · isi · penutup
+sec: Fakta dan opini || Fakta dapat dibuktikan dengan data, tanggal, atau sumber resmi. Opini ditandai kata seperti menurut saya, sebaiknya, sepertinya, atau terlalu. || Bukti atau pendapat
+sec: Kredibilitas pembicara || Periksa keahlian pembicara, lembaga tempatnya bekerja, sumber data yang disebut, dan apakah isinya sejalan dengan sumber resmi lain. || Siapa dan apa buktinya
+sec: Menyimpulkan pesan || Simpulan memuat gagasan utama dan pesan yang ingin disampaikan. Hindari menyimpulkan dari satu kalimat lucu atau bagian yang tidak penting. || Inti pesan
+lkpd: Menimbang Siniar || 60 menit || Simak siniar yang dipilih guru. Pisahkan fakta dan opini, nilai kredibilitas narasumber, lalu tulis simpulan. ;; Lembar evaluasi: || Evaluasi siniar || Aspek;Catatan / Fakta yang disebut;… / Opini pembicara;… / Keahlian narasumber;… / Sumber data;… / Simpulan dan penilaian;…
+proj: Siniar “Suara Pelajar Ternate” || Kelompok (3–4 orang) || Bagaimana membuat siniar edukatif yang informatif sekaligus dapat dipercaya? || Satu episode siniar 5–7 menit dengan narasumber, transkrip, daftar sumber, dan lembar pemisahan fakta dan opini. || Tentukan topik dan narasumber. ;; Kumpulkan data dari sumber resmi. ;; Tulis kerangka obrolan. ;; Rekam dan sunting. ;; Unggah atau perdengarkan dan minta tanggapan. || “Pendengar cerdas bertanya: apa buktinya?”
+game: Saring Suara || 🎧 || duel || Adu cepat memilah fakta dan opini serta menilai sumber dalam potongan siniar. || Fakta dan opini ;; Struktur siniar ;; Kredibilitas
+g1: Informasi yang dapat dibuktikan disebut … || fakta || opini || gosip
+g1: Kalimat “Menurut saya, acara ini membosankan” adalah … || opini || fakta || data
+g1: “Pada 2024 jumlah penumpang naik 10 persen” termasuk … || fakta || opini || ajakan
+g1: Kata “sebaiknya” biasanya menandai … || opini || fakta || data
+g1: “Film itu terlalu panjang” termasuk … || opini || fakta || angka
+g2: Bagian siniar yang berisi salam dan topik disebut … || pembuka || isi || penutup
+g2: Bagian yang berisi simpulan dan ajakan disebut … || penutup || pembuka || isi
+g2: Orang yang diundang berbicara dalam siniar disebut … || narasumber || moderator penonton || produser iklan
+g2: Siniar adalah padanan kata … || podcast || poster || pamflet
+g2: Pemandu acara siniar disebut … || pembawa acara || narasumber || pendengar
+g3: Narasumber kredibel untuk topik gempa adalah … || ahli geofisika || selebritas || penjual pulsa
+g3: Cara memeriksa kebenaran data siniar adalah … || membandingkan dengan sumber resmi || percaya karena populer || melihat jumlah suka
+g3: Informasi tanpa sumber jelas sebaiknya … || diperiksa dulu || langsung dibagikan || dihafal
+g3: Simpulan yang baik memuat … || gagasan utama || lelucon pembawa acara || nama sponsor
+g3: Pendengar kritis bertanya … || apa buktinya || siapa yang paling lucu || berapa harga iklannya
+info: Menyimak dengan Kritis || 📏:Fakta:dapat dibuktikan ;; 💭:Opini:pendapat ;; 🧑‍🔬:Kredibilitas:keahlian dan sumber ;; 🎯:Simpulan:pesan utama || Apa buktinya?
+flow: Mengevaluasi Siniar || io:Input: satu episode siniar ;; p:Kenali pembicara dan keahliannya ;; p:Pisahkan fakta dan opini ;; d:Apakah sumber data disebut jelas?|Bandingkan dengan sumber resmi lain ;; p:Simpulkan pesan dan nilai kredibilitas ;; io:Output: evaluasi siniar yang adil
+
+## 4
+meta: sem=1 | el=1 | emoji=🗣️ | model=PBL | mode=read | tp=F.1.4
+title: Diskusi dan Teks Argumentasi
+desc: Mengevaluasi pendapat dalam diskusi kelompok, mencatatnya dalam notulen, lalu menuliskan hasil evaluasi dalam teks argumentasi yang logis.
+tt: Teks argumentasi – hasil diskusi kelas
+mt: Ponsel di Kelas: Dilarang atau Diatur?
+text: [[Tesis]]: Penggunaan ponsel di kelas sebaiknya diatur, bukan dilarang sepenuhnya.¶[[Argumen]]: Dalam diskusi Kelas XI-2, kelompok pro aturan menunjukkan bahwa ponsel membantu mencari sumber belajar dan mengerjakan kuis daring. Survei kelas mencatat 28 dari 36 siswa memakai ponsel untuk tugas setiap minggu.¶Kelompok yang ingin melarang menyampaikan bahwa ponsel mengganggu konsentrasi. Namun, argumen itu tidak didukung data dan masalahnya dapat diatasi dengan aturan waktu pemakaian.¶[[Penegasan ulang]]: Oleh karena itu, sekolah perlu menyusun aturan pemakaian ponsel yang jelas: dipakai saat diizinkan guru dan disimpan saat ulangan.
+focus: Tesis = pendapat utama yang akan dibuktikan ;; Argumen = alasan yang didukung bukti untuk memperkuat tesis ;; Penegasan ulang = simpulan yang menegaskan kembali tesis
+fex: Ponsel sebaiknya diatur, bukan dilarang ;; 28 dari 36 siswa memakai ponsel untuk tugas ;; Oleh karena itu, sekolah perlu menyusun aturan
+quiz: Tesis teks tersebut adalah … || ponsel di kelas sebaiknya diatur, bukan dilarang || ponsel mengganggu konsentrasi || survei kelas mencatat 28 siswa || ulangan harus tanpa ponsel || Pendapat utama penulis.
+quiz: Bukti yang memperkuat argumen kelompok pro aturan adalah … || survei 28 dari 36 siswa memakai ponsel untuk tugas || ponsel mengganggu konsentrasi || guru sering marah || ponsel mahal || Data survei.
+quiz: Kelemahan argumen kelompok yang ingin melarang adalah … || tidak didukung data || terlalu banyak data || memakai sumber resmi || terlalu panjang || Menurut teks.
+quiz: Konjungsi “oleh karena itu” menandai bagian … || penegasan ulang || tesis || argumen pertama || judul || Menyimpulkan.
+quiz: Catatan resmi jalannya diskusi disebut … || notulen || sinopsis || resensi || prolog || Ditulis notulis.
+task: Ikuti diskusi kelompok tentang satu isu sekolah. Tulis notulen yang memuat pendapat setiap peserta, nilai kekuatan argumen mereka, lalu susun teks argumentasi 4 paragraf berdasarkan hasil evaluasimu.
+disc: Mengapa argumen yang paling keras disampaikan belum tentu argumen yang paling kuat?
+pem: Dalam diskusi kelas, seorang siswa berbicara paling lantang dan lama, tetapi tidak membawa data. Siswa lain berbicara singkat dengan hasil survei. Siapa yang argumennya lebih kuat? || Siswa berdiskusi di meja bundar || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + person(100,178,.7,#e0425a) + person(170,178,.7,#2563c9) + person(240,178,.7,#2f7a42) + person(310,178,.7,#14306e) + txt(200,40,"lantang atau kuat?",18,#14306e) + txt(200,215,"timbang argumennya",14,#e0425a)
+lead: Diskusi yang baik bukan adu suara, melainkan adu argumen. Hasilnya dapat dituliskan menjadi teks argumentasi yang meyakinkan.
+sec: Peran dalam diskusi || Moderator memandu, notulis mencatat, dan peserta menyampaikan pendapat. Setiap pendapat disampaikan dengan santun, singkat, dan disertai alasan. || Moderator · notulis · peserta
+sec: Menilai argumen || Argumen kuat memiliki alasan logis dan bukti berupa data, fakta, atau pendapat ahli. Argumen lemah hanya berdasar perasaan atau menyerang pribadi. || Alasan + bukti
+sec: Struktur teks argumentasi || Tesis menyatakan pendapat, argumen membuktikan tesis dengan data, dan penegasan ulang menyimpulkan. Teks dapat menyebut argumen pihak lain lalu menunjukkan kelemahannya. || Tesis → argumen → penegasan
+sec: Kebahasaan argumentasi || Konjungsi kausal (karena, sebab), konjungsi pertentangan (namun, tetapi), dan konjungsi simpulan (oleh karena itu, dengan demikian) membuat argumen runtut. || Kata penghubung logis
+lkpd: Notulen dan Evaluasi Diskusi || 90 menit || Lakukan diskusi 15 menit. Satu orang menjadi notulis. Setelah itu, nilai kekuatan setiap argumen dalam tabel. ;; Lembar evaluasi: || Evaluasi argumen diskusi || Pembicara;Pendapat;Bukti yang dipakai;Kekuatan argumen / Peserta 1;…;…;… / Peserta 2;…;…;… / Peserta 3;…;…;…
+proj: Forum Diskusi Kelas || Kelompok (seluruh kelas) || Bagaimana kelas dapat memutuskan satu usulan untuk sekolah melalui diskusi yang adil dan berdasar bukti? || Rekaman forum diskusi, notulen, dan teks argumentasi akhir yang diserahkan kepada OSIS. || Pilih isu sekolah. ;; Kumpulkan data dari survei. ;; Laksanakan forum diskusi. ;; Susun notulen. ;; Tulis dan serahkan teks argumentasi. || “Yang menang dalam diskusi adalah gagasan terbaik, bukan suara terkeras.”
+game: Arena Argumen || 🗣️ || duel || Adu cepat menilai argumen kuat dan lemah serta struktur teks argumentasi. || Peran diskusi ;; Kekuatan argumen ;; Struktur dan konjungsi
+g1: Pemandu jalannya diskusi disebut … || moderator || notulis || peserta
+g1: Pencatat jalannya diskusi disebut … || notulis || moderator || penonton
+g1: Catatan resmi diskusi disebut … || notulen || resensi || sinopsis
+g1: Menyela pembicara lain dalam diskusi termasuk sikap … || tidak santun || sopan || kritis
+g1: Pendapat dalam diskusi sebaiknya disertai … || alasan || hinaan || teriakan
+g2: Argumen yang didukung data termasuk argumen … || kuat || lemah || emosional
+g2: “Pokoknya saya tidak setuju!” termasuk argumen … || lemah || kuat || ilmiah
+g2: Menyerang pribadi lawan bicara termasuk … || sesat pikir || bukti kuat || data resmi
+g2: Pendapat ahli dalam argumen berfungsi sebagai … || bukti || judul || penutup
+g2: Argumen terbaik dinilai dari … || alasan dan bukti || suara keras || jumlah kata
+g3: Pendapat utama teks argumentasi disebut … || tesis || sinopsis || orientasi
+g3: Bagian akhir teks argumentasi disebut … || penegasan ulang || komplikasi || resolusi
+g3: Konjungsi “namun” menyatakan … || pertentangan || simpulan || waktu
+g3: Konjungsi “oleh karena itu” menyatakan … || simpulan || pertentangan || tempat
+g3: Konjungsi “karena” menyatakan … || sebab || akibat saja || waktu
+info: Dari Diskusi ke Tulisan || 🎙️:Diskusi:adu gagasan ;; 📝:Notulen:catat pendapat ;; ⚖️:Evaluasi:alasan + bukti ;; ✍️:Argumentasi:tesis-argumen-penegasan || Kuat karena bukti
+flow: Menulis dari Hasil Diskusi || io:Input: catatan diskusi ;; p:Daftar pendapat setiap peserta ;; p:Nilai alasan dan bukti tiap pendapat ;; d:Apakah tesismu didukung bukti kuat?|Cari data tambahan ;; p:Tulis tesis, argumen, dan penegasan ;; io:Output: teks argumentasi yang logis
+
+## 5
+meta: sem=1 | el=2 | emoji=🎬 | model=PjBL | mode=read | tp=F.2.1
+title: Film Pendek dan Iklan Layanan Masyarakat
+desc: Mengapresiasi film pendek dan iklan layanan masyarakat dengan menganalisis pesan, sasaran, serta unsur visual dan audionya, lalu menyajikan respons pribadi secara multimodal.
+tt: Naskah iklan layanan masyarakat – keselamatan berkendara
+mt: ILM “Helmmu, Pelindungmu”
+text: [[Adegan 1]] (sudut kamera lebar): Seorang pelajar mengendarai motor tanpa helm di jalan menurun dekat sekolah. Musik riang terdengar.¶[[Adegan 2]] (sudut kamera dekat): Wajah ibunya menunggu di depan rumah sambil menatap jam. Musik berhenti, hanya terdengar detak jam.¶Adegan 3: Pelajar berhenti, mengambil helm dari jok, dan memakainya. Teks di layar: “Helmmu, pelindungmu. Ada yang menunggumu pulang.”¶[[Pesan]] iklan disampaikan tanpa menakut-nakuti. Perubahan musik ke detak jam membangun ketegangan, sedangkan wajah ibu menyentuh perasaan penonton.
+focus: Iklan layanan masyarakat = iklan yang mengajak publik berbuat baik tanpa tujuan dagang ;; Sudut kamera = posisi dan jarak kamera yang memengaruhi kesan gambar ;; Pesan = gagasan yang ingin ditanamkan kepada penonton
+fex: Ajakan memakai helm ;; Sudut kamera dekat pada wajah ibu ;; Ada yang menunggumu pulang
+quiz: Tujuan iklan dalam teks adalah … || mengajak pelajar memakai helm || menjual helm merek tertentu || mempromosikan sekolah || mengiklankan motor || Iklan layanan masyarakat.
+quiz: Fungsi sudut kamera dekat pada wajah ibu adalah … || menonjolkan perasaan tokoh || memperlihatkan jalan || menunjukkan merek motor || mempercepat cerita || Ekspresi terlihat jelas.
+quiz: Perubahan musik riang menjadi detak jam berfungsi … || membangun ketegangan || menghibur penonton || menutup iklan || memperkenalkan tokoh || Suasana berubah.
+quiz: Sasaran utama iklan ini adalah … || pelajar pengendara motor || pedagang helm || guru || sopir angkot || Tokoh pelajar.
+quiz: Kalimat “Ada yang menunggumu pulang” bersifat … || menyentuh perasaan || mengancam || menjual barang || melaporkan data || Imbauan emosional.
+task: Tonton satu film pendek atau iklan layanan masyarakat. Analisis pesan, sasaran, sudut kamera, warna, musik, dan teks di layar. Sajikan respons pribadimu dalam bentuk tulisan 200 kata atau video tanggapan 1 menit.
+disc: Mana yang lebih efektif mengubah perilaku: iklan yang menakut-nakuti atau iklan yang menyentuh perasaan? Mengapa?
+pem: Sebuah iklan hanya berisi wajah seorang ibu yang menunggu dan detak jam, tanpa banyak kata. Mengapa iklan seperti ini bisa lebih membekas daripada iklan yang penuh tulisan? || Layar bioskop mini di kelas || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + house(200,172,.8,#ffffff,#14306e) + person(120,178,.7,#e0425a) + person(280,178,.7,#2563c9) + txt(200,40,"sedikit kata, banyak makna",18,#14306e) + txt(200,215,"baca gambar dan suara",14,#e0425a)
+lead: Film dan iklan berbicara lewat gambar, suara, dan kata. Penonton yang cermat membaca ketiganya.
+sec: Ciri iklan layanan masyarakat || Mengajak berbuat baik, tidak menjual produk, memakai pesan singkat, dan sering diproduksi lembaga pemerintah atau organisasi sosial. || Mengajak, bukan menjual
+sec: Bahasa gambar || Sudut kamera lebar memperlihatkan suasana, sudut dekat menonjolkan ekspresi, sudut dari bawah membuat tokoh terlihat kuat, dan warna gelap memberi kesan muram. || Kamera ikut bercerita
+sec: Bahasa suara dan teks || Musik, efek suara, dialog, dan teks di layar memperkuat pesan. Perubahan musik dapat menandai perubahan suasana. || Suara memperkuat pesan
+sec: Respons multimodal || Respons pribadi dapat berupa tulisan, poster, atau video tanggapan yang menyebut kesan, unsur yang paling kuat, dan alasannya. || Tanggapan kreatif
+lkpd: Membedah Iklan || 60 menit || Tonton iklan layanan masyarakat pilihan guru dua kali. Isi tabel unsur, lalu tulis respons pribadi singkat. ;; Tabel analisis: || Analisis iklan layanan masyarakat || Unsur;Temuan;Fungsinya / Pesan;…;… / Sasaran;…;… / Sudut kamera;…;… / Musik dan suara;…;… / Teks di layar;…;…
+proj: ILM Satu Menit || Kelompok (4–5 orang) || Bagaimana membuat iklan layanan masyarakat satu menit yang mampu mengubah perilaku teman sekolah? || Video ILM 60 detik beserta papan cerita, naskah, dan lembar analisis unsur visual dan suara. || Pilih perilaku yang ingin diubah. ;; Susun pesan dan sasaran. ;; Buat papan cerita. ;; Rekam dan sunting video. ;; Tayangkan dan ukur tanggapan penonton. || “Gambar yang tepat berbicara lebih keras daripada seribu kata.”
+game: Sorot Kamera || 🎬 || rocket || Luncurkan roket dengan menjawab benar soal unsur film pendek dan iklan layanan masyarakat. || Ciri ILM ;; Bahasa gambar ;; Bahasa suara
+g1: Iklan yang mengajak berbuat baik tanpa menjual produk disebut … || iklan layanan masyarakat || iklan komersial || iklan baris
+g1: ILM biasanya dibuat oleh … || lembaga pemerintah atau organisasi sosial || pabrik sepatu || toko daring
+g1: Contoh tema ILM adalah … || hemat air || diskon ponsel || promo makanan cepat saji
+g1: Pesan ILM sebaiknya … || singkat dan jelas || panjang dan rumit || tersembunyi
+g1: Sasaran iklan adalah … || orang yang dituju iklan || pembuat iklan || kamera
+g2: Sudut kamera yang memperlihatkan suasana luas disebut … || sudut lebar || sudut dekat || sudut detail
+g2: Sudut kamera dekat berfungsi menonjolkan … || ekspresi wajah || pemandangan || jalan raya
+g2: Kamera dari bawah membuat tokoh terlihat … || kuat || kecil || jauh
+g2: Warna gelap biasanya memberi kesan … || muram || ceria || segar
+g2: Urutan gambar rencana film disebut … || papan cerita || sinopsis || notulen
+g3: Musik yang tiba-tiba berhenti dapat membangun … || ketegangan || kebosanan || keramaian
+g3: Bunyi detak jam dalam iklan termasuk … || efek suara || dialog || teks layar
+g3: Tulisan yang muncul di layar disebut … || teks layar || narator || naskah radio
+g3: Respons yang menggabungkan tulisan dan video disebut … || multimodal || monolog || aural
+g3: Respons pribadi yang baik menyebut … || kesan dan alasannya || harga iklan || nama aktor saja
+info: Membaca Film dan Iklan || 🎥:Gambar:sudut kamera ;; 🎵:Suara:musik dan efek ;; 🔤:Teks:kata di layar ;; 🎯:Pesan:ajakan || Lihat, dengar, maknai
+flow: Mengapresiasi Tayangan || io:Input: satu film pendek atau ILM ;; p:Tentukan pesan dan sasaran ;; p:Catat unsur gambar dan suara ;; d:Apakah unsur itu mendukung pesan?|Tulis saran perbaikan ;; p:Susun respons pribadi multimodal ;; io:Output: apresiasi yang beralasan
+
+## 6
+meta: sem=1 | el=2 | emoji=📊 | model=DL | mode=read | tp=F.2.2
+title: Membaca Infografis dan Teks Visual
+desc: Mengevaluasi informasi dalam infografis dan teks visual untuk menemukan makna tersurat dan tersirat, serta menilai ketepatan simpulan yang ditarik dari data.
+tt: Infografis – kebiasaan membaca pelajar
+mt: Infografis “Berapa Lama Kita Membaca?”
+text: [[Judul]]: Berapa Lama Pelajar Ternate Membaca dalam Sepekan?¶[[Data utama]]: Survei OSIS terhadap 200 siswa (data latihan) menunjukkan 45 persen membaca kurang dari 1 jam sepekan, 35 persen membaca 1–3 jam, dan 20 persen membaca lebih dari 3 jam.¶Ikon buku kecil dipakai untuk setiap 10 persen. Warna merah dipakai pada kelompok terbesar agar menarik perhatian.¶[[Makna tersurat]]: sebagian besar siswa membaca kurang dari 3 jam sepekan.¶[[Makna tersirat]]: sekolah perlu kegiatan yang menumbuhkan kebiasaan membaca, misalnya pojok baca dan waktu membaca 15 menit sebelum pelajaran.
+focus: Infografis = penyajian informasi dalam bentuk gambar, ikon, grafik, dan sedikit teks ;; Makna tersurat = makna yang dinyatakan langsung dalam teks atau data ;; Makna tersirat = makna yang disimpulkan dari isi teks atau data
+fex: Judul, data, ikon, dan sumber ;; 45 persen membaca kurang dari 1 jam ;; Sekolah perlu menumbuhkan kebiasaan membaca
+quiz: Persentase siswa yang membaca 1–3 jam sepekan adalah … || 35 persen || 45 persen || 20 persen || 80 persen || Menurut data utama.
+quiz: Persentase siswa yang membaca kurang dari 3 jam adalah … || 80 persen || 45 persen || 35 persen || 20 persen || 45 + 35.
+quiz: Fungsi warna merah pada kelompok terbesar adalah … || menarik perhatian pembaca || menghias saja || menunjukkan sumber || menggantikan judul || Penekanan visual.
+quiz: Pernyataan yang termasuk makna tersirat adalah … || sekolah perlu menumbuhkan kebiasaan membaca || 45 persen membaca kurang dari 1 jam || survei terhadap 200 siswa || ikon buku untuk 10 persen || Disimpulkan dari data.
+quiz: Jumlah siswa yang membaca lebih dari 3 jam sepekan adalah … || 40 siswa || 20 siswa || 90 siswa || 70 siswa || 20 persen × 200.
+task: Pilih satu infografis dari lembaga resmi. Tuliskan judul, sumber, tiga makna tersurat, dua makna tersirat, dan satu catatan tentang kemungkinan tampilan yang menyesatkan, misalnya skala grafik.
+disc: Mengapa infografis yang menarik belum tentu infografis yang dapat dipercaya?
+pem: Dua grafik menampilkan data yang sama, tetapi yang satu tampak naik tajam karena sumbunya tidak dimulai dari nol. Bagaimana tampilan bisa memengaruhi kesimpulan pembaca? || Papan infografis di dinding kelas || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + book(130,150,.7) + book(200,150,.7) + book(270,150,.7) + txt(200,40,"data atau tampilan?",18,#14306e) + txt(200,215,"baca sumbunya dulu",14,#e0425a)
+lead: Infografis memudahkan kita memahami data dengan cepat, tetapi tetap perlu dibaca dengan teliti.
+sec: Unsur infografis || Judul, data, ikon atau ilustrasi, warna, teks singkat, dan sumber. Sumber yang jelas membuat infografis lebih dapat dipercaya. || Judul · data · sumber
+sec: Makna tersurat dan tersirat || Makna tersurat dibaca langsung dari angka dan teks. Makna tersirat disimpulkan dengan menghubungkan data, misalnya sebab, akibat, atau saran. || Langsung dan disimpulkan
+sec: Menilai simpulan dari data || Simpulan yang tepat tidak melebihi data. Waspadai sampel yang terlalu kecil, skala grafik yang dipotong, dan data tanpa tahun atau sumber. || Jangan melampaui data
+sec: Meringkas infografis || Ringkasan menyebut topik, data terpenting, dan simpulan dalam kalimat efektif. Angka ditulis sesuai kaidah, misalnya 45 persen atau 45%. || Ringkas dan tepat
+lkpd: Membaca Infografis dengan Kritis || 60 menit || Baca dua infografis tentang topik yang sama dari sumber berbeda. Bandingkan data dan nilai simpulannya. ;; Tabel perbandingan: || Perbandingan dua infografis || Aspek;Infografis A;Infografis B / Sumber dan tahun;…;… / Data utama;…;… / Makna tersirat;…;… / Tampilan yang menyesatkan;…;…
+proj: Infografis Data Sekolah || Kelompok (3–4 orang) || Bagaimana menyajikan data hasil survei sekolah menjadi infografis yang jujur dan mudah dipahami? || Infografis satu halaman berisi judul, data survei, ikon, simpulan, dan sumber, disertai lembar penjelasan pilihan desain. || Tentukan topik survei. ;; Kumpulkan dan olah data. ;; Rancang tata letak dan ikon. ;; Periksa kejujuran tampilan. ;; Pajang dan jelaskan. || “Data yang jujur lebih penting daripada desain yang mencolok.”
+game: Detektif Data || 📊 || escape || Pecahkan teka-teki infografis dengan menemukan makna tersurat, tersirat, dan tampilan yang menyesatkan. || Unsur infografis ;; Tersurat dan tersirat ;; Simpulan yang tepat
+g1: Penyajian data dengan ikon dan grafik disebut … || infografis || cerpen || pantun
+g1: Bagian yang membuat infografis dapat dipercaya adalah … || sumber || warna mencolok || jumlah ikon
+g1: Judul infografis sebaiknya … || singkat dan jelas || panjang sekali || tanpa topik
+g1: Ikon dalam infografis berfungsi … || mewakili data secara visual || menggantikan sumber || menghapus angka
+g1: Infografis tanpa tahun data sebaiknya … || diperiksa lebih lanjut || langsung dipercaya || dibagikan cepat
+g2: Makna yang dinyatakan langsung disebut … || tersurat || tersirat || kiasan
+g2: Makna yang disimpulkan disebut … || tersirat || tersurat || harfiah
+g2: “45 persen siswa membaca kurang dari 1 jam” termasuk makna … || tersurat || tersirat || kiasan
+g2: “Perlu pojok baca di sekolah” termasuk makna … || tersirat || tersurat || harfiah
+g2: Menghubungkan data untuk menemukan saran termasuk … || menyimpulkan || menyalin || menghias
+g3: Grafik yang sumbunya tidak dimulai dari nol dapat … || membesar-besarkan perubahan || memperjelas sumber || menambah data
+g3: Simpulan dari data 10 orang untuk seluruh kota disebut … || generalisasi berlebihan || data resmi || sampel besar
+g3: Simpulan yang tepat … || tidak melebihi data || selalu dramatis || tanpa angka
+g3: Penulisan persen yang tepat adalah … || 45 persen || 45 persen% || empat lima %
+g3: Ringkasan infografis memuat … || topik, data penting, dan simpulan || semua warna || nama desainer saja
+info: Membaca Infografis || 🏷️:Judul:topik ;; 🔢:Data:angka penting ;; 🔍:Tersirat:simpulan ;; 📚:Sumber:dapat dicek || Jangan melampaui data
+flow: Mengevaluasi Infografis || io:Input: satu infografis ;; p:Periksa judul, sumber, dan tahun ;; p:Catat makna tersurat dari data ;; d:Apakah tampilan grafik jujur?|Catat bagian yang menyesatkan ;; p:Rumuskan makna tersirat dan simpulan ;; io:Output: pemahaman data yang kritis

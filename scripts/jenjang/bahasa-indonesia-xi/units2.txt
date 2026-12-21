@@ -1,0 +1,257 @@
+## 7
+meta: sem=2 | el=2 | emoji=🧠 | model=PBL | mode=read | tp=F.2.3
+title: Penalaran dan Sesat Pikir dalam Teks
+desc: Menilai penalaran dalam teks berdasarkan kaidah logika berpikir, membedakan penalaran induktif dan deduktif, serta mengenali dan memperbaiki sesat pikir.
+tt: Unggahan media sosial dan tanggapannya – penalaran
+mt: Unggahan “Sekolah Itu Pasti Buruk”
+text: Unggahan: “Kemarin dua siswa sekolah itu terlambat. Kemarin juga saya lihat satu siswanya buang sampah sembarangan. Jadi, semua siswa sekolah itu pasti tidak disiplin.”¶Penalaran ini termasuk [[induktif]], yaitu menarik simpulan umum dari beberapa contoh. Namun, tiga contoh tidak cukup mewakili ratusan siswa. Inilah [[generalisasi tergesa-gesa]].¶Komentar: “Kamu kan cuma anak kampung, jadi pendapatmu tidak usah didengar.” Komentar ini menyerang pribadi, bukan menanggapi isi pendapat. Sesat pikir ini disebut [[ad hominem]].¶Tanggapan yang logis: “Data keterlambatan sekolah itu bulan lalu hanya 3 persen. Simpulan bahwa semua siswanya tidak disiplin belum didukung bukti.”
+focus: Induktif = penalaran dari hal-hal khusus menuju simpulan umum ;; Deduktif = penalaran dari pernyataan umum menuju simpulan khusus ;; Sesat pikir = kekeliruan dalam menarik simpulan meskipun terdengar meyakinkan
+fex: Tiga contoh, lalu disimpulkan semua ;; Semua logam memuai, besi logam, besi memuai ;; Menyerang pribadi, bukan isi pendapat
+quiz: Simpulan “semua siswa sekolah itu pasti tidak disiplin” termasuk sesat pikir … || generalisasi tergesa-gesa || ad hominem || sebab-akibat keliru || analogi tepat || Contoh terlalu sedikit.
+quiz: Komentar yang menyerang pribadi disebut … || ad hominem || generalisasi || deduksi || analogi || Menyerang orangnya.
+quiz: Penalaran dari pernyataan umum ke simpulan khusus disebut … || deduktif || induktif || analogi || generalisasi || Umum ke khusus.
+quiz: Bukti yang membuat tanggapan dalam teks logis adalah … || data keterlambatan 3 persen || anggapan pribadi || jumlah komentar || nama penulis unggahan || Berdasar data.
+quiz: “Setelah memakai gelang ini, saya juara lomba. Jadi gelang ini membawa keberuntungan” termasuk sesat pikir … || sebab-akibat keliru || ad hominem || generalisasi tepat || deduksi sahih || Berurutan belum tentu sebab.
+task: Kumpulkan tiga unggahan, iklan, atau komentar di media sosial yang mengandung sesat pikir. Tentukan jenis sesat pikirnya, jelaskan alasannya, lalu tulis ulang kalimat itu menjadi penalaran yang logis.
+disc: Mengapa sesat pikir mudah menyebar di media sosial walaupun alasannya lemah?
+pem: Sebuah iklan berkata, “Sembilan dari sepuluh artis memakai sampo ini, jadi sampo ini pasti terbaik.” Apakah jumlah artis yang memakai membuktikan mutu sampo? || Ponsel dengan unggahan viral || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + person(130,178,.8,#2563c9) + person(270,178,.8,#e0425a) + txt(200,40,"terdengar benar?",18,#e0425a) + txt(200,215,"uji logikanya",14,#14306e)
+lead: Kalimat yang meyakinkan belum tentu logis. Mengenali sesat pikir membuat kita tidak mudah terkecoh.
+sec: Penalaran induktif || Simpulan umum ditarik dari beberapa fakta khusus. Bentuknya generalisasi, analogi, dan sebab-akibat. Simpulan kuat bila contohnya cukup dan mewakili. || Khusus → umum
+sec: Penalaran deduktif || Simpulan khusus ditarik dari pernyataan umum (premis mayor) dan pernyataan khusus (premis minor). Contoh: Semua siswa wajib berseragam. Raka siswa. Jadi, Raka wajib berseragam. || Umum → khusus
+sec: Jenis sesat pikir || Generalisasi tergesa-gesa, ad hominem (menyerang pribadi), sebab-akibat keliru, ikut-ikutan karena banyak orang, dan pilihan palsu yang hanya menawarkan dua kemungkinan. || Waspadai jebakan
+sec: Memperbaiki penalaran || Tambahkan data yang mewakili, tanggapi isi pendapat bukan orangnya, periksa apakah sebab benar-benar menimbulkan akibat, dan pertimbangkan kemungkinan lain. || Dari keliru ke logis
+lkpd: Berburu Sesat Pikir || 60 menit || Baca enam kutipan unggahan dan iklan. Tentukan jenis penalaran, sesat pikir yang ada, dan perbaikannya. ;; Tabel analisis: || Analisis penalaran || Kutipan;Jenis penalaran;Sesat pikir;Perbaikan / Iklan “dipakai sembilan artis”;…;ikut-ikutan;… / “Kamu bukan ahli, diam saja”;…;…;… / “Hujan turun setelah saya cuci motor”;…;…;…
+proj: Kartu Saku “Jangan Mudah Terkecoh” || Kelompok (3–4 orang) || Bagaimana membantu teman mengenali sesat pikir di media sosial dengan cepat? || Seri kartu saku digital berisi jenis sesat pikir, contoh dari media sosial, dan cara memperbaikinya. || Kumpulkan contoh nyata. ;; Kelompokkan jenis sesat pikir. ;; Tulis penjelasan singkat. ;; Rancang kartu menarik. ;; Bagikan dan minta tanggapan. || “Pikirkan dulu, baru percaya.”
+game: Labirin Logika || 🧠 || escape || Keluar dari labirin dengan menemukan sesat pikir dan penalaran yang sahih. || Induktif dan deduktif ;; Jenis sesat pikir ;; Perbaikan penalaran
+g1: Penalaran dari khusus ke umum disebut … || induktif || deduktif || analogi palsu
+g1: Penalaran dari umum ke khusus disebut … || deduktif || induktif || generalisasi
+g1: Pernyataan umum dalam deduksi disebut … || premis mayor || premis minor || simpulan
+g1: Menyamakan dua hal yang mirip untuk menarik simpulan disebut … || analogi || deduksi || silogisme salah
+g1: Simpulan induktif kuat bila contohnya … || cukup dan mewakili || sedikit sekali || dari satu orang
+g2: Menyerang pribadi lawan bicara disebut … || ad hominem || generalisasi || analogi
+g2: Menyimpulkan semua dari satu-dua contoh disebut … || generalisasi tergesa-gesa || deduksi sahih || analogi tepat
+g2: “Semua orang beli, jadi kamu juga harus” termasuk … || ikut-ikutan || data ilmiah || deduksi
+g2: “Pilih ikut aku atau kamu musuhku” termasuk … || pilihan palsu || analogi tepat || fakta
+g2: Menganggap peristiwa sebelumnya pasti penyebab disebut … || sebab-akibat keliru || generalisasi tepat || deduksi
+g3: Perbaikan generalisasi tergesa-gesa adalah … || menambah data yang mewakili || menambah emosi || menghapus data
+g3: Perbaikan ad hominem adalah … || menanggapi isi pendapat || menyerang balik || mengabaikan semua
+g3: Iklan “dokter merekomendasikan” perlu dicek … || siapa dokternya dan buktinya || warna kemasannya || harga iklannya
+g3: Simpulan logis harus … || didukung bukti || terdengar keren || disukai banyak orang
+g3: Sesat pikir mudah menyebar karena … || terdengar meyakinkan || selalu benar || didukung data
+info: Uji Logika || 🔼:Induktif:khusus ke umum ;; 🔽:Deduktif:umum ke khusus ;; 🚩:Sesat pikir:jebakan ;; 🛠️:Perbaikan:tambah bukti || Pikir dulu, baru percaya
+flow: Menguji Penalaran || io:Input: satu pernyataan atau iklan ;; p:Tentukan premis dan simpulannya ;; p:Kenali jenis penalaran ;; d:Apakah bukti cukup dan relevan?|Tandai sesat pikir dan perbaiki ;; p:Rumuskan tanggapan logis ;; io:Output: penilaian penalaran yang jernih
+
+## 8
+meta: sem=2 | el=2 | emoji=🎞️ | model=PjBL | mode=read | tp=F.2.4
+title: Ulasan Kritis Karya Audiovisual
+desc: Menulis ulasan kritis terhadap film, video, atau pertunjukan dengan identitas karya, sinopsis, analisis kelebihan dan kekurangan, serta rekomendasi yang beralasan.
+tt: Ulasan film – film pendek pelajar
+mt: Ulasan Film Pendek “Pulang ke Hiri”
+text: [[Identitas karya]]: “Pulang ke Hiri” adalah film pendek karya siswa berdurasi 12 menit (karya fiktif untuk latihan).¶[[Sinopsis]]: Ika, mahasiswi di kota, pulang ke pulau kecil tempat neneknya tinggal. Ia menemukan surat lama yang mengubah pandangannya tentang kampung halaman.¶[[Analisis]]: Kelebihan film ini terletak pada pengambilan gambar laut saat senja yang memperkuat suasana rindu. Dialog berbahasa Melayu Ternate terasa alami. Kekurangannya, bagian tengah terasa lambat karena adegan berjalan di pantai terlalu panjang.¶Rekomendasi: Film ini layak ditonton pelajar yang ingin merenungkan arti pulang, terutama di kelas atau pemutaran film sekolah.
+focus: Ulasan kritis = penilaian beralasan terhadap kelebihan dan kekurangan suatu karya ;; Sinopsis = ringkasan cerita tanpa membocorkan seluruh akhir ;; Rekomendasi = saran kepada pembaca tentang siapa yang cocok menikmati karya
+fex: Judul, durasi, pembuat ;; Ika pulang ke pulau neneknya ;; Layak ditonton pelajar yang merenungkan arti pulang
+quiz: Kelebihan film menurut ulasan adalah … || pengambilan gambar laut saat senja || adegan berjalan terlalu panjang || durasi 12 menit || surat lama || Bagian analisis.
+quiz: Kekurangan film menurut ulasan adalah … || bagian tengah terasa lambat || dialog alami || gambar senja indah || tema rindu || Bagian analisis.
+quiz: Bagian yang meringkas cerita disebut … || sinopsis || rekomendasi || identitas || analisis || Ringkasan alur.
+quiz: Ulasan disebut kritis karena … || menilai kelebihan dan kekurangan dengan alasan || hanya memuji || hanya mencela || tidak memuat penilaian || Penilaian berimbang.
+quiz: Rekomendasi dalam ulasan ditujukan kepada … || calon penonton || pembuat film saja || penulis ulasan || pemeran utama || Saran menonton.
+task: Tonton satu film pendek Indonesia atau video edukatif. Tulis ulasan kritis 300–350 kata dengan identitas karya, sinopsis, dua kelebihan, satu kekurangan beserta alasan, dan rekomendasi.
+disc: Bagaimana menulis kritik terhadap sebuah karya tanpa merendahkan pembuatnya?
+pem: Seorang pengulas menulis “Film ini jelek, jangan ditonton!” tanpa alasan. Pengulas lain menyebut kelemahan alurnya dan memberi saran. Ulasan mana yang lebih berguna bagi pembaca? || Penonton menulis ulasan setelah menonton || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + house(200,172,.8,#ffffff,#14306e) + person(130,178,.7,#e0425a) + book(280,150,.7) + txt(200,40,"suka atau tidak, apa alasannya?",16,#14306e) + txt(200,215,"nilai dengan bukti",14,#e0425a)
+lead: Ulasan yang baik membantu penonton memilih dan membantu pembuat karya memperbaiki diri.
+sec: Struktur ulasan || Identitas karya, orientasi atau sinopsis, analisis kelebihan dan kekurangan, serta rekomendasi. Struktur ini mirip resensi buku, tetapi objeknya karya audiovisual. || Identitas → sinopsis → analisis → rekomendasi
+sec: Aspek yang dinilai || Cerita dan alur, akting, sinematografi, musik dan suara, pesan, serta kesesuaian dengan sasaran penonton. || Banyak sisi karya
+sec: Bahasa ulasan || Memakai kata penilai (menarik, lambat, kuat), konjungsi pertentangan (namun, sayangnya), dan bukti dari adegan tertentu. Hindari kata kasar dan membocorkan akhir cerita. || Santun dan berbukti
+sec: Ulasan dan etika || Hargai kerja keras pembuat karya, sebut sumber gambar bila dipakai, dan bedakan selera pribadi dengan penilaian mutu. || Kritik yang membangun
+lkpd: Menulis Ulasan || 90 menit || Tonton film pendek pilihan guru. Isi lembar catatan lalu kembangkan menjadi ulasan utuh. ;; Lembar catatan: || Kerangka ulasan || Bagian;Catatan / Identitas karya;… / Sinopsis singkat;… / Kelebihan dan buktinya;… / Kekurangan dan alasannya;… / Rekomendasi;…
+proj: Pemutaran Film dan Ulasan Kelas || Kelompok (4–5 orang) || Bagaimana kelas dapat menggelar pemutaran film pendek dan menerbitkan ulasan yang membantu penonton? || Kumpulan ulasan kritis yang diterbitkan di mading atau blog sekolah setelah pemutaran film pendek. || Pilih film pendek yang sesuai. ;; Gelar pemutaran di kelas. ;; Tulis ulasan individu. ;; Sunting bersama. ;; Terbitkan dan kumpulkan tanggapan. || “Kritik yang membangun dimulai dari menonton dengan sungguh-sungguh.”
+game: Kursi Pengulas || 🎞️ || duel || Adu cepat menentukan bagian ulasan dan kalimat penilaian yang tepat. || Struktur ulasan ;; Aspek penilaian ;; Bahasa ulasan
+g1: Bagian ulasan yang berisi judul dan pembuat karya disebut … || identitas karya || sinopsis || rekomendasi
+g1: Ringkasan cerita film dalam ulasan disebut … || sinopsis || rekomendasi || kritik
+g1: Penilaian kelebihan dan kekurangan terdapat pada bagian … || analisis || identitas || sinopsis
+g1: Saran kepada calon penonton disebut … || rekomendasi || orientasi || resolusi
+g1: Sinopsis yang baik … || tidak membocorkan seluruh akhir || menceritakan semua adegan || hanya judul
+g2: Penilaian terhadap pengambilan gambar termasuk aspek … || sinematografi || dialog saja || harga tiket
+g2: Kemampuan pemeran menghidupkan tokoh disebut … || akting || sinopsis || durasi
+g2: Musik yang mendukung suasana termasuk aspek … || audio || identitas || sinopsis
+g2: Lambat cepatnya cerita berkaitan dengan … || alur || judul || poster
+g2: Kesesuaian film dengan penonton dinilai dari … || sasaran penonton || warna poster || jumlah pemeran
+g3: Konjungsi “sayangnya” menandai … || kekurangan || kelebihan || identitas
+g3: Kritik yang santun … || memberi alasan dan saran || memakai kata kasar || menyerang pembuat
+g3: “Film ini jelek” tanpa alasan termasuk penilaian … || lemah || kuat || berbukti
+g3: Bukti penilaian sebaiknya berupa … || adegan tertentu || gosip pemeran || harga tiket
+g3: Membedakan selera pribadi dengan mutu karya menunjukkan sikap … || objektif || subjektif || kasar
+info: Menulis Ulasan || 🏷️:Identitas:judul, pembuat ;; 🎬:Sinopsis:ringkas ;; ⚖️:Analisis:kelebihan, kekurangan ;; 👍:Rekomendasi:untuk siapa || Kritik yang membangun
+flow: Menulis Ulasan Kritis || io:Input: satu karya audiovisual ;; p:Catat identitas dan sinopsis ;; p:Nilai cerita, gambar, suara, dan pesan ;; d:Apakah setiap penilaian punya bukti?|Tambahkan contoh adegan ;; p:Tulis rekomendasi yang jelas ;; io:Output: ulasan kritis yang santun
+
+## 9
+meta: sem=2 | el=3 | emoji=📰 | model=PBL | mode=read | tp=F.3.1
+title: Artikel Opini
+desc: Menulis artikel opini tentang isu di sekitar dengan judul menarik, pernyataan sikap, argumen berbukti, dan solusi, memakai kalimat persuasif yang santun.
+tt: Artikel opini – transportasi kota
+mt: “Angkot Ternate Butuh Jadwal, Bukan Sekadar Halte”
+text: [[Pernyataan sikap]]: Sudah saatnya angkutan kota di Ternate beroperasi dengan jadwal tetap.¶[[Argumen]]: Setiap pagi, puluhan pelajar menunggu angkot lebih dari 20 menit di pinggir jalan. Survei kecil di sekolah kami (data latihan) menunjukkan 62 persen siswa pernah terlambat karena menunggu angkot. Jadwal tetap akan membuat waktu perjalanan lebih pasti.¶Sebagian sopir khawatir pendapatan turun bila menunggu jadwal. Namun, penumpang yang yakin angkot datang tepat waktu justru akan lebih sering naik angkot.¶[[Solusi dan ajakan]]: Pemerintah kota dapat memulai uji coba jadwal di dua trayek sibuk. Mari kita dukung dengan disiplin menunggu di halte.
+focus: Artikel opini = tulisan yang memuat pendapat penulis tentang suatu isu disertai alasan dan bukti ;; Pernyataan sikap = kalimat yang menunjukkan posisi penulis terhadap isu ;; Kalimat persuasif = kalimat yang mengajak pembaca bertindak
+fex: Sudah saatnya angkot memakai jadwal tetap ;; 62 persen siswa pernah terlambat ;; Mari kita dukung dengan disiplin
+quiz: Pernyataan sikap artikel tersebut adalah … || angkot Ternate sebaiknya beroperasi dengan jadwal tetap || pelajar menunggu 20 menit || sopir khawatir pendapatan turun || halte harus dicat || Posisi penulis.
+quiz: Bukti yang dipakai penulis adalah … || survei 62 persen siswa pernah terlambat || pendapat sopir || keinginan pribadi || cuaca pagi || Data survei.
+quiz: Bagian yang menanggapi pandangan berbeda adalah … || kekhawatiran sopir lalu dijawab dengan “namun” || judul || ajakan akhir || pernyataan sikap || Argumen tandingan.
+quiz: Kalimat persuasif dalam artikel adalah … || Mari kita dukung dengan disiplin menunggu di halte || Setiap pagi pelajar menunggu || Survei menunjukkan 62 persen || Sopir khawatir || Mengajak pembaca.
+quiz: Judul artikel opini yang baik bersifat … || menarik dan mencerminkan sikap penulis || panjang dan umum || tanpa isu || berupa angka saja || Memancing minat.
+task: Tulis artikel opini 350–400 kata tentang satu isu di Ternate atau sekolah. Sertakan judul menarik, pernyataan sikap, dua argumen dengan bukti, tanggapan terhadap pandangan berbeda, solusi, dan ajakan yang santun.
+disc: Bagaimana menulis opini yang tegas tanpa menyinggung pihak yang berbeda pendapat?
+pem: Dua opini membahas sampah di pasar. Yang pertama penuh kata marah, yang kedua menyajikan data dan usulan bank sampah. Opini mana yang lebih mungkin didengar pemerintah? || Koran dan pena di meja || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + book(150,150,.8) + book(250,150,.8) + person(200,178,.7,#e0425a) + txt(200,40,"suarakan pendapatmu",18,#14306e) + txt(200,215,"tegas, berbukti, santun",14,#e0425a)
+lead: Artikel opini memberi ruang bagi pelajar untuk menyuarakan pendapat tentang isu di sekitarnya secara bertanggung jawab.
+sec: Struktur artikel opini || Judul, pernyataan sikap, argumen berbukti, tanggapan terhadap pandangan lain, serta solusi dan ajakan. || Sikap → argumen → solusi
+sec: Bukti dalam opini || Data survei, fakta lapangan, pendapat ahli, dan pengalaman nyata membuat opini lebih meyakinkan. Sebutkan sumbernya agar pembaca dapat memeriksa. || Data dan sumber
+sec: Kebahasaan opini || Kata sikap (sudah saatnya, sebaiknya, perlu), konjungsi pertentangan (namun, meskipun), dan kalimat persuasif (mari, ayo, hendaknya). || Tegas dan santun
+sec: Etika menulis opini || Kritik ditujukan pada kebijakan atau masalah, bukan pribadi. Hindari hoaks, fitnah, dan bahasa kasar. Opini di media sekolah tetap mengikuti etika publikasi. || Kritik yang bertanggung jawab
+lkpd: Merancang Artikel Opini || 90 menit || Pilih satu isu, kumpulkan bukti, lalu susun kerangka opini sebelum menulis. ;; Kerangka opini: || Kerangka artikel opini || Bagian;Isi rencana / Judul;… / Pernyataan sikap;… / Argumen 1 dan bukti;… / Argumen 2 dan bukti;… / Tanggapan pandangan lain;… / Solusi dan ajakan;…
+proj: Rubrik Opini Pelajar || Kelompok (3–4 orang) || Bagaimana pelajar dapat menyuarakan pendapat tentang isu daerah melalui media sekolah secara bertanggung jawab? || Satu edisi rubrik opini pelajar di mading atau blog sekolah berisi artikel opini yang sudah disunting. || Pilih isu yang relevan. ;; Kumpulkan data dan wawancara. ;; Tulis dan sunting artikel. ;; Tata letak rubrik. ;; Terbitkan dan tanggapi komentar. || “Suara pelajar didengar ketika disampaikan dengan data dan santun.”
+game: Redaksi Opini || 📰 || rocket || Luncurkan edisi opini dengan menjawab benar soal struktur dan kebahasaan artikel opini. || Struktur opini ;; Bukti dan sumber ;; Bahasa persuasif
+g1: Tulisan yang memuat pendapat penulis tentang isu disebut … || artikel opini || berita || cerpen
+g1: Kalimat yang menunjukkan posisi penulis disebut … || pernyataan sikap || sinopsis || orientasi
+g1: Bagian akhir artikel opini biasanya berisi … || solusi dan ajakan || identitas buku || sampiran
+g1: Judul opini yang baik … || menarik dan mencerminkan sikap || panjang dan kabur || tanpa isu
+g1: Menanggapi pandangan berbeda membuat opini … || lebih meyakinkan || lebih lemah || tidak sopan
+g2: Bukti terkuat dalam opini adalah … || data dari sumber jelas || perasaan penulis || rumor
+g2: Menyebut sumber data bertujuan … || agar pembaca dapat memeriksa || memperpanjang tulisan || menghias
+g2: Wawancara dengan ahli termasuk … || bukti || judul || ajakan
+g2: Opini tanpa bukti cenderung … || lemah || kuat || resmi
+g2: Data survei sekolah harus disertai … || jumlah responden || warna grafik || nama kantin
+g3: Kata “sudah saatnya” menunjukkan … || sikap penulis || waktu kejadian || tempat
+g3: Kalimat “Mari kita jaga kebersihan” termasuk kalimat … || persuasif || deskriptif || naratif
+g3: Konjungsi “meskipun” menyatakan … || pertentangan || sebab || simpulan
+g3: Kritik dalam opini sebaiknya ditujukan pada … || kebijakan atau masalah || pribadi seseorang || keluarga pejabat
+g3: Menulis fitnah dalam opini termasuk … || pelanggaran etika || kebebasan sah || bukti kuat
+info: Menulis Opini || 📣:Sikap:jelas ;; 📊:Bukti:data dan sumber ;; 🔄:Tanggapan:pandangan lain ;; 🤝:Ajakan:santun || Tegas, berbukti, santun
+flow: Menulis Artikel Opini || io:Input: satu isu di sekitar ;; p:Tentukan sikapmu ;; p:Kumpulkan bukti dan sumber ;; d:Apakah pandangan berbeda sudah ditanggapi?|Tambahkan paragraf tanggapan ;; p:Tulis solusi dan ajakan santun ;; io:Output: opini siap terbit
+
+## 10
+meta: sem=2 | el=3 | emoji=📔 | model=DL | mode=read | tp=F.3.2
+title: Memoar: Menulis Pengalaman yang Bermakna
+desc: Menulis teks naratif reflektif berupa memoar berdasarkan pengalaman pribadi, dengan orientasi, peristiwa penting, refleksi, dan pesan, memakai sudut pandang orang pertama dan detail indrawi.
+tt: Memoar – pengalaman di pelabuhan
+mt: “Menunggu Kapal di Bastiong”
+text: [[Orientasi]]: Saya masih ingat sore itu. Langit Ternate kelabu, dan saya duduk di bangku kayu Pelabuhan Bastiong bersama ayah, menunggu kapal ke Tidore yang tertunda karena ombak.¶[[Peristiwa]]: Saya menggerutu terus. Ayah hanya diam, lalu membeli dua pisang goreng hangat. Bau minyak dan garam laut bercampur. Ia bercerita tentang masa kecilnya yang harus mendayung sendiri ke sekolah.¶[[Refleksi]]: Hari itu saya belajar bahwa menunggu bukan waktu yang hilang. Menunggu adalah waktu untuk mendengar orang yang kita sayangi.¶Kini setiap kali kapal terlambat, saya tidak lagi menggerutu. Saya mencari cerita.
+focus: Memoar = kisah nyata yang menonjolkan pengalaman dan renungan penulis ;; Refleksi = renungan tentang makna sebuah pengalaman ;; Detail indrawi = gambaran yang melibatkan penglihatan, pendengaran, penciuman, rasa, dan sentuhan
+fex: Saya masih ingat sore itu ;; Menunggu adalah waktu untuk mendengar ;; Bau minyak dan garam laut
+quiz: Sudut pandang memoar tersebut adalah … || orang pertama (saya) || orang ketiga (dia) || orang kedua (kamu) || pengamat serba tahu || Penulis menceritakan dirinya.
+quiz: Bagian refleksi dalam memoar terdapat pada kalimat … || menunggu bukan waktu yang hilang || langit Ternate kelabu || ayah membeli pisang goreng || kapal tertunda karena ombak || Renungan penulis.
+quiz: Contoh detail indrawi penciuman dalam teks adalah … || bau minyak dan garam laut || langit kelabu || bangku kayu || ayah diam || Indra penciuman.
+quiz: Perbedaan memoar dengan cerpen adalah … || memoar berdasarkan pengalaman nyata penulis || memoar selalu fiksi || memoar tidak punya tokoh || memoar tanpa latar || Kisah nyata.
+quiz: Perubahan sikap tokoh “saya” di akhir memoar adalah … || tidak lagi menggerutu saat menunggu || makin marah pada kapal || berhenti ke Tidore || tidak mau naik kapal || Bagian akhir.
+task: Tulis memoar 350–450 kata tentang satu pengalaman yang mengubah caramu memandang sesuatu. Gunakan sudut pandang orang pertama, minimal tiga detail indrawi, dan satu paragraf refleksi yang jujur.
+disc: Mengapa pengalaman sederhana sehari-hari bisa menjadi memoar yang menyentuh pembaca?
+pem: Seorang siswa merasa hidupnya biasa saja sehingga tidak ada yang layak ditulis. Benarkah pengalaman kecil tidak bermakna? || Pelabuhan saat senja || sky(#ffe9d6,#fff8f0) + sea(165) + boat(200,170,.7,#a86b3c) + person(120,178,.7,#2563c9) + person(150,178,.6,#e0425a) + txt(200,40,"pengalaman kecil, makna besar",16,#14306e) + txt(200,215,"tulis dan renungkan",14,#e0425a)
+lead: Memoar mengajak kita menengok pengalaman sendiri dan menemukan pelajaran di dalamnya.
+sec: Ciri memoar || Berdasarkan pengalaman nyata, memakai sudut pandang orang pertama, berfokus pada satu peristiwa atau periode, dan memuat renungan penulis. || Nyata dan reflektif
+sec: Struktur memoar || Orientasi memperkenalkan waktu, tempat, dan tokoh; peristiwa menceritakan kejadian penting; refleksi menyampaikan makna; penutup menunjukkan perubahan diri. || Orientasi → peristiwa → refleksi
+sec: Detail indrawi dan dialog || Detail penglihatan, suara, bau, rasa, dan sentuhan membuat pembaca ikut merasakan. Dialog singkat menghidupkan tokoh nyata dalam memoar. || Tunjukkan, jangan hanya katakan
+sec: Kejujuran dan etika || Memoar harus jujur. Bila menyebut orang lain, jaga martabat dan privasi mereka, misalnya dengan tidak membuka aib. || Jujur dan menghormati
+lkpd: Menggali Pengalaman Bermakna || 90 menit || Pilih satu pengalaman, petakan detail indrawinya, lalu tulis draf memoar. ;; Peta memoar: || Perencanaan memoar || Bagian;Isi rencana / Waktu dan tempat;… / Orang yang terlibat;… / Peristiwa penting;… / Detail indrawi;… / Refleksi atau pelajaran;…
+proj: Antologi Memoar Kelas || Kelompok (seluruh kelas) || Bagaimana mengumpulkan pengalaman bermakna teman sekelas menjadi buku yang menginspirasi? || Antologi memoar digital atau cetak berisi karya seluruh siswa yang sudah disunting, lengkap dengan pengantar dan daftar isi. || Tulis memoar individu. ;; Saling menyunting berpasangan. ;; Pilih judul antologi. ;; Tata letak buku. ;; Luncurkan dan bacakan sebagian karya. || “Setiap orang punya kisah yang layak dibaca.”
+game: Album Kenangan || 📔 || duel || Adu cepat mengenali ciri, struktur, dan kebahasaan memoar. || Ciri memoar ;; Struktur ;; Detail indrawi
+g1: Kisah nyata yang menonjolkan renungan penulis disebut … || memoar || hikayat || fabel
+g1: Sudut pandang memoar umumnya … || orang pertama || orang ketiga || orang kedua
+g1: Memoar ditulis berdasarkan … || pengalaman nyata || khayalan murni || legenda
+g1: Fokus memoar biasanya pada … || satu peristiwa atau periode penting || seluruh hidup secara rinci || tokoh dongeng
+g1: Memoar harus ditulis dengan … || jujur || dilebih-lebihkan || menyindir orang
+g2: Bagian yang memperkenalkan waktu dan tempat disebut … || orientasi || refleksi || koda
+g2: Bagian yang berisi makna pengalaman disebut … || refleksi || orientasi || sinopsis
+g2: Kejadian penting dalam memoar terdapat pada bagian … || peristiwa || judul || identitas
+g2: Penutup memoar sering menunjukkan … || perubahan diri || daftar pustaka || harga buku
+g2: Urutan memoar yang tepat adalah … || orientasi, peristiwa, refleksi || refleksi, orientasi, peristiwa || peristiwa, sinopsis, judul
+g3: “Bau garam laut” termasuk detail … || penciuman || pendengaran || perabaan
+g3: “Ombak menghantam dermaga” termasuk detail … || pendengaran || penciuman || pengecapan
+g3: “Pisang goreng hangat dan manis” termasuk detail … || pengecapan dan perabaan || penglihatan saja || pendengaran
+g3: Prinsip “tunjukkan, jangan hanya katakan” berarti … || memakai detail yang membuat pembaca merasakan || menulis kesimpulan saja || menghapus dialog
+g3: Saat menyebut orang lain dalam memoar, penulis perlu … || menjaga martabat dan privasinya || membuka aibnya || mengubah fakta
+info: Menulis Memoar || 🕰️:Orientasi:kapan dan di mana ;; 🎞️:Peristiwa:kejadian penting ;; 💡:Refleksi:makna ;; 👃:Detail:indra || Jujur dan bermakna
+flow: Menulis Memoar || io:Input: satu pengalaman bermakna ;; p:Ingat waktu, tempat, dan orang yang terlibat ;; p:Kumpulkan detail indrawi ;; d:Apakah maknanya sudah kamu temukan?|Renungkan perubahan dirimu ;; p:Tulis dengan sudut pandang orang pertama ;; io:Output: memoar yang jujur dan menyentuh
+
+## 11
+meta: sem=2 | el=3 | emoji=🖥️ | model=PjBL | mode=read | tp=F.3.3
+title: Presentasi Reflektif Berbasis Data
+desc: Mempresentasikan hasil refleksi dan kajian dengan pembuka, isi berdata, dan penutup, memakai salindia yang efektif, serta menanggapi pertanyaan secara santun.
+tt: Naskah presentasi – refleksi kebiasaan belajar
+mt: Presentasi “Ke Mana Waktu Belajar Kita Pergi?”
+text: [[Pembuka]]: Selamat pagi, Bapak/Ibu guru dan teman-teman. Pernahkah kalian merasa sibuk seharian, tetapi tugas tetap menumpuk? Hari ini kami akan membagikan hasil catatan waktu kami selama satu minggu.¶[[Isi]]: Dari 36 siswa yang mencatat waktunya (data latihan), rata-rata waktu belajar mandiri hanya 45 menit per hari, sedangkan waktu bermedia sosial mencapai 3 jam. Grafik di salindia kedua memperlihatkan perbandingannya. Kami menyadari bahwa masalahnya bukan kurang waktu, melainkan cara memakai waktu.¶[[Penutup]]: Kami mengusulkan tantangan “satu jam tanpa ponsel” setiap malam. Terima kasih. Kami membuka sesi tanya jawab.
+focus: Presentasi = penyampaian gagasan secara lisan kepada pendengar dengan bantuan media ;; Salindia = lembar presentasi digital yang memuat poin dan visual ;; Kalimat transisi = kalimat penghubung antarbagian presentasi
+fex: Pembuka dengan pertanyaan ;; Grafik di salindia kedua ;; Kami membuka sesi tanya jawab
+quiz: Teknik pembuka yang dipakai dalam teks adalah … || mengajukan pertanyaan kepada pendengar || membacakan daftar pustaka || menampilkan nilai rapor || langsung menutup || Menarik perhatian.
+quiz: Data utama yang dipresentasikan adalah … || waktu belajar 45 menit dan media sosial 3 jam per hari || jumlah guru || nilai ujian || harga ponsel || Bagian isi.
+quiz: Refleksi kelompok dalam presentasi adalah … || masalahnya cara memakai waktu, bukan kurang waktu || semua siswa malas || ponsel harus dibuang || belajar tidak penting || Hasil renungan.
+quiz: Usulan pada penutup adalah … || tantangan satu jam tanpa ponsel setiap malam || menambah jam sekolah || menghapus media sosial || membeli ponsel baru || Bagian penutup.
+quiz: Salindia yang efektif memuat … || satu gagasan utama dengan visual sederhana || seluruh naskah presentasi || banyak animasi tanpa isi || huruf sangat kecil || Mudah dibaca.
+task: Siapkan presentasi 5–7 menit tentang hasil refleksi atau kajian kecilmu dengan data. Buat maksimal 6 salindia, latih kalimat transisi, lalu presentasikan dan tanggapi minimal dua pertanyaan.
+disc: Mengapa presentasi dengan banyak tulisan di salindia sering membuat pendengar bosan?
+pem: Seorang siswa membacakan seluruh isi salindia yang penuh tulisan sambil membelakangi penonton. Apa yang perlu diubah agar presentasinya lebih efektif? || Siswa berpresentasi di depan kelas || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + house(200,172,.8,#ffffff,#2563c9) + person(110,178,.8,#e0425a) + person(290,178,.6,#14306e) + person(320,178,.6,#2f7a42) + txt(200,40,"bicara atau membaca?",18,#14306e) + txt(200,215,"tatap pendengarmu",14,#e0425a)
+lead: Presentasi yang baik bukan membaca salindia, melainkan berbicara kepada pendengar dengan gagasan yang jelas dan data yang tepat.
+sec: Struktur presentasi || Pembuka menarik perhatian dan menyebut tujuan, isi menyajikan gagasan dan data, penutup menyimpulkan dan mengajak. Kalimat transisi menghubungkan bagian-bagian itu. || Pembuka → isi → penutup
+sec: Salindia yang efektif || Satu salindia satu gagasan, huruf besar, kontras warna jelas, grafik sederhana, dan sumber data dicantumkan. || Sedikit kata, jelas
+sec: Teknik berbicara || Kontak mata, intonasi bervariasi, tempo sedang, gerak tubuh wajar, dan bahasa santun sesuai situasi resmi. || Bicara kepada orang
+sec: Tanya jawab || Dengarkan pertanyaan sampai selesai, ucapkan terima kasih, jawab singkat dengan data, dan akui dengan jujur bila belum tahu. || Santun dan jujur
+lkpd: Merancang Presentasi || 90 menit || Rancang alur presentasi dan salindia sebelum berlatih. Mintalah teman menilai latihanmu. ;; Rancangan presentasi: || Perencanaan presentasi || Bagian;Isi;Salindia / Pembuka;…;1 / Data utama;…;2–3 / Refleksi;…;4 / Usulan;…;5 / Penutup dan tanya jawab;…;6
+proj: Forum Refleksi Pelajar || Kelompok (3–4 orang) || Bagaimana menyajikan hasil refleksi kebiasaan pelajar dengan data sehingga mendorong perubahan? || Presentasi kelompok 7 menit dengan salindia, rekaman, dan lembar umpan balik penonton. || Tentukan kebiasaan yang direfleksikan. ;; Kumpulkan data selama seminggu. ;; Olah data menjadi grafik. ;; Rancang salindia dan latih. ;; Presentasikan dan tanggapi pertanyaan. || “Data membuat refleksi menjadi bukti, bukan sekadar cerita.”
+game: Panggung Presentasi || 🖥️ || rocket || Luncurkan roket dengan menjawab benar soal struktur presentasi, salindia, dan tanya jawab. || Struktur ;; Salindia ;; Teknik berbicara
+g1: Bagian presentasi yang menarik perhatian disebut … || pembuka || isi || lampiran
+g1: Bagian yang menyimpulkan dan mengajak disebut … || penutup || pembuka || judul
+g1: Kalimat penghubung antarbagian disebut … || kalimat transisi || kalimat pasif || kalimat tanya
+g1: Contoh teknik pembuka adalah … || mengajukan pertanyaan || membaca daftar pustaka || menutup laptop
+g1: Data dalam presentasi sebaiknya disertai … || sumber || lelucon || gosip
+g2: Lembar presentasi digital disebut … || salindia || sinopsis || notulen
+g2: Prinsip salindia yang efektif adalah … || satu salindia satu gagasan || semua naskah ditulis || huruf kecil
+g2: Grafik dalam salindia sebaiknya … || sederhana dan jelas || penuh hiasan || tanpa judul
+g2: Warna huruf dan latar sebaiknya … || kontras || sama || pudar
+g2: Jumlah tulisan di salindia sebaiknya … || sedikit || sangat banyak || seluruh naskah
+g3: Menatap pendengar disebut … || kontak mata || intonasi || tempo
+g3: Naik turunnya suara disebut … || intonasi || jeda || kontak mata
+g3: Saat ditanya hal yang belum diketahui, sebaiknya … || mengakui dengan jujur || mengarang jawaban || marah
+g3: Pertanyaan dijawab setelah … || didengar sampai selesai || dipotong di tengah || diabaikan
+g3: Bahasa presentasi di depan kelas sebaiknya … || santun dan baku || kasar || penuh singkatan gaul
+info: Presentasi Efektif || 🎤:Pembuka:menarik ;; 📈:Isi:data jelas ;; 🖼️:Salindia:satu gagasan ;; 🙋:Tanya jawab:santun || Bicara kepada pendengar
+flow: Menyiapkan Presentasi || io:Input: hasil refleksi dan data ;; p:Susun pembuka, isi, dan penutup ;; p:Buat salindia sederhana ;; d:Apakah latihan sudah lancar tanpa membaca?|Latih ulang bersama teman ;; p:Presentasikan dan tanggapi pertanyaan ;; io:Output: presentasi yang jelas dan meyakinkan
+
+## 12
+meta: sem=2 | el=3 | emoji=📣 | model=PjBL | mode=read | tp=F.3.4
+title: Kampanye Multimodal
+desc: Merancang dan memublikasikan karya multimodal untuk kampanye isu di sekitar, memadukan teks, gambar, suara, dan video secara bertanggung jawab.
+tt: Rancangan kampanye – budaya membaca
+mt: Kampanye “#TernateMembaca15Menit”
+text: [[Tujuan]]: Mengajak pelajar membaca 15 menit setiap hari.¶[[Sasaran]]: Siswa SMA di Ternate yang aktif di media sosial.¶[[Pesan utama]]: “Lima belas menit sehari, seribu dunia baru.”¶Produk kampanye: poster dengan data survei membaca, video 30 detik berisi kegiatan membaca di tempat-tempat ikonik Ternate, dan unggahan berseri dengan tagar #TernateMembaca15Menit.¶Setiap produk memakai warna, logo, dan kalimat ajakan yang sama agar mudah dikenali. Sumber data dicantumkan, dan foto orang lain hanya dipakai setelah mendapat izin.
+focus: Kampanye = rangkaian kegiatan terencana untuk mengajak publik mengubah sikap atau perilaku ;; Multimodal = memadukan teks, gambar, suara, dan video dalam satu karya ;; Pesan utama = kalimat singkat yang menjadi inti ajakan kampanye
+fex: Mengajak membaca 15 menit sehari ;; Poster, video, dan unggahan berseri ;; Lima belas menit sehari, seribu dunia baru
+quiz: Sasaran kampanye dalam teks adalah … || siswa SMA di Ternate yang aktif di media sosial || pedagang buku || guru || wisatawan || Bagian sasaran.
+quiz: Alasan produk kampanye memakai warna dan logo yang sama adalah … || agar mudah dikenali || agar lebih mahal || agar sulit ditiru || agar tidak perlu pesan || Konsistensi identitas.
+quiz: Contoh unsur multimodal dalam kampanye adalah … || poster, video, dan unggahan berseri || satu kalimat lisan saja || surat resmi || daftar hadir || Berbagai mode.
+quiz: Sikap bertanggung jawab dalam publikasi kampanye adalah … || mencantumkan sumber dan meminta izin foto || memakai foto orang tanpa izin || menyebar data palsu || menghina sekolah lain || Etika publikasi.
+quiz: Pesan utama kampanye sebaiknya … || singkat dan mudah diingat || panjang dan rumit || tanpa ajakan || berupa daftar pustaka || Inti ajakan.
+task: Rancang kampanye multimodal untuk satu isu sekolah atau daerah. Tentukan tujuan, sasaran, pesan utama, tiga produk (misalnya poster, video, unggahan), jadwal publikasi, dan cara mengukur keberhasilannya.
+disc: Bagaimana memastikan kampanye di media sosial tidak hanya ramai, tetapi benar-benar mengubah perilaku?
+pem: Sebuah kampanye kebersihan mendapat ribuan tanda suka, tetapi sampah di pantai tetap banyak. Apa yang kurang dari kampanye itu? || Poster kampanye di dinding sekolah || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + house(200,172,.8,#ffffff,#c4473a) + flags(60) + person(130,178,.7,#2563c9) + person(270,178,.7,#e0425a) + txt(200,40,"ramai atau berubah?",18,#14306e) + txt(200,215,"ukur dampaknya",14,#e0425a)
+lead: Kampanye yang baik memadukan pesan yang kuat, media yang tepat, dan tanggung jawab dalam publikasi.
+sec: Merancang kampanye || Tentukan isu, tujuan yang terukur, sasaran, pesan utama, media, jadwal, dan cara menilai keberhasilan. || Tujuan → sasaran → pesan
+sec: Karya multimodal || Poster memadukan teks singkat dan gambar, video memadukan gambar bergerak dan suara, dan unggahan berseri memadukan teks, foto, dan tagar. Semua mendukung satu pesan. || Banyak media, satu pesan
+sec: Bahasa kampanye || Kalimat ajakan singkat, kata kerja aktif, sapaan dekat dengan sasaran, dan data pendukung yang bersumber. || Singkat dan menggerakkan
+sec: Publikasi bertanggung jawab || Cantumkan sumber, minta izin pemakaian foto dan musik, hindari hoaks dan ujaran kebencian, serta tanggapi komentar dengan santun. || Etika digital
+lkpd: Rancangan Kampanye || 90 menit || Kelompok mengisi rancangan kampanye sebelum membuat produk. ;; Lembar rancangan: || Rancangan kampanye multimodal || Komponen;Isi / Isu;… / Tujuan terukur;… / Sasaran;… / Pesan utama;… / Produk dan media;… / Ukuran keberhasilan;…
+proj: Kampanye Isu Ternate || Kelompok (4–5 orang) || Bagaimana kampanye multimodal pelajar dapat mendorong perubahan nyata pada satu isu di Ternate? || Paket kampanye berisi poster, video 30–60 detik, unggahan berseri, laporan publikasi, dan evaluasi dampak. || Pilih isu dan sasaran. ;; Rancang pesan dan identitas visual. ;; Buat produk multimodal. ;; Publikasikan sesuai jadwal. ;; Ukur dan laporkan dampaknya. || “Kampanye berhasil bukan karena viral, tetapi karena mengubah kebiasaan.”
+game: Markas Kampanye || 📣 || escape || Buka setiap ruang markas dengan menjawab benar soal perancangan, bahasa, dan etika kampanye. || Merancang kampanye ;; Karya multimodal ;; Etika publikasi
+g1: Rangkaian kegiatan untuk mengajak publik disebut … || kampanye || resensi || notulen
+g1: Kelompok yang dituju kampanye disebut … || sasaran || narasumber || moderator
+g1: Kalimat inti ajakan kampanye disebut … || pesan utama || daftar pustaka || sinopsis
+g1: Tujuan kampanye yang baik bersifat … || terukur || kabur || rahasia
+g1: Jadwal publikasi membantu kampanye … || teratur dan berkelanjutan || berhenti cepat || membingungkan
+g2: Karya yang memadukan teks, gambar, dan suara disebut … || multimodal || monolog || aural
+g2: Kata kunci bertanda # disebut … || tagar || salindia || logo
+g2: Poster yang efektif memuat … || teks singkat dan gambar kuat || paragraf panjang || tanpa judul
+g2: Video kampanye pendek sebaiknya … || langsung pada pesan || bertele-tele || tanpa ajakan
+g2: Identitas visual yang sama membuat kampanye … || mudah dikenali || membosankan || ilegal
+g3: Memakai foto orang lain dalam kampanye harus … || seizin pemiliknya || diam-diam || dipotong wajahnya
+g3: Data dalam poster harus … || bersumber jelas || dikarang || dibesar-besarkan
+g3: Komentar negatif pada unggahan sebaiknya … || ditanggapi santun || dibalas kasar || dihapus semua
+g3: Ukuran keberhasilan kampanye membaca adalah … || bertambahnya siswa yang membaca rutin || jumlah warna poster || panjang video
+g3: Menyebar hoaks dalam kampanye termasuk … || pelanggaran etika || strategi sah || kreativitas
+info: Kampanye Multimodal || 🎯:Sasaran:siapa ;; 💬:Pesan:singkat ;; 🖼️:Produk:poster, video ;; 📏:Ukur:dampak || Banyak media, satu pesan
+flow: Merancang Kampanye || io:Input: satu isu di sekitar ;; p:Tentukan tujuan dan sasaran ;; p:Rumuskan pesan utama ;; d:Apakah produk mendukung satu pesan?|Selaraskan teks, gambar, dan suara ;; p:Publikasikan dan ukur dampak ;; io:Output: kampanye yang bertanggung jawab
