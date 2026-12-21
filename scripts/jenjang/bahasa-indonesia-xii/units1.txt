@@ -1,0 +1,257 @@
+## 1
+meta: sem=1 | el=1 | emoji=🎤 | model=DL | mode=read | tp=F.1.1
+title: Pidato Persuasif
+desc: Menyusun naskah pidato persuasif tentang isu di sekitar sekolah, lalu menyampaikannya dengan lafal, intonasi, jeda, dan kontak mata yang tepat.
+tt: Naskah pidato persuasif – hemat energi di sekolah
+mt: Pidato “Sekolah Hemat, Masa Depan Terang”
+text: Yang saya hormati Bapak Kepala SMA Negeri 4 Kota Ternate, Bapak dan Ibu guru, serta teman-teman yang saya banggakan.¶Pada pagi yang cerah ini, marilah kita bersyukur karena masih diberi kesehatan untuk berkumpul di lapangan upacara.¶Teman-teman, bulan lalu tagihan listrik sekolah kita naik. Padahal, setiap jam istirahat masih ada lampu dan kipas yang menyala di kelas kosong. Listrik yang terbuang itu dibayar dari dana yang sebenarnya bisa dipakai untuk buku dan kegiatan kita.¶Bagian ini disebut [[isi]] pidato: pembicara menyampaikan masalah, alasan, dan bukti.¶Oleh karena itu, [[marilah]] kita mulai dari kelas sendiri. Matikan lampu dan kipas sebelum keluar kelas. Tunjuk satu petugas hemat energi setiap hari.¶Sebagai penutup, saya yakin perubahan kecil yang dilakukan bersama akan berdampak besar. Sekolah hemat, masa depan terang. Terima kasih.¶Kalimat “sekolah hemat, masa depan terang” diulang di judul dan penutup. Pengulangan ini disebut [[repetisi]] dan berfungsi menegaskan pesan.
+focus: Pidato persuasif = pidato yang bertujuan mengajak pendengar bersikap atau bertindak ;; Kata ajakan = kata seperti mari, marilah, ayo yang mengajak pendengar ;; Repetisi = pengulangan kata atau kalimat untuk menegaskan pesan
+fex: Marilah kita mulai dari kelas sendiri ;; Sekolah hemat, masa depan terang ;; Yang saya hormati Bapak Kepala Sekolah
+quiz: Bagian pidato yang berisi masalah, alasan, dan bukti disebut … || isi || pembukaan || penutup || salam || Isi memuat argumen.
+quiz: Kata “marilah” dalam pidato berfungsi sebagai … || kata ajakan || kata seru || kata tanya || kata sambung || Mengajak pendengar.
+quiz: Pengulangan kalimat “sekolah hemat, masa depan terang” disebut … || repetisi || hiperbola || ironi || sinonim || Menegaskan pesan.
+quiz: Bukti yang dipakai pembicara adalah … || tagihan listrik naik dan lampu menyala di kelas kosong || kepala sekolah hadir || hari itu cerah || upacara di lapangan || Fakta pendukung argumen.
+quiz: Ucapan “Yang saya hormati …” termasuk bagian … || pembukaan || isi || penutup || simpulan || Salam penghormatan.
+task: Pilih satu isu di sekolah atau lingkunganmu. Tulis naskah pidato persuasif 3–4 menit dengan pembukaan, isi berargumen dan berbukti, serta penutup berisi ajakan, lalu latih dan rekam penyampaiannya.
+disc: Mengapa pidato yang memakai bukti nyata dari lingkungan pendengar lebih mudah mengajak daripada pidato yang hanya berisi nasihat umum?
+pem: Dua siswa berpidato dengan isi yang sama. Siswa pertama membaca naskah sambil menunduk, siswa kedua menatap penonton dan memberi jeda. Pidato siapa yang lebih mengajak, dan mengapa? || Siswa berpidato di depan upacara || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + flags(60) + person(200,178,.8,#e0425a) + person(110,178,.6,#14306e) + person(290,178,.6,#2563c9) + txt(200,40,"mengajak, bukan menyuruh",18,#14306e) + txt(200,215,"tatap, jeda, tegaskan",14,#e0425a)
+lead: Pidato persuasif berhasil bila pendengar mau bergerak. Isinya harus berbukti, penyampaiannya harus meyakinkan.
+sec: Struktur pidato || Pidato terdiri atas pembukaan (salam, penghormatan, ucapan syukur), isi (latar masalah, argumen, bukti, ajakan), dan penutup (simpulan, harapan, salam penutup). || Pembukaan → isi → penutup
+sec: Ciri kebahasaan pidato persuasif || Pidato persuasif memakai kata ajakan, kata ganti “kita” agar pendengar merasa terlibat, kalimat seruan, repetisi, dan data atau contoh dari lingkungan pendengar. || mari · kita · ayo
+sec: Menyusun naskah || Tentukan tujuan dan pendengar, kumpulkan dua atau tiga bukti, susun kerangka, lalu tulis naskah dengan kalimat pendek yang mudah diucapkan. || Tujuan → bukti → kerangka → naskah
+sec: Menyampaikan pidato || Perhatikan lafal yang jelas, intonasi yang naik turun sesuai makna, jeda sebelum kalimat penting, kontak mata, dan gerak tangan seperlunya. || Lafal · intonasi · jeda · kontak mata
+lkpd: Merancang Pidato Persuasif || 80 menit || Pilih satu isu nyata di sekolah. Lengkapi tabel kerangka, lalu tulis naskah pidato 3–4 menit dan berlatih bersama pasangan. ;; Tabel kerangka: || Kerangka pidato persuasif || Bagian;Isi yang akan disampaikan;Bukti atau contoh / Pembukaan;…;… / Latar masalah;…;… / Argumen 1;…;… / Argumen 2;…;… / Ajakan;…;… / Penutup;…;…
+proj: Pidato Duta Lingkungan || Individu || Bagaimana pidato tiga menit dapat mengajak warga sekolah mengubah satu kebiasaan? || Naskah pidato dan rekaman video penyampaian 3–4 menit beserta lembar penilaian diri dan masukan teman. || Pilih isu dan sasaran pendengar. ;; Kumpulkan bukti dari lingkungan sekolah. ;; Tulis naskah dan beri tanda jeda. ;; Berlatih di depan teman. ;; Tampil dan minta masukan. || “Kata-kata yang tulus dan berbukti mampu menggerakkan banyak orang.”
+game: Podium Persuasi || 🎤 || duel || Adu cepat mengenali struktur, kebahasaan, dan teknik penyampaian pidato persuasif. || Struktur pidato ;; Kebahasaan persuasif ;; Teknik tampil
+g1: Salam penghormatan dalam pidato termasuk bagian … || pembukaan || isi || penutup
+g1: Bagian pidato yang memuat argumen dan bukti adalah … || isi || pembukaan || salam
+g1: Simpulan dan harapan disampaikan pada bagian … || penutup || pembukaan || latar
+g1: Pidato yang bertujuan mengajak disebut pidato … || persuasif || informatif || rekreatif
+g1: Ucapan syukur biasanya ada pada bagian … || pembukaan || isi || penutup
+g2: Kata yang termasuk kata ajakan adalah … || marilah || namun || meskipun
+g2: Kata ganti “kita” membuat pendengar merasa … || terlibat || disalahkan || diabaikan
+g2: Pengulangan kalimat untuk menegaskan pesan disebut … || repetisi || hiperbola || metafora
+g2: Contoh dari lingkungan pendengar membuat pidato lebih … || meyakinkan || panjang || sulit
+g2: Kalimat “Ayo hemat air!” termasuk kalimat … || seruan ajakan || tanya || berita
+g3: Perhentian sejenak sebelum kalimat penting disebut … || jeda || lafal || rima
+g3: Naik turunnya nada suara disebut … || intonasi || vokal || diksi
+g3: Menatap penonton saat berpidato disebut … || kontak mata || gestur || ekspresi
+g3: Ketepatan mengucapkan bunyi kata disebut … || lafal || intonasi || jeda
+g3: Pidato yang dibaca terus sambil menunduk membuat pendengar … || kurang tertarik || makin yakin || ikut berdiri
+info: Pidato Persuasif || 👋:Pembukaan:salam dan syukur ;; 📊:Isi:masalah dan bukti ;; 📣:Ajakan:mari bertindak ;; 🙏:Penutup:simpulan dan salam || Berbukti dan meyakinkan
+flow: Menyiapkan Pidato || io:Input: isu nyata di sekolah ;; p:Tentukan tujuan dan pendengar ;; p:Kumpulkan bukti dan susun kerangka ;; d:Apakah ajakannya jelas dan dapat dilakukan?|Perjelas tindakan yang diminta ;; p:Tulis naskah dan berlatih ;; io:Output: pidato persuasif yang meyakinkan
+
+## 2
+meta: sem=1 | el=1 | emoji=🎙️ | model=PjBL | mode=read | tp=F.1.2
+title: Gelar Wicara dan Pemandu Acara
+desc: Menganalisis gelar wicara, menyusun naskahnya, lalu menggelar gelar wicara kelas dengan peran pemandu, narasumber, dan penonton.
+tt: Naskah gelar wicara – pemuda dan pariwisata Ternate
+mt: Gelar Wicara “Ternate Ramah Wisatawan”
+text: PEMANDU: Selamat siang, Sahabat SMANFOUR! Hari ini kita membahas cara pelajar ikut memajukan wisata Ternate. Bersama kita sudah hadir Bapak Ridwan, pemandu wisata Benteng Tolukko.¶PEMANDU: Pak Ridwan, apa yang paling sering dikeluhkan wisatawan?¶NARASUMBER: Biasanya soal sampah di tempat wisata dan sulitnya mencari informasi sejarah dalam bahasa yang mudah dipahami.¶Bagian pertanyaan dan jawaban ini disebut [[inti]] gelar wicara.¶PEMANDU: Wah, menarik. Jadi pelajar bisa membantu lewat dua hal, ya: menjaga kebersihan dan membuat konten sejarah. Sekarang kita buka kesempatan untuk penonton.¶Pemandu merangkum jawaban narasumber agar penonton tidak kehilangan [[benang merah]] pembicaraan.¶PEMANDU: Terima kasih, Pak Ridwan. Dari obrolan tadi kita belajar bahwa wisata yang ramah dimulai dari warga yang peduli. Sampai jumpa!¶Naskah gelar wicara memuat pembuka, daftar pertanyaan, segmen penonton, dan penutup lengkap dengan [[alokasi waktu]].
+focus: Gelar wicara = acara bincang-bincang antara pemandu dan narasumber di depan penonton ;; Pemandu acara = orang yang membuka, mengarahkan, dan menutup gelar wicara ;; Narasumber = orang yang diundang karena menguasai topik
+fex: Selamat siang, Sahabat SMANFOUR! ;; Jadi pelajar bisa membantu lewat dua hal, ya ;; Sekarang kita buka kesempatan untuk penonton
+quiz: Bagian tanya jawab antara pemandu dan narasumber disebut … || inti || pembuka || penutup || jeda iklan || Inti gelar wicara.
+quiz: Narasumber dalam teks adalah … || pemandu wisata Benteng Tolukko || pemandu acara || penonton || kepala sekolah || Bapak Ridwan.
+quiz: Pemandu merangkum jawaban narasumber agar … || penonton menangkap benang merah || acara lebih lama || narasumber tersinggung || topik berganti || Menjaga alur.
+quiz: Isi naskah gelar wicara meliputi … || pembuka, daftar pertanyaan, segmen penonton, penutup || hanya daftar narasumber || hanya salam || lirik lagu || Naskah lengkap.
+quiz: Keluhan wisatawan menurut narasumber adalah … || sampah dan sulitnya informasi sejarah || harga tiket || cuaca panas || jalan rusak || Menurut teks.
+task: Bersama kelompok, rancang gelar wicara 10 menit tentang satu isu remaja. Tulis naskahnya dengan alokasi waktu, tentukan peran, lalu gelar di depan kelas.
+disc: Apa yang harus dilakukan pemandu acara bila narasumber menjawab terlalu panjang dan keluar dari topik?
+pem: Dalam sebuah gelar wicara, pemandu terus berbicara tentang pengalamannya sendiri sehingga narasumber hanya sempat menjawab sebentar. Apa yang salah dengan cara memandu seperti itu? || Panggung gelar wicara sekolah || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + house(200,172,.8,#ffffff,#2563c9) + person(130,178,.7,#e0425a) + person(270,178,.7,#2f7a42) + txt(200,40,"siapa yang lebih banyak bicara?",16,#14306e) + txt(200,215,"pandu, bukan menguasai",14,#e0425a)
+lead: Gelar wicara yang baik terasa seperti obrolan, padahal di baliknya ada naskah, pembagian waktu, dan pemandu yang sigap.
+sec: Unsur gelar wicara || Ada topik, pemandu acara, narasumber, dan penonton. Topik dipilih karena dekat dengan penonton dan narasumber dipilih karena keahliannya. || Topik · pemandu · narasumber · penonton
+sec: Struktur acara || Pembuka (salam, perkenalan topik dan narasumber), inti (tanya jawab dan segmen penonton), serta penutup (rangkuman, terima kasih, salam). || Pembuka → inti → penutup
+sec: Menulis naskah || Naskah memuat segmen, alokasi waktu, pertanyaan utama, pertanyaan cadangan, dan kalimat transisi. Pertanyaan disusun dari yang ringan ke yang mendalam. || Segmen + waktu + pertanyaan
+sec: Peran pemandu || Pemandu menyimak, bertanya lanjutan, merangkum, menjaga waktu, dan bersikap santun kepada narasumber maupun penonton. || Simak · tanya · rangkum · jaga waktu
+lkpd: Naskah Gelar Wicara Kelas || 80 menit || Tentukan topik, narasumber, dan pembagian peran. Lengkapi tabel segmen, lalu tulis kalimat pembuka dan penutup pemandu. ;; Tabel segmen: || Rancangan segmen gelar wicara || Segmen;Waktu;Isi atau pertanyaan;Petugas / Pembuka;…;…;… / Pertanyaan ringan;…;…;… / Pertanyaan inti;…;…;… / Segmen penonton;…;…;… / Penutup;…;…;…
+proj: Gelar Wicara Inspiratif || Kelompok (4–5 orang) || Bagaimana menggelar gelar wicara yang informatif dan menarik bagi teman sekolah? || Naskah gelar wicara dan rekaman acara 10–12 menit beserta catatan evaluasi penonton. || Pilih topik dan narasumber. ;; Susun naskah dan alokasi waktu. ;; Siapkan tempat dan perlengkapan. ;; Gelar dan rekam acara. ;; Evaluasi bersama penonton. || “Pertanyaan yang baik membuka cerita yang berharga.”
+game: Panggung Bincang || 🎙️ || rocket || Luncurkan roket dengan menjawab soal unsur, struktur, dan peran dalam gelar wicara. || Unsur gelar wicara ;; Naskah acara ;; Peran pemandu
+g1: Acara bincang-bincang di depan penonton disebut … || gelar wicara || pidato || ceramah
+g1: Orang yang menguasai topik dan diundang berbicara disebut … || narasumber || pemandu || notulis
+g1: Orang yang membuka dan mengarahkan acara disebut … || pemandu acara || narasumber || penonton
+g1: Perkenalan narasumber termasuk bagian … || pembuka || inti || penutup
+g1: Rangkuman dan ucapan terima kasih ada pada bagian … || penutup || pembuka || inti
+g2: Naskah gelar wicara perlu memuat … || alokasi waktu || nilai rapor || daftar hadir
+g2: Pertanyaan sebaiknya disusun dari yang … || ringan ke mendalam || sulit ke ringan || acak
+g2: Pertanyaan yang disiapkan bila waktu tersisa disebut pertanyaan … || cadangan || tertutup || jebakan
+g2: Kalimat penghubung antarsegmen disebut kalimat … || transisi || simpulan || tesis
+g2: Topik gelar wicara sebaiknya … || dekat dengan penonton || asing bagi semua || rahasia
+g3: Pemandu yang baik lebih banyak … || menyimak dan bertanya || bercerita tentang diri || memotong jawaban
+g3: Bila narasumber keluar topik, pemandu … || mengarahkan kembali dengan santun || membiarkan || menegur keras
+g3: Bertanya lagi berdasarkan jawaban narasumber disebut pertanyaan … || lanjutan || tertutup || pembuka
+g3: Pemandu merangkum agar penonton … || menangkap inti pembicaraan || pulang lebih cepat || bosan
+g3: Menjaga acara selesai tepat waktu adalah tugas … || pemandu acara || penonton || narasumber
+info: Gelar Wicara || 🎙️:Pemandu:mengarahkan ;; 🧑‍🏫:Narasumber:ahli topik ;; 👥:Penonton:ikut bertanya ;; ⏱️:Naskah:segmen dan waktu || Obrolan yang terencana
+flow: Menggelar Gelar Wicara || io:Input: topik dan narasumber ;; p:Susun segmen dan pertanyaan ;; p:Bagi peran dan latihan ;; d:Apakah waktu setiap segmen cukup?|Pangkas pertanyaan cadangan ;; p:Gelar dan rekam acara ;; io:Output: gelar wicara yang tertib dan bermakna
+
+## 3
+meta: sem=1 | el=1 | emoji=🗣️ | model=PBL | mode=read | tp=F.1.3
+title: Wawancara dan Teks Hasil Wawancara
+desc: Menyusun pertanyaan terbuka, mewawancarai narasumber dengan etika, lalu menyajikan hasil wawancara dalam teks dialog atau narasi.
+tt: Teks hasil wawancara – perajin gerabah Mare
+mt: Wawancara dengan Perajin Gerabah
+text: Tim jurnalistik sekolah mewawancarai Ibu Halima, perajin gerabah dari Pulau Mare, Tidore Kepulauan.¶TANYA: Sejak kapan Ibu membuat gerabah?¶JAWAB: Sejak remaja. Saya belajar dari ibu saya. Di Mare, keterampilan ini diwariskan turun-temurun.¶TANYA: Bagaimana cara Ibu menjual gerabah sekarang?¶JAWAB: Dulu hanya dijual di pasar. Sekarang anak saya membantu memasarkan lewat media sosial.¶Pertanyaan yang diawali “bagaimana” termasuk pertanyaan [[terbuka]] karena mengundang jawaban panjang.¶Setelah wawancara, tim menulis teks narasi: Ibu Halima belajar membuat gerabah dari ibunya sejak remaja. Kini, dengan bantuan anaknya, gerabahnya dipasarkan melalui media sosial.¶Mengubah dialog menjadi narasi disebut mengubah [[kalimat langsung]] menjadi kalimat tidak langsung. Isi dan maksud narasumber tidak boleh diubah.¶Sebelum merekam, pewawancara wajib meminta [[izin]] narasumber.
+focus: Wawancara = kegiatan tanya jawab untuk memperoleh informasi dari narasumber ;; Pertanyaan terbuka = pertanyaan yang tidak cukup dijawab ya atau tidak ;; Teks hasil wawancara = teks dialog atau narasi yang menyajikan informasi dari narasumber
+fex: Bagaimana cara Ibu menjual gerabah sekarang? ;; Ibu Halima belajar membuat gerabah dari ibunya sejak remaja ;; Bolehkah saya merekam percakapan ini, Bu?
+quiz: Pertanyaan “Bagaimana cara Ibu menjual gerabah sekarang?” termasuk pertanyaan … || terbuka || tertutup || retoris || jebakan || Mengundang jawaban panjang.
+quiz: Narasumber dalam teks berasal dari … || Pulau Mare || Pulau Hiri || Kota Ambon || Pulau Moti || Menurut teks.
+quiz: Mengubah dialog menjadi narasi berarti mengubah … || kalimat langsung menjadi tidak langsung || narasumber || topik || maksud jawaban || Isi tetap sama.
+quiz: Sebelum merekam wawancara, pewawancara wajib … || meminta izin narasumber || mematikan perekam || menulis berita || memotong jawaban || Etika wawancara.
+quiz: Perubahan cara memasarkan gerabah menurut narasumber adalah … || dari pasar ke media sosial || dari media sosial ke pasar || berhenti berjualan || hanya ekspor || Menurut jawaban.
+task: Wawancarai satu narasumber di lingkunganmu (pelaku usaha, tokoh adat, atau tenaga kesehatan). Susun 8 pertanyaan terbuka, rekam dengan izin, lalu tulis teks hasil wawancara dalam bentuk narasi 300–400 kata.
+disc: Mengapa pewawancara tidak boleh menambahkan pendapatnya sendiri ke dalam jawaban narasumber saat menulis teks hasil wawancara?
+pem: Seorang pewawancara hanya bertanya “Apakah Bapak senang menjadi nelayan?” dan mendapat jawaban “Ya.” Wawancara pun selesai dalam satu menit. Apa yang perlu diperbaiki dari pertanyaannya? || Wawancara di dermaga || sky(#ffe9d6,#fff8f0) + sea(165) + boat(270,170,.7,#a86b3c) + person(130,178,.7,#2563c9) + person(180,178,.7,#e0425a) + txt(200,40,"ya atau tidak saja?",18,#14306e) + txt(200,215,"bertanyalah terbuka",14,#e0425a)
+lead: Wawancara yang baik dimulai jauh sebelum perekam dinyalakan: tujuan yang jelas, narasumber yang tepat, dan pertanyaan yang terbuka.
+sec: Tahap persiapan || Tentukan tujuan, pilih narasumber yang kompeten, buat janji, pelajari topik, dan susun pertanyaan berpola 5W+1H (apa, siapa, kapan, di mana, mengapa, bagaimana). || Tujuan → narasumber → pertanyaan
+sec: Pelaksanaan || Ucapkan salam, perkenalkan diri dan tujuan, minta izin merekam, bertanya dengan santun, simak jawaban, dan ajukan pertanyaan lanjutan bila jawaban belum jelas. || Salam · izin · tanya · simak
+sec: Etika wawancara || Datang tepat waktu, berpakaian sopan, tidak memotong jawaban, tidak memaksa narasumber menjawab hal pribadi, dan mengucapkan terima kasih. || Santun dan menghargai
+sec: Menulis hasil wawancara || Hasil wawancara dapat disajikan sebagai dialog tanya jawab atau narasi. Dalam narasi, kalimat langsung diubah menjadi tidak langsung tanpa mengubah maksud narasumber. || Dialog atau narasi
+lkpd: Merancang Wawancara || 80 menit || Tentukan narasumber dan tujuan wawancara. Lengkapi tabel pertanyaan, lalu ubah dua jawaban menjadi kalimat tidak langsung. ;; Tabel pertanyaan: || Rancangan pertanyaan wawancara || Unsur 5W+1H;Pertanyaan terbuka;Pertanyaan lanjutan / Apa;…;… / Siapa;…;… / Kapan;…;… / Di mana;…;… / Mengapa;…;… / Bagaimana;…;…
+proj: Profil Tokoh Inspiratif || Kelompok (3–4 orang) || Bagaimana menghadirkan kisah tokoh di sekitar kita agar menginspirasi pembaca sekolah? || Teks profil hasil wawancara 400–500 kata beserta rekaman, daftar pertanyaan, dan foto berizin narasumber. || Pilih tokoh dan buat janji. ;; Susun pertanyaan 5W+1H. ;; Wawancarai dengan izin merekam. ;; Tulis transkrip dan teks profil. ;; Minta narasumber memeriksa isi. || “Setiap orang menyimpan cerita yang layak didengar.”
+game: Mikrofon Pertanyaan || 🗣️ || escape || Keluar dari ruang redaksi dengan menjawab soal tahap, etika, dan teks hasil wawancara. || Tahap wawancara ;; Etika wawancara ;; Menulis hasil wawancara
+g1: Pola pertanyaan wawancara yang lengkap adalah … || 5W+1H || 3W || 2H
+g1: Membuat janji dengan narasumber termasuk tahap … || persiapan || pelaksanaan || penulisan
+g1: Narasumber dipilih karena … || menguasai topik || paling kaya || paling dekat rumah
+g1: Mempelajari topik sebelum wawancara membuat pertanyaan … || lebih tajam || lebih sedikit || tidak perlu
+g1: Pertanyaan yang mengundang jawaban panjang disebut … || terbuka || tertutup || retoris
+g2: Sebelum merekam, pewawancara wajib … || meminta izin || mematikan ponsel narasumber || menulis berita
+g2: Memotong jawaban narasumber termasuk sikap … || tidak santun || sangat baik || wajib
+g2: Pertanyaan tentang hal pribadi yang ditolak narasumber sebaiknya … || tidak dipaksakan || diulang terus || dijawab sendiri
+g2: Akhir wawancara ditutup dengan … || ucapan terima kasih || pertanyaan baru || teguran
+g2: Pertanyaan lanjutan diajukan bila … || jawaban belum jelas || waktu habis || narasumber pergi
+g3: Hasil wawancara dapat disajikan dalam bentuk … || dialog atau narasi || puisi saja || pantun
+g3: Dalam narasi, kalimat langsung diubah menjadi … || kalimat tidak langsung || kalimat tanya || kalimat seru
+g3: Saat menulis hasil wawancara, maksud narasumber … || tidak boleh diubah || boleh ditambah || boleh dibalik
+g3: Tulisan lengkap dari rekaman wawancara disebut … || transkrip || sinopsis || resensi
+g3: Agar isi tepat, teks profil sebaiknya … || diperiksa narasumber || disembunyikan || disingkat menjadi judul
+info: Wawancara || 🗒️:Persiapan:tujuan dan 5W+1H ;; 🎧:Pelaksanaan:izin dan simak ;; 🤝:Etika:santun dan tepat waktu ;; ✍️:Hasil:dialog atau narasi || Bertanya, menyimak, menulis
+flow: Dari Wawancara ke Teks || io:Input: narasumber dan tujuan ;; p:Susun pertanyaan 5W+1H ;; p:Wawancarai dengan izin merekam ;; d:Apakah semua jawaban sudah jelas?|Ajukan pertanyaan lanjutan ;; p:Tulis transkrip dan teks hasil ;; io:Output: teks wawancara yang akurat
+
+## 4
+meta: sem=1 | el=2 | emoji=🌊 | model=PBL | mode=read | tp=F.2.1
+title: Teks Eksplanasi Isu di Sekitar
+desc: Membaca berita dan data tentang fenomena di sekitar, membuat diagram sebab-akibat, lalu menulis teks eksplanasi yang runtut.
+tt: Teks eksplanasi – abrasi pantai dan hutan bakau
+mt: Mengapa Pantai Kita Terkikis?
+text: Abrasi adalah pengikisan daratan pantai oleh gelombang dan arus laut. Di beberapa pesisir Maluku Utara, garis pantai mundur dan pohon kelapa tumbang ke laut.¶Paragraf pertama ini disebut [[pernyataan umum]], yaitu pengenalan fenomena yang akan dijelaskan.¶Abrasi terjadi karena beberapa hal. Pertama, hutan bakau di tepi pantai ditebang untuk permukiman dan tambak. Akibatnya, tidak ada lagi akar yang meredam ombak. Kemudian, gelombang langsung menghantam pantai sehingga pasir terbawa ke laut. Selain itu, pengambilan pasir pantai untuk bangunan membuat pantai makin rendah.¶Rangkaian proses sebab-akibat ini disebut [[deretan penjelas]].¶Kata akibatnya, sehingga, dan karena termasuk konjungsi [[kausalitas]], sedangkan kemudian dan selanjutnya termasuk konjungsi kronologis.¶Abrasi dapat dikurangi bila warga menanam kembali bakau dan berhenti mengambil pasir pantai. Bagian penutup ini berisi interpretasi penulis.
+focus: Teks eksplanasi = teks yang menjelaskan proses terjadinya suatu fenomena alam atau sosial ;; Deretan penjelas = rangkaian proses sebab-akibat yang menjelaskan fenomena ;; Konjungsi kausalitas = kata penghubung sebab-akibat seperti karena, sehingga, akibatnya
+fex: Akibatnya, tidak ada lagi akar yang meredam ombak ;; Gelombang langsung menghantam pantai sehingga pasir terbawa ke laut ;; Kemudian, gelombang langsung menghantam pantai
+quiz: Bagian yang memperkenalkan fenomena abrasi disebut … || pernyataan umum || deretan penjelas || interpretasi || orientasi || Pengenalan fenomena.
+quiz: Kata “sehingga” termasuk konjungsi … || kausalitas || kronologis || pertentangan || perbandingan || Menyatakan akibat.
+quiz: Penyebab abrasi menurut teks adalah … || penebangan bakau dan pengambilan pasir pantai || hujan deras || gempa bumi || angin darat || Menurut deretan penjelas.
+quiz: Kata “kemudian” termasuk konjungsi … || kronologis || kausalitas || syarat || tujuan || Urutan waktu.
+quiz: Bagian penutup yang berisi saran penulis disebut … || interpretasi || pernyataan umum || deretan penjelas || abstrak || Simpulan dan tanggapan.
+task: Pilih satu fenomena di sekitarmu (banjir, abrasi, kemacetan, atau sampah plastik). Kumpulkan informasi dari berita dan data resmi, buat diagram sebab-akibat, lalu tulis teks eksplanasi 300–400 kata.
+disc: Mengapa teks eksplanasi harus menjelaskan proses secara runtut, tidak sekadar menyebutkan penyebabnya?
+pem: Pohon kelapa di pinggir pantai satu per satu tumbang ke laut. Dulu, kata warga, pantai itu masih jauh dari rumah mereka. Apa yang sebenarnya terjadi, dan bagaimana prosesnya? || Pantai yang terkikis || sky(#e8f3ff,#f9fcff) + sea(150) + palm(80,165,.6) + palm(150,160,.5) + house(300,150,.6,#ffffff,#c4473a) + txt(200,40,"pantai makin dekat?",18,#14306e) + txt(200,215,"jelaskan prosesnya",14,#e0425a)
+lead: Teks eksplanasi menjawab pertanyaan “mengapa” dan “bagaimana”. Kekuatannya ada pada urutan sebab-akibat yang jelas.
+sec: Struktur teks eksplanasi || Pernyataan umum memperkenalkan fenomena, deretan penjelas menguraikan proses sebab-akibat, dan interpretasi berisi simpulan atau tanggapan penulis. || Umum → penjelas → interpretasi
+sec: Kebahasaan || Teks eksplanasi memakai konjungsi kausalitas (karena, sehingga, akibatnya), konjungsi kronologis (kemudian, selanjutnya), istilah teknis, dan kalimat pasif seperti “pasir terbawa ke laut”. || karena · sehingga · kemudian
+sec: Diagram sebab-akibat || Sebelum menulis, buat diagram panah dari penyebab awal ke akibat akhir. Diagram membantu urutan paragraf tetap runtut. || Penyebab → proses → akibat
+sec: Sumber informasi || Gunakan berita dari media tepercaya, data instansi resmi, dan pengamatan sendiri. Cantumkan sumbernya agar penjelasan dapat diperiksa. || Berbukti dan bersumber
+lkpd: Diagram dan Draf Eksplanasi || 80 menit || Baca dua berita tentang satu fenomena di Maluku Utara. Lengkapi tabel sebab-akibat, lalu tulis draf deretan penjelas. ;; Tabel sebab-akibat: || Rantai sebab-akibat fenomena || Urutan;Peristiwa;Konjungsi yang dipakai / 1;…;… / 2;…;… / 3;…;… / 4;…;… / Akibat akhir;…;…
+proj: Buletin Fenomena Daerah || Kelompok (3–4 orang) || Bagaimana menjelaskan satu fenomena di Maluku Utara agar warga paham penyebab dan cara mencegahnya? || Buletin satu halaman berisi teks eksplanasi, diagram sebab-akibat, dan sumber data. || Pilih fenomena. ;; Kumpulkan berita dan data. ;; Buat diagram sebab-akibat. ;; Tulis dan sunting teks. ;; Tempel di mading dan minta tanggapan. || “Memahami sebab adalah langkah pertama mencegah akibat.”
+game: Rantai Sebab || 🌊 || escape || Keluar dari pantai yang terkikis dengan menjawab soal struktur, kebahasaan, dan proses dalam teks eksplanasi. || Struktur eksplanasi ;; Konjungsi ;; Proses sebab-akibat
+g1: Teks yang menjelaskan proses terjadinya fenomena disebut teks … || eksplanasi || anekdot || negosiasi
+g1: Bagian yang memperkenalkan fenomena disebut … || pernyataan umum || interpretasi || koda
+g1: Rangkaian proses sebab-akibat disebut … || deretan penjelas || orientasi || resolusi
+g1: Simpulan atau tanggapan penulis ada pada bagian … || interpretasi || pernyataan umum || deretan penjelas
+g1: Teks eksplanasi menjawab pertanyaan … || mengapa dan bagaimana || siapa saja || kapan saja
+g2: “Karena” termasuk konjungsi … || kausalitas || kronologis || pertentangan
+g2: “Selanjutnya” termasuk konjungsi … || kronologis || kausalitas || syarat
+g2: “Akibatnya” menyatakan hubungan … || sebab-akibat || pertentangan || perbandingan
+g2: “Pasir terbawa ke laut” adalah kalimat … || pasif || tanya || perintah
+g2: Abrasi termasuk istilah … || teknis || gaul || daerah
+g3: Penyebab awal abrasi dalam teks adalah … || penebangan bakau || hujan || angin
+g3: Fungsi akar bakau adalah … || meredam ombak || menambah ombak || menarik pasir
+g3: Pengambilan pasir pantai membuat pantai … || makin rendah || makin tinggi || tetap
+g3: Alat bantu menyusun proses sebelum menulis adalah … || diagram sebab-akibat || daftar hadir || peta konsep tokoh
+g3: Agar penjelasan dapat diperiksa, penulis … || mencantumkan sumber || menambah opini || menghapus data
+info: Teks Eksplanasi || 🌍:Fenomena:alam atau sosial ;; ➡️:Proses:sebab-akibat ;; 🔗:Konjungsi:karena, sehingga ;; 💡:Interpretasi:simpulan || Mengapa dan bagaimana
+flow: Menulis Eksplanasi || io:Input: fenomena di sekitar ;; p:Kumpulkan berita dan data ;; p:Buat diagram sebab-akibat ;; d:Apakah urutan prosesnya runtut?|Susun ulang diagram ;; p:Tulis teks dengan konjungsi yang tepat ;; io:Output: teks eksplanasi yang jelas
+
+## 5
+meta: sem=1 | el=2 | emoji=📝 | model=DL | mode=read | tp=F.2.2
+title: Esai Argumentatif Berbasis Sumber
+desc: Menganalisis esai, menyusun kerangka bertesis, mengutip dan memparafrasekan sumber dengan benar, lalu menulis esai argumentatif.
+tt: Esai argumentatif – ruang baca terbuka di sekolah
+mt: Esai “Membaca Butuh Ruang, Bukan Sekadar Imbauan”
+text: Imbauan gemar membaca sering terdengar di sekolah, tetapi perpustakaan kita lebih sering sepi. Saya berpendapat bahwa sekolah perlu menyediakan pojok baca terbuka di area yang ramai dilalui siswa.¶Kalimat “saya berpendapat bahwa …” menyatakan [[tesis]], yaitu pendapat utama yang akan dibuktikan.¶Alasan pertama, buku yang terlihat lebih mungkin dibaca. Angket OSIS terhadap 120 siswa menunjukkan bahwa 64 persen siswa jarang ke perpustakaan karena letaknya jauh dari kelas (data latihan).¶Sebagian orang khawatir buku di pojok terbuka cepat rusak atau hilang. Kekhawatiran itu wajar, tetapi dapat diatasi dengan buku sumbangan dan petugas piket. Bagian ini menanggapi [[pandangan lain]].¶Ketika penulis menulis ulang gagasan sumber dengan kalimatnya sendiri dan tetap menyebut sumbernya, ia melakukan [[parafrase]].¶Dengan demikian, pojok baca terbuka adalah langkah sederhana yang membuat membaca menjadi kebiasaan, bukan sekadar imbauan.
+focus: Esai argumentatif = karangan yang membela satu pendapat dengan argumen dan bukti ;; Tesis = pendapat utama penulis yang akan dibuktikan ;; Parafrase = menulis ulang gagasan sumber dengan kalimat sendiri sambil menyebut sumbernya
+fex: Saya berpendapat bahwa sekolah perlu menyediakan pojok baca terbuka ;; Angket OSIS terhadap 120 siswa menunjukkan … ;; Kekhawatiran itu wajar, tetapi dapat diatasi
+quiz: Kalimat yang menyatakan tesis adalah … || sekolah perlu menyediakan pojok baca terbuka || perpustakaan sering sepi || buku cepat rusak || imbauan sering terdengar || Pendapat utama penulis.
+quiz: Bukti yang dipakai penulis adalah … || angket OSIS terhadap 120 siswa || perasaan penulis || cerita teman || gosip di kelas || Data angket.
+quiz: Paragraf tentang buku yang cepat rusak berfungsi … || menanggapi pandangan lain || menyatakan tesis || memberi salam || menutup esai || Sanggahan.
+quiz: Menulis ulang gagasan sumber dengan kalimat sendiri disebut … || parafrase || plagiarisme || ringkasan judul || kutipan langsung || Tetap menyebut sumber.
+quiz: Kata “dengan demikian” menandai bagian … || simpulan || tesis || argumen pertama || judul || Penutup esai.
+task: Tulis esai argumentatif 500–600 kata tentang satu isu pendidikan atau lingkungan. Gunakan minimal dua sumber, satu kutipan langsung, satu parafrase, dan satu paragraf yang menanggapi pandangan berbeda.
+disc: Mengapa esai yang menanggapi pandangan berbeda justru terlihat lebih kuat daripada esai yang hanya membela satu sisi?
+pem: Dua esai membahas larangan ponsel di sekolah. Esai pertama penuh kata “pasti” dan “semua orang tahu”, esai kedua menyebut data dan sumber. Esai mana yang lebih kamu percaya, dan mengapa? || Dua esai di meja guru || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + book(140,150,.8) + book(260,150,.8) + person(200,178,.6,#14306e) + txt(200,40,"yakin atau berbukti?",18,#14306e) + txt(200,215,"tesis, bukti, sumber",14,#e0425a)
+lead: Esai yang baik berani berpendapat, tetapi rendah hati terhadap data dan jujur terhadap sumber.
+sec: Struktur esai argumentatif || Pendahuluan berisi latar dan tesis, tubuh esai berisi paragraf argumen yang masing-masing didukung bukti, lalu penutup berisi simpulan dan saran. || Tesis → argumen → simpulan
+sec: Paragraf argumen || Setiap paragraf memuat satu klaim, bukti (data, contoh, kutipan), dan penjelasan bagaimana bukti mendukung klaim. || Klaim + bukti + penjelasan
+sec: Mengutip sumber || Kutipan langsung ditulis persis dan diberi tanda petik, parafrase ditulis dengan kalimat sendiri. Keduanya wajib menyebut sumber. Mengambil gagasan tanpa sumber disebut plagiarisme. || Kutip, parafrase, sebut sumber
+sec: Menanggapi pandangan lain || Sebutkan pandangan berbeda dengan adil, akui bagian yang benar, lalu tunjukkan mengapa tesis tetap lebih kuat. || Akui, lalu jawab
+lkpd: Kerangka Esai Argumentatif || 80 menit || Tentukan isu dan tesismu. Lengkapi tabel kerangka dengan bukti dan sumbernya, lalu tulis paragraf tanggapan atas pandangan berbeda. ;; Tabel kerangka: || Kerangka esai argumentatif || Bagian;Isi;Bukti dan sumber / Tesis;…;… / Argumen 1;…;… / Argumen 2;…;… / Pandangan lain dan tanggapan;…;… / Simpulan;…;…
+proj: Antologi Esai Pelajar || Individu dengan sunting sebaya || Bagaimana menulis esai yang mampu menggerakkan kebijakan kecil di sekolah? || Esai 500–600 kata dengan daftar sumber, catatan sunting sebaya, dan versi akhir untuk antologi kelas. || Pilih isu dan tesis. ;; Cari dan catat sumber. ;; Susun kerangka. ;; Tulis draf dan sunting sebaya. ;; Kumpulkan dalam antologi. || “Pendapat yang kuat lahir dari membaca yang luas.”
+game: Arena Tesis || 📝 || duel || Adu cepat mengenali tesis, bukti, kutipan, dan sanggahan dalam esai argumentatif. || Struktur esai ;; Bukti dan sumber ;; Sanggahan
+g1: Pendapat utama dalam esai disebut … || tesis || judul || simpulan
+g1: Tesis biasanya terletak di bagian … || pendahuluan || penutup || daftar pustaka
+g1: Paragraf argumen memuat klaim dan … || bukti || salam || pantun
+g1: Simpulan dan saran ada di bagian … || penutup || pendahuluan || tubuh esai
+g1: Esai argumentatif bertujuan … || membela pendapat dengan bukti || menghibur saja || menceritakan khayalan
+g2: Kutipan langsung ditandai dengan … || tanda petik || huruf kapital semua || garis bawah
+g2: Mengambil gagasan orang tanpa menyebut sumber disebut … || plagiarisme || parafrase || ringkasan
+g2: Bukti yang paling kuat adalah … || data dari sumber tepercaya || perasaan penulis || gosip
+g2: Parafrase tetap wajib … || menyebut sumber || memakai tanda petik || disalin persis
+g2: “Angket OSIS terhadap 120 siswa” termasuk bukti berupa … || data || opini || pantun
+g3: Menanggapi pandangan lain membuat esai … || lebih kuat || lebih lemah || tidak berguna
+g3: Pandangan berbeda sebaiknya disebutkan dengan … || adil || ejekan || dilebih-lebihkan
+g3: Kata “dengan demikian” menandai … || simpulan || tesis || bukti
+g3: Kata “pasti” tanpa bukti membuat esai … || kurang meyakinkan || lebih ilmiah || berdata
+g3: Esai yang baik jujur terhadap … || sumber || gosip || tebakan
+info: Esai Argumentatif || 🎯:Tesis:pendapat utama ;; 📊:Bukti:data dan kutipan ;; ⚖️:Sanggahan:pandangan lain ;; 🏁:Simpulan:penegasan || Berpendapat dengan bukti
+flow: Menulis Esai || io:Input: isu dan sumber bacaan ;; p:Rumuskan tesis ;; p:Susun argumen dan bukti ;; d:Apakah setiap bukti bersumber?|Cari dan catat sumbernya ;; p:Tulis, kutip, dan sunting ;; io:Output: esai argumentatif yang jujur
+
+## 6
+meta: sem=1 | el=2 | emoji=💼 | model=PBL | mode=read | tp=F.2.3
+title: Surat Lamaran Kerja dan Daftar Riwayat Hidup
+desc: Menganalisis iklan lowongan, menulis surat lamaran yang lengkap dan santun, serta menyusun daftar riwayat hidup yang jujur dan ringkas.
+tt: Surat lamaran kerja – staf administrasi
+mt: Surat Lamaran Staf Administrasi
+text: Ternate, 5 Mei 2027¶Hal: Lamaran Pekerjaan¶Lampiran: 4 berkas¶Yth. Manajer Personalia PT Kie Raha Logistik (nama fiktif) di Ternate¶Dengan hormat,¶Sehubungan dengan lowongan staf administrasi yang dimuat di laman resmi perusahaan, saya bermaksud melamar posisi tersebut. Bagian ini disebut [[pembuka]] surat karena menyebut sumber informasi lowongan.¶Saya lulusan SMA Negeri 4 Kota Ternate tahun 2027, mampu mengoperasikan pengolah kata dan lembar kerja, serta pernah menjadi sekretaris OSIS. Bagian ini menyebutkan kualifikasi yang sesuai dengan [[persyaratan]] lowongan.¶Sebagai bahan pertimbangan, saya lampirkan daftar riwayat hidup, fotokopi ijazah, sertifikat pelatihan komputer, dan pasfoto.¶Besar harapan saya untuk dapat mengikuti tahap seleksi berikutnya. Atas perhatian Bapak atau Ibu, saya ucapkan terima kasih.¶Hormat saya,¶(tanda tangan)¶Nur Aisyah¶Surat lamaran memakai bahasa [[baku]] dan santun.
+focus: Surat lamaran = surat resmi untuk mengajukan diri pada suatu pekerjaan ;; Daftar riwayat hidup = ringkasan data diri, pendidikan, pengalaman, dan keterampilan pelamar ;; Persyaratan lowongan = kemampuan dan berkas yang diminta perusahaan
+fex: Sehubungan dengan lowongan staf administrasi yang dimuat di laman resmi perusahaan ;; Sebagai bahan pertimbangan, saya lampirkan … ;; Atas perhatian Bapak atau Ibu, saya ucapkan terima kasih
+quiz: Bagian surat yang menyebut sumber informasi lowongan disebut … || pembuka || isi || penutup || lampiran || Paragraf pertama.
+quiz: Jumlah berkas yang dilampirkan dalam surat adalah … || 4 berkas || 2 berkas || 3 berkas || 5 berkas || Daftar lampiran.
+quiz: Pengalaman yang mendukung lamaran Nur Aisyah adalah … || menjadi sekretaris OSIS || juara lari || anggota paduan suara || ketua kelas || Sesuai pekerjaan administrasi.
+quiz: Ragam bahasa yang dipakai dalam surat lamaran adalah … || baku dan santun || gaul || daerah || campuran asing || Surat resmi.
+quiz: Kalimat “Atas perhatian Bapak atau Ibu, saya ucapkan terima kasih” termasuk bagian … || penutup || pembuka || isi || perihal || Ucapan terima kasih.
+task: Pilih satu iklan lowongan (nyata atau buatan guru). Tulis surat lamaran yang menyesuaikan kualifikasimu dengan persyaratannya, lalu susun daftar riwayat hidup satu halaman yang jujur.
+disc: Mengapa satu surat lamaran yang sama sebaiknya tidak dikirim ke semua lowongan tanpa diubah?
+pem: Seorang pelamar menulis “Saya ahli semua program komputer dan pernah memimpin perusahaan besar,” padahal ia baru lulus SMA. Apa risiko menulis lamaran seperti itu? || Meja seleksi pelamar || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + house(200,172,.8,#ffffff,#14306e) + book(150,150,.7) + person(260,178,.7,#2563c9) + txt(200,40,"meyakinkan atau melebih-lebihkan?",15,#14306e) + txt(200,215,"jujur dan sesuai lowongan",14,#e0425a)
+lead: Surat lamaran adalah kesan pertama. Ia harus rapi, santun, sesuai lowongan, dan jujur.
+sec: Bagian surat lamaran || Tempat dan tanggal, hal, lampiran, alamat tujuan, salam pembuka, paragraf pembuka, isi (identitas dan kualifikasi), daftar lampiran, penutup, salam penutup, tanda tangan, dan nama terang. || Dari tanggal sampai nama terang
+sec: Menyesuaikan dengan lowongan || Baca persyaratan lowongan dengan cermat, lalu tonjolkan kemampuan dan pengalaman yang paling sesuai. Jangan menulis kemampuan yang tidak dimiliki. || Persyaratan ↔ kualifikasi
+sec: Kebahasaan || Surat lamaran memakai bahasa baku, kalimat efektif, kata sapaan Bapak atau Ibu, kata ganti saya, dan ungkapan santun seperti “dengan hormat” serta “besar harapan saya”. || Baku, efektif, santun
+sec: Daftar riwayat hidup || Daftar riwayat hidup memuat data diri, riwayat pendidikan, pengalaman organisasi atau kerja, keterampilan, dan prestasi. Tulis ringkas, urut, dan jujur. || Data · pendidikan · pengalaman · keterampilan
+lkpd: Lamaran yang Tepat Sasaran || 80 menit || Baca iklan lowongan dari guru. Lengkapi tabel kecocokan, lalu tulis surat lamaran dan daftar riwayat hidup satu halaman. ;; Tabel kecocokan: || Persyaratan lowongan dan bukti diri || Persyaratan;Bukti yang saya miliki;Berkas pendukung / Pendidikan;…;… / Keterampilan 1;…;… / Keterampilan 2;…;… / Pengalaman;…;… / Sikap kerja;…;…
+proj: Pameran Lamaran Siap Kerja || Individu || Bagaimana menyiapkan berkas lamaran yang membuatmu siap menghadapi dunia kerja atau beasiswa? || Map berkas lamaran berisi surat lamaran, daftar riwayat hidup, dan surat motivasi singkat, dinilai dalam simulasi seleksi. || Pilih lowongan atau beasiswa. ;; Analisis persyaratannya. ;; Tulis surat lamaran. ;; Susun daftar riwayat hidup. ;; Ikuti simulasi seleksi berkas. || “Kejujuran dalam berkas adalah awal kepercayaan di tempat kerja.”
+game: Berkas Lolos Seleksi || 💼 || rocket || Luncurkan roket dengan menjawab soal bagian, kebahasaan, dan isi surat lamaran serta daftar riwayat hidup. || Bagian surat ;; Kebahasaan surat ;; Daftar riwayat hidup
+g1: Surat untuk mengajukan diri pada pekerjaan disebut … || surat lamaran || surat undangan || surat edaran
+g1: Pokok surat ditulis pada bagian … || hal || lampiran || salam penutup
+g1: Sumber informasi lowongan ditulis pada … || paragraf pembuka || salam penutup || tanda tangan
+g1: Nama terang ditulis di bawah … || tanda tangan || perihal || alamat tujuan
+g1: Salam pembuka surat lamaran yang tepat adalah … || Dengan hormat || Hai, Kak || Salam kenal
+g2: Surat lamaran memakai bahasa … || baku || gaul || daerah
+g2: Sapaan yang tepat untuk penerima surat adalah … || Bapak atau Ibu || Bro || Kamu
+g2: “Besar harapan saya …” termasuk ungkapan … || santun || kasar || gaul
+g2: Kualifikasi yang ditulis sebaiknya … || sesuai persyaratan lowongan || sebanyak mungkin || dikarang
+g2: Menulis kemampuan yang tidak dimiliki termasuk sikap … || tidak jujur || percaya diri || teliti
+g3: Daftar riwayat hidup memuat … || data diri dan pendidikan || nilai harian || daftar teman
+g3: Pengalaman OSIS dapat ditulis pada bagian … || pengalaman organisasi || data diri || alamat
+g3: Daftar riwayat hidup sebaiknya ditulis … || ringkas dan jujur || panjang dan dilebih-lebihkan || tanpa urutan
+g3: Ijazah dan sertifikat termasuk … || berkas lampiran || salam pembuka || perihal
+g3: Sebelum dikirim, surat lamaran perlu … || diperiksa ejaannya || dibiarkan || dikirim ke semua perusahaan
+info: Surat Lamaran || 📅:Kepala surat:tanggal dan hal ;; 👋:Pembuka:sumber lowongan ;; 🎓:Isi:kualifikasi ;; 🙏:Penutup:harapan dan terima kasih || Rapi, santun, jujur
+flow: Menyiapkan Lamaran || io:Input: iklan lowongan ;; p:Baca dan tandai persyaratan ;; p:Cocokkan dengan kemampuan diri ;; d:Apakah semua klaim dapat dibuktikan?|Hapus klaim yang tidak benar ;; p:Tulis surat dan daftar riwayat hidup ;; io:Output: berkas lamaran yang meyakinkan

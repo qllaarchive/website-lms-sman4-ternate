@@ -1,0 +1,257 @@
+## 7
+meta: sem=2 | el=3 | emoji=🎼 | model=PjBL | mode=read | tp=F.3.1
+title: Pembacaan dan Musikalisasi Karya Sastra
+desc: Menafsirkan suasana dan makna puisi atau prosa, memberi tanda baca puisi, lalu membacakan atau memusikalisasikannya secara kreatif.
+tt: Puisi untuk dibacakan – kampung pesisir
+mt: Puisi “Surat dari Kampung Pesisir”
+text: Puisi “Surat dari Kampung Pesisir”¶Ibu menjemur ikan di halaman, / matahari jatuh di punggungnya. / Aku menulis surat dari kota, / tentang rindu yang tak sempat pulang.¶Sebelum membaca, pembaca menafsirkan suasana puisi. Puisi ini bersuasana [[rindu]] dan haru, sehingga dibaca dengan tempo pelan.¶Pembaca lalu memberi tanda baca puisi: tanda / untuk jeda pendek, tanda // untuk jeda panjang, dan garis bawah untuk kata yang diberi tekanan.¶Ibu menjemur ikan / di halaman, // matahari jatuh / di punggungnya.¶Kejelasan pengucapan setiap kata disebut [[vokal]], sedangkan kemampuan merasakan dan menghidupkan isi puisi disebut [[penghayatan]].¶Dalam musikalisasi, puisi dinyanyikan atau dibacakan dengan iringan musik. Nada dipilih agar mendukung suasana, misalnya petikan gitar pelan untuk puisi rindu.
+focus: Penghayatan = kemampuan merasakan dan menghidupkan isi karya saat dibacakan ;; Tanda baca puisi = tanda jeda dan tekanan yang membantu pembacaan ;; Musikalisasi puisi = penyajian puisi dengan nyanyian atau iringan musik
+fex: Ibu menjemur ikan / di halaman, // matahari jatuh / di punggungnya ;; tentang rindu yang tak sempat pulang ;; Petikan gitar pelan untuk puisi rindu
+quiz: Suasana puisi “Surat dari Kampung Pesisir” adalah … || rindu dan haru || gembira || marah || tegang || Larik tentang rindu.
+quiz: Tanda // dalam tanda baca puisi berarti … || jeda panjang || jeda pendek || tekanan || naik nada || Menurut teks.
+quiz: Kejelasan pengucapan setiap kata disebut … || vokal || intonasi || ekspresi || rima || Unsur pembacaan.
+quiz: Tempo yang tepat untuk membaca puisi ini adalah … || pelan || sangat cepat || berteriak || datar tanpa jeda || Sesuai suasana rindu.
+quiz: Musik yang cocok untuk musikalisasi puisi ini adalah … || petikan gitar pelan || genderang keras || musik pesta || peluit || Mendukung suasana.
+task: Pilih satu puisi tentang daerah atau keluarga. Tulis tafsiran suasana dan amanatnya, beri tanda baca puisi, lalu rekam pembacaanmu atau musikalisasi bersama kelompok.
+disc: Mengapa tafsiran makna harus dilakukan sebelum memilih tempo, nada, dan musik pengiring puisi?
+pem: Puisi sedih tentang ibu dibacakan dengan suara keras, cepat, dan senyum lebar. Penonton justru tertawa. Apa yang tidak cocok dari pembacaan itu? || Panggung baca puisi || sky(#ffe9d6,#fff8f0) + sea(165) + person(200,178,.8,#e0425a) + heart(320,80,.6) + txt(200,40,"cocokkah suara dengan makna?",16,#14306e) + txt(200,215,"tafsirkan dulu, baru bacakan",14,#e0425a)
+lead: Karya sastra hidup ketika disajikan. Pembaca yang baik lebih dulu memahami, baru kemudian menyuarakan.
+sec: Menafsirkan karya || Baca karya beberapa kali, tentukan tema, suasana, dan amanat, lalu tandai larik yang menjadi puncak perasaan. Tafsiran ini menjadi dasar pembacaan. || Tema · suasana · amanat
+sec: Unsur pembacaan || Vokal yang jelas, intonasi yang sesuai makna, tempo yang tepat, jeda, ekspresi wajah, dan gerak seperlunya membuat pembacaan meyakinkan. || Vokal · intonasi · tempo · ekspresi
+sec: Tanda baca puisi || Tanda / untuk jeda pendek, // untuk jeda panjang, garis bawah untuk tekanan, dan panah naik atau turun untuk perubahan nada. || / jeda pendek, // jeda panjang
+sec: Musikalisasi || Puisi dapat dinyanyikan utuh, dibacakan dengan iringan, atau dipadukan bergantian. Musik harus mendukung suasana, bukan menenggelamkan kata. || Musik mendukung kata
+lkpd: Tafsir dan Tanda Baca Puisi || 80 menit || Baca puisi pilihan guru. Lengkapi tabel tafsir, beri tanda baca pada setiap larik, lalu berlatih membacakannya bersama pasangan. ;; Tabel tafsir: || Tafsir puisi sebelum dibacakan || Unsur;Tafsiranku;Cara membacakan / Tema;…;… / Suasana;…;… / Larik puncak;…;… / Amanat;…;… / Musik pengiring;…;…
+proj: Malam Apresiasi Sastra || Kelompok (4–5 orang) || Bagaimana menyajikan karya sastra daerah agar menyentuh penonton sekolah? || Penampilan pembacaan atau musikalisasi 4–5 menit beserta lembar tafsir karya dan rekaman videonya. || Pilih karya sastra. ;; Tafsirkan makna dan suasana. ;; Beri tanda baca dan rancang musik. ;; Berlatih bersama. ;; Tampil dalam malam apresiasi. || “Kata yang dihayati akan sampai ke hati pendengar.”
+game: Nada dan Makna || 🎼 || duel || Adu cepat mengenali tafsir, unsur pembacaan, dan tanda baca puisi. || Tafsir karya ;; Unsur pembacaan ;; Musikalisasi
+g1: Langkah pertama sebelum membaca puisi adalah … || menafsirkan makna || memilih kostum || memasang pengeras suara
+g1: Perasaan yang muncul dari puisi disebut … || suasana || rima || bait
+g1: Pesan dalam puisi disebut … || amanat || tempo || vokal
+g1: Larik dengan perasaan paling kuat disebut larik … || puncak || pembuka || sampiran
+g1: Puisi bersuasana sedih sebaiknya dibaca … || pelan || sangat cepat || berteriak
+g2: Kejelasan pengucapan kata disebut … || vokal || ekspresi || irama
+g2: Cepat lambatnya pembacaan disebut … || tempo || rima || diksi
+g2: Raut wajah saat membaca disebut … || ekspresi || vokal || jeda
+g2: Tanda / dalam puisi berarti … || jeda pendek || jeda panjang || berhenti total
+g2: Garis bawah pada kata menandai … || tekanan || jeda || salah ketik
+g3: Puisi yang disajikan dengan iringan musik disebut … || musikalisasi puisi || deklamasi tanpa suara || dramatisasi tari
+g3: Musik pengiring sebaiknya … || mendukung suasana || lebih keras dari suara || berganti-ganti acak
+g3: Untuk puisi rindu, iringan yang cocok adalah … || petikan gitar pelan || genderang perang || musik pesta
+g3: Kemampuan merasakan isi puisi disebut … || penghayatan || pelafalan || penulisan
+g3: Musik yang menenggelamkan suara pembaca membuat … || kata tidak terdengar || makna makin jelas || penonton fokus
+info: Membacakan Karya Sastra || 🔍:Tafsir:tema dan suasana ;; 🗣️:Vokal:jelas dan tepat ;; ⏸️:Jeda:/ dan // ;; 🎸:Musik:mendukung kata || Pahami, lalu suarakan
+flow: Menyajikan Puisi || io:Input: satu karya sastra ;; p:Tafsirkan tema dan suasana ;; p:Beri tanda baca dan rancang iringan ;; d:Apakah cara membaca cocok dengan suasana?|Ubah tempo dan nada ;; p:Berlatih dan tampil ;; io:Output: pembacaan yang menyentuh
+
+## 8
+meta: sem=2 | el=3 | emoji=🎭 | model=PjBL | mode=read | tp=F.3.2
+title: Naskah dan Pementasan Drama
+desc: Menganalisis unsur naskah drama, menulis naskah kelompok berlatar kehidupan daerah, lalu mementaskannya dengan persiapan yang terencana.
+tt: Naskah drama satu babak – perahu yang belum pulang
+mt: Petikan Naskah “Perahu yang Belum Pulang”
+text: PROLOG: Senja di sebuah kampung nelayan di Pulau Hiri. Angin bertiup kencang.¶(Ibu berdiri di ambang pintu, menatap laut, lalu menghela napas.)¶IBU: Sudah lewat magrib. Perahu ayahmu belum juga terlihat.¶RAHMA: (menggenggam tangan Ibu) Ayah nelayan yang berpengalaman, Bu. Ia pasti menepi dulu kalau ombak tinggi.¶Kalimat dalam kurung disebut [[petunjuk lakuan]], yaitu keterangan tentang gerak, ekspresi, atau suasana untuk pemain.¶Percakapan antartokoh disebut [[dialog]]. Melalui dialog, penonton mengenal watak tokoh: Ibu cemas, sedangkan Rahma tenang dan menguatkan.¶(Terdengar suara mesin perahu. Rahma berlari ke pantai.)¶RAHMA: Bu! Itu Ayah!¶EPILOG: Malam itu keluarga kecil itu belajar bahwa doa dan kesabaran sama kuatnya dengan ombak.¶Bagian akhir yang berisi pesan disebut [[epilog]].
+focus: Naskah drama = teks yang ditulis untuk dipentaskan, berisi dialog dan petunjuk lakuan ;; Petunjuk lakuan = keterangan dalam kurung tentang gerak, ekspresi, atau suasana ;; Epilog = bagian penutup drama yang berisi simpulan atau pesan
+fex: (Ibu berdiri di ambang pintu, menatap laut, lalu menghela napas.) ;; IBU: Sudah lewat magrib. ;; Malam itu keluarga kecil itu belajar …
+quiz: Kalimat dalam kurung pada naskah disebut … || petunjuk lakuan || dialog || prolog || epilog || Keterangan untuk pemain.
+quiz: Watak Rahma dalam petikan adalah … || tenang dan menguatkan || cemas || pemarah || acuh || Terlihat dari dialog.
+quiz: Latar tempat drama adalah … || kampung nelayan di Pulau Hiri || pasar kota || sekolah || pelabuhan Ambon || Menurut prolog.
+quiz: Konflik dalam petikan adalah … || perahu ayah belum pulang saat angin kencang || Rahma terlambat sekolah || Ibu kehilangan uang || pertengkaran tetangga || Inti ketegangan.
+quiz: Bagian penutup yang berisi pesan disebut … || epilog || prolog || dialog || babak || Menurut teks.
+task: Bersama kelompok, tulis naskah drama satu babak 8–10 menit berlatar kehidupan di Maluku Utara. Lengkapi dengan prolog, dialog, petunjuk lakuan, dan epilog, lalu pentaskan di depan kelas.
+disc: Mengapa petunjuk lakuan penting bagi pemain, padahal penonton tidak mendengarnya dibacakan?
+pem: Dalam latihan drama, semua pemain hafal dialog, tetapi mereka berdiri kaku menghadap satu arah dan berbicara dengan nada yang sama. Apa yang kurang dari penampilan itu? || Latihan drama di aula || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + house(200,172,.8,#ffffff,#c4473a) + person(120,178,.7,#e0425a) + person(200,178,.7,#2563c9) + person(280,178,.7,#2f7a42) + txt(200,40,"hafal saja cukup?",18,#14306e) + txt(200,215,"hidupkan tokohnya",14,#e0425a)
+lead: Naskah drama baru lengkap ketika dipentaskan. Penulis, sutradara, pemain, dan penata panggung bekerja untuk satu cerita.
+sec: Unsur naskah drama || Naskah drama memuat tokoh dan watak, latar, alur, konflik, dialog, petunjuk lakuan, serta amanat. Naskah dapat dibagi menjadi babak dan adegan. || Tokoh · konflik · dialog · lakuan
+sec: Struktur drama || Prolog membuka cerita, orientasi memperkenalkan tokoh, komplikasi memunculkan konflik, resolusi menyelesaikan masalah, dan epilog menutup dengan pesan. || Prolog → konflik → resolusi → epilog
+sec: Menulis naskah || Tentukan tema dan konflik, buat tokoh dengan watak yang jelas, tulis dialog yang hidup dan singkat, lalu tambahkan petunjuk lakuan seperlunya. || Konflik dahulu, dialog kemudian
+sec: Mementaskan drama || Bagi peran: sutradara, pemain, penata panggung, penata suara, dan penata rias. Lakukan latihan membaca naskah, latihan blok posisi, latihan lengkap, lalu gladi bersih. || Peran → latihan → gladi → pentas
+lkpd: Merancang Naskah Drama || 80 menit || Diskusikan tema dan konflik bersama kelompok. Lengkapi tabel rancangan, lalu tulis satu adegan lengkap dengan petunjuk lakuan. ;; Tabel rancangan: || Rancangan naskah drama satu babak || Unsur;Rancangan kelompok;Catatan pementasan / Tema;…;… / Tokoh dan watak;…;… / Latar;…;… / Konflik;…;… / Resolusi;…;… / Amanat;…;…
+proj: Pentas Drama Satu Babak || Kelompok (5–6 orang) || Bagaimana mementaskan drama satu babak yang mengangkat kehidupan di Maluku Utara dan menyentuh penonton? || Naskah drama dan pementasan 8–10 menit beserta jadwal latihan, pembagian peran, dan rekaman video. || Tentukan tema dan konflik. ;; Tulis naskah bersama. ;; Bagi peran dan tata panggung. ;; Berlatih sampai gladi bersih. ;; Pentaskan dan evaluasi. || “Panggung kecil pun dapat menampung kisah yang besar.”
+game: Lampu Panggung || 🎭 || escape || Keluar dari belakang panggung dengan menjawab soal unsur naskah, struktur drama, dan persiapan pentas. || Unsur naskah ;; Struktur drama ;; Pementasan
+g1: Teks yang ditulis untuk dipentaskan disebut … || naskah drama || cerpen || puisi
+g1: Percakapan antartokoh disebut … || dialog || monolog batin || prolog
+g1: Keterangan dalam kurung untuk pemain disebut … || petunjuk lakuan || amanat || judul
+g1: Pertentangan yang menggerakkan cerita disebut … || konflik || latar || babak
+g1: Bagian besar dalam naskah drama disebut … || babak || larik || bait
+g2: Bagian pembuka drama disebut … || prolog || epilog || resolusi
+g2: Penyelesaian masalah dalam drama disebut … || resolusi || komplikasi || orientasi
+g2: Bagian penutup yang berisi pesan disebut … || epilog || prolog || dialog
+g2: Munculnya masalah dalam drama disebut … || komplikasi || resolusi || epilog
+g2: Pengenalan tokoh dan latar disebut … || orientasi || resolusi || klimaks
+g3: Orang yang mengarahkan pementasan disebut … || sutradara || penonton || notulis
+g3: Latihan terakhir sebelum pentas disebut … || gladi bersih || latihan membaca || audisi
+g3: Mengatur posisi pemain di panggung disebut latihan … || blok || vokal || membaca
+g3: Petugas yang mengatur bunyi dan musik disebut penata … || suara || rias || busana
+g3: Pemain yang baik tidak hanya hafal dialog, tetapi juga … || menghayati watak || memunggungi penonton || berbicara datar
+info: Drama || 🧑‍🤝‍🧑:Tokoh:watak jelas ;; ⚡:Konflik:penggerak cerita ;; 💬:Dialog:hidup dan singkat ;; 🎬:Pentas:sutradara dan latihan || Tulis, latih, pentaskan
+flow: Dari Naskah ke Panggung || io:Input: tema dan konflik ;; p:Tulis naskah dengan petunjuk lakuan ;; p:Bagi peran dan berlatih ;; d:Apakah pemain sudah menghayati watak?|Ulangi latihan adegan ;; p:Gladi bersih dan pentas ;; io:Output: pementasan drama yang hidup
+
+## 9
+meta: sem=2 | el=3 | emoji=🔄 | model=DL | mode=read | tp=F.3.3
+title: Menulis Ulang dengan Sudut Pandang Baru
+desc: Membaca cerita rakyat dan cerpen, memilih tokoh lain sebagai pencerita, lalu menulis ulang cerita dengan sudut pandang baru tanpa mengubah inti peristiwa.
+tt: Penulisan ulang cerita rakyat Ternate
+mt: Jafar Sadik dan Bidadari Bungsu dari Dua Sudut Pandang
+text: Versi asli (sudut pandang orang ketiga):¶Jafar Sadik melihat tujuh bidadari mandi di sebuah telaga. Diam-diam ia menyembunyikan selendang bidadari bungsu. Ketika saudari-saudarinya terbang kembali ke kayangan, bidadari bungsu tertinggal dan akhirnya menikah dengan Jafar Sadik.¶Versi ini memakai sudut pandang [[orang ketiga]] karena pencerita berada di luar cerita dan menyebut tokoh dengan nama atau kata ganti ia.¶Versi baru (sudut pandang orang pertama, bidadari bungsu):¶Air telaga itu dingin dan jernih. Aku tertawa bersama kakak-kakakku sampai mereka satu per satu terbang. Ketika aku meraih selendangku, ia tidak ada di batu tempat aku meletakkannya. Hatiku berdebar.¶Dalam versi baru, kata ganti berubah menjadi [[aku]] dan pembaca dapat merasakan suasana batin tokoh.¶Mengubah cerita ke bentuk atau sudut pandang lain disebut [[alih wahana]]. Inti peristiwa tetap sama, tetapi cara bercerita berubah.
+focus: Sudut pandang = posisi pencerita dalam cerita ;; Sudut pandang orang pertama = pencerita ikut menjadi tokoh dan memakai kata ganti aku ;; Alih wahana = pengubahan karya ke bentuk, media, atau sudut pandang lain
+fex: Jafar Sadik melihat tujuh bidadari mandi di sebuah telaga ;; Aku meraih selendangku, ia tidak ada di batu ;; Hatiku berdebar
+quiz: Versi asli cerita memakai sudut pandang … || orang ketiga || orang pertama || orang kedua || campuran || Pencerita di luar cerita.
+quiz: Pencerita dalam versi baru adalah … || bidadari bungsu || Jafar Sadik || kakak bidadari || warga kampung || Memakai kata aku.
+quiz: Yang tetap sama dalam penulisan ulang adalah … || inti peristiwa || kata ganti || suasana batin || panjang kalimat || Peristiwa tidak berubah.
+quiz: Kalimat “Hatiku berdebar” menunjukkan … || suasana batin tokoh || latar tempat || amanat cerita || judul cerita || Perasaan pencerita.
+quiz: Mengubah cerita ke sudut pandang lain termasuk … || alih wahana || plagiarisme || ringkasan || parafrase data || Menurut teks.
+task: Pilih satu cerita rakyat atau cerpen. Tulis ulang satu bagian penting dari sudut pandang tokoh lain (400–500 kata) dengan menjaga inti peristiwa, lalu tulis catatan singkat tentang perubahan yang kamu buat.
+disc: Bagaimana perasaan pembaca terhadap seorang tokoh bisa berubah ketika cerita yang sama dituturkan dari sudut pandang tokoh itu sendiri?
+pem: Dalam cerita “Si Kancil Mencuri Timun”, pembaca biasanya memihak Kancil. Bagaimana kalau cerita itu dituturkan oleh Pak Tani yang kebunnya rusak? Apa yang berubah? || Kebun timun || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + tree(90,170,.7) + person(260,178,.8,#2f7a42) + house(330,172,.5,#ffffff,#c4473a) + txt(200,40,"siapa yang bercerita?",18,#14306e) + txt(200,215,"ganti pencerita, ganti rasa",14,#e0425a)
+lead: Satu peristiwa bisa terasa berbeda ketika diceritakan oleh tokoh yang berbeda. Penulisan ulang melatih empati dan kreativitas.
+sec: Jenis sudut pandang || Orang pertama pelaku utama (aku sebagai tokoh utama), orang pertama pelaku sampingan, orang ketiga serba tahu, dan orang ketiga terbatas. || Aku · ia · serba tahu
+sec: Memilih pencerita baru || Pilih tokoh yang suaranya jarang terdengar dalam versi asli, misalnya tokoh sampingan atau tokoh yang dianggap salah. Tanyakan: apa yang ia lihat, rasakan, dan ketahui? || Siapa yang belum bersuara?
+sec: Menjaga keutuhan cerita || Inti peristiwa, urutan kejadian penting, dan latar tetap dipertahankan. Yang berubah adalah kata ganti, pengetahuan pencerita, dan suasana batin. || Peristiwa tetap, suara berubah
+sec: Etika penulisan ulang || Sebutkan sumber cerita asli. Untuk cerita rakyat, hormati nilai budaya masyarakat pemiliknya dan jangan menjadikannya bahan olok-olok. || Hormati sumber
+lkpd: Mengubah Sudut Pandang || 80 menit || Baca cerita pilihan guru. Lengkapi tabel perubahan, lalu tulis ulang satu adegan dari sudut pandang tokoh lain. ;; Tabel perubahan: || Perbandingan versi asli dan versi baru || Unsur;Versi asli;Versi baru / Pencerita;…;… / Kata ganti;…;… / Yang diketahui pencerita;…;… / Suasana batin;…;… / Inti peristiwa;…;…
+proj: Buku Cerita Rakyat Seribu Suara || Kelompok (3–4 orang) || Bagaimana menghidupkan kembali cerita rakyat Maluku Utara melalui sudut pandang yang belum pernah didengar? || Kumpulan cerita rakyat yang ditulis ulang dari sudut pandang baru, lengkap dengan sumber cerita asli dan ilustrasi. || Kumpulkan cerita rakyat daerah. ;; Pilih tokoh pencerita baru. ;; Tulis ulang dan sunting. ;; Tambahkan ilustrasi. ;; Bacakan di depan kelas. || “Setiap tokoh menyimpan cerita versinya sendiri.”
+game: Ganti Pencerita || 🔄 || rocket || Luncurkan roket dengan menjawab soal jenis sudut pandang dan teknik penulisan ulang. || Jenis sudut pandang ;; Kata ganti ;; Menjaga inti cerita
+g1: Posisi pencerita dalam cerita disebut … || sudut pandang || latar || amanat
+g1: Pencerita yang memakai kata “aku” memakai sudut pandang orang … || pertama || ketiga || kedua
+g1: Pencerita yang menyebut tokoh dengan “ia” memakai sudut pandang orang … || ketiga || pertama || kedua
+g1: Pencerita yang mengetahui isi hati semua tokoh disebut … || serba tahu || terbatas || pelaku sampingan
+g1: Versi asli cerita Jafar Sadik dalam teks memakai sudut pandang orang … || ketiga || pertama || kedua
+g2: Dalam penulisan ulang, yang dipertahankan adalah … || inti peristiwa || kata ganti || pencerita
+g2: Yang berubah dalam penulisan ulang adalah … || suasana batin dan kata ganti || urutan peristiwa penting || latar utama
+g2: Pencerita orang pertama hanya mengetahui … || yang ia alami dan rasakan || isi hati semua tokoh || masa depan
+g2: Tokoh yang jarang bersuara cocok dijadikan … || pencerita baru || judul || latar
+g2: Mengubah karya ke bentuk lain disebut … || alih wahana || plagiarisme || sinopsis
+g3: Saat menulis ulang cerita rakyat, sumber asli harus … || disebutkan || disembunyikan || diganti nama
+g3: Cerita rakyat sebaiknya ditulis ulang dengan … || menghormati nilai budayanya || mengolok-olok || menghapus tokoh
+g3: “Hatiku berdebar” menunjukkan … || suasana batin || latar waktu || alur
+g3: Penulisan ulang dari sudut pandang lain melatih … || empati || hafalan || kecepatan mengetik
+g3: Tokoh Pak Tani dalam cerita Kancil cocok untuk sudut pandang … || pihak yang dirugikan || pencerita serba tahu || pembaca
+info: Sudut Pandang Baru || 👁️:Pencerita:siapa bercerita ;; 🔁:Kata ganti:aku atau ia ;; 💭:Batin:perasaan tokoh ;; 📌:Inti:peristiwa tetap || Peristiwa sama, suara baru
+flow: Menulis Ulang Cerita || io:Input: cerita rakyat atau cerpen ;; p:Pilih tokoh pencerita baru ;; p:Catat yang ia lihat dan rasakan ;; d:Apakah inti peristiwa tetap utuh?|Sesuaikan kembali urutan kejadian ;; p:Tulis dan sebutkan sumber asli ;; io:Output: cerita dengan sudut pandang baru
+
+## 10
+meta: sem=2 | el=3 | emoji=🔬 | model=PBL | mode=read | tp=F.3.4
+title: Karya Tulis Ilmiah Sederhana
+desc: Merumuskan masalah, mengumpulkan dan mengolah data dari penelitian kecil di sekolah, lalu menulis karya tulis ilmiah dengan bahasa baku dan sumber yang benar.
+tt: Karya tulis ilmiah – kebiasaan membaca siswa
+mt: Petikan Laporan “Kebiasaan Membaca Siswa Kelas XII”
+text: Judul: Kebiasaan Membaca Buku Nonpelajaran pada Siswa Kelas XII SMA Negeri 4 Kota Ternate.¶Rumusan masalah: Berapa lama rata-rata siswa Kelas XII membaca buku nonpelajaran dalam sepekan, dan apa faktor yang memengaruhinya?¶Bagian yang menjelaskan cara mengumpulkan dan mengolah data disebut [[metode penelitian]]. Penelitian ini memakai angket kepada 60 siswa Kelas XII yang dipilih secara acak dari enam kelas (data latihan).¶Hasil: sebanyak 25 siswa membaca kurang dari 1 jam per pekan, 23 siswa membaca 1–3 jam, dan 12 siswa membaca lebih dari 3 jam.¶Pembahasan mengaitkan hasil dengan teori. Hasil ini sejalan dengan teori yang dikutip penulis bahwa kebiasaan membaca dipengaruhi ketersediaan bahan bacaan.¶Karya tulis ilmiah memakai bahasa yang [[objektif]], yaitu berdasarkan data, bukan perasaan penulis.¶Setiap sumber yang dikutip dicantumkan dalam [[daftar pustaka]] dengan urutan nama penulis, tahun, judul, kota, dan penerbit.
+focus: Karya tulis ilmiah = tulisan yang menyajikan hasil penelitian secara sistematis dan objektif ;; Rumusan masalah = pertanyaan yang akan dijawab penelitian ;; Metode penelitian = cara mengumpulkan dan mengolah data
+fex: Penelitian ini memakai angket kepada 60 siswa ;; Berapa lama rata-rata siswa membaca buku nonpelajaran? ;; Hasil ini sejalan dengan teori …
+quiz: Bagian yang menjelaskan cara mengumpulkan data disebut … || metode penelitian || latar belakang || simpulan || daftar pustaka || Menurut teks.
+quiz: Jumlah responden penelitian adalah … || 60 siswa || 25 siswa || 23 siswa || 12 siswa || Jumlah angket.
+quiz: Persentase siswa yang membaca kurang dari 1 jam per pekan adalah sekitar … || 42 persen || 25 persen || 38 persen || 20 persen || 25 : 60.
+quiz: Bahasa karya tulis ilmiah bersifat … || objektif || emosional || gaul || berlebihan || Berdasarkan data.
+quiz: Urutan unsur daftar pustaka dalam teks dimulai dengan … || nama penulis || judul || penerbit || kota || Nama, tahun, judul.
+task: Bersama kelompok, rancang penelitian kecil di sekolah dengan satu rumusan masalah. Kumpulkan data dari minimal 30 responden, olah dalam tabel atau grafik, lalu tulis laporan dengan pendahuluan, metode, hasil, pembahasan, simpulan, dan daftar pustaka.
+disc: Mengapa simpulan penelitian di satu sekolah tidak boleh langsung diberlakukan untuk semua pelajar Indonesia?
+pem: Sebuah laporan menulis “Kami merasa siswa sekarang malas membaca” tanpa angka, sumber, atau cara mengumpulkan data. Bisakah laporan itu disebut karya ilmiah? Apa yang kurang? || Meja penelitian di perpustakaan || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + book(120,150,.7) + book(190,150,.7) + person(290,178,.7,#2563c9) + txt(200,40,"perasaan atau data?",18,#14306e) + txt(200,215,"masalah, metode, bukti",14,#e0425a)
+lead: Karya tulis ilmiah menjawab pertanyaan dengan data. Kejujuran dan ketelitian lebih penting daripada hasil yang mengesankan.
+sec: Sistematika || Karya tulis ilmiah sederhana memuat judul, pendahuluan (latar belakang, rumusan masalah, tujuan, manfaat), kajian teori, metode, hasil dan pembahasan, simpulan dan saran, serta daftar pustaka. || Pendahuluan → metode → hasil → simpulan
+sec: Merumuskan masalah || Rumusan masalah ditulis sebagai pertanyaan yang jelas, terbatas, dan dapat dijawab dengan data, misalnya tentang siapa, berapa, dan apa faktornya. || Jelas, terbatas, dapat diukur
+sec: Mengumpulkan dan mengolah data || Data dapat dikumpulkan melalui angket, wawancara, pengamatan, atau studi pustaka. Data diolah menjadi tabel, persentase, atau grafik sebelum dibahas. || Angket · wawancara · pengamatan
+sec: Kebahasaan ilmiah || Gunakan bahasa baku, kalimat efektif, istilah yang tepat, sudut pandang objektif, kutipan yang benar, dan daftar pustaka yang lengkap. || Baku, objektif, bersumber
+lkpd: Rancangan Penelitian Kelompok || 80 menit || Tentukan topik penelitian di sekolah. Lengkapi tabel rancangan, lalu buat draf angket berisi 8–10 pertanyaan. ;; Tabel rancangan: || Rancangan penelitian sederhana || Komponen;Rancangan kelompok;Catatan guru / Judul;…;… / Rumusan masalah;…;… / Tujuan;…;… / Responden;…;… / Teknik pengumpulan data;…;… / Cara mengolah data;…;…
+proj: Penelitian Kecil Warga Sekolah || Kelompok (3–4 orang) || Bagaimana penelitian kecil dapat memberi masukan nyata bagi sekolah? || Karya tulis ilmiah 6–8 halaman dengan data, tabel atau grafik, pembahasan, simpulan, saran, dan daftar pustaka. || Pilih masalah dan rumuskan pertanyaan. ;; Susun instrumen. ;; Kumpulkan dan olah data. ;; Tulis laporan. ;; Serahkan saran kepada pihak sekolah. || “Data yang jujur lebih berharga daripada simpulan yang indah.”
+game: Laboratorium Kata || 🔬 || escape || Keluar dari laboratorium dengan menjawab soal sistematika, metode, dan kebahasaan karya tulis ilmiah. || Sistematika ;; Metode dan data ;; Bahasa ilmiah
+g1: Pertanyaan yang akan dijawab penelitian disebut … || rumusan masalah || simpulan || saran
+g1: Latar belakang terdapat pada bagian … || pendahuluan || metode || daftar pustaka
+g1: Jawaban singkat atas rumusan masalah ada pada … || simpulan || judul || lampiran
+g1: Teori yang mendukung penelitian ditulis pada … || kajian teori || hasil || lampiran
+g1: Daftar sumber yang dikutip disebut … || daftar pustaka || daftar isi || daftar hadir
+g2: Daftar pertanyaan tertulis untuk responden disebut … || angket || naskah || notulen
+g2: Orang yang mengisi angket disebut … || responden || moderator || penyaji
+g2: Data 25 dari 60 siswa setara dengan sekitar … || 42 persen || 25 persen || 60 persen
+g2: Data angka sebaiknya disajikan dalam … || tabel atau grafik || pantun || dialog
+g2: Mengamati langsung kegiatan disebut teknik … || pengamatan || angket || studi pustaka
+g3: Bahasa karya tulis ilmiah harus … || baku dan objektif || gaul || emosional
+g3: Kalimat “Kami merasa siswa malas” bersifat … || subjektif || objektif || ilmiah
+g3: Mengutip tanpa menyebut sumber disebut … || plagiarisme || parafrase || sitasi
+g3: Simpulan penelitian di satu sekolah … || tidak boleh digeneralisasi berlebihan || berlaku untuk semua negara || tidak perlu data
+g3: Urutan daftar pustaka dimulai dengan … || nama penulis || penerbit || kota
+info: Karya Tulis Ilmiah || ❓:Masalah:pertanyaan jelas ;; 🧪:Metode:cara mengumpulkan data ;; 📈:Hasil:data dan pembahasan ;; 📚:Pustaka:sumber yang dikutip || Jujur, teliti, sistematis
+flow: Menulis Karya Ilmiah || io:Input: masalah di sekitar sekolah ;; p:Rumuskan pertanyaan dan tujuan ;; p:Kumpulkan dan olah data ;; d:Apakah data menjawab rumusan masalah?|Perbaiki instrumen dan ulangi ;; p:Tulis laporan dan daftar pustaka ;; io:Output: karya tulis ilmiah yang jujur
+
+## 11
+meta: sem=2 | el=3 | emoji=🎓 | model=DL | mode=read | tp=F.3.5
+title: Mempertahankan Hasil Penelitian
+desc: Memaparkan hasil penelitian dalam seminar kelas, menjawab pertanyaan dan sanggahan dengan data, serta mengakui keterbatasan penelitian dengan santun.
+tt: Seminar hasil penelitian – sesi tanya jawab
+mt: Petikan Seminar “Kebiasaan Membaca Siswa”
+text: MODERATOR: Terima kasih kepada penyaji. Sekarang kita masuk sesi tanya jawab.¶PENANYA: Kalian menyimpulkan bahwa letak perpustakaan memengaruhi kebiasaan membaca. Apakah tidak ada faktor lain, misalnya ponsel?¶PENYAJI: Terima kasih atas pertanyaannya. Dalam angket kami, 18 dari 60 responden memilih ponsel sebagai alasan jarang membaca, sedangkan 27 responden memilih letak perpustakaan. Jadi, letak perpustakaan adalah alasan yang paling banyak dipilih, tetapi ponsel juga berpengaruh (data latihan).¶Penyaji menjawab dengan [[data]], bukan dengan perasaan.¶PENANYA: Apakah hasil ini berlaku untuk semua sekolah di Ternate?¶PENYAJI: Belum. Responden kami hanya dari satu sekolah. Ini adalah [[keterbatasan penelitian]] kami, dan kami menyarankan penelitian lanjutan di sekolah lain.¶Pendapat yang membantah atau mempertanyakan hasil penelitian disebut [[sanggahan]]. Sanggahan dijawab dengan tenang, berdasarkan bukti, dan tanpa menyerang penanya.
+focus: Sanggahan = pendapat yang membantah atau mempertanyakan hasil penelitian ;; Keterbatasan penelitian = batas cakupan data dan metode yang diakui peneliti ;; Moderator = orang yang memimpin jalannya seminar dan sesi tanya jawab
+fex: Terima kasih atas pertanyaannya ;; 18 dari 60 responden memilih ponsel … ;; Responden kami hanya dari satu sekolah
+quiz: Penyaji menjawab pertanyaan tentang ponsel dengan … || data angket || perasaan pribadi || menyalahkan penanya || mengganti topik || Menurut teks.
+quiz: Jumlah responden yang memilih letak perpustakaan adalah … || 27 || 18 || 60 || 45 || Menurut jawaban penyaji.
+quiz: Pengakuan bahwa responden hanya dari satu sekolah disebut … || keterbatasan penelitian || simpulan || rumusan masalah || latar belakang || Batas cakupan.
+quiz: Orang yang memimpin sesi tanya jawab adalah … || moderator || penyaji || penanya || notulis || Menurut teks.
+quiz: Sikap yang tepat saat menerima sanggahan adalah … || tenang dan menjawab dengan bukti || marah || menyerang penanya || pura-pura tidak mendengar || Santun dan berdata.
+task: Paparkan hasil penelitian kelompokmu dalam seminar kelas selama 7–10 menit. Siapkan salindia, daftar kemungkinan pertanyaan beserta jawabannya, dan catat semua masukan untuk perbaikan laporan.
+disc: Mengapa mengakui keterbatasan penelitian justru membuat penyaji lebih dipercaya oleh audiens?
+pem: Saat seminar, penyaji ditanya mengapa respondennya hanya 20 orang. Ia menjawab, “Yang penting hasilnya sudah ada.” Apa yang seharusnya ia katakan? || Seminar hasil penelitian || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + house(200,172,.8,#ffffff,#14306e) + person(110,178,.8,#e0425a) + person(270,178,.6,#2563c9) + person(310,178,.6,#2f7a42) + txt(200,40,"membela atau menjelaskan?",16,#14306e) + txt(200,215,"jawab dengan data",14,#e0425a)
+lead: Mempertahankan hasil penelitian bukan berarti menang debat, tetapi menunjukkan bahwa simpulan didukung data dan metode yang jujur.
+sec: Memaparkan hasil || Paparan memuat latar dan masalah, metode, temuan utama dalam grafik sederhana, simpulan, dan keterbatasan. Satu salindia memuat satu gagasan. || Masalah → metode → temuan → simpulan
+sec: Jenis pertanyaan audiens || Ada pertanyaan klarifikasi (meminta penjelasan), sanggahan (mempertanyakan simpulan), dan saran (memberi masukan perbaikan). || Klarifikasi · sanggahan · saran
+sec: Menjawab dengan argumentasi || Ucapkan terima kasih, ulangi inti pertanyaan, jawab dengan data atau teori, akui bila ada keterbatasan, dan tawarkan tindak lanjut. || Terima kasih → data → akui → tindak lanjut
+sec: Peran dalam seminar || Moderator memimpin dan menjaga waktu, penyaji memaparkan dan menjawab, notulis mencatat pertanyaan dan jawaban, peserta bertanya dengan santun. || Moderator · penyaji · notulis · peserta
+lkpd: Simulasi Seminar Kelas || 80 menit || Kelompok menyiapkan paparan hasil penelitian. Lengkapi tabel prediksi pertanyaan, lalu lakukan simulasi tanya jawab bergantian. ;; Tabel prediksi: || Prediksi pertanyaan dan jawaban || Jenis pertanyaan;Contoh pertanyaan;Jawaban berdata / Klarifikasi;…;… / Sanggahan metode;…;… / Sanggahan simpulan;…;… / Saran;…;… / Keterbatasan;…;…
+proj: Seminar Hasil Penelitian Kelas || Kelompok (3–4 orang) || Bagaimana mempertahankan hasil penelitian di depan guru dan teman secara meyakinkan dan santun? || Paparan seminar 7–10 menit, notulen tanya jawab, dan laporan revisi berdasarkan masukan. || Susun salindia hasil. ;; Prediksi pertanyaan. ;; Latih paparan dan jawaban. ;; Ikuti seminar. ;; Revisi laporan dari masukan. || “Penelitian yang baik terbuka untuk diuji.”
+game: Kursi Penyaji || 🎓 || duel || Adu cepat memilih cara menjawab pertanyaan, sanggahan, dan saran dalam seminar. || Jenis pertanyaan ;; Menjawab dengan data ;; Peran seminar
+g1: Pertanyaan yang meminta penjelasan disebut pertanyaan … || klarifikasi || sanggahan || retoris
+g1: Pendapat yang mempertanyakan simpulan disebut … || sanggahan || saran || salam
+g1: Masukan untuk perbaikan disebut … || saran || sanggahan || simpulan
+g1: Satu salindia sebaiknya memuat … || satu gagasan || seluruh laporan || daftar hadir
+g1: Temuan utama sebaiknya ditampilkan dalam … || grafik sederhana || paragraf panjang || pantun
+g2: Langkah pertama menjawab pertanyaan adalah … || mengucapkan terima kasih || membantah || diam
+g2: Jawaban yang kuat didukung oleh … || data atau teori || perasaan || suara keras
+g2: Bila penelitian memiliki batas, penyaji … || mengakuinya || menyembunyikannya || menyalahkan responden
+g2: Menyarankan penelitian lanjutan termasuk … || tindak lanjut || sanggahan || klarifikasi
+g2: Menyerang pribadi penanya termasuk sikap … || tidak santun || ilmiah || objektif
+g3: Orang yang memimpin seminar disebut … || moderator || penyaji || notulis
+g3: Orang yang mencatat jalannya tanya jawab disebut … || notulis || moderator || penanya
+g3: Orang yang memaparkan hasil penelitian disebut … || penyaji || notulis || moderator
+g3: Menjaga waktu seminar adalah tugas … || moderator || peserta || notulis
+g3: Setelah seminar, laporan sebaiknya … || direvisi dari masukan || dibuang || tidak diubah
+info: Seminar Penelitian || 📊:Paparan:temuan utama ;; ❓:Pertanyaan:klarifikasi dan sanggahan ;; 🧾:Jawaban:data dan teori ;; 🤝:Sikap:santun dan terbuka || Terbuka untuk diuji
+flow: Menjawab Sanggahan || io:Input: pertanyaan atau sanggahan audiens ;; p:Ucapkan terima kasih dan ulangi inti pertanyaan ;; p:Jawab dengan data atau teori ;; d:Apakah ada keterbatasan yang perlu diakui?|Akui dan tawarkan tindak lanjut ;; p:Catat masukan untuk revisi ;; io:Output: jawaban yang logis dan santun
+
+## 12
+meta: sem=2 | el=3 | emoji=📢 | model=PjBL | mode=read | tp=F.3.6
+title: Publikasi Karya Bertanggung Jawab
+desc: Menyunting karya, memilih media publikasi yang tepat, memenuhi etika dan hak cipta, lalu memublikasikan karya dan menanggapi pembaca dengan santun.
+tt: Panduan publikasi – majalah digital kelas
+mt: Sebelum Menekan Tombol “Unggah”
+text: Kelas XII-2 akan menerbitkan majalah digital berisi esai, cerpen, foto, dan hasil penelitian siswa. Sebelum diunggah, tim redaksi memeriksa setiap karya.¶Langkah pertama adalah [[menyunting]]: memeriksa ejaan, kalimat, fakta, dan kesesuaian isi dengan sasaran pembaca.¶Foto teman hanya dimuat setelah teman itu memberi izin. Gambar dari internet dipakai hanya bila lisensinya mengizinkan dan sumbernya dicantumkan. Di Indonesia, perlindungan karya diatur dalam Undang-Undang Nomor 28 Tahun 2014 tentang [[Hak Cipta]].¶Tim juga memilih media: mading untuk warga sekolah, siaran radio sekolah untuk karya yang dibacakan, dan blog atau media sosial untuk menjangkau pembaca lebih luas. Media cetak, elektronik, dan digital memiliki kelebihan masing-masing.¶Setelah terbit, tim membaca tanggapan pembaca. Kritik yang membangun dijawab dengan terima kasih, sedangkan komentar kasar tidak dibalas dengan kasar.¶Sikap ini disebut publikasi yang [[bertanggung jawab]].
+focus: Publikasi = penyebarluasan karya kepada publik melalui media cetak, elektronik, atau digital ;; Hak cipta = hak eksklusif pencipta atas karyanya ;; Menyunting = memeriksa dan memperbaiki karya sebelum diterbitkan
+fex: Foto teman hanya dimuat setelah teman itu memberi izin ;; Gambar dari internet dipakai bila lisensinya mengizinkan ;; Kritik yang membangun dijawab dengan terima kasih
+quiz: Langkah pertama sebelum mengunggah karya adalah … || menyunting || membalas komentar || membeli iklan || menghapus sumber || Memeriksa karya.
+quiz: Foto teman boleh dimuat bila … || teman itu memberi izin || fotonya bagus || banyak yang menyukai || diambil diam-diam || Etika publikasi.
+quiz: Undang-undang yang mengatur hak cipta di Indonesia adalah … || UU Nomor 28 Tahun 2014 || UU Nomor 20 Tahun 2003 || UU Nomor 14 Tahun 2005 || UU Nomor 23 Tahun 2014 || Menurut teks.
+quiz: Media yang cocok untuk karya yang dibacakan adalah … || siaran radio sekolah || mading || buku cetak saja || spanduk || Media elektronik audio.
+quiz: Sikap yang tepat terhadap komentar kasar adalah … || tidak membalas dengan kasar || membalas lebih kasar || menyebarkan data pribadinya || menghapus semua karya || Bertanggung jawab.
+task: Pilih satu karya terbaikmu selama di SMA. Sunting karya itu, lengkapi sumber dan izin, pilih media publikasi yang sesuai, terbitkan, lalu catat dan tanggapi minimal lima tanggapan pembaca.
+disc: Mengapa karya yang ditulis untuk tujuan baik tetap bisa melanggar aturan bila memakai gambar atau musik orang lain tanpa izin?
+pem: Sebuah video kampanye sekolah viral, tetapi beberapa hari kemudian diturunkan karena memakai lagu populer tanpa izin dan menampilkan wajah siswa yang tidak setuju. Apa yang seharusnya dilakukan sebelum video diunggah? || Ruang redaksi sekolah || sky(#e8f3ff,#f9fcff) + ground(178,#d8e6b0) + house(200,172,.8,#ffffff,#c4473a) + flags(60) + person(130,178,.7,#2563c9) + person(270,178,.7,#e0425a) + txt(200,40,"viral atau bertanggung jawab?",16,#14306e) + txt(200,215,"izin, sumber, sunting",14,#e0425a)
+lead: Karya yang dipublikasikan dibaca banyak orang dan sulit ditarik kembali. Karena itu, publikasi memerlukan penyuntingan, izin, dan sikap yang bertanggung jawab.
+sec: Memilih media || Media cetak (mading, buletin, koran), elektronik (radio, televisi), dan digital (blog, majalah daring, media sosial). Pilih berdasarkan bentuk karya dan sasaran pembaca. || Cetak · elektronik · digital
+sec: Menyunting karya || Periksa ejaan dan tanda baca, kalimat efektif, ketepatan fakta dan data, serta kesesuaian bahasa dengan pembaca. Mintalah teman membaca sebelum terbit. || Ejaan · kalimat · fakta
+sec: Etika dan hak cipta || Minta izin orang yang ditampilkan, cantumkan sumber kutipan dan gambar, pakai karya berlisensi terbuka atau buatan sendiri, dan jangan menyebarkan data pribadi. || Izin · sumber · lisensi
+sec: Menanggapi pembaca || Pantau tanggapan, ucapkan terima kasih atas kritik yang membangun, perbaiki kesalahan dengan ralat, dan jangan membalas komentar kasar dengan kasar. || Terbuka dan santun
+lkpd: Daftar Periksa Sebelum Terbit || 80 menit || Siapkan satu karya yang akan dipublikasikan. Lengkapi daftar periksa bersama pasangan, lalu tentukan media dan sasaran pembacanya. ;; Daftar periksa: || Kesiapan publikasi karya || Aspek;Hasil pemeriksaan;Perbaikan / Ejaan dan kalimat;…;… / Ketepatan fakta;…;… / Sumber kutipan;…;… / Izin foto atau gambar;…;… / Media dan sasaran;…;…
+proj: Majalah Digital Kelas XII || Kelompok besar (seluruh kelas) || Bagaimana menerbitkan karya terbaik angkatan secara menarik dan bertanggung jawab? || Majalah digital berisi esai, cerpen, puisi, foto, dan ringkasan penelitian siswa, lengkap dengan susunan redaksi, sumber, dan izin. || Bentuk tim redaksi. ;; Kumpulkan dan sunting karya. ;; Periksa izin dan hak cipta. ;; Tata letak dan terbitkan. ;; Evaluasi tanggapan pembaca. || “Menerbitkan karya berarti siap bertanggung jawab atas setiap kata.”
+game: Redaksi Cerdas || 📢 || rocket || Luncurkan roket dengan menjawab soal media publikasi, penyuntingan, dan etika hak cipta. || Media publikasi ;; Penyuntingan ;; Etika dan hak cipta
+g1: Mading termasuk media … || cetak || elektronik || digital
+g1: Siaran radio termasuk media … || elektronik || cetak || tulisan tangan
+g1: Blog termasuk media … || digital || cetak || elektronik analog
+g1: Media dipilih berdasarkan bentuk karya dan … || sasaran pembaca || warna favorit || harga kertas
+g1: Penyebarluasan karya kepada publik disebut … || publikasi || penyuntingan || plagiarisme
+g2: Memeriksa ejaan sebelum terbit termasuk … || menyunting || mengunggah || membalas komentar
+g2: Pembetulan kesalahan setelah terbit disebut … || ralat || sanggahan || iklan
+g2: Data dalam karya harus diperiksa … || ketepatannya || warnanya || panjangnya saja
+g2: Membaca ulang oleh teman sebelum terbit berguna untuk … || menemukan kesalahan || memperlambat || menambah gosip
+g2: Bahasa karya disesuaikan dengan … || pembaca || penulis lain || mesin pencari saja
+g3: Foto orang lain dimuat setelah … || mendapat izin || mendapat banyak suka || diedit
+g3: Gambar dari internet boleh dipakai bila … || lisensinya mengizinkan dan sumber dicantumkan || gambarnya bagus || tidak ada yang tahu
+g3: Hak eksklusif pencipta atas karyanya disebut … || hak cipta || hak jawab || hak suara
+g3: Komentar kasar sebaiknya … || tidak dibalas dengan kasar || dibalas lebih kasar || disebarkan
+g3: Menyebarkan data pribadi orang lain termasuk … || melanggar etika || publikasi baik || penyuntingan
+info: Publikasi Bertanggung Jawab || ✂️:Sunting:ejaan dan fakta ;; 📰:Media:cetak, elektronik, digital ;; ©️:Hak cipta:izin dan sumber ;; 💬:Tanggapan:santun || Terbit dengan tanggung jawab
+flow: Memublikasikan Karya || io:Input: karya siap terbit ;; p:Sunting ejaan, kalimat, dan fakta ;; p:Lengkapi izin dan sumber ;; d:Apakah semua unsur aman dari pelanggaran hak cipta?|Ganti dengan karya berlisensi atau buatan sendiri ;; p:Pilih media dan terbitkan ;; io:Output: karya terbit yang bertanggung jawab
