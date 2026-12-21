@@ -1,0 +1,84 @@
+## 1
+C Statistik Sepak Bola Kelas XI | Saat kelas XI, tim sepak bola kelas mencatat data dua laga latihan. Data disajikan dalam tabel berikut. Guru ingin mengetahui kemampuan awal siswa membaca statistik permainan sebelum mengevaluasi strategi serangan. | Laga;Operan;Operan sampai;Tembakan tepat sasaran / 1;80;56;2 / 2;100;85;5
+P Ketepatan operan pada laga 2 adalah … || 85% || 100% || 70% || 15% || 85/100.
+K Pernyataan yang benar adalah … || *Ketepatan operan laga 1 adalah 70% || *Laga 2 menghasilkan lebih banyak tembakan tepat sasaran || *Ketepatan operan naik dari laga 1 ke laga 2 || Laga 1 lebih akurat daripada laga 2 || Laga 2 lebih sedikit operan || 56/80 = 70%.
+C Pengetahuan Awal Strategi | Guru menuliskan beberapa strategi serangan dan meminta kelompok menjelaskan maknanya. Jawaban kelompok disajikan dalam tabel berikut untuk diperiksa bersama sebelum mempelajari serangan balik dan penguasaan bola. | Strategi;Penjelasan kelompok / Serangan balik;menyerang cepat setelah merebut bola / Penguasaan bola;mengoper pendek untuk menjaga bola / Pertahanan zona;menyerang dengan umpan jauh
+P Penjelasan yang keliru adalah untuk strategi … || pertahanan zona || serangan balik || penguasaan bola || semuanya benar || Itu strategi bertahan.
+G Tentukan Benar atau Salah. || Serangan balik dilakukan sebelum lawan sempat kembali bertahan =B ;; Penguasaan bola selalu memakai umpan jauh =S || Operan pendek.
+## 2
+C Pukulan Bulu Tangkis | Guru meminta kelompok mencocokkan jenis pukulan bulu tangkis dengan ciri jatuhnya kok. Jawaban kelompok disajikan dalam tabel berikut. Guru ingin mengetahui pemahaman awal siswa sebelum mempelajari permainan ganda. | Pukulan;Ciri menurut kelompok / Lob;kok melambung tinggi ke belakang / Dropshot;kok jatuh tipis di dekat net / Smash;kok melambung pelan ke tengah
+P Ciri yang keliru adalah untuk pukulan … || smash || lob || dropshot || semuanya benar || Smash menukik keras.
+G Tentukan Benar atau Salah. || Dropshot jatuh tipis di dekat net =B ;; Lob dipakai untuk menukik tajam ke lantai lawan =S || Itu smash.
+C Poin Hilang Pasangan Ganda | Sepasang pemain ganda mencatat penyebab poin hilang dalam satu gim latihan. Data disajikan dalam grafik berikut. Guru ingin mengetahui kemampuan awal siswa membaca data reli. | G:bar|Penyebab poin hilang dalam satu gim|Salah posisi,Servis gagal,Pukulan keluar,Smash lawan|8,3,5,5|poin
+P Penyebab poin hilang terbanyak adalah … || salah posisi || servis gagal || pukulan keluar || smash lawan || 8 poin.
+G Tentukan Benar atau Salah. || Total poin hilang dalam gim itu adalah 21 =B ;; Servis gagal adalah penyebab terbesar =S || Hanya 3.
+## 3
+C Jarak Tolakan Awal | Lima siswa melakukan tolak peluru saat kelas XI. Jarak terbaik setiap siswa disajikan dalam grafik berikut. Guru ingin mengetahui kemampuan awal siswa membaca data jarak sebelum mempelajari analisis teknik. | G:bar|Jarak tolakan terbaik (meter)|Andi,Beni,Cici,Doni,Eka|6.5,7.2,5.8,6.9,6.1|meter
+P Selisih jarak terjauh dan terdekat adalah … || 1,4 meter || 7,2 meter || 0,7 meter || 1,1 meter || 7,2 − 5,8.
+G Tentukan Benar atau Salah. || Beni memiliki tolakan terjauh =B ;; Jarak Cici lebih jauh daripada Eka =S || 5,8 dan 6,1.
+C Teknik Dasar Tolak Peluru | Guru meminta kelompok menilai beberapa pernyataan tentang teknik tolak peluru. Penilaian kelompok disajikan dalam tabel berikut. Siswa diminta memeriksa penilaian yang keliru sebelum praktik. | Pernyataan;Penilaian kelompok / Peluru diletakkan di bahu dekat leher;benar / Peluru dilempar seperti melempar bola kasti;benar / Tolakan dilakukan dari dalam lingkaran;benar
+P Penilaian yang keliru adalah pernyataan … || peluru dilempar seperti melempar bola kasti || peluru diletakkan di bahu dekat leher || tolakan dilakukan dari dalam lingkaran || semuanya benar || Peluru ditolak.
+K Pernyataan yang benar adalah … || *Peluru ditolak, bukan dilempar || *Siku dijaga tinggi saat menolak || *Tenaga juga berasal dari kaki dan pinggul || Tenaga hanya dari lengan || Penolak keluar dari depan lingkaran || Teknik dasar.
+## 4
+C Gerak Senam yang Dikuasai | Guru mendata gerak senam lantai yang sudah dikuasai 36 siswa kelas XII. Hasilnya disajikan dalam grafik berikut. Guru memakai data ini untuk menentukan gerak yang perlu dilatih sebelum menyusun rangkaian. | G:bar|Banyak siswa yang menguasai gerak|Guling depan,Guling belakang,Sikap lilin,Meroda,Kayang|34,22,30,15,12|siswa
+P Gerak yang paling sedikit dikuasai siswa adalah … || kayang || meroda || guling belakang || sikap lilin || 12 siswa.
+G Tentukan Benar atau Salah. || Lebih dari separuh siswa menguasai guling belakang =B ;; Lebih dari separuh siswa menguasai meroda =S || 15 dari 36.
+C Hitungan Irama | Guru memutar musik dan meminta kelompok menentukan ketukan untuk gerak berirama. Jawaban kelompok disajikan dalam tabel berikut. Siswa diminta memeriksa pemahaman awal tentang hitungan dalam gerak berirama. | Pertanyaan;Jawaban kelompok / Hitungan yang umum dipakai;delapan / Pola gerak dimulai pada hitungan;satu / Gerak kelompok serempak jika;setiap anggota memakai hitungan berbeda
+P Jawaban yang keliru adalah tentang … || syarat gerak kelompok serempak || hitungan yang umum dipakai || hitungan awal pola gerak || semuanya benar || Hitungan harus sama.
+G Tentukan Benar atau Salah. || Gerak berirama biasanya memakai hitungan delapan =B ;; Setiap anggota sebaiknya memulai pada hitungan yang berbeda =S || Harus sama.
+## 5
+C Kemampuan Renang Siswa | Guru mendata kemampuan renang 40 siswa kelas XII melalui angket. Hasilnya disajikan dalam grafik berikut. Guru ingin mengetahui kemampuan awal siswa sebelum pembelajaran renang dan keselamatan air. | G:bar|Kemampuan renang 40 siswa|Belum bisa,Bisa mengapung,Renang 25 m,Renang lebih dari 50 m|8,10,14,8|siswa
+P Persentase siswa yang belum bisa berenang adalah … || 20% || 8% || 40% || 25% || 8/40.
+G Tentukan Benar atau Salah. || Lebih dari separuh siswa mampu berenang minimal 25 meter =B ;; Lebih dari separuh siswa belum bisa berenang =S || 22 dari 40 dan 8 dari 40.
+C Pengetahuan Keselamatan Air | Guru menanyakan tindakan saat menghadapi bahaya di air. Jawaban kelompok disajikan dalam tabel berikut. Guru ingin mengetahui pemahaman awal siswa tentang keselamatan di laut sebelum praktik. | Situasi;Jawaban kelompok / Teman tenggelam di kolam;langsung terjun tanpa alat / Melihat bendera merah di pantai;tidak berenang / Berenang di laut;memilih tempat yang diawasi
+P Jawaban yang kurang tepat adalah untuk situasi … || teman tenggelam di kolam || melihat bendera merah di pantai || berenang di laut || semuanya tepat || Raih atau lempar benda mengapung.
+G Tentukan Benar atau Salah. || Berenang di tempat yang diawasi lebih aman =B ;; Bendera merah di pantai berarti aman untuk berenang =S || Tanda bahaya.
+## 6
+C Pengalaman Sepak Takraw | Guru mendata pengalaman 36 siswa dengan permainan net yang dimainkan dengan kaki. Hasil pendataan disajikan dalam grafik berikut. Guru memakai data ini untuk merancang permainan sepak takraw yang dimodifikasi. | G:bar|Pengalaman siswa dengan sepak takraw|Belum pernah,Pernah menonton,Pernah bermain|15,13,8|siswa
+P Persentase siswa yang pernah bermain sepak takraw sekitar … || 22% || 8% || 36% || 42% || 8/36.
+G Tentukan Benar atau Salah. || Siswa yang belum pernah mengenal sepak takraw paling banyak =B ;; Lebih dari separuh siswa pernah bermain sepak takraw =S || Hanya 8.
+C Teknik dari Cabang Lain | Guru meminta kelompok menebak teknik dari cabang lain yang dapat dipakai di sepak takraw. Jawaban kelompok disajikan dalam tabel berikut. Siswa diminta memeriksa jawaban yang tidak sesuai aturan sepak takraw. | Teknik asal;Cabang asal;Dapat dipakai menurut kelompok / Menyepak dengan kaki bagian dalam;sepak bola;ya / Pola tiga sentuhan;bola voli;ya / Smash dengan tangan;bola voli;ya
+P Jawaban yang tidak sesuai aturan sepak takraw adalah … || smash dengan tangan || menyepak dengan kaki bagian dalam || pola tiga sentuhan || semuanya sesuai || Tangan tidak boleh.
+G Tentukan Benar atau Salah. || Pola tiga sentuhan dapat dipindahkan dari bola voli ke sepak takraw =B ;; Pemain sepak takraw boleh memukul bola dengan tangan =S || Dilarang.
+## 7
+C Pengalaman Kepanitiaan | Guru mendata pengalaman 36 siswa dalam kepanitiaan kegiatan olahraga. Hasilnya disajikan dalam grafik berikut. Guru ingin mengetahui kesiapan awal siswa sebelum mengelola turnamen sekolah. | G:bar|Pengalaman siswa dalam kegiatan olahraga|Hanya peserta,Pernah menjadi wasit,Pernah menjadi panitia|20,6,10|siswa
+P Persentase siswa yang pernah menjadi panitia sekitar … || 28% || 10% || 36% || 17% || 10/36.
+G Tentukan Benar atau Salah. || Sebagian besar siswa baru berpengalaman sebagai peserta =B ;; Pengalaman menjadi wasit paling banyak dimiliki siswa =S || Paling sedikit.
+C Peran dalam Turnamen | Guru meminta kelompok mencocokkan peran dalam turnamen dengan tugasnya. Jawaban kelompok disajikan dalam tabel berikut. Siswa diminta memeriksa pasangan yang keliru sebelum membentuk panitia. | Peran;Tugas menurut kelompok / Sekretaris jadwal;menyusun jadwal laga / Tim kesehatan;menangani cedera / Wasit;membantu tim kelasnya menang
+P Pasangan yang keliru adalah peran … || wasit || sekretaris jadwal || tim kesehatan || semuanya benar || Wasit harus netral.
+G Tentukan Benar atau Salah. || Aturan penyelesaian sengketa sebaiknya disepakati sebelum turnamen =B ;; Penonton berhak menentukan hasil sengketa =S || Dewan wasit.
+## 8
+C Partisipasi dalam Permainan | Pengamat mencatat banyak sentuhan bola lima pemain dalam permainan bola basket 10 menit. Data disajikan dalam grafik berikut. Guru ingin mengetahui kemampuan awal siswa menilai partisipasi pemain. | G:bar|Banyak sentuhan bola dalam 10 menit|Pemain A,Pemain B,Pemain C,Pemain D,Pemain E|18,14,2,0,11|sentuhan
+P Pemain yang belum terlibat sama sekali adalah … || pemain D || pemain C || pemain A || pemain E || 0 sentuhan.
+G Tentukan Benar atau Salah. || Partisipasi pemain dalam permainan ini belum merata =B ;; Semua pemain menyentuh bola minimal 5 kali =S || C dan D kurang.
+C Makna Inklusif | Guru menuliskan beberapa pendapat tentang permainan yang adil bagi semua. Penilaian kelompok disajikan dalam tabel berikut. Siswa diminta memeriksa pendapat yang kurang tepat sebelum memodifikasi permainan. | Pendapat;Penilaian kelompok / Permainan inklusif melibatkan semua teman;tepat / Teman yang kurang mahir sebaiknya menonton saja;tepat / Aturan boleh diubah agar semua dapat bermain;tepat
+P Pendapat yang kurang tepat adalah … || teman yang kurang mahir sebaiknya menonton saja || permainan inklusif melibatkan semua teman || aturan boleh diubah agar semua dapat bermain || semuanya tepat || Bertentangan dengan inklusif.
+G Tentukan Benar atau Salah. || Bola yang lebih ringan dapat menjadi modifikasi alat =B ;; Menertawakan teman yang gagal membantu permainan adil =S || Membuat enggan.
+## 9
+C Hasil Tes Kelincahan | Guru mencatat waktu lari bolak-balik 4 × 10 meter empat siswa saat kelas XI. Data disajikan dalam tabel berikut. Guru ingin mengetahui kemampuan awal siswa membaca hasil tes kebugaran keterampilan. | Siswa;Waktu (detik) / Farhan;11,8 / Gita;12,6 / Hadi;11,2 / Intan;13,0
+P Siswa paling lincah menurut data adalah … || Hadi || Intan || Farhan || Gita || Waktu tercepat.
+G Tentukan Benar atau Salah. || Pada tes ini waktu yang lebih kecil menunjukkan hasil lebih baik =B ;; Intan memiliki hasil terbaik karena waktunya terbesar =S || Terlama.
+C Komponen Kebugaran | Guru meminta kelompok mencocokkan komponen kebugaran dengan contoh gerak dalam olahraga. Jawaban kelompok disajikan dalam tabel berikut. Siswa diminta memeriksa pasangan yang keliru. | Contoh gerak;Komponen menurut kelompok / Berbalik arah cepat saat menggiring;kelincahan / Melompat tinggi untuk smash;daya ledak / Lari 2,4 km tanpa berhenti;kecepatan
+P Pasangan yang keliru adalah contoh … || lari 2,4 km tanpa berhenti || berbalik arah cepat saat menggiring || melompat tinggi untuk smash || semuanya benar || Itu daya tahan.
+G Tentukan Benar atau Salah. || Lompat tegak mengukur daya ledak tungkai =B ;; Kelincahan berarti kemampuan bertahan lama tanpa lelah =S || Itu daya tahan.
+## 10
+C Langkah Harian | Lima siswa mencatat rata-rata langkah harian selama satu pekan dengan aplikasi ponsel. Data disajikan dalam grafik berikut. Guru ingin mengetahui kemampuan awal siswa membaca data aktivitas harian. | G:bar|Rata-rata langkah harian|Joni,Kiki,Lala,Mira,Nino|3500,8200,6000,4500,9100|langkah
+P Siswa dengan langkah harian terbanyak adalah … || Nino || Kiki || Lala || Joni || 9.100 langkah.
+G Tentukan Benar atau Salah. || Selisih langkah Nino dan Joni adalah 5.600 =B ;; Mira lebih aktif daripada Lala =S || 4.500 dan 6.000.
+C Hambatan Berolahraga | Guru meminta kelompok menggolongkan hambatan berolahraga yang dialami siswa. Penggolongan kelompok disajikan dalam tabel berikut. Siswa diminta memeriksa penggolongan yang keliru. | Hambatan;Golongan menurut kelompok / Rasa malas;internal / Hujan setiap sore;internal / Tidak ada lapangan dekat rumah;eksternal
+P Penggolongan yang keliru adalah … || hujan setiap sore || rasa malas || tidak ada lapangan dekat rumah || semuanya benar || Hambatan eksternal.
+G Tentukan Benar atau Salah. || Kurang percaya diri termasuk hambatan internal =B ;; Cuaca termasuk hambatan internal =S || Eksternal.
+## 11
+C Survei Anonim Awal | Tim kesehatan menyurvei secara anonim 120 siswa tentang pengalaman ditawari rokok atau rokok elektrik. Hasilnya disajikan dalam grafik berikut. Guru ingin mengetahui gambaran awal sebelum menyusun kampanye. | G:bar|Pengalaman ditawari rokok atau rokok elektrik|Tidak pernah,Pernah dan menolak,Pernah dan ragu-ragu|84,24,12|siswa
+P Persentase siswa yang pernah ditawari adalah … || 30% || 24% || 70% || 12% || (24 + 12)/120.
+G Tentukan Benar atau Salah. || Sebagian besar siswa tidak pernah ditawari =B ;; Siswa yang ragu-ragu lebih banyak daripada yang menolak =S || 12 dan 24.
+C Pengetahuan Awal Zat Adiktif | Guru menuliskan beberapa pernyataan tentang rokok dan rokok elektrik. Penilaian kelompok disajikan dalam tabel berikut. Siswa diminta memeriksa penilaian yang keliru sebelum mempelajari advokasi. | Pernyataan;Penilaian kelompok / Rokok mengandung nikotin yang membuat ketagihan;benar / Rokok elektrik aman karena rasanya buah;benar / Merokok menurunkan daya tahan atlet;benar
+P Penilaian yang keliru adalah pernyataan … || rokok elektrik aman karena rasanya buah || rokok mengandung nikotin || merokok menurunkan daya tahan atlet || semuanya benar || Rasa tidak berarti aman.
+G Tentukan Benar atau Salah. || Rokok elektrik dapat mengandung nikotin =B ;; Rokok elektrik tidak mengandung zat berbahaya =S || Ada zat kimia lain.
+## 12
+C Cedera saat Olahraga | Tim UKS mencatat jenis cedera yang ditangani selama satu semester kegiatan olahraga. Data disajikan dalam grafik berikut. Guru ingin mengetahui gambaran awal sebelum mempelajari penanganan cedera. | G:bar|Jenis cedera yang ditangani UKS|Keseleo,Luka lecet,Kram otot,Dugaan patah tulang|14,10,6,1|kasus
+P Jenis cedera yang paling sering terjadi adalah … || keseleo || luka lecet || kram otot || dugaan patah tulang || 14 kasus.
+G Tentukan Benar atau Salah. || Total cedera yang ditangani adalah 31 kasus =B ;; Dugaan patah tulang adalah cedera yang paling sering =S || Hanya 1.
+C Pengetahuan Awal RICE | Guru meminta kelompok menjelaskan setiap huruf dalam RICE. Jawaban kelompok disajikan dalam tabel berikut. Siswa diminta memeriksa jawaban yang keliru sebelum praktik penanganan cedera. | Huruf;Makna menurut kelompok / R;istirahat / I;kompres dingin / C;kompres panas / E;tinggikan
+P Jawaban yang keliru adalah huruf … || C || R || I || E || C berarti balut tekan.
+K Pernyataan yang benar adalah … || *Keseleo baru tidak dipijat || *Kompres dingin dibungkus kain || *Bagian cedera ditinggikan || Keseleo baru langsung dipijat keras || Es ditempel langsung berjam-jam || Prinsip RICE.

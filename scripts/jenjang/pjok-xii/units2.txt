@@ -1,0 +1,252 @@
+## 7
+meta: sem=2 | el=2 | emoji=🏆 | model=Sport Education Model | mode=read | tp=F.2.2
+title: Memimpin dan Mengelola Turnamen Sekolah
+desc: Menjalankan peran panitia, wasit, dan kapten dalam turnamen olahraga sekolah, menilai keputusan yang adil saat terjadi perselisihan, serta mengevaluasi kepemimpinan dan kerja sama panitia dengan data pelaksanaan.
+tt: Laporan kegiatan – evaluasi panitia turnamen
+mt: Turnamen yang Hampir Ricuh
+text: OSIS SMA Negeri 4 Kota Ternate menyerahkan pengelolaan turnamen futsal antarkelas kepada siswa kelas XII. Tahun lalu, turnamen diwarnai 9 protes keras dan dua laga terlambat dimulai karena jadwal tidak jelas (data latihan).¶Tahun ini, [[panitia pelaksana]] membagi peran: ketua, sekretaris jadwal, koordinator wasit, pencatat skor, dan tim kesehatan. Sebelum turnamen, panitia menyusun aturan [[penyelesaian sengketa]]: hanya kapten yang boleh menyampaikan keberatan, keberatan ditulis di formulir, dan diputuskan oleh dewan wasit dalam 10 menit.¶Wasit siswa berlatih memakai isyarat yang sama dan menjelaskan keputusan dengan tenang. Ketua panitia mengadakan rapat singkat setiap pagi untuk membahas masalah hari sebelumnya.¶Hasilnya, protes keras turun menjadi 2, semua laga dimulai tepat waktu, dan 90% peserta menyatakan puas dalam angket.¶Dalam evaluasi akhir, panitia menyimpulkan bahwa [[kepemimpinan]] yang baik bukan hanya memberi perintah, tetapi juga membuat aturan yang jelas sejak awal, membagi tugas, dan mendengar masukan.
+focus: Panitia pelaksana = kelompok yang merencanakan dan menjalankan kegiatan ;; Penyelesaian sengketa = cara adil menyelesaikan perselisihan berdasarkan aturan yang disepakati ;; Kepemimpinan = kemampuan mengarahkan, membagi tugas, dan mendengar anggota
+fex: Protes keras turun dari 9 menjadi 2 ;; Semua laga dimulai tepat waktu ;; 90% peserta puas
+quiz: Masalah turnamen tahun lalu adalah … || banyak protes keras dan jadwal tidak jelas || bola futsal kurang || lapangan terlalu besar || wasit terlalu banyak || Menurut teks.
+quiz: Aturan penyelesaian sengketa tahun ini adalah … || hanya kapten menyampaikan keberatan tertulis yang diputuskan dewan wasit || semua pemain boleh memprotes langsung || penonton ikut memutuskan || keberatan diputuskan seminggu kemudian || Menurut teks.
+quiz: Banyak penurunan protes keras dibanding tahun lalu adalah … || 7 protes || 2 protes || 9 protes || 11 protes || 9 − 2.
+quiz: Kegiatan ketua panitia yang membantu memperbaiki masalah harian adalah … || rapat singkat setiap pagi || mengganti wasit setiap laga || menambah jumlah laga || menghapus angket || Menurut teks.
+quiz: Kesimpulan panitia tentang kepemimpinan adalah … || membuat aturan jelas, membagi tugas, dan mendengar masukan || hanya memberi perintah || mengerjakan semua tugas sendiri || menghindari rapat || Menurut teks.
+task: Bersama kelompok, rancang turnamen mini antarkelompok di kelas. Bagi peran panitia, susun jadwal dan aturan penyelesaian sengketa, jalankan turnamen, lalu evaluasi dengan data: ketepatan waktu, banyak protes, dan kepuasan peserta.
+disc: Mengapa aturan penyelesaian sengketa sebaiknya disepakati sebelum turnamen dimulai, bukan setelah terjadi masalah?
+pem: Di tengah turnamen yang kamu pimpin, dua kapten bertengkar tentang gol yang dianggap tidak sah, dan penonton mulai ikut berteriak. Apa yang akan kamu lakukan sebagai ketua panitia agar keputusan adil dan turnamen tetap berjalan? || Meja panitia turnamen || sky(#fef9c3,#fffef3) + ground(180,#84cc16) + person(120,178,.75,#1d4ed8) + person(200,178,.8,#ca8a04) + person(280,178,.75,#dc2626) + flags(80) + txt(200,40,"aturan jelas sejak awal",18,#14306e) + txt(200,215,"adil, tenang, tepat waktu",14,#a16207)
+lead: Memimpin turnamen melatih kepemimpinan, kerja sama, dan keadilan. Aturan yang jelas dan pembagian tugas yang rapi mencegah banyak masalah.
+sec: Peran dalam turnamen || Ketua memimpin, sekretaris mengatur jadwal, koordinator wasit menyiapkan wasit, pencatat mengelola skor, dan tim kesehatan siaga. Setiap peran memiliki tugas tertulis. || Tugas jelas, kerja rapi
+sec: Wasit yang adil || Wasit memakai isyarat yang sama, berada dekat bola, dan menjelaskan keputusan dengan tenang. Keputusan diambil berdasarkan aturan, bukan tekanan penonton. || Aturan di atas tekanan
+sec: Menyelesaikan sengketa || Keberatan disampaikan kapten secara tertulis dan diputuskan oleh dewan wasit dalam waktu tertentu. Semua pihak menerima keputusan akhir. || Tertulis, cepat, final
+sec: Mengevaluasi kepemimpinan || Data ketepatan waktu, banyak protes, dan angket kepuasan dipakai untuk menilai kerja panitia dan menyusun perbaikan untuk turnamen berikutnya. || Ukur dengan data
+lkpd: Evaluasi Panitia Turnamen || 90 menit || Kelompok menjalankan turnamen mini dan mencatat data pelaksanaan setiap laga, lalu menyusun evaluasi kepemimpinan dan rencana perbaikan. ;; Tabel data pelaksanaan: || Ketepatan waktu, protes, dan kepuasan || Laga;Mulai tepat waktu?;Banyak protes;Cara menyelesaikan;Kepuasan peserta (1–4) / 1;…;…;…;… / 2;…;…;…;… / 3;…;…;…;…
+proj: Turnamen Kelas Dikelola Siswa || Panitia (6–8 orang) || Bagaimana mengelola turnamen olahraga sekolah yang tepat waktu, adil, dan memuaskan peserta? || Buku pedoman turnamen, data pelaksanaan, hasil angket, dan laporan evaluasi panitia. || Bentuk panitia dan bagi tugas. ;; Susun jadwal dan aturan sengketa. ;; Latih wasit dengan isyarat yang sama. ;; Jalankan turnamen dan catat data. ;; Evaluasi dan presentasikan laporan. || “Pemimpin yang baik menyiapkan aturan sebelum masalah datang.”
+game: Panitia Hebat || 🏆 || rocket || Luncurkan roket dengan menjawab soal peran panitia, wasit, dan penyelesaian sengketa. || Peran panitia ;; Wasit dan aturan ;; Evaluasi kegiatan
+g1: Orang yang memimpin panitia disebut … || ketua || pencatat || penonton
+g1: Peran yang mengatur jadwal laga adalah … || sekretaris jadwal || tim kesehatan || kapten
+g1: Peran yang siaga menangani cedera adalah … || tim kesehatan || koordinator wasit || pencatat skor
+g1: Wasit memimpin pertandingan berdasarkan … || aturan || teriakan penonton || keinginan kapten
+g1: Peran yang mencatat skor setiap laga adalah … || pencatat skor || ketua || penonton
+g2: Keberatan dalam turnamen sebaiknya disampaikan oleh … || kapten || semua pemain bersamaan || penonton
+g2: Aturan sengketa sebaiknya disepakati … || sebelum turnamen || setelah ada masalah || setelah final
+g2: Wasit yang adil menjelaskan keputusan dengan … || tenang || marah || diam tanpa isyarat
+g2: Rapat singkat setiap pagi berguna untuk … || membahas masalah hari sebelumnya || mengganti juara || menambah protes
+g2: Isyarat wasit yang sama membuat … || keputusan mudah dipahami || permainan makin kacau || protes bertambah
+g3: Protes turun dari 9 ke 2. Persentase penurunannya sekitar … || 78% || 7% || 22%
+g3: 18 dari 20 peserta puas. Persentasenya … || 90% || 18% || 80%
+g3: Laga sering terlambat. Perbaikan yang tepat … || jadwal tertulis dan pengingat || menambah laga || menghapus jadwal
+g3: Data yang tepat menilai kerja panitia adalah … || ketepatan waktu, protes, dan kepuasan || warna seragam panitia || jumlah spanduk
+g3: Penonton menekan wasit. Sikap wasit yang tepat … || tetap memutuskan sesuai aturan || mengikuti suara terbanyak || menghentikan turnamen
+info: Turnamen Adil || 👑:Ketua:memimpin rapat ;; 🗓️:Jadwal:tertulis ;; 🧑‍⚖️:Wasit:isyarat sama ;; 📝:Sengketa:tertulis, final || Aturan jelas sejak awal
+flow: Menyelesaikan Sengketa Turnamen || io:Input: keberatan dari kapten tim ;; p:Terima keberatan secara tertulis ;; p:Dewan wasit memeriksa aturan dan kejadian ;; d:Apakah keputusan wasit sesuai aturan?|Pertahankan keputusan dan jelaskan kepada kedua tim ;; p:Perbaiki keputusan sesuai aturan dan umumkan ;; io:Output: keputusan final yang diterima semua pihak
+## 8
+meta: sem=2 | el=2 | emoji=🫶 | model=Cooperative Learning | mode=read | tp=F.2.3
+title: Permainan Inklusif dan Fair Play
+desc: Mengamati partisipasi teman dengan kemampuan berbeda, memodifikasi aturan, alat, dan lapangan agar semua dapat ikut bermain, serta merefleksikan pengaruh perilaku etis terhadap kelompok.
+tt: Refleksi – catatan partisipasi permainan inklusif
+mt: Bola yang Tidak Pernah Sampai
+text: Dalam permainan bola basket di kelas XII-6, pengamat mencatat bahwa dari 10 pemain, 3 pemain tidak pernah menyentuh bola selama 10 menit. Mereka adalah siswa yang belum percaya diri dan seorang siswa yang baru pulih dari cedera kaki (data latihan).¶Guru mengajak kelas memikirkan [[inklusif]], yaitu permainan yang terbuka dan melibatkan semua orang apa pun kemampuannya. Kelas lalu melakukan [[modifikasi permainan]]: setiap pemain wajib menyentuh bola sebelum tim boleh menembak, ring tambahan yang lebih rendah boleh dipakai, dan pemain yang sedang pulih boleh bermain di zona tanpa perebutan bola.¶Setelah modifikasi, semua pemain menyentuh bola minimal 4 kali dan angket menunjukkan rasa senang naik dari rata-rata 2,6 menjadi 3,7 pada skala 1–4.¶Kelas juga membahas [[perilaku etis]]. Menertawakan teman yang gagal membuat teman enggan mencoba, sedangkan tepuk tangan dan kata semangat membuat semua lebih berani.¶Mereka menyimpulkan bahwa fair play tidak hanya berarti mematuhi aturan, tetapi juga memastikan setiap orang mendapat kesempatan yang adil untuk bergerak dan berkembang.
+focus: Inklusif = terbuka dan melibatkan semua orang apa pun kemampuannya ;; Modifikasi permainan = perubahan aturan, alat, atau lapangan agar permainan sesuai kebutuhan pemain ;; Perilaku etis = tindakan yang sesuai nilai kejujuran, hormat, dan kepedulian
+fex: 3 dari 10 pemain tidak pernah menyentuh bola ;; Semua menyentuh bola minimal 4 kali ;; Rasa senang naik dari 2,6 ke 3,7
+quiz: Banyak pemain yang tidak pernah menyentuh bola sebelum modifikasi adalah … || 3 pemain || 10 pemain || 4 pemain || 7 pemain || Menurut teks.
+quiz: Contoh modifikasi aturan dalam teks adalah … || setiap pemain wajib menyentuh bola sebelum menembak || hanya pemain terbaik boleh menembak || waktu bermain dikurangi menjadi 1 menit || pemain lemah dikeluarkan || Menurut teks.
+quiz: Kenaikan rata-rata rasa senang adalah … || 1,1 || 3,7 || 2,6 || 0,9 || 3,7 − 2,6.
+quiz: Perilaku yang membuat teman enggan mencoba adalah … || menertawakan teman yang gagal || bertepuk tangan || memberi kata semangat || mengoper kepada teman || Menurut teks.
+quiz: Makna fair play menurut kesimpulan kelas adalah … || mematuhi aturan dan memberi setiap orang kesempatan yang adil || menang dengan cara apa pun || hanya pemain terbaik yang bermain || tidak perlu aturan || Menurut teks.
+task: Amati satu permainan di kelasmu dan catat berapa kali setiap pemain menyentuh bola. Usulkan satu modifikasi aturan atau alat agar semua terlibat, uji dalam permainan berikutnya, lalu bandingkan datanya dan tulis refleksi.
+disc: Apakah memodifikasi aturan agar semua dapat bermain membuat permainan menjadi kurang kompetitif? Jelaskan pendapatmu dengan alasan.
+pem: Di kelasmu ada teman yang selalu menjadi pilihan terakhir saat pembagian tim dan jarang mendapat bola. Modifikasi apa yang akan kamu usulkan, dan bagaimana kamu mengukur apakah usulanmu berhasil? || Lapangan permainan bersama || sky(#ecfeff,#f7feff) + ground(180,#5eead4) + person(110,178,.7,#0f766e) + person(200,178,.7,#f97316) + person(290,178,.7,#0f766e) + heart(200,95,.9,#f97316) + txt(200,40,"semua bermain, semua berkembang",17,#14306e) + txt(200,215,"ubah aturan, rangkul teman",14,#0f766e)
+lead: Permainan yang adil memberi kesempatan kepada semua orang. Modifikasi aturan dan perilaku etis membuat setiap teman berani bergerak.
+sec: Makna inklusif || Inklusif berarti setiap teman, apa pun kemampuan, kondisi tubuh, atau rasa percaya dirinya, dapat ikut bermain dengan aman dan merasa dihargai. || Semua dapat ikut
+sec: Cara memodifikasi permainan || Modifikasi dapat berupa aturan (wajib menyentuh bola), alat (bola lebih ringan, ring lebih rendah), lapangan (zona khusus), atau jumlah pemain. || Aturan, alat, lapangan
+sec: Mengamati partisipasi || Hitung sentuhan bola, waktu bergerak, dan rasa senang setiap pemain. Data membantu menemukan teman yang belum terlibat. || Data menunjukkan siapa tertinggal
+sec: Perilaku etis dan refleksi || Kata semangat, kesabaran, dan kesediaan mengoper kepada teman memperkuat kelompok. Refleksi dilakukan dengan membandingkan data sebelum dan sesudah modifikasi. || Semangati, bukan menertawakan
+lkpd: Catatan Partisipasi Bermain || 90 menit || Kelompok mengamati satu permainan, mencatat sentuhan bola setiap pemain, mengusulkan modifikasi, lalu mengamati ulang setelah modifikasi. ;; Tabel partisipasi: || Sentuhan bola sebelum dan sesudah modifikasi || Pemain;Sentuhan sebelum;Sentuhan sesudah;Rasa senang (1–4) / 1;…;…;… / 2;…;…;… / 3;…;…;…
+proj: Pekan Olahraga Semua Bisa || Kelompok (5–6 orang) || Bagaimana merancang permainan yang membuat semua warga kelas, termasuk yang kemampuannya berbeda, dapat ikut bermain dengan senang dan aman? || Panduan permainan inklusif, data partisipasi sebelum-sesudah, dan video kegiatan. || Amati partisipasi awal. ;; Wawancarai teman tentang hambatan bermain. ;; Rancang modifikasi aturan dan alat. ;; Uji permainan dan catat data. ;; Presentasikan panduan permainan. || “Permainan terbaik adalah yang membuat semua orang ikut tersenyum.”
+game: Semua Bisa || 🫶 || duel || Adu cepat menjawab soal inklusivitas, modifikasi permainan, dan perilaku etis. || Makna inklusif ;; Bentuk modifikasi ;; Menilai partisipasi
+g1: Permainan yang melibatkan semua orang disebut … || inklusif || eksklusif || kompetitif saja
+g1: Bola yang lebih ringan termasuk modifikasi … || alat || aturan || waktu
+g1: Ring yang lebih rendah termasuk modifikasi … || alat || lapangan || skor
+g1: Zona khusus tanpa perebutan bola termasuk modifikasi … || lapangan || alat || seragam
+g1: Bertepuk tangan saat teman mencoba termasuk perilaku … || etis || curang || pasif
+g2: Aturan wajib menyentuh bola sebelum menembak bertujuan … || melibatkan semua pemain || memperlambat permainan saja || menghukum pemain
+g2: Teman yang baru pulih dari cedera sebaiknya … || bermain di zona aman sesuai kemampuannya || dipaksa ikut berebut bola || dilarang ikut sama sekali
+g2: Menertawakan teman yang gagal membuat … || teman enggan mencoba || teman makin berani || permainan makin adil
+g2: Data yang menunjukkan teman belum terlibat adalah … || banyak sentuhan bola || tinggi badan || warna kaus
+g2: Fair play dalam permainan inklusif berarti … || setiap orang mendapat kesempatan adil || pemain terbaik selalu menguasai bola || aturan boleh dilanggar
+g3: 3 dari 10 pemain tidak menyentuh bola. Persentasenya … || 30% || 3% || 70%
+g3: Rasa senang naik dari 2,6 ke 3,7. Kenaikannya … || 1,1 || 6,3 || 0,9
+g3: Modifikasi dinilai berhasil jika … || partisipasi dan rasa senang meningkat || hanya satu tim menang || pemain makin sedikit
+g3: Seorang pemain selalu dipilih terakhir. Langkah tepat … || membentuk tim secara acak dan seimbang || membiarkan saja || menjadikannya penonton
+g3: Permainan tetap menantang setelah modifikasi jika … || aturan disesuaikan tanpa menghapus tujuan permainan || semua aturan dihapus || skor tidak dihitung sama sekali
+info: Permainan Inklusif || 🫶:Inklusif:semua ikut ;; 🛠️:Modifikasi:aturan, alat, lapangan ;; 🔢:Data:sentuhan bola ;; 👏:Etis:semangati teman || Semua bermain, semua berkembang
+flow: Merancang Permainan Inklusif || io:Input: catatan partisipasi setiap pemain ;; p:Temukan pemain yang jarang terlibat ;; p:Rancang modifikasi aturan, alat, atau lapangan ;; d:Apakah semua pemain sudah terlibat?|Ubah atau tambah modifikasi ;; p:Pertahankan modifikasi dan jaga perilaku etis ;; io:Output: permainan yang adil dan menyenangkan bagi semua
+## 9
+meta: sem=2 | el=3 | emoji=⚡ | model=Project Based Learning | mode=read | tp=F.3.1
+title: Kebugaran Terkait Keterampilan
+desc: Melakukan tes kelincahan, kecepatan, dan daya ledak, menjalankan latihan selama beberapa pekan, serta mengevaluasi dampaknya terhadap kinerja olahraga dan kesehatan.
+tt: Laporan evaluasi – tes kebugaran terkait keterampilan
+mt: Lebih Lincah di Lapangan
+text: Tim futsal kelas XII-2 sering kalah cepat saat berebut bola. Guru mengajak mereka mengukur [[kebugaran terkait keterampilan]]: kelincahan, kecepatan, daya ledak, koordinasi, keseimbangan, dan waktu reaksi.¶Tes awal memakai lari bolak-balik 4 × 10 meter untuk [[kelincahan]], lari 30 meter untuk kecepatan, dan lompat tegak untuk [[daya ledak]]. Rata-rata tim: lari bolak-balik 12,4 detik, lari 30 meter 5,1 detik, dan lompat tegak 38 cm (data latihan).¶Selama enam pekan, tim berlatih dua kali seminggu: tangga kelincahan, lari cepat jarak pendek, dan lompatan berulang. Mereka selalu memulai dengan pemanasan dan diakhiri pendinginan.¶Tes akhir menunjukkan lari bolak-balik menjadi 11,6 detik, lari 30 meter menjadi 4,8 detik, dan lompat tegak menjadi 44 cm. Pemain juga merasa lebih percaya diri dan jarang tergelincir saat berbalik arah.¶Tim menyimpulkan bahwa latihan yang teratur dan sesuai kebutuhan cabang olahraga meningkatkan kinerja, sekaligus membantu mencegah cedera karena gerak lebih terkendali.
+focus: Kelincahan = kemampuan mengubah arah dengan cepat tanpa kehilangan keseimbangan ;; Daya ledak = kemampuan mengerahkan tenaga besar dalam waktu singkat ;; Kebugaran terkait keterampilan = komponen kebugaran yang mendukung kinerja olahraga
+fex: Lari bolak-balik 12,4 → 11,6 detik ;; Lari 30 m 5,1 → 4,8 detik ;; Lompat tegak 38 → 44 cm
+quiz: Tes yang dipakai untuk mengukur kelincahan adalah … || lari bolak-balik 4 × 10 meter || lompat tegak || lari 30 meter || duduk raih || Menurut teks.
+quiz: Tes lompat tegak mengukur … || daya ledak || kelenturan || daya tahan jantung || keseimbangan saja || Menurut teks.
+quiz: Penurunan waktu lari bolak-balik adalah … || 0,8 detik || 11,6 detik || 1,2 detik || 0,3 detik || 12,4 − 11,6.
+quiz: Kenaikan lompat tegak adalah … || 6 cm || 44 cm || 38 cm || 4 cm || 44 − 38.
+quiz: Manfaat lain latihan menurut teks adalah … || lebih percaya diri dan jarang tergelincir saat berbalik arah || tidak perlu pemanasan || berat badan pasti turun || nilai rapor otomatis naik || Menurut teks.
+task: Lakukan tes lari bolak-balik 4 × 10 meter dan lompat tegak. Pilih satu latihan kelincahan atau daya ledak, lakukan dua kali seminggu selama tiga pekan dengan pemanasan dan pendinginan, lalu ulangi tes dan hitung perubahannya.
+disc: Mengapa pemain futsal, bulu tangkis, dan bola basket sangat membutuhkan kelincahan? Berikan contoh gerak dalam permainan.
+pem: Kamu sering kalah cepat saat berebut bola dan mudah tergelincir saat berbalik arah. Komponen kebugaran apa yang perlu kamu ukur dan latih, dan bagaimana membuktikan latihanmu berhasil? || Tangga kelincahan di lapangan || sky(#fefce8,#fffef5) + ground(180,#facc15) + person(140,178,.8,#ca8a04) + starrow(260,100,1,true,1.1) + txt(200,40,"lincah, cepat, bertenaga",18,#14306e) + txt(200,215,"ukur sebelum dan sesudah",14,#a16207)
+lead: Kebugaran terkait keterampilan membuat gerak olahraga lebih cepat, lincah, dan terkendali. Tes sebelum dan sesudah membuktikan dampak latihan.
+sec: Komponen kebugaran keterampilan || Kelincahan, kecepatan, daya ledak, koordinasi, keseimbangan, dan waktu reaksi mendukung kinerja dalam berbagai cabang olahraga. || Enam komponen
+sec: Tes kebugaran keterampilan || Lari bolak-balik 4 × 10 meter mengukur kelincahan, lari 30 meter mengukur kecepatan, dan lompat tegak mengukur daya ledak tungkai. || Pilih tes sesuai komponen
+sec: Latihan yang sesuai || Tangga kelincahan, lari cepat jarak pendek, dan lompatan berulang dilakukan bertahap dengan istirahat cukup. Pemanasan dan pendinginan wajib dilakukan. || Bertahap dan aman
+sec: Menilai dampak latihan || Bandingkan hasil tes awal dan akhir, hitung perubahannya, dan hubungkan dengan kinerja di lapangan serta rasa percaya diri. || Angka dan rasa di lapangan
+lkpd: Tes Kebugaran Keterampilan || 90 menit || Setiap anggota melakukan tiga tes. Pencatat mengisi tabel, lalu kelompok menentukan komponen terlemah dan menyusun latihan tiga pekan. ;; Tabel hasil tes: || Hasil tes awal dan akhir || Tes;Komponen;Hasil awal;Hasil akhir;Perubahan / Lari bolak-balik 4 × 10 m;kelincahan;…;…;… / Lari 30 m;kecepatan;…;…;… / Lompat tegak;daya ledak;…;…;…
+proj: Program Latihan Cabang Pilihan || Kelompok (4–5 orang) || Program latihan kebugaran keterampilan seperti apa yang paling meningkatkan kinerja kelompok dalam cabang olahraga pilihan kami? || Program latihan enam pekan, data tes awal dan akhir, grafik perubahan, dan refleksi kinerja di lapangan. || Pilih cabang olahraga dan komponen yang dibutuhkan. ;; Lakukan tes awal. ;; Jalankan program enam pekan. ;; Lakukan tes akhir dan buat grafik. ;; Presentasikan dampaknya. || “Gerak yang cepat lahir dari latihan yang tepat.”
+game: Kilat Lincah || ⚡ || escape || Buka pintu demi pintu dengan menjawab soal komponen, tes, dan dampak latihan kebugaran keterampilan. || Komponen kebugaran ;; Tes yang tepat ;; Menilai dampak
+g1: Kemampuan mengubah arah dengan cepat disebut … || kelincahan || kelenturan || daya tahan
+g1: Kemampuan mengerahkan tenaga besar dalam waktu singkat disebut … || daya ledak || keseimbangan || kelenturan
+g1: Kemampuan bereaksi cepat terhadap rangsangan disebut … || waktu reaksi || daya tahan || kelenturan
+g1: Kemampuan menjaga posisi tubuh tetap stabil disebut … || keseimbangan || kecepatan || daya ledak
+g1: Kemampuan memadukan gerak berbagai bagian tubuh disebut … || koordinasi || daya tahan || kelenturan
+g2: Tes lari bolak-balik 4 × 10 meter mengukur … || kelincahan || kelenturan || daya tahan otot perut
+g2: Tes lari 30 meter mengukur … || kecepatan || keseimbangan || kelenturan
+g2: Tes lompat tegak mengukur … || daya ledak tungkai || kelenturan punggung || daya tahan jantung
+g2: Latihan tangga kelincahan melatih … || kelincahan dan koordinasi kaki || kelenturan jari || daya tahan renang
+g2: Sebelum latihan kecepatan wajib dilakukan … || pemanasan || makan besar || tidur siang
+g3: Waktu lari 30 m turun dari 5,1 ke 4,8 detik. Penurunannya … || 0,3 detik || 4,8 detik || 0,9 detik
+g3: Lompat tegak naik dari 38 ke 44 cm. Persentasenya sekitar … || 16% || 6% || 44%
+g3: Waktu lari bolak-balik makin kecil berarti … || kelincahan membaik || kelincahan memburuk || tidak berubah
+g3: Data paling tepat menilai program adalah … || hasil tes awal dan akhir || jumlah penonton || warna sepatu
+g3: Pemain jarang tergelincir setelah latihan. Ini menunjukkan … || gerak lebih terkendali || latihan tidak berguna || lapangan berubah
+info: Kebugaran Keterampilan || 🔀:Kelincahan:4 × 10 m ;; 🏃:Kecepatan:lari 30 m ;; 🦘:Daya ledak:lompat tegak ;; 📈:Evaluasi:awal-akhir || Lincah, cepat, bertenaga
+flow: Mengevaluasi Latihan Keterampilan || io:Input: hasil tes awal kebugaran keterampilan ;; p:Tentukan komponen terlemah ;; p:Jalankan latihan bertahap dengan pemanasan ;; d:Apakah hasil tes akhir membaik?|Revisi jenis atau frekuensi latihan ;; p:Tambah tantangan latihan secara bertahap ;; io:Output: kinerja gerak yang meningkat
+## 10
+meta: sem=2 | el=3 | emoji=🚶 | model=Problem Based Learning | mode=read | tp=F.3.2
+title: Aktif Sepanjang Hayat setelah Lulus
+desc: Mengenali hambatan internal dan eksternal untuk tetap aktif, menyusun strategi mengatasinya, menjalankan rencana aktif, dan menilai efektivitasnya dengan data langkah harian dan kehadiran aktivitas.
+tt: Rencana aksi – tetap aktif setelah lulus SMA
+mt: Langkah Harian Menjelang Kelulusan
+text: Menjelang ujian akhir, banyak siswa kelas XII mengurangi olahraga. Survei kelas XII-3 menunjukkan rata-rata langkah harian turun dari 7.000 menjadi 4.000 langkah dalam dua bulan (data latihan).¶Siswa mengenali [[hambatan internal]], seperti rasa malas dan merasa tidak punya waktu, serta [[hambatan eksternal]], seperti hujan, jarak lapangan, dan tidak ada teman berolahraga.¶Setiap siswa lalu menyusun [[rencana aktif]] dengan strategi untuk setiap hambatan: berjalan kaki 20 menit setelah belajar, latihan beban tubuh 15 menit di rumah saat hujan, dan janji berjalan sore bersama teman tiga kali seminggu. Mereka mencatat langkah harian dengan aplikasi ponsel atau pedometer.¶Setelah empat pekan, rata-rata langkah harian naik menjadi 7.500. Strategi berjalan bersama teman paling berhasil, sedangkan latihan sendiri saat hujan paling sering dilewatkan.¶Siswa juga memikirkan kehidupan setelah lulus: kuliah, bekerja, atau merantau. Mereka menyimpulkan bahwa kebiasaan aktif yang dibangun sekarang, dengan strategi yang terbukti berhasil, akan memudahkan mereka tetap bugar sepanjang hayat.
+focus: Hambatan internal = faktor dari dalam diri seperti motivasi dan rasa malas ;; Hambatan eksternal = faktor dari luar seperti waktu, cuaca, dan sarana ;; Rencana aktif = rencana tertulis berisi aktivitas, waktu, dan strategi mengatasi hambatan
+fex: Langkah harian turun dari 7.000 ke 4.000 ;; Setelah rencana aktif naik ke 7.500 ;; Berjalan bersama teman paling berhasil
+quiz: Penurunan rata-rata langkah harian menjelang ujian adalah … || 3.000 langkah || 4.000 langkah || 7.000 langkah || 11.000 langkah || 7.000 − 4.000.
+quiz: Contoh hambatan internal dalam teks adalah … || rasa malas || hujan || jarak lapangan || tidak ada teman berolahraga || Dari dalam diri.
+quiz: Contoh hambatan eksternal dalam teks adalah … || hujan || rasa malas || merasa tidak punya waktu || kurang motivasi || Dari luar diri.
+quiz: Strategi yang paling berhasil menurut data adalah … || berjalan sore bersama teman || latihan sendiri saat hujan || tidak berolahraga sampai ujian selesai || menunggu cuaca cerah setiap hari || Menurut teks.
+quiz: Kenaikan langkah harian setelah empat pekan dibanding saat menurun adalah … || 3.500 langkah || 7.500 langkah || 500 langkah || 4.000 langkah || 7.500 − 4.000.
+task: Catat langkah harian dan aktivitas fisikmu selama satu pekan. Tulis dua hambatan internal dan dua hambatan eksternal, susun strategi untuk masing-masing, jalankan satu pekan berikutnya, lalu bandingkan datanya.
+disc: Setelah lulus, banyak orang berhenti berolahraga karena kesibukan baru. Strategi apa yang menurutmu paling realistis untuk tetap aktif saat kuliah atau bekerja?
+pem: Kamu akan merantau untuk kuliah ke kota lain dan khawatir tidak lagi berolahraga karena tidak ada teman dan jadwal padat. Bagaimana kamu menyusun rencana aktif yang realistis dan cara membuktikan rencana itu berjalan? || Rencana aktif di dinding kamar || sky(#e0f2fe,#f8fcff) + ground(180,#a7f3d0) + person(150,178,.8,#0f766e) + house(290,150,.7,#f59e0b,#b45309) + tree(70,150,.8) + txt(200,40,"aktif hari ini, aktif sepanjang hayat",16,#14306e) + txt(200,215,"kenali hambatan, siapkan strategi",14,#0f766e)
+lead: Tetap aktif sepanjang hayat membutuhkan rencana yang realistis. Mengenali hambatan dan menguji strategi dengan data membantu kebiasaan bertahan lama.
+sec: Mengapa tetap aktif || Aktivitas fisik teratur menjaga kesehatan jantung, otot, tulang, dan suasana hati, serta membantu konsentrasi belajar dan bekerja. || Manfaat sepanjang hayat
+sec: Mengenali hambatan || Hambatan internal berasal dari diri, seperti malas dan kurang percaya diri. Hambatan eksternal berasal dari luar, seperti waktu, cuaca, biaya, dan sarana. || Dari dalam dan dari luar
+sec: Strategi mengatasi hambatan || Pilih aktivitas yang disukai, jadwalkan seperti janji, ajak teman, siapkan pilihan di dalam rumah saat hujan, dan mulai dari waktu singkat. || Satu hambatan, satu strategi
+sec: Menilai rencana aktif || Catat langkah harian, menit aktivitas, dan kehadiran setiap rencana. Strategi yang sering dilewatkan diganti dengan yang lebih realistis. || Data menentukan strategi
+lkpd: Rencana Aktif Dua Pekan || 90 menit || Setiap murid menulis hambatan dan strategi, mencatat langkah harian dua pekan, lalu kelompok membandingkan strategi yang paling berhasil. ;; Tabel rencana aktif: || Hambatan, strategi, dan hasilnya || Hambatan;Jenis (internal atau eksternal);Strategi;Dijalankan berapa kali;Rata-rata langkah / Malas setelah belajar;…;…;…;… / Hujan sore hari;…;…;…;… / Tidak ada teman;…;…;…;…
+proj: Rencana Aktif Setelah Lulus || Individu dengan diskusi kelompok || Bagaimana aku tetap aktif dan bugar setelah lulus SMA sesuai rencana kuliah, kerja, atau merantau? || Rencana aktif tertulis, data langkah empat pekan, grafik perubahan, dan refleksi strategi yang paling berhasil. || Catat aktivitas awal satu pekan. ;; Identifikasi hambatan internal dan eksternal. ;; Susun strategi untuk setiap hambatan. ;; Jalankan dan catat empat pekan. ;; Tulis rencana untuk setelah lulus. || “Langkah kecil setiap hari membawa sehat sepanjang hayat.”
+game: Langkah Sepanjang Hayat || 🚶 || rocket || Luncurkan roket dengan menjawab soal hambatan, strategi, dan data rencana aktif. || Manfaat aktif ;; Hambatan dan strategi ;; Menilai rencana
+g1: Rasa malas termasuk hambatan … || internal || eksternal || lingkungan
+g1: Hujan termasuk hambatan … || eksternal || internal || pribadi
+g1: Alat untuk menghitung langkah harian adalah … || pedometer || termometer || stopwatch saja
+g1: Aktivitas fisik teratur bermanfaat bagi … || jantung, otot, dan suasana hati || hanya warna kulit || hanya tinggi badan
+g1: Contoh aktivitas aktif yang murah adalah … || berjalan kaki || menonton televisi || bermain gim duduk
+g2: Strategi untuk hambatan hujan adalah … || latihan beban tubuh di dalam rumah || tidak berolahraga sama sekali || menunggu musim kemarau
+g2: Strategi untuk hambatan tidak ada teman adalah … || membuat janji olahraga bersama || berolahraga hanya bila ramai || berhenti berolahraga
+g2: Strategi untuk merasa tidak punya waktu adalah … || mulai dari 10–15 menit yang dijadwalkan || menunggu libur panjang || olahraga 3 jam sekali seminggu
+g2: Rencana aktif sebaiknya ditulis … || dengan waktu dan aktivitas yang jelas || hanya di pikiran || tanpa jadwal
+g2: Aktivitas yang disukai membuat rencana … || lebih mudah dijalankan || lebih cepat ditinggalkan || tidak berguna
+g3: Langkah naik dari 4.000 ke 7.500. Kenaikannya … || 3.500 || 11.500 || 4.000
+g3: Strategi sering dilewatkan. Langkah tepat … || menggantinya dengan yang lebih realistis || tetap memaksakan tanpa evaluasi || berhenti mencatat
+g3: Data paling tepat menilai rencana aktif adalah … || langkah harian dan kehadiran aktivitas || jumlah pakaian olahraga || warna sepatu
+g3: Rata-rata 7.000 langkah turun ke 4.000. Persentase penurunannya sekitar … || 43% || 30% || 57%
+g3: Kebiasaan aktif paling mudah bertahan jika … || dibangun sejak sekarang dengan strategi yang terbukti || dimulai setelah sakit || hanya saat ada lomba
+info: Aktif Sepanjang Hayat || 🧠:Internal:malas, tidak percaya diri ;; 🌧️:Eksternal:waktu, cuaca, sarana ;; 🗓️:Rencana:jadwal dan strategi ;; 👣:Data:langkah harian || Kenali hambatan, uji strategi
+flow: Menyusun Rencana Aktif || io:Input: catatan aktivitas dan langkah satu pekan ;; p:Tulis hambatan internal dan eksternal ;; p:Susun strategi untuk setiap hambatan ;; d:Apakah strategi sering dilewatkan?|Ganti dengan strategi yang lebih realistis ;; p:Pertahankan strategi dan naikkan target bertahap ;; io:Output: rencana aktif yang dapat dijalankan setelah lulus
+## 11
+meta: sem=2 | el=3 | emoji=🚭 | model=Project Based Learning | mode=read | tp=F.3.3
+title: Advokasi Hidup Sehat tanpa Rokok dan Napza
+desc: Menyusun pesan ajakan hidup aktif dan sehat tanpa rokok, rokok elektrik, dan napza berdasarkan data yang terpercaya, melatih keterampilan menolak, memilih media yang tepat, dan menilai tanggapan sasaran.
+tt: Teks kampanye – ajakan hidup sehat tanpa rokok dan napza
+mt: Berani Menolak, Pilih Bergerak
+text: Tim kesehatan kelas XII-4 menyurvei 150 siswa secara anonim. Sebanyak 42 siswa pernah ditawari rokok atau [[rokok elektrik]] oleh teman, dan 18 di antaranya mengaku sulit menolak (data latihan).¶Rokok dan rokok elektrik mengandung nikotin yang membuat ketagihan serta zat kimia yang merusak paru-paru, jantung, dan pembuluh darah. Napza dapat merusak otak, memicu ketergantungan, dan menghancurkan masa depan. Bagi pelajar yang aktif berolahraga, kebiasaan ini juga menurunkan daya tahan dan kinerja.¶Tim memilih [[advokasi]] dengan pendekatan positif. Mereka membuat video pendek tentang atlet daerah yang menolak rokok, latihan bermain peran [[keterampilan menolak]] di kelas, dan tantangan “Sebulan Aktif Tanpa Asap” berisi kegiatan olahraga bersama.¶Pesan disusun singkat dan jujur, memakai sumber terpercaya seperti Kementerian Kesehatan dan Badan Narkotika Nasional, serta tidak menakut-nakuti berlebihan. Siswa yang memerlukan bantuan diarahkan ke guru BK atau puskesmas.¶Survei ulang menunjukkan siswa yang yakin mampu menolak naik dari 24 menjadi 36 dari 42 siswa yang pernah ditawari.
+focus: Rokok elektrik = alat yang memanaskan cairan berisi nikotin dan zat kimia lain untuk dihirup ;; Keterampilan menolak = cara tegas dan santun mengatakan tidak pada ajakan yang merugikan ;; Advokasi = upaya mempromosikan, mengajak, dan memengaruhi orang lain melakukan hal positif
+fex: 42 dari 150 siswa pernah ditawari ;; Yakin menolak naik dari 24 ke 36 ;; Rujukan bantuan: guru BK atau puskesmas
+quiz: Banyak siswa yang pernah ditawari rokok atau rokok elektrik adalah … || 42 siswa || 18 siswa || 150 siswa || 24 siswa || Menurut teks.
+quiz: Zat dalam rokok dan rokok elektrik yang membuat ketagihan adalah … || nikotin || vitamin C || protein || kalsium || Menurut teks.
+quiz: Pendekatan advokasi yang dipilih tim adalah … || pendekatan positif dengan video, bermain peran, dan tantangan aktif || menakut-nakuti dengan gambar berlebihan || mengejek teman yang merokok || hanya memasang larangan || Menurut teks.
+quiz: Sumber informasi terpercaya yang disebut dalam teks adalah … || Kementerian Kesehatan dan Badan Narkotika Nasional || akun gosip media sosial || iklan rokok || pendapat teman tanpa sumber || Menurut teks.
+quiz: Kenaikan siswa yang yakin mampu menolak adalah … || 12 siswa || 36 siswa || 24 siswa || 18 siswa || 36 − 24.
+task: Bersama pasangan, latih tiga cara menolak ajakan merokok atau memakai rokok elektrik dengan tegas dan santun. Buat satu media ajakan hidup aktif tanpa asap yang memakai satu data dari sumber terpercaya, lalu minta lima teman memberi tanggapan.
+disc: Mengapa pesan yang mengajak kegiatan positif biasanya lebih berhasil daripada pesan yang hanya berisi larangan dan ancaman?
+pem: Saat nongkrong setelah latihan futsal, seorang teman menawarimu rokok elektrik dan berkata, “Cuma sekali, rasanya buah kok.” Apa yang akan kamu katakan, dan bagaimana kamu bisa mengajak teman lain memilih kegiatan yang lebih sehat? || Poster sekolah bebas asap || sky(#ecfdf5,#f9fffc) + ground(182,#86efac) + person(130,178,.8,#16a34a) + person(270,178,.8,#64748b) + heart(200,100,.9,#16a34a) + txt(200,40,"berani menolak, pilih bergerak",17,#14306e) + txt(200,215,"tegas dan santun",14,#15803d)
+lead: Hidup sehat tanpa rokok dan napza dimulai dari keberanian menolak. Advokasi yang positif dan berbasis data mengajak lebih banyak teman memilih bergerak.
+sec: Bahaya bagi tubuh dan kinerja || Nikotin membuat ketagihan, asap dan uap mengandung zat kimia berbahaya, dan napza merusak otak serta memicu ketergantungan. Semuanya menurunkan daya tahan dan kinerja olahraga. || Merusak tubuh dan prestasi
+sec: Keterampilan menolak || Katakan tidak dengan tegas, beri alasan singkat, tawarkan kegiatan lain, atau tinggalkan tempat. Bersikap santun tetapi tidak ragu. || Tegas, singkat, santun
+sec: Menyusun pesan advokasi || Gunakan data dari sumber terpercaya, pesan positif, contoh tokoh yang dekat dengan sasaran, dan ajakan kegiatan nyata seperti olahraga bersama. || Positif dan terpercaya
+sec: Rujukan dan mengukur dampak || Arahkan teman yang membutuhkan bantuan ke guru BK, puskesmas, atau layanan resmi. Ukur dampak kampanye dengan survei anonim sebelum dan sesudah. || Bantu dan ukur
+lkpd: Rancangan Kampanye Tanpa Asap || 90 menit || Kelompok mengolah data survei anonim, berlatih keterampilan menolak dengan bermain peran, lalu merancang media kampanye dan cara mengukur dampaknya. ;; Tabel rancangan kampanye: || Pesan, media, dan cara mengukur dampak || Sasaran;Data awal;Pesan utama;Media;Cara mengukur dampak / Siswa kelas X;…;…;…;… / Siswa kelas XI;…;…;…;… / Anggota ekstrakurikuler olahraga;…;…;…;…
+proj: Gerakan Sekolah Aktif Tanpa Asap || Kelompok (5–6 orang) || Bagaimana kampanye positif berbasis data dapat membuat lebih banyak siswa berani menolak rokok, rokok elektrik, dan napza? || Media kampanye, laporan survei anonim sebelum-sesudah, dokumentasi kegiatan olahraga bersama, dan refleksi kelompok. || Lakukan survei anonim awal. ;; Kumpulkan data dari sumber terpercaya. ;; Buat media dan kegiatan positif. ;; Jalankan kampanye empat pekan. ;; Survei ulang dan presentasikan dampaknya. || “Napas segar untuk langkah yang lebih jauh.”
+game: Napas Bebas || 🚭 || escape || Buka pintu demi pintu dengan menjawab soal bahaya zat adiktif, keterampilan menolak, dan advokasi. || Bahaya bagi tubuh ;; Keterampilan menolak ;; Advokasi positif
+g1: Zat yang membuat ketagihan dalam rokok adalah … || nikotin || oksigen || vitamin
+g1: Rokok elektrik bekerja dengan … || memanaskan cairan untuk dihirup || membakar daun teh || menyemprot air putih
+g1: Organ yang paling terdampak asap rokok adalah … || paru-paru || kuku || rambut
+g1: Napza dapat menyebabkan … || ketergantungan dan kerusakan otak || tubuh makin bugar || prestasi meningkat
+g1: Bagi atlet pelajar, merokok menurunkan … || daya tahan || tinggi badan || jumlah teman
+g2: Cara menolak yang baik adalah … || tegas dan santun || marah dan memukul || diam lalu menerima
+g2: Saat terus dipaksa, langkah tepat adalah … || meninggalkan tempat itu || menuruti agar diterima || mencoba sekali saja
+g2: Pesan advokasi yang efektif bersifat … || positif dan berbasis data || menakut-nakuti berlebihan || mengejek sasaran
+g2: Sumber data yang terpercaya adalah … || Kementerian Kesehatan || akun gosip || iklan rokok
+g2: Teman yang butuh bantuan berhenti merokok diarahkan ke … || guru BK atau puskesmas || penjual rokok || akun anonim
+g3: 42 dari 150 siswa pernah ditawari. Persentasenya … || 28% || 42% || 15%
+g3: Yakin menolak naik dari 24 ke 36. Kenaikannya … || 12 siswa || 60 siswa || 36 siswa
+g3: Survei tentang rokok sebaiknya dilakukan secara … || anonim || dengan nama dan foto || diumumkan di kelas
+g3: Kampanye dinilai berhasil jika … || lebih banyak siswa yakin mampu menolak || posternya paling mahal || videonya paling panjang
+g3: Kegiatan pengganti yang positif adalah … || olahraga bersama || nongkrong sambil merokok || begadang main gim
+info: Hidup Tanpa Asap || 🫁:Paru:jaga tetap sehat ;; ✋:Menolak:tegas dan santun ;; 📣:Advokasi:positif dan terpercaya ;; 🤝:Rujukan:guru BK, puskesmas || Berani menolak, pilih bergerak
+flow: Menyusun Kampanye Tanpa Asap || io:Input: data survei anonim tentang ajakan merokok ;; p:Tentukan sasaran dan pesan positif ;; p:Pilih media dan kegiatan pengganti ;; d:Apakah lebih banyak siswa yakin mampu menolak?|Perbaiki pesan atau ganti media ;; p:Lanjutkan kegiatan dan bagikan cerita sukses ;; io:Output: lingkungan sekolah yang lebih sehat
+## 12
+meta: sem=2 | el=3 | emoji=🩹 | model=Problem Based Learning | mode=read | tp=F.3.4
+title: Penanganan Cedera Olahraga dan Pertolongan Darurat
+desc: Menilai keamanan, menangani memar dan keseleo dengan prinsip RICE, menghentikan perdarahan dengan tekanan langsung, membidai dugaan patah tulang, serta memindahkan korban dengan aman sesuai prosedur operasional standar.
+tt: Teks prosedur – penanganan cedera olahraga
+mt: Pergelangan Kaki yang Terkilir
+text: Dalam turnamen futsal sekolah, Andi terkilir saat berbalik arah dan pergelangan kakinya bengkak. Tim kesehatan siswa segera menangani sesuai prosedur operasional standar (POS).¶Pertama, mereka memastikan keadaan aman dan menghentikan permainan. Lalu mereka menerapkan [[RICE]]: rest atau istirahatkan bagian yang cedera, ice atau kompres dingin yang dibungkus kain selama sekitar 15–20 menit, compression atau balut tekan dengan perban elastis, dan elevation atau tinggikan kaki lebih tinggi dari jantung. Mereka tidak memijat bagian yang baru cedera.¶Di laga lain, seorang pemain berdarah di lutut karena tergores. Tim kesehatan memakai sarung tangan dan menekan luka langsung dengan kain bersih sampai perdarahan berhenti.¶Saat seorang pemain diduga patah tulang lengan bawah, tim tidak meluruskan tulangnya. Mereka memasang [[bidai]] yang melewati dua sendi, yaitu pergelangan tangan dan siku, lalu memanggil petugas kesehatan untuk merujuk korban.¶Setelah turnamen, tim mengevaluasi kecepatan tanggap dan ketepatan langkah dengan daftar periksa. Waktu tanggap rata-rata turun dari 3 menit menjadi 1 menit setelah tim berlatih rutin (data latihan).
+focus: RICE = rest, ice, compression, elevation: istirahat, kompres dingin, balut tekan, tinggikan ;; Bidai = alat kaku untuk menahan bagian tubuh yang diduga patah agar tidak bergerak ;; Tekanan langsung = menekan luka dengan kain bersih untuk menghentikan perdarahan
+fex: Kompres dingin sekitar 15–20 menit, dibungkus kain ;; Bidai melewati dua sendi ;; Waktu tanggap turun dari 3 ke 1 menit
+quiz: Huruf E dalam RICE berarti … || meninggikan bagian yang cedera || memijat bagian yang cedera || menggerakkan bagian yang cedera || menghangatkan bagian yang cedera || Elevation.
+quiz: Kompres dingin sebaiknya … || dibungkus kain dan dilakukan sekitar 15–20 menit || ditempel es langsung ke kulit selama 2 jam || diganti kompres panas segera || tidak perlu dilakukan || Menurut teks.
+quiz: Tindakan yang dihindari pada keseleo yang baru terjadi adalah … || memijat bagian yang cedera || mengistirahatkan || mengompres dingin || meninggikan kaki || Menurut teks.
+quiz: Cara menghentikan perdarahan pada luka adalah … || menekan langsung dengan kain bersih || meniup luka || membiarkan darah mengalir || menaburi luka dengan tanah || Menurut teks.
+quiz: Bidai untuk dugaan patah tulang lengan bawah harus melewati … || pergelangan tangan dan siku || jari dan kuku || bahu dan leher || pinggang dan lutut || Dua sendi.
+task: Bersama kelompok dan didampingi guru atau petugas kesehatan, latih penanganan keseleo dengan RICE, pembalutan, dan pemasangan bidai sederhana pada teman yang berpura-pura cedera. Pengamat mengisi daftar periksa dan mencatat waktu tanggap.
+disc: Mengapa bagian tubuh yang baru cedera tidak boleh dipijat atau diluruskan secara paksa? Apa risikonya?
+pem: Saat latihan basket, temanmu jatuh dan memegangi lengannya yang terlihat bengkok. Teman lain ingin menarik lengannya agar lurus. Apa yang akan kamu lakukan dan katakan agar pertolongan sesuai prosedur? || Kotak P3K tim kesehatan || sky(#fff1f2,#fffafa) + ground(182,#fda4af) + person(140,178,.8,#e11d48) + person(260,178,.8,#2563c9) + heart(200,95,.9,#e11d48) + txt(200,40,"tenang, aman, sesuai POS",18,#14306e) + txt(200,215,"jangan pijat, jangan luruskan",14,#be123c)
+lead: Cedera dapat terjadi dalam olahraga. Penanganan awal yang tepat dan tenang mencegah cedera bertambah parah sampai petugas kesehatan menangani.
+sec: Memastikan keamanan || Hentikan permainan, jauhkan korban dari bahaya, pakai sarung tangan bila ada darah, dan periksa kesadaran serta keluhan korban. || Aman lebih dulu
+sec: Memar dan keseleo dengan RICE || Istirahatkan, kompres dingin yang dibungkus kain sekitar 15–20 menit, balut tekan dengan perban elastis, dan tinggikan bagian yang cedera. Jangan dipijat. || Rest, ice, compression, elevation
+sec: Perdarahan dan dugaan patah tulang || Tekan luka dengan kain bersih sampai darah berhenti. Pada dugaan patah tulang, jangan meluruskan tulang; pasang bidai yang melewati dua sendi lalu rujuk. || Tekan luka, bidai dua sendi
+sec: Memindahkan korban dan merujuk || Pindahkan korban hanya bila perlu dan dengan cara aman, misalnya memakai tandu atau bantuan beberapa orang. Hubungi petugas kesehatan atau layanan darurat 112 atau 119. || Pindah aman, rujuk cepat
+lkpd: Daftar Periksa Penanganan Cedera || 90 menit || Kelompok menyimulasikan tiga cedera. Pengamat mengisi daftar periksa dan mencatat waktu tanggap, lalu kelompok menilai langkah yang perlu diperbaiki. ;; Tabel daftar periksa: || Ketepatan langkah dan waktu tanggap || Cedera simulasi;Langkah utama;Dilakukan dengan benar?;Waktu tanggap (menit) / Keseleo pergelangan kaki;RICE;…;… / Luka berdarah di lutut;tekanan langsung;…;… / Dugaan patah lengan bawah;bidai dua sendi;…;…
+proj: Tim Kesehatan Siswa Siaga || Kelompok (5–6 orang) bersama petugas kesehatan || Bagaimana membentuk tim kesehatan siswa yang tanggap dan tepat menangani cedera saat kegiatan olahraga sekolah? || Prosedur tertulis, poster langkah penanganan cedera, data waktu tanggap latihan, dan laporan pendampingan turnamen. || Pelajari POS dari petugas kesehatan. ;; Susun prosedur dan isi kotak P3K. ;; Latih simulasi cedera secara rutin. ;; Catat waktu tanggap dan ketepatan langkah. ;; Dampingi turnamen sekolah dan evaluasi. || “Siaga menolong, tenang bertindak.”
+game: Siaga Cedera || 🩹 || duel || Adu cepat menjawab soal RICE, perdarahan, bidai, dan pemindahan korban. || Keamanan dan RICE ;; Perdarahan dan bidai ;; Merujuk korban
+g1: Huruf R pertama dalam RICE berarti … || rest atau istirahat || run atau lari || rub atau gosok
+g1: Huruf I dalam RICE berarti … || ice atau kompres dingin || injection atau suntik || ignore atau abaikan
+g1: Huruf C dalam RICE berarti … || compression atau balut tekan || cooling down || calling
+g1: Alat kaku untuk menahan tulang yang diduga patah disebut … || bidai || termometer || stetoskop
+g1: Sebelum menangani luka berdarah, penolong sebaiknya memakai … || sarung tangan || jam tangan || topi
+g2: Kompres dingin dilakukan sekitar … || 15–20 menit || 2 menit || 3 jam
+g2: Es sebaiknya … || dibungkus kain || ditempel langsung lama || dihindari sama sekali
+g2: Bagian keseleo sebaiknya ditinggikan … || lebih tinggi dari jantung || lebih rendah dari pinggang || di bawah tanah
+g2: Bidai pada dugaan patah tulang harus melewati … || dua sendi || satu kuku || seluruh tubuh
+g2: Luka berdarah ditangani dengan … || tekanan langsung kain bersih || meniup luka || membiarkan terbuka
+g3: Teman ingin meluruskan lengan yang bengkok. Sikap tepat … || melarang dan memasang bidai || membantu menarik || memijat keras
+g3: Waktu tanggap turun dari 3 ke 1 menit. Penurunannya … || 2 menit || 4 menit || 1 menit
+g3: Keseleo baru terjadi. Tindakan yang salah … || memijat bagian cedera || kompres dingin || meninggikan kaki
+g3: Korban perlu dipindahkan. Cara aman … || memakai tandu atau beberapa penolong || menyeret dengan satu tangan || menyuruh korban berlari
+g3: Setelah pertolongan pertama, korban dugaan patah tulang … || dirujuk ke petugas kesehatan || disuruh lanjut bermain || dibiarkan pulang sendiri
+info: Penanganan Cedera || ⚠️:Aman:hentikan permainan ;; 🧊:RICE:istirahat, dingin, balut, tinggi ;; 🩸:Perdarahan:tekan langsung ;; 🦴:Patah:bidai dua sendi || Tenang, tepat, rujuk
+flow: Menangani Cedera Olahraga || io:Input: pemain cedera saat bertanding ;; p:Hentikan permainan dan pastikan keamanan ;; p:Periksa jenis cedera dan keluhan ;; d:Apakah ada dugaan patah tulang?|Pasang bidai dua sendi dan rujuk ;; p:Tangani dengan RICE atau tekanan langsung ;; io:Output: korban tertangani dan dirujuk bila perlu

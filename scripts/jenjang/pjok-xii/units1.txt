@@ -1,0 +1,252 @@
+## 1
+meta: sem=1 | el=1 | emoji=⚽ | model=Teaching Games for Understanding | mode=read | tp=F.1.1
+title: Evaluasi Strategi Serangan Sepak Bola
+desc: Membandingkan strategi serangan balik cepat dan penguasaan bola dalam sepak bola, menilai efektivitasnya dengan data operan, peluang, dan tembakan, serta memilih strategi sesuai cara bertahan lawan.
+tt: Laporan evaluasi – statistik serangan sepak bola
+mt: Serangan Balik atau Kuasai Bola?
+text: Tim sepak bola kelas XII-2 menang besar di babak penyisihan dengan [[serangan balik]]: setelah merebut bola, mereka langsung mengirim umpan jauh ke penyerang cepat sebelum lawan sempat kembali bertahan.¶Di semifinal, lawan bertahan rapat dengan delapan pemain di daerahnya sendiri. Serangan balik tidak lagi berhasil karena tidak ada ruang di belakang pertahanan lawan. Data babak pertama mencatat 14 umpan jauh, hanya 3 yang sampai, dan tidak ada tembakan tepat sasaran (data latihan).¶Saat jeda, pelatih murid mengusulkan [[penguasaan bola]]: tim mengoper pendek, menggeser bola dari sisi ke sisi, dan menunggu celah. Strategi ini menuntut operan akurat dan pergerakan tanpa bola.¶Di babak kedua, tim membuat 120 operan dengan ketepatan 82%, mencipta 6 peluang, dan mencetak 1 gol. Mereka menyadari bahwa strategi yang efektif bergantung pada cara bertahan lawan.¶Setelah laga, tim mengevaluasi rekaman dan menyusun aturan sederhana: gunakan serangan balik bila lawan menyerang dengan banyak pemain, dan gunakan penguasaan bola bila lawan bertahan rapat. Mereka juga menghitung [[ketepatan operan]] setiap pemain.
+focus: Serangan balik = serangan cepat setelah merebut bola sebelum lawan sempat bertahan ;; Penguasaan bola = strategi menjaga bola lewat banyak operan untuk membuka ruang ;; Ketepatan operan = banyak operan sampai dibagi banyak operan dikali 100%
+fex: 14 umpan jauh, hanya 3 sampai ;; 120 operan, ketepatan 82% ;; 6 peluang dan 1 gol di babak kedua
+quiz: Strategi tim XII-2 di babak penyisihan adalah … || serangan balik || penguasaan bola || bertahan total || pressing di daerah lawan || Menurut teks.
+quiz: Serangan balik gagal di semifinal karena … || lawan bertahan rapat sehingga tidak ada ruang di belakang pertahanan || bola terlalu ringan || penyerang cedera || wasit melarang umpan jauh || Menurut teks.
+quiz: Banyak umpan jauh yang sampai di babak pertama adalah … || 3 dari 14 || 14 dari 3 || 8 dari 14 || 6 dari 14 || Menurut data.
+quiz: Banyak operan yang sampai di babak kedua sekitar … || 98 operan || 82 operan || 120 operan || 38 operan || 82% × 120 = 98,4.
+quiz: Aturan yang disusun tim setelah evaluasi adalah … || serangan balik saat lawan menyerang dengan banyak pemain, penguasaan bola saat lawan bertahan rapat || selalu memakai serangan balik || selalu memakai umpan jauh || tidak perlu strategi khusus || Strategi menyesuaikan lawan.
+task: Mainkan sepak bola kecil 6 lawan 6 dua babak: babak pertama dengan serangan balik, babak kedua dengan penguasaan bola, melawan tim yang sama. Catat operan, operan sampai, peluang, dan tembakan. Tulis strategi mana yang lebih efektif dan mengapa.
+disc: Mengapa strategi yang membuat tim menang di satu laga dapat gagal di laga berikutnya? Apa yang harus diamati dari lawan sebelum memilih strategi?
+pem: Timmu selalu mengandalkan umpan jauh ke penyerang tercepat, tetapi lawan di final terkenal bertahan sangat rapat. Data apa yang kamu perlukan untuk meyakinkan tim agar mengubah strategi? || Papan taktik sepak bola || sky(#e0f7e9,#f7fdf9) + ground(178,#4ade80) + person(110,178,.7,#2563c9) + person(200,178,.7,#2563c9) + person(290,178,.7,#e0425a) + starrow(200,90,1,true,1.2) + txt(200,40,"baca lawan, pilih strategi",18,#14306e) + txt(200,215,"cepat atau sabar?",14,#15803d)
+lead: Tidak ada strategi yang selalu menang. Data operan, peluang, dan cara bertahan lawan membantu tim memilih strategi serangan yang tepat.
+sec: Serangan balik cepat || Setelah merebut bola, tim langsung menyerang dengan sedikit operan ke ruang kosong di belakang pertahanan lawan. Strategi ini efektif saat lawan sedang menyerang dengan banyak pemain. || Rebut, lepas, serang
+sec: Penguasaan bola || Tim menjaga bola dengan operan pendek, menggeser permainan dari sisi ke sisi, dan menunggu celah. Strategi ini efektif saat lawan bertahan rapat. || Sabar membuka celah
+sec: Data serangan || Ketepatan operan, banyak peluang, tembakan tepat sasaran, dan gol dicatat untuk setiap strategi. Data dibandingkan dalam kondisi lawan yang sama. || Ukur sebelum memutuskan
+sec: Memilih strategi sesuai lawan || Amati jumlah pemain lawan yang bertahan, kecepatan bek, dan ruang kosong. Strategi dipilih dan diganti berdasarkan pengamatan dan data selama laga. || Adaptif dan berbasis data
+lkpd: Uji Dua Strategi Serangan || 90 menit || Mainkan dua babak sepak bola kecil melawan tim yang sama dengan strategi berbeda. Pengamat mencatat data, lalu kelompok menyimpulkan strategi yang lebih efektif. ;; Tabel data serangan: || Ketepatan operan dan peluang setiap strategi || Babak;Strategi;Operan;Operan sampai;Peluang;Tembakan tepat sasaran / 1;serangan balik;…;…;…;… / 2;penguasaan bola;…;…;…;…
+proj: Analisis Video Strategi Tim || Kelompok (5–6 orang) || Strategi serangan apa yang paling efektif untuk tim sepak bola kelas kita menghadapi lawan dengan gaya bertahan berbeda? || Laporan analisis video berisi statistik, peta gerak pemain, dan aturan pemilihan strategi. || Rekam dua laga dengan lawan berbeda. ;; Catat statistik serangan setiap laga. ;; Gambar peta gerak pada momen penting. ;; Bandingkan strategi yang dipakai. ;; Presentasikan aturan pemilihan strategi. || “Tim yang cerdas membaca lawan sebelum menyerang.”
+game: Strategi Lapangan Hijau || ⚽ || rocket || Luncurkan roket dengan menjawab soal teknik, strategi serangan, dan data sepak bola. || Aturan dan teknik ;; Pilihan strategi ;; Membaca data
+g1: Jumlah pemain sepak bola di lapangan untuk setiap tim adalah … || 11 orang || 7 orang || 9 orang
+g1: Lama waktu pertandingan sepak bola resmi adalah … || 2 × 45 menit || 2 × 20 menit || 4 × 10 menit
+g1: Operan pendek yang akurat dilakukan dengan kaki bagian … || dalam || tumit || ujung jari
+g1: Posisi pemain yang menunggu di belakang bek terakhir lawan saat bola dioper dapat disebut … || offside || corner || throw-in
+g1: Menghentikan bola agar dekat dengan kaki disebut … || mengontrol bola || menyundul || menendang jauh
+g2: Serangan cepat setelah merebut bola disebut … || serangan balik || penguasaan bola || pertahanan zona
+g2: Strategi menjaga bola dengan banyak operan pendek disebut … || penguasaan bola || serangan balik || tendangan jauh
+g2: Serangan balik efektif saat lawan … || menyerang dengan banyak pemain || bertahan sangat rapat || tidak bermain
+g2: Penguasaan bola efektif saat lawan … || bertahan rapat || menyerang terbuka || kehilangan pemain
+g2: Pemain tanpa bola dalam penguasaan bola sebaiknya … || bergerak membuka ruang operan || diam di tempat || berdiri di belakang lawan
+g3: 98 operan sampai dari 120 operan. Ketepatannya sekitar … || 82% || 98% || 120%
+g3: 3 dari 14 umpan jauh sampai. Ketepatannya sekitar … || 21% || 3% || 14%
+g3: Strategi dinilai lebih efektif jika … || peluang dan tembakan tepat sasaran bertambah || operan makin sedikit tanpa peluang || penonton bertambah
+g3: Data yang adil membandingkan strategi melawan … || tim yang sama || tim berbeda-beda || tanpa lawan
+g3: Lawan bertahan dengan delapan pemain. Strategi yang tepat … || penguasaan bola dan menggeser permainan || umpan jauh terus-menerus || bertahan saja
+info: Strategi Serangan || ⚡:Serangan balik:lawan terbuka ;; 🔁:Penguasaan bola:lawan rapat ;; 🎯:Data:operan dan peluang ;; 👀:Baca lawan:sebelum memilih || Adaptif dan terukur
+flow: Memilih Strategi Serangan || io:Input: pengamatan cara bertahan lawan dan data babak pertama ;; p:Hitung ketepatan operan dan peluang ;; p:Bandingkan dengan strategi lain ;; d:Apakah lawan bertahan rapat?|Gunakan penguasaan bola dan geser permainan ;; p:Gunakan serangan balik ke ruang kosong ;; io:Output: strategi serangan yang sesuai lawan
+## 2
+meta: sem=1 | el=1 | emoji=🏸 | model=Teaching Games for Understanding | mode=read | tp=F.1.2
+title: Evaluasi Pola Permainan Ganda Bulu Tangkis
+desc: Menilai ketepatan servis pendek, lob, dropshot, dan smash, serta mengevaluasi formasi depan-belakang dan sejajar dalam permainan ganda bulu tangkis berdasarkan data reli.
+tt: Laporan evaluasi – data reli ganda bulu tangkis
+mt: Pasangan yang Selalu Bertabrakan
+text: Raka dan Dimas, pasangan ganda putra kelas XII-4, sering kehilangan poin karena keduanya mengejar kok yang sama atau sama-sama berdiri di belakang. Dalam satu gim latihan, mereka kehilangan 21 poin dan 9 di antaranya karena salah posisi (data latihan).¶Guru mengenalkan dua formasi. [[Posisi depan-belakang]] dipakai saat menyerang: satu pemain menyambar kok di dekat net, satu lagi melakukan smash dari belakang. [[Posisi sejajar]] dipakai saat bertahan: keduanya berdiri berdampingan dan menjaga separuh lapangan masing-masing.¶Mereka juga menguji servis pendek. Dari 20 servis pendek, 16 jatuh di dekat garis servis depan dan lawan sulit langsung menyerang. Servis panjang lebih sering langsung disambut smash lawan.¶Pada gim berikutnya, Raka dan Dimas berpindah formasi sesuai keadaan: depan-belakang setelah mengangkat kok ke bawah, sejajar setelah mengangkat kok tinggi. Poin karena salah posisi turun menjadi 3.¶Mereka mencatat bahwa [[rotasi formasi]] dan komunikasi singkat seperti “saya” atau “kamu” membuat permainan ganda lebih rapi.
+focus: Posisi depan-belakang = formasi ganda untuk menyerang: satu pemain di depan net, satu di belakang ;; Posisi sejajar = formasi ganda untuk bertahan: kedua pemain berdiri berdampingan ;; Rotasi formasi = perpindahan posisi pasangan sesuai keadaan reli
+fex: 9 dari 21 poin hilang karena salah posisi ;; 16 dari 20 servis pendek jatuh di dekat garis depan ;; Salah posisi turun menjadi 3
+quiz: Penyebab utama Raka dan Dimas kehilangan poin adalah … || salah posisi dan mengejar kok yang sama || raket terlalu berat || kok terlalu lambat || lapangan terlalu licin || Menurut teks.
+quiz: Formasi yang dipakai saat menyerang adalah … || depan-belakang || sejajar || melingkar || satu di luar lapangan || Menurut teks.
+quiz: Persentase servis pendek yang jatuh di dekat garis servis depan adalah … || 80% || 16% || 20% || 60% || 16/20.
+quiz: Formasi sejajar dipakai setelah pasangan … || mengangkat kok tinggi ke lawan || melakukan smash keras || mendapat poin || selesai gim || Lawan akan menyerang.
+quiz: Komunikasi singkat yang disebut dalam teks adalah … || “saya” atau “kamu” || “stop” dan “ulang” || “satu dua tiga” || “keluar” saja || Menurut teks.
+task: Bermain ganda dua gim pendek sampai 11 poin. Gim pertama tanpa aturan formasi, gim kedua dengan rotasi depan-belakang dan sejajar. Minta teman mencatat poin hilang karena salah posisi. Bandingkan dan tulis evaluasi pasanganmu.
+disc: Mengapa komunikasi dan pembagian daerah lebih penting dalam permainan ganda daripada permainan tunggal?
+pem: Kamu dan pasanganmu sama-sama suka smash sehingga sering berdiri di belakang dan lapangan depan kosong. Bagaimana kalian membagi peran dan membuktikan bahwa cara itu berhasil? || Catatan reli ganda || sky(#eef6ff,#fbfdff) + ground(180,#60a5fa) + person(130,178,.75,#16a34a) + person(270,178,.75,#16a34a) + flags(95) + txt(200,40,"dua pemain, satu rencana",18,#14306e) + txt(200,215,"serang depan-belakang, bertahan sejajar",13,#1d4ed8)
+lead: Permainan ganda menuntut dua pemain bergerak sebagai satu kesatuan. Formasi yang tepat dan komunikasi singkat mengurangi poin hilang.
+sec: Pukulan dasar || Servis pendek, lob tinggi ke belakang, dropshot tipis di dekat net, dan smash tajam menjadi senjata utama. Setiap pukulan dinilai dari arah, ketinggian, dan ketepatan jatuhnya kok. || Arah dan ketepatan
+sec: Formasi depan-belakang || Dipakai saat menyerang. Pemain depan menutup net dan menyambar kok lemah, pemain belakang melakukan smash atau dropshot. || Formasi menyerang
+sec: Formasi sejajar || Dipakai saat bertahan. Kedua pemain berdiri berdampingan dan menjaga separuh lapangan dari depan sampai belakang untuk menerima smash lawan. || Formasi bertahan
+sec: Rotasi dan komunikasi || Pasangan berpindah formasi sesuai arah kok. Komunikasi singkat seperti “saya”, “kamu”, atau “keluar” mencegah tabrakan dan ruang kosong. || Bicara singkat, bergerak bersama
+lkpd: Data Reli Ganda || 90 menit || Mainkan dua gim pendek dengan pasangan. Pengamat mencatat penyebab poin hilang, lalu pasangan menilai formasi dan komunikasi. ;; Tabel data reli: || Penyebab poin hilang dan formasi || Gim;Aturan formasi;Poin hilang;Karena salah posisi;Karena servis / 1;bebas;…;…;… / 2;depan-belakang dan sejajar;…;…;…
+proj: Panduan Taktik Ganda Kelas || Berpasangan || Bagaimana pola formasi dan komunikasi yang paling efektif untuk pasangan ganda kita? || Panduan taktik bergambar berisi formasi, kode komunikasi, dan data sebelum-sesudah latihan. || Rekam satu gim ganda. ;; Catat penyebab poin hilang. ;; Latih rotasi formasi dan kode komunikasi. ;; Rekam gim kedua dan bandingkan data. ;; Presentasikan panduan taktik. || “Dua raket, satu pikiran.”
+game: Reli Kembar || 🏸 || duel || Adu cepat menjawab soal pukulan, formasi ganda, dan evaluasi reli bulu tangkis. || Pukulan dan aturan ;; Formasi ganda ;; Data reli
+g1: Pukulan tipis yang jatuh dekat net disebut … || dropshot || smash || lob
+g1: Pukulan tinggi ke belakang lapangan lawan disebut … || lob || dropshot || drive
+g1: Pukulan menukik tajam dan keras disebut … || smash || servis pendek || netting
+g1: Satu gim bulu tangkis dimenangkan dengan … || 21 poin || 15 poin || 25 poin
+g1: Servis pendek bertujuan … || menyulitkan lawan menyerang langsung || memberi lawan kesempatan smash || membuang poin
+g2: Formasi untuk menyerang adalah … || depan-belakang || sejajar || melingkar
+g2: Formasi untuk bertahan adalah … || sejajar || depan-belakang || diagonal di luar lapangan
+g2: Setelah mengangkat kok tinggi, pasangan sebaiknya … || membentuk formasi sejajar || maju berdua ke net || berhenti bergerak
+g2: Pemain depan dalam formasi menyerang bertugas … || menutup net dan menyambar kok lemah || melakukan servis panjang || berdiri di garis belakang
+g2: Kata “saya” saat reli berguna untuk … || mencegah tabrakan || mengejek lawan || meminta waktu
+g3: 9 dari 21 poin hilang karena salah posisi. Persentasenya sekitar … || 43% || 9% || 21%
+g3: Poin karena salah posisi turun dari 9 ke 3. Artinya … || formasi dan komunikasi membaik || servis memburuk || lawan melemah pasti
+g3: 16 dari 20 servis pendek tepat. Persentasenya … || 80% || 16% || 64%
+g3: Servis panjang sering disambut smash lawan. Pilihan yang tepat … || memperbanyak servis pendek yang tepat || selalu servis panjang || tidak melakukan servis
+g3: Data yang paling tepat menilai formasi adalah … || poin hilang karena salah posisi || warna raket || jumlah penonton
+info: Permainan Ganda || ⬆️:Depan-belakang:menyerang ;; ↔️:Sejajar:bertahan ;; 🗣️:Komunikasi:saya atau kamu ;; 📋:Data:penyebab poin hilang || Bergerak sebagai satu
+flow: Mengevaluasi Pola Ganda || io:Input: catatan penyebab poin hilang setiap gim ;; p:Kelompokkan penyebab poin hilang ;; p:Bandingkan formasi yang dipakai ;; d:Apakah salah posisi menjadi penyebab terbesar?|Latih rotasi formasi dan kode komunikasi ;; p:Latih pukulan yang paling sering gagal ;; io:Output: pola formasi dan latihan pasangan
+## 3
+meta: sem=1 | el=1 | emoji=🏋️ | model=Problem Based Learning | mode=read | tp=F.1.3
+title: Evaluasi Teknik Tolak Peluru
+desc: Menilai tahap awalan, tolakan, dan gerak lanjutan tolak peluru, menganalisis sudut lepas dan urutan gerak dari video, serta membandingkan jarak tolakan sebelum dan sesudah perbaikan teknik.
+tt: Laporan evaluasi – analisis video tolak peluru
+mt: Sudut yang Menambah Jarak
+text: Nadia, siswi kelas XII-1, ingin ikut seleksi tolak peluru tingkat kota. Jarak tolakannya hanya sekitar 6,2 meter meski lengannya kuat (data latihan).¶Guru merekam tolakannya dari samping. Video menunjukkan peluru meninggalkan tangan terlalu rendah, dengan [[sudut lepas]] sekitar 25 derajat. Nadia juga menolak hanya dengan lengan tanpa dorongan dari kaki dan pinggul.¶Tolak peluru dilakukan dari dalam lingkaran. Peluru diletakkan di bahu dekat leher dan ditolak, bukan dilempar. Tenaga yang baik berasal dari urutan gerak: tolakan kaki, putaran pinggul, dorongan badan, lalu lengan yang lurus ke depan atas.¶Setelah berlatih tiga pekan, sudut lepas Nadia menjadi sekitar 38 derajat dan pinggulnya ikut berputar. Jaraknya naik menjadi 7,0 meter. Ia juga melatih [[gerak lanjutan]] dengan menukar posisi kaki agar badan tidak keluar dari lingkaran.¶Nadia mencatat setiap tolakan dalam tabel dan membandingkannya. Evaluasi dengan video dan data membantunya memperbaiki teknik secara tepat, bukan hanya menambah tenaga.
+focus: Sudut lepas = sudut arah peluru saat meninggalkan tangan terhadap tanah ;; Urutan gerak = rangkaian tenaga dari kaki, pinggul, badan, sampai lengan ;; Gerak lanjutan = gerak setelah menolak agar badan tetap seimbang di dalam lingkaran
+fex: Sudut lepas 25° menjadi sekitar 38° ;; Jarak 6,2 m menjadi 7,0 m ;; Peluru ditolak dari bahu, bukan dilempar
+quiz: Masalah teknik Nadia menurut video adalah … || sudut lepas terlalu rendah dan hanya memakai lengan || peluru terlalu ringan || lingkaran terlalu kecil || awalan terlalu panjang || Menurut teks.
+quiz: Peluru dalam tolak peluru seharusnya … || ditolak dari bahu dekat leher || dilempar dari atas kepala || diayun dari bawah || dilempar seperti lembing || Aturan teknik.
+quiz: Urutan sumber tenaga yang benar adalah … || kaki, pinggul, badan, lengan || lengan, badan, kaki, pinggul || pinggul, lengan, kaki, badan || lengan saja || Menurut teks.
+quiz: Kenaikan jarak tolakan Nadia adalah … || 0,8 meter || 7,0 meter || 1,2 meter || 6,2 meter || 7,0 − 6,2.
+quiz: Gerak lanjutan berguna untuk … || menjaga badan tetap di dalam lingkaran || menambah sudut lepas || mempercepat awalan || mengganti peluru || Menurut teks.
+task: Lakukan lima tolakan dan minta teman merekam dari samping. Perkirakan sudut lepas dari video dan ukur jaraknya. Pilih satu tahap teknik yang paling lemah, latih selama satu pekan, lalu ulangi lima tolakan dan bandingkan rata-ratanya.
+disc: Mengapa siswa dengan lengan kuat belum tentu menghasilkan tolakan terjauh? Jelaskan peran teknik dan urutan gerak.
+pem: Tolakanmu selalu jatuh dekat walau kamu sudah menolak sekuat tenaga. Bagian teknik mana yang akan kamu periksa lewat video, dan bagaimana kamu membuktikan perbaikannya? || Rekaman tolakan dari samping || sky(#fff7ed,#fffcf7) + ground(182,#d6a36a) + person(150,178,.85,#b45309) + starrow(250,95,1,true,1.2) + txt(200,40,"sudut dan urutan gerak",18,#14306e) + txt(200,215,"kaki, pinggul, badan, lengan",14,#b45309)
+lead: Jarak tolakan tidak hanya ditentukan kekuatan lengan. Sudut lepas, urutan gerak, dan keseimbangan dievaluasi dengan video dan data.
+sec: Pegangan dan sikap awal || Peluru dipegang dengan pangkal jari dan diletakkan di bahu dekat leher, siku tinggi. Penolak berdiri di bagian belakang lingkaran dengan badan menyamping atau membelakangi arah tolakan. || Peluru menempel di leher
+sec: Urutan gerak tolakan || Tenaga dimulai dari tolakan kaki, diteruskan putaran pinggul dan dorongan badan, lalu lengan diluruskan ke depan atas. Urutan yang benar menghasilkan tolakan yang kuat. || Dari kaki ke ujung jari
+sec: Sudut lepas || Sudut lepas yang terlalu rendah membuat peluru cepat jatuh. Pada tolakan pelajar, sudut sekitar 35–40 derajat biasanya menghasilkan jarak yang baik. || Tidak terlalu rendah
+sec: Gerak lanjutan dan aturan || Setelah menolak, kaki ditukar agar badan tetap di dalam lingkaran. Penolak keluar dari bagian belakang lingkaran setelah peluru jatuh. || Seimbang, lalu keluar dari belakang
+lkpd: Analisis Video Tolakan || 90 menit || Setiap anggota melakukan lima tolakan yang direkam dari samping. Kelompok memperkirakan sudut lepas, mengukur jarak, dan menilai urutan gerak. ;; Tabel data tolakan: || Sudut lepas dan jarak tolakan || Tolakan;Perkiraan sudut lepas;Pinggul ikut berputar?;Jarak (m) / 1;…;…;… / 2;…;…;… / 3;…;…;…
+proj: Klinik Teknik Tolak Peluru || Kelompok (4 orang) || Bagaimana perbaikan teknik berbasis video dapat menambah jarak tolakan anggota kelompok dalam tiga pekan? || Laporan klinik teknik berisi tangkapan layar video, tabel jarak, dan saran latihan setiap anggota. || Rekam tolakan awal setiap anggota. ;; Nilai tahap teknik dengan daftar periksa. ;; Latih tahap terlemah selama tiga pekan. ;; Rekam dan ukur tolakan akhir. ;; Presentasikan perubahan jarak dan teknik. || “Tenaga besar butuh teknik yang tepat.”
+game: Tolakan Juara || 🏋️ || escape || Buka gerbang stadion dengan menjawab soal teknik, sudut lepas, dan aturan tolak peluru. || Pegangan dan sikap ;; Urutan gerak ;; Evaluasi tolakan
+g1: Peluru diletakkan di … || bahu dekat leher || atas kepala || pinggang
+g1: Peluru dalam tolak peluru harus … || ditolak || dilempar || diayun
+g1: Tolak peluru dilakukan dari dalam … || lingkaran || kotak pasir || lintasan lari
+g1: Siku tangan penolak sebaiknya … || tinggi menyamping || menempel di perut || lurus ke bawah
+g1: Peluru dipegang dengan … || pangkal jari || telapak tangan penuh || dua tangan
+g2: Sumber tenaga pertama dalam tolakan berasal dari … || kaki || lengan || jari
+g2: Pinggul yang ikut berputar akan … || menambah tenaga tolakan || mengurangi jarak || membuat peluru jatuh
+g2: Sudut lepas yang terlalu rendah membuat peluru … || cepat jatuh || terbang terlalu tinggi || berputar di udara
+g2: Sudut lepas yang baik untuk pelajar sekitar … || 35–40 derajat || 5–10 derajat || 80–90 derajat
+g2: Setelah menolak, penolak menukar kaki agar … || tetap di dalam lingkaran || menambah jarak || keluar dari depan
+g3: Jarak naik dari 6,2 m ke 7,0 m. Kenaikannya … || 0,8 m || 1,8 m || 0,2 m
+g3: Lima tolakan: 6,0; 6,2; 6,4; 6,2; 6,2 m. Rata-ratanya … || 6,2 m || 6,4 m || 6,0 m
+g3: Video dari samping paling berguna untuk menilai … || sudut lepas dan urutan gerak || warna peluru || jumlah penonton
+g3: Penolak keluar dari depan lingkaran setelah menolak. Akibatnya … || tolakan tidak sah || jarak bertambah || mendapat bonus
+g3: Perbaikan yang paling tepat bagi penolak yang hanya memakai lengan … || melatih tolakan kaki dan putaran pinggul || menambah berat peluru || memperpendek lingkaran
+info: Tolak Peluru || 🤲:Pegangan:di bahu dekat leher ;; 🦵:Urutan:kaki ke lengan ;; 📐:Sudut:sekitar 35–40° ;; ⭕:Lingkaran:keluar dari belakang || Teknik menambah jarak
+flow: Mengevaluasi Tolakan || io:Input: rekaman tolakan dari samping dan jaraknya ;; p:Periksa pegangan dan sikap awal ;; p:Perkirakan sudut lepas dan urutan gerak ;; d:Apakah sudut lepas terlalu rendah?|Latih arah dorongan ke depan atas ;; p:Latih tolakan kaki dan putaran pinggul ;; io:Output: jarak tolakan yang meningkat
+## 4
+meta: sem=1 | el=1 | emoji=🤸 | model=Project Based Learning | mode=read | tp=F.1.4
+title: Evaluasi Rangkaian Senam dan Gerak Berirama
+desc: Menyusun dan menilai rangkaian senam lantai serta aktivitas gerak berirama dengan rubrik kelentukan, keseimbangan, kelancaran perpindahan gerak, dan kesesuaian dengan irama, lalu memperbaikinya berdasarkan rekaman.
+tt: Laporan evaluasi – rubrik rangkaian senam
+mt: Sambungan Gerak yang Terputus
+text: Kelompok senam kelas XII-3 menyiapkan penampilan untuk pentas akhir tahun. [[Rangkaian gerak]] mereka terdiri atas guling depan, sikap lilin, guling belakang, meroda, dan sikap kapal terbang, lalu dilanjutkan gerak berirama dengan musik daerah.¶Saat menonton rekaman, kelompok menilai empat aspek dengan skor 1–4: kelentukan, keseimbangan, kelancaran perpindahan gerak, dan kesesuaian dengan [[hitungan irama]]. Rata-rata skor awal kelancaran hanya 2 karena anggota berhenti terlalu lama di antara gerak.¶Mereka menemukan bahwa perpindahan dari sikap lilin ke guling belakang sering terputus. Kelompok lalu berlatih [[gerak penghubung]], misalnya menurunkan kaki perlahan lalu langsung menggulingkan badan ke belakang.¶Untuk gerak berirama, mereka memakai hitungan delapan. Setiap pola gerak dimulai tepat pada hitungan satu sehingga gerakan kelompok serempak.¶Pada rekaman ketiga, rata-rata skor kelancaran naik menjadi 3,5 dan skor kesesuaian irama naik dari 2,5 menjadi 3,6. Keselamatan juga dijaga dengan matras dan teman pembantu saat latihan meroda.
+focus: Rangkaian gerak = beberapa gerak yang disambung tanpa berhenti menjadi satu penampilan ;; Gerak penghubung = gerak peralihan yang menyambung dua gerak utama ;; Hitungan irama = ketukan musik yang dipakai untuk menyesuaikan gerak
+fex: Skor kelancaran naik dari 2 ke 3,5 ;; Skor irama naik dari 2,5 ke 3,6 ;; Hitungan delapan membuat gerak serempak
+quiz: Aspek dengan skor awal paling rendah menurut teks adalah … || kelancaran perpindahan gerak || kelentukan || keseimbangan || kostum || Skor 2.
+quiz: Perpindahan yang sering terputus adalah dari … || sikap lilin ke guling belakang || guling depan ke sikap lilin || meroda ke kapal terbang || kapal terbang ke guling depan || Menurut teks.
+quiz: Gerak berirama memakai hitungan … || delapan || tiga || lima || sepuluh || Menurut teks.
+quiz: Kenaikan skor kesesuaian irama adalah … || 1,1 || 1,5 || 3,6 || 0,5 || 3,6 − 2,5.
+quiz: Upaya keselamatan saat latihan meroda adalah … || memakai matras dan teman pembantu || berlatih di lantai keras || berlatih sendirian || memakai sepatu licin || Menurut teks.
+task: Susun rangkaian minimal empat gerak senam lantai yang kamu kuasai. Rekam penampilanmu, nilai dengan rubrik empat aspek, pilih satu perpindahan gerak yang terputus, latih gerak penghubungnya, lalu rekam ulang dan bandingkan skornya.
+disc: Mengapa penampilan yang setiap geraknya benar masih bisa mendapat nilai rendah jika perpindahan antargerak terputus?
+pem: Kelompokmu sudah hafal semua gerak, tetapi saat tampil gerakannya tidak serempak dan sering berhenti. Bagaimana cara mengevaluasi dan memperbaikinya sebelum pentas? || Rekaman latihan senam || sky(#fdf4ff,#fffaff) + ground(182,#c084fc) + person(120,178,.75,#a21caf) + person(200,178,.75,#a21caf) + person(280,178,.75,#a21caf) + txt(200,40,"sambung, serempak, aman",18,#14306e) + txt(200,215,"hitungan satu sampai delapan",14,#a21caf)
+lead: Rangkaian senam dan gerak berirama dinilai sebagai satu kesatuan. Sambungan gerak, irama, dan keselamatan sama pentingnya dengan setiap gerak.
+sec: Gerak dasar senam lantai || Guling depan, guling belakang, sikap lilin, meroda, kayang, dan sikap kapal terbang melatih kelentukan, kekuatan, dan keseimbangan. || Kuasai satu per satu
+sec: Menyambung rangkaian || Gerak penghubung membuat rangkaian mengalir. Akhir satu gerak menjadi awal gerak berikutnya tanpa berhenti lama. || Akhir menjadi awal
+sec: Gerak berirama || Gerak disesuaikan dengan hitungan musik, biasanya hitungan delapan. Kelompok memulai pola pada hitungan yang sama agar serempak. || Serempak pada hitungan satu
+sec: Menilai dengan rubrik dan keselamatan || Rubrik menilai kelentukan, keseimbangan, kelancaran, dan irama. Latihan memakai matras, pemanasan, dan bantuan teman untuk gerak yang berisiko. || Adil dan aman
+lkpd: Rubrik Rangkaian Senam || 90 menit || Kelompok menampilkan rangkaian senam dan gerak berirama. Kelompok lain menilai dengan rubrik, lalu memberi saran perbaikan sambungan gerak dan irama. ;; Tabel penilaian rangkaian: || Skor empat aspek sebelum dan sesudah latihan || Aspek;Skor rekaman 1;Catatan;Skor rekaman 2 / Kelentukan;…;…;… / Keseimbangan;…;…;… / Kelancaran;…;…;… / Kesesuaian irama;…;…;…
+proj: Koreografi Senam Bernuansa Daerah || Kelompok (5–6 orang) || Bagaimana menyusun rangkaian senam dan gerak berirama bernuansa budaya Maluku Utara yang lancar, serempak, dan aman? || Video penampilan, lembar koreografi dengan hitungan, dan grafik skor rubrik tiga rekaman. || Pilih gerak dan musik. ;; Susun koreografi dengan hitungan delapan. ;; Rekam dan nilai dengan rubrik. ;; Perbaiki sambungan gerak dan irama. ;; Tampilkan di pentas sekolah. || “Gerak yang menyatu lahir dari latihan yang tekun.”
+game: Irama Lentur || 🤸 || rocket || Luncurkan roket dengan menjawab soal gerak senam, rangkaian, dan irama. || Gerak dasar ;; Rangkaian dan irama ;; Menilai penampilan
+g1: Gerak berguling ke depan dengan dagu menempel dada disebut … || guling depan || kayang || meroda
+g1: Gerak berbaring lalu mengangkat kaki dan pinggul lurus ke atas disebut … || sikap lilin || sikap kapal terbang || guling belakang
+g1: Gerak memutar badan ke samping bertumpu kedua tangan disebut … || meroda || guling depan || sikap lilin
+g1: Gerak melengkungkan badan ke belakang bertumpu tangan dan kaki disebut … || kayang || guling depan || lompat harimau
+g1: Alat utama untuk keselamatan senam lantai adalah … || matras || bola || raket
+g2: Gerak peralihan yang menyambung dua gerak disebut … || gerak penghubung || gerak inti || gerak pendinginan
+g2: Gerak berirama biasanya memakai hitungan … || delapan || tiga || sebelas
+g2: Agar gerak kelompok serempak, setiap pola dimulai pada hitungan … || satu || empat || tujuh
+g2: Rangkaian yang baik terlihat … || mengalir tanpa berhenti lama || terputus di setiap gerak || cepat tanpa irama
+g2: Pemanasan sebelum senam berguna untuk … || mengurangi risiko cedera || menambah nilai otomatis || mengganti latihan
+g3: Skor kelancaran naik dari 2 ke 3,5. Kenaikannya … || 1,5 || 2,5 || 0,5
+g3: Skor empat aspek: 3, 4, 2, 3. Rata-ratanya … || 3 || 4 || 12
+g3: Gerak tidak serempak. Perbaikan yang tepat … || menyepakati hitungan mulai || mempercepat musik || menghapus musik
+g3: Perpindahan sering terputus. Latihan yang tepat … || gerak penghubung || kelentukan jari || lari jauh
+g3: Rekaman berulang berguna untuk … || membandingkan skor sebelum dan sesudah || mempercantik kostum || menambah peserta
+info: Rangkaian Senam || 🧘:Kelentukan:jangkauan gerak ;; ⚖️:Keseimbangan:stabil ;; 🔗:Kelancaran:gerak penghubung ;; 🎵:Irama:hitungan delapan || Sambung, serempak, aman
+flow: Mengevaluasi Rangkaian Senam || io:Input: rekaman rangkaian senam dan gerak berirama ;; p:Nilai empat aspek dengan rubrik ;; p:Temukan perpindahan atau hitungan yang bermasalah ;; d:Apakah gerak sering terputus?|Latih gerak penghubung ;; p:Latih hitungan dan keserempakan ;; io:Output: rangkaian yang lancar dan serempak
+## 5
+meta: sem=1 | el=1 | emoji=🏊 | model=Problem Based Learning | mode=read | tp=F.1.5
+title: Evaluasi Renang Gaya Bebas dan Keselamatan Air
+desc: Menilai posisi badan, kayuhan, tendangan, dan pengambilan napas renang gaya bebas, menghitung efisiensi kayuhan per 25 meter, serta menerapkan prinsip keselamatan di laut dan kolam.
+tt: Laporan evaluasi – efisiensi kayuhan dan keselamatan air
+mt: Lebih Sedikit Kayuhan, Lebih Jauh Melaju
+text: Ternate dikelilingi laut, sehingga kemampuan berenang dan keselamatan air sangat penting bagi siswa. Dalam latihan renang, Bayu memerlukan 30 kayuhan untuk menempuh 25 meter gaya bebas dan cepat lelah (data latihan).¶Rekaman dari pinggir kolam menunjukkan kepala Bayu terangkat tinggi saat mengambil napas sehingga kakinya tenggelam. Posisi badan yang tidak datar membuat hambatan air besar.¶Pelatih meminta Bayu menjaga [[posisi badan]] datar, mengambil napas dengan memutar kepala ke samping, dan menendang dari pangkal paha. Bayu menghitung [[efisiensi kayuhan]]: makin sedikit kayuhan untuk jarak yang sama, makin efisien renangnya.¶Setelah empat pekan, Bayu hanya memerlukan 22 kayuhan untuk 25 meter dan waktunya turun dari 32 menjadi 27 detik.¶Kelas juga belajar keselamatan di laut. Jika terseret [[arus balik]] yang bergerak menjauhi pantai, perenang tidak melawan arus, tetapi berenang sejajar pantai sampai keluar dari arus. Untuk menolong orang lain, siswa diajarkan meraih atau melempar benda yang mengapung, bukan langsung terjun ke air.
+focus: Efisiensi kayuhan = jarak yang ditempuh setiap satu kayuhan; makin sedikit kayuhan untuk jarak sama, makin efisien ;; Posisi badan datar = badan sejajar permukaan air agar hambatan kecil ;; Arus balik = arus laut kuat yang bergerak dari pantai ke arah laut
+fex: 30 kayuhan menjadi 22 kayuhan per 25 m ;; Waktu 32 detik menjadi 27 detik ;; Terseret arus balik: berenang sejajar pantai
+quiz: Penyebab kaki Bayu tenggelam adalah … || kepala terangkat tinggi saat mengambil napas || tendangan terlalu cepat || kolam terlalu dalam || kacamata terlalu kecil || Menurut teks.
+quiz: Cara mengambil napas yang tepat pada gaya bebas adalah … || memutar kepala ke samping || mengangkat kepala ke depan tinggi-tinggi || menahan napas sampai akhir || berhenti berenang || Menurut teks.
+quiz: Penurunan banyak kayuhan Bayu per 25 meter adalah … || 8 kayuhan || 22 kayuhan || 30 kayuhan || 5 kayuhan || 30 − 22.
+quiz: Saat terseret arus balik, tindakan yang tepat adalah … || berenang sejajar pantai sampai keluar dari arus || berenang lurus melawan arus ke pantai || diam tanpa bergerak di bawah air || menyelam ke dasar laut || Menurut teks.
+quiz: Cara aman menolong orang yang tenggelam bagi siswa adalah … || meraih atau melempar benda yang mengapung || langsung terjun tanpa alat || berteriak tanpa berbuat apa pun || mendorong korban ke tengah || Menurut teks.
+task: Berenanglah 25 meter gaya bebas dengan pengawasan guru. Minta teman menghitung banyak kayuhan dan waktumu. Perbaiki satu unsur teknik (posisi badan, napas, atau tendangan), ulangi, lalu bandingkan efisiensi kayuhan dan waktunya.
+disc: Mengapa tinggal di daerah kepulauan seperti Maluku Utara membuat kemampuan berenang dan pengetahuan keselamatan air sangat penting?
+pem: Temanmu ingin berenang di pantai yang tampak tenang, tetapi ada bagian air yang berwarna lebih gelap dan bergerak ke laut. Apa yang akan kamu sarankan, dan apa yang harus dilakukan jika seseorang terseret arus? || Papan peringatan di pantai || sky(#e0f2fe,#f5fbff) + sea(140) + boat(300,135,.7) + person(130,178,.7,#0284c7) + sun(330,50,22) + txt(200,40,"efisien di kolam, waspada di laut",17,#14306e) + txt(200,215,"berenang sejajar pantai",14,#0369a1)
+lead: Renang yang baik itu efisien dan aman. Teknik dievaluasi dengan hitungan kayuhan, sedangkan keselamatan air dipahami dari kondisi laut di sekitar kita.
+sec: Posisi badan dan tendangan || Badan datar sejajar permukaan air, wajah menghadap dasar kolam, dan tendangan berasal dari pangkal paha dengan lutut sedikit lentur. || Datar dan tendangan dari paha
+sec: Kayuhan dan napas || Lengan masuk ke air di depan bahu, menarik sampai paha, lalu keluar. Napas diambil dengan memutar kepala ke samping setiap dua atau tiga kayuhan. || Putar, bukan angkat
+sec: Efisiensi kayuhan || Hitung kayuhan untuk 25 meter. Jika kayuhan berkurang dan waktu tetap atau membaik, teknik makin efisien karena setiap kayuhan menempuh jarak lebih jauh. || Lebih sedikit, lebih jauh
+sec: Keselamatan di laut dan kolam || Berenang di tempat yang diawasi, kenali arus balik, berenang sejajar pantai bila terseret, dan tolong orang lain dengan cara meraih atau melempar benda mengapung. || Raih, lempar, jangan asal terjun
+lkpd: Hitungan Kayuhan 25 Meter || 90 menit || Setiap anggota berenang 25 meter dua kali dengan pengawasan. Teman menghitung kayuhan dan waktu, lalu kelompok menghitung jarak per kayuhan. ;; Tabel efisiensi kayuhan: || Banyak kayuhan, waktu, dan jarak per kayuhan || Percobaan;Banyak kayuhan;Waktu (detik);Jarak per kayuhan (m) / 1;…;…;… / 2;…;…;…
+proj: Kampanye Aman Berenang di Pesisir || Kelompok (4–5 orang) || Bagaimana meningkatkan efisiensi renang anggota kelompok dan pengetahuan keselamatan air warga sekolah? || Laporan efisiensi kayuhan sebelum-sesudah dan poster atau video keselamatan air bertema pesisir Ternate. || Ukur kayuhan dan waktu awal. ;; Latih unsur teknik terlemah. ;; Ukur ulang dan hitung efisiensi. ;; Susun pesan keselamatan air. ;; Bagikan media kepada warga sekolah. || “Laut adalah sahabat bagi yang memahaminya.”
+game: Arus Cerdas || 🏊 || escape || Seberangi pulau demi pulau dengan menjawab soal teknik renang dan keselamatan air. || Teknik gaya bebas ;; Efisiensi kayuhan ;; Keselamatan air
+g1: Posisi badan yang baik saat gaya bebas adalah … || datar sejajar permukaan air || tegak seperti berdiri || miring ke bawah
+g1: Tendangan gaya bebas berasal dari … || pangkal paha || lutut saja || pergelangan kaki saja
+g1: Saat gaya bebas, wajah menghadap … || dasar kolam || langit || dinding samping
+g1: Napas pada gaya bebas diambil dengan … || memutar kepala ke samping || mengangkat kepala tinggi || membalikkan badan
+g1: Lengan gaya bebas masuk ke air di … || depan bahu || belakang pinggul || samping lutut
+g2: Makin sedikit kayuhan untuk 25 m berarti … || makin efisien || makin lambat pasti || makin boros tenaga
+g2: 25 meter dengan 25 kayuhan berarti setiap kayuhan menempuh … || 1 meter || 25 meter || 0,5 meter
+g2: 25 meter dengan 20 kayuhan berarti setiap kayuhan menempuh … || 1,25 meter || 0,8 meter || 20 meter
+g2: Kepala terangkat tinggi menyebabkan … || kaki tenggelam || badan makin datar || kayuhan makin sedikit
+g2: Napas diambil setiap … kayuhan || dua atau tiga || sepuluh || dua puluh
+g3: Terseret arus balik, tindakan tepat … || berenang sejajar pantai || melawan arus lurus ke pantai || menyelam dalam
+g3: Menolong korban tenggelam yang aman bagi pelajar … || meraih atau melempar benda mengapung || langsung terjun tanpa alat || meninggalkan korban
+g3: Tempat berenang yang paling aman adalah … || tempat yang diawasi penjaga || laut berombak tanpa pengawas || dermaga kapal
+g3: Kayuhan turun dari 30 ke 22. Penurunannya … || 8 || 22 || 52
+g3: Waktu 25 m turun dari 32 ke 27 detik. Penurunannya … || 5 detik || 27 detik || 59 detik
+info: Renang Aman || 📏:Badan:datar ;; 🔄:Napas:putar ke samping ;; 🔢:Kayuhan:per 25 m ;; 🌊:Arus balik:renang sejajar pantai || Efisien dan selamat
+flow: Mengevaluasi Renang Gaya Bebas || io:Input: hitungan kayuhan dan waktu 25 meter ;; p:Hitung jarak per kayuhan ;; p:Amati posisi badan dan cara bernapas dari video ;; d:Apakah kaki tenggelam saat bernapas?|Latih putaran kepala dan posisi badan datar ;; p:Latih tendangan dari pangkal paha ;; io:Output: renang lebih efisien dan aman
+## 6
+meta: sem=1 | el=2 | emoji=🦶 | model=Teaching Games for Understanding | mode=read | tp=F.2.1
+title: Transfer Strategi ke Sepak Takraw
+desc: Memindahkan teknik menyepak, menyundul, dan pola serangan tiga sentuhan dari sepak bola dan bola voli ke sepak takraw, lalu menilai strategi mana yang tetap efektif dalam situasi gerak baru.
+tt: Laporan evaluasi – transfer strategi dalam sepak takraw
+mt: Pola Bola Voli di Atas Kaki
+text: Kelas XII-5 mencoba [[sepak takraw]], permainan net yang dimainkan dengan kaki, kepala, dan badan selain tangan. Setiap [[regu]] terdiri atas tiga pemain: tekong yang melakukan servis, serta apit kiri dan apit kanan.¶Awalnya regu langsung mengembalikan bola pada sentuhan pertama sehingga bola mudah diserang balik. Dari 20 reli, regu hanya memenangkan 6 (data latihan).¶Regu lalu memindahkan pola tiga sentuhan dari bola voli: sentuhan pertama menahan bola, sentuhan kedua mengumpan dekat net, sentuhan ketiga menyerang dengan sepakan atau sundulan. Teknik [[sepak sila]] dari sepak bola dipakai untuk menahan dan mengumpan dengan kaki bagian dalam.¶Setelah berlatih, regu memenangkan 12 dari 20 reli. Namun, strategi menyundul keras seperti dalam sepak bola kurang berhasil karena bola takraw lebih ringan dan memantul cepat. Mereka menggantinya dengan sundulan pelan yang terarah.¶Evaluasi ini menunjukkan bahwa strategi lama dapat dipakai di permainan baru, asalkan disesuaikan dengan aturan, alat, dan sifat bolanya.
+focus: Regu = tim sepak takraw yang terdiri atas tiga pemain di lapangan ;; Sepak sila = menyepak bola dengan kaki bagian dalam ;; Transfer strategi = memakai strategi yang sudah dikuasai pada situasi gerak yang berbeda
+fex: Menang 6 dari 20 reli, lalu 12 dari 20 ;; Pola tiga sentuhan dari bola voli ;; Sundulan keras diganti sundulan terarah
+quiz: Bagian tubuh yang tidak boleh dipakai dalam sepak takraw adalah … || tangan || kaki || kepala || dada || Menurut teks.
+quiz: Pemain yang melakukan servis dalam sepak takraw disebut … || tekong || apit kiri || apit kanan || libero || Menurut teks.
+quiz: Pola yang dipindahkan dari bola voli adalah … || tiga sentuhan: menahan, mengumpan, menyerang || servis atas mengapung || rotasi enam pemain || formasi depan-belakang || Menurut teks.
+quiz: Strategi yang kurang berhasil dipindahkan adalah … || sundulan keras seperti sepak bola || sepak sila untuk menahan bola || pola tiga sentuhan || mengumpan dekat net || Menurut teks.
+quiz: Persentase reli yang dimenangkan setelah berlatih adalah … || 60% || 30% || 12% || 40% || 12/20.
+task: Mainkan sepak takraw yang dimodifikasi (bola plastik ringan dan net rendah) dua babak: tanpa pola dan dengan pola tiga sentuhan. Catat reli yang dimenangkan. Tulis strategi dari cabang lain yang berhasil dan yang perlu diubah.
+disc: Mengapa teknik yang sangat efektif di sepak bola belum tentu efektif di sepak takraw? Faktor apa saja yang perlu disesuaikan?
+pem: Regumu selalu kalah reli karena bola langsung dikembalikan pada sentuhan pertama. Strategi dari cabang olahraga mana yang bisa kamu pindahkan, dan bagaimana menilai keberhasilannya? || Lapangan sepak takraw || sky(#fef3c7,#fffbeb) + ground(180,#f59e0b) + person(120,178,.7,#b45309) + person(280,178,.7,#2563c9) + flags(105) + starrow(200,80,1,true,1) + txt(200,40,"strategi lama, bola baru",18,#14306e) + txt(200,215,"tahan, umpan, serang",14,#b45309)
+lead: Strategi yang sudah dikuasai dapat menjadi modal di permainan baru. Kuncinya adalah mencoba, mengukur, lalu menyesuaikan.
+sec: Mengenal sepak takraw || Dimainkan dua regu, masing-masing tiga pemain: tekong, apit kiri, dan apit kanan. Bola dimainkan dengan kaki, kepala, dan badan, tanpa tangan, paling banyak tiga sentuhan. || Tiga pemain, tanpa tangan
+sec: Teknik dasar || Sepak sila untuk menahan dan mengumpan, sepak kuda dengan punggung kaki, dan sundulan terarah. Servis dilakukan tekong dari lingkaran servis. || Sila, kuda, sundul
+sec: Memindahkan strategi || Pola tiga sentuhan dari bola voli dan kontrol bola dari sepak bola dapat dipakai, tetapi tenaga dan arah perlu disesuaikan dengan bola takraw yang ringan. || Pakai lalu sesuaikan
+sec: Menilai keberhasilan transfer || Bandingkan reli yang dimenangkan sebelum dan sesudah strategi dipindahkan. Strategi yang tidak cocok diganti atau dimodifikasi. || Bukti dari reli
+lkpd: Uji Pola Tiga Sentuhan || 90 menit || Regu bermain dua babak sepak takraw yang dimodifikasi. Pengamat mencatat reli dan cara regu memainkan bola, lalu regu menilai strategi yang dipindahkan. ;; Tabel data reli: || Reli dimenangkan dengan dan tanpa pola || Babak;Pola;Reli dimainkan;Reli dimenangkan;Strategi asal / 1;tanpa pola;…;…;… / 2;tiga sentuhan;…;…;…
+proj: Festival Sepak Takraw Kelas || Regu (3–4 orang) || Bagaimana strategi dari cabang olahraga lain dapat membantu regu kelas kita bermain sepak takraw dengan baik? || Video permainan, data reli sebelum-sesudah, dan panduan strategi regu. || Pelajari aturan dasar sepak takraw. ;; Uji strategi dari bola voli dan sepak bola. ;; Catat reli dan nilai hasilnya. ;; Sesuaikan strategi yang kurang cocok. ;; Bertanding dalam festival kelas. || “Kaki yang terampil, pikiran yang lentur.”
+game: Takraw Tangkas || 🦶 || duel || Adu cepat menjawab soal aturan, teknik, dan transfer strategi sepak takraw. || Aturan dasar ;; Teknik dan pola ;; Menilai transfer
+g1: Jumlah pemain sepak takraw dalam satu regu di lapangan adalah … || 3 orang || 5 orang || 6 orang
+g1: Bagian tubuh yang tidak boleh menyentuh bola adalah … || tangan || kepala || kaki
+g1: Pemain yang melakukan servis disebut … || tekong || apit kanan || kapten
+g1: Batas sentuhan satu regu sebelum bola diseberangkan adalah … || 3 kali || 5 kali || 1 kali
+g1: Sepak takraw termasuk permainan … || net || invasi || lari
+g2: Menyepak dengan kaki bagian dalam disebut … || sepak sila || sepak kuda || sundulan
+g2: Pola tiga sentuhan dipindahkan dari … || bola voli || renang || tolak peluru
+g2: Sentuhan kedua dalam pola tiga sentuhan bertugas … || mengumpan dekat net || melakukan servis || menyerang langsung
+g2: Kontrol bola dengan kaki dipindahkan dari … || sepak bola || bulu tangkis || senam
+g2: Bola takraw yang ringan menuntut sundulan yang … || pelan dan terarah || sekeras mungkin || tanpa arah
+g3: Menang 6 dari 20 reli. Persentasenya … || 30% || 6% || 20%
+g3: Menang reli naik dari 6 ke 12. Kenaikannya … || 6 reli || 12 reli || 18 reli
+g3: Sundulan keras sering keluar. Langkah tepat … || mengganti dengan sundulan terarah || menyundul lebih keras || memakai tangan
+g3: Transfer strategi dinilai berhasil jika … || reli yang dimenangkan bertambah || pemain lebih lelah || bola lebih sering keluar
+g3: Mengembalikan bola pada sentuhan pertama membuat … || lawan mudah menyerang balik || serangan lebih teratur || poin otomatis
+info: Sepak Takraw || 👥:Regu:3 pemain ;; 🚫:Tangan:tidak boleh ;; 3️⃣:Sentuhan:tahan, umpan, serang ;; 🔁:Transfer:sesuaikan bola || Pakai, ukur, sesuaikan
+flow: Memindahkan Strategi ke Sepak Takraw || io:Input: strategi dari bola voli dan sepak bola ;; p:Pelajari aturan dan sifat bola takraw ;; p:Coba strategi dalam permainan ;; d:Apakah reli yang dimenangkan bertambah?|Ubah tenaga, arah, atau pola strategi ;; p:Pertahankan strategi dan latih bersama ;; io:Output: pola permainan regu yang efektif
