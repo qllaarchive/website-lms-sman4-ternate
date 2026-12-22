@@ -1,0 +1,252 @@
+## 7
+meta: sem=2 | el=2 | emoji=🤿 | model=PBL | mode=read | tp=F.2.1
+title: Fluida Statis
+desc: Menerapkan tekanan hidrostatis, hukum Pascal, dan hukum Archimedes untuk menjelaskan penyelaman, dongkrak hidrolik, dan kapal yang mengapung.
+tt: Teks penjelasan – keselamatan penyelam
+mt: Tekanan di Bawah Laut Sulamadaha
+text: Pantai Sulamadaha terkenal dengan airnya yang jernih, sehingga banyak orang menyelam di sana. Makin dalam seorang penyelam turun, makin besar tekanan yang ia rasakan di telinga.¶Tekanan zat cair pada kedalaman h disebut [[tekanan hidrostatis]], yaitu Ph = ρ × g × h. Pada kedalaman 10 m di air (ρ = 1.000 kg/m³), tekanannya 1.000 × 10 × 10 = 100.000 Pa.¶Tekanan total juga mencakup tekanan udara di permukaan, sekitar 100.000 Pa. Jadi, tekanan total pada kedalaman 10 m adalah [[200.000 Pa]], dua kali tekanan di permukaan.¶Karena tekanan berubah cepat, penyelam harus menyamakan tekanan telinga dan naik perlahan. Naik terlalu cepat dapat membahayakan paru-paru dan peredaran darah.¶Air juga memberi [[gaya apung]] ke atas sebesar berat air yang dipindahkan: Fa = ρ × g × V. Penyelam mengatur gaya apung dengan mengisi atau mengosongkan rompi apungnya agar dapat melayang.
+focus: Tekanan hidrostatis = tekanan oleh zat cair diam, Ph = ρ × g × h ;; Hukum Pascal = tekanan pada fluida dalam ruang tertutup diteruskan sama besar ke segala arah ;; Hukum Archimedes = benda dalam fluida mendapat gaya ke atas sebesar berat fluida yang dipindahkan
+fex: Pada kedalaman 5 m, Ph = 1.000 × 10 × 5 = 50.000 Pa ;; Gaya 100 N pada pengisap kecil menjadi 2.000 N pada pengisap 20 kali lebih luas ;; Balok 0,002 m³ yang tercelup di air mendapat gaya apung 20 N
+quiz: Tekanan hidrostatis pada kedalaman 10 m di air adalah … || 100.000 Pa || 200.000 Pa || 10.000 Pa || 1.000 Pa || 1.000 × 10 × 10.
+quiz: Tekanan total pada kedalaman 10 m sekitar … tekanan di permukaan. || 2 kali || 10 kali || setengah || 100 kali || 100.000 + 100.000.
+quiz: Tekanan hidrostatis tidak bergantung pada … || bentuk wadah || kedalaman || massa jenis zat cair || percepatan gravitasi || Ph = ρ × g × h.
+quiz: Benda terapung jika … || massa jenisnya lebih kecil daripada zat cair || massa jenisnya lebih besar daripada zat cair || beratnya nol || volumenya sangat kecil || Gaya apung dapat menahan beratnya.
+quiz: Mengapa penyelam harus naik perlahan? || Tekanan turun cepat dan dapat membahayakan tubuh. || Gaya apung menghilang di permukaan. || Air menjadi lebih berat di atas. || Tekanan bertambah saat naik. || Tubuh perlu menyesuaikan tekanan.
+task: Buat alat ukur tekanan sederhana dari selang bening berbentuk U, corong, dan balon. Celupkan corong pada beberapa kedalaman, catat selisih tinggi air di selang, buat grafiknya, lalu jelaskan hubungan kedalaman dan tekanan.
+disc: Kapal baja sangat berat, tetapi mengapung. Paku baja kecil justru tenggelam. Mengapa demikian?
+pem: Dongkrak hidrolik kecil di bengkel dapat mengangkat mobil hanya dengan dorongan tangan. Dari mana datangnya gaya yang besar itu? || Penyelam di laut dalam dengan kapal di atasnya || sky(#e0f5ff,#f8fdff) + sea(90,#2fa8d6,#0b4a78) + boat(110,90,.8) + coral(90,215,#ff8a6b) + coral(310,215,#ffc36b) + txt(210,40,"Ph = ρ × g × h",20,#14306e) + txt(210,160,"makin dalam, makin besar",15,#ffffff)
+lead: Zat cair yang diam pun menekan ke segala arah. Tekanan itu dapat mengangkat mobil dan membuat kapal baja mengapung.
+sec: Tekanan hidrostatis || Tekanan zat cair bertambah dengan kedalaman dan massa jenis, tetapi tidak bergantung pada bentuk wadah. Tekanan total sama dengan tekanan udara luar ditambah tekanan hidrostatis. || P = P0 + ρ × g × h
+sec: Hukum Pascal || Tekanan yang diberikan pada fluida tertutup diteruskan sama besar ke segala arah. Gaya kecil pada pengisap sempit menjadi gaya besar pada pengisap luas. || F1/A1 = F2/A2
+sec: Hukum Archimedes || Gaya apung sama dengan berat fluida yang dipindahkan. Benda terapung, melayang, atau tenggelam bergantung pada perbandingan massa jenisnya dengan fluida. || Fa = ρ × g × V tercelup
+sec: Tegangan permukaan dan viskositas || Tegangan permukaan membuat serangga kecil dapat berjalan di atas air. Viskositas adalah kekentalan fluida yang menghambat gerak benda di dalamnya. || Air encer, madu kental
+lkpd: Terapung, Melayang, Tenggelam || 80 menit || Celupkan beberapa benda ke dalam air tawar dan air garam. Ukur massa dan volumenya, hitung massa jenisnya, ramalkan keadaannya, lalu bandingkan dengan hasil pengamatan. ;; Tabel pengamatan: || Massa jenis dan keadaan benda di air || Benda;Massa (g);Volume (cm³);Massa jenis (g/cm³);Keadaan di air / Kayu;…;…;…;… / Telur;…;…;…;… / Batu;…;…;…;… / Lilin;…;…;…;…
+proj: Dongkrak Hidrolik dari Alat Suntik || Kelompok (3–4 orang) || Bagaimana membuat alat angkat sederhana yang memanfaatkan hukum Pascal? || Model dongkrak hidrolik dari alat suntik bekas tanpa jarum, data gaya, dan penjelasan cara kerjanya. || Kumpulkan alat suntik tanpa jarum berbagai ukuran. ;; Rangkai dengan selang berisi air. ;; Ukur beban yang dapat diangkat. ;; Bandingkan dengan hitungan hukum Pascal. ;; Demonstrasikan alatnya. || “Dorongan kecil, tenaga besar.”
+game: Selam Dalam || 🤿 || rocket || Luncurkan roket dengan menghitung tekanan, gaya hidrolik, dan gaya apung. || Tekanan hidrostatis ;; Hukum Pascal ;; Hukum Archimedes
+g1: Tekanan hidrostatis di air pada kedalaman 3 m (g = 10 m/s²) adalah … || 30.000 Pa || 3.000 Pa || 300.000 Pa
+g1: Kedalaman menjadi 4 kali. Tekanan hidrostatisnya menjadi … || 4 kali || 16 kali || tetap
+g1: Gaya 200 N pada luas 0,5 m². Tekanannya … || 400 Pa || 100 Pa || 200,5 Pa
+g1: Bendungan dibuat lebih tebal di bagian … || bawah || atas || tengah
+g1: Pada kedalaman yang sama, tekanan terbesar terdapat pada zat cair dengan massa jenis … || terbesar || terkecil || sama saja
+g2: A1 = 5 cm², A2 = 100 cm², F1 = 50 N. Gaya F2 … || 1.000 N || 2,5 N || 250 N
+g2: Beban 6.000 N diangkat pengisap 300 cm². Pengisap kecil 10 cm² perlu gaya … || 200 N || 600 N || 20 N
+g2: Alat yang memakai hukum Pascal adalah … || rem hidrolik || termometer || balon udara
+g2: Pada dongkrak hidrolik, besaran yang sama di kedua pengisap adalah … || tekanan || gaya || luas
+g2: Pengisap besar 25 kali lebih luas. Gayanya menjadi … || 25 kali || 5 kali || 1/25 kali
+g3: Benda 0,003 m³ tercelup seluruhnya di air. Gaya apungnya … || 30 N || 3 N || 300 N
+g3: Benda dengan massa jenis 800 kg/m³ di air akan … || terapung || tenggelam || melayang
+g3: Balok kayu bermassa jenis 600 kg/m³ terapung di air. Bagian yang tercelup … || 60% || 40% || 100%
+g3: Berat benda di udara 50 N dan di air 35 N. Gaya apungnya … || 15 N || 85 N || 35 N
+g3: Telur yang tenggelam di air tawar dapat terapung di air garam karena … || massa jenis air garam lebih besar || telur menjadi lebih ringan || gravitasi berkurang
+info: Fluida Statis || 🌊:Hidrostatis:ρ × g × h ;; 🔧:Pascal:F1/A1 = F2/A2 ;; 🚢:Archimedes:Fa = ρ × g × V ;; 🥚:Terapung:ρ benda < ρ fluida || Makin dalam, makin besar tekanannya
+flow: Menentukan Keadaan Benda di Air || io:Input: massa dan volume benda ;; p:Hitung massa jenis benda ;; p:Bandingkan dengan massa jenis fluida ;; d:Apakah massa jenis benda lebih kecil?|Benda tenggelam, hitung gaya apung penuh ;; p:Hitung bagian yang tercelup ;; io:Output: terapung, melayang, atau tenggelam
+## 8
+meta: sem=2 | el=2 | emoji=🚿 | model=PjBL | mode=project | tp=F.2.2,F.2.1
+title: Fluida Dinamis dan Karya Fluida
+desc: Membuat karya yang memanfaatkan debit, asas kontinuitas, dan hukum Bernoulli, seperti penyiram kebun, penyemprot, atau model sayap.
+tt: Teks penjelasan – selang kebun sekolah
+mt: Menyiram Kebun dengan Ujung Selang yang Dipencet
+text: Murid SMA Negeri 4 Kota Ternate menyiram kebun sekolah dengan selang. Air keluar 0,5 liter setiap detik. Volume air yang mengalir setiap satuan waktu ini disebut [[debit]], Q = A × v.¶Luas penampang selang 5 cm², sehingga kelajuan air di dalam selang v = 500 cm³/s : 5 cm² = 100 cm/s atau 1 m/s.¶Ketika ujung selang dipencet menjadi 1 cm², debitnya tetap. Kelajuan air naik menjadi 500 : 1 = 500 cm/s atau [[5 m/s]], sehingga air menyembur lebih jauh. Inilah asas kontinuitas: A1 × v1 = A2 × v2.¶Hukum Bernoulli menyatakan bahwa pada aliran mendatar, tekanan fluida lebih [[rendah]] di tempat yang kelajuannya lebih besar.¶Prinsip ini dipakai pada penyemprot parfum, karburator, dan venturimeter. Hukum Bernoulli juga membantu menjelaskan gaya angkat pada sayap pesawat, bersama pembelokan udara ke bawah oleh sayap.
+focus: Debit = volume fluida yang mengalir setiap satuan waktu, Q = V/t = A × v ;; Asas kontinuitas = debit fluida tak termampatkan tetap di sepanjang pipa, A1 × v1 = A2 × v2 ;; Hukum Bernoulli = jumlah tekanan, energi kinetik, dan energi potensial tiap satuan volume fluida ideal bernilai tetap
+fex: 0,5 liter setiap detik mengisi ember 10 liter dalam 20 detik ;; Penampang seperlima membuat air 5 kali lebih cepat ;; Atap dapat terangkat saat angin kencang bertiup di atasnya
+quiz: Kelajuan air saat ujung selang dipencet menjadi 1 cm² adalah … || 5 m/s || 1 m/s || 0,2 m/s || 50 m/s || 500 cm³/s : 1 cm².
+quiz: Apa yang tetap ketika ujung selang dipencet? || debit air || kelajuan air || luas penampang || jarak semburan || A × v tetap.
+quiz: Menurut hukum Bernoulli, pada pipa mendatar tekanan lebih rendah di bagian yang … || kelajuan alirannya lebih besar || kelajuan alirannya lebih kecil || penampangnya lebih luas || airnya diam || Kelajuan besar, tekanan kecil.
+quiz: Waktu untuk mengisi ember 10 liter dengan debit 0,5 liter setiap detik adalah … || 20 s || 5 s || 10,5 s || 50 s || 10/0,5.
+quiz: Alat yang bekerja berdasarkan hukum Bernoulli adalah … || penyemprot parfum || dongkrak hidrolik || neraca pegas || termometer raksa || Udara cepat menurunkan tekanan.
+task: Buat satu karya yang memakai hukum fluida, misalnya penyiram tetes, air mancur botol, atau penyemprot. Gambar rancangannya, hitung debit dan kelajuan airnya, uji karyamu, lalu catat dua perbaikan yang membuatnya bekerja lebih baik.
+disc: Saat angin kencang, atap seng rumah dapat terangkat ke atas, bukan tertekan ke bawah. Mengapa hal itu terjadi?
+pem: Kebun sekolah berada jauh dari keran. Bagaimana merancang penyiram yang airnya menyembur jauh tanpa pompa tambahan? || Murid menyiram kebun dengan selang || sky(#e6f8ff,#fbfeff) + ground(180,#a9d8a0) + tree(320,178,.9) + person(120,180,.75,#2563c9) + txt(200,40,"A1 × v1 = A2 × v2",20,#14306e) + txt(200,215,"sempit, lebih cepat",14,#0b7285)
+lead: Fluida yang bergerak menyimpan energi. Dengan mengatur luas penampang dan ketinggian, kita dapat mengatur kelajuan dan tekanannya.
+sec: Debit dan kontinuitas || Debit adalah hasil kali luas penampang dan kelajuan aliran. Untuk fluida tak termampatkan, debit di setiap bagian pipa sama besar. || A1 × v1 = A2 × v2
+sec: Hukum Bernoulli || Pada fluida ideal, jumlah tekanan, energi kinetik tiap volume, dan energi potensial tiap volume tetap sepanjang aliran. || P + ½ρv² + ρgh = tetap
+sec: Teorema Torricelli || Kelajuan air yang keluar dari lubang tangki sama dengan kelajuan benda yang jatuh bebas dari permukaan air ke lubang itu. || v = √(2 × g × h)
+sec: Merancang karya fluida || Tentukan tujuan karya, hitung debit dan tekanan yang dibutuhkan, buat purwarupa, uji, dan perbaiki. Catat setiap perubahan dan hasil ujinya. || Rancang, uji, perbaiki
+lkpd: Semburan Botol Berlubang || 80 menit || Lubangi botol pada tiga ketinggian. Isi penuh, buka lubangnya bergantian, dan ukur jarak semburan. Bandingkan kelajuan hitung dari teorema Torricelli dengan hasil pengamatan. ;; Tabel pengamatan: || Kedalaman lubang dan semburan air || Kedalaman lubang (cm);Kelajuan hitung (m/s);Jarak semburan (cm);Catatan / 5;1,0;…;… / 11;1,5;…;… / 20;2,0;…;…
+proj: Karya Fluida untuk Sekolah || Kelompok (4–5 orang) || Karya fluida apa yang dapat menyelesaikan satu masalah nyata di sekolah, misalnya penyiraman kebun atau tempat cuci tangan? || Karya fluida yang berfungsi, gambar rancangan, hitungan debit dan tekanan, serta laporan uji. || Temukan masalah yang melibatkan air atau udara. ;; Rancang karya dan hitung debitnya. ;; Buat purwarupa dari bahan murah. ;; Uji, ukur, dan perbaiki. ;; Pamerkan karya dan jelaskan hukum fluidanya. || “Air mengikuti hukum, kita mengatur jalannya.”
+game: Aliran Cepat || 🚿 || duel || Adu cepat menghitung debit, kelajuan aliran, dan tekanan fluida. || Debit ;; Kontinuitas ;; Bernoulli dan Torricelli
+g1: Volume 60 liter mengalir dalam 30 s. Debitnya … || 2 liter/s || 30 liter/s || 0,5 liter/s
+g1: A = 0,01 m² dan v = 2 m/s. Debitnya … || 0,02 m³/s || 2,01 m³/s || 0,005 m³/s
+g1: Debit 0,1 m³/s mengisi tangki 6 m³ dalam … || 60 s || 6 s || 0,6 s
+g1: Satuan debit dalam SI adalah … || m³/s || m/s || kg/m³
+g1: Debit 0,06 m³/s melalui penampang 0,02 m². Kelajuannya … || 3 m/s || 0,0012 m/s || 0,3 m/s
+g2: A1 = 8 cm² (2 m/s) menyempit menjadi A2 = 4 cm². Kelajuannya … || 4 m/s || 1 m/s || 8 m/s
+g2: Penampang pipa menjadi 1/3 kali. Kelajuannya menjadi … || 3 kali || 1/3 kali || 9 kali
+g2: Diameter pipa menjadi setengahnya. Kelajuannya menjadi … || 4 kali || 2 kali || setengahnya
+g2: Air sungai mengalir lebih cepat di bagian yang … || sempit || lebar || dalam dan lebar
+g2: Kelajuan air naik dari 1 m/s menjadi 5 m/s. Penampangnya menjadi … || 1/5 kali || 5 kali || tetap
+g3: Lubang tangki 5 m di bawah permukaan air (g = 10 m/s²). Kelajuan air keluar … || 10 m/s || 5 m/s || 50 m/s
+g3: Lubang tangki 1,25 m di bawah permukaan air. Kelajuan air keluar … || 5 m/s || 1,25 m/s || 12,5 m/s
+g3: Alat untuk mengukur kelajuan aliran dalam pipa adalah … || venturimeter || barometer || higrometer
+g3: Selembar kertas ditiup di bagian atasnya. Kertas akan … || terangkat || turun || diam saja
+g3: Dua perahu yang bergerak cepat berdampingan cenderung … || saling mendekat || saling menjauh || berhenti
+info: Fluida Dinamis || 🚰:Debit:Q = A × v ;; 🔁:Kontinuitas:A1v1 = A2v2 ;; ✈️:Bernoulli:cepat, tekanan rendah ;; 🕳️:Torricelli:v = √(2gh) || Sempit lebih cepat, cepat lebih rendah tekanannya
+flow: Merancang Karya Fluida || io:Input: masalah yang perlu diselesaikan ;; p:Tentukan debit yang dibutuhkan ;; p:Hitung penampang dan kelajuan ;; d:Apakah purwarupa bekerja sesuai hitungan?|Periksa kebocoran dan ubah penampangnya ;; p:Catat hasil uji dan perbaikan ;; io:Output: karya fluida yang berfungsi
+## 9
+meta: sem=2 | el=3 | emoji=🌊 | model=DL | mode=read | tp=F.3.1
+title: Getaran dan Gelombang
+desc: Menganalisis getaran harmonik, besaran gelombang, dan gejala gelombang seperti pembiasan, difraksi, serta interferensi pada ombak dan tali.
+tt: Teks penjelasan – ombak di sekitar pulau
+mt: Perahu yang Naik Turun di Selat Ternate
+text: Sebuah perahu berlabuh di Selat Ternate. Dalam 40 detik, perahu naik turun 10 kali karena ombak. Waktu satu kali naik turun disebut [[periode]], yaitu T = 40/10 = 4 s.¶Banyaknya getaran setiap detik disebut frekuensi, f = 1/T = 0,25 Hz. Jarak antara dua puncak ombak yang berdekatan adalah 12 m. Jarak ini disebut panjang gelombang.¶Cepat rambat ombak v = λ × f = 12 × 0,25 = [[3 m/s]].¶Perahu hanya naik turun, tidak ikut terbawa ombak ke pantai. Gelombang merambatkan [[energi]], sedangkan partikel airnya kembali ke sekitar tempat semula.¶Ketika ombak mendekati pantai yang dangkal, kelajuannya berkurang dan arahnya berbelok. Gejala ini disebut pembiasan, dan inilah sebabnya garis ombak hampir selalu sejajar dengan pantai.
+focus: Periode dan frekuensi = waktu satu getaran dan banyaknya getaran setiap detik, f = 1/T ;; Cepat rambat gelombang = hasil kali panjang gelombang dan frekuensi, v = λ × f ;; Interferensi = perpaduan dua gelombang yang saling menguatkan atau melemahkan
+fex: 10 getaran dalam 40 s memiliki periode 4 s dan frekuensi 0,25 Hz ;; λ = 12 m dan f = 0,25 Hz menghasilkan v = 3 m/s ;; Dua ombak yang bertemu membentuk puncak yang lebih tinggi
+quiz: Periode naik turun perahu adalah … || 4 s || 10 s || 0,25 s || 40 s || 40/10.
+quiz: Cepat rambat ombak pada teks adalah … || 3 m/s || 48 m/s || 12 m/s || 0,3 m/s || 12 × 0,25.
+quiz: Mengapa perahu tidak terbawa ombak ke pantai? || Gelombang merambatkan energi, bukan memindahkan air dalam jumlah besar. || Perahu terlalu berat. || Ombaknya berhenti di perahu. || Frekuensinya terlalu besar. || Partikel air hanya bergerak bolak-balik.
+quiz: Garis ombak menjadi sejajar pantai karena gejala … || pembiasan || pemantulan || resonansi || polarisasi || Kelajuan berubah di air dangkal.
+quiz: Jika frekuensi gelombang dua kali dan cepat rambatnya tetap, panjang gelombangnya … || menjadi setengahnya || menjadi dua kali || tetap || menjadi empat kali || λ = v/f.
+task: Buat bandul dari tali dan pemberat. Ukur waktu 10 getaran untuk tiga panjang tali yang berbeda, hitung periodenya, buat grafik periode kuadrat terhadap panjang tali, lalu gunakan grafik itu untuk menaksir percepatan gravitasi.
+disc: Teluk yang mulutnya sempit biasanya memiliki air yang lebih tenang, tetapi ombak tetap menyebar ke dalamnya. Gejala gelombang apa yang menjelaskan hal ini?
+pem: Setelah batu dijatuhkan ke kolam, riak menyebar ke segala arah, tetapi daun di permukaan hanya naik turun. Apa yang sebenarnya berpindah? || Perahu di atas ombak dekat pulau || sky(#e3f3ff,#fbfdff) + mount(300,150,150,70,#5c7f62,#79a07f) + sea(140,#2f9fd0,#0c4d7c) + boat(130,142,.9) + txt(200,40,"v = λ × f",24,#14306e) + txt(200,215,"yang merambat adalah energi",14,#ffffff)
+lead: Getaran adalah gerak bolak-balik, dan gelombang adalah getaran yang merambat. Keduanya hadir pada ombak, tali, bunyi, dan cahaya.
+sec: Getaran harmonik || Bandul dan pegas bergetar dengan periode tetap untuk simpangan kecil. Periode bandul bergantung pada panjang tali dan gravitasi, bukan pada massa bandul. || T = 2π√(l/g) dan T = 2π√(m/k)
+sec: Besaran gelombang || Gelombang memiliki amplitudo, panjang gelombang, frekuensi, dan cepat rambat. Frekuensi ditentukan sumbernya, cepat rambat ditentukan mediumnya. || v = λ × f
+sec: Gelombang transversal dan longitudinal || Pada gelombang transversal, arah getar tegak lurus arah rambat. Pada gelombang longitudinal, arah getar sejajar arah rambat, seperti pada bunyi. || Tali: transversal, bunyi: longitudinal
+sec: Gejala gelombang || Gelombang dapat dipantulkan, dibiaskan, menyebar setelah melewati celah (difraksi), dan berpadu (interferensi). || Pantul, bias, difraksi, interferensi
+lkpd: Periode Bandul || 80 menit || Ayunkan bandul dengan simpangan kecil. Ukur waktu 10 getaran untuk setiap panjang tali, lalu selidiki apakah massa bandul memengaruhi periodenya. ;; Tabel pengamatan: || Panjang tali dan periode bandul || Panjang tali (cm);Waktu 10 getaran (s);Periode T (s);T² (s²) / 25;…;…;… / 50;…;…;… / 75;…;…;… / 100;…;…;…
+proj: Peta Ombak Aman Berperahu || Kelompok (3–4 orang) || Bagaimana data ombak dapat membantu nelayan dan penumpang perahu memutuskan waktu berlayar yang aman? || Infografis berisi tinggi, periode, dan cepat rambat ombak selama tiga hari serta saran keselamatan. || Ambil data ombak dari laman BMKG. ;; Hitung frekuensi dan cepat rambatnya. ;; Buat grafik tinggi ombak. ;; Susun saran keselamatan. ;; Bagikan infografis kepada warga pesisir. || “Baca ombaknya sebelum angkat jangkar.”
+game: Penunggang Ombak || 🌊 || rocket || Luncurkan roket dengan menghitung periode, frekuensi, dan cepat rambat gelombang. || Getaran ;; Cepat rambat ;; Gejala gelombang
+g1: 20 getaran dalam 10 s. Frekuensinya … || 2 Hz || 0,5 Hz || 200 Hz
+g1: Frekuensi 5 Hz. Periodenya … || 0,2 s || 5 s || 2 s
+g1: Panjang tali bandul menjadi 4 kali. Periodenya menjadi … || 2 kali || 4 kali || 16 kali
+g1: Massa bandul dibuat dua kali lipat. Periodenya … || tetap || dua kali || setengahnya
+g1: Simpangan terbesar pada getaran disebut … || amplitudo || frekuensi || periode
+g2: λ = 2 m dan f = 5 Hz. Cepat rambatnya … || 10 m/s || 2,5 m/s || 7 m/s
+g2: v = 340 m/s dan f = 170 Hz. Panjang gelombangnya … || 2 m || 0,5 m || 510 m
+g2: v = 20 m/s dan λ = 4 m. Frekuensinya … || 5 Hz || 80 Hz || 0,2 Hz
+g2: Jarak dua puncak berurutan 6 m. Panjang gelombangnya … || 6 m || 3 m || 12 m
+g2: Gelombang pindah dari air dalam ke air dangkal. Yang tetap adalah … || frekuensi || cepat rambat || panjang gelombang
+g3: Penyebaran gelombang setelah melewati celah disebut … || difraksi || refraksi || refleksi
+g3: Dua gelombang sefase bertemu. Hasilnya … || saling menguatkan || saling meniadakan || berhenti
+g3: Bunyi di udara termasuk gelombang … || longitudinal || transversal || elektromagnetik
+g3: Gema terjadi karena gelombang mengalami … || pemantulan || difraksi || polarisasi
+g3: Gelombang yang tidak memerlukan medium adalah … || cahaya || bunyi || ombak
+info: Getaran dan Gelombang || ⏱️:Periode:T = 1/f ;; 🌊:Cepat rambat:v = λ × f ;; ↕️:Jenis:transversal dan longitudinal ;; 🔀:Gejala:pantul, bias, difraksi, interferensi || Energi merambat, medium tetap di tempat
+flow: Menghitung Besaran Gelombang || io:Input: data waktu, jarak, dan banyak gelombang ;; p:Hitung periode dan frekuensi ;; p:Tentukan panjang gelombang ;; d:Apakah mediumnya berubah?|Hitung v = λ × f ;; p:Frekuensi tetap, hitung λ yang baru ;; io:Output: cepat rambat atau panjang gelombang
+## 10
+meta: sem=2 | el=3 | emoji=🔊 | model=PBL | mode=read | tp=F.3.2
+title: Bunyi dan Penerapannya
+desc: Menerapkan cepat rambat, resonansi, taraf intensitas, dan efek Doppler pada sonar kapal, alat musik, dan perlindungan pendengaran.
+tt: Teks penjelasan – sonar kapal nelayan
+mt: Mencari Ikan dengan Bunyi
+text: Kapal penangkap cakalang di Laut Maluku memakai sonar untuk mengetahui kedalaman laut dan letak kawanan ikan. Alat ini mengirim bunyi berfrekuensi tinggi, yaitu [[ultrasonik]], ke dalam air.¶Bunyi merambat di air laut sekitar 1.500 m/s, jauh lebih cepat daripada di udara, yaitu 340 m/s. Partikel zat cair lebih rapat sehingga getaran diteruskan lebih cepat.¶Jika pantulan dari dasar laut diterima kembali setelah 0,2 s, bunyi telah menempuh jarak pergi dan pulang. Kedalaman laut d = v × t/2 = 1.500 × 0,2/2 = [[150 m]].¶Mesin kapal juga menghasilkan bunyi keras. Kekerasan bunyi dinyatakan dengan [[taraf intensitas]] dalam desibel (dB). Setiap kenaikan 10 dB berarti intensitas bunyi menjadi 10 kali.¶Awak yang bekerja dekat mesin 90 dB selama berjam-jam dapat mengalami gangguan pendengaran. Karena itu, mereka perlu memakai pelindung telinga.
+focus: Taraf intensitas = ukuran kerasnya bunyi, TI = 10 log (I/I0) dalam desibel ;; Resonansi = ikut bergetarnya benda karena frekuensinya sama dengan sumber getar ;; Efek Doppler = perubahan frekuensi yang didengar karena sumber atau pendengar bergerak
+fex: Naik dari 60 dB ke 70 dB berarti intensitasnya 10 kali ;; Kotak gitar memperkuat bunyi dawai ;; Sirene ambulans terdengar lebih tinggi saat mendekat
+quiz: Kedalaman laut jika pantulan sonar diterima setelah 0,2 s adalah … || 150 m || 300 m || 75 m || 1.500 m || 1.500 × 0,2/2.
+quiz: Mengapa jarak tempuh bunyi dibagi dua pada perhitungan sonar? || Bunyi menempuh jarak pergi dan pulang. || Cepat rambatnya berkurang setengah. || Laut memiliki dua lapisan. || Frekuensinya menjadi dua kali. || Pantulan kembali ke kapal.
+quiz: Jika taraf intensitas naik dari 60 dB menjadi 80 dB, intensitas bunyi menjadi … || 100 kali || 20 kali || 10 kali || 2 kali || Dua kali kenaikan 10 dB.
+quiz: Bunyi merambat paling cepat di … || baja || air || udara || ruang hampa || Partikelnya sangat rapat dan terikat kuat.
+quiz: Saat ambulans menjauh, sirenenya terdengar … || lebih rendah || lebih tinggi || tetap || menghilang || Frekuensi yang diterima berkurang.
+task: Ukur taraf intensitas bunyi di lima tempat di sekolah dengan aplikasi pengukur di ponsel, misalnya kelas, kantin, dan jalan raya. Buat grafik batangnya, tentukan tempat yang berisiko bagi pendengaran, lalu usulkan dua cara mengurangi kebisingan.
+disc: Apakah musik keras melalui penyuara telinga sama berbahayanya dengan suara mesin? Jelaskan dengan data taraf intensitas dan lama paparan.
+pem: Nelayan tidak dapat melihat dasar laut, tetapi mengetahui kedalamannya hanya dalam sekejap. Bagaimana bunyi memberi mereka informasi itu? || Kapal mengirim bunyi ke dasar laut || sky(#e3f3ff,#fbfdff) + sea(90,#2f9fd0,#07304f) + boat(200,90,1) + coral(110,215,#ff8a6b) + coral(290,215,#ffc36b) + txt(200,40,"d = v × t : 2",22,#14306e) + txt(200,165,"kirim, pantul, terima",15,#ffffff)
+lead: Bunyi tidak hanya untuk didengar. Dengan bunyi, kita dapat memetakan laut, memeriksa janin, dan menyetem alat musik.
+sec: Cepat rambat bunyi || Bunyi memerlukan medium. Umumnya bunyi merambat paling cepat di zat padat, lalu zat cair, dan paling lambat di gas. || baja > air > udara
+sec: Sumber bunyi dan resonansi || Dawai, pipa organa, dan selaput gendang menghasilkan nada dengan frekuensi tertentu. Resonansi memperkuat bunyi alat musik. || f0 = v/(2L) untuk dawai dan pipa terbuka
+sec: Intensitas dan taraf intensitas || Intensitas bunyi berkurang dengan kuadrat jarak. Telinga manusia peka terhadap rentang yang sangat lebar sehingga dipakai skala logaritma. || TI = 10 log (I/I0), I0 = 10⁻¹² W/m²
+sec: Efek Doppler || Jika sumber dan pendengar saling mendekat, frekuensi yang terdengar lebih tinggi. Jika saling menjauh, frekuensinya lebih rendah. || fp = f × (v ± vp)/(v ∓ vs)
+lkpd: Peta Kebisingan Sekolah || 80 menit || Ukur taraf intensitas bunyi di beberapa tempat dan waktu dengan aplikasi ponsel. Ulangi tiga kali, hitung rata-ratanya, lalu tentukan tempat yang perlu dikurangi kebisingannya. ;; Tabel pengamatan: || Taraf intensitas bunyi di sekolah || Tempat;Pengukuran 1 (dB);Pengukuran 2 (dB);Pengukuran 3 (dB);Rata-rata (dB) / Ruang kelas;…;…;…;… / Kantin;…;…;…;… / Lapangan;…;…;…;… / Tepi jalan;…;…;…;…
+proj: Alat Musik dari Barang Bekas || Kelompok (3–4 orang) || Bagaimana membuat alat musik yang nadanya dapat dihitung dan disetem dengan konsep fisika? || Alat musik tiup atau petik dengan data panjang, frekuensi hitung, frekuensi terukur, dan pertunjukan singkat. || Pilih jenis alat musik. ;; Hitung panjang untuk setiap nada. ;; Buat alatnya. ;; Ukur frekuensi dengan aplikasi penyetem. ;; Setem ulang dan tampilkan. || “Nada yang tepat lahir dari ukuran yang tepat.”
+game: Duel Gema || 🔊 || duel || Adu cepat menghitung jarak pantulan, taraf intensitas, dan frekuensi bunyi. || Cepat rambat dan pantulan ;; Taraf intensitas ;; Resonansi dan Doppler
+g1: Kilat terlihat, guntur terdengar 3 s kemudian (v = 340 m/s). Jaraknya … || 1.020 m || 113 m || 510 m
+g1: Gema dari tebing terdengar setelah 2 s (v = 340 m/s). Jarak tebing … || 340 m || 680 m || 170 m
+g1: Sonar menerima pantulan setelah 0,4 s (v = 1.500 m/s). Kedalamannya … || 300 m || 600 m || 150 m
+g1: Bunyi tidak dapat merambat di … || ruang hampa || air || kayu
+g1: Bunyi berfrekuensi di atas 20.000 Hz disebut … || ultrasonik || infrasonik || audiosonik
+g2: I = 10⁻⁶ W/m² dan I0 = 10⁻¹² W/m². Taraf intensitasnya … || 60 dB || 6 dB || 18 dB
+g2: Sepuluh mesin yang sama, masing-masing 70 dB, berbunyi bersama. Tarafnya … || 80 dB || 700 dB || 70 dB
+g2: Kenaikan 30 dB berarti intensitas menjadi … || 1.000 kali || 30 kali || 3 kali
+g2: Jarak dari sumber bunyi dua kali lebih jauh. Intensitasnya … || 1/4 kali || 1/2 kali || 4 kali
+g2: Cara mengurangi bising di ruang mesin adalah … || memakai pelindung telinga || menambah mesin || mengecat dinding putih
+g3: Dawai 0,5 m dengan cepat rambat 400 m/s. Nada dasarnya … || 400 Hz || 200 Hz || 800 Hz
+g3: Pipa organa terbuka 0,85 m (v = 340 m/s). Nada dasarnya … || 200 Hz || 400 Hz || 100 Hz
+g3: Garpu tala dan kolom udara bergetar bersama karena … || frekuensinya sama || massanya sama || warnanya sama
+g3: Kereta mendekat sambil membunyikan klakson. Bunyinya terdengar … || lebih tinggi || lebih rendah || tetap
+g3: Bunyi ultrasonik dipakai untuk … || memeriksa janin || mengukur suhu || menimbang berat
+info: Bunyi || 📡:Sonar:d = v × t/2 ;; 🎸:Resonansi:frekuensi sama ;; 🎚️:Taraf intensitas:+10 dB, 10 kali ;; 🚑:Doppler:mendekat lebih tinggi || Bunyi membawa informasi dan energi
+flow: Mengukur Jarak dengan Bunyi || io:Input: waktu dan cepat rambat bunyi ;; p:Tentukan medium perambatan ;; p:Hitung jarak tempuh v × t ;; d:Apakah waktu yang diukur mencakup pantulan?|Jarak tempuh sama dengan jarak benda ;; p:Bagi jarak tempuh dengan dua ;; io:Output: jarak atau kedalaman
+## 11
+meta: sem=2 | el=3 | emoji=🌡️ | model=PBL | mode=read | tp=F.3.3
+title: Kalor dan Perpindahannya
+desc: Menganalisis kalor jenis, kalor laten, asas Black, serta konduksi, konveksi, dan radiasi pada minuman, es ikan, dan angin laut.
+tt: Teks penjelasan – kopi rempah dan angin laut
+mt: Kopi Rempah yang Cepat Dingin
+text: Penjual kopi rempah di tepi pantai Falajawa mencampur 200 g air panas 80 °C dengan 100 g air biasa 20 °C. Kalor berpindah dari air panas ke air dingin sampai suhunya sama.¶Menurut [[asas Black]], kalor yang dilepas sama dengan kalor yang diterima. Karena zatnya sama, suhu akhir T = (200 × 80 + 100 × 20)/300 = [[60 °C]].¶Untuk menaikkan suhu air dibutuhkan kalor Q = m × c × ΔT. Kalor jenis air 4.200 J/kg °C, jauh lebih besar daripada pasir, yaitu sekitar 800 J/kg °C.¶Perbedaan inilah yang menimbulkan angin. Pada siang hari, daratan lebih cepat panas daripada laut. Udara di atas daratan naik dan digantikan udara sejuk dari laut. Perpindahan kalor melalui aliran seperti ini disebut [[konveksi]].¶Nelayan memakai angin darat pada malam hari untuk berangkat melaut dan angin laut pada siang hari untuk pulang. Mereka juga membawa es karena es menyerap banyak kalor saat mencair.
+focus: Kalor jenis = kalor yang dibutuhkan untuk menaikkan suhu 1 kg zat sebesar 1 °C ;; Asas Black = kalor yang dilepas benda panas sama dengan kalor yang diterima benda dingin ;; Kalor laten = kalor untuk mengubah wujud zat pada suhu tetap, Q = m × L
+fex: Memanaskan 2 kg air dari 25 °C ke 100 °C membutuhkan 630.000 J ;; 200 g air 80 °C dan 100 g air 20 °C menjadi 60 °C ;; Meleburkan 1 kg es membutuhkan sekitar 336.000 J
+quiz: Suhu akhir campuran air pada teks adalah … || 60 °C || 50 °C || 40 °C || 100 °C || (16.000 + 2.000)/300.
+quiz: Kalor untuk memanaskan 2 kg air dari 25 °C ke 100 °C adalah … || 630.000 J || 840.000 J || 150.000 J || 315.000 J || 2 × 4.200 × 75.
+quiz: Mengapa daratan lebih cepat panas daripada laut? || Kalor jenis pasir dan tanah lebih kecil daripada air. || Daratan lebih dekat dengan Matahari. || Laut memantulkan semua cahaya. || Massa jenis daratan lebih kecil. || Kalor yang sama menaikkan suhu lebih besar.
+quiz: Angin laut terjadi karena perpindahan kalor secara … || konveksi || konduksi || radiasi saja || sublimasi || Udara mengalir membawa kalor.
+quiz: Selama es melebur, suhunya … || tetap || naik || turun || naik turun || Kalor dipakai untuk mengubah wujud.
+task: Rancang kotak pendingin ikan dari bahan bekas. Uji tiga bahan isolator dengan mengukur suhu es setiap 15 menit, buat grafiknya, lalu jelaskan bahan mana yang paling baik menahan konduksi, konveksi, dan radiasi.
+disc: Mengapa nelayan lebih memilih es daripada air dingin 0 °C untuk mengawetkan ikan? Jelaskan dengan kalor laten.
+pem: Sendok logam di dalam kopi panas cepat terasa panas, tetapi sendok kayu tidak. Apa yang membedakan keduanya? || Penjual kopi di tepi pantai || sky(#ffeeda,#fffaf3) + sea(160,#4db1d8,#1d7fa8) + person(110,182,.75,#c2410c) + cup(220,165,1.2) + smoke(220,120) + palm(330,178,.8) + txt(200,40,"Q lepas = Q terima",20,#14306e) + txt(200,215,"kalor mengalir dari panas ke dingin",14,#c2410c)
+lead: Kalor selalu mengalir dari benda bersuhu tinggi ke benda bersuhu rendah. Aliran ini menggerakkan angin, memasak makanan, dan mendinginkan ikan.
+sec: Kalor dan perubahan suhu || Kalor yang dibutuhkan bergantung pada massa, kalor jenis, dan perubahan suhu. Zat dengan kalor jenis besar lambat panas dan lambat dingin. || Q = m × c × ΔT
+sec: Kalor dan perubahan wujud || Saat melebur atau mendidih, suhu zat tetap karena kalor dipakai untuk memutus ikatan antarpartikel. || Q = m × L
+sec: Asas Black || Pada sistem tertutup, kalor yang dilepas sama dengan kalor yang diterima. Asas ini dipakai untuk menghitung suhu campuran. || Q lepas = Q terima
+sec: Perpindahan kalor || Konduksi terjadi melalui zat tanpa perpindahan partikel, konveksi melalui aliran fluida, dan radiasi melalui gelombang elektromagnetik tanpa medium. || Konduksi, konveksi, radiasi
+lkpd: Mencampur Air Panas dan Air Dingin || 80 menit || Campurkan air panas dan air dingin dengan massa berbeda di dalam gelas berisolasi. Ukur suhu akhirnya, bandingkan dengan hasil hitung asas Black, lalu jelaskan penyebab selisihnya. ;; Tabel pengamatan: || Suhu campuran hasil hitung dan hasil ukur || Air panas;Air dingin;Suhu hitung (°C);Suhu ukur (°C) / 100 g, 60 °C;100 g, 30 °C;45;… / 200 g, 60 °C;100 g, 30 °C;50;… / 100 g, 60 °C;200 g, 30 °C;40;…
+proj: Kotak Pendingin Ikan Murah || Kelompok (3–4 orang) || Bagaimana membuat kotak pendingin murah yang menjaga ikan nelayan tetap segar lebih lama? || Prototipe kotak pendingin, data suhu selama dua jam, hitungan kalor, dan daftar biaya. || Wawancarai nelayan atau penjual ikan. ;; Pilih bahan isolator. ;; Buat dan uji kotak pendingin. ;; Hitung kalor yang diserap es. ;; Bandingkan biaya dan ketahanannya. || “Tahan kalornya, segar ikannya.”
+game: Kejar Kalor || 🌡️ || rocket || Luncurkan roket dengan menghitung kalor, suhu campuran, dan perpindahan kalor. || Kalor dan suhu ;; Wujud dan campuran ;; Perpindahan kalor
+g1: Kalor untuk memanaskan 1 kg air sebesar 10 °C (c = 4.200 J/kg °C) adalah … || 42.000 J || 4.200 J || 420 J
+g1: Dua zat bermassa sama menerima kalor sama. Yang suhunya naik lebih besar memiliki kalor jenis … || lebih kecil || lebih besar || sama
+g1: Suhu 27 °C sama dengan … || 300 K || 246 K || 27 K
+g1: Kalor 8.400 J diberikan kepada 0,5 kg air. Kenaikan suhunya … || 4 °C || 8 °C || 2 °C
+g1: Satuan kalor dalam SI adalah … || joule || kelvin || watt
+g2: Meleburkan 0,5 kg es 0 °C (L = 336.000 J/kg) membutuhkan … || 168.000 J || 672.000 J || 336.000 J
+g2: 100 g air 90 °C dan 100 g air 30 °C dicampur. Suhu akhirnya … || 60 °C || 120 °C || 45 °C
+g2: 300 g air 20 °C dan 100 g air 100 °C dicampur. Suhu akhirnya … || 40 °C || 60 °C || 80 °C
+g2: Selama air mendidih, suhunya … || tetap || terus naik || turun
+g2: Perubahan wujud yang melepaskan kalor adalah … || membeku || melebur || menguap
+g3: Ujung sendok logam menjadi panas karena … || konduksi || konveksi || radiasi
+g3: Panas Matahari sampai ke Bumi secara … || radiasi || konduksi || konveksi
+g3: Air mendidih bergerak naik turun karena … || konveksi || konduksi || radiasi
+g3: Baju yang menyerap paling banyak kalor radiasi berwarna … || hitam || putih || kuning muda
+g3: Tebal dinding dibuat dua kali. Laju konduksi kalornya … || setengahnya || dua kali || tetap
+info: Kalor || 🔥:Naik suhu:Q = m × c × ΔT ;; 🧊:Ubah wujud:Q = m × L ;; ⚖️:Asas Black:Q lepas = Q terima ;; 🌬️:Pindah:konduksi, konveksi, radiasi || Kalor mengalir dari panas ke dingin
+flow: Menghitung Kalor || io:Input: massa, suhu awal, dan suhu akhir ;; p:Tandai perubahan suhu dan wujud ;; p:Hitung Q = m × c × ΔT untuk setiap tahap ;; d:Apakah terjadi perubahan wujud?|Jumlahkan semua kalor ;; p:Tambahkan Q = m × L ;; io:Output: kalor total atau suhu akhir
+## 12
+meta: sem=2 | el=3 | emoji=🌍 | model=PjBL | mode=project | tp=F.3.4,F.3.3
+title: Termodinamika dan Perubahan Iklim
+desc: Menganalisis gas ideal, hukum termodinamika, dan efisiensi mesin kalor, lalu mengaitkannya dengan pembangkit energi, emisi, dan perubahan iklim.
+tt: Teks penjelasan – pembangkit dan panas buangan
+mt: Ke Mana Perginya Panas Mesin?
+text: Listrik di pulau-pulau kecil Maluku Utara banyak dihasilkan mesin diesel. Mesin itu membakar solar, mengubah sebagian kalor menjadi usaha, dan membuang sisanya ke udara.¶Misalkan sebuah mesin menyerap kalor 1.000 J dan menghasilkan usaha 400 J. [[Efisiensi]] mesin itu η = W/Q1 × 100% = 400/1.000 × 100% = [[40%]]. Sisa 600 J terbuang sebagai panas.¶Hukum I termodinamika menyatakan bahwa energi kekal: ΔU = Q − W. Hukum II menyatakan bahwa tidak ada mesin yang dapat mengubah seluruh kalor menjadi usaha.¶Batas tertinggi efisiensi ditentukan suhu, η = 1 − T2/T1. Mesin yang bekerja antara 500 K dan 300 K paling besar berefisiensi 1 − 300/500 = 40%.¶Pembakaran bahan bakar juga melepaskan karbon dioksida. Gas ini menyerap radiasi panas dari permukaan bumi sehingga suhu bumi naik. Gejala ini disebut penguatan [[efek rumah kaca]], penyebab utama perubahan iklim saat ini.
+focus: Hukum I termodinamika = kalor yang diterima sistem sama dengan perubahan energi dalam ditambah usaha, Q = ΔU + W ;; Hukum II termodinamika = kalor tidak dapat seluruhnya diubah menjadi usaha dalam satu siklus mesin ;; Efisiensi mesin kalor = perbandingan usaha yang dihasilkan dan kalor yang diserap dalam persen
+fex: Gas menerima 500 J dan melakukan usaha 200 J, energi dalamnya naik 300 J ;; Knalpot dan radiator membuang kalor sisa ;; Usaha 400 J dari kalor 1.000 J berarti efisiensi 40%
+quiz: Efisiensi mesin pada teks adalah … || 40% || 60% || 25% || 100% || 400/1.000.
+quiz: Kalor yang dibuang mesin pada teks adalah … || 600 J || 400 J || 1.000 J || 1.400 J || 1.000 − 400.
+quiz: Mengapa tidak ada mesin kalor dengan efisiensi 100%? || Sebagian kalor selalu dibuang ke tempat bersuhu lebih rendah. || Energi mesin hilang dari alam. || Bahan bakarnya selalu kurang. || Mesinnya terlalu kecil. || Hukum II termodinamika.
+quiz: Gas menerima kalor 800 J dan melakukan usaha 300 J. Energi dalamnya … || naik 500 J || turun 500 J || naik 1.100 J || tetap || ΔU = 800 − 300.
+quiz: Karbon dioksida memperkuat efek rumah kaca karena … || menyerap radiasi panas dari permukaan bumi || memantulkan semua cahaya Matahari || mendinginkan lautan || menambah oksigen di udara || Panas tertahan di atmosfer.
+task: Lakukan audit energi di rumah atau sekolah. Catat daya dan lama pemakaian lima alat, hitung energi listrik per bulan, taksir emisi karbon dioksidanya dengan faktor emisi dari sumber tepercaya, lalu susun tiga langkah penghematan.
+disc: Mendinginkan ruangan dengan penyejuk udara justru memanaskan udara di luar. Bagaimana hukum termodinamika menjelaskannya, dan apa kaitannya dengan perubahan iklim?
+pem: Jika pintu lemari es dibiarkan terbuka, apakah ruangan akan menjadi lebih dingin? Jelaskan dugaanmu sebelum membaca. || Pembangkit di pulau dengan asap || sky(#ffe9d6,#fff8f0) + mount(300,185,170,90,#6b7f6a,#8a9a86) + house(110,185,.8,#d9dee6,#8792a6) + smoke(110,110) + sea(195,#4db1d8,#1d7fa8) + txt(200,35,"Q = ΔU + W",22,#14306e) + txt(200,220,"energi kekal, panas terbuang",14,#ffffff)
+lead: Termodinamika menjelaskan cara mesin bekerja dan mengapa selalu ada panas yang terbuang. Pengetahuan ini penting untuk memahami dan mengurangi perubahan iklim.
+sec: Gas ideal || Tekanan, volume, dan suhu mutlak gas saling berhubungan. Untuk jumlah gas tetap, P × V/T bernilai tetap. Suhu harus dalam kelvin. || P × V = n × R × T
+sec: Hukum I termodinamika || Kalor yang diterima gas dipakai untuk menaikkan energi dalam dan melakukan usaha. Pada proses isobarik usahanya P × ΔV, pada proses isokorik usahanya nol. || Q = ΔU + W
+sec: Hukum II dan mesin kalor || Kalor mengalir alami dari suhu tinggi ke suhu rendah. Mesin kalor mengambil sebagian aliran itu menjadi usaha, sedangkan lemari es memerlukan usaha untuk membalik arahnya. || η maksimum = 1 − T2/T1
+sec: Termodinamika dan perubahan iklim || Kelebihan gas rumah kaca membuat bumi menerima lebih banyak energi daripada yang dilepaskan. Akibatnya suhu udara dan laut naik, es mencair, dan muka laut meninggi. || Energi masuk lebih besar daripada energi keluar
+lkpd: Membandingkan Pembangkit Listrik || 80 menit || Bandingkan beberapa pembangkit listrik berdasarkan kalor masuk, usaha, dan emisinya. Lengkapi efisiensi dan kalor buang, lalu pilih pembangkit yang paling cocok untuk pulau kecil disertai alasan. ;; Tabel data contoh: || Efisiensi dan panas buang pembangkit || Pembangkit;Kalor masuk (J);Usaha (J);Kalor buang (J);Efisiensi (%) / Diesel;1.000;400;…;… / Uap batu bara;1.000;350;…;… / Panas bumi;1.000;150;…;… / Gas gabungan;1.000;550;…;…
+proj: Aksi Hemat Energi Sekolah || Kelompok (4–5 orang) || Bagaimana sekolah kita dapat mengurangi pemakaian energi dan emisinya dengan data yang terukur? || Laporan audit energi, grafik pemakaian, hitungan emisi, dan kampanye hemat energi selama satu minggu. || Catat alat listrik di sekolah. ;; Hitung energi dan emisinya. ;; Tentukan sumber pemborosan. ;; Jalankan kampanye satu minggu. ;; Bandingkan data sebelum dan sesudah. || “Hemat satu saklar, sejukkan satu bumi.”
+game: Mesin dan Iklim || 🌍 || duel || Adu cepat menghitung keadaan gas, hukum termodinamika, dan efisiensi mesin. || Gas ideal ;; Hukum I ;; Efisiensi dan iklim
+g1: Gas pada suhu tetap ditekan menjadi setengah volumenya. Tekanannya … || dua kali || setengahnya || tetap
+g1: Gas dalam ruang tertutup dipanaskan dari 300 K ke 600 K. Tekanannya … || dua kali || setengahnya || tetap
+g1: Gas 2 liter pada 300 K dipanaskan ke 450 K dengan tekanan tetap. Volumenya … || 3 liter || 1,33 liter || 2 liter
+g1: Suhu 127 °C sama dengan … || 400 K || 254 K || 127 K
+g1: Suhu dalam persamaan gas ideal harus memakai satuan … || kelvin || celsius || fahrenheit
+g2: Q = 600 J dan W = 250 J. Perubahan energi dalamnya … || 350 J || 850 J || −350 J
+g2: Tekanan 100.000 Pa dan volume bertambah 0,002 m³. Usahanya … || 200 J || 50.000 J || 2.000 J
+g2: Pada proses isokorik, usaha gas … || nol || terbesar || selalu negatif
+g2: Pada proses isotermal gas ideal, perubahan energi dalamnya … || nol || sama dengan Q || sama dengan −W
+g2: Pada proses adiabatik, kalor yang masuk atau keluar … || nol || sama dengan usaha || terbesar
+g3: Mesin menyerap 2.000 J dan membuang 1.500 J. Efisiensinya … || 25% || 75% || 33%
+g3: Mesin Carnot bekerja antara 600 K dan 300 K. Efisiensi maksimumnya … || 50% || 100% || 30%
+g3: Lemari es memindahkan kalor dari … || dalam ke luar || luar ke dalam || luar ke luar
+g3: Gas rumah kaca yang paling banyak berasal dari pembakaran bahan bakar fosil adalah … || karbon dioksida || oksigen || nitrogen
+g3: Tindakan yang mengurangi emisi adalah … || memakai energi terbarukan || membakar sampah || membiarkan lampu menyala
+info: Termodinamika || 🎈:Gas ideal:PV = nRT ;; 1️⃣:Hukum I:Q = ΔU + W ;; 2️⃣:Hukum II:selalu ada panas buang ;; 🌍:Iklim:panas tertahan gas rumah kaca || Energi kekal, tetapi mutunya menurun
+flow: Menganalisis Mesin Kalor || io:Input: kalor masuk dan kalor buang ;; p:Hitung usaha W = Q1 − Q2 ;; p:Hitung efisiensi mesin ;; d:Apakah melebihi efisiensi Carnot?|Bandingkan dengan pembangkit lain ;; p:Periksa ulang data karena hasilnya mustahil ;; io:Output: penilaian mesin dan dampaknya

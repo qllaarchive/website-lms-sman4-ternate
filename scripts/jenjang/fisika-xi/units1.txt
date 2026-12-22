@@ -1,0 +1,252 @@
+## 1
+meta: sem=1 | el=1 | emoji=🛒 | model=PBL | mode=read | tp=F.1.1
+title: Hukum Newton tentang Gerak
+desc: Menganalisis resultan gaya, hubungan gaya, massa, dan percepatan, serta pasangan aksi-reaksi pada benda yang bergerak di sekitar pelabuhan dan jalan.
+tt: Masalah kontekstual – gerobak ikan di pelabuhan
+mt: Mendorong Gerobak Ikan di Bastiong
+text: Pak Umar mendorong gerobak berisi ikan di Pelabuhan Bastiong. Massa gerobak dan isinya 60 kg. Ia mendorong mendatar dengan gaya 150 N, sedangkan gaya gesek roda dan lantai 30 N.¶Gaya total yang bekerja pada arah mendatar disebut [[resultan gaya]], yaitu ΣF = 150 − 30 = 120 N. Menurut hukum II Newton, percepatan gerobak a = ΣF/m = 120/60 = [[2 m/s²]].¶Jika Pak Umar mengurangi dorongannya menjadi 30 N, resultan gaya menjadi nol. Gerobak yang sudah bergerak akan terus bergerak dengan kecepatan tetap. Inilah hukum I Newton, atau hukum [[kelembaman]].¶Saat Pak Umar mendorong gerobak, gerobak juga mendorong tangannya dengan gaya yang sama besar tetapi berlawanan arah. Pasangan gaya ini disebut aksi-reaksi (hukum III Newton).¶Aksi dan reaksi tidak saling meniadakan karena bekerja pada dua benda yang berbeda: yang satu pada gerobak, yang lain pada tangan Pak Umar.
+focus: Hukum I Newton = benda tetap diam atau bergerak lurus beraturan jika resultan gayanya nol ;; Hukum II Newton = percepatan sebanding dengan resultan gaya dan berbanding terbalik dengan massa, ΣF = m × a ;; Hukum III Newton = setiap gaya aksi menimbulkan gaya reaksi yang sama besar dan berlawanan arah pada benda lain
+fex: Dorongan 30 N sama dengan gesekan 30 N, gerobak bergerak dengan kecepatan tetap ;; a = (150 − 30)/60 = 2 m/s² ;; Tangan mendorong gerobak, gerobak mendorong tangan
+quiz: Resultan gaya pada gerobak saat didorong 150 N adalah … || 120 N || 180 N || 150 N || 30 N || 150 − 30 = 120 N.
+quiz: Percepatan gerobak saat didorong 150 N adalah … || 2 m/s² || 2,5 m/s² || 3 m/s² || 0,5 m/s² || 120/60 = 2.
+quiz: Apa yang terjadi jika dorongan sama besar dengan gaya gesek saat gerobak sudah bergerak? || Gerobak bergerak dengan kecepatan tetap. || Gerobak langsung berhenti. || Gerobak dipercepat. || Gerobak berbalik arah. || Resultan gayanya nol.
+quiz: Mengapa gaya aksi dan reaksi tidak saling meniadakan? || Keduanya bekerja pada benda yang berbeda. || Besarnya tidak sama. || Arahnya sama. || Reaksi muncul setelah aksi selesai. || Satu pada gerobak, satu pada tangan.
+quiz: Jika massa gerobak menjadi 120 kg dan resultan gaya tetap 120 N, percepatannya … || 1 m/s² || 2 m/s² || 4 m/s² || 0,5 m/s² || 120/120 = 1.
+task: Pilih satu benda yang kamu dorong atau tarik setiap hari, misalnya pintu, kursi, atau sepeda motor mogok. Gambar diagram gayanya, taksir besar setiap gaya, hitung percepatannya, lalu jelaskan apa yang berubah jika massanya dua kali lipat.
+disc: Mengapa penumpang mobil terdorong ke depan saat mobil direm mendadak, padahal tidak ada yang mendorong dari belakang? Jelaskan dengan hukum Newton.
+pem: Dua gerobak didorong dengan gaya yang sama. Gerobak pertama kosong, gerobak kedua penuh ikan. Mengapa gerobak kosong lebih cepat melaju, dan bagaimana cara membuat keduanya dipercepat sama besar? || Dua orang mendorong gerobak di pelabuhan || sky(#e4f3ff,#f9fdff) + sea(150,#2a7fc0,#0d4f86) + ground(185,#d9d2c0) + person(120,182,.75,#2563c9) + person(270,182,.75,#e0425a) + txt(200,40,"ΣF = m × a",22,#14306e) + txt(200,215,"gaya sama, massa berbeda",14,#c2410c)
+lead: Benda berubah geraknya hanya jika ada resultan gaya. Tiga hukum Newton membantu kita meramalkan gerak gerobak, mobil, sampai kapal.
+sec: Hukum I: kelembaman || Benda cenderung mempertahankan geraknya. Benda diam tetap diam dan benda bergerak tetap bergerak lurus beraturan selama resultan gayanya nol. Makin besar massa, makin besar kelembamannya. || ΣF = 0, kecepatan tetap
+sec: Hukum II: gaya dan percepatan || Percepatan searah dengan resultan gaya. Percepatan membesar jika gaya diperbesar dan mengecil jika massa diperbesar. || a = ΣF/m
+sec: Hukum III: aksi-reaksi || Gaya selalu muncul berpasangan pada dua benda yang berinteraksi. Besarnya sama, arahnya berlawanan, dan bekerja pada benda yang berbeda. || F aksi = −F reaksi
+sec: Diagram gaya || Gambarlah benda sebagai titik, lalu tulis semua gaya yang bekerja padanya: berat, gaya normal, gaya gesek, tarikan, dan dorongan. Jumlahkan gaya pada setiap arah. || w = m × g, N, f, F
+lkpd: Percepatan Kereta Dinamika || 80 menit || Tarik kereta dinamika 1 kg dengan beban yang berbeda pada lintasan hampir tanpa gesekan. Catat gaya tarik dan percepatannya, lalu buat grafik percepatan terhadap gaya. ;; Tabel pengamatan: || Hubungan gaya tarik dan percepatan kereta || Percobaan;Gaya tarik (N);Percepatan terukur (m/s²);ΣF/m hasil hitung (m/s²) / 1;1;…;… / 2;2;…;… / 3;3;…;… / 4;4;…;…
+proj: Panduan Aman Mengangkut Muatan || Kelompok (3–4 orang) || Bagaimana merancang cara mengangkut muatan berat di pelabuhan agar pekerja tidak cedera dan muatan tetap stabil? || Poster panduan berisi diagram gaya, hitungan gaya dorong, dan tiga aturan keselamatan. || Amati cara pekerja mengangkut muatan. ;; Gambar diagram gayanya. ;; Hitung gaya dorong untuk beberapa massa. ;; Tentukan aturan keselamatan. ;; Presentasikan poster. || “Dorong dengan paham, bukan dengan paksa.”
+game: Roket Newton || 🚀 || rocket || Luncurkan roket dengan menjawab soal resultan gaya, percepatan, dan aksi-reaksi. || Resultan gaya ;; Gaya dan percepatan ;; Aksi-reaksi dan penerapan
+g1: Dua gaya 20 N dan 15 N searah. Resultannya … || 35 N || 5 N || 300 N
+g1: Dua gaya 20 N dan 15 N berlawanan arah. Resultannya … || 5 N || 35 N || 17,5 N
+g1: Benda diam di meja. Resultan gayanya … || nol || sama dengan beratnya || sama dengan massanya
+g1: Berat benda 5 kg jika g = 10 m/s² adalah … || 50 N || 5 N || 0,5 N
+g1: Gaya tegak lurus permukaan sentuh disebut … || gaya normal || gaya gesek || gaya pegas
+g2: ΣF = 40 N dan m = 8 kg. Percepatannya … || 5 m/s² || 320 m/s² || 0,2 m/s²
+g2: m = 3 kg dan a = 4 m/s². Resultan gayanya … || 12 N || 7 N || 1,3 N
+g2: ΣF = 100 N dan a = 2 m/s². Massanya … || 50 kg || 200 kg || 98 kg
+g2: Gaya dibuat dua kali lipat dan massa tetap. Percepatannya … || dua kali lipat || setengahnya || tetap
+g2: Massa dibuat dua kali lipat dan gaya tetap. Percepatannya … || setengahnya || dua kali lipat || tetap
+g3: Perenang mendorong air ke belakang. Reaksinya … || air mendorong perenang ke depan || air diam saja || perenang terdorong ke belakang
+g3: Gaya aksi 80 N. Besar gaya reaksinya … || 80 N || 40 N || 160 N
+g3: Sabuk pengaman melindungi penumpang dari akibat sifat … || kelembaman || elastisitas || kelistrikan
+g3: Roket melaju karena gas yang disemburkan … || mendorong roket ke arah berlawanan || mendorong udara di belakangnya saja || mengurangi gravitasi
+g3: Lift 500 kg naik dengan percepatan 1 m/s² (g = 10 m/s²). Tegangan talinya … || 5.500 N || 5.000 N || 4.500 N
+info: Hukum Newton || 🛑:Hukum I:ΣF = 0, kecepatan tetap ;; 🚀:Hukum II:ΣF = m × a ;; 🤝:Hukum III:aksi = −reaksi ;; ✏️:Diagram gaya:gambar semua gaya || Tidak ada resultan gaya, tidak ada perubahan gerak
+flow: Menyelesaikan Soal Dinamika || io:Input: benda dan gaya yang bekerja ;; p:Gambar diagram gaya ;; p:Hitung resultan gaya pada setiap arah ;; d:Apakah resultan gayanya nol?|Hitung a = ΣF/m ;; p:Tentukan keadaan gerak benda ;; io:Output: percepatan atau gaya yang dicari
+## 2
+meta: sem=1 | el=1 | emoji=🛰️ | model=DL | mode=read | tp=F.1.2
+title: Gravitasi dan Gerak Satelit
+desc: Menganalisis gaya gravitasi, percepatan gravitasi pada berbagai ketinggian, dan periode orbit satelit yang membantu komunikasi serta ramalan cuaca di Maluku Utara.
+tt: Teks penjelasan – satelit pemantau cuaca
+mt: Satelit yang Mengawasi Langit Ternate
+text: Prakiraan cuaca yang dibaca nelayan Ternate sebelum melaut memakai gambar dari satelit cuaca. Satelit geostasioner berada sekitar 42.000 km dari pusat Bumi dan mengelilingi Bumi sekali dalam 24 jam, sehingga tampak diam dari permukaan.¶Satelit tetap di orbitnya karena Bumi menariknya dengan [[gaya gravitasi]]. Newton menuliskan besar gaya ini sebagai F = G × m1 × m2/r², dengan r jarak antara kedua pusat benda.¶Karena bergantung pada kuadrat jarak, gravitasi cepat melemah. Pada jarak dua kali jari-jari Bumi dari pusat Bumi, percepatan gravitasi menjadi 1/2² = [[seperempat]] nilai di permukaan, yaitu 10/4 = 2,5 m/s².¶Satelit sebenarnya selalu jatuh ke arah Bumi. Namun, satelit juga bergerak menyamping sangat cepat sehingga lintasannya melengkung mengikuti bentuk Bumi. Gravitasi berperan sebagai gaya sentripetal.¶Hukum III Kepler menyatakan bahwa T²/r³ bernilai tetap untuk semua benda yang mengitari pusat yang sama. Jika jari-jari orbit menjadi 4 kali, periodenya menjadi √(4³) = [[8 kali]].
+focus: Gaya gravitasi = gaya tarik antara dua benda bermassa, F = G × m1 × m2/r² ;; Percepatan gravitasi = percepatan benda akibat tarikan planet, g = G × M/r² ;; Hukum III Kepler = kuadrat periode orbit sebanding dengan pangkat tiga jari-jari orbit, T²/r³ tetap
+fex: Jarak menjadi 2 kali, gaya gravitasi menjadi seperempatnya ;; Di jarak 2R dari pusat Bumi, g = 10/4 = 2,5 m/s² ;; Orbit 4 kali lebih jauh memiliki periode 8 kali
+quiz: Mengapa satelit geostasioner tampak diam dari Bumi? || Periodenya sama dengan waktu Bumi berotasi, yaitu 24 jam. || Satelit tidak bergerak sama sekali. || Satelit berada di luar pengaruh gravitasi. || Satelit bergerak berlawanan dengan rotasi Bumi. || Keduanya berputar sekali dalam 24 jam.
+quiz: Jika jarak dua benda menjadi 3 kali, gaya gravitasinya menjadi … || 1/9 kali || 1/3 kali || 3 kali || 9 kali || Sebanding dengan 1/r².
+quiz: Percepatan gravitasi pada jarak 2R dari pusat Bumi adalah … || 2,5 m/s² || 5 m/s² || 10 m/s² || 20 m/s² || 10/2² = 2,5.
+quiz: Gaya yang berperan sebagai gaya sentripetal pada satelit adalah … || gaya gravitasi || gaya gesek || gaya normal || gaya pegas || Tarikan Bumi membelokkan satelit.
+quiz: Jika jari-jari orbit menjadi 4 kali, periodenya menjadi … || 8 kali || 4 kali || 16 kali || 2 kali || √(4³) = 8.
+task: Buat tabel percepatan gravitasi di Bumi, Bulan, Mars, dan Jupiter dari sumber tepercaya. Hitung beratmu di setiap tempat, lalu jelaskan mengapa massamu tetap sama tetapi beratmu berubah.
+disc: Astronaut di stasiun luar angkasa tampak melayang. Apakah di sana benar-benar tidak ada gravitasi? Jelaskan alasanmu.
+pem: Sinyal televisi dan gambar cuaca di pulau-pulau kecil bergantung pada satelit. Mengapa satelit itu tidak jatuh ke Bumi, padahal Bumi terus menariknya? || Satelit mengelilingi Bumi di atas pulau || sky(#101c3d,#2b4a86) + sea(175,#1c5f9e,#0b3560) + mount(200,180,150,70,#4c6b57,#5f7f68) + starrow(80,60,3,true,.7) + txt(200,40,"Jatuh, tetapi tidak sampai",18,#ffffff) + txt(200,215,"F = G × m1 × m2 : r²",14,#ffe08a)
+lead: Gaya yang menjatuhkan kelapa juga menahan Bulan dan satelit pada orbitnya. Gaya itu melemah dengan kuadrat jarak.
+sec: Hukum gravitasi Newton || Setiap dua benda bermassa saling tarik-menarik. Gayanya sebanding dengan hasil kali massa dan berbanding terbalik dengan kuadrat jarak antara kedua pusatnya. || F = G × m1 × m2/r²
+sec: Percepatan gravitasi || Percepatan gravitasi bergantung pada massa planet dan jarak ke pusatnya, bukan pada massa benda yang jatuh. Makin tinggi tempat, makin kecil nilainya. || g = G × M/r²
+sec: Gerak satelit || Satelit bergerak melingkar karena gravitasi menjadi gaya sentripetal. Makin jauh orbitnya, makin kecil kelajuannya. || v = √(G × M/r)
+sec: Hukum Kepler || Planet bergerak pada orbit elips, menyapu luas yang sama dalam waktu yang sama, dan memenuhi T²/r³ tetap untuk pusat yang sama. || T1²/r1³ = T2²/r2³
+lkpd: Berat di Planet Lain || 80 menit || Gunakan data percepatan gravitasi berbagai planet. Hitung berat benda bermassa 50 kg di setiap tempat, lalu bandingkan dengan beratnya di Bumi dan jelaskan polanya. ;; Tabel perhitungan: || Perbandingan berat benda 50 kg || Tempat;Percepatan gravitasi (m/s²);Berat (N);Dibandingkan Bumi / Bumi;10;500;1 kali / Bulan;1,6;…;… / Mars;3,7;…;… / Jupiter;25;…;…
+proj: Pameran Mini Satelit Indonesia || Kelompok (3–4 orang) || Bagaimana menjelaskan kepada murid SMP peran satelit bagi masyarakat kepulauan dan alasan satelit tidak jatuh? || Papan pameran berisi model orbit, data satelit, dan penjelasan gravitasi dengan bahasa sederhana. || Pilih satu satelit yang dipakai Indonesia. ;; Kumpulkan data ketinggian dan periodenya. ;; Buat model orbit berskala. ;; Tulis penjelasan singkat. ;; Uji penjelasan kepada adik kelas. || “Satelit itu jatuh terus, tetapi selalu meleset dari Bumi.”
+game: Misi Orbit || 🛰️ || duel || Adu cepat menghitung gravitasi, percepatan gravitasi, dan periode orbit. || Gaya gravitasi ;; Percepatan gravitasi ;; Orbit dan Kepler
+g1: Gaya gravitasi selalu bersifat … || tarik-menarik || tolak-menolak || memutar
+g1: Jarak dua benda menjadi 2 kali. Gayanya menjadi … || 1/4 kali || 1/2 kali || 4 kali
+g1: Massa salah satu benda menjadi 3 kali. Gayanya menjadi … || 3 kali || 9 kali || 1/3 kali
+g1: Jarak dua benda menjadi setengahnya. Gayanya menjadi … || 4 kali || 2 kali || 1/4 kali
+g1: Jarak r pada hukum gravitasi diukur antara … || kedua pusat benda || kedua permukaan benda || benda dan Matahari
+g2: Berat benda 60 kg di Bulan (g = 1,6 m/s²) adalah … || 96 N || 60 N || 600 N
+g2: Percepatan gravitasi pada jarak 3R dari pusat planet dibandingkan di permukaan adalah … || 1/9 || 1/3 || 3
+g2: Percepatan gravitasi permukaan 10 m/s². Pada jarak 5R dari pusat nilainya … || 0,4 m/s² || 2 m/s² || 5 m/s²
+g2: Besaran yang tetap saat benda dibawa ke Bulan adalah … || massa || berat || percepatan jatuh
+g2: Planet bermassa sama tetapi berjari-jari lebih kecil memiliki g permukaan … || lebih besar || lebih kecil || sama
+g3: Periode satelit geostasioner adalah … || 24 jam || 12 jam || 1 jam
+g3: Makin jauh orbit satelit, periodenya makin … || lama || singkat || tetap
+g3: Jari-jari orbit menjadi 9 kali. Periodenya menjadi … || 27 kali || 9 kali || 81 kali
+g3: Jari-jari orbit menjadi 4 kali. Kelajuannya menjadi … || 1/2 kali || 1/4 kali || 2 kali
+g3: Orbit planet mengelilingi Matahari berbentuk … || elips || persegi || garis lurus
+info: Gravitasi || 🌍:Gaya:G × m1 × m2/r² ;; ⬇️:Percepatan:g = G × M/r² ;; 🛰️:Satelit:gravitasi jadi sentripetal ;; ⏱️:Kepler:T²/r³ tetap || Jarak dua kali, gaya seperempat
+flow: Membandingkan Gravitasi || io:Input: massa dan jarak dua keadaan ;; p:Tulis rumus untuk kedua keadaan ;; p:Bandingkan dan coret besaran yang sama ;; d:Apakah yang ditanya periode orbit?|Gunakan perbandingan 1/r² ;; p:Gunakan T²/r³ tetap ;; io:Output: perbandingan gaya, percepatan, atau periode
+## 3
+meta: sem=1 | el=1 | emoji=🎢 | model=PBL | mode=read | tp=F.1.3
+title: Usaha dan Kekekalan Energi Mekanik
+desc: Menerapkan usaha oleh gaya bersudut, teorema usaha-energi, dan kekekalan energi mekanik untuk menganalisis gerak pada seluncuran, tanjakan, dan pengereman.
+tt: Analisis kasus – seluncuran kolam renang
+mt: Seberapa Cepat Meluncur dari Seluncuran?
+text: Seorang anak bermassa 40 kg meluncur dari puncak seluncuran kolam renang setinggi 3,2 m. Di puncak, ia diam. Energi potensialnya Ep = m × g × h = 40 × 10 × 3,2 = [[1.280 J]].¶Jika tidak ada gesekan, seluruh energi potensial berubah menjadi energi kinetik di dasar. Maka ½ × m × v² = 1.280, sehingga v = √64 = [[8 m/s]].¶Pengukuran menunjukkan kelajuannya hanya 6 m/s. Energi kinetik sebenarnya ½ × 40 × 6² = 720 J. Selisihnya, 1.280 − 720 = [[560 J]], berubah menjadi panas akibat gesekan.¶Jumlah energi kinetik dan potensial disebut [[energi mekanik]]. Energi mekanik tetap hanya jika tidak ada gaya gesek atau gaya luar lain yang melakukan usaha.¶Teorema usaha-energi menyatakan bahwa usaha total sama dengan perubahan energi kinetik. Teorema ini juga menjelaskan mengapa jarak pengereman mobil menjadi empat kali jika kelajuannya dua kali.
+focus: Usaha = hasil kali gaya, perpindahan, dan kosinus sudut di antaranya, W = F × s × cos θ ;; Teorema usaha-energi = usaha total sama dengan perubahan energi kinetik, W = ΔEk ;; Kekekalan energi mekanik = jumlah energi kinetik dan potensial tetap jika tidak ada gesekan
+fex: Tarikan 100 N bersudut 60° sejauh 5 m menghasilkan usaha 250 J ;; Usaha 560 J oleh gesekan mengurangi energi gerak anak ;; Ep 1.280 J di puncak menjadi Ek 1.280 J di dasar tanpa gesekan
+quiz: Energi potensial anak di puncak seluncuran adalah … || 1.280 J || 128 J || 720 J || 560 J || 40 × 10 × 3,2.
+quiz: Tanpa gesekan, kelajuan anak di dasar adalah … || 8 m/s || 6 m/s || 64 m/s || 3,2 m/s || v = √(2 × 10 × 3,2).
+quiz: Energi yang berubah menjadi panas adalah … || 560 J || 720 J || 1.280 J || 2.000 J || 1.280 − 720.
+quiz: Kapan energi mekanik bernilai tetap? || Saat gesekan dan gaya luar lain tidak melakukan usaha. || Setiap saat pada semua gerak. || Hanya saat benda diam. || Saat benda bergerak sangat cepat. || Gesekan mengubah energi menjadi panas.
+quiz: Jika kelajuan mobil dua kali, jarak pengeremannya dengan gaya rem sama menjadi … || 4 kali || 2 kali || setengahnya || tetap || Ek sebanding dengan v².
+task: Amati satu gerak yang melibatkan ketinggian, misalnya ayunan atau sepeda yang meluncur tanpa dikayuh. Taksir massa dan ketinggiannya, hitung energi potensial dan kelajuan tanpa gesekan, lalu jelaskan ke mana energi yang hilang pergi.
+disc: Mengapa seluncuran kolam renang dialiri air? Hubungkan jawabanmu dengan gesekan dan energi mekanik.
+pem: Dua anak meluncur dari ketinggian yang sama, satu pada seluncuran lurus dan satu pada seluncuran berkelok. Tanpa gesekan, siapa yang lebih cepat di dasar? || Dua seluncuran dengan ketinggian sama || sky(#dff4ff,#f7fdff) + ground(190,#bfe3c9) + hill(150,#9fd3a8,35) + person(110,120,.6,#2563c9) + person(290,120,.6,#e0425a) + txt(200,40,"tinggi sama, lintasan beda",17,#14306e) + txt(200,215,"Ep berubah menjadi Ek",14,#c2410c)
+lead: Energi tidak hilang, hanya berubah bentuk. Dengan melacak energi, kita dapat menghitung kelajuan tanpa perlu mengetahui bentuk lintasannya.
+sec: Usaha oleh gaya bersudut || Hanya komponen gaya yang searah perpindahan yang melakukan usaha. Gaya tegak lurus perpindahan, seperti gaya normal, tidak melakukan usaha. || W = F × s × cos θ
+sec: Teorema usaha-energi || Usaha total semua gaya sama dengan energi kinetik akhir dikurangi energi kinetik awal. Usaha negatif berarti benda diperlambat. || W = ½mv2² − ½mv1²
+sec: Kekekalan energi mekanik || Tanpa gesekan, energi mekanik di setiap titik sama besar. Ketika benda turun, energi potensial berkurang dan energi kinetik bertambah. || m × g × h1 + ½mv1² = m × g × h2 + ½mv2²
+sec: Gesekan dan panas || Gesekan melakukan usaha negatif dan mengubah energi mekanik menjadi energi panas. Energi total alam tetap kekal. || E hilang = E awal − E akhir
+lkpd: Kereta di Lintasan Miring || 80 menit || Lepaskan kereta dinamika dari beberapa ketinggian pada lintasan miring dan ukur kelajuannya di dasar. Bandingkan dengan kelajuan hasil hitung tanpa gesekan, lalu hitung persentase energi yang hilang. ;; Tabel pengamatan: || Energi kereta di puncak dan di dasar || Ketinggian (cm);Kelajuan hitung (m/s);Kelajuan terukur (m/s);Energi hilang (%) / 5;1,0;…;… / 20;2,0;…;… / 45;3,0;…;… / 80;4,0;…;…
+proj: Lintasan Mobil Mainan Paling Hemat Energi || Kelompok (3–4 orang) || Bagaimana merancang lintasan mobil mainan yang kehilangan energinya paling sedikit? || Model lintasan mobil mainan beserta data kelajuan, hitungan energi, dan grafik energi pada tiga titik. || Rancang bentuk lintasan. ;; Pilih bahan yang licin. ;; Ukur kelajuan di tiga titik. ;; Hitung energi pada setiap titik. ;; Perbaiki desain dan bandingkan hasilnya. || “Energi tidak hilang, ia hanya berganti baju.”
+game: Peluncur Energi || 🎢 || rocket || Luncurkan roket dengan menghitung usaha, energi kinetik, energi potensial, dan energi yang hilang. || Usaha ;; Energi kinetik dan potensial ;; Kekekalan energi
+g1: Gaya 50 N searah perpindahan 4 m. Usahanya … || 200 J || 54 J || 12,5 J
+g1: Gaya tegak lurus perpindahan menghasilkan usaha … || nol || terbesar || negatif
+g1: Gaya 100 N bersudut 60° (cos 60° = 0,5) sejauh 6 m. Usahanya … || 300 J || 600 J || 60 J
+g1: Gesekan 20 N melawan gerak sejauh 5 m. Usahanya … || −100 J || 100 J || 4 J
+g1: Satuan usaha adalah … || joule || newton || watt
+g2: Energi kinetik benda 2 kg berkelajuan 5 m/s adalah … || 25 J || 10 J || 50 J
+g2: Energi potensial benda 3 kg pada ketinggian 4 m (g = 10 m/s²) adalah … || 120 J || 12 J || 70 J
+g2: Kelajuan dua kali lipat membuat energi kinetik … || empat kali || dua kali || tetap
+g2: Usaha total 48 J pada benda diam bermassa 6 kg. Kelajuan akhirnya … || 4 m/s || 8 m/s || 16 m/s
+g2: Energi kinetik turun dari 90 J menjadi 30 J. Usaha totalnya … || −60 J || 60 J || 120 J
+g3: Benda jatuh bebas dari 5 m (g = 10 m/s²). Kelajuan di tanah … || 10 m/s || 5 m/s || 50 m/s
+g3: Ayunan paling cepat bergerak di titik … || terendah || tertinggi || tengah lintasan naik
+g3: Energi mekanik awal 500 J dan akhir 420 J. Energi yang menjadi panas … || 80 J || 920 J || 420 J
+g3: Bola dilempar ke atas dengan kelajuan 20 m/s. Tinggi maksimumnya (g = 10 m/s²) … || 20 m || 40 m || 2 m
+g3: Pada titik setengah ketinggian saat jatuh bebas, energi kinetik … energi potensial. || sama dengan || dua kali || setengah dari
+info: Usaha dan Energi || 💪:Usaha:F × s × cos θ ;; 🏃:Energi kinetik:½ × m × v² ;; ⛰️:Energi potensial:m × g × h ;; 🔥:Gesekan:energi menjadi panas || Energi berubah bentuk, jumlahnya tetap
+flow: Menghitung dengan Kekekalan Energi || io:Input: massa, ketinggian, dan kelajuan awal ;; p:Hitung energi mekanik awal ;; p:Tulis energi mekanik akhir ;; d:Apakah gesekan diabaikan?|Kurangi energi awal dengan energi yang hilang ;; p:Samakan energi awal dan akhir ;; io:Output: kelajuan atau ketinggian
+## 4
+meta: sem=1 | el=1 | emoji=⛑️ | model=PBL | mode=read | tp=F.1.4
+title: Momentum, Impuls, dan Tumbukan
+desc: Menganalisis momentum, impuls, dan tumbukan untuk menjelaskan cara kerja helm, sabuk pengaman, dan bantalan pelabuhan.
+tt: Teks penjelasan – keselamatan berkendara
+mt: Mengapa Helm Berbusa Tebal?
+text: Sepeda motor dan pengendaranya bermassa total 150 kg melaju 10 m/s di Jalan Lingkar Ternate. Momentumnya p = m × v = 150 × 10 = [[1.500 kg m/s]].¶Untuk berhenti, momentum itu harus diubah menjadi nol. Perubahan momentum disebut impuls, dan besarnya sama dengan gaya rata-rata dikali selang waktu: F × Δt = Δp.¶Jika motor berhenti mendadak dalam 0,1 s karena menabrak tembok, gaya rata-ratanya 1.500/0,1 = 15.000 N. Jika pengereman berlangsung 0,5 s, gayanya hanya 1.500/0,5 = [[3.000 N]].¶Busa helm bekerja dengan cara yang sama. Busa memampat sehingga waktu benturan kepala lebih lama. [[Impuls]]nya tetap, tetapi gaya yang diterima kepala jauh lebih kecil.¶Pada tumbukan dua benda tanpa gaya luar, momentum total sebelum dan sesudah tumbukan sama besar. Inilah hukum kekekalan momentum yang dipakai penyelidik kecelakaan untuk menaksir kelajuan kendaraan.
+focus: Momentum = hasil kali massa dan kecepatan benda, p = m × v ;; Impuls = hasil kali gaya rata-rata dan selang waktu, sama dengan perubahan momentum ;; Kekekalan momentum = momentum total sistem tetap jika tidak ada gaya luar
+fex: Motor 150 kg berkelajuan 10 m/s memiliki momentum 1.500 kg m/s ;; 3.000 N selama 0,5 s menghasilkan impuls 1.500 N s ;; Bola 2 kg (6 m/s) menempel pada bola diam 4 kg, lalu bergerak 2 m/s
+quiz: Momentum sepeda motor pada teks adalah … || 1.500 kg m/s || 150 kg m/s || 15.000 kg m/s || 15 kg m/s || 150 × 10.
+quiz: Gaya rata-rata saat motor berhenti dalam 0,5 s adalah … || 3.000 N || 15.000 N || 750 N || 1.500 N || 1.500/0,5.
+quiz: Bagaimana busa helm mengurangi cedera? || Memperlama waktu benturan sehingga gayanya mengecil. || Menghilangkan momentum kepala sebelum benturan. || Memperbesar impuls pada kepala. || Mempercepat waktu benturan. || F = Δp/Δt.
+quiz: Kapan momentum total sistem tetap? || Saat tidak ada gaya luar yang bekerja pada sistem. || Hanya jika tumbukannya lenting sempurna. || Hanya jika massa kedua benda sama. || Saat kedua benda berhenti. || Berlaku untuk semua jenis tumbukan.
+quiz: Bola 2 kg berkecepatan 6 m/s menumbuk bola diam 4 kg lalu menempel. Kecepatan akhirnya … || 2 m/s || 3 m/s || 6 m/s || 12 m/s || 12/(2 + 4).
+task: Cari tiga benda pelindung di sekitarmu, misalnya helm, matras, atau ban bekas di dermaga. Jelaskan cara setiap benda memperlama waktu benturan, lalu hitung satu contoh gaya benturan dengan dan tanpa pelindung.
+disc: Mengapa bagian depan mobil modern dirancang mudah penyok saat bertabrakan? Jelaskan dengan konsep impuls.
+pem: Ban bekas digantung di tepi dermaga Bastiong agar kapal tidak rusak saat merapat. Bagaimana ban itu mengurangi gaya benturan antara kapal dan dermaga? || Kapal merapat ke dermaga yang dipasangi ban || sky(#e4f3ff,#fbfdff) + sea(150,#2a7fc0,#0d4f86) + boat(130,150,1) + ground(195,#cfc5ad) + txt(200,40,"F = Δp : Δt",22,#14306e) + txt(200,218,"waktu lebih lama, gaya lebih kecil",14,#ffffff)
+lead: Benda yang berat atau cepat sulit dihentikan. Momentum dan impuls menjelaskan cara menghentikannya dengan aman.
+sec: Momentum || Momentum adalah besaran vektor yang searah kecepatan. Truk lambat dan bola cepat dapat memiliki momentum yang sama besar. || p = m × v
+sec: Impuls dan gaya benturan || Impuls sama dengan perubahan momentum. Untuk perubahan momentum yang sama, waktu benturan yang lebih lama menghasilkan gaya yang lebih kecil. || F × Δt = m × v2 − m × v1
+sec: Kekekalan momentum || Pada sistem tanpa gaya luar, jumlah momentum sebelum tumbukan sama dengan jumlah momentum sesudahnya. Arah kecepatan diberi tanda positif atau negatif. || m1v1 + m2v2 = m1v1' + m2v2'
+sec: Jenis tumbukan || Pada tumbukan lenting sempurna energi kinetik tetap. Pada tumbukan lenting sebagian energi kinetik berkurang. Pada tumbukan tidak lenting sama sekali kedua benda menempel. || e = 1, 0 < e < 1, e = 0
+lkpd: Uji Bahan Peredam Benturan || 80 menit || Jatuhkan telur rebus yang dibungkus bahan berbeda dari ketinggian 1 meter. Amati kerusakannya dan kaitkan dengan lamanya waktu benturan setiap bahan. ;; Tabel pengamatan: || Daya redam berbagai bahan || Bahan pembungkus;Tebal (cm);Kondisi telur;Perkiraan waktu benturan / Tanpa bahan;0;…;singkat / Koran;2;…;… / Busa;2;…;… / Sabut kelapa;2;…;…
+proj: Pelindung Kemasan dari Sabut Kelapa || Kelompok (3–4 orang) || Bagaimana memanfaatkan sabut kelapa sebagai peredam benturan untuk mengirim barang pecah belah antarpulau? || Prototipe kemasan pelindung dengan data uji jatuh, hitungan impuls, dan biaya bahan. || Pelajari sifat sabut kelapa. ;; Rancang kemasan. ;; Lakukan uji jatuh bertahap. ;; Hitung perbandingan gaya benturan. ;; Perbaiki dan presentasikan hasilnya. || “Lambatkan benturannya, selamatkan isinya.”
+game: Adu Tumbukan || ⛑️ || duel || Adu cepat menghitung momentum, impuls, dan kecepatan setelah tumbukan. || Momentum ;; Impuls dan gaya ;; Tumbukan
+g1: Momentum benda 4 kg berkecepatan 5 m/s adalah … || 20 kg m/s || 9 kg m/s || 0,8 kg m/s
+g1: Benda diam memiliki momentum … || nol || sama dengan massanya || tak hingga
+g1: Momentum 30 kg m/s dan massa 6 kg. Kecepatannya … || 5 m/s || 180 m/s || 36 m/s
+g1: Momentum termasuk besaran … || vektor || skalar || pokok
+g1: Kecepatan benda dua kali lipat membuat momentumnya … || dua kali || empat kali || tetap
+g2: Gaya 200 N bekerja selama 0,1 s. Impulsnya … || 20 N s || 2.000 N s || 200,1 N s
+g2: Bola 0,4 kg diam lalu bergerak 15 m/s. Impulsnya … || 6 N s || 15 N s || 37,5 N s
+g2: Perubahan momentum 12 kg m/s dalam 0,02 s. Gaya rata-ratanya … || 600 N || 0,24 N || 240 N
+g2: Waktu benturan dibuat 5 kali lebih lama. Gayanya menjadi … || 1/5 kali || 5 kali || tetap
+g2: Bola 0,5 kg datang 8 m/s lalu berbalik 8 m/s. Besar perubahan momentumnya … || 8 kg m/s || 0 kg m/s || 4 kg m/s
+g3: Dua benda menempel setelah tumbukan. Koefisien restitusinya … || 0 || 1 || 0,5
+g3: Pada tumbukan lenting sempurna, energi kinetik total … || tetap || berkurang || menjadi nol
+g3: Benda 3 kg (4 m/s) menempel pada benda diam 1 kg. Kecepatan akhirnya … || 3 m/s || 4 m/s || 12 m/s
+g3: Bola dijatuhkan dari 1 m dan memantul 0,25 m. Koefisien restitusinya … || 0,5 || 0,25 || 4
+g3: Senapan terdorong ke belakang saat menembak karena … || momentum total sistem tetap || peluru lebih berat || gravitasi berkurang
+info: Momentum dan Impuls || 🏍️:Momentum:p = m × v ;; ⏱️:Impuls:F × Δt = Δp ;; ⚖️:Kekekalan:p awal = p akhir ;; ⛑️:Pelindung:waktu lama, gaya kecil || Perlama benturan, perkecil gaya
+flow: Menganalisis Tumbukan || io:Input: massa dan kecepatan kedua benda ;; p:Tentukan arah positif ;; p:Hitung momentum total awal ;; d:Apakah kedua benda menempel?|Gunakan koefisien restitusi ;; p:Bagi momentum total dengan massa gabungan ;; io:Output: kecepatan setelah tumbukan
+## 5
+meta: sem=1 | el=1 | emoji=⚖️ | model=PBL | mode=read | tp=F.1.5
+title: Dinamika Rotasi dan Kesetimbangan
+desc: Menganalisis momen gaya, momen inersia, dan syarat kesetimbangan benda tegar pada jungkat-jungkit, katrol, perahu bercadik, dan bangunan.
+tt: Teks penjelasan – perahu bercadik nelayan
+mt: Cadik yang Membuat Perahu Tidak Terbalik
+text: Perahu nelayan di Maluku Utara banyak yang memakai cadik, yaitu batang kayu atau bambu di sisi perahu. Cadik membuat perahu sempit tetap stabil saat ombak datang dari samping.¶Kemampuan gaya memutar benda disebut [[momen gaya]], yaitu τ = F × d, dengan d jarak tegak lurus gaya ke poros. Karena letaknya jauh dari tengah perahu, gaya apung pada cadik menghasilkan momen gaya yang besar.¶Prinsip yang sama terlihat pada jungkat-jungkit. Anak 30 kg yang duduk 2 m dari poros menghasilkan momen 300 × 2 = 600 N m. Ayahnya yang bermassa 60 kg cukup duduk [[1 m]] dari poros agar seimbang, karena 600 × 1 = 600 N m.¶Benda tegar setimbang jika memenuhi dua syarat: resultan gaya nol (ΣF = 0) dan resultan momen gaya nol (Στ = 0).¶Jika momen gayanya tidak nol, benda berputar dengan percepatan sudut α = τ/I. Besaran I disebut [[momen inersia]]. Makin jauh massa tersebar dari poros, makin sulit benda diputar.
+focus: Momen gaya = hasil kali gaya dan lengan momen terhadap poros, τ = F × d ;; Momen inersia = ukuran kelembaman rotasi yang bergantung pada massa dan jaraknya dari poros ;; Kesetimbangan benda tegar = keadaan dengan resultan gaya nol dan resultan momen gaya nol
+fex: Gaya 20 N pada jarak 0,3 m menghasilkan momen 6 N m ;; Kayuh panjang lebih sulit diputar daripada kayuh pendek ;; Anak 300 N × 2 m seimbang dengan ayah 600 N × 1 m
+quiz: Mengapa cadik dipasang jauh dari tengah perahu? || Agar momen gayanya besar sehingga perahu stabil. || Agar perahu lebih berat. || Agar perahu tidak terkena ombak. || Agar gaya apungnya hilang. || Lengan momennya besar.
+quiz: Momen gaya oleh anak pada jungkat-jungkit adalah … || 600 N m || 300 N m || 60 N m || 150 N m || 300 × 2.
+quiz: Syarat benda tegar setimbang adalah … || ΣF = 0 dan Στ = 0 || hanya ΣF = 0 || hanya Στ = 0 || massa benda sama rata || Tidak bergeser dan tidak berputar.
+quiz: Gaya 50 N bekerja 0,4 m dari poros secara tegak lurus. Momennya … || 20 N m || 125 N m || 50,4 N m || 12,5 N m || 50 × 0,4.
+quiz: Momen inersia benda membesar jika … || massanya tersebar makin jauh dari poros || massanya dipusatkan di poros || benda diputar lebih cepat || gayanya diperbesar || I bergantung pada m × r².
+task: Seimbangkan penggaris 30 cm di atas penghapus dengan beban uang logam yang berbeda di kedua sisi. Catat jumlah koin dan jaraknya dari poros, hitung momen di kedua sisi, lalu jelaskan mengapa hasilnya hampir sama.
+disc: Mengapa gagang pintu dipasang jauh dari engsel? Jelaskan dengan momen gaya dan hitung contoh angkanya.
+pem: Tukang memakai kunci pas pendek dan tidak bisa membuka baut yang macet. Setelah gagangnya disambung pipa, baut itu mudah terbuka. Apa yang berubah? || Tukang membuka baut dengan kunci panjang || sky(#fff3de,#fffbf3) + ground(185,#d8cbb0) + person(150,182,.8,#c2410c) + house(310,185,.6) + txt(200,40,"τ = F × d",24,#14306e) + txt(200,215,"lengan panjang, momen besar",14,#c2410c)
+lead: Gaya dapat menggeser sekaligus memutar benda. Letak gaya sama pentingnya dengan besarnya.
+sec: Momen gaya || Momen gaya bergantung pada gaya dan jarak tegak lurusnya ke poros. Putaran searah jarum jam dan berlawanan diberi tanda yang berbeda. || τ = F × d
+sec: Momen inersia dan percepatan sudut || Momen inersia berperan seperti massa pada gerak rotasi. Silinder pejal bermassa M dan berjari-jari R memiliki I = ½MR². || τ = I × α
+sec: Kekekalan momentum sudut || Jika momen gaya luar nol, L = I × ω tetap. Penari berputar lebih cepat saat merapatkan tangan karena momen inersianya mengecil. || I1 × ω1 = I2 × ω2
+sec: Kesetimbangan dan titik berat || Benda setimbang jika ΣF = 0 dan Στ = 0. Benda stabil jika garis vertikal dari titik beratnya jatuh di dalam bidang tumpuan. || ΣF = 0 dan Στ = 0
+lkpd: Jungkat-Jungkit Penggaris || 80 menit || Buat jungkat-jungkit dari penggaris dan penghapus. Letakkan koin di kedua sisi sampai seimbang, catat berat dan lengannya, lalu bandingkan momen gaya kiri dan kanan. ;; Tabel pengamatan: || Momen gaya kiri dan kanan saat seimbang || Percobaan;Koin kiri × jarak (cm);Koin kanan × jarak (cm);Seimbang? / 1;2 × 6;…;… / 2;3 × 4;…;… / 3;4 × 5;…;… / 4;1 × 12;…;…
+proj: Model Perahu Bercadik || Kelompok (3–4 orang) || Bagaimana panjang cadik memengaruhi kestabilan perahu kecil? || Model perahu bercadik dengan tiga panjang cadik, data uji kemiringan, dan rekomendasi untuk nelayan. || Amati perahu nelayan. ;; Buat model perahu dari bahan bekas. ;; Uji tiga panjang cadik. ;; Hitung momen gaya pada setiap uji. ;; Sampaikan rekomendasi. || “Sedikit lebih jauh, jauh lebih stabil.”
+game: Penjaga Keseimbangan || ⚖️ || rocket || Luncurkan roket dengan menghitung momen gaya, momen inersia, dan kesetimbangan. || Momen gaya ;; Rotasi ;; Kesetimbangan
+g1: Gaya 10 N pada lengan 0,5 m menghasilkan momen … || 5 N m || 20 N m || 10,5 N m
+g1: Momen gaya 24 N m dengan lengan 0,6 m. Gayanya … || 40 N || 14,4 N || 24,6 N
+g1: Gaya yang garis kerjanya melewati poros menghasilkan momen … || nol || terbesar || negatif selalu
+g1: Satuan momen gaya adalah … || N m || N/m || kg m/s
+g1: Lengan momen dibuat 3 kali dengan gaya tetap. Momennya … || 3 kali || 9 kali || tetap
+g2: I = 2 kg m² dan α = 5 rad/s². Momen gayanya … || 10 N m || 2,5 N m || 7 N m
+g2: Katrol pejal M = 4 kg dan R = 0,1 m. Momen inersianya (½MR²) … || 0,02 kg m² || 0,04 kg m² || 0,2 kg m²
+g2: Momen gaya 1 N m bekerja pada I = 0,02 kg m². Percepatan sudutnya … || 50 rad/s² || 0,02 rad/s² || 5 rad/s²
+g2: Penari merapatkan tangan. Kecepatan sudutnya … || bertambah || berkurang || tetap
+g2: I menjadi setengahnya dan L tetap. Kecepatan sudutnya menjadi … || 2 kali || setengahnya || 4 kali
+g3: Anak 400 N duduk 1,5 m dari poros. Berat 600 N harus duduk sejauh … || 1 m || 1,5 m || 2,25 m
+g3: Papan 200 N homogen ditumpu di kedua ujungnya. Setiap tumpuan menahan … || 100 N || 200 N || 50 N
+g3: Benda lebih stabil jika titik beratnya … || lebih rendah || lebih tinggi || di luar tumpuan
+g3: Titik berat bidang segitiga berada pada ketinggian … dari alas. || 1/3 tinggi || 1/2 tinggi || 2/3 tinggi
+g3: Bus bertingkat mudah terguling jika … || penumpang penuh di lantai atas || penumpang penuh di lantai bawah || jalannya lurus
+info: Rotasi dan Kesetimbangan || 🔧:Momen gaya:τ = F × d ;; 🎡:Rotasi:τ = I × α ;; 💃:Momentum sudut:L = I × ω ;; ⚖️:Setimbang:ΣF = 0 dan Στ = 0 || Jauh dari poros, besar pengaruhnya
+flow: Menyelesaikan Soal Kesetimbangan || io:Input: gaya dan letaknya pada benda ;; p:Pilih poros yang memudahkan ;; p:Hitung momen setiap gaya ;; d:Apakah jumlah momennya nol?|Benda berputar, hitung α = τ/I ;; p:Gunakan ΣF = 0 untuk gaya tumpuan ;; io:Output: gaya atau jarak yang dicari
+## 6
+meta: sem=1 | el=1 | emoji=🌉 | model=PjBL | mode=project | tp=F.1.6,F.1.5
+title: Elastisitas dan Rekayasa Struktur
+desc: Menerapkan hukum Hooke, tegangan, regangan, dan modulus Young untuk memilih bahan serta merancang struktur yang kuat dan lentur.
+tt: Teks penjelasan – suspensi dan jembatan
+mt: Pegas Motor di Jalan Berlubang
+text: Setiap sepeda motor memiliki pegas suspensi. Ketika seorang penumpang memberi beban tambahan 500 N, pegas belakang memendek 2,5 cm atau 0,025 m.¶Hukum Hooke menyatakan bahwa gaya sebanding dengan perubahan panjang: F = k × x. Tetapan pegasnya k = 500/0,025 = [[20.000 N/m]]. Makin besar k, makin kaku pegas itu.¶Pegas menyimpan energi potensial elastis Ep = ½ × k × x² = ½ × 20.000 × 0,025² = [[6,25 J]]. Energi inilah yang meredam guncangan saat motor melewati lubang.¶Benda yang kembali ke bentuk semula disebut elastis. Jika gayanya melewati [[batas elastis]], bentuknya berubah permanen, lalu bahan dapat patah.¶Insinyur jembatan memakai modulus Young, yaitu perbandingan tegangan dan regangan, untuk memilih bahan. Baja memiliki modulus Young sekitar sepuluh kali bambu, sehingga jauh lebih kaku. Namun, bambu ringan, lentur, dan mudah diperoleh di Maluku Utara.
+focus: Hukum Hooke = perubahan panjang pegas sebanding dengan gaya selama batas elastis belum dilewati, F = k × x ;; Modulus Young = perbandingan tegangan dan regangan yang menunjukkan kekakuan bahan ;; Batas elastis = gaya terbesar yang masih membuat benda kembali ke bentuk semula
+fex: 500 N memendekkan pegas 0,025 m, k = 20.000 N/m ;; Baja jauh lebih kaku daripada bambu ;; Karet gelang yang ditarik terlalu jauh tidak kembali ke panjang awal
+quiz: Tetapan pegas pada teks adalah … || 20.000 N/m || 200 N/m || 12,5 N/m || 1.250 N/m || 500/0,025.
+quiz: Energi yang disimpan pegas adalah … || 6,25 J || 12,5 J || 250 J || 500 J || ½ × 20.000 × 0,025².
+quiz: Apa yang terjadi jika gaya melewati batas elastis? || Benda berubah bentuk secara permanen. || Benda langsung kembali seperti semula. || Tetapan pegas menjadi nol seketika. || Massa benda berkurang. || Sifat elastisnya hilang.
+quiz: Dua pegas 200 N/m disusun paralel. Tetapan gabungannya … || 400 N/m || 100 N/m || 200 N/m || 40.000 N/m || Pada susunan paralel, k dijumlahkan.
+quiz: Bahan dengan modulus Young besar bersifat … || kaku || mudah meregang || cair || ringan || Regangannya kecil untuk tegangan yang sama.
+task: Rancang jembatan mini dari stik es krim atau bambu dengan bentang 30 cm. Gambar desainnya, tentukan bagian yang mengalami tarikan dan tekanan, ramalkan beban maksimumnya, lalu uji sampai batasnya dan jelaskan bagian yang rusak lebih dulu.
+disc: Mengapa bangunan tahan gempa harus kuat sekaligus lentur, bukan hanya kaku? Jelaskan dengan konsep elastisitas.
+pem: Jembatan gantung di desa bergoyang saat dilewati, tetapi tidak putus. Mengapa jembatan sengaja dibuat bisa sedikit meregang? || Jembatan gantung di atas sungai || sky(#e6f7ef,#fafffc) + hill(150,#8cc084,30) + sea(185,#4db1d8,#1d7fa8) + person(170,150,.5,#2563c9) + person(230,150,.5,#e0425a) + txt(200,40,"F = k × x",24,#14306e) + txt(200,215,"kuat dan lentur",14,#c2410c)
+lead: Bahan yang baik tidak selalu yang paling keras. Struktur yang aman harus kuat menahan beban dan cukup lentur untuk kembali ke bentuk semula.
+sec: Hukum Hooke || Selama batas elastis belum dilewati, pertambahan panjang sebanding dengan gaya. Kemiringan grafik gaya terhadap pertambahan panjang adalah tetapan pegas. || F = k × x
+sec: Tegangan, regangan, dan modulus Young || Tegangan adalah gaya per luas penampang, regangan adalah pertambahan panjang dibagi panjang awal. Modulus Young adalah perbandingan keduanya. || E = (F/A)/(ΔL/L)
+sec: Susunan pegas || Pada susunan paralel tetapan pegas dijumlahkan sehingga lebih kaku. Pada susunan seri 1/k dijumlahkan sehingga lebih lentur. || kp = k1 + k2 dan 1/ks = 1/k1 + 1/k2
+sec: Merancang struktur || Segitiga adalah bentuk yang stabil sehingga dipakai pada rangka jembatan dan atap. Beban disebar ke banyak batang agar tegangan setiap batang kecil. || Rangka segitiga menyebarkan beban
+lkpd: Tetapan Pegas dari Grafik || 80 menit || Gantungkan beban bertahap pada pegas dan ukur pertambahan panjangnya. Buat grafik gaya terhadap pertambahan panjang, lalu tentukan tetapan pegas dari kemiringannya. ;; Tabel pengamatan: || Gaya dan pertambahan panjang pegas || Beban (g);Gaya (N);Pertambahan panjang (cm);F/x (N/m) / 50;0,5;…;… / 100;1,0;…;… / 150;1,5;…;… / 200;2,0;…;…
+proj: Jembatan Bambu Mini || Kelompok (4–5 orang) || Bagaimana merancang jembatan mini yang ringan, hemat bahan, dan kuat menahan beban? || Model jembatan bentang 30 cm, gambar desain, data uji beban, dan laporan perbaikan. || Pelajari bentuk rangka jembatan. ;; Gambar desain dan ramalkan bagian terlemah. ;; Bangun model. ;; Uji dengan beban bertahap dan ukur lenturannya. ;; Perbaiki desain dan presentasikan. || “Struktur yang baik tahu kapan harus lentur.”
+game: Uji Pegas || 🌉 || duel || Adu cepat menghitung tetapan pegas, energi elastis, dan sifat bahan. || Hukum Hooke ;; Susunan pegas dan energi ;; Bahan dan struktur
+g1: Gaya 40 N menarik pegas sejauh 0,2 m. Tetapannya … || 200 N/m || 8 N/m || 40,2 N/m
+g1: k = 500 N/m dan x = 0,04 m. Gayanya … || 20 N || 12.500 N || 500 N
+g1: k = 100 N/m ditarik 5 N. Pertambahan panjangnya … || 5 cm || 20 cm || 0,5 cm
+g1: Grafik gaya terhadap pertambahan panjang pegas berbentuk … || garis lurus || lingkaran || parabola
+g1: Benda yang tidak kembali ke bentuk semula disebut … || plastis || elastis || lentur sempurna
+g2: Dua pegas 300 N/m disusun seri. Tetapan gabungannya … || 150 N/m || 600 N/m || 300 N/m
+g2: Pegas 100 N/m dan 200 N/m disusun paralel. Tetapan gabungannya … || 300 N/m || 67 N/m || 150 N/m
+g2: Energi pegas k = 200 N/m dengan x = 0,1 m adalah … || 1 J || 2 J || 10 J
+g2: Pertambahan panjang dua kali membuat energi pegas … || empat kali || dua kali || tetap
+g2: Susunan pegas yang lebih lentur adalah … || seri || paralel || keduanya sama
+g3: Gaya 600 N pada penampang 0,002 m². Tegangannya … || 300.000 N/m² || 1,2 N/m² || 30.000 N/m²
+g3: Kawat 2 m bertambah panjang 1 mm. Regangannya … || 0,0005 || 0,5 || 0,002
+g3: Bentuk rangka yang paling stabil adalah … || segitiga || persegi || segi lima
+g3: Penampang kawat diperbesar dua kali. Tegangannya untuk gaya yang sama … || setengahnya || dua kali || tetap
+g3: Alasan memakai baja pada jembatan besar adalah … || modulus Young-nya besar || massa jenisnya paling kecil || tidak pernah berkarat
+info: Elastisitas || 🪀:Hooke:F = k × x ;; 🔋:Energi pegas:½ × k × x² ;; 🧱:Modulus Young:tegangan/regangan ;; 🔺:Struktur:rangka segitiga || Kuat menahan, lentur kembali
+flow: Merancang Struktur || io:Input: beban dan bentang yang dibutuhkan ;; p:Pilih bahan dan bentuk rangka ;; p:Bangun dan uji dengan beban bertahap ;; d:Apakah struktur kembali ke bentuk semula?|Perkuat bagian yang melewati batas elastis ;; p:Catat beban maksimum dan lenturan ;; io:Output: desain struktur yang aman
