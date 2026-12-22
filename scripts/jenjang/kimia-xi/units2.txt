@@ -1,5 +1,5 @@
 ## 7
-meta: sem=2 | el=3 | emoji=⏱️ | model=PBL | mode=read | tp=F.3.1
+meta: sem=2 | el=2 | emoji=⏱️ | model=PBL | mode=read | tp=F.2.2
 title: Laju Reaksi dan Teori Tumbukan
 desc: Menganalisis pengaruh konsentrasi, luas permukaan, suhu, dan katalis terhadap laju reaksi berdasarkan teori tumbukan.
 tt: Masalah kontekstual – ikan yang cepat busuk
@@ -41,7 +41,7 @@ g3: Waktu reaksi 25 s dan 50 s. Laju reaksi pertama … kali reaksi kedua || 2 |
 info: Laju Reaksi || 💥:Tumbukan efektif:energi cukup, arah tepat ;; 🌡️:Suhu:partikel lebih cepat ;; 🧪:Konsentrasi dan luas:tumbukan lebih banyak ;; 🚪:Katalis:energi aktivasi turun || Cepatkan yang berguna, lambatkan yang merugikan
 flow: Menyelidiki Faktor Laju || io:Input: reaksi yang diamati ;; p:Pilih satu variabel yang diubah ;; p:Jaga variabel lain tetap sama ;; d:Apakah waktu reaksinya berubah?|Variabel itu tidak berpengaruh besar ;; p:Jelaskan dengan teori tumbukan ;; io:Output: faktor yang memengaruhi laju
 ## 8
-meta: sem=2 | el=3 | emoji=📈 | model=DL | mode=read | tp=F.3.2
+meta: sem=2 | el=2 | emoji=📈 | model=DL | mode=read | tp=F.2.3
 title: Persamaan Laju dan Orde Reaksi
 desc: Menentukan orde reaksi, tetapan laju, dan persamaan laju dari data percobaan, lalu menafsirkan grafiknya.
 tt: Penemuan – data percobaan laju
@@ -83,7 +83,7 @@ g3: v = k[A]²[B]. Jika [A] dan [B] sama-sama 2 kali, laju menjadi … || 8 kali
 info: Persamaan Laju || 🧮:v = k[A]ᵐ[B]ⁿ:rumus laju ;; 🔢:Orde:pangkat dari data ;; 🌡️:Tetapan k:berubah dengan suhu ;; 📉:Grafik:mendatar, lurus, melengkung || Pola data menghasilkan persamaan
 flow: Menentukan Persamaan Laju || io:Input: tabel konsentrasi dan laju awal ;; p:Pilih dua data dengan [B] tetap ;; p:Bandingkan konsentrasi dan lajunya untuk orde A ;; d:Apakah orde B sudah diketahui?|Ulangi dengan dua data yang [A]-nya tetap ;; p:Hitung nilai k dari satu data ;; io:Output: persamaan laju lengkap
 ## 9
-meta: sem=2 | el=4 | emoji=⚖️ | model=PBL | mode=read | tp=F.4.1
+meta: sem=2 | el=3 | emoji=⚖️ | model=PBL | mode=read | tp=F.3.1
 title: Kesetimbangan Kimia Gas
 desc: Menganalisis keadaan setimbang, tetapan kesetimbangan, dan asas Le Chatelier serta penerapannya pada industri amonia dan darah.
 tt: Masalah kontekstual – pabrik pupuk
@@ -125,7 +125,7 @@ g3: Kc sangat besar berarti pada kesetimbangan lebih banyak … || hasil reaksi 
 info: Kesetimbangan Kimia || 🔄:Dinamis:laju maju = laju balik ;; 🧮:Kc:hasil dibagi pereaksi ;; ↔️:Le Chatelier:melawan gangguan ;; 🏭:Amonia:suhu, tekanan, katalis || Diganggu, sistem menyesuaikan diri
 flow: Meramalkan Arah Pergeseran || io:Input: reaksi setimbang dan gangguannya ;; p:Tentukan jenis gangguannya ;; p:Hitung jumlah mol gas kiri dan kanan serta lihat tanda ΔH ;; d:Apakah gangguannya katalis?|Tentukan arah yang mengurangi gangguan ;; p:Tidak ada pergeseran, hanya lebih cepat setimbang ;; io:Output: arah pergeseran dan alasannya
 ## 10
-meta: sem=2 | el=4 | emoji=🍋 | model=DL | mode=read | tp=F.4.2
+meta: sem=2 | el=3 | emoji=🍋 | model=DL | mode=read | tp=F.3.2
 title: Asam, Basa, dan pH
 desc: Menjelaskan teori asam basa, menghitung pH larutan asam dan basa, serta memakai indikator alami.
 tt: Penemuan – indikator dari bunga
@@ -167,7 +167,7 @@ g3: Zat rumah tangga yang bersifat basa adalah … || sabun || cuka || jeruk
 info: Asam, Basa, pH || 🍋:Asam:memberi proton ;; 🧼:Basa:menerima proton ;; 📏:pH:−log [H⁺] ;; 🌺:Indikator:berubah warna || Turun satu pH, sepuluh kali lebih asam
 flow: Menghitung pH Larutan || io:Input: jenis dan konsentrasi larutan ;; p:Tentukan asam atau basa ;; d:Apakah terionisasi sempurna?|Pakai [H⁺] = √(Ka × M) atau rumus basa lemah ;; p:Hitung [H⁺] atau [OH⁻] dari konsentrasi ;; p:Hitung pH, untuk basa pakai pH = 14 − pOH ;; io:Output: pH dan sifat larutan
 ## 11
-meta: sem=2 | el=4 | emoji=🩸 | model=PBL | mode=read | tp=F.4.3
+meta: sem=2 | el=3 | emoji=🩸 | model=PBL | mode=read | tp=F.3.3
 title: Titrasi, Hidrolisis, dan Larutan Penyangga
 desc: Menentukan kadar asam dengan titrasi, menjelaskan sifat larutan garam, dan menghitung pH larutan penyangga serta perannya dalam darah.
 tt: Masalah kontekstual – darah dan kadar cuka
@@ -209,7 +209,7 @@ g3: Penyangga diencerkan 2 kali. pH-nya … || hampir tetap || menjadi setengah 
 info: Mengukur dan Menjaga pH || 💧:Titrasi:mol H⁺ = mol OH⁻ ;; 🧂:Hidrolisis:garam mengubah pH ;; 🛡️:Penyangga:menahan perubahan pH ;; 🩸:Darah:pH 7,35–7,45 || Asam lemah dan pasangannya menjaga pH
 flow: Menghitung pH Campuran || io:Input: mol asam dan mol basa ;; p:Tulis reaksi penetralannya ;; p:Hitung sisa mol setelah reaksi ;; d:Apakah tersisa asam lemah dan garamnya?|Hitung dari sisa asam kuat, basa kuat, atau hidrolisis garam ;; p:Pakai [H⁺] = Ka × mol asam/mol garam ;; io:Output: pH campuran
 ## 12
-meta: sem=2 | el=4 | emoji=🪸 | model=PjBL | mode=project | tp=F.4.4
+meta: sem=2 | el=3 | emoji=🪸 | model=PjBL | mode=project | tp=F.3.4
 title: Kesetimbangan Kelarutan
 desc: Menghitung kelarutan dan Ksp, meramalkan pengendapan, serta menerapkannya pada kerak, karang, dan pengolahan air.
 tt: Proyek – air sadah dan karang

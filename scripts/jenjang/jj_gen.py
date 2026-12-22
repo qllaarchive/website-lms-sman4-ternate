@@ -96,6 +96,7 @@ for u in U:
         c.update({kk: st[kk] for kk in ("d", "g") if kk in st}); cs.append(c)
     MATERI[str(u["n"])] = {"lead": u["lead"], "sec": u["sec"], "vid": {"title": x["modelTitle"], "sc": sc, "cp": cp}, "cases": cs}
 
+assert list(M.ELEMENTS) == ["1", "2", "3"], "tampilan LMS hanya memuat 3 elemen"
 IL_OK = {"sky", "sun", "moon", "stars", "cloud", "mount", "smoke", "sea", "hill", "ground", "palm", "tree", "figtree", "deadtree", "rock", "kuskus", "hornbill",
          "person", "house", "palace", "fort", "stall", "boat", "flags", "lantern", "bowl", "pot", "fish", "coral", "bag", "book", "starrow", "cup", "heart", "txt"}
 def ill(recipe, u):
