@@ -1,0 +1,257 @@
+## 1
+meta: sem=1 | el=1 | emoji=🥥 | model=Discovery | mode=read | tp=F.1.1
+title: Mengobservasi Potensi Bahan Nonpangan
+desc: Mengobservasi produk olahan nonpangan dan bahan alam di sekitar berdasarkan peluang usaha dan nilai tambahnya.
+tt: Observasi – asap di belakang tempat kopra
+mt: Asap di Belakang Tempat Kopra
+text: Setiap sore asap tebal naik dari belakang tempat kopra. Yang dibakar adalah sabut kelapa. Halim menutup hidung, lalu bertanya, “Mengapa tidak dijual saja, Paman?” Pamannya tertawa. “Siapa mau membeli sampah?”¶Halim mulai menghitung. Seribu butir kelapa menghasilkan 350 kg sabut. Setelah diurai, ia memperoleh 140 kg [[serat]] dan 210 kg serbuk. Serat dipakai untuk keset, tali, dan pot. Serbuknya disukai petani tanaman hias karena menyimpan air.¶Ia bertanya kepada penjual bunga di kota. Serat dihargai Rp4.000 dan serbuk Rp2.500 per kilogram. Nilainya 140 × 4.000 ditambah 210 × 2.500, yaitu Rp1.085.000. Sebelumnya semua itu menjadi asap.¶Bahan seperti sabut disebut bahan [[nonpangan]]: hasil alam atau sisa olahan yang tidak dimakan, tetapi berguna. Di Maluku Utara contohnya sabut dan tempurung kelapa, daun cengkih untuk minyak atsiri, serta kulit kayu untuk pewarna.¶Halim membuat tabel: nama bahan, jumlah, siapa yang memilikinya, cara mengolah, dan calon pembelinya. Sesudah lengkap, barulah ia melihat [[peluang usaha]], bukan lagi tumpukan sampah.
+focus: Produk nonpangan = hasil olahan yang tidak dimakan, misalnya sabun, lilin, tali, pewarna, dan pupuk ;; Nilai tambah = kenaikan nilai bahan setelah diolah ;; Serat = bagian panjang dan kuat pada sabut yang dapat dipintal atau dianyam
+fex: Sabut kelapa menjadi pot tanaman, keset, dan media tanam ;; Daun cengkih gugur disuling menjadi minyak atsiri ;; Seribu butir kelapa menghasilkan sabut senilai Rp1.085.000
+quiz: Dari 350 kg sabut diperoleh 140 kg serat. Persentasenya adalah … || 40% || 14% || 60% || 35% || 140 : 350.
+quiz: Yang termasuk produk nonpangan adalah … || pot sabut kelapa || abon ikan || sirup pala || keripik sagu || Pot tidak dimakan.
+quiz: Kenaikan nilai bahan setelah diolah disebut … || nilai tambah || biaya tetap || piutang || limbah || Sabut menjadi pot bernilai lebih tinggi.
+quiz: Sebelum memilih bahan, hal yang perlu dicatat adalah … || jumlah, pemilik, cara mengolah, dan pembelinya || warna kesukaan pemiliknya || nama semua tetangga || harga produk yang tidak berkaitan || Keempatnya menunjukkan peluang.
+quiz: Serbuk sabut disukai petani tanaman hias karena … || mampu menyimpan air || mengandung gula || beracun bagi akar || berbau tajam || Serbuk menjaga kelembapan media.
+task: Catat lima bahan sisa di sekitar rumahmu selama tiga hari. Tulis perkiraan beratnya, siapa pemiliknya, dan satu gagasan pengolahannya.
+disc: Jika sabut kelapa mulai laku, pemilik kopra mungkin meminta bayaran. Bagaimana usaha tetap berjalan dan semua pihak diuntungkan?
+pem: Selama bertahun-tahun, uang lebih dari satu juta rupiah dibakar setiap minggu. Bagaimana mungkin tidak ada yang menyadarinya? || Murid mengamati tumpukan sabut kelapa || sky(#eaf4e4,#ffffff) + ground(180,#cbb58a) + txt(90,167,"🥥",50) + txt(195,167,"🪴",48) + person(325,197,.85,#a16207) + txt(190,40,"sampah atau bahan usaha?",20,#14306e) + txt(150,82,"350 kg sabut → Rp1 juta",14,#b91c1c) + txt(200,217,"lihat · timbang · tanya · hitung",12,#713f12)
+lead: Usaha nonpangan sering lahir dari benda yang setiap hari kita lewati tanpa melihatnya.
+sec: Kelompok bahan nonpangan || Serat alam, minyak dan lemak, getah, kulit kayu dan daun, serta limbah organik. Setiap kelompok memiliki cara olah sendiri. || Minyak menjadi sabun, serat menjadi keset
+sec: Menggali data || Timbang bahan, catat musim, dan wawancarai pemiliknya. Data yang berulang lebih dapat dipercaya. || Sabut diperoleh setiap hari kopra
+sec: Menghitung nilai tambah || Kurangi nilai hasil olahan dengan nilai bahan dan biaya mengolahnya. || Hasil 1.085.000 − biaya 400.000 = 685.000
+sec: Dari potensi ke peluang || Pastikan ada pembeli, alat tersedia, dan pengolahannya aman bagi lingkungan. || Penjual bunga memesan setiap minggu
+lkpd: Peta Bahan Nonpangan || 80 menit || Kunjungi satu tempat usaha di sekitar sekolah. Timbang atau perkirakan sisa bahannya dalam sehari, tanyakan perlakuannya sekarang, lalu usulkan satu produk nonpangan. Minta izin sebelum memotret. ;; Tabel pengamatan: || Data bahan nonpangan || Bahan;Jumlah per hari (kg);Perlakuan sekarang;Produk yang mungkin;Calon pembeli / …;…;…;…;… / …;…;…;…;… / …;…;…;…;… / …;…;…;…;…
+proj: Katalog Bahan Kampung || Kelompok (4–5 orang) || Bahan nonpangan apa di kampung kita yang paling siap menjadi usaha? || Katalog delapan bahan dengan foto, jumlah, pemilik, dan gagasan produknya. || Bagi wilayah pengamatan. ;; Timbang dan foto bahan dengan izin. ;; Cari calon pembeli setiap bahan. ;; Hitung nilai tambahnya. ;; Susun katalog dan pilih tiga terbaik. || “Yang dibuang orang, kita beri nama dan harga.”
+game: Roket Bahan Alam || 🥥 || rocket || Luncurkan roket dengan mencocokkan bahan, produk, dan nilainya. || Jenis bahan ;; Menghitung nilai tambah ;; Memilih peluang
+g1: Sabut kelapa termasuk kelompok … || serat alam || minyak || logam
+g1: Bahan utama sabun adalah … || minyak atau lemak || pasir || tepung
+g1: Daun cengkih dapat disuling menjadi … || minyak atsiri || keramik || kertas kaca
+g1: Kulit kayu tertentu dapat dijadikan … || pewarna alami || bahan bakar roket || gula
+g1: Kompos dibuat dari … || limbah organik || plastik || kaca
+g2: 1.000 butir menghasilkan 350 kg sabut. Dari 200 butir diperoleh … || 70 kg || 35 kg || 150 kg
+g2: 50 kg serat seharga Rp4.000 per kg bernilai … || Rp200.000 || Rp20.000 || Rp54.000
+g2: Hasil Rp500.000 dengan biaya olah Rp200.000. Nilai tambahnya … || Rp300.000 || Rp700.000 || Rp200.000
+g2: 60% dari 350 kg adalah … || 210 kg || 140 kg || 60 kg
+g2: Bahan yang diperoleh setiap hari lebih baik karena … || produksinya tidak terhenti || harganya pasti nol || tidak perlu disimpan bersih
+g3: Bahan melimpah tanpa pembeli berarti … || potensi, belum tentu peluang || pasti untung || usaha selesai
+g3: Orang yang paling tahu jumlah sabut adalah … || pemilik tempat kopra || penjual es || penjaga pantai
+g3: Membakar sabut merugikan karena … || nilainya hilang dan asapnya mencemari || kelapanya bertambah || seratnya memanjang
+g3: Sebelum memotret tempat usaha, sebaiknya … || meminta izin || diam-diam saja || memotret dari atap
+g3: Pengolahan yang baik juga memperhatikan … || keselamatan dan lingkungan || jumlah penonton || warna langit
+info: Membaca Potensi Bahan || 🥥:Bahan:apa, berapa, milik siapa ;; ⚖️:Data:timbang dan catat musim ;; 🛠️:Olah:alat dan cara yang aman ;; 🛒:Pembeli:siapa yang memerlukan || Sampah yang dihitung menjadi peluang
+flow: Menemukan Bahan Usaha || io:Input: bahan sisa di sekitar ;; p:Timbang dan catat ketersediaannya ;; p:Cari cara mengolah dan calon pembeli ;; d:Apakah nilai tambahnya positif dan aman?|Coba produk atau bahan lain ;; p:Bicarakan dengan pemilik bahan ;; io:Output: bahan terpilih untuk usaha
+## 2
+meta: sem=1 | el=1 | emoji=♻️ | model=Inquiry | mode=read | tp=F.1.2
+title: Ekonomi Sirkular: Limbah Menjadi Bahan Baku
+desc: Mengeksplorasi produk olahan nonpangan yang menjaga keberlanjutan sumber daya alam dan lingkungan.
+tt: Eksplorasi – ke mana minyak jelantah pergi
+mt: Ke Mana Minyak Jelantah Pergi
+text: Saluran air di belakang kantin tersumbat lagi. Petugas mengangkat gumpalan putih seperti lilin. “Ini minyak bekas,” katanya. Nurul menghitung: kantin membuang 30 liter jelantah setiap minggu.¶Minyak yang mendingin menyumbat pipa. Di sungai dan laut, minyak menutup permukaan sehingga oksigen sulit masuk. Dipakai menggoreng terus pun berbahaya bagi kesehatan. Lalu harus ke mana?¶Nurul mempelajari urutan pengelolaan limbah. Yang pertama [[mencegah]], lalu mengurangi, memakai kembali, dan mendaur ulang. Membuang adalah pilihan terakhir. Kantin mulai menakar minyak sehingga jelantah berkurang menjadi 20 liter. Sisanya disaring dan diolah menjadi sabun cuci.¶Dari 10 liter jelantah, kelompoknya membuat 120 batang sabun. Dua puluh liter berarti 240 batang setiap minggu. Cara berpikir ini disebut [[ekonomi sirkular]]: sisa satu kegiatan menjadi bahan bagi kegiatan lain.¶Sirkular tidak otomatis ramah lingkungan. Nurul tetap memeriksa seluruh [[daur hidup]] sabunnya: energi, kemasan, pengiriman, dan air bilasannya. Kemasan plastik diganti kertas, dan pembeli boleh membawa wadah sendiri.
+focus: Ekonomi sirkular = sistem yang menjaga bahan tetap terpakai sehingga sedikit yang terbuang ;; Daur hidup produk = perjalanan produk sejak bahan diambil sampai dibuang atau diolah lagi ;; Jelantah = minyak goreng yang sudah dipakai berulang kali
+fex: Jelantah berkurang dari 30 liter menjadi 20 liter karena minyak ditakar ;; Dua puluh liter jelantah menghasilkan sekitar 240 batang sabun cuci ;; Botol yang dikembalikan dan diisi ulang memperpanjang daur hidup kemasan
+quiz: Jelantah berkurang dari 30 liter menjadi 20 liter. Penurunannya sekitar … || 33% || 10% || 67% || 50% || 10 : 30.
+quiz: Pilihan pertama dalam pengelolaan limbah adalah … || mencegah || membuang || membakar || mendaur ulang || Limbah terbaik adalah yang tidak pernah ada.
+quiz: Dari 10 liter jelantah diperoleh 120 batang sabun. Dari 25 liter diperoleh … || 300 batang || 250 batang || 120 batang || 3.000 batang || 25 × 12.
+quiz: Jelantah tidak boleh dibuang ke saluran air karena … || menyumbat pipa dan mengganggu kehidupan air || membuat air manis || menambah oksigen || mendinginkan sungai || Minyak menutup permukaan air.
+quiz: Memeriksa dampak sejak bahan diambil sampai produk dibuang disebut menilai … || daur hidup || harga pokok || titik impas || segmen pasar || Semua tahap diperhitungkan.
+task: Pilih satu benda sekali pakai di rumahmu. Gambarkan daur hidupnya dari bahan sampai dibuang, lalu usulkan dua cara memperpanjangnya.
+disc: Sabun dari jelantah mengurangi limbah, tetapi apakah kantin boleh menggoreng lebih banyak supaya bahan sabunnya bertambah?
+pem: Pipa kantin tersumbat oleh sesuatu yang bisa menjadi ratusan batang sabun. Apa yang harus diubah lebih dahulu? || Murid menampung minyak jelantah || sky(#e1f3ea,#ffffff) + ground(180,#b9dcc5) + txt(90,167,"🛢️",48) + txt(195,167,"🧼",48) + person(325,197,.85,#047857) + txt(190,40,"dibuang atau diolah?",20,#14306e) + txt(150,82,"10 liter → 120 sabun",15,#b91c1c) + txt(200,217,"cegah · kurangi · pakai lagi · olah",12,#064e3b)
+lead: Limbah adalah bahan yang berada di tempat yang salah. Tugas kita menemukan tempat yang benar.
+sec: Urutan pengelolaan limbah || Cegah, kurangi, pakai kembali, daur ulang, manfaatkan energinya, baru buang dengan aman. || Menakar minyak lebih baik daripada mengolah jelantah
+sec: Memetakan aliran bahan || Tulis yang masuk, yang menjadi produk, dan yang tersisa di setiap langkah. || Masuk 100 kg, produk 70 kg, sisa 30 kg
+sec: Contoh produk sirkular || Sabun cuci dari jelantah, briket tempurung, kompos kulit buah, kertas dari pelepah pisang. || Briket memakai tempurung sisa kopra
+sec: Menilai daur hidup || Bandingkan energi, air, kemasan, jarak kirim, dan akhir pemakaian produk. || Kemasan kertas lebih mudah terurai
+sec: Bukti, bukan slogan || Klaim ramah lingkungan harus memakai angka yang dapat diperiksa. || “Memakai 20 liter jelantah setiap minggu”
+lkpd: Aliran Bahan Kantin || 80 menit || Amati satu tempat produksi makanan. Catat bahan yang masuk dan sisa yang keluar selama satu hari, lalu pilih satu sisa dan tentukan langkah pengelolaannya menurut urutan yang benar. ;; Tabel pengamatan: || Aliran bahan dalam sehari || Bahan masuk;Jumlah;Menjadi produk;Sisa;Pengelolaan yang diusulkan / …;…;…;…;… / …;…;…;…;… / …;…;…;…;… / …;…;…;…;…
+proj: Sekolah Minim Limbah || Kelompok (4–5 orang) || Limbah sekolah mana yang paling masuk akal dijadikan bahan baku usaha? || Peta aliran limbah, contoh produk, dan perhitungan pengurangannya. || Timbang limbah selama lima hari. ;; Pilih satu limbah terbesar. ;; Kurangi dulu dari sumbernya. ;; Olah sisanya menjadi produk percobaan. ;; Laporkan data sebelum dan sesudah. || “Cegah dulu, olah kemudian.”
+game: Duel Sirkular || ♻️ || duel || Adu cepat menentukan urutan pengelolaan, aliran bahan, dan klaim yang jujur. || Urutan pengelolaan ;; Aliran bahan ;; Klaim hijau
+g1: Menakar minyak agar jelantah sedikit termasuk … || mencegah || mendaur ulang || membuang
+g1: Mengisi ulang botol sabun termasuk … || memakai kembali || membakar || menimbun
+g1: Mengolah kulit buah menjadi kompos termasuk … || mendaur ulang || mencegah || menyembunyikan
+g1: Pilihan terakhir untuk limbah adalah … || membuang dengan aman || mengurangi || memakai kembali
+g1: Memilih kemasan yang lebih tipis tetapi kuat termasuk … || mengurangi || membuang || menimbun
+g2: Bahan masuk 50 kg, produk 35 kg. Sisanya … || 15 kg || 85 kg || 35 kg
+g2: Sisa 15 dari 50 kg berarti … || 30% || 15% || 70%
+g2: Limbah turun dari 40 kg menjadi 28 kg. Penurunannya … || 30% || 12% || 28%
+g2: Tempurung sisa kopra dapat menjadi … || briket || sirup || kain sutra
+g2: Daur hidup produk dimulai dari … || pengambilan bahan || pembelian || pembuangan
+g3: Klaim yang dapat diperiksa adalah … || memakai 20 liter jelantah per minggu || paling hijau sedunia || dicintai bumi
+g3: Mengklaim ramah lingkungan tanpa bukti disebut … || pencitraan hijau || daur ulang || pencegahan
+g3: Kemasan kertas belum tentu lebih baik jika … || dikirim jauh dan dipakai sekali || mudah terurai || berasal dari daur ulang
+g3: Produk sirkular tetap harus … || aman dan berguna || murah walau rusak || tanpa label
+g3: Data pengurangan limbah diperoleh dengan … || menimbang secara rutin || menebak || meniru sekolah lain
+info: Urutan Mengelola Limbah || 🚫:Cegah:jangan sampai ada ;; ➖:Kurangi:pakai secukupnya ;; 🔁:Pakai lagi:isi ulang ;; ♻️:Olah:jadikan bahan baru || Sirkular berarti berputar, bukan berlebihan
+flow: Mengubah Limbah Menjadi Produk || io:Input: limbah yang sudah ditimbang ;; d:Apakah limbahnya masih dapat dicegah?|Kurangi dari sumbernya dahulu ;; p:Pisahkan dan bersihkan sisanya ;; p:Olah menjadi produk percobaan ;; p:Periksa daur hidup dan keamanannya ;; io:Output: produk sirkular dengan bukti angka
+## 3
+meta: sem=1 | el=1 | emoji=🧩 | model=PBL | mode=read | tp=F.1.3
+title: Riset Pasar dan Kanvas Model Usaha
+desc: Mengeksplorasi kebutuhan pasar produk nonpangan dan menyusun kanvas model usaha.
+tt: Masalah – bagus menurut kami, belum tentu dicari
+mt: Bagus Menurut Kami, Belum Tentu Dicari
+text: Kelompok Fikri membuat lilin beraroma cengkih dan pala. Wanginya menenangkan. Mereka menawarkannya kepada teman sekelas. Semua berkata bagus, tetapi tidak ada yang membeli.¶Bu Guru bertanya, “Siapa yang benar-benar memerlukan lilin beraroma?” Mereka mendatangi 12 penginapan. Delapan pemilik [[tertarik]] karena tamu menyukai suasana khas daerah. Lima langsung meminta contoh dan mau membayar Rp25.000 untuk lilin 100 gram.¶Temuan itu ditulis pada [[kanvas model usaha]]. Ada sembilan kotak: pelanggan, nilai yang ditawarkan, saluran, hubungan, pendapatan, sumber daya, kegiatan, mitra, dan biaya. Satu lembar cukup untuk melihat seluruh usaha.¶Kanvas membuat mereka berpikir ulang. Penginapan memesan 20 lilin setiap bulan, sedangkan wisatawan membeli satu atau dua. Pelanggan utamanya berubah dari teman sekelas menjadi penginapan.¶Kanvas itu ditulis dengan pensil. Setiap kotak adalah dugaan yang harus diuji. Jika [[dugaan]] keliru, kotaknya diganti sebelum uang habis.
+focus: Kanvas model usaha = satu lembar berisi sembilan bagian yang menjelaskan cara usaha berjalan ;; Nilai yang ditawarkan = manfaat yang membuat pelanggan memilih produk kita ;; Validasi = menguji dugaan usaha dengan pelanggan sungguhan
+fex: Delapan dari 12 penginapan tertarik, sekitar 67% ;; Lima penginapan × 20 lilin = 100 lilin setiap bulan ;; Nilai yang ditawarkan: aroma rempah khas Ternate untuk kamar tamu
+quiz: Delapan dari 12 penginapan tertarik. Persentasenya sekitar … || 67% || 8% || 12% || 40% || 8 : 12.
+quiz: Banyaknya kotak pada kanvas model usaha adalah … || sembilan || empat || tujuh || dua belas || Dari pelanggan sampai biaya.
+quiz: Aroma khas daerah untuk kamar tamu termasuk kotak … || nilai yang ditawarkan || biaya || mitra || saluran || Itu alasan pelanggan membeli.
+quiz: Pemasok minyak atsiri termasuk kotak … || mitra || pelanggan || pendapatan || hubungan || Pemasok membantu usaha berjalan.
+quiz: Dugaan pada kanvas harus diuji karena … || pendapat kita belum tentu sesuai kenyataan || kertasnya mudah rusak || guru memintanya || kotaknya terlalu banyak || Pelanggan sungguhan memberi bukti.
+task: Pilih satu usaha di sekitar rumahmu. Isi sembilan kotak kanvasnya berdasarkan pengamatan dan wawancara singkat dengan pemiliknya.
+disc: Teman memuji produkmu, tetapi tidak membeli. Apa perbedaan pujian dan bukti kebutuhan? Bagaimana mengujinya dengan jujur?
+pem: Semua teman berkata lilinnya bagus, tetapi tidak satu pun membeli. Kepada siapa seharusnya mereka bertanya? || Dua murid menempelkan catatan pada kanvas usaha || sky(#ece9fb,#ffffff) + ground(180,#cfc8ea) + txt(150,167,"🕯️",48) + txt(235,167,"🧩",44) + person(60,197,.85,#7c3aed) + person(325,197,.85,#0369a1) + txt(190,40,"siapa yang memerlukannya?",20,#14306e) + txt(190,82,"8 dari 12 penginapan",15,#b91c1c) + txt(200,217,"tanya · tulis · uji · ubah",12,#3b2a7a)
+lead: Produk yang bagus baru menjadi usaha setelah ada orang yang bersedia membayarnya.
+sec: Menentukan pelanggan || Bedakan pemakai, pembeli, dan pengambil keputusan. Datangi mereka di tempatnya. || Tamu memakai, pemilik penginapan membeli
+sec: Sembilan kotak kanvas || Sisi kanan membahas pelanggan dan uang masuk. Sisi kiri membahas cara bekerja dan biaya. || Mulailah dari pelanggan
+sec: Menguji dugaan || Tulis dugaan, cara mengujinya, dan angka yang dianggap berhasil. || Paling sedikit 5 dari 12 mau memesan
+sec: Membaca pesaing || Bandingkan harga, mutu, layanan, dan kelemahan pesaing. || Lilin luar daerah murah, tetapi tanpa aroma lokal
+sec: Mengubah arah || Jika data menolak dugaan, ubah pelanggan, produk, atau harga. || Dari teman sekelas ke penginapan
+lkpd: Kanvas dan Lima Wawancara || 80 menit di kelas dan 1 kunjungan || Isi kanvas model usaha kelompok dengan pensil. Pilih tiga dugaan paling berisiko, wawancarai lima calon pelanggan, lalu perbaiki kanvasnya. ;; Tabel pengamatan: || Uji dugaan usaha || Dugaan;Cara menguji;Target;Hasil;Keputusan / …;…;…;…;… / …;…;…;…;… / …;…;…;…;…
+proj: Bursa Model Usaha || Kelompok (4–5 orang) || Bagaimana membuktikan bahwa produk nonpangan kita diperlukan pelanggan sungguhan? || Kanvas model usaha versi awal dan versi akhir beserta bukti wawancara. || Tulis kanvas versi awal. ;; Pilih dugaan paling berisiko. ;; Wawancarai pelanggan. ;; Perbaiki kanvas. ;; Pamerkan perubahan dan alasannya. || “Pensil dulu, tinta kemudian.”
+game: Kabur dari Dugaan || 🧩 || escape || Buka sembilan kotak dengan mencocokkan isi kanvas dan bukti pelanggannya. || Pelanggan dan nilai ;; Kotak kanvas ;; Menguji dugaan
+g1: Orang yang membayar lilin untuk kamar tamu adalah … || pemilik penginapan || tamu || pembuat gelas
+g1: Manfaat yang membuat pelanggan memilih produk disebut … || nilai yang ditawarkan || biaya tetap || arus kas
+g1: Pujian teman belum menjadi bukti karena … || mereka belum membeli || suaranya pelan || jumlahnya ganjil
+g1: 5 penginapan memesan 20 lilin per bulan. Jumlahnya … || 100 lilin || 25 lilin || 20 lilin
+g1: Pelanggan sebaiknya diwawancarai … || di tempat mereka memakai produk || setelah usaha tutup || oleh pesaing
+g2: Toko daring termasuk kotak … || saluran || mitra || biaya
+g2: Penjualan lilin termasuk kotak … || pendapatan || kegiatan || hubungan
+g2: Kompor dan cetakan termasuk kotak … || sumber daya || pelanggan || pendapatan
+g2: Menuang lilin dan mengemas termasuk kotak … || kegiatan utama || mitra || saluran
+g2: Sewa tempat termasuk kotak … || biaya || nilai || pelanggan
+g3: Dugaan yang diuji lebih dahulu adalah yang … || paling berisiko || paling mudah || paling lucu
+g3: Target uji yang baik adalah … || 5 dari 12 memesan || banyak yang suka || semoga laku
+g3: Jika data menolak dugaan, kita … || mengubah kanvas || mengubah data || berhenti bertanya
+g3: Pertanyaan yang baik adalah … || kapan terakhir Anda membeli pewangi kamar || lilin kami bagus, bukan || Anda pasti mau, kan
+g3: Kanvas ditulis dengan pensil karena … || mudah diperbaiki || lebih murah || tidak boleh dibaca
+info: Kanvas Model Usaha || 👥:Pelanggan:siapa yang membayar ;; 🎁:Nilai:mengapa memilih kita ;; 🛠️:Cara:sumber daya dan mitra ;; 💰:Uang:pendapatan dan biaya || Setiap kotak adalah dugaan yang diuji
+flow: Menguji Model Usaha || io:Input: gagasan produk nonpangan ;; p:Isi sembilan kotak kanvas ;; p:Pilih dugaan paling berisiko ;; p:Uji kepada pelanggan sungguhan ;; d:Apakah hasilnya mencapai target?|Ubah kotak yang keliru dan uji lagi ;; io:Output: model usaha yang teruji
+## 4
+meta: sem=1 | el=1 | emoji=🧪 | model=PjBL | mode=read | tp=F.1.4
+title: Merancang Produk Nonpangan yang Aman
+desc: Merancang formula dan desain produk nonpangan melalui percobaan terukur dan uji keamanan.
+tt: Rancangan – sabun yang membuat tangan perih
+mt: Sabun yang Membuat Tangan Perih
+text: Sabun cuci pertama buatan kelompok Nurul berbusa banyak. Namun, tangan Zahra memerah setelah mencobanya. Kertas pH menunjukkan angka 12. Sabun itu masih menyimpan [[soda api]] yang belum bereaksi.¶Sabun terjadi ketika minyak bereaksi dengan natrium hidroksida atau soda api. Takarannya harus dihitung. Untuk minyak contoh, setiap gram memerlukan 0,14 gram soda api. Seribu gram minyak berarti 140 gram. Agar tidak tersisa, mereka mengurangi 5% sehingga menjadi 133 gram.¶Soda api dapat melukai kulit dan mata. Karena itu guru mendampingi seluruh percobaan. Mereka memakai kacamata, sarung tangan, dan lengan panjang. Soda api dituang [[sedikit demi sedikit ke dalam air]], tidak pernah sebaliknya.¶Sabun kemudian disimpan empat minggu. Waktu tunggu ini disebut [[pematangan]]. pH turun dari 12 menjadi 9,5. Uji pada kain dan piring dilakukan lebih dahulu, bukan pada kulit.¶Setelah aman, barulah bentuk, ukuran, dan aromanya dirancang. Urutannya jelas: aman, berfungsi, lalu menarik.
+focus: Formula = daftar bahan dan takarannya yang menghasilkan produk dengan mutu tetap ;; Pematangan sabun = penyimpanan beberapa minggu agar reaksi selesai dan air berkurang ;; pH = ukuran keasaman; 7 netral, di bawahnya asam, di atasnya basa
+fex: Minyak 1.000 g × 0,14 = 140 g soda api, dikurangi 5% menjadi 133 g ;; pH sabun turun dari 12 menjadi 9,5 setelah empat minggu ;; Urutan merancang: aman, berfungsi, menarik
+quiz: Dengan angka 0,14, soda api untuk 500 gram minyak sebelum dikurangi adalah … || 70 gram || 140 gram || 14 gram || 500 gram || 500 × 0,14.
+quiz: Cara mencampur yang benar adalah … || soda api dituang sedikit demi sedikit ke dalam air || air dituang ke soda api || keduanya direbus bersama || dicampur dengan tangan || Menuang air ke soda api dapat memercik.
+quiz: pH 12 menunjukkan sabun itu … || sangat basa dan belum aman || netral || asam seperti cuka || siap dijual || Sisa soda api masih banyak.
+quiz: Sabun disimpan empat minggu agar … || reaksinya selesai dan airnya berkurang || warnanya hilang || beratnya bertambah || minyaknya kembali cair || Masa itu disebut pematangan.
+quiz: Urutan merancang produk yang benar adalah … || aman, berfungsi, menarik || menarik, mahal, aman || berfungsi, dijual, diuji || murah, cepat, menarik || Keselamatan selalu lebih dahulu.
+task: Pilih satu produk pembersih di rumah. Baca labelnya, catat bahan, peringatan, dan cara penyimpanannya, lalu jelaskan alasannya.
+disc: Pewangi yang kuat membuat sabun lebih laku, tetapi beberapa pembeli alergi. Bagaimana merancang pilihan yang adil dan aman?
+pem: Sabun ini berbusa dan wangi, tetapi membuat tangan perih. Apa yang salah pada takarannya? || Murid memakai pelindung dan menimbang bahan || sky(#e3f1fa,#ffffff) + ground(180,#bfd8e6) + txt(90,167,"🧪",48) + txt(195,167,"🧼",48) + person(325,197,.85,#0891b2) + txt(190,40,"wangi, tetapi perih?",20,#14306e) + txt(150,82,"pH 12 → 9,5",17,#b91c1c) + txt(200,217,"aman · berfungsi · menarik",12,#164e63)
+lead: Merancang produk nonpangan berarti bertanggung jawab atas kulit, rumah, dan lingkungan pemakainya.
+sec: Menyusun formula || Tulis setiap bahan dalam gram dan hitung perbandingannya. Ubah satu bahan pada satu waktu. || Minyak 1.000 g, soda api 133 g, air 300 g
+sec: Bekerja dengan bahan berbahaya || Baca lembar keselamatan, pakai pelindung, sediakan air mengalir, dan bekerja bersama guru. || Kena kulit: bilas air mengalir 15 menit
+sec: Menguji keamanan dan fungsi || Ukur pH, daya bersih, busa, dan kekerasan. Uji pada benda dahulu. || Noda minyak pada kain hilang 90%
+sec: Merancang bentuk || Sesuaikan ukuran dengan genggaman, cara pakai, dan kemasannya. || Batang 100 g mudah dipegang
+sec: Prototipe dan catatan || Beri nomor pada setiap percobaan dan simpan contohnya. || Formula 3, 12 Agustus, pH 9,5
+lkpd: Uji Tiga Formula || 2 × 80 menit, dengan pendampingan guru || Bandingkan tiga formula sabun atau lilin yang hanya berbeda pada satu bahan. Pakai kacamata dan sarung tangan. Catat hasil uji keamanan dan fungsinya, lalu pilih satu formula. ;; Tabel pengamatan: || Hasil uji tiga formula || Uji;Formula 1;Formula 2;Formula 3 / Bahan yang diubah;…;…;… / pH atau keamanan nyala;…;…;… / Daya bersih atau lama nyala;…;…;… / Kekerasan;…;…;… / Nilai pengguna (1–5);…;…;…
+proj: Laboratorium Produk Hijau || Kelompok (4–5 orang) || Bagaimana merancang produk nonpangan yang aman, berfungsi, dan disukai? || Formula teruji, prototipe bernomor, dan lembar keselamatan produk. || Tentukan fungsi dan batas amannya. ;; Susun tiga formula. ;; Uji keamanan dan fungsi. ;; Kumpulkan pendapat pengguna. ;; Tetapkan formula baku. || “Aman dulu, wangi kemudian.”
+game: Roket Formula || 🧪 || rocket || Luncurkan roket dengan menghitung formula dan memilih langkah kerja yang aman. || Menghitung formula ;; Keselamatan bahan ;; Uji produk
+g1: 2.000 g minyak × 0,14 = … || 280 g || 140 g || 28 g
+g1: 200 g soda api dikurangi 5% menjadi … || 190 g || 195 g || 100 g
+g1: Air 30% dari 1.000 g minyak adalah … || 300 g || 30 g || 700 g
+g1: Formula ditulis dalam gram agar … || takarannya tetap || terlihat sulit || cepat habis
+g1: Dalam satu percobaan, bahan yang diubah sebaiknya … || satu || semua || tidak dicatat
+g2: Pelindung mata saat memakai soda api adalah … || kacamata pengaman || kacamata hitam biasa || topi
+g2: Jika soda api mengenai kulit, segera … || bilas dengan air mengalir || oleskan minyak || tutup dengan plester
+g2: Soda api disimpan … || tertutup, kering, dan berlabel || di botol minuman || di dekat makanan
+g2: Tempat mencampur bahan harus … || berventilasi baik || tertutup rapat || gelap
+g2: Percobaan soda api dilakukan … || dengan pendampingan guru || sendirian malam hari || di kamar tidur
+g3: pH netral adalah … || 7 || 12 || 1
+g3: Sabun dengan pH 12 sebaiknya … || tidak dipakai dahulu || langsung dijual || dipakai bayi
+g3: Uji pertama produk dilakukan pada … || benda || wajah || hewan peliharaan
+g3: Lama pematangan sabun sekitar … || empat minggu || empat menit || empat tahun
+g3: Nomor pada prototipe berguna untuk … || menelusuri formula terbaik || hiasan || menaikkan harga
+info: Merancang Produk Aman || 🧮:Hitung:formula dalam gram ;; 🥽:Lindungi:kacamata dan sarung tangan ;; 🔬:Uji:pH dan fungsinya ;; ✨:Tarik:bentuk dan aroma || Aman, berfungsi, menarik
+flow: Mengembangkan Formula || io:Input: fungsi produk dan batas aman ;; p:Hitung takaran setiap bahan ;; p:Buat percobaan kecil dengan pelindung ;; d:Apakah uji keamanannya lulus?|Hitung ulang takaran, jangan dipakai ;; p:Uji fungsi dan pendapat pengguna ;; io:Output: formula baku dan prototipe
+## 5
+meta: sem=1 | el=1 | emoji=📈 | model=PBL | mode=read | tp=F.1.5
+title: Kelayakan Usaha: Investasi, Arus Kas, dan Balik Modal
+desc: Menilai kelayakan usaha nonpangan dengan menghitung investasi, titik impas, arus kas, dan masa balik modal.
+tt: Masalah – berapa lama uang itu kembali
+mt: Berapa Lama Uang Itu Kembali
+text: Kelompok Fikri sudah memiliki pelanggan. Sekarang mereka memerlukan panci pelebur, termometer, timbangan, dan 300 gelas contoh. Harganya Rp6.000.000. “Kapan uang itu kembali?” tanya ayah Fikri.¶Mereka menghitung satu bulan usaha. Terjual 300 lilin seharga Rp25.000, jadi pendapatannya Rp7.500.000. Biaya variabelnya Rp15.000 setiap lilin, yaitu Rp4.500.000. Biaya tetapnya Rp2.000.000. Labanya Rp1.000.000.¶[[Masa balik modal]] adalah investasi dibagi laba bulanan: 6.000.000 : 1.000.000 = 6 bulan. Titik impasnya 2.000.000 : 10.000 = 200 lilin. Penjualan di bawah angka itu berarti rugi.¶Namun ada jebakan. Penginapan membayar 30 hari setelah barang dikirim, sedangkan bahan harus dibayar hari itu juga. Pada bulan pertama [[arus kas]] mereka negatif walaupun hitungannya untung. Mereka harus menyiapkan modal kerja.¶Terakhir, mereka menguji keadaan buruk. Jika hanya terjual 240 lilin, labanya tinggal Rp400.000 dan modal kembali dalam 15 bulan. Dengan [[angka]] itu ayah Fikri dapat memutuskan dengan tenang.
+focus: Investasi awal = uang untuk membeli alat dan menyiapkan usaha sebelum berjalan ;; Masa balik modal = waktu yang diperlukan agar laba menutup investasi ;; Arus kas = aliran uang yang benar-benar masuk dan keluar
+fex: Rp6.000.000 : Rp1.000.000 per bulan = 6 bulan ;; Titik impas = biaya tetap : (harga − biaya variabel) = 200 lilin ;; Untung di catatan, tetapi kas kurang karena pembeli membayar 30 hari kemudian
+quiz: Investasi Rp8.000.000 dan laba Rp1.000.000 setiap bulan. Masa balik modalnya … || 8 bulan || 9 bulan || 80 bulan || 1 bulan || 8.000.000 : 1.000.000.
+quiz: Biaya tetap Rp3.000.000 dan selisih harga Rp15.000. Titik impasnya … || 200 buah || 300 buah || 45 buah || 2.000 buah || 3.000.000 : 15.000.
+quiz: Arus kas dapat negatif walaupun usaha untung karena … || uang pembeli belum diterima || harga jual terlalu tinggi || labanya terlalu besar || biaya tetapnya nol || Bahan dibayar lebih dahulu.
+quiz: Dari 300 lilin, setiap lilin memberi selisih Rp10.000. Biaya tetap Rp2.000.000. Labanya … || Rp1.000.000 || Rp3.000.000 || Rp5.000.000 || Rp800.000 || 3.000.000 − 2.000.000.
+quiz: Menghitung hasil ketika penjualan menurun berguna untuk … || mengetahui risiko usaha || menaikkan harga bahan || menghapus biaya tetap || menghindari pencatatan || Keputusan dibuat dengan mata terbuka.
+task: Tanyakan harga satu alat usaha di toko. Perkirakan laba bulanannya jika dipakai, lalu hitung masa balik modalnya.
+disc: Usaha A balik modal dalam 6 bulan dengan risiko tinggi. Usaha B dalam 14 bulan dengan pelanggan tetap. Mana yang kamu pilih, dan data apa yang masih diperlukan?
+pem: Uang enam juta rupiah akan dibelikan alat. Bagaimana mengetahui kapan uang itu kembali? || Murid menghitung kelayakan usaha lilin || sky(#fdf3da,#ffffff) + ground(180,#e3cd97) + txt(90,167,"🕯️",48) + txt(195,167,"📈",48) + person(325,197,.85,#b45309) + txt(190,40,"kapan modal kembali?",20,#14306e) + txt(150,82,"6 juta : 1 juta = 6 bulan",13,#b91c1c) + txt(200,217,"investasi · impas · kas · risiko",12,#78350f)
+lead: Usaha yang layak bukan hanya untung di kertas, tetapi juga mampu membayar tagihannya setiap minggu.
+sec: Investasi dan modal kerja || Investasi untuk alat. Modal kerja untuk bahan, upah, dan biaya sampai uang pembeli masuk. || Alat 6 juta, modal kerja 3 juta
+sec: Titik impas || Biaya tetap dibagi selisih harga jual dengan biaya variabel. || 200 lilin setiap bulan
+sec: Masa balik modal || Investasi dibagi laba bersih setiap bulan. Semakin singkat, semakin kecil risikonya. || 6 bulan
+sec: Proyeksi arus kas || Tulis uang masuk dan keluar menurut waktu terjadinya. Cari bulan yang kekurangan. || Bulan 1: keluar 6,5 juta, masuk 2,5 juta
+sec: Uji keadaan || Hitung keadaan baik, sedang, dan buruk sebelum memutuskan. || Penjualan turun 20%, laba turun 60%
+lkpd: Lembar Kelayakan Usaha || 80 menit || Hitung investasi, titik impas, laba bulanan, dan masa balik modal usaha kelompok. Buat proyeksi arus kas empat bulan dan tentukan modal kerja yang diperlukan. ;; Tabel pengamatan: || Proyeksi arus kas (Rp) || Uraian;Bulan 1;Bulan 2;Bulan 3;Bulan 4 / Kas awal;…;…;…;… / Uang masuk;…;…;…;… / Uang keluar;…;…;…;… / Kas akhir;…;…;…;…
+proj: Klinik Kelayakan || Kelompok (4–5 orang) || Apakah usaha kecil di sekitar kita layak menambah alat baru? || Laporan dua halaman berisi hitungan, grafik titik impas, dan saran. || Pilih usaha yang bersedia. ;; Kumpulkan data biaya dan penjualan. ;; Hitung impas dan balik modal. ;; Uji tiga keadaan. ;; Sampaikan saran secara rahasia kepada pemiliknya. || “Hitung sebelum membeli.”
+game: Duel Kelayakan || 📈 || duel || Adu cepat menghitung titik impas, balik modal, dan arus kas. || Titik impas ;; Balik modal ;; Arus kas dan risiko
+g1: Harga Rp25.000, biaya variabel Rp15.000. Selisihnya … || Rp10.000 || Rp40.000 || Rp15.000
+g1: Biaya tetap Rp1.500.000, selisih Rp10.000. Titik impasnya … || 150 || 15 || 1.500
+g1: Penjualan di atas titik impas berarti … || untung || rugi || impas
+g1: Jika biaya tetap naik, titik impas … || naik || turun || tetap
+g1: Menjual 250 dengan titik impas 200 dan selisih Rp10.000. Labanya … || Rp500.000 || Rp2.500.000 || Rp50.000
+g2: Investasi Rp3.000.000, laba Rp500.000 per bulan. Balik modal … || 6 bulan || 15 bulan || 5 bulan
+g2: Investasi Rp12.000.000, laba Rp1.500.000. Balik modal … || 8 bulan || 12 bulan || 18 bulan
+g2: Laba turun separuh, masa balik modal menjadi … || dua kali lebih lama || separuhnya || tetap
+g2: Uang untuk membeli alat disebut … || investasi || piutang || omzet
+g2: Uang untuk bahan sebelum pembeli membayar disebut … || modal kerja || laba || hibah
+g3: Kas awal 3 juta, masuk 2 juta, keluar 4 juta. Kas akhir … || 1 juta || 9 juta || 5 juta
+g3: Pembeli membayar 30 hari kemudian membuat kas … || tertunda || bertambah sekarang || hilang selamanya
+g3: Cara menjaga arus kas adalah … || meminta uang muka || membayar bahan jauh lebih awal || menambah stok berlebihan
+g3: Keadaan buruk dihitung agar … || siap menghadapi risiko || menakuti anggota || proposalnya tebal
+g3: Usaha yang untung, tetapi kasnya habis akan … || kesulitan membayar tagihan || tetap aman || bebas biaya
+info: Empat Angka Kelayakan || 🧰:Investasi:uang untuk alat ;; ⚖️:Impas:penjualan paling sedikit ;; ⏱️:Balik modal:berapa bulan ;; 💧:Arus kas:uang yang mengalir || Layak berarti untung dan sanggup membayar
+flow: Menilai Kelayakan || io:Input: data harga, biaya, dan alat ;; p:Hitung laba bulanan dan titik impas ;; p:Hitung masa balik modal ;; p:Susun proyeksi arus kas ;; d:Apakah kasnya cukup setiap bulan?|Tambah modal kerja atau minta uang muka ;; io:Output: keputusan menjalankan atau menunda
+## 6
+meta: sem=1 | el=1 | emoji=📑 | model=PjBL | mode=project | tp=F.1.6
+title: Proyek Proposal Usaha Nonpangan
+desc: Merancang pengembangan produk nonpangan dalam bentuk proposal usaha yang lengkap, jujur, dan siap dipaparkan.
+tt: Proyek – sembilan juta dan tiga pintu
+mt: Sembilan Juta dan Tiga Pintu
+text: Alat Rp6.000.000 dan modal kerja Rp3.000.000. Kelompok Fikri memerlukan Rp9.000.000. Tabungan anggota hanya Rp2.000.000. Mereka mengetuk tiga pintu: koperasi, lomba wirausaha, dan penginapan yang akan menjadi pelanggan.¶Setiap pintu membaca proposal dengan mata berbeda. Koperasi mencari [[kemampuan membayar]]. Juri lomba mencari kebaruan dan dampak. Penginapan mencari mutu dan kepastian pengiriman. Isi utamanya sama, tetapi ringkasan pertamanya disesuaikan.¶Mereka menulis dengan urutan yang mudah diikuti: masalah, produk, bukti pelanggan, cara membuat, legalitas, keuangan, risiko, dan [[dampak]]. Setiap angka memiliki sumber. Surat minat dari lima penginapan ditaruh di lampiran.¶Seorang pengurus koperasi bertanya, “Bagaimana jika penginapan sepi pada musim ombak?” Mereka membuka tabel risiko: menjual paket oleh-oleh, menawarkan ke kantor, dan menunda belanja bahan. Jawaban itu lebih meyakinkan daripada janji.¶Koperasi meminjamkan Rp4.000.000 dan lomba memberi hadiah Rp3.000.000. Sembilan juta terkumpul. Proposal itu tidak membuat mereka hebat dalam semalam, tetapi membuat orang lain [[percaya]].
+focus: Proposal usaha = dokumen yang menjelaskan masalah, produk, pasar, cara kerja, keuangan, risiko, dan dampak ;; Surat minat = pernyataan calon pelanggan bahwa ia berminat membeli ;; Dampak usaha = perubahan yang dirasakan orang dan lingkungan karena usaha itu
+fex: Tabungan 2 juta + koperasi 4 juta + hadiah 3 juta = 9 juta ;; Lima surat minat × 20 lilin = 100 lilin setiap bulan ;; Dampak: 20 liter jelantah setiap minggu tidak masuk ke saluran air
+quiz: Keperluan modal Rp9.000.000, tabungan Rp2.000.000. Dana yang masih dicari adalah … || Rp7.000.000 || Rp11.000.000 || Rp9.000.000 || Rp4.500.000 || 9 − 2 juta.
+quiz: Hal yang paling dicari koperasi pemberi pinjaman adalah … || kemampuan membayar kembali || warna sampulnya || jumlah halaman || foto semua anggota || Angsuran dibandingkan dengan laba.
+quiz: Bukti terkuat bahwa produk diminati adalah … || surat minat atau pesanan pelanggan || pujian keluarga || perasaan yakin || logo yang indah || Pelanggan menyatakan niatnya sendiri.
+quiz: Risiko dalam proposal ditulis bersama … || rencana menghadapinya || permintaan maaf || alasan menyerah || nama pesaing saja || Pembaca melihat kesiapan.
+quiz: Pinjaman koperasi Rp4.000.000 dibagi modal Rp9.000.000 sekitar … || 44% || 4% || 40% || 90% || 4 : 9.
+task: Tulis ringkasan proposal setengah halaman untuk dua pembaca berbeda, misalnya koperasi dan calon pelanggan. Jelaskan apa yang kamu ubah.
+disc: Juri menyukai proposal yang berani, koperasi menyukai yang hati-hati. Bagaimana menulis dengan jujur kepada keduanya tanpa mengubah angka?
+pem: Tiga orang membaca proposal yang sama, tetapi mencari hal yang berbeda. Apa yang harus terlihat oleh masing-masing? || Dua murid memaparkan proposal || sky(#e9eefc,#ffffff) + ground(180,#c8d1ea) + txt(150,167,"📑",48) + txt(235,167,"🕯️",46) + person(60,197,.85,#1d4ed8) + person(325,197,.85,#9333ea) + txt(190,40,"meyakinkan tiga pembaca",20,#14306e) + txt(190,82,"2 + 4 + 3 = 9 juta",16,#b91c1c) + txt(200,217,"masalah · bukti · angka · dampak",12,#1e3a8a)
+lead: Unit penutup semester ini menyatukan bahan, pasar, formula, dan hitungan ke dalam satu proposal.
+sec: Bagian proposal || Ringkasan, masalah, produk, bukti pasar, produksi dan keselamatan, legalitas, keuangan, risiko, dampak, dan lampiran. || Ringkasan ditulis paling akhir
+sec: Menulis untuk pembaca || Kenali yang dicari pembaca, lalu letakkan jawabannya di halaman pertama. || Untuk koperasi: tabel angsuran
+sec: Rencana dana || Tunjukkan keperluan, sumber, dan jadwal pemakaiannya. Jumlahnya harus sama. || Keperluan 9 juta = sumber 9 juta
+sec: Menghitung dampak || Pakai angka: limbah yang berkurang, orang yang bekerja, dan uang yang beredar di kampung. || 4 orang bekerja paruh waktu
+sec: Memaparkan || Latihan dengan pengatur waktu, siapkan contoh produk, dan jawab pertanyaan dengan data. || 7 menit paparan, 5 menit tanya jawab
+lkpd: Menyusun Proposal || 2 × 80 menit || Gabungkan hasil unit 1 sampai 5 ke dalam proposal paling banyak delapan halaman. Periksa silang dengan kelompok lain memakai daftar periksa, terutama kecocokan angkanya. ;; Tabel pengamatan: || Keperluan dan sumber dana || Keperluan;Jumlah (Rp);Sumber;Jumlah (Rp) / Alat;…;Tabungan;… / Bahan awal;…;Pinjaman;… / Kemasan dan izin;…;Hibah atau hadiah;… / Dana cadangan;…;Uang muka pelanggan;… / Jumlah;…;Jumlah;…
+proj: Forum Pendanaan Murid || Kelompok (4–5 orang) || Bagaimana meyakinkan orang lain untuk mendukung usaha nonpangan kita? || Proposal, contoh produk, dan paparan tujuh menit di depan penilai tamu. || Bagi tugas penulisan. ;; Satukan dan cocokkan angka. ;; Minta umpan balik dari satu pelaku usaha. ;; Latih paparan dua kali. ;; Paparkan dan catat keputusan penilai. || “Satu usaha, banyak pembaca.”
+game: Kabur dari Ruang Penilai || 📑 || escape || Jawab pertanyaan penilai dengan data agar pintu pendanaan terbuka. || Isi proposal ;; Rencana dana ;; Risiko dan dampak
+g1: Bagian yang ditulis paling akhir tetapi dibaca paling awal adalah … || ringkasan || lampiran || risiko
+g1: Surat minat pelanggan ditaruh di bagian … || lampiran || sampul || daftar isi
+g1: Cara membuat produk dijelaskan pada bagian … || produksi || dampak || ringkasan
+g1: Izin yang akan diurus ditulis pada bagian … || legalitas || masalah || sampul
+g1: Klaim “semua orang suka” harus diganti dengan … || data survei || huruf tebal || gambar hati
+g2: Keperluan 9 juta, sumber dana tertulis 8 juta. Masalahnya … || angkanya tidak cocok || terlalu banyak halaman || warnanya salah
+g2: Pinjaman Rp4.000.000 diangsur 10 bulan tanpa bunga. Angsurannya … || Rp400.000 || Rp40.000 || Rp4.000
+g2: Laba Rp1.000.000 dan angsuran Rp400.000. Sisanya … || Rp600.000 || Rp1.400.000 || Rp400.000
+g2: Hibah berbeda dengan pinjaman karena … || tidak perlu dikembalikan || berbunga tinggi || harus diangsur
+g2: Uang muka pelanggan membantu … || arus kas awal || menaikkan utang bank || menghapus label
+g3: Musim ombak membuat penginapan sepi. Itu termasuk … || risiko || dampak positif || legalitas
+g3: Mengurangi 20 liter jelantah per minggu termasuk … || dampak lingkungan || biaya tetap || pesaing
+g3: Mempekerjakan empat warga termasuk dampak … || sosial || cuaca || kimia
+g3: Saat tidak tahu jawaban, penyaji … || mengaku dan mencatat pertanyaannya || mengarang angka || diam selamanya
+g3: Sikap penyaji yang baik adalah … || jujur dan memakai data || menyombongkan diri || menjelekkan pesaing
+info: Proposal yang Dipercaya || ❓:Masalah:mengapa produk diperlukan ;; 📎:Bukti:pesanan dan hasil uji ;; 🧮:Angka:keperluan = sumber ;; 🌱:Dampak:orang dan lingkungan || Percaya tumbuh dari bukti
+flow: Dari Data ke Dukungan || io:Input: hasil riset, formula, dan kelayakan ;; p:Susun proposal sesuai bagiannya ;; p:Cocokkan semua angka ;; d:Apakah pembaca lain memahaminya?|Perbaiki bagian yang membingungkan ;; p:Paparkan dengan contoh produk ;; io:Output: dukungan modal atau pesanan pertama

@@ -1,0 +1,83 @@
+## uts-2
+C Api Kecil di Bengkel | Ketika melebur lilin langsung di atas kompor, api menyambar isi wajan. Tindakan empat murid dalam sepuluh detik pertama ditulis pada tabel berikut. Guru membahasnya agar kejadian serupa tidak terulang. | Murid;Tindakan / A;mematikan kompor / B;menutup wajan / C;mengambil air untuk menyiram / D;memindahkan teman ke luar
+P Tindakan yang membahayakan adalah tindakan murid … || C || A || B || D || Air membuat api lilin menyembur.
+K Pencegahan yang harus ditulis dalam prosedur adalah … || *melebur lilin di atas air panas || *menyiapkan tutup wajan dan alat pemadam || *tidak meninggalkan kompor menyala || memakai api terbesar agar cepat || menaruh alat pemadam di gudang || Suhu lebih mudah dikendalikan dengan air panas.
+C Catatan Tiga Batch | Kelompok sabun mencatat tiga batch dengan jumlah yang sama, yaitu 120 batang. Suhu pencampuran dan cacatnya ditulis pada tabel berikut. Mereka mencari suhu yang harus ditulis dalam prosedur. | Batch;Suhu campur (°C);Cacat / S-01;30;18 / S-02;45;3 / S-03;65;12
+P Persentase cacat pada batch terbaik adalah … || 2,5% || 3% || 15% || 10% || 3 : 120.
+G Tentukan Benar atau Salah berdasarkan tabel. || Suhu 45 °C sebaiknya ditulis dalam prosedur =B ;; Suhu tidak memengaruhi cacat =S || Cacatnya berbeda pada setiap suhu.
+C Produksi Keset Bersama | Empat murid membuat keset sabut. Waktu setiap langkah untuk satu keset ditulis pada tabel berikut. Setiap langkah dikerjakan oleh satu orang secara berurutan. | Langkah;Waktu (menit) / Memintal;20 / Menganyam;45 / Merapikan;15 / Mengemas;10
+P Langkah yang menjadi penghambat adalah … || menganyam || memintal || merapikan || mengemas || Memerlukan waktu paling lama.
+K Cara mengatasi penghambat adalah … || *menambah satu orang atau alat pada langkah menganyam || *melatih cara menganyam yang lebih cepat || *memindahkan pengemas untuk membantu menganyam || mempercepat pengemasan saja || mengurangi waktu memintal menjadi nol || Penghambat menentukan hasil seluruhnya.
+C Merek yang Mirip | Usaha sabun “Bening Laut” sudah mendaftarkan mereknya. Tiga usaha baru memakai nama seperti pada tabel berikut untuk produk yang sama. Pemilik merek ingin mengetahui nama mana yang dapat membingungkan pembeli. | Usaha;Nama;Gambar / 1;Bening Lauut;ombak biru / 2;Kebun Wangi;daun hijau / 3;Beningg Laut;ombak biru
+P Usaha yang tidak membingungkan pembeli adalah … || 2 || 1 || 3 || 1 dan 3 || Nama dan gambarnya berbeda.
+G Tentukan Benar atau Salah. || Pemilik merek terdaftar dapat meminta peniruan dihentikan =B ;; Mengubah satu huruf membuat nama itu bebas dipakai =S || Nama yang mirip tetap dapat melanggar.
+C Biaya Kemasan Isi Ulang | Kelompok membandingkan sabun cair dalam botol baru dan isi ulang. Harga dan sampahnya ditulis pada tabel berikut untuk 500 ml. Pembeli membawa botol sendiri untuk isi ulang. | Uraian;Botol baru;Isi ulang / Biaya kemasan (Rp);3.500;0 / Harga jual (Rp);18.000;15.000 / Biaya sabun (Rp);9.000;9.000 / Sampah (g);30;0
+P Laba kotor dari isi ulang adalah … || Rp6.000 || Rp5.500 || Rp15.000 || Rp3.500 || 15.000 − 9.000.
+K Pernyataan mana yang benar? || *Isi ulang memberi laba kotor sedikit lebih besar || *Pembeli menghemat Rp3.000 || *Isi ulang tidak menambah sampah botol || Botol baru lebih menguntungkan penjual || Isi ulang merugikan pembeli || Laba botol baru Rp5.500.
+C Label pada Cairan Pembersih | Seorang anak hampir meminum cairan pembersih yang disimpan dalam botol air mineral. Cara penyimpanan tiga rumah ditulis pada tabel berikut. Murid menentukan rumah yang paling aman. | Rumah;Wadah;Label;Letak / A;botol air mineral;tidak ada;di dekat kompor / B;wadah asli;lengkap;lemari terkunci / C;stoples kue;tulisan kecil;di atas meja
+P Rumah dengan penyimpanan paling aman adalah … || B || A || C || A dan C || Wadah asli, berlabel, dan terkunci.
+G Tentukan Benar atau Salah. || Pembersih buatan sendiri juga harus diberi label =B ;; Botol air mineral cocok untuk menyimpan pembersih =S || Dapat dikira minuman.
+C Dari Kunjungan ke Pembayaran | Toko daring pot sabut dikunjungi 1.200 orang. Setelah gambar ukuran pot ditambahkan, hasilnya berubah seperti pada tabel berikut dengan jumlah pengunjung yang sama. | Tahap;Sebelum;Sesudah / Keranjang;72;96 / Membayar;24;48 / Pot dikembalikan karena salah ukuran;8;2
+P Konversi sesudah perbaikan adalah … || 4% || 2% || 8% || 48% || 48 : 1.200.
+K Pernyataan mana yang tepat? || *Konversi menjadi dua kali lipat || *Pengembalian karena salah ukuran berkurang || *Keterangan ukuran membantu pembeli || Jumlah pengunjung menjadi dua kali lipat || Gambar ukuran tidak berpengaruh || Dari 2% menjadi 4%.
+C Penjual Kembali | Kelompok lilin menawarkan potongan kepada penjual kembali. Harga normal Rp25.000 dan HPP Rp18.000. Potongan menurut jumlah pembelian ditulis pada tabel berikut. | Jumlah;Potongan per lilin (Rp) / 1–9;0 / 10–49;2.000 / 50 atau lebih;4.000
+P Laba kotor dari penjual kembali yang membeli 50 lilin adalah … || Rp150.000 || Rp350.000 || Rp250.000 || Rp200.000 || 50 × (25.000 − 4.000 − 18.000).
+G Tentukan Benar atau Salah berdasarkan tabel. || Pada pembelian 20 lilin, laba kotor setiap lilin Rp5.000 =B ;; Potongan Rp8.000 masih menguntungkan =S || Harga menjadi Rp17.000, di bawah HPP.
+## uas-2
+C Neraca dan Arus Kas Pot Sabut | Keadaan usaha pot sabut pada akhir tahun ditulis pada tabel berikut dalam rupiah. Bulan depan kelompok harus membayar pemasok Rp2.500.000. Mereka memeriksa apakah uangnya cukup. | Uraian;Jumlah / Kas;1.800.000 / Piutang jatuh tempo minggu depan;1.200.000 / Stok;2.000.000 / Alat;3.000.000 / Utang;2.500.000
+P Modal pemiliknya adalah … || Rp5.500.000 || Rp8.000.000 || Rp10.500.000 || Rp1.800.000 || 8.000.000 − 2.500.000.
+K Pernyataan mana yang tepat? || *Kas saja belum cukup membayar utang || *Jika piutang tertagih, utang dapat dibayar || *Menagih piutang adalah tugas yang mendesak || Usaha itu tidak memiliki harta || Alat harus dijual minggu ini || 1.800.000 + 1.200.000 = 3.000.000.
+C Gelas Retak di Penginapan | Seorang tamu melaporkan gelas lilin retak ketika menyala. Pemeriksaan tiga kiriman gelas dari pemasok ditulis pada tabel berikut. Setiap kiriman diuji 20 gelas dengan air panas. | Kiriman;Retak dari 20;Dipakai pada batch / G1;0;L-01 sampai L-04 / G2;6;L-05 dan L-06 / G3;0;L-07
+P Batch yang harus ditarik adalah … || L-05 dan L-06 || L-01 sampai L-04 || L-07 || semua batch || Memakai gelas kiriman G2.
+G Tentukan Benar atau Salah berdasarkan tabel. || Tiga puluh persen gelas G2 retak dalam uji =B ;; Karena baru satu tamu melapor, penarikan tidak diperlukan =S || Gelas retak dapat menyebabkan kebakaran.
+C Mutu Setelah Mitra Bergabung | Cacat produksi lilin dicatat selama lima bulan sejak lima mitra baru bergabung pada bulan kedua. Datanya ditampilkan pada grafik berikut. Pelatihan ulang dilakukan pada awal bulan keempat. | G:line|Tingkat cacat lilin|Bulan 1,Bulan 2,Bulan 3,Bulan 4,Bulan 5|4,11,10,5,3|persen
+P Tingkat cacat naik paling tajam pada … || bulan 2 || bulan 3 || bulan 4 || bulan 5 || Dari 4% menjadi 11%.
+K Pernyataan yang masuk akal adalah … || *Mitra baru memerlukan pelatihan || *Pelatihan ulang menurunkan cacat || *Pada bulan kelima mutunya lebih baik daripada bulan pertama || Mitra harus segera diberhentikan pada bulan kedua || Cacat tidak pernah turun || 3% lebih kecil daripada 4%.
+C Pajak dan Omzet Tahunan | Usaha lilin milik perorangan berkembang selama tiga tahun. Omzetnya ditulis pada tabel berikut. Omzet sampai Rp500 juta setahun tidak dikenai pajak penghasilan final, dan kelebihannya dikenai 0,5%. | Tahun;Omzet (Rp) / 1;90.000.000 / 2;320.000.000 / 3;560.000.000
+P Pajak penghasilan final pada tahun ketiga adalah … || Rp300.000 || Rp2.800.000 || Rp500.000 || Rp0 || 0,5% × 60.000.000.
+G Tentukan Benar atau Salah berdasarkan tabel. || Pada tahun kedua belum ada pajak penghasilan final yang dibayar =B ;; Pajak dihitung dari laba bersih =S || Dihitung dari omzet yang melewati batas.
+C Tiga Ukuran Dua Usaha | Dua usaha sabun dinilai dengan ukuran laba, orang, dan bumi. Datanya ditulis pada tabel berikut. Sekolah akan memberi dukungan kepada usaha yang paling berkelanjutan. | Ukuran;Usaha A;Usaha B / Laba per bulan (Rp);3.000.000;1.800.000 / Upah pekerja;di bawah kesepakatan;sesuai kesepakatan / Air limbah;dibuang ke selokan;diolah
+P Usaha yang sebaiknya didukung adalah … || B || A || keduanya || tidak ada || Labanya cukup, orang dan lingkungannya dijaga.
+K Hal yang harus diperbaiki usaha A adalah … || *membayar upah sesuai kesepakatan || *mengolah air limbahnya || *menjelaskan rencana perbaikannya || mengurangi laba menjadi nol || menutup catatan keuangannya || Laba besar belum berarti berkelanjutan.
+C Diagram Tulang Ikan Keset | Sepuluh keset terurai setelah dua minggu dipakai. Pemeriksaan penyebabnya ditulis pada tabel berikut. Hanya satu penyebab yang selalu ada pada keset yang rusak dan tidak ada pada keset yang baik. | Pemeriksaan;Keset rusak (10);Keset baik (10) / Serat pendek;10;0 / Dianyam oleh Budi;5;5 / Dibuat saat hujan;4;5
+P Penyebab yang paling mungkin adalah … || serat pendek || anyaman Budi || cuaca hujan || jumlah pembeli || Ada pada semua keset rusak dan tidak ada pada yang baik.
+G Tentukan Benar atau Salah berdasarkan tabel. || Menyalahkan Budi tidak didukung data =B ;; Cuaca hujan adalah penyebab utama =S || Keset yang dibuat saat hujan juga ada yang baik.
+C Menyerahkan Usaha | Sebelum lulus, kelompok memeriksa kesiapan alih kelola seperti pada tabel berikut. Adik kelas akan memulai produksi sendiri bulan depan. Waktu yang tersisa hanya empat minggu. | Bagian;Kesiapan (%) / Prosedur kerja;100 / Laporan keuangan;90 / Daftar pelanggan;80 / Latihan pengelola baru;30
+P Bagian yang harus didahulukan adalah … || latihan pengelola baru || prosedur kerja || laporan keuangan || daftar pelanggan || Kesiapannya baru 30%.
+K Cara menyiapkan pengelola baru adalah … || *membuat batch bersama || *membiarkan mereka mencoba dengan pendampingan || *memberi nomor kontak untuk bertanya || menyerahkan kunci tanpa penjelasan || merahasiakan formula || Pengetahuan dipindahkan melalui latihan.
+C Rencana Perbaikan Triwulan | Kelompok menetapkan target tiga bulan dan memeriksa hasilnya seperti pada tabel berikut. Mereka menentukan daur perbaikan berikutnya dari target yang belum tercapai. | Ukuran;Awal;Target;Hasil / Gelas kembali (%);40;50;52 / Pesan dijawab dalam 6 jam (%);70;95;81 / Cacat (%);5;3;3
+P Target yang belum tercapai adalah … || pesan dijawab dalam 6 jam || gelas kembali || cacat || semuanya || Baru 81% dari target 95%.
+G Tentukan Benar atau Salah berdasarkan tabel. || Target gelas kembali sudah terlampaui =B ;; Karena dua target tercapai, perbaikan dihentikan =S || Masih ada target yang belum tercapai.
+## rem-uts-2
+C Pelindung yang Tepat | Murid mencocokkan pekerjaan dengan alat pelindungnya pada tabel berikut. Satu pasangan masih kosong. Produksi baru boleh dimulai jika semua pelindung tersedia. | Pekerjaan;Pelindung / Menuang lilin panas;sarung tangan tahan panas / Mengampelas kayu;masker / Menimbang soda api;…
+P Pelindung untuk menimbang soda api adalah … || kacamata dan sarung tangan || topi dan jaket || penutup telinga || payung || Mata dan kulit harus terlindung.
+G Tentukan Benar atau Salah. || Tumpahan harus segera dibersihkan =B ;; Pelindung hanya dipakai jika diawasi guru =S || Pelindung selalu dipakai.
+C Izin Produk | Murid mencocokkan produk dengan lembaga izinnya seperti pada tabel berikut. Satu lembaga belum ditulis. Mereka diminta mengingat perbedaan sabun mandi dan sabun cuci. | Produk;Lembaga / Sabun mandi;BPOM / Sabun cuci piring;… / Keripik rumahan;dinas kesehatan (P-IRT)
+P Lembaga untuk sabun cuci piring adalah … || Kementerian Kesehatan || BPOM || kantor pos || koperasi || Sabun cuci termasuk perbekalan kesehatan rumah tangga.
+K Isi label lilin yang benar adalah … || *cara memakai || *peringatan kebakaran || *alamat pembuat || janji menyembuhkan penyakit || nama pembeli sebelumnya || Label melindungi pemakai.
+C Menghitung Konversi | Sebuah toko daring keset mencatat angka selama seminggu seperti pada tabel berikut. Murid menghitung persentase pengunjung yang membayar. Toko itu baru dibuka dan belum memasang iklan. | Tahap;Banyak orang / Pengunjung;400 / Keranjang;40 / Membayar;16
+P Konversinya adalah … || 4% || 10% || 40% || 16% || 16 : 400.
+G Tentukan Benar atau Salah. || Dua puluh empat keranjang tidak dibayar =B ;; Alasan pembeli batal tidak perlu ditanyakan =S || Alasannya membantu perbaikan.
+C Cacat pada Dua Batch | Jumlah lilin cacat pada dua batch ditulis pada tabel berikut. Batch kedua dibuat setelah suhu tuangnya diperbaiki. Setiap batch berisi 50 lilin. Bahan dan gelasnya sama. | Batch;Cacat / 1;10 / 2;2
+P Persentase cacat pada batch 1 adalah … || 20% || 10% || 4% || 50% || 10 : 50.
+K Pernyataan mana yang tepat? || *Cacat batch 2 hanya 4% || *Perbaikan suhu berhasil || *Suhu baru harus ditulis dalam prosedur || Batch 1 lebih baik || Cacat tidak perlu dicatat || 2 : 50 = 4%.
+## rem-uas-2
+C Menyusun Neraca Kecil | Harta dan utang usaha gantungan kunci ditulis pada tabel berikut dalam rupiah. Murid mencari modal pemiliknya dengan mengurangkan utang dari harta. Hasilnya akan ditempel di papan usaha kelas. | Uraian;Jumlah / Kas;400.000 / Stok;250.000 / Alat;350.000 / Utang;300.000
+P Modal pemiliknya adalah … || Rp700.000 || Rp1.000.000 || Rp1.300.000 || Rp400.000 || 1.000.000 − 300.000.
+G Tentukan Benar atau Salah. || Alat termasuk harta =B ;; Utang menambah modal pemilik =S || Utang mengurangi bagian pemilik.
+C Menilai Bahaya | Tiga masalah produk dinilai keparahannya dari 1 sampai 5 seperti pada tabel berikut. Masalah dengan keparahan 5 harus ditangani hari itu juga. Dua masalah lain dapat dijadwalkan minggu depan. | Masalah;Keparahan / Label miring;1 / Gelas retak saat panas;5 / Aroma lemah;2
+P Masalah yang ditangani lebih dahulu adalah … || gelas retak || label miring || aroma lemah || semuanya boleh menunggu || Dapat menyebabkan kebakaran.
+K Tindakan untuk gelas retak adalah … || *menghentikan penjualan || *menarik batchnya || *memberi tahu pembeli || memberi potongan harga lalu menjualnya || merahasiakannya || Keselamatan pembeli didahulukan.
+C Gelas Isi Ulang | Program isi ulang selama sebulan ditulis pada tabel berikut. Setiap gelas yang kembali menghemat Rp3.000. Murid menghitung manfaatnya bagi usaha dan lingkungan. | Uraian;Angka / Lilin terjual;200 / Gelas kembali;50
+P Persentase gelas yang kembali adalah … || 25% || 50% || 40% || 4% || 50 : 200.
+G Tentukan Benar atau Salah. || Penghematannya Rp150.000 =B ;; Isi ulang menambah jumlah sampah gelas =S || Sampahnya justru berkurang.
+C Tiga Ukuran Usaha | Murid mencocokkan contoh dengan ukuran usaha berkelanjutan pada tabel berikut. Satu contoh belum memiliki pasangan. Guru meminta mereka melengkapinya dan memberi satu contoh lain. | Contoh;Ukuran / Untung Rp1.000.000 sebulan;laba / Upah dibayar tepat waktu;orang / Air limbah diolah;…
+P Ukuran untuk mengolah air limbah adalah … || bumi || laba || orang || utang || Berkaitan dengan lingkungan.
+K Hal yang diserahkan kepada pengelola baru adalah … || *prosedur kerja || *laporan keuangan || *daftar pemasok || rahasia yang disembunyikan || utang yang tidak diberitahukan || Penerus harus mengetahui keadaan sebenarnya.
+## enr-2
+C Memilih Skala Usaha | Usaha lilin mempertimbangkan tiga skala produksi. Biaya tetap, biaya variabel, dan perkiraan penjualannya ditulis pada tabel berikut dengan harga jual tetap Rp25.000. | Skala;Biaya tetap (Rp);Biaya variabel (Rp);Terjual / Kecil;2.000.000;15.000;300 / Sedang;4.500.000;13.000;600 / Besar;12.000.000;10.000;900
+P Laba terbesar diperoleh pada skala … || sedang || kecil || besar || kecil dan besar || 600 × 12.000 − 4.500.000 = 2.700.000.
+G Tentukan Benar atau Salah berdasarkan data. || Titik impas skala besar 800 lilin =B ;; Skala terbesar selalu memberi laba terbesar =S || Labanya Rp1.500.000.
+C Dampak Sosial yang Dihitung | Sebuah usaha menghitung manfaat sosialnya selama setahun seperti pada tabel berikut. Setiap rupiah yang ditanam dibandingkan dengan manfaat bagi warga dan lingkungan. | Uraian;Jumlah (Rp) / Dana yang ditanam;20.000.000 / Tambahan pendapatan mitra;27.000.000 / Penghematan biaya angkut sampah;5.000.000
+P Manfaat sosial untuk setiap Rp1 yang ditanam adalah … || Rp1,6 || Rp1,35 || Rp32 || Rp0,6 || 32.000.000 : 20.000.000.
+K Pernyataan mana yang tepat? || *Tambahan pendapatan mitra adalah manfaat terbesar || *Angkanya harus didukung catatan || *Manfaat dapat dibandingkan antarusaha dengan cara yang sama || Manfaat sosial tidak dapat dihitung sama sekali || Dana yang ditanam lebih besar daripada manfaatnya || 27 + 5 = 32 juta.

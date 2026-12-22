@@ -1,0 +1,258 @@
+## 7
+meta: sem=2 | el=2 | emoji=🕯️ | model=PjBL | mode=read | tp=F.2.1
+title: Produksi Nonpangan yang Aman dan Efisien
+desc: Membuat produk olahan nonpangan sesuai proposal dengan prosedur kerja, keselamatan, dan pengendalian mutu.
+tt: Produksi – sepuluh lilin berlubang
+mt: Sepuluh Lilin yang Berlubang
+text: Dari 50 lilin pada produksi pertama, sepuluh permukaannya berlubang. Fikri menuang lilin segera setelah mencair, ketika suhunya masih 80 °C. Bagian luar membeku lebih dahulu, lalu bagian tengahnya menyusut.¶Mereka mencoba lagi dengan termometer. Lilin dilebur di atas air panas, bukan langsung di atas api. Pewangi dimasukkan pada 65 °C agar tidak menguap. Lilin dituang pada [[60 °C]] dan dibiarkan dingin perlahan. Hasilnya, hanya dua dari 50 yang berlubang.¶Angka itu ditulis ke dalam [[prosedur kerja]]. Pada setiap langkah ada suhu, waktu, takaran, alat pelindung, dan nama petugas. Satu kali pembuatan disebut satu kelompok produksi atau batch dan diberi nomor.¶Keselamatan tidak boleh ditawar. Lilin panas yang terbakar [[tidak boleh]] disiram air karena apinya akan menyembur. Kompor dimatikan dan wajan ditutup. Alat pemadam ringan ditaruh di dekat pintu keluar, bukan di belakang kompor.¶Setelah rapi, mereka mencari penghambatnya. Pendinginan memerlukan tiga jam. Dengan menuang dua batch pagi dan siang, hasil sehari naik dari 50 menjadi 100 lilin tanpa menambah pekerja.
+focus: Batch = sekelompok produk yang dibuat bersama dan diberi nomor yang sama ;; Alat pelindung diri = perlengkapan kerja seperti kacamata, sarung tangan, dan celemek ;; Pengendalian mutu = pemeriksaan agar produk memenuhi ukuran yang ditetapkan
+fex: Cacat turun dari 10 menjadi 2 dari 50 lilin, atau dari 20% menjadi 4% ;; Batch L-120826-1 dibuat pada 12 Agustus 2026 pagi ;; Lilin dilebur di atas air panas agar suhunya mudah dikendalikan
+quiz: Dua dari 50 lilin berlubang. Persentasenya adalah … || 4% || 2% || 20% || 25% || 2 : 50.
+quiz: Lilin cair yang terbakar dipadamkan dengan … || menutup wajan dan mematikan kompor || menyiramkan air || mengipasnya || memindahkannya sambil berlari || Air membuat api menyembur.
+quiz: Pewangi dimasukkan pada suhu yang tidak terlalu panas agar … || aromanya tidak menguap || lilinnya beku || warnanya hitam || beratnya bertambah || Minyak atsiri mudah menguap.
+quiz: Nomor batch berguna untuk … || menelusuri produk jika ada masalah || menaikkan harga || menghias gelas || menghitung gaji || Bahan, waktu, dan petugasnya diketahui.
+quiz: Hasil sehari naik dari 50 menjadi 100 tanpa menambah pekerja dengan cara … || memakai waktu pendinginan untuk batch berikutnya || menghilangkan pendinginan || menaikkan suhu tuang || mengurangi berat || Waktu tunggu dimanfaatkan.
+task: Tulis prosedur kerja untuk satu pekerjaan rumah, lengkap dengan alat, waktu, dan bahayanya. Minta orang lain mengikutinya tanpa bertanya.
+disc: Pesanan mendesak datang. Anggota mengusulkan bekerja tanpa kacamata agar cepat. Bagaimana ketua kelompok menolaknya tanpa memadamkan semangat?
+pem: Bahannya sama, orangnya sama, tetapi cacatnya turun dari sepuluh menjadi dua. Apa yang berubah? || Murid menuang lilin dengan pelindung dan termometer || sky(#fff1dc,#ffffff) + ground(180,#e6cba0) + txt(90,167,"🕯️",50) + txt(195,167,"🌡️",46) + person(325,197,.85,#c2410c) + txt(190,40,"apa yang berubah?",20,#14306e) + txt(150,82,"80 °C → 60 °C",16,#b91c1c) + txt(200,217,"ukur · lindungi · catat · periksa",12,#7c2d12)
+lead: Mutu yang tetap lahir dari angka yang ditulis dan kebiasaan yang aman.
+sec: Menyusun prosedur kerja || Urutan, takaran, suhu, waktu, bahaya, pelindung, dan petugas. Uji dengan orang yang belum pernah membuatnya. || Tuang pada 60 °C, tunggu 3 jam
+sec: Mengenali bahaya || Panas, api, bahan kimia, benda tajam, dan posisi tubuh. Tulis pencegahan setiap bahaya. || Rambut diikat, lengan tidak longgar
+sec: Mengendalikan mutu || Periksa bahan sebelum bekerja, proses ketika bekerja, dan produk setelah selesai. || Ukur suhu setiap 5 menit
+sec: Mencari penghambat || Catat waktu bekerja dan waktu menunggu. Pakai waktu tunggu untuk pekerjaan lain. || Memasang sumbu ketika lilin melebur
+sec: Menangani sisa produksi || Lilin cacat dilebur lagi, air cucian sabun ditampung, kemasan bahan dikembalikan. || Cacat bukan berarti dibuang
+lkpd: Produksi Batch Pertama || 2 × 80 menit, dengan pendampingan guru || Laksanakan satu batch produk sesuai proposal. Satu orang menjadi pengawas keselamatan dan satu orang pencatat. Pakai pelindung dan siapkan alat pemadam. ;; Tabel pengamatan: || Catatan batch || Langkah;Suhu (°C);Waktu (menit);Bahaya;Pelindung;Petugas / Menimbang bahan;–;…;…;…;… / Melebur atau mencampur;…;…;…;…;… / Menuang atau mencetak;…;…;…;…;… / Mendinginkan;…;…;…;…;… / Memeriksa mutu;–;…;…;…;…
+proj: Bengkel Aman || Kelompok (4–5 orang) || Bagaimana membuat bengkel kecil yang aman, rapi, dan tidak membuang waktu? || Denah bengkel, prosedur bergambar, dan peta bahaya. || Gambar alur kerja sekarang. ;; Tandai bahaya dan waktu tunggu. ;; Susun denah dan prosedur baru. ;; Uji satu batch. ;; Bandingkan cacat dan waktunya. || “Selamat dulu, cepat kemudian.”
+game: Roket Bengkel Aman || 🕯️ || rocket || Luncurkan roket dengan memilih suhu, pelindung, dan tindakan yang benar. || Keselamatan kerja ;; Prosedur dan suhu ;; Mutu dan efisiensi
+g1: Api pada lilin panas dipadamkan dengan … || menutup wajan || air || kertas
+g1: Saat menuang bahan panas, tangan dilindungi … || sarung tangan tahan panas || plastik tipis || kapas
+g1: Alat pemadam sebaiknya ditaruh … || dekat pintu keluar || di belakang kompor || di gudang terkunci
+g1: Rambut panjang di dekat api harus … || diikat || diurai || dibasahi minyak
+g1: Orang yang boleh menghentikan produksi berbahaya adalah … || siapa pun yang melihat bahayanya || ketua saja || pembeli
+g2: Lilin dilebur di atas air panas agar … || suhunya mudah dikendalikan || cepat berasap || berubah menjadi sabun
+g2: Suhu tuang lilin pada cerita adalah … || 60 °C || 80 °C || 20 °C
+g2: Prosedur yang baik diuji oleh … || orang yang belum pernah membuatnya || penulisnya sendiri || pesaing
+g2: Lilin yang dituang terlalu panas dapat … || berlubang ketika dingin || menjadi keras seperti batu || kehilangan gelasnya
+g2: Isi catatan batch adalah … || bahan, suhu, waktu, dan petugas || cerita liburan || nama pembeli saja
+g3: 6 dari 120 produk cacat berarti … || 5% || 6% || 20%
+g3: Cacat turun dari 20% menjadi 4%. Penurunannya … || 16 poin || 24 poin || 5 poin
+g3: Waktu tunggu pendinginan dapat dipakai untuk … || memasang label batch lain || membuka lilin sebelum dingin || menghentikan kerja
+g3: Lilin cacat sebaiknya … || dilebur dan dituang lagi || dibuang ke laut || dijual tanpa keterangan
+g3: Bahan diperiksa sebelum dipakai agar … || masalah diketahui lebih awal || pekerjaan bertambah || pemasok marah
+info: Produksi yang Terkendali || 📋:Prosedur:angka, bukan kira-kira ;; 🥽:Selamat:pelindung selalu dipakai ;; 🔍:Mutu:periksa tiga kali ;; ⏱️:Waktu:pakai saat menunggu || Yang diukur dapat diperbaiki
+flow: Menjalankan Satu Batch || io:Input: pesanan dan prosedur kerja ;; p:Periksa bahan, alat, dan pelindung ;; p:Kerjakan setiap langkah sesuai suhu dan waktu ;; d:Apakah hasil pemeriksaannya sesuai?|Pisahkan yang cacat dan cari penyebabnya ;; p:Beri nomor batch dan simpan catatan ;; io:Output: produk siap dikemas
+## 8
+meta: sem=2 | el=2 | emoji=🏷️ | model=PjBL | mode=read | tp=F.2.2
+title: Kemasan, Merek, dan Legalitas Produk Nonpangan
+desc: Mengemas produk nonpangan, membangun merek, serta memahami izin dan label keselamatannya.
+tt: Kemasan – merek yang ternyata milik orang lain
+mt: Merek yang Ternyata Milik Orang Lain
+text: Label “Cahaya Rempah” sudah dicetak seribu lembar. Lalu datang pesan sopan dari sebuah usaha di kota lain. Nama itu sudah mereka [[daftarkan]]. Kelompok Fikri harus menggantinya. Seribu label menjadi kertas bekas.¶Merek adalah tanda yang membedakan produk kita dari produk orang lain. Sebelum dipakai, nama harus dicari dahulu di pangkalan data merek milik pemerintah. Merek terdaftar dilindungi [[sepuluh tahun]] dan dapat diperpanjang.¶Setiap produk nonpangan memiliki aturan sendiri. Lilin memerlukan nomor induk berusaha dan label peringatan. Sabun cuci piring termasuk perbekalan kesehatan rumah tangga sehingga izin edarnya diurus di Kementerian Kesehatan. Sabun mandi termasuk kosmetik dan harus memiliki notifikasi BPOM.¶Label lilin mereka sekarang memuat bahan, berat, lama nyala, cara memakai, dan [[peringatan]]: jangan ditinggal menyala, jauhkan dari anak dan tirai, hentikan bila tersisa satu sentimeter.¶Nama barunya “Sinar Moti”. Kali ini mereka mencari dahulu, bertanya kepada petugas, dan mencetak seratus label saja. Gelasnya boleh dikembalikan untuk diisi ulang.
+focus: Merek = tanda berupa nama, gambar, atau gabungannya yang membedakan produk ;; Notifikasi kosmetik = izin edar kosmetik yang diterbitkan BPOM ;; Label keselamatan = keterangan cara memakai dan bahaya produk
+fex: Merek terdaftar dilindungi sepuluh tahun dan dapat diperpanjang ;; Sabun mandi: kosmetik, notifikasi BPOM. Sabun cuci piring: izin Kementerian Kesehatan ;; “Hentikan pemakaian jika lilin tersisa 1 cm”
+quiz: Sebelum mencetak label, kelompok seharusnya … || mencari nama itu di pangkalan data merek || langsung mencetak seribu lembar || menyalin merek terkenal || menunggu ditegur || Nama mungkin sudah didaftarkan orang lain.
+quiz: Perlindungan merek terdaftar berlaku selama … || sepuluh tahun dan dapat diperpanjang || satu bulan || selamanya tanpa perpanjangan || sampai labelnya habis || Pemilik harus memperpanjangnya.
+quiz: Sabun mandi termasuk kosmetik, jadi memerlukan … || notifikasi BPOM || nomor P-IRT || izin mendirikan bangunan || surat minat || P-IRT hanya untuk pangan.
+quiz: Peringatan yang wajib ada pada lilin adalah … || jangan ditinggalkan ketika menyala || simpan di lemari es || kocok dahulu || habiskan dalam sehari || Lilin dapat menyebabkan kebakaran.
+quiz: Seribu label seharga Rp500 terbuang. Kerugiannya adalah … || Rp500.000 || Rp50.000 || Rp5.000.000 || Rp1.500 || 1.000 × 500.
+task: Kumpulkan tiga kemasan produk nonpangan di rumah. Catat merek, nomor izin, peringatan, dan cara membuang kemasannya.
+disc: Merek terkenal ditiru dengan mengubah satu huruf. Siapa saja yang dirugikan, termasuk pembelinya?
+pem: Seribu label indah harus dibuang karena satu langkah kecil terlewat. Langkah apa itu? || Murid memeriksa label kemasan lilin || sky(#fbe9ef,#ffffff) + ground(180,#e8c3d1) + txt(90,167,"🏷️",48) + txt(195,167,"🕯️",48) + person(325,197,.85,#be123c) + txt(190,40,"nama siapa ini?",20,#14306e) + txt(150,82,"1.000 label terbuang",15,#b91c1c) + txt(200,217,"cari · daftar · lindungi · peringatkan",12,#881337)
+lead: Kemasan melindungi produk, merek melindungi nama baik, dan label melindungi pemakainya.
+sec: Merancang kemasan nonpangan || Tahan benturan dan panas, mudah dibuka, dan dapat dipakai lagi. Uji dengan menjatuhkannya dari ketinggian satu meter. || Sekat karton untuk gelas lilin
+sec: Membangun merek || Nama mudah diucapkan, bermakna, dan belum dipakai orang. Gunakan warna dan gaya yang tetap. || Sinar Moti: cahaya dari pulau kecil
+sec: Mengurus legalitas || Nomor induk berusaha, izin edar sesuai jenis produk, lalu pendaftaran merek. || Tanyakan ke dinas atau layanan daring resmi
+sec: Menulis label keselamatan || Bahan, berat, cara pakai, peringatan, penyimpanan, dan alamat pembuat. || Gunakan gambar peringatan yang mudah dipahami
+sec: Kemasan yang kembali || Beri potongan harga bagi pembeli yang mengembalikan wadah. || Isi ulang lebih murah Rp3.000
+lkpd: Uji Kemasan dan Label || 80 menit || Rancang dua kemasan untuk produk kelompok, lakukan uji jatuh dan uji baca label kepada lima orang, lalu periksa kelengkapan izin yang diperlukan. ;; Tabel pengamatan: || Hasil uji kemasan || Uji;Kemasan A;Kemasan B / Uji jatuh 1 meter (rusak dari 5);…;… / Label dipahami (orang dari 5);…;… / Biaya kemasan (Rp);…;… / Dapat dipakai ulang;…;… / Izin yang diperlukan;…;…
+proj: Identitas Usaha || Kelompok (4–5 orang) || Bagaimana membuat merek dan kemasan yang jujur, aman, dan mudah diingat? || Buku kecil merek: nama, makna, warna, kemasan, label, dan daftar izin. || Kumpulkan sepuluh calon nama. ;; Periksa apakah sudah dipakai. ;; Rancang logo dan kemasan. ;; Uji kepada calon pembeli. ;; Susun daftar urusan legal. || “Nama baik dijaga sejak hari pertama.”
+game: Duel Merek || 🏷️ || duel || Adu cepat memilih izin, peringatan, dan langkah pendaftaran yang tepat. || Merek ;; Izin produk ;; Label keselamatan
+g1: Tanda pembeda produk disebut … || merek || batch || omzet
+g1: Meniru merek terkenal dengan mengubah satu huruf adalah … || pelanggaran || kreativitas || hak pembeli
+g1: Nama merek yang baik … || mudah diingat dan belum dipakai orang || sama dengan pesaing || sulit dibaca
+g1: Setelah sepuluh tahun, perlindungan merek dapat … || diperpanjang || dihapus otomatis tanpa pilihan || dijual kepada negara
+g1: Warna dan gaya merek sebaiknya … || tetap sama || berganti setiap minggu || meniru orang lain
+g2: Izin edar sabun mandi diterbitkan oleh … || BPOM || kantor pos || dinas pariwisata
+g2: Izin edar sabun cuci piring diterbitkan oleh … || Kementerian Kesehatan || sekolah || koperasi
+g2: Identitas dasar setiap usaha adalah … || nomor induk berusaha || nomor telepon || nomor absen
+g2: P-IRT dipakai untuk … || pangan rumah tangga || lilin || keset
+g2: Menjual sabun mandi tanpa notifikasi berarti … || melanggar aturan || menghemat pajak || lebih alami
+g3: Lilin harus dijauhkan dari … || tirai dan anak kecil || meja keramik || dinding batu
+g3: Label bahan penting bagi orang yang … || alergi || tinggi || rajin
+g3: Uji jatuh kemasan dilakukan untuk mengetahui … || ketahanannya || harganya || aromanya
+g3: Potongan harga untuk wadah kembali mendorong … || pemakaian ulang || pembakaran || penimbunan
+g3: Peringatan sebaiknya ditulis … || jelas dan mudah dibaca || sangat kecil || dalam bahasa rahasia
+info: Kemasan yang Bertanggung Jawab || 🔎:Cari:nama belum dimiliki orang ;; 📜:Urus:izin sesuai jenis produk ;; ⚠️:Peringatkan:cara pakai yang aman ;; 🔁:Kembalikan:wadah diisi ulang || Merek adalah janji yang diberi nama
+flow: Menyiapkan Merek dan Izin || io:Input: calon nama dan jenis produk ;; p:Cari nama di pangkalan data merek ;; d:Apakah nama itu belum dipakai?|Pilih nama lain dan cari lagi ;; p:Urus nomor usaha dan izin edar ;; p:Susun label dan peringatan ;; io:Output: kemasan siap dicetak secukupnya
+## 9
+meta: sem=2 | el=2 | emoji=🛒 | model=PjBL | mode=read | tp=F.2.3
+title: Pemasaran Digital, Penjualan, dan Layanan
+desc: Menerapkan strategi pemasaran digital dan layanan pelanggan untuk meningkatkan daya saing produk nonpangan.
+tt: Pemasaran – keranjang yang ditinggalkan
+mt: Seratus Keranjang yang Ditinggalkan
+text: Toko daring Sinar Moti dikunjungi 2.000 orang dalam sebulan. Yang memasukkan lilin ke keranjang 160 orang. Yang membayar hanya 60. Seratus keranjang [[ditinggalkan]] begitu saja.¶Zahra mengirim satu pertanyaan pendek kepada mereka: apa yang membuat Anda batal? Lima puluh lima orang menjawab ongkos kirim. Satu lilin Rp25.000 dikirim dengan ongkos Rp22.000. Pantas mereka mundur.¶Kelompok membuat [[paket]] tiga lilin. Ongkos kirimnya tetap Rp22.000 sehingga setiap lilin hanya menanggung sekitar Rp7.300. Halaman produk juga diperbaiki: foto di kamar sungguhan, lama nyala 24 jam, dan pilihan aroma.¶Bulan berikutnya pengunjungnya tetap 2.000, tetapi pembayarnya 96 orang. Persentasenya naik dari 3% menjadi 4,8%. Mereka tidak menambah iklan sama sekali.¶Pekerjaan tidak selesai ketika barang dikirim. Setiap pesan dijawab paling lama enam jam, gelas yang pecah diganti, dan data pembeli tidak dibagikan. Dari situlah [[pelanggan]] datang kembali.
+focus: Konversi = persentase pengunjung yang akhirnya membeli ;; Keranjang ditinggalkan = barang yang sudah dipilih tetapi tidak dibayar ;; Pelanggan tetap = pembeli yang membeli lagi karena puas
+fex: 60 dari 2.000 pengunjung berarti konversi 3% ;; Ongkos Rp22.000 untuk tiga lilin berarti sekitar Rp7.300 setiap lilin ;; Pesan pembeli dijawab paling lama enam jam
+quiz: Dari 2.000 pengunjung terdapat 96 pembayar. Konversinya adalah … || 4,8% || 48% || 9,6% || 3% || 96 : 2.000.
+quiz: Banyak keranjang ditinggalkan karena ongkos kirim. Solusi yang tepat adalah … || membuat paket agar ongkos terbagi || menambah iklan || menyembunyikan ongkos sampai akhir || menutup toko || Penyebabnya langsung diatasi.
+quiz: Dari 160 keranjang, 60 dibayar. Yang ditinggalkan adalah … || 100 || 220 || 60 || 40 || 160 − 60.
+quiz: Data alamat pembeli harus … || dijaga dan hanya dipakai untuk pengiriman || dijual kepada pengiklan || dipasang di toko || dibagikan ke teman || Data pribadi dilindungi.
+quiz: Foto produk yang baik menunjukkan … || produk sendiri dalam pemakaian sungguhan || foto milik toko lain || gambar yang lebih besar dari aslinya || tulisan yang memenuhi layar || Pembeli mengetahui kenyataannya.
+task: Kunjungi satu halaman produk daring. Catat tiga hal yang membuatmu yakin dan tiga hal yang membuatmu ragu untuk membeli.
+disc: Pesaing membeli ulasan palsu dan penjualannya melonjak. Apa yang sebaiknya dilakukan usaha yang jujur?
+pem: Seratus orang sudah memilih barangnya, lalu pergi. Apa yang mereka lihat pada langkah terakhir? || Murid memeriksa pesanan pada ponsel || sky(#e2f0fd,#ffffff) + ground(180,#bdd4ea) + txt(90,167,"📱",48) + txt(195,167,"🛒",48) + person(325,197,.85,#2563eb) + txt(190,40,"mengapa mereka batal?",20,#14306e) + txt(150,82,"160 keranjang → 60 bayar",13,#b91c1c) + txt(200,217,"tarik · yakinkan · kirim · layani",12,#1e3a8a)
+lead: Sebelum mencari pengunjung baru, perbaiki dulu alasan pengunjung lama tidak jadi membeli.
+sec: Memilih saluran || Toko daring, media sosial, penginapan, pameran, dan penjual kembali. Hitung biaya setiap saluran. || Penginapan membeli banyak, wisatawan membeli satu
+sec: Halaman produk || Foto jujur, manfaat, ukuran, bahan, harga, ongkos kirim, dan cara mengembalikan. || Lama nyala 24 jam berdasarkan uji
+sec: Membaca angka || Kunjungan, keranjang, pembayaran, dan pembelian ulang. Perbaiki tahap yang paling banyak kehilangan. || 2.000 → 160 → 60
+sec: Pengiriman dan paket || Lindungi barang, tulis waktu kirim, dan gabungkan barang agar ongkos terbagi. || Paket tiga lilin Rp69.000
+sec: Layanan sesudah penjualan || Jawab cepat, ganti yang rusak, minta masukan, dan jaga data pembeli. || Kartu ucapan dengan cara merawat lilin
+lkpd: Menguji Halaman Produk || 80 menit, dilanjutkan pengamatan satu minggu || Buat dua versi halaman atau unggahan produk yang berbeda pada satu hal. Tunjukkan kepada jumlah orang yang sama dan bandingkan hasilnya. Akun usaha diawasi guru. ;; Tabel pengamatan: || Perbandingan dua versi || Ukuran;Versi A;Versi B / Yang diubah;…;… / Melihat;…;… / Bertanya atau memilih;…;… / Membeli;…;… / Konversi (%);…;…
+proj: Toko Kelas Terbuka || Kelompok (4–5 orang) || Bagaimana menaikkan penjualan tanpa menambah biaya iklan? || Laporan sebelum dan sesudah perbaikan toko beserta angka konversinya. || Catat angka awal selama satu minggu. ;; Tanyakan alasan orang batal membeli. ;; Perbaiki satu tahap. ;; Ukur lagi satu minggu. ;; Bandingkan dan tulis pelajarannya. || “Dengarkan yang batal, layani yang datang.”
+game: Kabur dari Keranjang Kosong || 🛒 || escape || Pecahkan angka penjualan agar keranjang sampai ke tahap pembayaran. || Membaca angka ;; Halaman dan paket ;; Layanan
+g1: 50 pembeli dari 1.000 pengunjung. Konversinya … || 5% || 50% || 0,5%
+g1: 80 keranjang dari 1.000 pengunjung berarti … || 8% || 80% || 0,8%
+g1: 40 dari 80 keranjang dibayar. Persentasenya … || 50% || 40% || 80%
+g1: Konversi naik dari 3% menjadi 4,5%. Kenaikannya … || 1,5 poin || 7,5 poin || 45 poin
+g1: Tahap yang diperbaiki dahulu adalah yang … || paling banyak kehilangan orang || paling ramai || paling mudah difoto
+g2: Ongkos Rp20.000 untuk 4 barang. Setiap barang … || Rp5.000 || Rp20.000 || Rp80.000
+g2: Ongkos kirim sebaiknya ditampilkan … || sejak awal || setelah dibayar || tidak pernah
+g2: Klaim lama nyala harus berasal dari … || hasil uji || tebakan || pesaing
+g2: Paket tiga barang membantu karena … || ongkosnya terbagi || barangnya gratis || kualitasnya turun
+g2: Mengganti dua hal sekaligus dalam uji membuat … || penyebabnya tidak jelas || hasilnya pasti benar || pengunjung bertambah
+g3: Gelas pecah saat dikirim sebaiknya … || diganti || diabaikan || disalahkan kepada pembeli
+g3: Menjawab pesan pembeli sebaiknya … || cepat dan sopan || minggu depan || dengan marah
+g3: Ulasan buruk dijawab dengan … || permintaan maaf dan solusi || ancaman || ulasan palsu
+g3: Nomor telepon pembeli … || tidak boleh disebarkan || milik umum || boleh dijual
+g3: Pembeli yang puas biasanya … || membeli lagi || melapor polisi || meminta label
+info: Dari Kunjungan ke Pelanggan || 👀:Tarik:foto jujur dan jelas ;; 🤔:Yakinkan:bukti dan harga lengkap ;; 📦:Kirim:aman dan ongkos terbagi ;; 💬:Layani:cepat dan jujur || Perbaiki yang bocor sebelum menambah air
+flow: Menaikkan Konversi || io:Input: angka kunjungan, keranjang, dan pembayaran ;; p:Cari tahap yang paling banyak kehilangan ;; p:Tanyakan alasannya kepada pembeli ;; p:Perbaiki satu hal ;; d:Apakah konversinya naik?|Kembalikan dan coba perbaikan lain ;; io:Output: cara menjual yang lebih baik
+## 10
+meta: sem=2 | el=3 | emoji=🧾 | model=PBL | mode=read | tp=F.3.1
+title: Laporan Keuangan dan Pajak Usaha Kecil
+desc: Mengevaluasi keadaan usaha melalui laporan laba rugi, neraca sederhana, arus kas, dan kewajiban pajak.
+tt: Masalah – usaha ini milik siapa
+mt: Sebenarnya Usaha Ini Punya Apa
+text: Setelah enam bulan, seorang pemilik penginapan ingin ikut menanam modal di Sinar Moti. “Berapa nilai usaha kalian sekarang?” tanyanya. Kelompok Fikri saling memandang. Mereka tahu labanya, tetapi tidak tahu [[kekayaan]] usahanya.¶Mereka menyusun neraca. Kas Rp3.500.000, piutang Rp1.500.000, stok Rp2.000.000, dan alat Rp5.000.000. Jumlah hartanya Rp12.000.000. Sisa pinjaman koperasi Rp4.000.000. Berarti modal pemiliknya Rp8.000.000.¶Aturannya sederhana: [[harta]] selalu sama dengan utang ditambah modal. Jika tidak sama, pasti ada yang belum dicatat.¶Alat yang dahulu seharga Rp6.000.000 kini dicatat Rp5.000.000 karena nilainya menyusut. Mereka juga memeriksa stok. Lilin yang aromanya hilang tidak boleh dihitung dengan harga penuh.¶Lalu soal pajak. Usaha orang pribadi dengan penjualan sampai Rp500 juta setahun tidak dikenai pajak penghasilan final. Di atas itu tarifnya [[0,5%]] dari penjualan. Penjualan Sinar Moti Rp90 juta setahun, jadi belum ada yang harus dibayar, tetapi catatannya tetap wajib rapi.
+focus: Neraca = daftar harta, utang, dan modal usaha pada satu tanggal ;; Penyusutan = berkurangnya nilai alat karena dipakai ;; Omzet = seluruh penjualan sebelum dikurangi biaya
+fex: Harta 12 juta = utang 4 juta + modal 8 juta ;; Alat Rp6.000.000 menyusut Rp1.000.000 dalam enam bulan ;; Omzet Rp90 juta setahun masih di bawah batas Rp500 juta
+quiz: Harta Rp20.000.000 dan utang Rp7.000.000. Modalnya adalah … || Rp13.000.000 || Rp27.000.000 || Rp7.000.000 || Rp20.000.000 || 20 − 7 juta.
+quiz: Piutang pelanggan termasuk … || harta || utang || beban || pajak || Uang itu menjadi hak usaha.
+quiz: Usaha orang pribadi beromzet Rp90 juta setahun membayar pajak penghasilan final sebesar … || Rp0 || Rp450.000 || Rp4.500.000 || Rp9.000.000 || Masih di bawah Rp500 juta setahun.
+quiz: Alat Rp6.000.000 dipakai 36 bulan. Penyusutannya setiap bulan sekitar … || Rp167.000 || Rp600.000 || Rp36.000 || Rp1.000.000 || 6.000.000 : 36.
+quiz: Neraca menunjukkan keadaan usaha pada … || satu tanggal tertentu || satu tahun penuh || masa depan || setiap jam || Laba rugi yang menunjukkan satu masa.
+task: Buat neraca pribadi sederhana: tulis barang dan uang yang kamu miliki, utangmu, lalu hitung kekayaan bersihmu. Hasilnya cukup kamu simpan sendiri.
+disc: Seorang teman menyarankan mencatat penjualan lebih kecil agar terlihat miskin. Apa akibatnya bagi usaha, pajak, dan kepercayaan pemodal?
+pem: Usaha ini untung setiap bulan, tetapi pemiliknya tidak dapat menjawab satu pertanyaan sederhana. Pertanyaan apa? || Murid menyusun laporan keuangan || sky(#e7f3e8,#ffffff) + ground(180,#c4dcc6) + txt(90,167,"🧾",48) + txt(195,167,"⚖️",48) + person(325,197,.85,#166534) + txt(190,40,"usaha kita punya apa?",20,#14306e) + txt(150,82,"12 = 4 + 8 juta",17,#b91c1c) + txt(200,217,"harta · utang · modal · pajak",12,#14532d)
+lead: Laba menceritakan perjalanan usaha, neraca menunjukkan di mana usaha itu berdiri hari ini.
+sec: Laporan laba rugi || Penjualan dikurangi harga pokok dan beban dalam satu masa. || Enam bulan: laba Rp5.600.000
+sec: Neraca sederhana || Kiri berisi harta, kanan berisi utang dan modal. Jumlahnya harus sama. || 12 juta = 4 juta + 8 juta
+sec: Menghitung stok dan penyusutan || Hitung stok secara fisik setiap bulan. Kurangi nilai alat sesuai umur pakainya. || Lilin rusak dinilai Rp0
+sec: Arus kas dan utang || Bandingkan angsuran dengan kas yang tersedia. Dahulukan utang yang jatuh tempo. || Angsuran Rp400.000 setiap tanggal 5
+sec: Pajak usaha kecil || Catat omzet setiap bulan dan jumlahkan sejak Januari. Batas dan tarif dapat berubah, jadi periksa laman pajak resmi. || Omzet setahun Rp90 juta
+lkpd: Menyusun Neraca || 80 menit || Dari data usaha rekaan, susun laporan laba rugi enam bulan dan neraca pada tanggal 30 Juni. Periksa apakah jumlah harta sama dengan utang ditambah modal. ;; Tabel pengamatan: || Neraca sederhana || Harta;Jumlah (Rp);Utang dan modal;Jumlah (Rp) / Kas;…;Utang pemasok;… / Piutang;…;Pinjaman koperasi;… / Stok;…;Modal pemilik;… / Alat setelah penyusutan;…;–;– / Jumlah;…;Jumlah;…
+proj: Pemeriksa Keuangan Murid || Kelompok (4 orang) || Apakah laporan keuangan usaha kita dapat dipercaya oleh orang luar? || Laporan laba rugi, neraca, dan surat hasil pemeriksaan silang. || Kumpulkan bukti transaksi. ;; Hitung kas dan stok secara fisik. ;; Susun laporan. ;; Tukar dengan kelompok lain untuk diperiksa. ;; Perbaiki dan tanda tangani. || “Rapi dicatat, berani diperiksa.”
+game: Roket Neraca || 🧾 || rocket || Luncurkan roket dengan menyeimbangkan harta, utang, dan modal. || Neraca ;; Stok dan penyusutan ;; Pajak dan kas
+g1: Harta 15 juta, modal 9 juta. Utangnya … || 6 juta || 24 juta || 9 juta
+g1: Stok barang termasuk … || harta || utang || beban pajak
+g1: Pinjaman koperasi termasuk … || utang || harta || laba
+g1: Harta selalu sama dengan … || utang ditambah modal || laba ditambah beban || kas dikurangi stok
+g1: Jika jumlah kedua sisi berbeda, berarti … || ada yang belum atau salah dicatat || usaha pasti untung || pajaknya naik
+g2: Alat Rp2.400.000 dipakai 24 bulan. Penyusutan per bulan … || Rp100.000 || Rp24.000 || Rp240.000
+g2: Setelah 6 bulan, nilai alat itu … || Rp1.800.000 || Rp2.400.000 || Rp600.000
+g2: Stok yang rusak dinilai … || nol atau sesuai harga jual sisanya || harga penuh || dua kali lipat
+g2: Menghitung barang satu per satu disebut … || pemeriksaan fisik || proyeksi || konversi
+g2: Penyusutan perlu dicatat agar … || nilai alat sesuai kenyataan || alatnya awet || pembeli bertambah
+g3: Batas omzet bebas pajak penghasilan final bagi orang pribadi adalah … setahun. || Rp500 juta || Rp5 juta || Rp50 miliar
+g3: Pajak final 0,5% dihitung dari … || omzet yang melewati batas || laba bersih || jumlah pekerja
+g3: Omzet Rp600 juta. Pajaknya 0,5% dari Rp100 juta, yaitu … || Rp500.000 || Rp3.000.000 || Rp50.000
+g3: Omzet adalah … || seluruh penjualan || laba bersih || utang
+g3: Aturan pajak terbaru sebaiknya diperiksa di … || laman resmi pajak || pesan berantai || iklan
+info: Potret Keuangan Usaha || 💼:Harta:kas, piutang, stok, alat ;; 🏦:Utang:yang harus dibayar ;; 👤:Modal:milik pemilik ;; 🧮:Pajak:sesuai omzet || Harta = utang + modal
+flow: Menyusun Laporan || io:Input: buku kas, nota, dan stok ;; p:Hitung laba rugi satu masa ;; p:Daftar harta dan utang pada tanggal laporan ;; d:Apakah harta sama dengan utang ditambah modal?|Cari transaksi yang terlewat ;; p:Periksa omzet dan kewajiban pajak ;; io:Output: laporan yang dapat dipercaya
+## 11
+meta: sem=2 | el=3 | emoji=🔬 | model=PBL | mode=read | tp=F.3.2
+title: Evaluasi Mutu dan Keselamatan Produk Berbasis Data
+desc: Melakukan evaluasi berbasis data terhadap mutu, keselamatan, dan proses produk olahan nonpangan.
+tt: Masalah – empat keluhan paling sedikit
+mt: Empat Keluhan yang Paling Sedikit
+text: Sinar Moti menerima 40 keluhan dalam tiga bulan. Sumbu padam 22, permukaan berlubang 8, wangi lemah 6, dan gelas retak 4. Menurut Pareto, sumbu harus didahulukan. Zahra mengangkat tangan. “Gelas retak hanya empat, tetapi bisa [[membakar rumah]].”¶Ia benar. Banyaknya kejadian bukan satu-satunya ukuran. Mereka mengalikan kekerapan dengan [[keparahan]]. Sumbu padam 5 × 2 = 10. Gelas retak 1 × 5 = 5, tetapi setiap masalah dengan keparahan 5 langsung ditangani tanpa menunggu giliran. Penjualan gelas tipis dihentikan hari itu juga.¶Setelah aman, mereka meneliti sumbu. Tiga ukuran diuji pada sepuluh lilin. Sumbu 2 mm padam enam kali. Sumbu 4 mm berasap lima kali. Sumbu 3 mm menyala sampai habis pada semua lilin.¶Mereka menggambar [[diagram tulang ikan]] untuk mencari penyebab dari bahan, alat, cara, orang, dan lingkungan. Ternyata pemasok mengganti sumbu tanpa memberi tahu.¶Sejak itu setiap kiriman bahan diperiksa sebelum dipakai. Keluhan turun dari 40 menjadi 9 pada tiga bulan berikutnya.
+focus: Keparahan = besar akibat buruk jika masalah terjadi ;; Diagram tulang ikan = gambar yang mengelompokkan kemungkinan penyebab masalah ;; Pemeriksaan bahan datang = pengujian bahan sebelum dipakai dalam produksi
+fex: Gelas retak hanya 10% keluhan, tetapi keparahannya paling tinggi ;; Sumbu 3 mm: 0 dari 10 lilin padam ;; Keluhan turun dari 40 menjadi 9, sekitar 78%
+quiz: Sumbu padam 22 dari 40 keluhan. Persentasenya adalah … || 55% || 22% || 40% || 18% || 22 : 40.
+quiz: Gelas retak harus segera ditangani karena … || dapat menyebabkan kebakaran || paling sering terjadi || paling murah || paling mudah difoto || Keparahannya paling tinggi.
+quiz: Diagram tulang ikan dipakai untuk … || mengelompokkan kemungkinan penyebab || menghitung laba || menghias laporan || menentukan harga || Dari bahan sampai lingkungan.
+quiz: Ukuran sumbu yang dipilih adalah … || 3 mm karena tidak ada yang padam atau berasap || 2 mm karena paling tipis || 4 mm karena apinya besar || semuanya sama || Data uji menunjukkan yang terbaik.
+quiz: Pemasok mengganti bahan tanpa memberi tahu. Pencegahannya adalah … || memeriksa setiap kiriman bahan || membeli lebih banyak || menghapus keluhan || mengganti merek || Masalah diketahui sebelum produksi.
+task: Pilih satu benda di rumah yang pernah rusak. Gambarkan diagram tulang ikannya dengan lima kelompok penyebab, lalu tandai yang paling mungkin.
+disc: Menarik 60 lilin dari toko merugikan Rp900.000 dan belum tentu semuanya berbahaya. Apa keputusanmu dan bagaimana memberi tahu pembeli?
+pem: Masalah yang paling jarang terjadi justru harus dihentikan hari ini juga. Mengapa? || Murid menguji nyala lilin dan mencatat || sky(#ece8f8,#ffffff) + ground(180,#cdc4e6) + txt(90,167,"🔬",48) + txt(195,167,"🕯️",48) + person(325,197,.85,#6d28d9) + txt(190,40,"jarang, tetapi berbahaya",20,#14306e) + txt(150,82,"sering × parah",17,#b91c1c) + txt(200,217,"hitung · timbang · uji · cegah",12,#4c1d95)
+lead: Evaluasi yang baik mendahulukan keselamatan, baru kemudian banyaknya keluhan.
+sec: Ukuran mutu nonpangan || Tulis angka untuk fungsi, keselamatan, dan tampilan. || Menyala 24 jam ± 2 jam, gelas tahan panas
+sec: Kekerapan dan keparahan || Beri nilai 1 sampai 5 untuk keduanya. Keparahan 5 ditangani segera. || Gelas retak: hentikan penjualan
+sec: Mencari penyebab || Pakai tulang ikan, lalu uji dugaan terkuat dengan percobaan. || Tiga ukuran sumbu, sepuluh lilin
+sec: Menarik produk || Tentukan nomor batch, beri tahu toko dan pembeli, ganti produknya, dan catat jumlah yang kembali. || Batch L-0309-2 ditarik
+sec: Mencegah terulang || Tambahkan pemeriksaan pada prosedur dan perjanjian dengan pemasok. || Sepuluh gelas dari setiap kiriman diuji panas
+lkpd: Tulang Ikan dan Uji Dugaan || 2 × 80 menit || Ambil satu masalah produk kelompok. Buat diagram tulang ikan, pilih satu dugaan penyebab, dan rancang percobaan dengan tiga perlakuan. Kerjakan dengan pelindung dan alat pemadam di dekatmu. ;; Tabel pengamatan: || Penilaian risiko masalah || Masalah;Kekerapan (1–5);Keparahan (1–5);Nilai;Tindakan / …;…;…;…;… / …;…;…;…;… / …;…;…;…;… / …;…;…;…;…
+proj: Tim Penyelidik Produk || Kelompok (4–5 orang) || Apa penyebab masalah paling berisiko pada produk kita dan bagaimana mencegahnya? || Laporan penyelidikan: data keluhan, nilai risiko, tulang ikan, hasil uji, dan prosedur baru. || Kumpulkan data keluhan. ;; Nilai kekerapan dan keparahannya. ;; Tangani bahaya lebih dahulu. ;; Uji dugaan penyebab. ;; Perbarui prosedur dan pantau hasilnya. || “Aman lebih dahulu, sempurna kemudian.”
+game: Duel Penyelidik || 🔬 || duel || Adu cepat menilai risiko, membaca hasil uji, dan memilih tindakan. || Menghitung keluhan ;; Menilai risiko ;; Uji dan pencegahan
+g1: 9 keluhan dari 300 produk berarti … || 3% || 9% || 33%
+g1: Keluhan turun dari 40 menjadi 10. Penurunannya … || 75% || 30% || 25%
+g1: Sumbu 22, lubang 8. Keduanya dari 40 keluhan berarti … || 75% || 30% || 55%
+g1: Keluhan paling banyak ditampilkan paling awal pada diagram … || Pareto || neraca || kanvas
+g1: Ukuran mutu lilin yang terukur adalah … || menyala 24 jam || wangi sekali || cantik
+g2: Kekerapan 3 dan keparahan 4. Nilai risikonya … || 12 || 7 || 34
+g2: Masalah dengan keparahan 5 harus … || ditangani segera || ditunggu sebulan || dirahasiakan
+g2: Gelas retak saat menyala berbahaya karena … || dapat menimbulkan kebakaran || aromanya hilang || labelnya basah
+g2: Tindakan pertama terhadap produk berbahaya adalah … || menghentikan penjualannya || menurunkan harganya || mengganti namanya
+g2: Produk ditarik berdasarkan … || nomor batch || warna langit || nama pembeli terbanyak
+g3: Percobaan sumbu yang adil hanya mengubah … || ukuran sumbu || semua bahan || petugas dan gelas
+g3: Tulang ikan membantu menemukan … || kemungkinan penyebab || harga jual || jumlah pajak
+g3: Dugaan penyebab dibuktikan dengan … || percobaan atau data || suara terbanyak || kedudukan ketua
+g3: Bahan dari pemasok diperiksa … || sebelum dipakai || setelah dijual || setahun sekali
+g3: Hasil penyelidikan ditulis agar … || masalahnya tidak terulang || laporannya tebal || pesaing tahu
+info: Menilai Masalah Produk || 📊:Hitung:seberapa sering ;; ⚠️:Timbang:seberapa parah ;; 🐟:Cari:tulang ikan penyebab ;; 🛡️:Cegah:periksa sejak bahan datang || Yang berbahaya didahulukan
+flow: Menangani Keluhan Produk || io:Input: data keluhan pembeli ;; p:Nilai kekerapan dan keparahan ;; d:Apakah tidak ada yang membahayakan?|Hentikan penjualan dan tarik batchnya ;; p:Buat tulang ikan dan uji dugaannya ;; p:Perbarui prosedur kerja ;; io:Output: keluhan berkurang dan produk aman
+## 12
+meta: sem=2 | el=3 | emoji=🌱 | model=PjBL | mode=project | tp=F.3.3
+title: Proyek Pengembangan Usaha Berkelanjutan
+desc: Menerapkan strategi perbaikan dan pengembangan usaha nonpangan yang menguntungkan, adil, dan ramah lingkungan.
+tt: Proyek – setelah kelulusan
+mt: Setelah Kelulusan
+text: Tiga bulan lagi mereka lulus. Fikri akan kuliah, Zahra akan bekerja, Nurul ingin tetap tinggal. Sinar Moti sudah menjual 300 lilin setiap bulan. Apakah usaha itu ikut [[berhenti]] ketika pendirinya pergi?¶Mereka menilai tiga pilihan. Menjual lebih banyak kepada pelanggan lama, membuat produk baru, atau mengajak mitra. Setiap pilihan diberi nilai untuk laba, risiko, dan dampaknya bagi kampung.¶Pilihan jatuh pada kemitraan. Lima ibu di Pulau Moti dilatih menuang dan mengemas lilin dengan upah setiap batch. Hasil sebulan naik menjadi 600 lilin. Prosedur kerja yang ditulis sejak semester lalu ternyata menjadi [[harta]] terbesar mereka.¶Program isi ulang juga berjalan. Empat puluh persen gelas kembali, dan setiap gelas yang dicuci menghemat Rp3.000. Dari 600 lilin, itu berarti 240 gelas atau Rp720.000 setiap bulan.¶Usaha yang berkelanjutan memperhatikan tiga hal: [[laba]], orang, dan bumi. Pada hari perpisahan, mereka menyerahkan buku prosedur, laporan keuangan, dan daftar pelanggan kepada adik kelas. Sinar Moti tidak ikut lulus.
+focus: Usaha berkelanjutan = usaha yang menguntungkan, adil bagi orang, dan menjaga lingkungan ;; Kemitraan = kerja sama dengan pembagian tugas dan hasil yang disepakati ;; Alih kelola = penyerahan usaha beserta pengetahuan dan catatannya kepada pengelola baru
+fex: 600 lilin × 40% gelas kembali × Rp3.000 = Rp720.000 setiap bulan ;; Lima mitra dilatih dengan prosedur kerja yang sama ;; Tiga ukuran: laba, orang, bumi
+quiz: Dari 600 gelas, 40% kembali. Banyaknya adalah … || 240 || 40 || 360 || 640 || 40% × 600.
+quiz: Setiap gelas kembali menghemat Rp3.000. Dari 240 gelas dihemat … || Rp720.000 || Rp72.000 || Rp240.000 || Rp3.240 || 240 × 3.000.
+quiz: Tiga ukuran usaha berkelanjutan adalah … || laba, orang, dan bumi || harga, warna, dan bentuk || iklan, toko, dan logo || cepat, murah, dan banyak || Ketiganya dinilai bersama.
+quiz: Mitra baru dapat menghasilkan mutu yang sama karena … || prosedur kerjanya tertulis || tinggal berdekatan || umurnya sama || gelasnya berwarna || Pengetahuan dapat dipindahkan.
+quiz: Hal yang harus diserahkan kepada pengelola baru adalah … || prosedur, laporan keuangan, dan daftar pelanggan || logonya saja || uang kas tanpa catatan || rahasia yang disembunyikan || Agar usaha dapat berlanjut.
+task: Tulis surat satu halaman kepada adik kelas yang akan melanjutkan usahamu: tiga hal yang berhasil, dua kesalahan, dan satu pesan.
+disc: Mitra meminta upah lebih tinggi, tetapi laba akan turun. Bagaimana mengambil keputusan yang adil dan usahanya tetap hidup?
+pem: Pendirinya akan lulus dan pergi. Apa yang harus ditinggalkan agar usahanya tetap berjalan? || Dua murid menyerahkan buku prosedur || sky(#e2f4e6,#ffffff) + ground(180,#b9dcc0) + txt(150,167,"📘",46) + txt(235,167,"🌱",48) + person(60,197,.85,#15803d) + person(325,197,.85,#ca8a04) + txt(190,40,"usaha yang tidak ikut lulus",20,#14306e) + txt(190,82,"laba · orang · bumi",17,#b91c1c) + txt(200,217,"nilai · kembangkan · serahkan",12,#14532d)
+lead: Proyek penutup Fase F ini menguji apakah usaha kita dapat hidup lebih lama daripada masa sekolah kita.
+sec: Menilai usaha dengan tiga ukuran || Laba dan kas, upah dan keselamatan pekerja, serta limbah dan energi. || Laba 1 juta, 5 mitra, 240 gelas kembali
+sec: Pilihan pengembangan || Pasar lama atau baru, produk lama atau baru. Semakin banyak yang baru, semakin besar risikonya. || Mulai dari pelanggan lama
+sec: Membangun kemitraan || Sepakati tugas, mutu, upah, waktu bayar, dan cara menyelesaikan perselisihan secara tertulis. || Upah dibayar setiap batch diterima
+sec: Daur perbaikan || Rencanakan, lakukan, periksa, dan tindak lanjuti setiap tiga bulan dengan data. || Target gelas kembali 50%
+sec: Alih kelola || Serahkan prosedur, laporan, akun usaha, dan daftar pelanggan dengan izin mereka. Dampingi satu bulan. || Pengelola baru membuat tiga batch dengan pendampingan
+lkpd: Papan Tiga Ukuran || 80 menit || Nilai usaha kelompok dengan ukuran laba, orang, dan bumi. Pilih satu pengembangan, tetapkan target tiga bulan, dan susun rencana alih kelolanya. ;; Tabel pengamatan: || Penilaian usaha berkelanjutan || Ukuran;Keadaan sekarang;Target tiga bulan;Cara mencapai;Penanggung jawab / Laba dan kas;…;…;…;… / Pekerja dan mitra;…;…;…;… / Limbah dan energi;…;…;…;… / Kepuasan pelanggan;…;…;…;…
+proj: Pameran Usaha Berkelanjutan || Kelompok (4–5 orang) || Bagaimana membuktikan bahwa usaha kita menguntungkan, adil, dan ramah lingkungan? || Laporan tiga ukuran, produk terbaru, dan paket alih kelola untuk adik kelas. || Kumpulkan data satu semester. ;; Nilai dengan tiga ukuran. ;; Laksanakan satu pengembangan. ;; Susun paket alih kelola. ;; Pamerkan dan serahkan kepada pengelola baru. || “Laba dicatat, orang dihargai, bumi dijaga.”
+game: Kabur dari Usaha Musiman || 🌱 || escape || Ambil keputusan yang membuat usaha bertahan setelah pendirinya pergi. || Tiga ukuran ;; Pengembangan dan mitra ;; Alih kelola
+g1: Upah yang adil termasuk ukuran … || orang || bumi || laba saja
+g1: Gelas yang dipakai ulang termasuk ukuran … || bumi || utang || omzet
+g1: 300 lilin menjadi 600 lilin. Kenaikannya … || 100% || 300% || 50%
+g1: Usaha untung tetapi mencemari sungai … || belum berkelanjutan || sudah sempurna || pasti dihargai
+g1: Data tiga ukuran sebaiknya diperiksa … || secara rutin || sekali seumur hidup || oleh pesaing saja
+g2: Pengembangan dengan risiko paling kecil adalah … || menjual lebih banyak kepada pelanggan lama || produk baru di pasar baru || membuka sepuluh toko sekaligus
+g2: Perjanjian dengan mitra sebaiknya … || tertulis || dibisikkan || dihafal ketua
+g2: Mitra dilatih memakai … || prosedur kerja || tebakan || cerita
+g2: Mutu lilin buatan mitra dijaga dengan … || pemeriksaan setiap batch || kepercayaan tanpa pemeriksaan || potongan upah tanpa alasan
+g2: Perselisihan dengan mitra diselesaikan dengan … || musyawarah sesuai perjanjian || ancaman || diam-diam mengganti orang
+g3: Dokumen terpenting saat alih kelola adalah … || prosedur dan laporan keuangan || brosur lama || foto liburan
+g3: Daftar pelanggan diserahkan dengan … || izin dan perlindungan data || menyebarkannya di internet || menjualnya
+g3: Pengelola baru sebaiknya … || didampingi pada awalnya || dibiarkan sendiri sejak awal || dilarang bertanya
+g3: Usaha dapat bertahan tanpa pendirinya jika … || pengetahuannya sudah ditulis || rahasianya disimpan || pelanggannya dilupakan
+g3: Target gelas kembali naik dari 40% menjadi 50%. Dari 600 gelas berarti tambahan … || 60 gelas || 10 gelas || 300 gelas
+info: Usaha yang Bertahan || 💰:Laba:cukup dan tercatat ;; 🤝:Orang:upah adil dan aman ;; 🌍:Bumi:limbah berkurang ;; 📘:Warisan:prosedur untuk penerus || Usaha hidup lebih lama daripada pendirinya
+flow: Mengembangkan dan Menyerahkan Usaha || io:Input: data laba, orang, dan lingkungan ;; p:Nilai usaha dengan tiga ukuran ;; p:Pilih satu pengembangan dan tetapkan target ;; d:Apakah targetnya tercapai?|Periksa penyebabnya dan perbaiki rencana ;; p:Tulis prosedur dan laporan untuk penerus ;; io:Output: usaha berjalan dengan pengelola baru

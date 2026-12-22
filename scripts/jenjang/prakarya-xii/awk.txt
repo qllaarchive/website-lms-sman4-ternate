@@ -1,0 +1,84 @@
+## 1
+C Isi Tempat Sampah Sekolah | Sebelum belajar tentang bahan nonpangan, murid menimbang isi tempat sampah sekolah selama satu hari. Hasilnya ditulis pada tabel berikut. Mereka diminta menebak bahan mana yang masih dapat dijadikan produk berguna. | Bahan;Berat (kg) / Daun kering;12 / Kertas;6 / Gelas plastik;4 / Sisa makanan;8
+P Berat sampah seluruhnya adalah … || 30 kg || 12 kg || 26 kg || 18 kg || 12 + 6 + 4 + 8.
+K Pasangan bahan dan produk yang mungkin adalah … || *daun kering menjadi kompos || *kertas menjadi kertas daur ulang || *gelas plastik menjadi pot semai || sisa makanan menjadi kaca || daun kering menjadi logam || Setiap bahan memiliki cara olah sendiri.
+C Kelapa dari Buah sampai Sabut | Di Kelas XI murid pernah menghitung rendemen. Seorang pekerja kopra menimbang bagian sebutir kelapa seperti pada tabel berikut. Hanya daging buahnya yang dijual, sedangkan bagian lain dibakar. | Bagian;Berat (g) / Sabut;350 / Tempurung;120 / Daging buah;280 / Air;250
+P Bagian sabut dari seluruh berat kelapa adalah … || 35% || 28% || 12% || 25% || 350 : 1.000.
+G Tentukan Benar atau Salah. || Sabut adalah bagian terberat dari kelapa itu =B ;; Semua bagian kelapa sudah dijual =S || Hanya daging buah yang dijual.
+## 2
+C Botol Minum Dua Murid | Rani membawa botol yang dapat diisi ulang, sedangkan Bayu membeli air dalam botol plastik setiap hari sekolah. Pemakaian mereka selama 20 hari dibandingkan pada tabel berikut. | Uraian;Rani;Bayu / Botol yang dibuang;0;20 / Uang untuk air (Rp);0;80.000 / Harga botol isi ulang (Rp);60.000;0
+P Harga satu botol air yang dibeli Bayu adalah … || Rp4.000 || Rp20.000 || Rp8.000 || Rp3.000 || 80.000 : 20.
+K Pernyataan mana yang tepat? || *Rani menghasilkan lebih sedikit sampah || *Dalam 20 hari pengeluaran Rani lebih kecil || *Memakai ulang mengurangi limbah || Bayu lebih hemat || Botol plastik hilang sendiri dalam sehari || Rani mengeluarkan Rp60.000.
+C Memilah Minyak Bekas | Tiga rumah tangga memperlakukan minyak bekas dengan cara berbeda seperti pada tabel berikut. Murid diminta mengingat akibat membuang limbah ke saluran air. | Rumah;Yang dilakukan / A;dituang ke wastafel / B;dikumpulkan dalam jeriken / C;dipakai terus sampai hitam
+P Tindakan yang paling baik adalah rumah … || B || A || C || A dan C || Minyaknya dapat diolah lagi.
+G Tentukan Benar atau Salah. || Minyak dapat menyumbat pipa =B ;; Minyak yang sudah hitam aman dipakai menggoreng =S || Membahayakan kesehatan.
+## 3
+C Siapa yang Membeli | Murid mengingat pelajaran riset pasar. Kelompoknya menawarkan pot sabut kepada tiga kelompok orang. Hasilnya ditulis pada tabel berikut dan dipakai untuk menentukan calon pelanggan utama. | Kelompok;Ditanya;Mau membeli / Murid;20;2 / Penjual bunga;10;8 / Pegawai kantor;20;6
+P Kelompok dengan persentase minat tertinggi adalah … || penjual bunga || murid || pegawai kantor || semuanya sama || 8 dari 10 atau 80%.
+K Alasan memilih penjual bunga sebagai pelanggan adalah … || *mereka memerlukan pot || *mereka dapat membeli banyak || *minatnya paling tinggi || mereka teman sekelas || mereka tidak memerlukan pot || Delapan dari sepuluh mau membeli.
+C Pertanyaan yang Mengarahkan | Dua kelompok mewawancarai pemilik penginapan tentang pewangi kamar. Pertanyaannya ditulis pada tabel berikut. Guru bertanya pertanyaan mana yang memberi jawaban jujur. | Kelompok;Pertanyaan / 1;Lilin kami paling bagus, setuju? / 2;Apa yang Anda pakai untuk mewangikan kamar sekarang?
+P Pertanyaan yang lebih baik dimiliki kelompok … || 2 || 1 || keduanya || tidak ada || Tidak mengarahkan jawaban.
+G Tentukan Benar atau Salah. || Pertanyaan kelompok 2 menunjukkan kebiasaan pelanggan =B ;; Pertanyaan kelompok 1 netral =S || Pertanyaannya meminta persetujuan.
+## 4
+C Cairan di Laboratorium | Murid mengukur pH empat cairan dengan kertas indikator dan menuliskan hasilnya pada tabel berikut. Mereka mengingat kembali pelajaran asam dan basa sebelum merancang sabun. | Cairan;pH / Air jeruk;3 / Air murni;7 / Air sabun;9 / Pembersih saluran;13
+P Cairan yang netral adalah … || air murni || air jeruk || air sabun || pembersih saluran || pH-nya 7.
+K Pernyataan mana yang benar? || *Air sabun bersifat basa || *Pembersih saluran sangat berbahaya bagi kulit || *Air jeruk bersifat asam || Air jeruk bersifat basa || Semua cairan aman untuk mata || pH 13 sangat basa.
+C Alat Pelindung di Rumah | Seorang ibu membersihkan kamar mandi dengan cairan keras. Kebiasaan dan akibatnya ditulis pada tabel berikut. Murid menentukan pelindung yang seharusnya dipakai. | Kebiasaan;Akibat / Tanpa sarung tangan;tangan perih / Pintu ditutup;pusing karena uap / Dicampur cairan lain;muncul gas berbau tajam
+P Tindakan yang mencegah pusing adalah … || membuka pintu dan jendela || menambah cairan || menutup lubang udara || bekerja lebih lama || Udara harus berganti.
+G Tentukan Benar atau Salah. || Mencampur dua cairan pembersih dapat menghasilkan gas berbahaya =B ;; Sarung tangan tidak diperlukan jika bekerja cepat =S || Kulit tetap dapat terluka.
+## 5
+C Mengingat Titik Impas | Di Kelas XI murid sudah menghitung titik impas. Sebuah usaha gantungan kunci memiliki data seperti pada tabel berikut. Mereka mengerjakannya kembali sebelum mempelajari kelayakan usaha. | Uraian;Jumlah (Rp) / Biaya tetap per bulan;400.000 / Biaya variabel per buah;3.000 / Harga jual per buah;5.000
+P Titik impas usaha itu adalah … || 200 buah || 80 buah || 133 buah || 400 buah || 400.000 : 2.000.
+K Pernyataan mana yang benar? || *Selisih setiap buah Rp2.000 || *Menjual 250 buah menghasilkan laba Rp100.000 || *Menjual 150 buah masih rugi || Titik impas berarti labanya terbesar || Biaya tetap naik jika penjualan naik || 250 × 2.000 − 400.000.
+C Motor untuk Mengantar | Pak Arif membeli sepeda motor untuk mengantar barang. Harga dan tambahan keuntungannya setiap bulan ditulis pada tabel berikut. Ia ingin mengetahui kapan uangnya kembali. | Uraian;Jumlah (Rp) / Harga motor;15.000.000 / Tambahan keuntungan per bulan;1.500.000
+P Uang Pak Arif kembali dalam … || 10 bulan || 15 bulan || 5 bulan || 1 bulan || 15.000.000 : 1.500.000.
+G Tentukan Benar atau Salah. || Jika keuntungannya turun, waktunya menjadi lebih lama =B ;; Harga motor tidak perlu dihitung karena berguna =S || Harga itu adalah investasi.
+## 6
+C Memeriksa Proposal Lama | Murid membaca kembali proposal usaha Kelas XI. Guru memberi nilai setiap bagian seperti pada tabel berikut dengan skala 1 sampai 5. Bagian terlemah akan diperbaiki pada proposal baru. | Bagian;Nilai / Produk;5 / Pasar;4 / Keuangan;4 / Risiko;2
+P Bagian yang paling perlu diperbaiki adalah … || risiko || produk || pasar || keuangan || Nilainya hanya 2.
+K Cara memperbaiki bagian risiko adalah … || *menulis kemungkinan masalah || *menyiapkan rencana cadangan || *menentukan penanggung jawab || menghapus bagian itu || menulis bahwa tidak ada risiko || Setiap usaha memiliki risiko.
+C Keperluan dan Sumber Dana | Bendahara menulis rencana dana pada tabel berikut dalam rupiah. Guru meminta murid memeriksa apakah kedua jumlahnya sudah cocok. Proposal baru dapat dikirim setelah pemeriksaan ini selesai. | Keperluan;Jumlah;Sumber;Jumlah / Alat;500.000;Tabungan;400.000 / Bahan;300.000;Koperasi;300.000 / Kemasan;100.000;–;0
+P Dana yang masih kurang adalah … || Rp200.000 || Rp900.000 || Rp700.000 || Rp100.000 || 900.000 − 700.000.
+G Tentukan Benar atau Salah. || Jumlah keperluan dan sumber dana harus sama =B ;; Kekurangan dana boleh disembunyikan dari pemberi pinjaman =S || Kejujuran menjaga kepercayaan.
+## 7
+C Kecelakaan di Bengkel | Guru membacakan tiga kejadian di bengkel sekolah dan penyebabnya seperti pada tabel berikut. Murid menentukan pencegahan yang tepat untuk setiap kejadian. | Kejadian;Penyebab / Jari teriris;pisau tumpul dipaksa / Rambut terbakar;rambut terurai dekat api / Terpeleset;lantai basah
+P Pencegahan untuk kejadian kedua adalah … || mengikat rambut || menajamkan pisau || mengepel lantai || memakai kacamata || Rambut dijauhkan dari api.
+K Kebiasaan bengkel yang aman adalah … || *membersihkan tumpahan segera || *memakai pelindung || *mengetahui letak alat pemadam || berlari membawa alat || bercanda di dekat kompor || Kecelakaan dapat dicegah.
+C Dua Cara Memadamkan Api | Murid menonton peragaan guru pada wajan berisi minyak yang terbakar. Tindakan dan hasilnya ditulis pada tabel berikut. Peragaan dilakukan oleh petugas pemadam, bukan oleh murid. | Tindakan;Hasil / Disiram air;api menyembur tinggi / Ditutup dengan tutup wajan;api padam
+P Api minyak dipadamkan dengan cara … || menutupnya || menyiramkan air || meniupnya || memindahkannya || Tanpa udara api akan padam.
+G Tentukan Benar atau Salah. || Kompor harus dimatikan ketika api muncul =B ;; Air aman untuk semua jenis kebakaran =S || Air berbahaya bagi api minyak.
+## 8
+C Mengenali Merek | Murid ditunjukkan empat bungkus tanpa nama dan hanya melihat warna serta gambarnya. Banyak murid yang menebak dengan benar ditulis pada tabel berikut dari 30 murid. | Bungkus;Tebakan benar / A;29 / B;27 / C;8 / D;5
+P Persentase murid yang mengenali bungkus B adalah … || 90% || 27% || 30% || 81% || 27 : 30.
+K Hal yang membuat merek mudah dikenali adalah … || *warna yang tetap || *gambar yang khas || *mutu yang konsisten || nama yang berganti setiap bulan || meniru merek lain || Konsistensi membangun ingatan.
+C Label Peringatan | Murid membaca label tiga produk di rumah. Peringatannya ditulis pada tabel berikut. Mereka mencocokkan peringatan dengan bahayanya. Setelah itu mereka akan merancang label untuk produknya sendiri. | Produk;Peringatan / Cairan pemutih;jangan dicampur pembersih lain / Lilin;jangan ditinggal menyala / Obat nyamuk;jauhkan dari makanan
+P Bahaya yang dicegah oleh label lilin adalah … || kebakaran || gas beracun || keracunan makanan || karat || Api dapat menjalar.
+G Tentukan Benar atau Salah. || Peringatan harus mudah dibaca =B ;; Produk nonpangan tidak memerlukan label =S || Label melindungi pemakainya.
+## 9
+C Mengingat Corong Pemasaran | Di Kelas XI murid sudah mengenal corong pemasaran. Data toko sekolah selama satu minggu ditulis pada tabel berikut. Mereka menghitung kembali persentase setiap tahap. | Tahap;Banyak orang / Melihat;500 / Bertanya;50 / Membeli;20
+P Persentase orang yang melihat lalu membeli adalah … || 4% || 10% || 40% || 20% || 20 : 500.
+K Pernyataan mana yang tepat? || *Sepersepuluh orang bertanya || *Dua dari lima penanya membeli || *Tahap pertama paling banyak kehilangan orang || Semua penanya membeli || Penonton tidak perlu dihitung || 20 : 50 = 40%.
+C Belanja Daring Pertama | Bu Lina batal membeli dua kali. Alasannya ditulis pada tabel berikut. Murid menentukan perbaikan yang harus dilakukan setiap penjual. Harga dan mutu barang di kedua toko itu sebenarnya sama. | Toko;Alasan batal / Toko 1;ongkos kirim baru terlihat di akhir / Toko 2;pesannya tidak dijawab selama tiga hari
+P Perbaikan untuk Toko 1 adalah … || menampilkan ongkos kirim sejak awal || menaikkan harga || menghapus foto || menutup kolom pesan || Pembeli tidak suka biaya tersembunyi.
+G Tentukan Benar atau Salah. || Toko 2 harus menjawab lebih cepat =B ;; Pembeli yang batal tidak dapat memberi pelajaran =S || Alasannya menunjukkan hal yang diperbaiki.
+## 10
+C Yang Dimiliki dan Yang Dipinjam | Murid menulis keadaan usaha kecilnya pada tabel berikut. Sebagian berasal dari pinjaman teman. Guru bertanya berapa sebenarnya milik kelompok itu sendiri. | Uraian;Jumlah (Rp) / Uang di kotak;300.000 / Barang dagangan;200.000 / Pinjaman teman;150.000
+P Milik kelompok setelah utangnya dikurangkan adalah … || Rp350.000 || Rp500.000 || Rp650.000 || Rp150.000 || 500.000 − 150.000.
+K Pernyataan mana yang benar? || *Pinjaman harus dikembalikan || *Barang dagangan termasuk kekayaan usaha || *Utang mengurangi milik sendiri || Pinjaman adalah laba || Uang di kotak seluruhnya milik sendiri tanpa kewajiban || Sebagian harus dibayarkan kembali.
+C Laba Tiga Bulan | Murid menghitung kembali laba rugi usaha Kelas XI. Angkanya ditulis pada tabel berikut dalam ribuan rupiah. Mereka mencari bulan dengan laba terbesar. Laba diperoleh dari penjualan dikurangi biaya. | Bulan;Penjualan;Biaya / Juli;900;600 / Agustus;1.200;1.000 / September;1.000;650
+P Bulan dengan laba terbesar adalah … || September || Juli || Agustus || semuanya sama || Labanya Rp350.000.
+G Tentukan Benar atau Salah. || Penjualan terbesar terjadi pada bulan Agustus =B ;; Laba Agustus paling besar =S || Laba Agustus hanya Rp200.000.
+## 11
+C Mainan yang Dikembalikan | Sebuah toko menerima pengembalian mainan. Alasannya ditulis pada tabel berikut dari 50 pengembalian. Pemilik toko menentukan masalah mana yang harus ditangani lebih dahulu. | Alasan;Banyak / Warna pudar;30 / Kotak penyok;15 / Bagian kecil lepas dan dapat tertelan;5
+P Persentase pengembalian karena warna pudar adalah … || 60% || 30% || 10% || 50% || 30 : 50.
+K Pernyataan mana yang tepat? || *Bagian yang lepas paling berbahaya bagi anak || *Warna pudar paling sering terjadi || *Penjualan mainan berbahaya harus dihentikan || Masalah yang jarang boleh diabaikan || Kotak penyok paling berbahaya || Keselamatan anak didahulukan.
+C Mengapa Lampu Mati | Murid mencari penyebab lampu bengkel sering mati dengan mencoba satu demi satu. Hasilnya ditulis pada tabel berikut. Mereka mengingat cara mencari akar masalah. | Yang diganti;Hasil / Bola lampu;masih mati / Sakelar;masih mati / Kabel yang longgar;menyala
+P Penyebab lampu mati adalah … || kabel longgar || bola lampu || sakelar || cuaca || Lampu menyala setelah kabelnya diperbaiki.
+G Tentukan Benar atau Salah. || Mengganti satu hal setiap kali membuat penyebabnya jelas =B ;; Mengganti semuanya sekaligus menunjukkan penyebabnya =S || Penyebabnya tidak dapat dibedakan.
+## 12
+C Ekskul yang Berhenti | Dua ekskul ditinggalkan ketuanya yang lulus. Yang mereka tinggalkan ditulis pada tabel berikut. Setahun kemudian, hanya satu ekskul yang masih berjalan. | Ekskul;Yang ditinggalkan;Keadaan setahun kemudian / Tari;catatan latihan dan jadwal;berjalan / Musik;tidak ada;berhenti
+P Penyebab ekskul tari tetap berjalan adalah … || pengetahuannya diteruskan melalui catatan || anggotanya lebih tua || ruangannya lebih besar || ketuanya tidak lulus || Penerus mengetahui cara menjalankannya.
+K Hal yang perlu disiapkan sebelum ketua pergi adalah … || *catatan kegiatan || *pengganti yang dilatih || *daftar perlengkapan || menyimpan semuanya sendiri || pergi tanpa pamit || Kegiatan diteruskan oleh orang lain.
+C Tiga Warung di Kampung | Murid membandingkan tiga warung seperti pada tabel berikut. Mereka diminta menentukan warung yang paling mungkin bertahan lama dan disukai warga. Ketiganya menjual barang yang hampir sama. | Warung;Laba;Upah pekerja;Sampah / A;besar;sering terlambat;dibuang ke sungai / B;cukup;tepat waktu;dipilah / C;rugi;tepat waktu;dipilah
+P Warung yang baik pada ketiga hal adalah … || B || A || C || A dan C || Labanya cukup, pekerja dan lingkungannya terjaga.
+G Tentukan Benar atau Salah. || Laba tetap diperlukan agar usaha bertahan =B ;; Laba besar membenarkan pencemaran sungai =S || Usaha harus menjaga lingkungan.
