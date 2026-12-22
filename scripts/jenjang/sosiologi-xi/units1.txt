@@ -1,0 +1,252 @@
+## 1
+meta: sem=1 | el=1 | emoji=🔎 | model=PBL | mode=read | tp=F.1.1
+title: Mengenali Masalah Sosial
+desc: Menjelaskan pengertian dan ciri masalah sosial serta membedakannya dari masalah pribadi.
+tt: Kasus – satu orang atau satu kampung?
+mt: Ketika Banyak Orang Mengalami Hal yang Sama
+text: Randi menganggur sejak lulus. Tetangganya berkata ia kurang berusaha. Lalu Randi menghitung: dari 40 teman seangkatannya di kampung, 17 orang juga belum bekerja.¶Jika hanya Randi yang menganggur, itu masalah pribadi. Jika hampir separuh pemuda mengalaminya, penyebabnya tidak cukup dicari pada diri mereka. Sosiolog C. Wright Mills menyebut kemampuan melihat hubungan ini [[imajinasi]] sosiologis.¶Masalah sosial adalah keadaan yang dianggap mengganggu oleh banyak orang, bertentangan dengan [[nilai]] atau norma masyarakat, dan perlu diatasi bersama.¶Ada empat tandanya: dialami banyak orang, menimbulkan kerugian, bertentangan dengan harapan masyarakat, dan dapat diubah lewat tindakan [[bersama]].¶Sebagian masalah langsung terlihat, seperti sampah di pantai. Sebagian tersembunyi, seperti kekerasan di rumah. Masalah yang tidak terlihat tetap masalah, dan sering justru lebih sulit diselesaikan.
+focus: Masalah sosial = keadaan yang merugikan banyak orang dan perlu diatasi bersama ;; Imajinasi sosiologis = kemampuan melihat hubungan pengalaman pribadi dengan keadaan masyarakat ;; Masalah laten = masalah yang ada, tetapi belum disadari atau belum dibicarakan
+fex: Tujuh belas dari 40 pemuda satu kampung menganggur ;; Randi melihat pengangguran teman-temannya, bukan hanya dirinya ;; Kekerasan di rumah yang tidak pernah dilaporkan
+quiz: Keadaan yang paling tepat disebut masalah sosial adalah … || sebagian besar pemuda kampung menganggur || seorang murid kehilangan pensil || satu ban sepeda bocor || seorang anak tidak suka sayur || Dialami banyak orang dan merugikan.
+quiz: Imajinasi sosiologis dikemukakan oleh … || C. Wright Mills || Karl Marx || Isaac Newton || Adam Smith || Mills menghubungkan pengalaman pribadi dengan struktur masyarakat.
+quiz: Masalah yang ada tetapi belum disadari banyak orang disebut masalah … || laten || manifes || ekonomi || darurat || Laten berarti tersembunyi.
+quiz: Ciri masalah sosial adalah … || dapat diatasi melalui tindakan bersama || hanya dialami satu orang || selalu terjadi di kota || tidak merugikan siapa pun || Karena menyangkut banyak orang.
+quiz: Sampah menumpuk di pantai termasuk masalah sosial karena … || merugikan banyak orang dan melanggar norma kebersihan || pantai memiliki pasir || ombaknya besar || hanya nelayan yang melihatnya || Akibatnya dirasakan bersama.
+task: Tulis lima keadaan yang mengganggu di lingkunganmu. Tandai mana yang masalah pribadi dan mana yang masalah sosial beserta alasannya.
+disc: Apakah ketergantungan pada ponsel termasuk masalah pribadi atau masalah sosial? Pakai empat tanda masalah sosial untuk menjawabnya.
+pem: Jika sepuluh orang di kelasmu sering terlambat, apakah penyebabnya malas atau ada sesuatu yang sama-sama mereka alami? || Satu orang dan sekelompok orang di depan kampung || sky(#eaf5ff,#ffffff) + ground(180,#d9caa2) + house(60,182,.7) + person(135,184,.85,#2563c9) + person(230,184,.8,#0f766e) + person(272,184,.8,#e0405a) + person(314,184,.8,#c2410c) + person(356,184,.8,#6d28d9) + txt(135,68,"1 orang",15,#14306e) + txt(293,68,"17 orang",15,#b91c1c) + txt(200,40,"masalah siapa?",22,#14306e) + txt(200,215,"pribadi atau sosial",14,#c2410c)
+lead: Hal yang tampak sebagai nasib satu orang sering berakar pada keadaan banyak orang.
+sec: Pengertian masalah sosial || Ketidaksesuaian antara harapan masyarakat dan kenyataan yang merugikan banyak orang. || harapan ≠ kenyataan → masalah
+sec: Masalah pribadi dan masalah sosial || Masalah pribadi diatasi oleh orangnya, masalah sosial memerlukan tindakan bersama. || 1 penganggur atau 17 penganggur
+sec: Empat tanda || Dialami banyak orang, merugikan, bertentangan dengan nilai, dan dapat diubah bersama. || periksa keempatnya
+sec: Manifes dan laten || Masalah manifes tampak dan diakui, masalah laten tersembunyi atau dianggap biasa. || sampah tampak, kekerasan rumah tersembunyi
+lkpd: Peta Masalah Kampungku || 80 menit || Amati lingkungan sekitar dari catatan tugas. Uji setiap keadaan dengan empat tanda masalah sosial, lalu tentukan tiga yang paling mendesak. ;; Tabel pengujian: || Menguji keadaan di lingkungan || Keadaan;Dialami banyak orang;Merugikan;Bertentangan dengan nilai;Dapat diubah bersama;Kesimpulan / Sampah di selokan;…;…;…;…;… / Balapan motor malam;…;…;…;…;… / Listrik padam satu rumah;…;…;…;…;… / Pilihan kelompok;…;…;…;…;…
+proj: Galeri Foto “Yang Kami Anggap Biasa” || Kelompok (3–4 orang) || Masalah apa di sekitar kita yang sudah dianggap biasa? || Lima foto lingkungan tanpa menampilkan wajah orang, disertai penjelasan sosiologis singkat. || Tentukan lokasi yang aman. ;; Ambil foto tanpa wajah atau dengan izin. ;; Uji dengan empat tanda. ;; Tulis penjelasan 50 kata per foto. ;; Pamerkan dan kumpulkan tanggapan. || “Lihat lagi yang selama ini kita lewati.”
+game: Roket Sosiolog || 🔎 || rocket || Luncurkan roket dengan membedakan masalah pribadi, sosial, tampak, dan tersembunyi. || Pribadi atau sosial ;; Tanda masalah sosial ;; Manifes dan laten
+g1: Seorang anak sakit gigi termasuk masalah … || pribadi || sosial || negara
+g1: Separuh desa kekurangan air bersih termasuk masalah … || sosial || pribadi || alam semata
+g1: Banyak remaja putus sekolah termasuk masalah … || sosial || pribadi || olahraga
+g1: Lupa membawa buku termasuk masalah … || pribadi || sosial || hukum
+g1: Pengangguran pemuda satu kecamatan termasuk masalah … || sosial || pribadi || cuaca
+g2: Masalah sosial selalu dialami … || banyak orang || satu orang || benda mati
+g2: Masalah sosial bertentangan dengan … || nilai dan norma || hukum fisika || musim
+g2: Masalah sosial memerlukan tindakan … || bersama || diam || rahasia
+g2: Tokoh imajinasi sosiologis adalah … || C. Wright Mills || Darwin || Einstein
+g2: Akibat masalah sosial bersifat … || merugikan || menguntungkan semua || netral
+g3: Masalah yang tampak dan diakui disebut … || manifes || laten || pribadi
+g3: Masalah yang tersembunyi disebut … || laten || manifes || resmi
+g3: Kekerasan rumah yang tidak dilaporkan termasuk masalah … || laten || manifes || alam
+g3: Kemacetan setiap pagi termasuk masalah … || manifes || laten || gaib
+g3: Masalah laten perlu … || dibicarakan dengan aman || disembunyikan || ditertawakan
+info: Masalah Sosial || 👥:Banyak orang:bukan hanya satu ;; ⚠️:Merugikan:hidup terganggu ;; ⚖️:Nilai:bertentangan dengan harapan ;; 🤝:Bersama:dapat diubah dengan kerja sama || Dari nasib satu orang ke keadaan bersama
+flow: Menguji Masalah Sosial || io:Input: satu keadaan yang mengganggu ;; p:Hitung siapa saja yang mengalaminya ;; d:Apakah dialami banyak orang dan merugikan?|Termasuk masalah pribadi ;; p:Periksa nilai yang dilanggar ;; p:Cari kemungkinan tindakan bersama ;; io:Output: masalah sosial yang jelas
+## 2
+meta: sem=1 | el=1 | emoji=🌳 | model=PBL | mode=read | tp=F.1.2
+title: Akar dan Teori Masalah Sosial
+desc: Menganalisis faktor penyebab masalah sosial dengan sudut pandang fungsionalisme, konflik, dan interaksionisme simbolik.
+tt: Kasus – tiga jawaban untuk satu pertanyaan
+mt: Mengapa Sinta Berhenti Sekolah?
+text: Sinta berhenti sekolah di kelas X. Wali kelasnya mengumpulkan tiga pendapat.¶Orang pertama berkata, “Keluarga dan sekolah tidak lagi menjalankan tugasnya dengan baik.” Pandangan ini disebut [[fungsionalisme]]. Masyarakat dilihat seperti tubuh: jika satu bagian terganggu, bagian lain ikut sakit.¶Orang kedua berkata, “Ongkos perahu Rp20.000 sehari terlalu mahal bagi keluarganya, sedangkan anak dari keluarga mampu diantar mobil.” Pandangan ini disebut teori [[konflik]]. Masalah muncul karena sumber daya dibagi tidak adil.¶Orang ketiga berkata, “Sejak dipanggil si bodoh, ia percaya dirinya memang bodoh.” Pandangan ini disebut interaksionisme simbolik. Cap atau [[label]] yang diberikan orang membentuk cara seseorang melihat dirinya.¶Ketiganya dapat benar bersamaan. Satu masalah biasanya memiliki akar ekonomi, budaya, psikologis, dan lingkungan. Mengobati satu akar saja sering tidak cukup.
+focus: Fungsionalisme = sudut pandang yang melihat masyarakat sebagai bagian-bagian yang saling bergantung ;; Teori konflik = sudut pandang yang melihat masalah sebagai akibat ketidakadilan kekuasaan dan sumber daya ;; Pelabelan = pemberian cap yang memengaruhi cara seseorang memandang dirinya
+fex: Sekolah yang tutup membuat orang tua sulit bekerja ;; Anak pulau jauh menanggung ongkos sekolah lebih besar ;; Murid yang dicap nakal akhirnya bertindak nakal
+quiz: “Lembaga keluarga dan sekolah tidak berfungsi” adalah penjelasan … || fungsionalisme || teori konflik || interaksionisme simbolik || teori kuantitas uang || Bagian masyarakat terganggu.
+quiz: Teori konflik menekankan … || ketimpangan kekuasaan dan sumber daya || keseimbangan tubuh manusia || arti gerak tubuh saja || jumlah penduduk || Siapa memiliki apa menjadi pertanyaan utamanya.
+quiz: Anak yang dicap pencuri lalu dijauhi dan benar-benar mencuri dapat dijelaskan dengan teori … || pelabelan || fungsional || permintaan || modernisasi || Cap membentuk tindakan.
+quiz: Tokoh yang berpengaruh pada teori konflik adalah … || Karl Marx || Emile Durkheim || G. H. Mead || Talcott Parsons || Marx melihat pertentangan kelas.
+quiz: Mengapa satu masalah sosial perlu dilihat dari beberapa teori? || karena penyebabnya biasanya lebih dari satu || agar jawabannya rumit || karena teori pasti salah || agar tidak perlu data || Setiap teori menyoroti sisi yang berbeda.
+task: Pilih satu masalah dari peta kampungmu. Tulis tiga penjelasan dari tiga teori, masing-masing dua kalimat.
+disc: Ada yang berkata orang miskin karena malas. Teori mana yang mendukung dan mana yang membantahnya? Data apa yang diperlukan?
+pem: Pohon layu karena akarnya kering, tanahnya buruk, dan daunnya dimakan ulat. Jika hanya ulatnya dibuang, apakah pohon itu pulih? || Pohon dengan akar yang diberi nama || sky(#eafbf0,#ffffff) + ground(150,#c9a97a) + txt(200,118,"🌳",66) + txt(80,178,"ekonomi",16,#14306e) + txt(165,195,"budaya",16,#14306e) + txt(245,195,"label",16,#14306e) + txt(325,178,"aturan",16,#14306e) + txt(200,35,"putus sekolah",20,#b91c1c) + txt(200,222,"akarnya lebih dari satu",13,#0f766e)
+lead: Teori adalah kacamata. Kacamata yang berbeda memperlihatkan akar yang berbeda.
+sec: Faktor penyebab || Ekonomi, budaya, psikologis, biologis, dan lingkungan dapat bekerja bersamaan. || jarang hanya satu sebab
+sec: Fungsionalisme || Masyarakat tersusun atas lembaga yang saling bergantung. Masalah muncul saat fungsi terganggu. || Durkheim dan Parsons
+sec: Teori konflik || Masalah berakar pada pembagian kekuasaan dan sumber daya yang tidak adil. || Marx dan Dahrendorf
+sec: Interaksionisme simbolik || Makna, bahasa, dan label dalam pergaulan sehari-hari membentuk perilaku. || Mead dan Becker
+lkpd: Pohon Masalah || 80 menit || Pilih satu masalah. Tulis masalah pada batang, penyebab pada akar, dan akibat pada cabang. Tandai setiap akar dengan teori yang menjelaskannya. ;; Tabel bantu: || Akar masalah menurut tiga teori || Teori;Penyebab yang disorot;Bukti dari lingkungan;Tindakan yang disarankan / Fungsionalisme;…;…;… / Teori konflik;…;…;… / Interaksionisme simbolik;…;…;…
+proj: Satu Berita, Tiga Kacamata || Kelompok (3 orang) || Bagaimana satu berita berubah maknanya jika dilihat dari tiga teori? || Tiga ulasan pendek atas satu berita dan satu kesimpulan bersama. || Pilih berita dari media yang jelas. ;; Bagi tiga teori kepada anggota. ;; Tulis ulasan masing-masing. ;; Bandingkan dan cari titik temu. ;; Bacakan di kelas. || “Ganti kacamatamu, temukan akarnya.”
+game: Duel Teori || 🌳 || duel || Adu cepat mencocokkan penjelasan dengan teori dan tokohnya. || Tiga teori ;; Tokoh dan istilah ;; Sebab dan tindakan
+g1: Masyarakat seperti tubuh adalah pandangan … || fungsionalisme || konflik || simbolik
+g1: Ketimpangan sumber daya disorot oleh … || teori konflik || fungsionalisme || simbolik
+g1: Cap dan makna disorot oleh … || interaksionisme simbolik || konflik || fungsionalisme
+g1: Lembaga yang gagal menjalankan tugas dijelaskan oleh … || fungsionalisme || simbolik || pasar
+g1: Pertentangan kelas dijelaskan oleh … || teori konflik || simbolik || fungsionalisme
+g2: Tokoh fungsionalisme adalah … || Durkheim || Marx || Becker
+g2: Tokoh teori konflik adalah … || Marx || Mead || Parsons
+g2: Tokoh teori pelabelan adalah … || Becker || Durkheim || Marx
+g2: Gangguan pada fungsi lembaga disebut … || disfungsi || inflasi || mutasi
+g2: Keadaan norma yang kabur menurut Durkheim disebut … || anomi || anemia || amnesia
+g3: Putus sekolah karena ongkos perahu termasuk faktor … || ekonomi || biologis || cuaca
+g3: Anggapan sekolah tidak penting bagi perempuan termasuk faktor … || budaya || biologis || fisika
+g3: Trauma berkepanjangan termasuk faktor … || psikologis || ekonomi || politik
+g3: Tindakan untuk pelabelan adalah … || berhenti memberi cap dan memberi kesempatan || menambah cap || mengusir
+g3: Tindakan untuk ongkos yang mahal adalah … || bantuan angkutan sekolah || menambah PR || menutup sekolah
+info: Tiga Kacamata || ⚙️:Fungsionalisme:bagian yang terganggu ;; ⚖️:Konflik:sumber daya tidak adil ;; 🏷️:Simbolik:label membentuk diri ;; 🌳:Akar:biasanya lebih dari satu || Ganti kacamata, temukan akarnya
+flow: Mencari Akar Masalah || io:Input: satu masalah sosial ;; p:Tanyakan “mengapa” sampai lima kali ;; p:Kelompokkan jawabannya menurut teori ;; d:Apakah setiap akar memiliki bukti?|Cari data atau wawancara tambahan ;; p:Tentukan akar yang paling kuat ;; io:Output: pohon masalah
+## 3
+meta: sem=1 | el=1 | emoji=🧩 | model=PBL | mode=read | tp=F.1.3
+title: Ragam Masalah Sosial di Sekitar Kita
+desc: Menganalisis kemiskinan, kesenjangan, penyimpangan remaja, ketidakadilan gender, dan masalah lingkungan beserta dampaknya.
+tt: Kasus – satu hari di pulau
+mt: Lima Cerita dari Satu Dermaga
+text: Pagi hari di dermaga, lima cerita berjalan bersamaan. Seorang anak menjual kue sebelum sekolah. Seorang gadis tidak boleh kuliah, padahal nilainya lebih tinggi daripada kakak laki-lakinya. Dua remaja menghirup lem. Nelayan mengeluhkan plastik yang tersangkut di jaringnya. Seorang ibu pulang dari puskesmas karena dokternya hanya datang seminggu sekali.¶Kemiskinan, ketidakadilan [[gender]], penyalahgunaan zat, kerusakan lingkungan, dan kesenjangan layanan sering saling berhubungan. Keluarga miskin lebih sulit pindah dari daerah tercemar. Anak yang putus sekolah lebih rentan diajak melakukan [[penyimpangan]].¶Akibat masalah sosial tidak merata. Orang yang paling lemah biasanya menanggung paling berat. Kelompok seperti ini disebut kelompok [[rentan]].¶Karena itu pertanyaan sosiolog bukan hanya “apa masalahnya?”, tetapi juga “siapa yang paling dirugikan?” dan “siapa yang tidak terdengar suaranya?”
+focus: Kesenjangan sosial = perbedaan yang mencolok dalam kesempatan dan layanan antarkelompok ;; Ketidakadilan gender = perlakuan tidak adil karena seseorang laki-laki atau perempuan ;; Kelompok rentan = kelompok yang paling mudah dirugikan ketika masalah terjadi
+fex: Dokter di pulau hanya ada sekali seminggu ;; Anak perempuan dilarang kuliah karena jenis kelaminnya ;; Anak, lansia, penyandang disabilitas, dan keluarga miskin
+quiz: Anak perempuan diminta berhenti sekolah agar kakaknya dapat kuliah adalah contoh … || ketidakadilan gender || inflasi || akulturasi || mobilitas naik || Kesempatannya dibatasi karena jenis kelamin.
+quiz: Kelompok yang paling mudah dirugikan disebut kelompok … || rentan || elite || acuan || formal || Perlindungan mereka perlu diutamakan.
+quiz: Hubungan yang masuk akal antara kemiskinan dan putus sekolah adalah … || anak bekerja membantu keluarga sehingga sulit bersekolah || sekolah membuat orang miskin || kemiskinan menambah guru || keduanya tidak pernah berhubungan || Kebutuhan mendesak mengalahkan sekolah.
+quiz: Perundungan terhadap teman termasuk masalah karena … || melukai korban dan melanggar norma || membuat kelas ramai || disukai semua orang || hanya bercanda || Akibatnya nyata bagi korban.
+quiz: Pertanyaan yang membantu melihat keadilan suatu masalah adalah … || siapa yang paling dirugikan? || siapa yang paling lucu? || warnanya apa? || jam berapa sekarang? || Akibat masalah tidak merata.
+task: Pilih dua masalah sosial. Gambarkan hubungan sebab-akibat di antara keduanya dengan panah dan tulis siapa yang paling dirugikan.
+disc: Mengapa korban perundungan sering diam? Apa yang dapat dilakukan teman yang melihatnya?
+pem: Banjir masuk ke semua rumah, tetapi mengapa keluarga miskin membutuhkan waktu jauh lebih lama untuk pulih? || Dermaga dengan orang, perahu, dan sampah plastik || sky(#e6f4ff,#ffffff) + sea(150,#5fb3d4,#2b7fa6) + ground(188,#cdbf9d) + boat(300,165,.9) + person(80,192,.85,#e0405a) + person(140,192,.8,#0f766e) + txt(210,176,"🧴",22) + txt(238,168,"🛍️",22) + txt(200,40,"satu dermaga, lima masalah",19,#14306e) + txt(200,216,"siapa yang paling dirugikan?",14,#b91c1c)
+lead: Masalah sosial saling terhubung. Menarik satu benang sering menggerakkan yang lain.
+sec: Kemiskinan dan kesenjangan || Kemiskinan tentang kekurangan kebutuhan dasar, kesenjangan tentang perbedaan antarkelompok. || kurang dan tidak merata
+sec: Penyimpangan remaja || Tawuran, penyalahgunaan zat, dan perundungan muncul saat pengawasan dan ikatan sosial lemah. || ikatan kuat mencegah penyimpangan
+sec: Ketidakadilan gender || Pembatasan kesempatan, beban ganda, pelabelan, dan kekerasan karena jenis kelamin. || kesempatan harus sama
+sec: Masalah lingkungan || Sampah dan pencemaran berakar pada kebiasaan, aturan, dan kepentingan ekonomi. || lingkungan rusak, kelompok rentan menanggung
+lkpd: Jaring Masalah || 80 menit || Hubungkan lima masalah pada dermaga dengan panah sebab-akibat. Tulis kelompok yang paling dirugikan dan tindakan yang memutus paling banyak hubungan. ;; Tabel analisis: || Lima masalah di satu tempat || Masalah;Penyebab utama;Akibat;Kelompok yang paling dirugikan;Terhubung dengan / Anak bekerja;…;…;…;… / Ketidakadilan gender;…;…;…;… / Penyalahgunaan zat;…;…;…;… / Sampah laut;…;…;…;… / Layanan kesehatan jauh;…;…;…;…
+proj: Suara yang Jarang Terdengar || Kelompok (3–4 orang) || Bagaimana kelompok rentan di sekitar kita mengalami suatu masalah? || Cerita bergambar atau siniar lima menit dengan nama samaran dan izin narasumber. || Pilih satu kelompok rentan. ;; Minta izin dan siapkan pertanyaan yang sopan. ;; Dengarkan ceritanya. ;; Samarkan identitas. ;; Buat karya dan sampaikan usul perbaikan. || “Dengarkan yang paling pelan suaranya.”
+game: Kabur dari Lingkaran Masalah || 🧩 || escape || Buka pintu dengan mengenali jenis masalah, kelompok rentan, dan hubungannya. || Jenis masalah ;; Kelompok rentan dan dampak ;; Hubungan antarmasalah
+g1: Pendapatan di bawah kebutuhan dasar disebut … || kemiskinan || kesenjangan || polusi
+g1: Perbedaan layanan kota dan pulau disebut … || kesenjangan || akulturasi || migrasi
+g1: Mengejek teman berulang kali disebut … || perundungan || diskusi || kompetisi
+g1: Upah perempuan lebih kecil untuk pekerjaan sama termasuk … || ketidakadilan gender || prestasi || inflasi
+g1: Limbah pabrik di sungai termasuk masalah … || lingkungan || keluarga || bahasa
+g2: Kelompok rentan saat bencana adalah … || lansia dan balita || atlet || pejabat
+g2: Dampak perundungan bagi korban adalah … || cemas dan menarik diri || makin percaya diri || naik kelas
+g2: Bekerja di luar dan mengurus semua pekerjaan rumah disebut beban … || ganda || ringan || pajak
+g2: Yang paling jauh dari layanan biasanya warga … || pulau terluar || pusat kota || ibu kota negara
+g2: Korban perundungan sebaiknya … || ditemani dan dibantu melapor || dijauhi || disuruh diam
+g3: Putus sekolah dapat menyebabkan … || sulit memperoleh pekerjaan layak || gaji tinggi || penyakit hilang
+g3: Pencemaran laut mengurangi … || tangkapan nelayan || jumlah plastik || ombak
+g3: Pengawasan orang tua yang lemah dapat menambah … || penyimpangan || prestasi || tabungan
+g3: Pendidikan yang merata membantu mengurangi … || kesenjangan || ozon || ikan
+g3: Memutus satu akar masalah dapat … || mengurangi masalah lain || menambah semua masalah || tidak berpengaruh
+info: Ragam Masalah || 🍚:Kemiskinan:kebutuhan dasar kurang ;; 🏝️:Kesenjangan:layanan tidak merata ;; 🚻:Gender:kesempatan dibatasi ;; 🌊:Lingkungan:rusak dan merugikan || Tanyakan siapa yang paling dirugikan
+flow: Menganalisis Dampak Masalah || io:Input: satu masalah sosial ;; p:Tentukan jenisnya ;; p:Daftar akibatnya bagi setiap kelompok ;; d:Apakah ada kelompok yang menanggung lebih berat?|Akibatnya merata, lanjut ke penyebab ;; p:Tandai kelompok rentan ;; io:Output: analisis dampak yang adil
+## 4
+meta: sem=1 | el=1 | emoji=📋 | model=DL | mode=read | tp=F.1.4
+title: Meneliti Masalah Sosial
+desc: Merancang penelitian sederhana, mengumpulkan dan memeriksa data, serta menyajikan hasil kajian masalah sosial.
+tt: Penemuan – dari dugaan ke data
+mt: “Kayaknya” Belum Cukup
+text: “Kayaknya anak-anak di sini jarang membaca karena malas,” kata Fahmi. Gurunya bertanya, “Kayaknya menurut siapa?”¶Fahmi mulai meneliti. Ia membuat rumusan [[masalah]]: mengapa murid kelas XI jarang membaca buku di luar pelajaran? Ia menyebar [[angket]] kepada 60 murid dan mewawancarai 5 orang.¶Hasilnya mengejutkan. Sebanyak 45 murid ingin membaca, tetapi 38 di antaranya tidak memiliki buku yang menarik di rumah. Perpustakaan tutup sebelum mereka pulang. Dugaan “malas” ternyata lemah.¶Penelitian memberi langkah agar kita tidak tertipu dugaan sendiri: rumuskan pertanyaan, baca hasil penelitian lain, pilih cara, kumpulkan data, analisis, simpulkan, dan laporkan.¶Data harus diperiksa. Bandingkan beberapa sumber, yang disebut [[triangulasi]]. Peneliti juga wajib meminta izin, menjaga nama narasumber, dan melaporkan hasil apa adanya.
+focus: Rumusan masalah = pertanyaan yang jelas dan dapat dijawab dengan data ;; Triangulasi = memeriksa data dengan membandingkan beberapa sumber atau cara ;; Etika penelitian = aturan meminta izin, menjaga rahasia, dan melaporkan dengan jujur
+fex: Mengapa murid kelas XI jarang membaca? ;; Angket dicocokkan dengan wawancara dan pengamatan perpustakaan ;; Nama narasumber diganti dengan inisial
+quiz: Rumusan masalah yang baik adalah … || Apa alasan murid kelas XI jarang ke perpustakaan? || Perpustakaan || Murid harus rajin || Buku itu penting || Jelas dan dapat dijawab dengan data.
+quiz: Cara yang tepat untuk mengetahui pendapat 200 orang dengan cepat adalah … || angket || wawancara mendalam || pengamatan satu orang || menebak || Angket menjangkau banyak orang.
+quiz: Untuk memahami pengalaman seseorang secara mendalam, peneliti memakai … || wawancara || sensus barang || penggaris || kalkulator || Wawancara memberi cerita dan alasan.
+quiz: Membandingkan hasil angket dengan pengamatan disebut … || triangulasi || plagiarisme || manipulasi || spekulasi || Data diperiksa dari beberapa arah.
+quiz: Tindakan yang melanggar etika penelitian adalah … || menyebutkan nama korban tanpa izin || meminta persetujuan || menyimpan data dengan aman || melaporkan hasil apa adanya || Identitas harus dilindungi.
+task: Ubah satu dugaan yang sering kamu dengar menjadi rumusan masalah. Tulis data yang diperlukan dan cara mendapatkannya.
+disc: Hasil penelitianmu ternyata berlawanan dengan dugaanmu. Apa yang sebaiknya dilakukan dan mengapa?
+pem: Jika kamu hanya bertanya kepada teman dekatmu, dapatkah kamu menyimpulkan pendapat seluruh sekolah? || Murid dengan papan angket dan grafik sederhana || sky(#f3f0ff,#ffffff) + ground(180,#d8ccae) + person(90,184,.95,#2563c9) + txt(150,140,"📋",44) + txt(250,140,"📊",52) + txt(335,140,"🎤",42) + txt(200,40,"dugaan atau data?",22,#14306e) + txt(200,215,"tanya · amati · periksa",14,#0f766e)
+lead: Peneliti yang baik berani menemukan bahwa dugaannya salah.
+sec: Langkah penelitian || Rumusan masalah, kajian pustaka, metode, pengumpulan data, analisis, kesimpulan, laporan. || pertanyaan → data → jawaban
+sec: Kuantitatif dan kualitatif || Kuantitatif menghitung dan membandingkan. Kualitatif menggali makna dan pengalaman. || angket dan wawancara
+sec: Sampel dan data || Sampel harus mewakili populasi. Data primer dikumpulkan sendiri, data sekunder dari sumber lain. || acak lebih adil daripada teman dekat
+sec: Memeriksa dan melaporkan || Lakukan triangulasi, sebutkan sumber, akui keterbatasan, dan jaga etika. || jujur pada data
+lkpd: Rancangan Penelitian Mini || 80 menit || Pilih satu masalah sosial di sekolah. Lengkapi rancangan, buat 5 pertanyaan angket dan 3 pertanyaan wawancara, lalu uji coba kepada kelompok lain. ;; Tabel rancangan: || Rancangan penelitian kelompok || Bagian;Isi rancangan / Rumusan masalah;… / Alasan penting;… / Populasi dan sampel;… / Cara mengumpulkan data;… / Cara memeriksa data;… / Risiko dan etika;…
+proj: Laporan Penelitian Mini || Kelompok (3–4 orang) || Apa jawaban berdasarkan data atas satu masalah sosial di sekolah kita? || Laporan 3–5 halaman dengan tabel, grafik, kutipan narasumber, dan saran. || Sepakati rumusan masalah. ;; Minta izin dan sebarkan angket. ;; Lakukan wawancara. ;; Olah dan periksa data. ;; Tulis laporan dan sampaikan kepada sekolah. || “Dari kayaknya menjadi datanya.”
+game: Roket Peneliti || 📋 || rocket || Luncurkan roket dengan memilih rumusan, metode, dan etika penelitian yang tepat. || Rumusan dan langkah ;; Metode dan data ;; Pemeriksaan dan etika
+g1: Langkah pertama penelitian adalah … || merumuskan masalah || menulis kesimpulan || mencetak laporan
+g1: Dugaan sementara disebut … || hipotesis || kesimpulan || sampel
+g1: Membaca penelitian terdahulu disebut kajian … || pustaka || alam || suara
+g1: Bagian yang menjawab rumusan masalah adalah … || kesimpulan || sampul || daftar isi
+g1: Judul penelitian sebaiknya … || jelas dan khusus || sangat umum || lucu saja
+g2: Seluruh orang yang diteliti disebut … || populasi || sampel || responden palsu
+g2: Sebagian yang mewakili populasi disebut … || sampel || sensus || teori
+g2: Data yang dikumpulkan sendiri disebut data … || primer || sekunder || palsu
+g2: Data dari BPS yang dipakai peneliti lain disebut data … || sekunder || primer || lisan
+g2: Mengamati langsung di tempat disebut … || observasi || angket || kutipan
+g3: Mengaku tulisan orang lain sebagai milik sendiri disebut … || plagiarisme || triangulasi || observasi
+g3: Sebelum wawancara, peneliti meminta … || izin || bayaran || tanda jadi
+g3: Nama korban dalam laporan sebaiknya … || disamarkan || ditulis lengkap || diumumkan
+g3: Sampel hanya teman dekat membuat hasil … || tidak mewakili || sangat tepat || pasti benar
+g3: Data yang berlawanan dengan dugaan harus … || dilaporkan apa adanya || dibuang || diubah
+info: Meneliti Masalah || ❓:Rumusan:jelas dan dapat dijawab ;; 📋:Data:angket, wawancara, observasi ;; 🔁:Periksa:bandingkan beberapa sumber ;; 🛡️:Etika:izin, rahasia, jujur || Dari kayaknya menjadi datanya
+flow: Meneliti dengan Benar || io:Input: satu dugaan ;; p:Ubah menjadi rumusan masalah ;; p:Pilih sampel dan cara mengumpulkan data ;; p:Kumpulkan data dengan izin ;; d:Apakah data dari beberapa sumber sejalan?|Kumpulkan data tambahan ;; io:Output: kesimpulan yang jujur
+## 5
+meta: sem=1 | el=2 | emoji=🌱 | model=PBL | mode=read | tp=F.2.1
+title: Pemberdayaan Masyarakat
+desc: Menjelaskan pengertian, prinsip, dan tahap pemberdayaan serta membandingkannya dengan bantuan sesaat.
+tt: Kasus – mesin yang berkarat
+mt: Mengapa Bantuan Itu Tidak Dipakai?
+text: Tiga tahun lalu Kampung Teluk menerima lima mesin pengering ikan. Kini semuanya berkarat di gudang. Warga berkata, “Kami tidak pernah ditanya. Kami terbiasa menjual ikan asap, bukan ikan kering.”¶Di kampung sebelah tidak ada mesin. Ibu-ibu berkumpul, mendata keahlian mereka, lalu membuat abon dan ikan asap kemasan. Seorang penyuluh melatih mereka mencatat keuangan. Setelah setahun, 30 keluarga memperoleh tambahan pendapatan.¶Kampung kedua mengalami [[pemberdayaan]], yaitu proses menguatkan kemampuan warga agar dapat mengatasi masalahnya sendiri. Warga menjadi [[pelaku]], bukan penerima.¶Prinsipnya ada empat: kesetaraan, partisipasi, keswadayaan, dan [[keberlanjutan]]. Tahapnya dimulai dari menyadarkan, melatih kemampuan, lalu memberi kesempatan dan kekuasaan untuk mengambil keputusan.¶Bantuan darurat tetap diperlukan saat bencana. Namun, bantuan yang terus-menerus tanpa menguatkan warga dapat menimbulkan ketergantungan.
+focus: Pemberdayaan = proses menguatkan kemampuan warga agar mampu mengatasi masalahnya sendiri ;; Partisipasi = keterlibatan warga sejak perencanaan sampai penilaian ;; Keswadayaan = kemampuan memakai kekuatan dan sumber daya sendiri
+fex: Ibu-ibu belajar mengolah dan menjual ikan ;; Warga ikut menentukan alat yang dibeli ;; Kampung memakai keahlian mengasap ikan yang sudah dimiliki
+quiz: Perbedaan utama pemberdayaan dan pemberian bantuan sesaat adalah … || warga menjadi pelaku dan kemampuannya bertambah || bantuannya lebih mahal || tidak memerlukan warga || hanya untuk kota || Tujuannya kemandirian.
+quiz: Mesin pengering tidak dipakai karena program melanggar prinsip … || partisipasi || kecepatan || kerahasiaan || persaingan || Warga tidak dilibatkan sejak awal.
+quiz: Urutan tahap pemberdayaan yang tepat adalah … || penyadaran, pengembangan kemampuan, pemberian kesempatan || pemberian uang, penutupan, penyadaran || penilaian, penyadaran, pemberian uang || penutupan, pelatihan, penyadaran || Kesadaran menjadi langkah awal.
+quiz: Tanda program berkelanjutan adalah … || tetap berjalan setelah pendamping pergi || berhenti saat dana habis || hanya ramai saat peresmian || bergantung pada satu orang || Warga mampu meneruskan.
+quiz: Memulai dari kekuatan yang dimiliki warga disebut pendekatan berbasis … || aset || belas kasihan || paksaan || hukuman || Keahlian dan sumber daya menjadi modal.
+task: Daftar lima kekuatan yang dimiliki lingkunganmu: orang, keahlian, tempat, organisasi, dan alam. Tulis satu kegiatan yang dapat dibuat darinya.
+disc: Kapan bantuan langsung diperlukan dan kapan sebaiknya diganti pemberdayaan? Beri contoh dari Maluku Utara.
+pem: Mana yang lebih menolong: memberi ikan, memberi kail, mengajari memancing, atau menjaga laut agar ikannya tetap ada? || Ibu-ibu mengolah ikan bersama || sky(#fff4e3,#ffffff) + ground(180,#d9caa2) + stall(80,182,.8) + person(170,184,.85,#e0405a) + person(215,184,.85,#0f766e) + person(260,184,.85,#6d28d9) + fish(330,150,1,#5fa8c9) + txt(330,115,"abon",15,#c2410c) + txt(200,40,"pelaku, bukan penerima",20,#14306e) + txt(200,215,"sadar · mampu · mandiri",14,#0f766e)
+lead: Pemberdayaan bertanya “apa yang kalian miliki?”, bukan hanya “apa yang kalian butuhkan?”
+sec: Pengertian dan tujuan || Menguatkan warga agar mandiri dalam mengambil keputusan dan mengatasi masalah. || dari penerima menjadi pelaku
+sec: Prinsip || Kesetaraan, partisipasi, keswadayaan, dan keberlanjutan. || warga terlibat dari awal sampai akhir
+sec: Tahap || Penyadaran, pengembangan kemampuan, pemberian kesempatan dan kekuasaan. || sadar → mampu → berdaya
+sec: Pihak yang terlibat || Warga sebagai pelaku utama, didukung pemerintah, kampus, usaha, dan organisasi. || pendamping mendukung, tidak mengatur
+lkpd: Mengapa Program Ini Gagal? || 80 menit || Bandingkan Kampung Teluk dan kampung sebelah. Tentukan prinsip yang dilanggar atau dipakai, lalu perbaiki program Kampung Teluk. ;; Tabel perbandingan: || Dua program di dua kampung || Prinsip;Kampung Teluk;Kampung sebelah;Perbaikan untuk Kampung Teluk / Kesetaraan;…;…;… / Partisipasi;…;…;… / Keswadayaan;…;…;… / Keberlanjutan;…;…;…
+proj: Peta Kekuatan Kampung || Kelompok (4 orang) || Kekuatan apa yang dimiliki kampung kita untuk mengatasi satu masalah? || Peta aset kampung dan satu usul kegiatan yang memakai aset itu. || Pilih satu kampung atau RT. ;; Wawancarai lima warga. ;; Petakan orang, keahlian, tempat, dan organisasi. ;; Cocokkan dengan satu masalah. ;; Usulkan kegiatan kepada warga. || “Mulai dari yang kita punya.”
+game: Duel Pemberdayaan || 🌱 || duel || Adu cepat mengenali prinsip, tahap, dan contoh pemberdayaan. || Bantuan atau pemberdayaan ;; Prinsip dan tahap ;; Pelaku dan aset
+g1: Membagi nasi bungkus saat banjir termasuk … || bantuan darurat || pemberdayaan || investasi
+g1: Melatih warga membuat pupuk termasuk … || pemberdayaan || hukuman || hiburan
+g1: Memberi mesin tanpa pelatihan berisiko … || tidak terpakai || pasti berhasil || gratis selamanya
+g1: Kelompok tani mengelola bibit sendiri termasuk … || pemberdayaan || bantuan sesaat || larangan
+g1: Bantuan terus-menerus tanpa penguatan menimbulkan … || ketergantungan || kemandirian || inovasi
+g2: Warga ikut merencanakan disebut … || partisipasi || kompetisi || mobilisasi
+g2: Warga dan pendamping sejajar disebut … || kesetaraan || hierarki || persaingan
+g2: Program terus berjalan disebut … || keberlanjutan || pembatalan || peresmian
+g2: Tahap membuat warga menyadari masalahnya disebut … || penyadaran || penutupan || evaluasi
+g2: Memakai sumber daya sendiri disebut … || keswadayaan || utang || impor
+g3: Pelaku utama pemberdayaan adalah … || warga || pendamping || wartawan
+g3: Keahlian menenun termasuk aset … || manusia || alam || utang
+g3: Mata air termasuk aset … || alam || organisasi || utang
+g3: Karang taruna termasuk aset … || organisasi || alam || pribadi
+g3: Peran pendamping adalah … || mendukung dan melatih || memerintah || mengambil hasil
+info: Pemberdayaan || 💡:Sadar:warga mengenali masalah dan kekuatannya ;; 🛠️:Mampu:keterampilan bertambah ;; 🗳️:Berdaya:warga mengambil keputusan ;; ♻️:Berlanjut:tetap hidup tanpa pendamping || Mulai dari yang kita punya
+flow: Menilai Program Pemberdayaan || io:Input: satu program ;; p:Periksa siapa yang merencanakannya ;; d:Apakah warga terlibat sejak awal?|Ulangi dengan musyawarah warga ;; p:Periksa pelatihan dan sumber dayanya ;; p:Periksa siapa yang meneruskan ;; io:Output: penilaian dan perbaikan
+## 6
+meta: sem=1 | el=2 | emoji=🛠️ | model=PjBL | mode=project | tp=F.2.2
+title: Aksi Memecahkan Masalah Sosial
+desc: Merancang, menjalankan, dan mengevaluasi aksi pemberdayaan sederhana untuk satu masalah sosial di sekolah atau kampung.
+tt: Proyek – aksi kecil yang terukur
+mt: Tiga Puluh Hari Mengubah Selokan
+text: Selokan di samping sekolah selalu tersumbat. Setiap tahun ada kerja bakti, dan setiap tahun sampahnya kembali.¶Kali ini OSIS bertanya kepada pedagang dan warga. Ternyata tempat sampah terdekat berjarak 80 meter dan diangkut seminggu sekali. Masalahnya bukan hanya [[kebiasaan]], tetapi juga fasilitas.¶Mereka menyusun rencana: dua tempat sampah baru dari drum bekas, jadwal angkut bersama pedagang, dan papan pengingat buatan murid. Mereka menghitung sampah di selokan sebelum dan sesudah aksi. Dalam 30 hari jumlahnya turun dari 12 karung menjadi [[3 karung]].¶Aksi yang baik memiliki tujuan yang jelas, pembagian [[tugas]], biaya yang masuk akal, dan ukuran keberhasilan. Yang lebih penting, orang yang terkena masalah ikut memutuskan.¶Pada proyek ini kelompokmu akan memilih satu masalah dari penelitian mini, merancang aksi bersama warga yang terkait, menjalankannya, dan melaporkan hasilnya dengan jujur.
+focus: Tujuan terukur = sasaran yang memuat jumlah dan waktu ;; Pemangku kepentingan = semua pihak yang terkena atau memengaruhi masalah ;; Evaluasi = membandingkan hasil dengan tujuan dan mencari perbaikannya
+fex: Sampah turun dari 12 karung menjadi 3 karung dalam 30 hari ;; Pedagang, warga, murid, dan petugas kebersihan ;; OSIS memeriksa selokan setiap Jumat
+quiz: Tujuan aksi yang paling terukur adalah … || mengurangi sampah selokan dari 12 menjadi 4 karung dalam sebulan || membuat sekolah lebih baik || agar semua senang || menjadi terkenal || Memuat jumlah dan waktu.
+quiz: Pedagang perlu dilibatkan dalam aksi selokan karena … || mereka terkena dan ikut memengaruhi masalahnya || mereka harus dihukum || mereka tidak peduli || dagangannya enak || Pedagang adalah pemangku kepentingan.
+quiz: Data sebelum aksi diperlukan untuk … || membandingkan perubahan || memperpanjang laporan || menyalahkan warga || mengisi waktu || Tanpa data awal, hasil sulit dinilai.
+quiz: Jika hasil aksi tidak sesuai harapan, tim sebaiknya … || mencari sebabnya dan memperbaiki rencana || mengubah angkanya || menyalahkan warga || berhenti tanpa laporan || Evaluasi menghasilkan perbaikan.
+quiz: Tanda aksi akan berlanjut adalah … || ada warga dan pedagang yang meneruskan jadwalnya || fotonya diunggah || spanduknya besar || timnya lulus sekolah || Tanggung jawabnya sudah berpindah.
+task: Wawancarai tiga orang yang terkena satu masalah. Tanyakan apa yang sudah mereka coba dan mengapa belum berhasil.
+disc: Sebuah kelompok ingin melarang pedagang berjualan agar selokan bersih. Apakah itu penyelesaian yang adil? Apa pilihan lainnya?
+pem: Kerja bakti setahun sekali atau kebiasaan kecil setiap hari, mana yang lebih mengubah selokanmu? || Murid dan pedagang memasang tempat sampah || sky(#eafbf0,#ffffff) + ground(180,#cdbf9d) + stall(75,182,.8) + person(165,184,.85,#2563c9) + person(215,184,.85,#e0405a) + txt(285,158,"🗑️",44) + txt(350,110,"12 → 3",20,#0f766e) + txt(350,132,"karung",14,#14306e) + txt(200,40,"aksi kecil, hasil terukur",20,#14306e) + txt(200,215,"rancang · jalankan · evaluasi",14,#c2410c)
+lead: Perubahan sosial dimulai ketika orang yang terkena masalah ikut merancang jawabannya.
+sec: Memilih masalah || Pilih yang penting, dapat dijangkau, dan didukung data penelitian mini. || penting + mungkin + ada datanya
+sec: Merancang aksi || Tulis tujuan terukur, pihak yang terlibat, langkah, jadwal, biaya, dan risikonya. || siapa, apa, kapan, berapa
+sec: Menjalankan bersama || Libatkan pihak yang terkena, bagi tugas, dan catat setiap kegiatan. || catat, jangan mengandalkan ingatan
+sec: Mengevaluasi || Bandingkan data sebelum dan sesudah, tanyakan pendapat warga, lalu perbaiki. || (12 − 3)/12 = 75% berkurang
+lkpd: Lembar Rancangan Aksi || 80 menit dan pelaksanaan 2–4 minggu || Lengkapi rancangan aksi kelompok. Minta pendapat minimal tiga orang yang terkait, perbaiki, lalu jalankan dan catat hasilnya. ;; Tabel rancangan: || Rancangan aksi kelompok || Bagian;Isi / Masalah dan data awal;… / Tujuan terukur;… / Pihak yang terlibat;… / Langkah dan jadwal;… / Biaya dan sumbernya;… / Ukuran keberhasilan;… / Siapa yang meneruskan;…
+proj: Aksi 30 Hari || Kelompok (4–5 orang) || Bagaimana memecahkan satu masalah sosial kecil bersama orang yang mengalaminya? || Laporan aksi berisi data sebelum dan sesudah, dokumentasi berizin, evaluasi, dan rencana lanjutan. || Tetapkan masalah dan tujuan. ;; Musyawarah dengan pihak terkait. ;; Jalankan aksi dan catat datanya. ;; Evaluasi bersama. ;; Presentasikan dan serahkan rencana lanjutan. || “Kecil, bersama, dan terukur.”
+game: Duel Aksi || 🛠️ || duel || Adu cepat memilih tujuan, langkah, dan ukuran aksi yang tepat. || Tujuan dan data ;; Pihak dan langkah ;; Evaluasi
+g1: Tujuan yang terukur memuat … || jumlah dan waktu || harapan saja || pujian
+g1: Data sebelum aksi disebut data … || awal || palsu || rahasia negara
+g1: Dari 20 murid terlambat menjadi 5, penurunannya … || 15 || 25 || 5
+g1: Dari 40 ke 10 berarti turun … || 75% || 30% || 25%
+g1: Masalah yang dipilih sebaiknya … || penting dan terjangkau || mustahil || tidak jelas
+g2: Orang yang terkena masalah harus … || dilibatkan || diabaikan || dihukum
+g2: Pembagian tugas mencegah … || pekerjaan menumpuk || kerja sama || hasil
+g2: Izin diperlukan sebelum … || memakai tempat umum || berpikir || membaca buku
+g2: Biaya aksi harus … || dicatat terbuka || dirahasiakan || ditebak
+g2: Risiko aksi sebaiknya … || diperkirakan sejak awal || diabaikan || ditertawakan
+g3: Membandingkan hasil dengan tujuan disebut … || evaluasi || dekorasi || promosi
+g3: Hasil yang gagal harus … || dilaporkan jujur || disembunyikan || diubah
+g3: Pendapat warga setelah aksi dikumpulkan lewat … || wawancara || tebakan || undian
+g3: Aksi berlanjut jika ada … || penanggung jawab setempat || spanduk || hadiah
+g3: Setelah evaluasi, tim perlu … || memperbaiki rencana || membubarkan warga || diam
+info: Aksi Sosial || 🎯:Tujuan:jumlah dan waktu ;; 👥:Bersama:libatkan yang terkena ;; 📝:Catat:sebelum dan sesudah ;; 🔁:Perbaiki:evaluasi lalu lanjutkan || Kecil, bersama, dan terukur
+flow: Menjalankan Aksi || io:Input: masalah dan data awal ;; p:Musyawarah dengan pihak terkait ;; p:Tetapkan tujuan, langkah, dan tugas ;; p:Jalankan dan catat hasilnya ;; d:Apakah tujuannya tercapai?|Cari sebabnya dan perbaiki langkah ;; io:Output: laporan dan rencana lanjutan

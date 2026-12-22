@@ -1,0 +1,84 @@
+## 1
+C Aturan di Warung Sekolah | Di Kelas X murid mempelajari nilai dan norma. Saat istirahat, ia mencatat beberapa perilaku di warung sekolah pada tabel berikut (data contoh). Ia ingin tahu perilaku mana yang mengganggu orang banyak. | Perilaku;Jumlah murid yang melakukannya / Mengantre;60 / Menyerobot antrean;25 / Membuang sampah sembarangan;40
+P Perilaku yang sesuai norma adalah … || mengantre || menyerobot antrean || membuang sampah sembarangan || tidak ada || Mengantre menghargai hak orang lain.
+K Pernyataan yang benar adalah … || *Menyerobot merugikan orang lain || *Sampah sembarangan dilakukan banyak murid || *Norma mengatur perilaku bersama || Semua murid mengantre || Norma hanya berlaku di rumah || Ada 40 murid yang membuang sampah sembarangan.
+C Dua Kejadian Pagi Ini | Seorang ketua kelas mencatat dua kejadian pada tabel berikut (data contoh). Ia bertanya kepada gurunya apakah keduanya perlu dibahas dalam rapat sekolah atau cukup diselesaikan oleh orangnya sendiri. | Kejadian;Jumlah yang mengalami / Lupa membawa pulpen;1 murid / Tidak mendapat air bersih di toilet;semua murid
+P Kejadian yang perlu dibahas sekolah adalah … || tidak ada air bersih || lupa membawa pulpen || keduanya sama penting || tidak ada || Dialami semua murid.
+G Tentukan Benar atau Salah. || Air bersih memerlukan tindakan bersama =B ;; Lupa pulpen adalah masalah seluruh sekolah =S || Hanya satu murid yang mengalaminya.
+## 2
+C Mengapa Terlambat | Guru piket menanyakan alasan 30 murid yang terlambat dalam seminggu. Jawabannya ditulis pada tabel berikut (data contoh). Ia menyadari bahwa penyebabnya tidak hanya satu. | Alasan;Jumlah / Angkot penuh atau perahu terlambat;14 / Membantu orang tua berjualan;9 / Bangun kesiangan;7
+P Alasan terbanyak berkaitan dengan … || angkutan || kemalasan || cuaca || pelajaran || Ada 14 murid.
+K Pernyataan yang benar adalah … || *Penyebab keterlambatan beragam || *Sebagian murid terlambat karena membantu keluarga || *Hukuman saja tidak menyelesaikan semua penyebab || Semua murid terlambat karena malas || Hanya ada satu penyebab || Bangun kesiangan hanya 7 dari 30.
+C Cap dari Teman | Seorang murid sering dipanggil “lambat” oleh teman-temannya. Perubahan sikapnya dicatat pada tabel berikut (data contoh). Guru BK ingin tahu pengaruh panggilan itu terhadap dirinya. | Bulan;Bertanya di kelas (kali);Mengumpulkan tugas (%) / Juli;12;95 / September;5;70 / November;1;45
+P Apa yang terjadi pada keberaniannya bertanya? || menurun || meningkat || tetap || tidak tercatat || Dari 12 kali menjadi 1 kali.
+G Tentukan Benar atau Salah. || Panggilan buruk dapat memengaruhi cara seseorang melihat dirinya =B ;; Pengumpulan tugasnya membaik =S || Turun dari 95% menjadi 45%.
+## 3
+C Jarak ke Puskesmas | Murid membandingkan jarak dan waktu menuju puskesmas dari tiga tempat tinggal pada tabel berikut (data contoh). Ia ingin memahami mengapa warga pulau kecil lebih jarang berobat. | Tempat tinggal;Jarak (km);Waktu tempuh / Pusat kota;1;5 menit / Pinggir kota;6;25 menit / Pulau kecil;18;2 jam dengan perahu
+P Warga yang paling sulit menjangkau puskesmas tinggal di … || pulau kecil || pusat kota || pinggir kota || semuanya sama || Waktunya 2 jam.
+K Pernyataan yang benar adalah … || *Layanan tidak mudah dijangkau semua warga || *Cuaca laut dapat menghambat warga pulau || *Jarak memengaruhi kesempatan berobat || Warga pulau pasti tidak pernah sakit || Semua warga memerlukan 5 menit || Kesempatan warga berbeda.
+C Pembagian Tugas di Rumah | Seorang murid mendata pekerjaan rumah yang dilakukan ia dan kakaknya dalam seminggu pada tabel berikut (data contoh). Keduanya sama-sama bersekolah. Ia bertanya apakah pembagian itu adil. | Orang;Jam mengerjakan pekerjaan rumah;Jam belajar / Adik perempuan;18;8 / Kakak laki-laki;3;20
+P Berapa selisih jam pekerjaan rumah keduanya? || 15 jam || 12 jam || 21 jam || 3 jam || 18 − 3.
+G Tentukan Benar atau Salah. || Pembagian tugas memengaruhi waktu belajar =B ;; Keduanya memiliki waktu belajar yang sama =S || 8 jam dibanding 20 jam.
+## 4
+C Bertanya kepada Siapa | Di Kelas X murid mempelajari penelitian sosial. Untuk mengetahui makanan kesukaan 300 murid, tiga kelompok memilih orang yang ditanya seperti pada tabel berikut. Murid menilai cara yang paling adil. | Kelompok;Yang ditanya / A;10 teman dekat / B;30 murid yang diundi dari semua kelas / C;5 penjaga kantin
+P Cara yang paling mewakili seluruh murid adalah kelompok … || B || A || C || A dan C || Dipilih acak dari semua kelas.
+K Pernyataan yang benar adalah … || *Teman dekat mungkin memiliki selera yang mirip || *Penjaga kantin bukan murid || *Undian memberi kesempatan yang sama || Makin sedikit yang ditanya makin tepat || Semua cara menghasilkan data yang sama || Sampel harus mewakili populasi.
+C Membaca Hasil Angket | Sebuah kelas mengisi angket tentang waktu membaca. Hasil 40 murid ditampilkan pada grafik berikut (data contoh). Murid mengulang cara membaca grafik sebelum meneliti masalah sosial. | G:bar|Waktu membaca dalam sehari|Tidak pernah,Kurang dari 30 menit,30–60 menit,Lebih dari 60 menit|8,18,10,4|murid
+P Berapa persen murid yang tidak pernah membaca? || 20% || 8% || 40% || 25% || 8/40.
+G Tentukan Benar atau Salah. || Paling banyak murid membaca kurang dari 30 menit =B ;; Lebih dari separuh murid membaca di atas 30 menit =S || Hanya 14 dari 40 murid.
+## 5
+C Dua Cara Membantu | Dua organisasi membantu keluarga yang sama pada waktu berbeda. Bentuk bantuannya ditulis pada tabel berikut (data contoh). Murid membandingkan apa yang tersisa setelah enam bulan. | Bantuan;Bentuk;Keadaan setelah 6 bulan / A;paket sembako satu kali;sembako habis / B;pelatihan dan alat menjahit;menerima pesanan jahitan
+P Bantuan yang manfaatnya masih terasa adalah … || B || A || keduanya || tidak ada || Keluarga dapat memperoleh pendapatan sendiri.
+K Pernyataan yang benar adalah … || *Sembako membantu kebutuhan mendesak || *Pelatihan menambah kemampuan || *Keduanya dapat diperlukan pada waktu berbeda || Bantuan A tidak berguna sama sekali || Keluarga tidak perlu berusaha pada bantuan B || Kebutuhan mendesak dan jangka panjang berbeda.
+C Gotong Royong di Kampung | Warga sebuah kampung mendata kegiatan gotong royong selama setahun pada tabel berikut (data contoh). Ketua RT ingin memakai kekuatan warganya untuk memperbaiki jalan setapak. | Kegiatan;Warga yang ikut / Membangun rumah warga;45 / Membersihkan pantai;30 / Memperbaiki masjid;60
+P Kegiatan yang paling banyak diikuti adalah … || memperbaiki masjid || membersihkan pantai || membangun rumah || memperbaiki jalan || Ada 60 warga.
+G Tentukan Benar atau Salah. || Kebiasaan bekerja bersama adalah kekuatan kampung =B ;; Kampung itu tidak pernah bekerja sama =S || Tiga kegiatan diikuti banyak warga.
+## 6
+C Dua Rencana Kelas Bersih | Dua kelompok menulis rencana membuat kelas bersih seperti pada tabel berikut. Wali kelas meminta murid memilih rencana yang dapat diperiksa hasilnya pada akhir bulan. | Kelompok;Rencana / 1;Kelas harus bersih / 2;Mengurangi sampah dari 5 kantong menjadi 2 kantong sehari dalam dua minggu
+P Rencana yang dapat diperiksa hasilnya ditulis kelompok … || 2 || 1 || keduanya || tidak ada || Memuat jumlah dan waktu.
+K Agar rencana berhasil, kelompok perlu … || *membagi tugas || *mencatat jumlah sampah || *mengajak semua murid || menunggu petugas kebersihan saja || menyembunyikan catatan || Rencana memerlukan data dan kerja sama.
+C Sebelum dan Sesudah | Sebuah kelas mencatat jumlah murid terlambat sebelum dan sesudah membuat jadwal berangkat bersama pada tabel berikut (data contoh). Murid menghitung perubahannya. | Minggu;Murid terlambat / Sebelum jadwal;20 / Minggu 1;14 / Minggu 4;5
+P Berapa penurunan sampai minggu ke-4? || 15 murid || 5 murid || 6 murid || 25 murid || 20 − 5.
+G Tentukan Benar atau Salah. || Jumlah yang terlambat terus menurun =B ;; Pada minggu ke-1 tidak ada perubahan =S || Turun dari 20 menjadi 14.
+## 7
+C Bentuk Interaksi | Murid mengulang bentuk interaksi sosial dari Kelas X. Empat kejadian dan bentuknya ditulis pada tabel berikut, sedangkan satu bentuk belum diisi dan harus dijelaskan alasannya. | Kejadian;Bentuk / Kerja bakti;kerja sama / Lomba menggambar;persaingan / Berdebat tentang jadwal piket;pertentangan / Membagi tugas kelompok;…
+P Bentuk interaksi terakhir adalah … || kerja sama || persaingan || pertentangan || pertikaian || Semua anggota menuju tujuan yang sama.
+K Pernyataan yang benar adalah … || *Persaingan memiliki aturan || *Pertentangan dapat terjadi tanpa memukul || *Kerja sama memerlukan pembagian peran || Semua perbedaan adalah kekerasan || Lomba bertujuan menyakiti lawan || Perbedaan pendapat adalah hal biasa.
+C Berebut Ruang Latihan | Dua ekstrakurikuler ingin memakai aula pada jam yang sama. Kebutuhannya ditulis pada tabel berikut (data contoh). Pembina meminta mereka mencari jalan keluar sendiri. | Kelompok;Waktu yang diminta;Lama latihan / Tari;Rabu 15.00;1 jam / Paduan suara;Rabu 15.00;1 jam
+P Usul yang adil adalah … || Tari pukul 15.00 dan paduan suara pukul 16.00 bergantian setiap minggu || yang lebih ramai selalu menang || aula ditutup || berkelahi || Keduanya memperoleh waktu.
+G Tentukan Benar atau Salah. || Kedua kelompok memiliki kebutuhan yang sama =B ;; Perbedaan itu hanya dapat diselesaikan dengan marah =S || Mereka dapat membuat jadwal.
+## 8
+C Bercanda atau Menyakiti | Sebuah kelas membahas beberapa kejadian pada tabel berikut dan menandai perasaan orang yang mengalaminya. Mereka ingin menyepakati batas bercanda agar semua merasa aman. | Kejadian;Perasaan orang yang mengalami / Teka-teki lucu;senang / Dipanggil nama hewan setiap hari;sedih dan malu / Fotonya disebar tanpa izin;takut
+P Kejadian yang masih termasuk bercanda adalah … || teka-teki lucu || dipanggil nama hewan setiap hari || fotonya disebar || semuanya || Tidak ada yang tersakiti.
+K Batas bercanda yang baik adalah … || *berhenti ketika ada yang terluka || *tidak menyerang tubuh atau asal seseorang || *meminta izin sebelum membagikan foto || terus dilakukan jika banyak yang tertawa || dirahasiakan dari guru || Perasaan orang yang mengalami harus diperhatikan.
+C Kepada Siapa Bercerita | Survei tanpa nama menanyakan kepada siapa murid bercerita saat memiliki masalah. Hasil 50 murid ditulis pada tabel berikut (data contoh). Guru BK memakainya untuk memperbaiki layanan. | Tempat bercerita;Jumlah / Teman;24 / Orang tua;12 / Guru;4 / Tidak kepada siapa pun;10
+P Berapa persen murid yang tidak bercerita kepada siapa pun? || 20% || 10% || 48% || 8% || 10/50.
+G Tentukan Benar atau Salah. || Teman berperan penting sebagai pendengar pertama =B ;; Semua murid sudah bercerita kepada guru =S || Hanya 4 murid.
+## 9
+C Tiga Cara Menyelesaikan | Tiga perselisihan di sekolah diselesaikan dengan cara berbeda seperti pada tabel berikut. Murid membandingkan cara yang membuat hubungan kedua pihak tetap baik. | Perselisihan;Cara;Hubungan setelahnya / Berebut bangku;dipaksa kakak kelas;saling diam / Salah paham kelompok;berbicara dan meminta maaf;berteman lagi / Buku hilang;ditengahi wali kelas;berteman lagi
+P Cara yang membuat hubungan tetap renggang adalah … || paksaan || berbicara || meminta maaf || ditengahi wali kelas || Mereka saling diam.
+K Pernyataan yang benar adalah … || *Penengah dapat membantu || *Mendengarkan memperbaiki hubungan || *Paksaan belum menyelesaikan perasaan || Semua masalah harus ditangani dengan hukuman || Meminta maaf memperburuk hubungan || Dua cara menghasilkan pertemanan kembali.
+C Nasihat Orang Tua | Murid mengumpulkan pesan orang tua di kampung tentang hidup rukun dan artinya pada tabel berikut. Ia ingin tahu mengapa pesan itu masih dipakai saat ada perselisihan. | Pesan;Arti / Marimoi Ngone Futuru;bersatu kita kuat / Duduk sama rendah, berdiri sama tinggi;kedudukan setara / Air tenang menghanyutkan;jangan meremehkan orang pendiam
+P Pesan yang mengajak bersatu adalah … || Marimoi Ngone Futuru || Duduk sama rendah || Air tenang menghanyutkan || tidak ada || Artinya bersatu kita kuat.
+G Tentukan Benar atau Salah. || Pesan orang tua dapat menjadi pedoman saat berselisih =B ;; Kedudukan setara berarti satu pihak lebih penting =S || Setara berarti sama penting.
+## 10
+C Tetangga Kita | Murid mendata asal keluarga di satu gang di Ternate pada tabel berikut (data contoh). Ia juga mencatat kegiatan yang mempertemukan mereka agar dapat menjelaskan mengapa gang itu rukun. | Asal keluarga;Jumlah rumah / Tidore;6 / Makian;4 / Bugis;3 / Jawa;3 / Gorontalo;2
+P Berapa rumah di gang itu? || 18 || 15 || 16 || 20 || 6 + 4 + 3 + 3 + 2.
+K Kegiatan yang mempertemukan warga berbeda asal adalah … || *kerja bakti || *arisan gang || *membantu keluarga yang berduka || menutup jalan bagi kelompok lain || melarang bahasa daerah || Pertemuan rutin menguatkan hubungan.
+C Makanan dari Banyak Tempat | Beberapa makanan di sebuah pasar memiliki bahan dan cara masak dari budaya berbeda seperti pada tabel berikut. Murid mencari tanda pertemuan budaya di dalamnya. | Makanan;Asal bahan atau cara masak / Bakso ikan cakalang;cara membuat bakso dan ikan setempat / Nasi kuning cakalang;nasi kuning dan ikan setempat / Papeda;sagu setempat
+P Makanan yang paling jelas menunjukkan perpaduan budaya adalah … || bakso ikan cakalang || papeda || air putih || kelapa muda || Cara membuatnya dipadukan dengan bahan setempat.
+G Tentukan Benar atau Salah. || Budaya dapat berpadu lewat makanan =B ;; Perpaduan budaya selalu menghilangkan makanan asli =S || Papeda tetap ada.
+## 11
+C Sehari dengan Ponsel | Murid mencatat pemakaian ponselnya selama satu hari pada tabel berikut (data contoh). Ia ingin tahu berapa banyak waktu yang dipakai untuk berbicara langsung dengan orang di rumah. | Kegiatan;Waktu (menit) / Media sosial;180 / Belajar daring;40 / Pesan keluarga;20 / Berbicara langsung di rumah;30
+P Berapa jumlah waktu memakai ponsel? || 240 menit || 270 menit || 180 menit || 220 menit || 180 + 40 + 20.
+K Pernyataan yang benar adalah … || *Media sosial memakan waktu paling banyak || *Ponsel juga dipakai untuk belajar || *Waktu berbicara langsung lebih sedikit daripada media sosial || Ponsel tidak pernah berguna || Ia lebih banyak berbicara langsung || 180 menit dibanding 30 menit.
+C Kabar di Grup Keluarga | Tiga kabar masuk ke grup keluarga seperti pada tabel berikut. Murid memeriksa sumbernya sebelum membagikan karena ia pernah belajar tentang bahaya kabar bohong. | Kabar;Sumber / Jadwal vaksin puskesmas;akun resmi puskesmas / Garam akan habis besok;tidak ada / Sekolah libur sebulan;pesan berantai
+P Kabar yang paling dapat dipercaya adalah … || jadwal vaksin puskesmas || garam akan habis || sekolah libur sebulan || semuanya || Sumbernya resmi.
+G Tentukan Benar atau Salah. || Kabar tanpa sumber sebaiknya tidak dibagikan =B ;; Pesan berantai selalu benar =S || Pesan berantai harus diperiksa.
+## 12
+C Teman dari Sekolah Lain | Sebelum pertandingan, murid menilai sekolah lawan. Setelah satu tim campuran bermain bersama, penilaiannya ditulis lagi pada tabel berikut (data contoh). Guru bertanya apa yang mengubah pendapat mereka. | Pendapat;Sebelum;Sesudah / “Mereka sombong”;32 murid;8 murid / “Mereka seru”;6 murid;30 murid
+P Berapa penurunan murid yang menyebut mereka sombong? || 24 || 8 || 32 || 40 || 32 − 8.
+K Penyebab perubahan pendapat itu adalah … || *mereka saling mengenal || *mereka bekerja sama dalam satu tim || *mereka memiliki tujuan yang sama || mereka dilarang bertemu || mereka membaca komentar ejekan || Pertemuan yang setara mengurangi prasangka.
+C Karya yang Adil | Sebuah kelompok membuat video tentang dua kampung. Lama tampilan dan izin setiap kampung ditulis pada tabel berikut (data contoh). Sebelum video itu diunggah, guru meminta mereka memeriksanya sekali lagi. | Kampung;Lama tampil;Izin narasumber / Pantai;4 menit;ada / Gunung;30 detik;belum ada
+P Yang harus diselesaikan sebelum mengunggah adalah … || meminta izin Kampung Gunung || menambah lagu || memotong Kampung Pantai seluruhnya || mengganti judul || Izinnya belum ada.
+G Tentukan Benar atau Salah. || Tampilan kedua kampung belum seimbang =B ;; Izin tidak diperlukan jika videonya bagus =S || Izin selalu diperlukan.

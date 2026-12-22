@@ -1,0 +1,252 @@
+## 7
+meta: sem=2 | el=3 | emoji=⚡ | model=PBL | mode=read | tp=F.3.1
+title: Konflik Sosial
+desc: Menjelaskan pengertian, penyebab, dan jenis konflik serta fungsi konflik bagi masyarakat.
+tt: Kasus – lapangan yang diperebutkan
+mt: Satu Lapangan, Dua Kelompok
+text: Lapangan di Kampung Baru hanya satu. Klub bola memakainya setiap sore. Ibu-ibu ingin memakainya untuk senam pada jam yang sama. Mula-mula saling sindir di grup pesan, lalu jaring gawang hilang.¶Pertentangan antara dua pihak yang memiliki kepentingan, nilai, atau tujuan berbeda disebut [[konflik]] sosial. Penyebabnya dapat berupa perbedaan kepentingan, perbedaan budaya, perubahan yang cepat, atau pembagian sumber daya yang tidak adil.¶Konflik tidak sama dengan [[kekerasan]]. Berdebat dalam rapat adalah konflik. Merusak gawang adalah kekerasan.¶Konflik antara orang sederajat disebut konflik horizontal. Konflik antara atasan dan bawahan atau warga dan pemerintah disebut konflik [[vertikal]].¶Lewis Coser menunjukkan bahwa konflik juga memiliki fungsi. Masalah yang dipendam menjadi terbuka, anggota kelompok menjadi lebih kompak, dan aturan baru dapat lahir. Hasilnya bergantung pada cara konflik itu dikelola.
+focus: Konflik sosial = pertentangan antarpihak karena perbedaan kepentingan, nilai, atau tujuan ;; Konflik horizontal = konflik antara pihak yang kedudukannya sederajat ;; Fungsi positif konflik = manfaat konflik yang dikelola, misalnya lahirnya aturan baru
+fex: Klub bola dan kelompok senam memperebutkan jam pemakaian lapangan ;; Dua kampung berselisih tentang batas parkir ;; Setelah ribut, kampung memiliki jadwal lapangan
+quiz: Perbedaan konflik dan kekerasan adalah … || konflik dapat terjadi tanpa menyakiti pihak lain || konflik selalu berdarah || kekerasan selalu disepakati || keduanya sama || Berdebat adalah konflik tanpa kekerasan.
+quiz: Buruh yang menuntut upah kepada perusahaan mengalami konflik … || vertikal || horizontal || pribadi || batin || Kedudukan keduanya berbeda.
+quiz: Dua kelompok pemuda sederajat yang berselisih mengalami konflik … || horizontal || vertikal || internasional || generasi || Kedudukannya setara.
+quiz: Tokoh yang membahas fungsi positif konflik adalah … || Lewis Coser || Adam Smith || Darwin || Newton || Coser menulis tentang fungsi konflik sosial.
+quiz: Penyebab utama konflik lapangan itu adalah … || perbedaan kepentingan atas sumber daya yang sama || perbedaan warna baju || cuaca || jumlah gawang || Keduanya memerlukan lapangan pada jam yang sama.
+task: Ingat satu konflik kecil di kelas atau kampung. Tulis pihaknya, kepentingannya, dan apa yang membuatnya membesar atau mereda.
+disc: Apakah kelas yang tidak pernah berkonflik selalu lebih sehat daripada kelas yang pernah berdebat keras lalu berdamai?
+pem: Panci bertekanan memerlukan lubang uap. Apa yang terjadi pada kelompok yang melarang semua perbedaan pendapat? || Lapangan dengan dua kelompok yang saling berhadapan || sky(#eaf7e6,#ffffff) + ground(165,#8fbf6b) + person(85,184,.85,#2563c9) + person(125,184,.85,#2563c9) + person(275,184,.85,#e0405a) + person(315,184,.85,#e0405a) + txt(200,150,"⚽",40) + txt(200,105,"⚡",34) + txt(105,68,"16.00",15,#14306e) + txt(295,68,"16.00",15,#b91c1c) + txt(200,40,"satu lapangan, dua kepentingan",19,#14306e) + txt(200,216,"konflik ≠ kekerasan",14,#14306e)
+lead: Konflik adalah bagian dari hidup bersama. Yang menentukan adalah cara mengelolanya.
+sec: Pengertian dan unsur || Ada pihak, kepentingan yang berbeda, dan pertentangan yang terbuka atau tersembunyi. || pihak + kepentingan + pertentangan
+sec: Penyebab || Perbedaan individu, budaya, kepentingan, dan perubahan sosial yang cepat. || sumber daya terbatas memperbesar konflik
+sec: Jenis || Horizontal dan vertikal, terbuka dan laten, antarpribadi dan antarkelompok. || lihat kedudukan dan bentuknya
+sec: Dampak || Konflik dapat memecah hubungan, tetapi juga menguatkan kelompok dan melahirkan aturan. || dikelola → aturan baru; dibiarkan → kekerasan
+lkpd: Membedah Konflik Lapangan || 80 menit || Baca kasus Kampung Baru. Petakan pihak, posisi yang diucapkan, dan kepentingan yang sebenarnya. Cari kepentingan yang sama. ;; Tabel pemetaan: || Peta konflik lapangan || Pihak;Yang diminta;Alasan sebenarnya;Kekhawatiran;Yang dapat ditawarkan / Klub bola;…;…;…;… / Kelompok senam;…;…;…;… / Pengurus RT;…;…;…;… / Anak-anak;…;…;…;…
+proj: Kronik Konflik yang Berakhir Baik || Kelompok (3–4 orang) || Bagaimana sebuah konflik di sekitar kita akhirnya melahirkan aturan atau kerja sama? || Garis waktu konflik dengan nama samaran, sebab, titik balik, dan pelajarannya. || Cari satu konflik yang sudah selesai. ;; Wawancarai dua pihak dengan izin. ;; Susun garis waktunya. ;; Tandai titik baliknya. ;; Tulis pelajaran untuk kelas. || “Bertengkar bukan akhir cerita.”
+game: Kabur dari Api Konflik || ⚡ || escape || Padamkan api dengan mengenali jenis, penyebab, dan dampak konflik. || Konflik atau kekerasan ;; Jenis konflik ;; Penyebab dan dampak
+g1: Berdebat dalam musyawarah termasuk … || konflik || kekerasan || kejahatan
+g1: Melempar batu ke rumah lawan termasuk … || kekerasan || kompetisi || diskusi
+g1: Saling diam karena kesal termasuk konflik … || laten || terbuka || perang
+g1: Demonstrasi damai termasuk konflik … || terbuka tanpa kekerasan || kekerasan || laten
+g1: Merusak barang lawan termasuk … || kekerasan || negosiasi || kritik
+g2: Dua geng sekolah berselisih termasuk konflik … || horizontal || vertikal || batin
+g2: Warga dan pemerintah berselisih termasuk konflik … || vertikal || horizontal || keluarga
+g2: Kakak dan adik berebut kamar termasuk konflik … || antarpribadi || antarnegara || vertikal negara
+g2: Dua desa berebut mata air termasuk konflik … || antarkelompok || batin || ideologi
+g2: Pekerja dan majikan berselisih termasuk konflik … || vertikal || horizontal || rasial
+g3: Berebut lapak dagang disebabkan perbedaan … || kepentingan || cuaca || usia bumi
+g3: Salah paham adat disebabkan perbedaan … || budaya || harga || ukuran
+g3: Konflik dengan luar dapat membuat kelompok dalam … || lebih kompak || bubar semua || tidak berubah
+g3: Hasil baik konflik yang dikelola adalah … || aturan baru || dendam || kerusakan
+g3: Konflik yang dibiarkan dapat menjadi … || kekerasan || musik || panen
+info: Konflik Sosial || 👥:Pihak:siapa saja yang terlibat ;; 🎯:Kepentingan:apa yang diperebutkan ;; ↔️:Jenis:horizontal atau vertikal ;; 🔧:Kelola:hasilnya dapat baik || Konflik bukan kekerasan
+flow: Memetakan Konflik || io:Input: satu konflik ;; p:Tulis semua pihak yang terlibat ;; p:Bedakan permintaan dan kepentingan ;; d:Apakah sudah ada kekerasan?|Lanjut ke pemetaan kepentingan bersama ;; p:Hentikan kekerasan dan lindungi korban lebih dulu ;; io:Output: peta konflik
+## 8
+meta: sem=2 | el=3 | emoji=🛑 | model=PBL | mode=read | tp=F.3.2
+title: Kekerasan dan Cara Mencegahnya
+desc: Menganalisis bentuk dan akar kekerasan, termasuk perundungan dan kekerasan digital, serta langkah pencegahan dan pelaporan.
+tt: Kasus – video yang tersebar
+mt: “Cuma Bercanda,” Katanya
+text: Sebuah video beredar di grup kelas. Seorang murid ditertawakan karena logatnya. Pembuatnya berkata, “Cuma bercanda.” Murid itu tidak masuk sekolah selama lima hari.¶Kekerasan tidak hanya berupa pukulan. Ada kekerasan fisik, psikis, seksual, ekonomi, dan kekerasan [[digital]]. Ejekan yang diulang dan disebarkan termasuk kekerasan psikis dan digital.¶Johan Galtung menggambarkan segitiga kekerasan. Kekerasan [[langsung]] tampak di puncaknya. Di bawahnya ada kekerasan [[struktural]], yaitu aturan atau keadaan yang merugikan sekelompok orang, dan kekerasan kultural, yaitu anggapan yang membenarkan kekerasan, misalnya “laki-laki memang harus keras”.¶Jika hanya pelakunya dihukum, dua sisi yang lain tetap menghasilkan kekerasan baru.¶Korban memerlukan orang yang percaya kepadanya. Simpan bukti, ceritakan kepada orang dewasa yang dipercaya, dan laporkan kepada tim pencegahan kekerasan di sekolah atau layanan SAPA 129.
+focus: Kekerasan langsung = tindakan yang menyakiti dan tampak pelakunya ;; Kekerasan struktural = aturan atau keadaan yang merugikan sekelompok orang ;; Kekerasan kultural = anggapan atau nilai yang membenarkan kekerasan
+fex: Seorang murid dipukul temannya ;; Pulau terluar tidak pernah mendapat dokter ;; Ucapan bahwa korban pantas dipukul
+quiz: Menyebarkan video untuk mempermalukan teman termasuk kekerasan … || digital || ekonomi || struktural || alam || Memakai gawai untuk menyakiti.
+quiz: Tokoh segitiga kekerasan adalah … || Johan Galtung || Lewis Coser || Emile Durkheim || Adam Smith || Langsung, struktural, dan kultural.
+quiz: Ucapan “anak nakal pantas dipukul” termasuk kekerasan … || kultural || langsung || ekonomi || digital || Anggapan yang membenarkan kekerasan.
+quiz: Tindakan pertama yang tepat saat teman menjadi korban adalah … || mendengarkan, mempercayai, dan membantunya melapor || menyebarkan videonya || menyuruhnya diam || menertawakannya || Korban memerlukan dukungan aman.
+quiz: Pencegahan kekerasan yang menyentuh akar struktural adalah … || memperbaiki aturan dan layanan yang tidak adil || memukul pelaku || menghapus video saja || memindahkan korban || Keadaan yang merugikan diperbaiki.
+task: Catat tiga ucapan sehari-hari yang membenarkan kekerasan. Tulis ulang menjadi ucapan yang menghargai orang lain.
+disc: Jika kamu melihat perundungan, apa risiko menolong langsung dan apa cara menolong yang lebih aman?
+pem: Mengapa korban sering ditanya “kamu melakukan apa?” sebelum pelaku ditanya “mengapa kamu melakukannya?” || Segitiga kekerasan dengan tiga sudut || sky(#fdeef0,#ffffff) + ground(195,#d8ccae) + txt(200,72,"langsung",18,#b91c1c) + txt(200,112,"🛑",34) + txt(90,170,"struktural",17,#14306e) + txt(312,170,"kultural",17,#14306e) + txt(200,40,"yang tampak hanya puncaknya",19,#14306e) + txt(200,218,"dengar · percaya · laporkan",14,#0f766e)
+lead: Menghentikan kekerasan berarti menolong korban sekaligus mengubah hal yang membenarkannya.
+sec: Bentuk kekerasan || Fisik, psikis, seksual, ekonomi, dan digital, dilakukan perorangan atau kelompok. || tidak semua luka terlihat
+sec: Segitiga kekerasan || Kekerasan langsung ditopang oleh kekerasan struktural dan kultural. || puncak tampak, dasar tersembunyi
+sec: Dampak || Korban dapat takut, menarik diri, dan sulit belajar. Saksi dan pelaku juga terpengaruh. || dampaknya menyebar
+sec: Mencegah dan melapor || Buat kesepakatan kelas, dampingi korban, simpan bukti, dan laporkan ke tim sekolah atau SAPA 129. || aman lebih dulu
+lkpd: Membongkar Segitiga || 80 menit || Baca tiga kasus. Tentukan kekerasan langsung, struktural, dan kulturalnya, lalu usulkan tindakan untuk setiap sudut. ;; Tabel analisis: || Segitiga kekerasan pada tiga kasus || Kasus;Langsung;Struktural;Kultural;Tindakan / Video ejekan logat;…;…;…;… / Pekerja anak dipukul majikan;…;…;…;… / Senioritas di organisasi;…;…;…;…
+proj: Kelas Tanpa Kekerasan || Satu kelas, dibagi tim || Kesepakatan dan alur pelaporan apa yang membuat kelas kita aman? || Kesepakatan kelas, alur lapor yang jelas, dan kampanye tanpa memuat wajah korban. || Survei rasa aman tanpa nama. ;; Susun kesepakatan bersama. ;; Temui tim pencegahan kekerasan sekolah. ;; Buat alur lapor. ;; Evaluasi setelah sebulan. || “Bercanda berhenti ketika ada yang terluka.”
+game: Duel Stop Kekerasan || 🛑 || duel || Adu cepat mengenali bentuk, akar, dan tindakan yang aman. || Bentuk kekerasan ;; Segitiga Galtung ;; Menolong dan melapor
+g1: Memukul termasuk kekerasan … || fisik || ekonomi || kultural
+g1: Mengancam dan menghina berulang termasuk kekerasan … || psikis || fisik || struktural
+g1: Menyebarkan foto pribadi tanpa izin termasuk kekerasan … || digital || ekonomi || alam
+g1: Merampas uang jajan termasuk kekerasan … || ekonomi || kultural || struktural
+g1: Mengucilkan teman terus-menerus termasuk kekerasan … || psikis || fisik || ekonomi
+g2: Aturan yang merugikan penyandang disabilitas termasuk kekerasan … || struktural || langsung || digital
+g2: Lelucon yang merendahkan perempuan termasuk kekerasan … || kultural || fisik || ekonomi
+g2: Bagian segitiga yang tampak adalah kekerasan … || langsung || struktural || kultural
+g2: Tidak ada sekolah di pulau terpencil termasuk kekerasan … || struktural || langsung || digital
+g2: “Korban juga salah” termasuk kekerasan … || kultural || fisik || ekonomi
+g3: Bukti perundungan digital sebaiknya … || disimpan || disebarkan || dihapus
+g3: Menolong korban dimulai dengan … || mendengarkan || menghakimi || merekam
+g3: Layanan pengaduan kekerasan perempuan dan anak adalah … || SAPA 129 || nomor undian || layanan kurs
+g3: Saksi yang aman membantu dengan … || memanggil orang dewasa || ikut mengejek || diam saja
+g3: Kesepakatan kelas sebaiknya dibuat … || bersama || oleh satu orang || diam-diam
+info: Hentikan Kekerasan || 👁️:Langsung:tampak dan harus dihentikan ;; 🏗️:Struktural:aturan yang merugikan ;; 💬:Kultural:ucapan yang membenarkan ;; 📞:Lapor:tim sekolah atau SAPA 129 || Dengar, percaya, laporkan
+flow: Menolong Korban || io:Input: kamu melihat atau mendengar kekerasan ;; d:Apakah keadaannya berbahaya?|Dekati korban dan dengarkan ;; p:Cari bantuan orang dewasa segera ;; p:Simpan bukti dan jaga rahasianya ;; p:Dampingi melapor ;; io:Output: korban aman dan kasus ditangani
+## 9
+meta: sem=2 | el=3 | emoji=🕊️ | model=PBL | mode=read | tp=F.3.3
+title: Penyelesaian Konflik dan Perdamaian
+desc: Membandingkan cara penyelesaian konflik dan menerapkan mediasi serta kearifan lokal untuk membangun perdamaian.
+tt: Kasus – duduk melingkar di balai desa
+mt: Kopi, Sagu, dan Kata Maaf
+text: Dua kampung berselisih tentang batas tempat menambat perahu. Selama sebulan mereka tidak saling menyapa. Seorang tokoh adat mengundang keduanya duduk melingkar. Ada kopi dan sagu.¶Tokoh itu tidak memutuskan siapa yang benar. Ia hanya bertanya, “Apa yang paling kalian khawatirkan?” Cara ini disebut [[mediasi]]: pihak ketiga yang netral membantu, tetapi keputusan tetap di tangan pihak yang berselisih.¶Jika pihak ketiga memberi keputusan yang mengikat, namanya [[arbitrase]]. Jika sebuah lembaga mempertemukan keduanya, namanya konsiliasi. Jika masing-masing mengurangi tuntutan, hasilnya kompromi. Jika diputuskan pengadilan, namanya ajudikasi.¶Banyak daerah memiliki kearifan sendiri. Di Maluku ada pela gandong, persaudaraan antarnegeri. Di Maluku Utara ada pesan [[Marimoi]] Ngone Futuru, bersatu kita kuat.¶Berhentinya pertengkaran baru perdamaian negatif. Perdamaian positif terjadi ketika sebabnya diselesaikan dan hubungan pulih.
+focus: Mediasi = penyelesaian konflik dengan bantuan pihak ketiga yang netral tanpa memutuskan ;; Arbitrase = penyelesaian konflik dengan keputusan pihak ketiga yang mengikat ;; Perdamaian positif = keadaan damai karena penyebab konflik diselesaikan dan hubungan pulih
+fex: Tokoh adat membantu dua kampung berunding ;; Kedua pengusaha menyerahkan keputusan kepada arbiter ;; Dua kampung memiliki jadwal tambat dan melaut bersama
+quiz: Pihak ketiga membantu berunding, tetapi tidak memutuskan. Cara itu disebut … || mediasi || arbitrase || ajudikasi || koersi || Mediator menjadi penengah.
+quiz: Keputusan pihak ketiga yang harus dipatuhi terdapat pada … || arbitrase || mediasi || toleransi || kompromi || Arbiter memberi keputusan mengikat.
+quiz: Dua pihak sama-sama mengurangi tuntutan. Hasilnya disebut … || kompromi || koersi || konversi || kompetisi || Keduanya memberi dan menerima.
+quiz: Pertengkaran berhenti, tetapi sebabnya masih ada. Keadaan itu disebut perdamaian … || negatif || positif || abadi || sempurna || Hanya tidak ada kekerasan.
+quiz: Sikap yang harus dimiliki mediator adalah … || netral dan mau mendengar || memihak yang kuat || cepat menghukum || merahasiakan pertemuan dari kedua pihak || Kepercayaan kedua pihak diperlukan.
+task: Tanyakan kepada orang tua atau tokoh kampung cara lama menyelesaikan perselisihan di daerahmu. Tulis langkah dan nilai yang dipakai.
+disc: Apakah pelaku yang meminta maaf secara adat masih perlu diproses hukum? Kapan keduanya diperlukan?
+pem: Dua anak berebut satu jeruk. Yang satu ingin airnya, yang lain ingin kulitnya. Mengapa membagi dua bukan penyelesaian terbaik? || Tokoh adat menengahi dua kelompok sambil duduk || sky(#fff6e3,#ffffff) + ground(180,#d9caa2) + person(95,186,.85,#2563c9) + person(200,186,.9,#c2410c) + person(305,186,.85,#0f766e) + cup(148,176,.5,#ffffff,#7a4b22) + cup(252,176,.5,#ffffff,#7a4b22) + txt(345,110,"🕊️",38) + txt(200,40,"apa yang kalian khawatirkan?",19,#14306e) + txt(200,217,"marimoi ngone futuru",14,#b91c1c)
+lead: Perdamaian dibuat oleh pihak yang berselisih. Penengah hanya membantu mereka saling mendengar.
+sec: Cara penyelesaian || Negosiasi, mediasi, konsiliasi, arbitrase, ajudikasi, dan kompromi. || bedakan siapa yang memutuskan
+sec: Langkah mediasi || Sepakati aturan, dengarkan kedua pihak, temukan kepentingan, cari pilihan, tulis kesepakatan. || dengar → pahami → sepakati
+sec: Kearifan lokal || Musyawarah, sumpah persaudaraan, dan makan bersama memulihkan hubungan. || pela gandong dan pesan Marimoi Ngone Futuru
+sec: Perdamaian positif || Selesaikan sebab, pulihkan korban, dan bangun kegiatan bersama. || tidak bertengkar belum tentu damai
+lkpd: Simulasi Mediasi || 80 menit || Bagi peran: dua pihak, satu mediator, dan dua pengamat. Jalankan mediasi konflik tambat perahu dalam lima langkah, lalu tulis kesepakatannya. ;; Lembar pengamat: || Pengamatan jalannya mediasi || Langkah;Yang dilakukan mediator;Tanggapan pihak A;Tanggapan pihak B / Menyepakati aturan;…;…;… / Mendengarkan;…;…;… / Menemukan kepentingan;…;…;… / Mencari pilihan;…;…;… / Menulis kesepakatan;…;…;…
+proj: Duta Damai Sekolah || Kelompok (4–5 orang) || Bagaimana murid membantu menyelesaikan perselisihan kecil di sekolah secara aman? || Panduan mediasi sebaya satu halaman dan catatan dua simulasi. || Pelajari langkah mediasi. ;; Tentukan kasus yang boleh dan tidak boleh dimediasi murid. ;; Minta masukan guru BK. ;; Lakukan simulasi. ;; Terbitkan panduannya. || “Dengar dulu, selesaikan bersama.”
+game: Roket Damai || 🕊️ || rocket || Luncurkan roket dengan memilih cara penyelesaian dan langkah mediasi yang tepat. || Cara penyelesaian ;; Langkah mediasi ;; Perdamaian
+g1: Dua pihak berunding langsung tanpa penengah disebut … || negosiasi || arbitrase || ajudikasi
+g1: Keputusan lewat pengadilan disebut … || ajudikasi || mediasi || kompromi
+g1: Memaksa pihak lemah menerima disebut … || koersi || toleransi || konsiliasi
+g1: Lembaga mempertemukan pihak yang berselisih disebut … || konsiliasi || koersi || kompetisi
+g1: Saling menghormati tanpa perjanjian resmi disebut … || toleransi || arbitrase || agresi
+g2: Langkah pertama mediasi adalah … || menyepakati aturan bicara || menulis hukuman || memilih pemenang
+g2: Saat satu pihak bicara, pihak lain … || mendengarkan || memotong || pergi
+g2: Mediator mencari … || kepentingan bersama || pihak yang salah || uang
+g2: Hasil mediasi sebaiknya … || ditulis dan disepakati || dirahasiakan dari pihak || diingat saja
+g2: Jika mediator memihak, mediasi … || kehilangan kepercayaan || makin cepat || selalu berhasil
+g3: Tidak ada kekerasan, tetapi masih saling curiga disebut damai … || negatif || positif || abadi
+g3: Sebab konflik selesai dan hubungan pulih disebut damai … || positif || negatif || semu
+g3: Persaudaraan antarnegeri di Maluku disebut … || pela gandong || subak || ngaben
+g3: Arti Marimoi Ngone Futuru adalah … || bersatu kita kuat || berlayar jauh || panen raya
+g3: Kekerasan berat seharusnya … || ditangani pihak berwenang || dimediasi murid || didiamkan
+info: Menyelesaikan Konflik || 🗣️:Negosiasi:berunding langsung ;; 🕊️:Mediasi:penengah netral, pihak memutuskan ;; ⚖️:Arbitrase:keputusan pihak ketiga mengikat ;; 🌿:Damai positif:sebab selesai, hubungan pulih || Dengar dulu, selesaikan bersama
+flow: Memilih Cara Penyelesaian || io:Input: satu konflik ;; d:Apakah ada kekerasan atau pelanggaran hukum?|Coba negosiasi langsung ;; p:Lindungi korban dan hubungi pihak berwenang ;; p:Jika buntu, minta mediator ;; p:Tulis dan jalankan kesepakatan ;; io:Output: konflik selesai dan hubungan pulih
+## 10
+meta: sem=2 | el=3 | emoji=🧵 | model=DL | mode=read | tp=F.3.4
+title: Integrasi Sosial
+desc: Menjelaskan pengertian, syarat, bentuk, dan faktor integrasi sosial dalam masyarakat yang beragam.
+tt: Penemuan – benang-benang satu kain
+mt: Mengapa Kota Ini Tetap Bersama?
+text: Di satu gang di Ternate tinggal keluarga dari Tidore, Makian, Bugis, Jawa, Gorontalo, dan Tionghoa. Bahasanya berbeda. Masakannya berbeda. Ketika ada kedukaan, semua datang membawa kursi dan makanan.¶Keadaan ketika unsur-unsur yang berbeda saling menyesuaikan sehingga hidup bersama berjalan serasi disebut [[integrasi]] sosial.¶Integrasi tidak berarti semua menjadi sama. Dua budaya dapat bertemu dan melahirkan bentuk baru tanpa menghilangkan aslinya. Itu disebut [[akulturasi]]. Jika budaya melebur sampai cirinya hilang, namanya asimilasi.¶William Ogburn dan Meyer Nimkoff menyebut tiga syaratnya: anggota merasa kebutuhannya saling terisi, ada kesepakatan tentang [[nilai]] dan norma, serta norma itu berlaku cukup lama dan konsisten.¶Kain tenun kuat karena benangnya berjalan ke arah yang berbeda dan saling menyilang. Persahabatan lintas kelompok bekerja seperti benang yang menyilang itu.
+focus: Integrasi sosial = proses penyesuaian unsur masyarakat yang berbeda sehingga tercapai keserasian ;; Akulturasi = perpaduan budaya yang melahirkan bentuk baru tanpa menghilangkan budaya asli ;; Asimilasi = peleburan budaya sehingga ciri lama memudar dan terbentuk budaya baru
+fex: Warga satu gang datang membantu tetangga yang berduka ;; Bangunan masjid tua memakai atap tumpang gaya lokal ;; Dua kebiasaan melebur menjadi satu tradisi baru
+quiz: Integrasi sosial paling tepat diartikan sebagai … || penyesuaian unsur yang berbeda sehingga hidup serasi || penyeragaman semua orang || pemisahan kelompok || kemenangan satu kelompok || Perbedaan tetap ada.
+quiz: Perpaduan budaya tanpa menghilangkan budaya asli disebut … || akulturasi || asimilasi || segregasi || diskriminasi || Unsur asli masih tampak.
+quiz: Syarat integrasi menurut Ogburn dan Nimkoff adalah … || kesepakatan tentang nilai dan norma || semua orang satu suku || tidak pernah ada perbedaan || satu kelompok menguasai || Ditambah kebutuhan terisi dan norma yang konsisten.
+quiz: Faktor yang menghambat integrasi adalah … || prasangka antarkelompok || perkawinan antarsuku || kerja bakti || sekolah bersama || Prasangka menjauhkan orang.
+quiz: Orang yang berbeda suku menjadi satu tim bola menunjukkan … || kelompok yang saling menyilang || pemisahan || perpecahan || pengucilan || Keanggotaan silang memperkuat persatuan.
+task: Gambar lingkaran pertemananmu. Hitung berapa yang berbeda suku, agama, atau kampung. Apa yang mempertemukan kalian?
+disc: Apakah kelas yang semua muridnya berteman hanya dengan sesama kampung sudah terintegrasi? Mengapa?
+pem: Jika semua benang kain dipasang searah, apakah kain itu kuat? Apa artinya bagi pertemanan lintas kelompok? || Orang dari beberapa kelompok membawa kursi bersama || sky(#eef7ff,#ffffff) + ground(180,#d9caa2) + house(60,182,.75,#fff4d6,#b91c1c) + house(345,182,.75,#e7f3ff,#0f766e) + person(140,184,.8,#e0405a) + person(180,184,.8,#2563c9) + person(220,184,.8,#0f766e) + person(260,184,.8,#c2410c) + txt(200,68,"🪑🪑",24) + txt(200,40,"berbeda, tetap bersama",21,#14306e) + txt(200,215,"menyilang seperti tenunan",14,#6d28d9)
+lead: Persatuan tidak menghapus perbedaan. Persatuan mengikatnya.
+sec: Pengertian dan syarat || Unsur yang berbeda saling menyesuaikan, sepakat pada nilai, dan menjalankannya terus-menerus. || kebutuhan + kesepakatan + konsistensi
+sec: Bentuk || Akulturasi mempertahankan ciri asli, asimilasi meleburkannya. Integrasi juga dapat bersifat normatif, fungsional, dan koersif. || nilai, saling membutuhkan, atau paksaan
+sec: Tahap || Akomodasi, kerja sama, koordinasi, lalu penyatuan. || dari berhenti bertikai sampai saling percaya
+sec: Faktor || Pendorong: toleransi, kesempatan yang sama, tujuan bersama. Penghambat: prasangka dan ketimpangan. || adil menguatkan persatuan
+lkpd: Peta Tenun Sosial || 80 menit || Data hubungan teman sekelas lintas suku, agama, kampung, dan hobi tanpa memaksa siapa pun menjawab. Gambar jaringnya dan cari kelompok yang masih terpisah. ;; Tabel data: || Tempat bertemunya kelompok yang berbeda || Kegiatan;Kelompok yang bertemu;Yang belum ikut;Usul agar ikut / Kerja kelompok;…;…;… / Olahraga;…;…;… / Ibadah dan hari raya;…;…;… / Grup daring;…;…;…
+proj: Dapur Persatuan || Kelompok (4–5 orang) || Makanan apa di kota kita yang lahir dari pertemuan beberapa budaya? || Buku kecil resep dan cerita asal-usul lima makanan hasil akulturasi. || Pilih lima makanan. ;; Wawancarai pembuatnya. ;; Telusuri asal bahannya. ;; Tulis cerita dan resepnya. ;; Bagikan dalam makan bersama. || “Satu meja, banyak asal.”
+game: Duel Tenun || 🧵 || duel || Adu cepat mengenali bentuk, syarat, dan faktor integrasi. || Akulturasi atau asimilasi ;; Syarat dan bentuk ;; Pendorong dan penghambat
+g1: Bangunan yang memadukan gaya lokal dan Arab termasuk … || akulturasi || segregasi || konflik
+g1: Budaya lama melebur sampai cirinya hilang disebut … || asimilasi || akulturasi || toleransi
+g1: Kelompok hidup terpisah tanpa bergaul disebut … || segregasi || integrasi || akulturasi
+g1: Musik bambu dimainkan dengan lagu modern termasuk … || akulturasi || diskriminasi || segregasi
+g1: Perkawinan antarsuku dalam sosiologi disebut … || amalgamasi || inflasi || migrasi
+g2: Integrasi karena sepakat pada nilai disebut … || normatif || fungsional || koersif
+g2: Integrasi karena saling membutuhkan pekerjaan disebut … || fungsional || koersif || normatif
+g2: Integrasi karena paksaan disebut … || koersif || normatif || fungsional
+g2: Bhinneka Tunggal Ika mendukung integrasi … || normatif || koersif || ekonomi
+g2: Pedagang dan nelayan saling bergantung termasuk integrasi … || fungsional || koersif || laten
+g3: Toleransi termasuk faktor … || pendorong || penghambat || netral
+g3: Prasangka termasuk faktor … || penghambat || pendorong || syarat
+g3: Kesempatan kerja yang sama … || mendorong integrasi || menghambat integrasi || memecah warga
+g3: Diskriminasi menyebabkan kelompok … || menjauh || makin menyatu || selalu setuju
+g3: Bencana yang dihadapi bersama dapat … || mempererat warga || selalu memecah || tidak berpengaruh
+info: Integrasi Sosial || 🧵:Integrasi:berbeda tetapi serasi ;; 🎨:Akulturasi:berpadu, ciri asli tetap ;; 🫙:Asimilasi:melebur menjadi baru ;; 🤝:Kunci:adil, toleran, tujuan bersama || Persatuan mengikat, bukan menyeragamkan
+flow: Menilai Integrasi Kelompok || io:Input: satu kelompok atau lingkungan ;; p:Amati siapa bergaul dengan siapa ;; d:Apakah ada kelompok yang terpisah?|Jaga kegiatan bersama yang sudah ada ;; p:Cari penghambatnya ;; p:Buat kegiatan yang memerlukan semua pihak ;; io:Output: usul penguatan integrasi
+## 11
+meta: sem=2 | el=3 | emoji=📡 | model=PBL | mode=read | tp=F.3.5
+title: Integrasi di Tengah Masyarakat Digital
+desc: Menganalisis pengaruh media digital pada integrasi sosial, termasuk ruang gema, hoaks, dan polarisasi, serta cara merawat persatuan.
+tt: Kasus – dua linimasa yang berbeda
+mt: Satu Kota, Dua Dunia di Layar
+text: Ayu dan Beno duduk bersebelahan. Pada malam pemilihan ketua RW, ponsel Ayu dipenuhi kabar bahwa calon B curang. Ponsel Beno penuh kabar bahwa calon A curang. Keduanya merasa semua orang sependapat dengan mereka.¶Media sosial memilihkan isi yang sering kita sukai. Pemilih otomatis itu disebut [[algoritma]]. Lama-kelamaan kita hanya mendengar suara yang sama. Keadaan ini disebut ruang [[gema]].¶Ketika dua kelompok makin jauh dan saling mencurigai, terjadilah [[polarisasi]]. Hoaks mempercepatnya karena kabar yang membuat marah lebih mudah dibagikan.¶Namun, ruang digital juga menyatukan. Lewat satu tautan, perantau Ternate menggalang dana untuk korban banjir dalam dua hari. Bahasa daerah dipelajari lewat video.¶Teknologi memperbesar apa yang kita lakukan. Menahan jempol sebelum membagikan, memeriksa sumber, dan berteman dengan orang yang berbeda adalah cara merawat persatuan di layar.
+focus: Ruang gema = keadaan ketika seseorang hanya menerima pendapat yang sama dengan pendapatnya ;; Polarisasi = pembelahan masyarakat menjadi dua kubu yang makin berjauhan ;; Literasi digital = kemampuan mencari, menilai, dan memakai informasi digital secara bertanggung jawab
+fex: Linimasa Ayu hanya berisi kabar yang mendukung calonnya ;; Warga satu RW saling memblokir setelah pemilihan ;; Beno memeriksa sumber sebelum membagikan kabar
+quiz: Pemilih otomatis isi linimasa disebut … || algoritma || moderator || narasumber || kuota || Program menampilkan isi yang kita sukai.
+quiz: Hanya menerima pendapat yang sama disebut berada dalam … || ruang gema || ruang rapat || ruang publik terbuka || ruang arsip || Suara yang sama terus memantul.
+quiz: Tindakan yang mengurangi polarisasi adalah … || membaca sumber yang berbeda dan berdialog || memblokir semua yang berbeda || membagikan kabar yang membuat marah || memakai akun palsu || Pertemuan pandangan mengurangi jarak.
+quiz: Langkah pertama saat menerima kabar mengejutkan adalah … || berhenti dan memeriksa sumbernya || segera membagikan || menambah bumbu || menyerang pembuatnya || Jangan terburu-buru.
+quiz: Contoh media digital memperkuat integrasi adalah … || penggalangan dana bersama untuk korban bencana || penyebaran fitnah || jual beli akun || perundungan daring || Orang bekerja sama melintasi jarak.
+task: Bandingkan tiga unggahan teratas di linimasamu dengan milik temanmu. Catat perbedaan isi dan sudut pandangnya.
+disc: Haruskah grup kelas melarang pembahasan politik dan agama, atau membuat aturan berdiskusi? Apa akibat dari setiap pilihan?
+pem: Jika algoritma hanya menunjukkan yang kamu sukai, siapa yang sebenarnya sedang memilih isi pikiranmu? || Dua orang menatap ponsel dengan isi yang berbeda || sky(#edf1ff,#ffffff) + ground(180,#cfd3e6) + person(95,184,.95,#2563c9) + person(305,184,.95,#e0405a) + txt(155,135,"📱",36) + txt(245,135,"📱",36) + txt(150,98,"A benar!",15,#14306e) + txt(250,98,"B benar!",15,#b91c1c) + txt(200,40,"satu kota, dua layar",21,#14306e) + txt(200,215,"berhenti · periksa · berdialog",14,#0f766e)
+lead: Layar dapat menjadi jembatan atau tembok. Penggunanya yang menentukan.
+sec: Masyarakat digital || Interaksi, belajar, bekerja, dan berdagang berlangsung lewat jaringan. || dekat di layar, jauh di sebelah
+sec: Yang memecah || Ruang gema, hoaks, ujaran kebencian, dan akun palsu memperlebar jarak. || marah → bagikan → makin terbelah
+sec: Yang menyatukan || Penggalangan dana, komunitas belajar, dan pelestarian bahasa menghubungkan orang. || tautan menjadi jembatan
+sec: Merawat persatuan digital || Berhenti, periksa, pikirkan akibatnya, lalu bagikan atau hentikan. || saring sebelum berbagi
+lkpd: Detektif Linimasa || 80 menit || Bandingkan dua linimasa contoh. Tentukan kabar yang benar, menyesatkan, atau belum terbukti, lalu tulis tanggapan yang menenangkan. ;; Tabel pemeriksaan: || Memeriksa kabar di grup || Kabar;Sumber;Bukti;Penilaian;Tanggapan yang menenangkan / Kotak suara hilang;…;…;…;… / Bantuan banjir dibatalkan;…;…;…;… / Foto kerumunan lama;…;…;…;…
+proj: Aturan Main Grup Kita || Satu kelas, dibagi tim || Bagaimana membuat grup daring yang bebas berpendapat dan tetap aman? || Pedoman grup satu halaman, contoh tanggapan yang baik, dan evaluasi sebulan. || Kumpulkan masalah grup tanpa menyebut nama. ;; Susun aturan bersama. ;; Pilih moderator bergilir. ;; Uji selama sebulan. ;; Perbaiki aturannya. || “Beda pendapat, tetap satu grup.”
+game: Kabur dari Ruang Gema || 📡 || escape || Keluar dari ruang gema dengan memeriksa kabar dan memilih tanggapan yang bijak. || Istilah digital ;; Memeriksa kabar ;; Merawat persatuan
+g1: Kabar bohong yang disebarkan disebut … || hoaks || fakta || arsip
+g1: Pembelahan menjadi dua kubu disebut … || polarisasi || integrasi || globalisasi
+g1: Ucapan yang menyerang kelompok tertentu disebut … || ujaran kebencian || kritik || humor
+g1: Jejak kegiatan kita di internet disebut … || jejak digital || jejak kaki || kuota
+g1: Program pemilih isi linimasa disebut … || algoritma || antivirus || kamera
+g2: Foto lama dipakai untuk kabar baru termasuk … || menyesatkan || bukti kuat || seni
+g2: Sumber paling dapat dipercaya untuk data penduduk adalah … || BPS || akun tanpa nama || komentar
+g2: Jika sumber tidak jelas, sebaiknya … || tidak dibagikan || dibagikan cepat || ditambah cerita
+g2: Judul yang membuat marah perlu … || dibaca isinya dan diperiksa || langsung dipercaya || langsung disebar
+g2: Memeriksa kabar di beberapa media disebut … || verifikasi || provokasi || polarisasi
+g3: Berteman dengan yang berbeda pandangan membantu … || memecah ruang gema || memperkuat gema || menambah hoaks
+g3: Saat berdebat daring, serang … || gagasannya || orangnya || keluarganya
+g3: Moderator grup bertugas … || menjaga aturan diskusi || membocorkan data || memihak satu kubu
+g3: Penggalangan dana daring yang sah memiliki … || laporan yang terbuka || akun rahasia || janji hadiah
+g3: Setelah salah membagikan kabar, sebaiknya … || meralat dan meminta maaf || diam || menyalahkan orang
+info: Persatuan di Layar || 🔁:Ruang gema:suara yang sama terus ;; ↔️:Polarisasi:dua kubu menjauh ;; 🔍:Periksa:sumber, tanggal, bukti ;; 🌉:Jembatan:berdialog dan bekerja sama || Saring sebelum berbagi
+flow: Sebelum Membagikan || io:Input: satu kabar di grup ;; p:Berhenti dan kenali perasaanmu ;; p:Periksa sumber, tanggal, dan bukti ;; d:Apakah benar dan bermanfaat?|Jangan bagikan, beri penjelasan yang sopan ;; p:Bagikan dengan sumbernya ;; io:Output: grup yang tetap sehat
+## 12
+meta: sem=2 | el=3 | emoji=🌉 | model=PjBL | mode=project | tp=F.3.6
+title: Jembatan Persatuan
+desc: Merancang karya digital dan kegiatan nyata yang mempertemukan kelompok berbeda serta menilai dampaknya.
+tt: Proyek – kampanye dan pertemuan nyata
+mt: Dari Tagar Menjadi Teman
+text: Murid dua sekolah di Ternate sering saling mengejek di kolom komentar setelah pertandingan. Tagar damai sudah pernah dibuat. Tagarnya ramai dua hari, lalu ejekan kembali.¶Tahun ini mereka mencoba cara lain. Mereka membuat pertandingan dengan tim [[campuran]]: setiap tim berisi pemain dari kedua sekolah. Setelah itu mereka memasak bersama dan membuat satu video cerita.¶Gordon Allport menjelaskan mengapa cara ini lebih kuat. [[Kontak]] antarkelompok mengurangi prasangka jika kedudukannya setara, tujuannya sama, mereka bekerja sama, dan pihak yang dihormati mendukungnya.¶Tim mengukur hasilnya. Komentar ejekan dalam sebulan turun dari 120 menjadi [[36]].¶Pada proyek ini kelompokmu merancang satu jembatan: karya digital yang disertai pertemuan nyata. Tentukan dua kelompok yang jarang bertemu, rancang kegiatan yang setara, jalankan, lalu ukur perubahannya dengan jujur.
+focus: Prasangka = penilaian buruk terhadap seseorang hanya karena kelompoknya ;; Kontak antarkelompok = pertemuan setara dan bekerja sama yang dapat mengurangi prasangka ;; Indikator dampak = ukuran yang menunjukkan perubahan setelah kegiatan
+fex: Menganggap semua murid sekolah lain sombong ;; Tim campuran memasak dan bermain bersama ;; Komentar ejekan turun dari 120 menjadi 36
+quiz: Kontak antarkelompok paling efektif jika … || kedudukannya setara dan tujuannya sama || satu kelompok memimpin terus || mereka hanya berfoto || tidak ada kerja sama || Itu syarat dari Gordon Allport.
+quiz: Komentar ejekan turun dari 120 menjadi 36. Penurunannya … || 70% || 36% || 84% || 30% || (120 − 36)/120.
+quiz: Kelemahan kampanye yang hanya berupa tagar adalah … || orang belum tentu saling bertemu dan berubah || tidak dapat dilihat || terlalu mahal || dilarang sekolah || Perhatian cepat hilang tanpa kegiatan nyata.
+quiz: Menganggap semua anggota kelompok lain buruk disebut … || prasangka || toleransi || empati || akulturasi || Penilaian dibuat sebelum mengenal.
+quiz: Indikator dampak yang paling tepat adalah … || jumlah pertemanan dan komentar baik antarkelompok || jumlah spanduk || panjang video || harga kamera || Mengukur perubahan hubungan.
+task: Tentukan dua kelompok di sekolah yang jarang bertemu. Tanyakan kepada dua orang dari setiap kelompok apa yang membuat mereka ragu bergaul.
+disc: Apakah pertandingan antarkelompok selalu mendekatkan? Bagaimana merancangnya agar tidak menambah permusuhan?
+pem: Kamu lebih mudah membenci kelompok yang belum pernah kamu ajak makan bersama. Mengapa? || Dua tepi yang dihubungkan jembatan || sky(#e9f7ff,#ffffff) + sea(165,#7cc6e6,#3b8fbd) + ground(200,#cdbf9d) + txt(200,155,"🌉",62) + person(60,190,.85,#2563c9) + person(340,190,.85,#e0405a) + txt(200,40,"dari tagar menjadi teman",20,#14306e) + txt(200,75,"120 → 36",18,#0f766e) + txt(200,220,"setara · bekerja sama · diukur",13,#c2410c)
+lead: Jembatan yang baik dilewati dari dua arah.
+sec: Mengapa pertemuan penting || Prasangka bertahan ketika orang tidak saling mengenal. Kontak yang setara mengubahnya. || kenal → percaya
+sec: Merancang kegiatan || Pilih tujuan yang memerlukan kedua kelompok, bagi peran secara seimbang, dan siapkan aturan. || tim campuran, bukan tim lawan
+sec: Karya digital pendukung || Ceritakan prosesnya, tampilkan kedua pihak secara adil, dan minta izin. || cerita bersama, bukan promosi diri
+sec: Mengukur dampak || Bandingkan sikap, pertemanan, dan percakapan sebelum dan sesudah. || (120 − 36)/120 = 70%
+lkpd: Lembar Rancangan Jembatan || 80 menit dan pelaksanaan 2–3 minggu || Lengkapi rancangan kegiatan. Uji dengan empat syarat Allport, perbaiki, lalu jalankan dan ukur dampaknya. ;; Tabel rancangan: || Rancangan jembatan persatuan || Bagian;Isi;Sudah memenuhi? / Dua kelompok yang dipertemukan;…;… / Tujuan bersama;…;… / Kedudukan setara;…;… / Bentuk kerja sama;…;… / Dukungan guru atau tokoh;…;… / Karya digital;…;… / Ukuran dampak;…;…
+proj: Jembatan Persatuan || Kelompok (4–6 orang) || Bagaimana mempertemukan dua kelompok yang jarang bergaul agar saling percaya? || Satu kegiatan bersama, satu karya digital, dan laporan dampak dengan data sebelum dan sesudah. || Pilih dua kelompok dan ukur keadaan awal. ;; Rancang kegiatan bersama wakil kedua kelompok. ;; Jalankan kegiatan. ;; Buat karya digital dengan izin. ;; Ukur lagi dan presentasikan hasilnya. || “Bangun dari dua sisi.”
+game: Roket Jembatan || 🌉 || rocket || Luncurkan roket dengan merancang pertemuan yang setara dan mengukur dampaknya. || Prasangka dan kontak ;; Rancangan kegiatan ;; Ukuran dampak
+g1: Menilai buruk sebelum mengenal disebut … || prasangka || empati || kerja sama
+g1: Tokoh teori kontak antarkelompok adalah … || Gordon Allport || Karl Marx || Adam Smith
+g1: Merasakan keadaan orang lain disebut … || empati || prasangka || apatis
+g1: Gambaran umum yang disamaratakan disebut … || stereotip || statistik || sampel
+g1: Memperlakukan berbeda karena kelompoknya disebut … || diskriminasi || toleransi || adaptasi
+g2: Tim yang mendekatkan dua sekolah adalah tim … || campuran || lawan || tertutup
+g2: Panitia sebaiknya berasal dari … || kedua kelompok || satu kelompok || luar kota
+g2: Tujuan bersama yang baik memerlukan … || kerja sama kedua pihak || kemenangan satu pihak || diam
+g2: Unggahan foto peserta memerlukan … || izin || hadiah || sensor semua
+g2: Dukungan yang memperkuat kegiatan berasal dari … || guru dan tokoh yang dihormati || akun palsu || provokator
+g3: Dari 50 komentar buruk menjadi 20 berarti turun … || 60% || 30% || 40%
+g3: Pertemanan lintas kelompok dari 5 menjadi 15 berarti menjadi … || 3 kali || 10 kali || 2 kali
+g3: Data sebelum kegiatan disebut data … || awal || akhir || contoh
+g3: Jika dampaknya kecil, tim perlu … || memperbaiki rancangan || memalsukan data || menyerah
+g3: Agar berlanjut, kegiatan sebaiknya … || dijadwalkan rutin || dilakukan sekali || dirahasiakan
+info: Jembatan Persatuan || 🤝:Setara:kedudukan sama ;; 🎯:Satu tujuan:perlu kedua pihak ;; 🎬:Karya:cerita dari dua sisi ;; 📏:Ukur:sebelum dan sesudah || Bangun dari dua sisi
+flow: Merancang Jembatan || io:Input: dua kelompok yang jarang bertemu ;; p:Ukur keadaan awal ;; p:Rancang kegiatan bersama wakil keduanya ;; d:Apakah kedudukan dan tugasnya setara?|Ubah pembagian peran ;; p:Jalankan dan buat karya digital ;; io:Output: dampak yang terukur
