@@ -1,0 +1,258 @@
+## 1
+meta: sem=1 | el=1 | emoji=🔬 | model=Inkuiri | mode=read | tp=F.1.1
+title: Struktur dan Fungsi Organel Sel
+desc: Mengaitkan struktur organel dengan fungsinya dan menjelaskan kerja sama antarorganel dalam membuat, mengemas, dan mengirim zat.
+tt: Fenomena – air liur yang muncul saat mencium masakan
+mt: Pabrik Kecil di Dalam Kelenjar Ludah
+text: Aroma ikan bakar di Pasar Gamalama membuat mulut Aisyah berair. Dalam semenit, kelenjar ludahnya mengeluarkan enzim amilase. Enzim itu tidak datang dari luar. Setiap sel kelenjar membuatnya sendiri.¶Perintah pembuatannya disimpan di dalam inti sel atau [[nukleus]]. Salinan perintah itu dikirim ke ribosom yang menempel pada retikulum endoplasma kasar. Di sana asam amino dirangkai menjadi protein.¶Protein yang baru jadi dibawa ke [[badan Golgi]]. Organel ini menyempurnakan, memilah, dan membungkusnya ke dalam kantong kecil yang disebut vesikel. Vesikel bergerak ke tepi sel, menyatu dengan membran, lalu melepaskan isinya.¶Semua pekerjaan itu memerlukan energi. Energi disediakan oleh [[mitokondria]] dalam bentuk ATP. Karena itu sel yang bekerja keras, seperti sel otot jantung, memiliki mitokondria jauh lebih banyak daripada sel kulit.¶Sel tumbuhan memiliki bagian yang tidak dimiliki sel hewan, yaitu dinding sel, kloroplas, dan vakuola besar. Jika satu organel rusak, organel lain ikut terganggu. Sel hidup karena bagian-bagiannya bekerja sama.
+focus: Organel = bagian di dalam sel yang memiliki bentuk dan tugas tertentu ;; Retikulum endoplasma kasar = saluran membran dengan ribosom di permukaannya, tempat protein dibuat dan disalurkan ;; Mitokondria = organel yang menghasilkan ATP melalui respirasi sel
+fex: Lipatan membran dalam mitokondria memperluas tempat pembentukan ATP ;; Sel hati memiliki banyak retikulum endoplasma halus untuk menetralkan racun ;; Sel darah merah manusia yang matang tidak memiliki inti sehingga ruang untuk hemoglobin bertambah
+quiz: Urutan perjalanan enzim amilase dari pembuatan sampai keluar sel adalah … || ribosom, retikulum endoplasma, badan Golgi, vesikel || badan Golgi, nukleus, ribosom, vesikel || vesikel, mitokondria, ribosom, nukleus || lisosom, badan Golgi, ribosom, nukleus || Protein dirangkai, disalurkan, dikemas, lalu dikirim.
+quiz: Sel otot jantung memiliki sangat banyak mitokondria karena … || memerlukan banyak ATP untuk terus berkontraksi || harus membuat dinding sel || tidak memiliki inti || melakukan fotosintesis || Jantung berdetak tanpa berhenti.
+quiz: Bagian yang ada pada sel tumbuhan tetapi tidak ada pada sel hewan adalah … || dinding sel dan kloroplas || mitokondria dan ribosom || nukleus dan membran sel || badan Golgi dan vesikel || Dinding sel memberi bentuk yang kaku.
+quiz: Jika badan Golgi berhenti bekerja, sel kelenjar ludah akan … || gagal mengemas dan mengirim amilase || berhenti memiliki membran || berubah menjadi sel tumbuhan || membuat amilase lebih cepat || Protein tidak sampai ke luar sel.
+quiz: Lisosom berisi enzim pencerna. Tugasnya adalah … || menguraikan organel rusak dan benda asing || membuat gula dengan cahaya || menyimpan DNA || membentuk ATP || Lisosom membersihkan sel.
+task: Pilih satu sel tubuhmu, misalnya sel otot, sel hati, atau sel kelenjar. Tentukan organel apa yang paling banyak dimilikinya, lalu jelaskan hubungan organel itu dengan pekerjaan selnya dalam satu paragraf.
+disc: Sel darah merah manusia kehilangan intinya ketika matang dan hanya hidup sekitar 120 hari. Apa keuntungan dan kerugian sel yang tidak memiliki inti?
+pem: Kelenjar ludahmu dapat mengeluarkan sekitar satu liter ludah sehari. Siapa yang membuat enzim di dalamnya, dan dari mana energinya? || Murid mengamati sel dengan mikroskop || sky(#e8f6f3,#ffffff) + ground(180,#cfe5da) + txt(95,168,"🔬",52) + txt(205,168,"🧫",48) + person(325,197,.85,#0f766e) + txt(190,40,"siapa pekerjanya?",20,#14306e) + txt(150,82,"inti → ribosom → Golgi",14,#b91c1c) + txt(200,217,"buat · kemas · kirim · energi",12,#0f5132)
+lead: Setiap organel memiliki tugas. Dengan melihat bentuk dan jumlahnya, kita dapat menebak pekerjaan sebuah sel.
+sec: Pusat perintah || Nukleus menyimpan DNA dan mengatur kegiatan sel. Salinan perintah keluar melalui pori membran inti. || DNA → salinan RNA → ribosom
+sec: Jalur pembuatan protein || Ribosom merangkai asam amino, retikulum endoplasma kasar menyalurkan, badan Golgi mengemas, dan vesikel mengirim. || Contoh hasilnya: amilase, insulin, dan antibodi
+sec: Penyedia dan pembersih || Mitokondria menghasilkan ATP. Lisosom menguraikan benda asing dan organel rusak. Retikulum endoplasma halus membuat lemak dan menetralkan racun. || Sel hati kaya akan ketiganya
+sec: Sel hewan dan sel tumbuhan || Sel tumbuhan memiliki dinding sel, kloroplas, dan vakuola besar. Sel hewan memiliki sentriol dan bentuk yang lebih lentur. || Bawang merah: dinding selnya terlihat seperti susunan bata
+sec: Struktur mendukung fungsi || Permukaan yang berlipat memperluas tempat reaksi, sedangkan bentuk pipih mempercepat pertukaran zat. || Krista pada mitokondria, sel darah merah yang cekung
+lkpd: Membandingkan Sel Bawang dan Sel Pipi || 80 menit || Buat preparat kulit bawang merah dan sel pipi. Teteskan metilen biru pada sel pipi, amati dengan perbesaran 100 kali lalu 400 kali, dan gambar bagian yang terlihat. Pakai tusuk gigi bersih untuk satu orang saja dan buang ke wadah khusus. ;; Tabel pengamatan: || Bagian sel yang terlihat || Bagian;Sel bawang merah;Sel pipi;Tugas bagian itu / Dinding sel;…;…;… / Membran sel;…;…;… / Inti sel;…;…;… / Sitoplasma;…;…;…
+proj: Komik Petualangan di Dalam Sel || Kelompok (3–4 orang) || Bagaimana menjelaskan kerja sama organel kepada murid SMP tanpa membuat mereka menghafal? || Komik enam sampai delapan halaman tentang perjalanan satu protein dari inti sampai keluar sel. || Pilih protein yang akan diceritakan, misalnya insulin. ;; Susun urutan organel yang dilewatinya. ;; Beri watak sesuai tugas setiap organel. ;; Tambahkan satu masalah ketika organel rusak. ;; Uji komik kepada tiga pembaca. || “Kecil tempatnya, besar kerjanya.”
+game: Roket Organel || 🔬 || rocket || Luncurkan roket dengan memasangkan organel, bentuk, dan tugasnya. || Tugas organel ;; Jalur protein ;; Sel hewan dan tumbuhan
+g1: Organel penghasil ATP adalah … || mitokondria || lisosom || vakuola
+g1: Tempat merangkai protein adalah … || ribosom || sentriol || kloroplas
+g1: DNA sebagian besar disimpan di … || nukleus || vesikel || membran sel
+g1: Organel tempat fotosintesis adalah … || kloroplas || badan Golgi || lisosom
+g1: Pengatur keluar masuk zat adalah … || membran sel || ribosom || sentriol
+g2: Setelah dari retikulum endoplasma, protein dibawa ke … || badan Golgi || nukleus || kloroplas
+g2: Kantong kecil pembawa protein disebut … || vesikel || krista || pori
+g2: Racun obat dinetralkan oleh retikulum endoplasma … || halus || kasar || berdinding
+g2: Organel tua diuraikan oleh … || lisosom || ribosom || vakuola besar
+g2: Insulin dikeluarkan dari sel melalui … || eksositosis || fotosintesis || pembelahan
+g3: Bentuk sel tumbuhan kaku karena memiliki … || dinding sel || lisosom || sentriol
+g3: Sel yang tidak memiliki inti saat matang adalah … || sel darah merah || sel otot jantung || sel saraf
+g3: Vakuola besar pada tumbuhan menyimpan … || air dan zat terlarut || DNA || kromosom
+g3: Lipatan membran dalam mitokondria disebut … || krista || stroma || tilakoid
+g3: Sel akar bawang tidak hijau karena tidak memiliki … || kloroplas || mitokondria || nukleus
+info: Organel Sel || 🧠:Nukleus:menyimpan perintah ;; 🧵:Ribosom:merangkai protein ;; 📦:Badan Golgi:mengemas dan memilah ;; ⚡:Mitokondria:menghasilkan ATP || Bentuk organel mendukung tugasnya
+flow: Menebak Pekerjaan Sel dari Organelnya || io:Input: gambar atau data organel sebuah sel ;; p:Hitung organel yang paling banyak ;; p:Ingat tugas organel itu ;; d:Apakah ada dinding sel?|Bandingkan dengan sel hewan ;; p:Hubungkan tugas organel dengan pekerjaan sel ;; io:Output: dugaan pekerjaan sel beserta alasannya
+## 2
+meta: sem=1 | el=1 | emoji=🧬 | model=Inkuiri | mode=read | tp=F.1.2
+title: Pembelahan Sel: Mitosis dan Meiosis
+desc: Menerapkan prinsip tahapan mitosis dan meiosis untuk menjelaskan pertumbuhan, penyembuhan luka, pembentukan gamet, dan akibat kesalahan pembelahan.
+tt: Fenomena – luka yang menutup
+mt: Luka Karang di Kaki Rahman
+text: Kaki Rahman tergores karang di Pantai Sulamadaha. Sepuluh hari kemudian lukanya menutup. Kulit baru itu berasal dari sel di tepi luka yang membelah berulang kali.¶Pembelahan ini disebut [[mitosis]]. Satu sel menghasilkan dua sel yang jumlah kromosomnya sama dengan sel asal. Pada manusia, sel dengan 46 kromosom menghasilkan dua sel yang masing-masing memiliki 46 kromosom.¶Sebelum membelah, DNA disalin pada tahap interfase. Kemudian kromosom memadat pada profase, berjajar di tengah pada metafase, ditarik ke dua kutub pada anafase, dan dibungkus inti baru pada telofase. Sel lalu terbagi melalui [[sitokinesis]].¶Sel telur dan sperma dibentuk dengan cara lain, yaitu [[meiosis]]. Sel membelah dua kali dan menghasilkan empat sel dengan 23 kromosom. Pada tahap awal, kromosom sepasang bertukar bagian. Peristiwa itu disebut pindah silang dan membuat setiap gamet berbeda.¶Pembelahan diatur dengan ketat. Jika pengaturannya rusak, sel membelah tanpa kendali dan menjadi kanker. Jika kromosom gagal berpisah saat meiosis, jumlah kromosom anak dapat berubah, misalnya 47 pada sindrom Down.
+focus: Mitosis = pembelahan yang menghasilkan dua sel dengan jumlah kromosom sama seperti sel asal ;; Meiosis = dua kali pembelahan yang menghasilkan empat sel dengan setengah jumlah kromosom ;; Pindah silang = pertukaran bagian antara kromosom yang sepasang pada profase I
+fex: Sel ujung akar bawang memiliki 16 kromosom, dan sel hasil mitosisnya juga 16 ;; Sel telur manusia memiliki 23 kromosom ;; Setelah 5 kali mitosis, satu sel menjadi 2⁵ = 32 sel
+quiz: Kulit yang luka menutup kembali karena sel di sekitarnya melakukan … || mitosis || meiosis || fotosintesis || pindah silang || Sel baru harus sama dengan sel asal.
+quiz: Kromosom berjajar di bidang tengah sel pada tahap … || metafase || profase || anafase || telofase || Setelah itu kromosom ditarik ke kutub.
+quiz: Satu sel dengan 46 kromosom mengalami meiosis. Hasilnya adalah … || empat sel dengan 23 kromosom || dua sel dengan 46 kromosom || empat sel dengan 46 kromosom || dua sel dengan 23 kromosom || Dua kali pembelahan, satu kali penyalinan DNA.
+quiz: Dua saudara kandung tidak sama persis karena … || pindah silang dan pembagian acak kromosom pada meiosis || mitosis pada kulit || jumlah kromosomnya selalu berbeda || DNA tidak pernah disalin || Setiap gamet membawa gabungan yang berbeda.
+quiz: Kanker terjadi ketika … || sel membelah tanpa kendali || sel berhenti membelah || sel kehilangan membran || sel telur dibuahi || Pengatur siklus selnya rusak.
+task: Catat perubahan luka kecil, pertumbuhan kuku, atau panjang akar bawang selama satu minggu. Buat grafiknya, lalu jelaskan hubungannya dengan mitosis dalam satu paragraf.
+disc: Obat kanker menghambat sel yang membelah cepat. Mengapa rambut pasien sering ikut rontok?
+pem: Kulitmu berganti sekitar sebulan sekali, tetapi bentuk wajahmu tetap sama. Bagaimana sel baru tahu harus menjadi seperti sel lama? || Murid memeriksa luka yang mulai menutup di tepi pantai || sky(#dff1fb,#ffffff) + sea(165,#7cc4dc,#3b93b8) + ground(188,#ead9b0) + txt(90,150,"🩹",44) + txt(195,150,"🧬",48) + person(325,197,.85,#dc2626) + txt(190,40,"dari mana kulit baru?",20,#14306e) + txt(150,82,"1 → 2 → 4 → 8",15,#b91c1c) + txt(200,217,"salin · jajarkan · pisahkan · bagi",12,#7c2d12)
+lead: Pembelahan sel membuat kita tumbuh, menyembuhkan luka, dan mewariskan sifat.
+sec: Siklus sel || Interfase terdiri atas G1 (tumbuh), S (menyalin DNA), dan G2 (bersiap). Tahap M adalah pembelahan. Sebagian besar waktu sel habis di interfase. || Contoh siklus 24 jam: G1 11 jam, S 8 jam, G2 4 jam, M 1 jam
+sec: Tahap mitosis || Profase: kromosom memadat. Metafase: berjajar di tengah. Anafase: kromatid ditarik ke kutub. Telofase: inti baru terbentuk. || Urutan: P – M – A – T
+sec: Tahap meiosis || Meiosis I memisahkan pasangan kromosom. Meiosis II memisahkan kromatid. Pindah silang terjadi pada profase I. || 2n → n, misalnya 46 → 23
+sec: Sitokinesis || Pada sel hewan, membran mencekik ke dalam. Pada sel tumbuhan, vesikel badan Golgi membentuk dinding baru di tengah. || Dinding yang kaku tidak dapat dicekik
+sec: Ketika pembelahan keliru || Pembelahan tanpa kendali menyebabkan kanker. Gagal berpisah pada meiosis menyebabkan jumlah kromosom berubah. || Trisomi 21: 47 kromosom
+lkpd: Menghitung Sel yang Membelah || 80 menit || Amati preparat ujung akar bawang merah, atau foto preparat dari guru, dengan perbesaran 400 kali. Hitung 100 sel, kelompokkan menurut tahapnya, lalu tentukan tahap yang paling lama. Bekerja hati-hati dengan silet dan zat warna. ;; Tabel pengamatan: || Banyak sel pada setiap tahap || Tahap;Banyak sel;Persentase (%);Perkiraan lama pada siklus 24 jam (jam) / Interfase;…;…;… / Profase;…;…;… / Metafase;…;…;… / Anafase;…;…;… / Telofase;…;…;…
+proj: Peraga Pembelahan dari Barang Bekas || Kelompok (4 orang) || Bagaimana menunjukkan perbedaan mitosis dan meiosis tanpa mikroskop? || Peraga bergerak dari benang, tutup botol, dan kardus, disertai penjelasan tiga menit. || Tentukan jumlah kromosom contoh. ;; Buat kromosom dari dua warna benang. ;; Susun tahap mitosis dan meiosis. ;; Tunjukkan pindah silang. ;; Peragakan di depan kelas lain. || “Satu menjadi dua, tetap terjaga.”
+game: Duel Pembelahan || 🧬 || duel || Adu cepat menentukan tahap, jumlah kromosom, dan akibat pembelahan. || Tahap mitosis ;; Meiosis dan gamet ;; Kendali pembelahan
+g1: DNA disalin pada tahap … || S || G1 || anafase
+g1: Kromatid ditarik ke kutub pada … || anafase || profase || metafase
+g1: Membran inti terbentuk kembali pada … || telofase || metafase || profase
+g1: Mitosis menghasilkan … sel. || 2 || 4 || 8
+g1: Pembagian sitoplasma disebut … || sitokinesis || interfase || replikasi
+g2: Meiosis menghasilkan … sel. || 4 || 2 || 1
+g2: Sel dengan 24 kromosom menghasilkan gamet dengan … kromosom. || 12 || 24 || 48
+g2: Pindah silang terjadi pada … || profase I || metafase II || telofase II
+g2: Meiosis pada manusia berlangsung di … || testis dan ovarium || kulit || hati
+g2: Penyatuan sel telur (23) dan sperma (23) menghasilkan … kromosom. || 46 || 23 || 92
+g3: Satu sel setelah 4 kali mitosis menjadi … sel. || 16 || 8 || 4
+g3: Benjolan akibat pembelahan tanpa kendali disebut … || tumor || jerawat || gamet
+g3: Sindrom Down memiliki … kromosom. || 47 || 46 || 45
+g3: Radiasi berlebihan berbahaya karena dapat merusak … || DNA || air liur || dinding sel
+g3: Sel tumbuhan membagi diri dengan membentuk … || dinding baru di tengah || cekungan di tepi || ekor
+info: Pembelahan Sel || 📋:Interfase:menyalin DNA ;; ✌️:Mitosis:2 sel yang sama ;; 🍀:Meiosis:4 sel, setengah kromosom ;; 🛑:Kendali:mencegah kanker || Salin dahulu, baru bagi
+flow: Menentukan Jenis Pembelahan || io:Input: jumlah sel hasil dan jumlah kromosomnya ;; p:Bandingkan dengan kromosom sel asal ;; d:Apakah kromosomnya tetap sama?|Jika setengah dan selnya empat, itu meiosis ;; p:Periksa jumlah sel hasilnya ada dua ;; p:Hubungkan dengan tumbuh atau pembentukan gamet ;; io:Output: jenis pembelahan dan tempat terjadinya
+## 3
+meta: sem=1 | el=1 | emoji=💧 | model=PBL | mode=read | tp=F.1.3
+title: Transpor Zat melalui Membran
+desc: Menerapkan prinsip difusi, osmosis, transpor aktif, endositosis, dan eksositosis untuk menjelaskan pengawetan ikan, cairan infus, dan pemupukan.
+tt: Masalah – cairan infus yang tidak boleh sembarangan
+mt: Mengapa Infus Bukan Air Biasa?
+text: Setelah dua hari diare, Fikri lemas dan dibawa ke puskesmas. Perawat memasang infus berisi larutan garam 0,9%. Adiknya bertanya mengapa cairan itu tidak diganti dengan air matang saja.¶Membran sel bersifat [[selektif permeabel]]. Air mudah lewat, tetapi banyak zat terlarut tertahan. Jika dua larutan yang berbeda kepekatannya dipisahkan membran, air bergerak dari larutan encer ke larutan pekat. Peristiwa ini disebut [[osmosis]].¶Sel darah merah dalam air murni akan kemasukan air, menggembung, lalu pecah. Dalam larutan yang terlalu asin, air keluar dan sel mengerut. Larutan garam 0,9% bersifat [[isotonik]] terhadap darah sehingga bentuk sel tetap.¶Gerak air dan oksigen seperti ini tidak memerlukan energi dan disebut transpor pasif. Sel juga dapat memindahkan zat melawan arah, dari yang sedikit ke yang banyak. Cara ini disebut transpor aktif dan memakai ATP. Pompa natrium-kalium mengeluarkan tiga ion natrium dan memasukkan dua ion kalium setiap kali bekerja.¶Nelayan Ternate sudah lama memakai prinsip osmosis. Garam menarik air dari daging ikan dan dari sel bakteri, sehingga ikan asin awet.
+focus: Difusi = gerak zat dari tempat berkepekatan tinggi ke tempat berkepekatan rendah ;; Osmosis = gerak air melalui membran selektif permeabel dari larutan encer ke larutan pekat ;; Transpor aktif = pemindahan zat melawan perbedaan kepekatan dengan memakai ATP
+fex: Bau masakan menyebar ke seluruh rumah melalui difusi ;; Kentang dalam larutan garam pekat menjadi lembek karena kehilangan air ;; Sel akar menyerap ion mineral dari tanah yang miskin mineral dengan transpor aktif
+quiz: Air murni tidak boleh dimasukkan langsung ke pembuluh darah karena … || sel darah merah kemasukan air lalu pecah || darah menjadi terlalu asin || air tidak dapat bercampur dengan darah || sel darah merah mengerut || Air murni bersifat hipotonik terhadap sel.
+quiz: Garam mengawetkan ikan karena … || menarik air dari daging dan sel bakteri || menambah air ke sel bakteri || membuat ikan tetap hidup || mengubah protein menjadi gula || Bakteri tidak dapat hidup tanpa cukup air.
+quiz: Pemindahan zat yang memerlukan ATP adalah … || transpor aktif || difusi || osmosis || difusi dipermudah || Zat dipindahkan melawan perbedaan kepekatan.
+quiz: Tanaman yang dipupuk terlalu banyak menjadi layu karena … || air keluar dari sel akar ke tanah yang lebih pekat || air masuk terlalu banyak ke akar || daunnya kekurangan cahaya || pupuknya membuat klorofil || Larutan tanah menjadi hipertonik.
+quiz: Sel darah putih menelan bakteri dengan cara … || endositosis || osmosis || difusi || eksositosis || Membran melekuk dan membungkus bakteri.
+task: Rendam tiga potong wortel atau kentang yang sama panjang dalam air biasa, air garam encer, dan air garam pekat selama satu jam. Ukur panjangnya, catat, lalu jelaskan hasilnya dengan istilah hipotonik dan hipertonik.
+disc: Orang yang terapung di laut selama berhari-hari dilarang minum air laut walaupun sangat haus. Mengapa minum air laut justru membuatnya makin kekurangan air?
+pem: Ikan yang ditaburi garam mengeluarkan air, padahal tidak diperas. Ke mana air itu pergi dan siapa yang menariknya? || Nelayan menaburkan garam pada ikan || sky(#dbeffb,#ffffff) + sea(160,#7cc4dc,#3b93b8) + ground(186,#e8d5a5) + txt(90,166,"🐟",50) + txt(195,166,"🧂",46) + person(325,197,.85,#1d4ed8) + txt(190,40,"siapa yang menarik air?",20,#14306e) + txt(150,82,"encer → pekat",15,#b91c1c) + txt(200,217,"difusi · osmosis · transpor aktif",12,#7c2d12)
+lead: Hidup matinya sel bergantung pada apa yang lewat di membrannya.
+sec: Membran sel || Membran tersusun atas dua lapis fosfolipid dengan protein di antaranya. Gas dan zat larut lemak lewat dengan mudah, sedangkan ion memerlukan protein saluran. || O₂ dan CO₂ lewat langsung, Na⁺ melalui protein
+sec: Transpor pasif || Difusi, difusi dipermudah, dan osmosis berjalan mengikuti perbedaan kepekatan tanpa ATP. || Glukosa masuk sel melalui protein pembawa
+sec: Tiga keadaan larutan || Hipotonik lebih encer, isotonik sama pekat, dan hipertonik lebih pekat daripada isi sel. || Sel darah merah: pecah, tetap, mengerut
+sec: Transpor aktif || Protein pompa memakai ATP untuk memindahkan zat melawan perbedaan kepekatan. || 3 Na⁺ keluar, 2 K⁺ masuk, 1 ATP
+sec: Pemindahan dalam jumlah besar || Endositosis memasukkan zat dengan lekukan membran. Eksositosis mengeluarkan zat melalui vesikel. || Fagositosis bakteri, pengeluaran insulin
+lkpd: Osmosis pada Kentang || 80 menit || Potong kentang menjadi empat balok berukuran sama, timbang, lalu rendam dalam larutan gula 0; 0,2; 0,4; dan 0,6 M selama 30 menit. Keringkan permukaannya, timbang lagi, dan buat grafik perubahan massanya. Hati-hati memakai pisau. ;; Tabel pengamatan: || Perubahan massa kentang || Kepekatan larutan (M);Massa awal (g);Massa akhir (g);Perubahan (%);Sifat larutan terhadap sel / 0;…;…;…;… / 0,2;…;…;…;… / 0,4;…;…;…;… / 0,6;…;…;…;…
+proj: Resep Asin yang Pas || Kelompok (4 orang) || Berapa takaran garam yang membuat ikan awet tetapi tidak terlalu asin? || Laporan uji tiga takaran garam, grafik kehilangan massa, dan saran untuk pengolah ikan. || Wawancarai pengolah ikan asin. ;; Tentukan tiga takaran garam. ;; Timbang ikan sebelum dan sesudah digarami. ;; Catat bau dan teksturnya setiap hari. ;; Susun saran yang memperhatikan kesehatan. || “Garam secukupnya, awet hasilnya.”
+game: Kabur dari Sel || 💧 || escape || Pecahkan teka-teki membran agar pintu protein terbuka. || Difusi dan osmosis ;; Keadaan larutan ;; Transpor aktif
+g1: Osmosis adalah gerak … || air || garam || protein
+g1: Difusi berjalan dari kepekatan … || tinggi ke rendah || rendah ke tinggi || sama ke sama
+g1: Oksigen masuk ke sel dengan cara … || difusi || eksositosis || transpor aktif
+g1: Membran yang hanya meloloskan zat tertentu disebut … || selektif permeabel || kedap || berpori besar
+g1: Transpor pasif … ATP. || tidak memerlukan || selalu memerlukan || menghasilkan banyak
+g2: Sel hewan dalam larutan hipertonik akan … || mengerut || pecah || membelah
+g2: Sel tumbuhan dalam air murni tidak pecah karena memiliki … || dinding sel || inti || kloroplas
+g2: Infus garam yang aman untuk darah memiliki kepekatan … || 0,9% || 9% || 0%
+g2: Larutan yang sama pekat dengan isi sel disebut … || isotonik || hipotonik || hipertonik
+g2: Kentang bertambah berat dalam larutan … || hipotonik || hipertonik || isotonik
+g3: Pompa natrium-kalium mengeluarkan … ion natrium. || 3 || 2 || 1
+g3: Pompa natrium-kalium memasukkan … ion kalium. || 2 || 3 || 5
+g3: Energi untuk pompa berasal dari … || ATP || cahaya || garam
+g3: Insulin dikeluarkan sel pankreas dengan … || eksositosis || endositosis || osmosis
+g3: Akar menyerap ion dari tanah miskin mineral dengan … || transpor aktif || osmosis || difusi biasa
+info: Transpor Membran || 🌬️:Difusi:tinggi ke rendah ;; 💧:Osmosis:air ke larutan pekat ;; 🔋:Transpor aktif:memakai ATP ;; 📦:Endositosis:membungkus dan memasukkan || Membran memilih siapa yang lewat
+flow: Meramalkan Arah Gerak Air || io:Input: kepekatan larutan luar dan isi sel ;; p:Bandingkan kedua kepekatan ;; d:Apakah larutan luar lebih pekat?|Jika lebih encer, air masuk ke sel ;; p:Air keluar dari sel ;; p:Periksa apakah sel memiliki dinding ;; io:Output: sel mengerut, tetap, atau menggembung
+## 4
+meta: sem=1 | el=1 | emoji=🧪 | model=Inkuiri | mode=read | tp=F.1.4
+title: Enzim dan Aktivitasnya
+desc: Menerapkan sifat enzim serta pengaruh suhu, pH, dan jumlah substrat untuk meningkatkan aktivitas reaksi metabolisme.
+tt: Penyelidikan – daun pepaya dan daging yang empuk
+mt: Rahasia Daging Empuk Mama Halimah
+text: Mama Halimah membungkus daging sapi dengan daun pepaya selama 30 menit sebelum memasaknya. Dagingnya empuk, padahal waktu merebusnya lebih singkat. Getah pepaya mengandung papain, yaitu [[enzim]] yang memotong protein.¶Enzim adalah protein yang mempercepat reaksi tanpa ikut habis. Zat yang diolahnya disebut [[substrat]]. Substrat menempel pada bagian enzim yang disebut sisi aktif. Bentuknya harus cocok, sehingga papain hanya memotong protein dan tidak mengubah tepung.¶Enzim menurunkan [[energi aktivasi]], yaitu energi yang diperlukan untuk memulai reaksi. Karena itu reaksi yang seharusnya sangat lambat dapat selesai dalam hitungan detik pada suhu tubuh.¶Ketika Mama Halimah pernah merendam daging dalam air mendidih bersama daun pepaya, hasilnya tetap keras. Panas mengubah bentuk enzim sehingga sisi aktifnya rusak. Kerusakan ini disebut denaturasi.¶Setiap enzim memiliki suhu dan pH terbaik. Amilase di mulut bekerja baik pada pH sekitar 7, pepsin di lambung pada pH sekitar 2, dan tripsin di usus pada pH sekitar 8.
+focus: Enzim = protein yang mempercepat reaksi dalam tubuh tanpa ikut habis ;; Sisi aktif = bagian enzim tempat substrat menempel dan bereaksi ;; Denaturasi = perubahan bentuk enzim karena panas atau pH ekstrem sehingga tidak dapat bekerja
+fex: Nasi yang dikunyah lama terasa manis karena amilase mengubah tepung menjadi gula ;; Potongan apel tidak cepat cokelat jika diberi air jeruk karena enzimnya terhambat pH rendah ;; Hati ayam berbusa dalam hidrogen peroksida karena enzim katalase melepaskan oksigen
+quiz: Papain memotong protein tetapi tidak mengubah tepung karena … || bentuk sisi aktifnya hanya cocok dengan protein || tepung tidak memiliki massa || papain sudah habis || tepung lebih panas || Enzim bekerja khusus pada substratnya.
+quiz: Enzim mempercepat reaksi dengan cara … || menurunkan energi aktivasi || menaikkan suhu tubuh || menambah jumlah substrat || mengubah hasil akhir || Reaksi lebih mudah dimulai.
+quiz: Air mendidih membuat daun pepaya tidak lagi mengempukkan daging karena … || enzimnya terdenaturasi || dagingnya hilang || proteinnya bertambah || airnya terlalu asam || Bentuk sisi aktif berubah.
+quiz: Pepsin bekerja paling baik pada pH sekitar 2. Tempat kerjanya adalah … || lambung || mulut || usus besar || darah || Lambung mengandung asam klorida.
+quiz: Setelah semua sisi aktif terisi, penambahan substrat membuat laju reaksi … || tetap || naik terus || menjadi nol || turun drastis || Jumlah enzim menjadi pembatas.
+task: Kunyah sepotong nasi atau roti tawar selama satu menit sebelum menelannya. Catat perubahan rasanya setiap 15 detik, lalu jelaskan dengan istilah enzim, substrat, dan hasil reaksi.
+disc: Deterjen dengan enzim disarankan dipakai dengan air hangat, bukan air mendidih. Mengapa? Apa yang terjadi jika noda darah dicuci dengan air mendidih?
+pem: Daging yang dibungkus daun pepaya menjadi empuk tanpa direbus lama. Apa yang bekerja di dalam getahnya? || Dapur dengan daging dan daun pepaya || sky(#fff4e3,#ffffff) + ground(180,#e6cfa5) + txt(90,167,"🥩",50) + txt(195,167,"🍃",50) + person(325,197,.85,#be123c) + txt(190,40,"empuk tanpa lama direbus?",19,#14306e) + txt(150,82,"substrat + enzim → hasil",14,#b91c1c) + txt(200,217,"cocok · cepat · suhu · pH",12,#7c2d12)
+lead: Hampir semua reaksi dalam tubuh memerlukan enzim. Mengatur suhu dan pH berarti mengatur kecepatannya.
+sec: Bagian enzim || Bagian protein disebut apoenzim. Sebagian enzim memerlukan pembantu, misalnya ion logam atau vitamin yang bertugas sebagai koenzim. || Vitamin B3 menjadi bagian koenzim NAD
+sec: Cara kerja || Model kunci dan gembok menggambarkan bentuk yang pas. Model induced fit menunjukkan sisi aktif yang menyesuaikan diri ketika substrat datang. || E + S → ES → E + P
+sec: Pengaruh suhu || Laju naik sampai suhu optimum, lalu turun tajam karena denaturasi. Suhu rendah hanya memperlambat dan tidak merusak. || Enzim manusia: optimum sekitar 37 °C
+sec: Pengaruh pH dan substrat || Setiap enzim memiliki pH optimum. Penambahan substrat menaikkan laju sampai semua sisi aktif terisi. || Pepsin pH 2, amilase pH 7, tripsin pH 8
+sec: Penghambat || Penghambat kompetitif berebut sisi aktif, sedangkan nonkompetitif menempel di tempat lain dan mengubah bentuk enzim. || Sebagian obat bekerja sebagai penghambat enzim
+lkpd: Busa dari Hati Ayam || 80 menit || Masukkan potongan hati ayam yang sama besar ke dalam empat tabung berisi hidrogen peroksida 3%. Perlakuannya: hati segar, hati direbus, hati diberi cuka, dan tanpa hati. Ukur tinggi busa setelah satu menit. Pakai kacamata dan sarung tangan. ;; Tabel pengamatan: || Tinggi busa akibat kerja katalase || Perlakuan;Tinggi busa (cm);Nyala bara di mulut tabung;Kesimpulan / Hati segar;…;…;… / Hati direbus;…;…;… / Hati diberi cuka;…;…;… / Tanpa hati;…;…;…
+proj: Pengempuk Alami Terbaik || Kelompok (4 orang) || Bahan alami mana yang paling cepat mengempukkan daging tanpa merusak rasanya? || Laporan uji pepaya, nanas, dan jahe, grafik keempukan, serta resep. || Cari enzim pada setiap bahan. ;; Samakan ukuran daging dan waktu. ;; Ukur keempukan dengan beban yang sama. ;; Minta lima orang menilai rasanya. ;; Susun resep dan alasannya. || “Pas waktunya, empuk hasilnya.”
+game: Roket Enzim || 🧪 || rocket || Luncurkan roket dengan memilih suhu, pH, dan substrat yang tepat. || Sifat enzim ;; Suhu dan pH ;; Substrat dan penghambat
+g1: Sebagian besar enzim tersusun atas … || protein || tepung || garam
+g1: Zat yang diolah enzim disebut … || substrat || koenzim || produk
+g1: Setelah reaksi selesai, enzim … || dapat dipakai lagi || habis || menjadi gula
+g1: Tempat substrat menempel disebut … || sisi aktif || inti || krista
+g1: Amilase mengubah tepung menjadi … || gula || protein || lemak
+g2: Enzim tubuh manusia bekerja baik pada suhu sekitar … || 37 °C || 80 °C || 5 °C
+g2: pH terbaik untuk pepsin adalah sekitar … || 2 || 7 || 10
+g2: Enzim yang didinginkan lalu dihangatkan akan … || bekerja lagi || rusak selamanya || menjadi substrat
+g2: Enzim yang direbus … || terdenaturasi || bertambah cepat || menjadi vitamin
+g2: Tripsin bekerja di … || usus halus || mulut || paru-paru
+g3: Zat yang berebut sisi aktif disebut penghambat … || kompetitif || nonkompetitif || optimum
+g3: Vitamin sering berperan sebagai … || koenzim || substrat || penghambat
+g3: Gas dari hati ayam dan hidrogen peroksida adalah … || oksigen || karbon dioksida || nitrogen
+g3: Pemotong protein pada pepaya adalah … || papain || amilase || lipase
+g3: Lemak diuraikan oleh … || lipase || amilase || pepsin
+info: Enzim || 🔑:Khusus:satu bentuk, satu substrat ;; 🌡️:Suhu:ada suhu terbaik ;; ⚗️:pH:ada pH terbaik ;; ♻️:Dipakai ulang:tidak ikut habis || Bentuk menentukan kerja enzim
+flow: Mencari Kondisi Terbaik Enzim || io:Input: enzim, substrat, dan alat ukur ;; p:Tentukan satu variabel yang diubah ;; p:Samakan jumlah enzim dan substrat ;; p:Ukur laju pada setiap kondisi ;; d:Apakah lajunya mencapai puncak?|Perluas rentang suhu atau pH ;; io:Output: kondisi optimum dan grafiknya
+## 5
+meta: sem=1 | el=1 | emoji=⚡ | model=PBL | mode=read | tp=F.1.5
+title: Respirasi Sel dan Fotosintesis
+desc: Menerapkan proses metabolisme sebagai rangkaian reaksi enzimatis yang saling berkaitan dengan proses fisiologis tubuh dan tumbuhan.
+tt: Fenomena – pelari dan rumput laut
+mt: Dari Cahaya Matahari ke Kaki Pelari
+text: Sebelum lomba lari, Sahril makan pisang rebus. Tepung di dalamnya dibuat oleh daun pisang dengan bantuan cahaya. Dua jam kemudian, tenaga itu dipakai kakinya di lintasan.¶Daun membuat gula melalui [[fotosintesis]]. Pada reaksi terang, klorofil di tilakoid menangkap cahaya, memecah air, dan melepaskan oksigen. Pada reaksi gelap atau siklus Calvin di stroma, karbon dioksida diubah menjadi gula.¶Tubuh Sahril melepaskan energi gula melalui [[respirasi sel]]. Glikolisis di sitoplasma memecah glukosa menjadi dua asam piruvat dan menghasilkan 2 ATP. Di mitokondria, siklus Krebs dan rantai pengangkutan elektron menyelesaikannya. Seluruhnya diperoleh sekitar 30 sampai 32 ATP.¶Saat Sahril berlari cepat menjelang garis akhir, oksigen tidak cukup. Otot memakai [[fermentasi]] asam laktat. Cara ini cepat, tetapi hanya menghasilkan 2 ATP dari setiap glukosa.¶Kedua proses itu saling melengkapi. Tumbuhan menghasilkan gula dan oksigen yang dipakai makhluk hidup. Makhluk hidup, termasuk tumbuhan sendiri, menghasilkan karbon dioksida dan air yang dipakai tumbuhan lagi.
+focus: Fotosintesis = pembentukan gula dari karbon dioksida dan air dengan energi cahaya ;; Respirasi aerob = penguraian glukosa dengan oksigen yang menghasilkan sekitar 30–32 ATP ;; Fermentasi = penguraian glukosa tanpa oksigen yang menghasilkan 2 ATP
+fex: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ adalah ringkasan fotosintesis ;; C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + ATP adalah ringkasan respirasi aerob ;; Ragi memfermentasi gula menjadi alkohol dan CO₂ sehingga adonan mengembang
+quiz: Oksigen yang dilepaskan daun berasal dari … || pemecahan air pada reaksi terang || pemecahan karbon dioksida di stroma || penguraian gula || udara di dalam tanah || Air dipecah dengan energi cahaya.
+quiz: Sebagian besar ATP pada respirasi aerob dihasilkan di … || rantai pengangkutan elektron di mitokondria || glikolisis di sitoplasma || kloroplas || nukleus || Tahap terakhir menghasilkan paling banyak.
+quiz: Saat berlari sangat cepat, otot melakukan fermentasi karena … || oksigen tidak cukup || glukosanya habis || kelebihan cahaya || mitokondrianya hilang || Kebutuhan ATP melebihi pasokan oksigen.
+quiz: Respirasi aerob menghasilkan sekitar 30 ATP, sedangkan fermentasi 2 ATP. Perbandingannya adalah … || 15 banding 1 || 2 banding 1 || 30 banding 1 || 28 banding 1 || 30 : 2.
+quiz: Pada malam hari tumbuhan … || tetap melakukan respirasi || berhenti hidup || melakukan reaksi terang || menghasilkan oksigen lebih banyak || Sel tumbuhan memerlukan ATP setiap saat.
+task: Hitung denyut nadimu sebelum dan sesudah naik turun tangga selama satu menit. Jelaskan hubungan kenaikannya dengan kebutuhan oksigen dan pembentukan ATP dalam satu paragraf.
+disc: Hutan mangrove sering disebut penyimpan karbon. Jelaskan dengan fotosintesis dan respirasi mengapa menebangnya menambah karbon dioksida di udara.
+pem: Tenaga untuk berlari berasal dari makanan, dan makanan berasal dari tumbuhan. Bagaimana cahaya matahari dapat sampai ke kaki pelari? || Pelari di samping kebun pisang pada pagi hari || sky(#fdf0d5,#ffffff) + sun(45,66,16) + ground(180,#b9d8a0) + txt(85,167,"🌿",46) + txt(195,167,"🍌",46) + person(325,197,.85,#ea580c) + txt(200,40,"dari cahaya ke kaki?",20,#14306e) + txt(180,82,"CO₂ + H₂O → gula → ATP",14,#b91c1c) + txt(200,217,"tangkap · simpan · lepaskan",12,#14532d)
+lead: Metabolisme adalah jual beli energi. Fotosintesis menabung, respirasi mencairkannya.
+sec: Reaksi terang || Berlangsung di tilakoid. Cahaya dipakai untuk memecah air serta membentuk ATP dan NADPH. || H₂O → O₂ + H⁺ + elektron
+sec: Siklus Calvin || Berlangsung di stroma. ATP dan NADPH dipakai untuk mengubah CO₂ menjadi gula. || 6 CO₂ untuk 1 glukosa
+sec: Respirasi aerob || Glikolisis (sitoplasma), pembentukan asetil-KoA dan siklus Krebs (matriks), lalu rantai pengangkutan elektron (membran dalam). || 2 + 2 + sekitar 26–28 ATP
+sec: Fermentasi || Otot membentuk asam laktat. Ragi membentuk alkohol dan CO₂. Keduanya hanya memperoleh ATP dari glikolisis. || 1 glukosa → 2 ATP
+sec: Faktor yang memengaruhi fotosintesis || Laju dipengaruhi cahaya, CO₂, suhu, dan air. Faktor yang paling kurang menjadi pembatas. || Menambah cahaya tidak berguna jika CO₂ kurang
+lkpd: Gelembung Tanaman Air || 80 menit || Letakkan Hydrilla dalam corong terbalik di air, tutup dengan tabung berisi air, lalu sinari dengan lampu berjarak 10, 20, 30, dan 40 cm. Hitung gelembung setiap menit. Jauhkan kabel lampu dari air. ;; Tabel pengamatan: || Gelembung oksigen pada beberapa jarak lampu || Jarak lampu (cm);Gelembung menit 1;Gelembung menit 2;Rata-rata / 10;…;…;… / 20;…;…;… / 30;…;…;… / 40;…;…;…
+proj: Peta Perjalanan Energi || Kelompok (4 orang) || Dari mana tenaga yang kita pakai hari ini berasal? || Infografik perjalanan energi dari matahari, tanaman, makanan, sampai gerak tubuh, lengkap dengan angka ATP. || Pilih satu makanan lokal. ;; Telusuri tanaman asalnya. ;; Gambarkan tahap fotosintesis. ;; Gambarkan tahap respirasi. ;; Pamerkan dan jawab pertanyaan pengunjung. || “Matahari di piring kita.”
+game: Duel Energi || ⚡ || duel || Adu cepat menentukan tahap, tempat, dan hasil metabolisme. || Fotosintesis ;; Respirasi aerob ;; Fermentasi dan pembatas
+g1: Reaksi terang berlangsung di … || tilakoid || stroma || matriks
+g1: Siklus Calvin berlangsung di … || stroma || tilakoid || nukleus
+g1: Bahan fotosintesis adalah air dan … || karbon dioksida || oksigen || glukosa
+g1: Pigmen hijau penangkap cahaya adalah … || klorofil || hemoglobin || melanin
+g1: Gas hasil fotosintesis adalah … || oksigen || karbon dioksida || metana
+g2: Glikolisis berlangsung di … || sitoplasma || mitokondria || kloroplas
+g2: Glikolisis menghasilkan bersih … ATP. || 2 || 32 || 10
+g2: Siklus Krebs berlangsung di … || matriks mitokondria || membran sel || ribosom
+g2: Penerima elektron terakhir pada respirasi aerob adalah … || oksigen || karbon dioksida || air
+g2: Respirasi aerob menghasilkan ATP sekitar … || 30–32 || 2 || 100
+g3: Fermentasi di otot menghasilkan … || asam laktat || alkohol || cuka
+g3: Adonan roti mengembang karena gas … || CO₂ || O₂ || N₂
+g3: Jika CO₂ kurang, menambah cahaya … || tidak banyak menambah laju || melipatkan laju || menghentikan air
+g3: Pada malam hari daun mengeluarkan … || karbon dioksida || oksigen banyak || glukosa
+g3: Energi yang dipakai langsung oleh sel adalah … || ATP || cahaya || DNA
+info: Metabolisme || ☀️:Reaksi terang:air pecah, O₂ lepas ;; 🍬:Siklus Calvin:CO₂ menjadi gula ;; ⚡:Respirasi:gula menjadi ATP ;; 🍞:Fermentasi:tanpa oksigen, 2 ATP || Gula menghubungkan daun dan otot
+flow: Menentukan Jalur Pelepasan Energi || io:Input: glukosa di dalam sel ;; p:Glikolisis menghasilkan asam piruvat dan 2 ATP ;; d:Apakah oksigen cukup?|Jika kurang, terjadi fermentasi ;; p:Asam piruvat masuk ke mitokondria ;; p:Siklus Krebs dan rantai elektron berjalan ;; io:Output: ATP, karbon dioksida, dan air
+## 6
+meta: sem=1 | el=1 | emoji=🍍 | model=PjBL | mode=project | tp=F.1.6
+title: Proyek Penyelidikan Fermentasi
+desc: Merancang dan melakukan penyelidikan fermentasi untuk mengubah sisa kulit buah menjadi cairan pembersih, lalu mengomunikasikan datanya.
+tt: Proyek – kulit nanas dari kantin
+mt: Kulit Buah yang Tidak Jadi Sampah
+text: Setiap hari kantin membuang sekitar 6 kg kulit nanas, pepaya, dan jeruk. Kelompok Nurul ingin mengubahnya menjadi eco-enzyme, yaitu cairan hasil fermentasi yang dapat dipakai untuk membersihkan lantai.¶Mereka memakai takaran gula, kulit buah, dan air sebesar 1 : 3 : 10. Untuk 300 g kulit buah diperlukan 100 g gula dan 1.000 mL air. Mikroorganisme pada kulit buah menguraikan gula melalui [[fermentasi]].¶Pada minggu pertama botol menggembung. Gas [[karbon dioksida]] menumpuk karena mikroorganisme sangat aktif. Tutup botol harus dilonggarkan setiap hari agar tidak meledak. Mereka memilih botol plastik, bukan botol kaca.¶Setelah tiga bulan, cairan berbau asam segar dan pH-nya turun dari 6 menjadi sekitar 3,5. Penurunan itu terjadi karena terbentuk asam organik. Kelompok membuat satu botol tanpa gula sebagai [[kontrol]].¶Penyelidikan yang baik hanya mengubah satu hal pada satu waktu. Data dicatat apa adanya, termasuk botol yang gagal. Dari kegagalan itu kelompok belajar bahwa botol yang berjamur hitam tidak boleh dipakai.
+focus: Fermentasi = penguraian zat oleh mikroorganisme tanpa oksigen ;; Variabel bebas = hal yang sengaja diubah dalam penyelidikan ;; Kontrol = perlakuan pembanding yang tidak diberi perubahan
+fex: Tape singkong terbentuk ketika ragi mengubah tepung menjadi gula dan alkohol ;; Takaran 1 : 3 : 10 untuk 600 g kulit berarti 200 g gula dan 2.000 mL air ;; Balon di mulut botol berisi ragi dan gula akan menggembung oleh karbon dioksida
+quiz: Untuk 900 g kulit buah dengan takaran 1 : 3 : 10, gula yang diperlukan adalah … || 300 g || 900 g || 2.700 g || 90 g || 900 : 3.
+quiz: Tutup botol dilonggarkan setiap hari pada minggu pertama agar … || gas karbon dioksida keluar || oksigen habis || gulanya menguap || pH-nya naik || Tekanan gas dapat memecahkan botol.
+quiz: Botol tanpa gula dibuat sebagai … || kontrol || variabel bebas || hasil akhir || hiasan || Hasil lain dibandingkan dengannya.
+quiz: pH cairan turun karena … || terbentuk asam organik || airnya bertambah || gulanya menjadi basa || gasnya hilang || Fermentasi menghasilkan asam.
+quiz: Tindakan yang jujur ketika satu botol berjamur hitam adalah … || mencatatnya dan tidak memakainya || menghapus datanya || mencampurnya ke botol lain || menyebutnya berhasil || Kegagalan juga data.
+task: Isi botol plastik kecil dengan air hangat, sesendok gula, dan ragi. Pasang balon di mulutnya, ukur keliling balon setiap 10 menit selama satu jam, lalu buat grafiknya.
+disc: Banyak pesan di media sosial menyebut eco-enzyme dapat menyembuhkan penyakit. Data apa yang kamu perlukan sebelum percaya atau menolak pernyataan itu?
+pem: Botol berisi kulit buah dan gula menggembung sendiri setelah dua hari. Siapa yang meniup botol itu dari dalam? || Murid memeriksa botol fermentasi kulit buah || sky(#fef3d8,#ffffff) + ground(180,#d9c48f) + txt(85,167,"🍍",50) + txt(190,167,"🫙",50) + person(325,197,.85,#15803d) + txt(190,40,"siapa yang meniup botol?",20,#14306e) + txt(150,82,"gula 1 : kulit 3 : air 10",14,#b91c1c) + txt(200,217,"rancang · ukur · catat · sampaikan",12,#7c2d12)
+lead: Proyek ini memakai pengetahuan enzim dan fermentasi untuk mengolah sisa buah di sekolah.
+sec: Merumuskan pertanyaan || Pertanyaan yang dapat diuji menghubungkan satu variabel bebas dengan satu variabel terikat. || Bagaimana pengaruh jumlah gula terhadap pH setelah 30 hari?
+sec: Menentukan variabel || Variabel bebas diubah, variabel terikat diukur, dan variabel lain disamakan. || Bebas: gula. Terikat: pH. Tetap: kulit, air, suhu, botol
+sec: Keselamatan kerja || Pakai botol plastik, sisakan ruang udara seperlima isi, dan longgarkan tutupnya setiap hari pada dua minggu pertama. || Jangan diminum dan jangan dicampur pemutih pakaian
+sec: Mencatat dan mengolah data || Ulangi setiap perlakuan paling sedikit tiga kali, hitung rata-ratanya, dan gambar grafiknya. || Rata-rata pH 3,4; 3,6; 3,5 adalah 3,5
+sec: Mengomunikasikan hasil || Laporan memuat tujuan, cara, data, kesalahan, dan saran. Klaim tidak boleh melebihi data. || “Lantai kami lebih bersih” harus disertai cara mengukurnya
+lkpd: Rancangan Fermentasi Kulit Buah || 80 menit, dilanjutkan pengamatan 4 minggu || Tentukan pertanyaan, variabel, dan takaran. Siapkan tiga botol dengan jumlah gula berbeda dan satu botol kontrol. Ukur pH setiap minggu, longgarkan tutup setiap hari, dan catat baunya. Cuci tangan setelah bekerja. ;; Tabel pengamatan: || pH cairan setiap minggu || Botol;Minggu 0;Minggu 1;Minggu 2;Minggu 3;Minggu 4 / Tanpa gula;…;…;…;…;… / Gula 50 g;…;…;…;…;… / Gula 100 g;…;…;…;…;… / Gula 150 g;…;…;…;…;…
+proj: Kantin Tanpa Kulit Buah Terbuang || Kelompok (4–5 orang) || Bagaimana mengubah sisa kulit buah kantin menjadi pembersih yang aman dan terbukti berguna? || Satu liter cairan pembersih, laporan penyelidikan, dan poster cara membuat yang aman. || Timbang sisa kulit buah selama lima hari. ;; Rancang penyelidikan dengan kontrol. ;; Buat dan rawat botol fermentasi. ;; Uji daya bersihnya dengan pembanding air. ;; Sampaikan hasil dan batasnya kepada pengelola kantin. || “Sisa buah, lantai cerah.”
+game: Kabur dari Botol || 🍍 || escape || Pecahkan teka-teki fermentasi sebelum tutup botolnya terlepas. || Fermentasi ;; Takaran dan variabel ;; Data dan keselamatan
+g1: Fermentasi dilakukan oleh … || mikroorganisme || plastik || cahaya
+g1: Gas yang membuat botol menggembung adalah … || karbon dioksida || oksigen || helium
+g1: Ragi mengubah gula menjadi CO₂ dan … || alkohol || protein || garam
+g1: Fermentasi berlangsung … || tanpa oksigen || hanya dengan cahaya || pada suhu mendidih
+g1: Bahan makanan untuk mikroorganisme dalam botol adalah … || gula || plastik || tutup
+g2: Takaran 1 : 3 : 10. Gula 200 g memerlukan kulit buah … || 600 g || 200 g || 2.000 g
+g2: Takaran 1 : 3 : 10. Gula 200 g memerlukan air … || 2.000 mL || 600 mL || 20 mL
+g2: Hal yang sengaja diubah disebut variabel … || bebas || terikat || tetap
+g2: Hal yang diukur sebagai hasil disebut variabel … || terikat || bebas || kontrol
+g2: Pembanding tanpa perlakuan disebut … || kontrol || kesimpulan || hipotesis
+g3: Rata-rata pH 3; 4; dan 5 adalah … || 4 || 12 || 3
+g3: Botol yang lebih aman untuk fermentasi awal adalah … || plastik || kaca tipis || kaleng tertutup rapat
+g3: Setiap perlakuan diulang agar … || hasilnya lebih dapat dipercaya || lebih lama || lebih mahal
+g3: pH 3,5 bersifat … || asam || basa || netral
+g3: Data yang tidak sesuai harapan harus … || tetap dicatat || dihapus || diganti
+info: Penyelidikan Fermentasi || ❓:Pertanyaan:satu sebab, satu akibat ;; ⚖️:Takaran:1 banding 3 banding 10 ;; 🫧:Gas:longgarkan tutup ;; 📈:Data:catat apa adanya || Kontrol membuat hasil dapat dipercaya
+flow: Menjalankan Penyelidikan || io:Input: pertanyaan yang dapat diuji ;; p:Tentukan variabel bebas, terikat, dan tetap ;; p:Siapkan perlakuan dan kontrol ;; p:Ukur dan catat secara berkala ;; d:Apakah datanya cukup?|Ulangi atau tambah pengamatan ;; io:Output: kesimpulan, batas, dan saran

@@ -1,0 +1,84 @@
+## 1
+C Dua Gambar Sel | Di kelas X, murid pernah melihat gambar sel makhluk hidup. Guru menampilkan ciri dua sel pada tabel berikut dan meminta murid menebak mana sel tumbuhan dan mana sel hewan sebelum mempelajari organel lebih dalam. | Ciri;Sel 1;Sel 2 / Dinding sel;ada;tidak ada / Kloroplas;ada;tidak ada / Inti sel;ada;ada / Bentuk;kotak;tidak tetap
+P Sel 1 adalah sel … || tumbuhan || hewan || bakteri || virus || Dinding sel dan kloroplas hanya ada pada tumbuhan di antara keduanya.
+K Pernyataan mana yang sesuai dengan data? || *Kedua sel memiliki inti || *Sel 1 dapat membuat makanan dengan cahaya || *Sel 2 tidak memiliki dinding sel || Sel 2 memiliki kloroplas || Sel 1 tidak memiliki inti || Kloroplas dipakai untuk fotosintesis.
+C Sekolah seperti Sebuah Sel | Seorang murid membandingkan bagian sekolah dengan bagian sel agar mudah diingat. Perbandingannya ditulis pada tabel berikut. Teman-temannya diminta memeriksa apakah perbandingan itu masuk akal. | Bagian sekolah;Bagian sel / Kantor kepala sekolah;inti sel / Gerbang dan satpam;membran sel / Gardu listrik;mitokondria / Dapur;kloroplas
+P Mengapa gerbang cocok dibandingkan dengan membran sel? || Keduanya mengatur yang masuk dan keluar || Keduanya menghasilkan listrik || Keduanya menyimpan perintah || Keduanya berwarna hijau || Membran memilih zat yang lewat.
+G Tentukan Benar atau Salah. || Mitokondria menyediakan energi bagi sel =B ;; Inti sel bertugas membuang sampah =S || Inti sel menyimpan perintah.
+## 2
+C Tinggi Badan dan Banyak Sel | Panjang bayi saat lahir sekitar 50 cm dan bertambah menjadi 160 cm ketika remaja. Data pertumbuhan seorang murid ditulis pada tabel berikut. Guru bertanya apakah selnya membesar atau bertambah banyak. | Umur (tahun);Tinggi (cm) / 0;50 / 5;108 / 10;137 / 16;160
+P Penyebab utama tubuh bertambah tinggi adalah … || sel bertambah banyak melalui pembelahan || setiap sel menjadi sebesar bola || tulang tidak memiliki sel || air tubuh bertambah saja || Ukuran sel hampir tetap, jumlahnya bertambah.
+K Pernyataan mana yang sesuai dengan data? || *Tinggi bertambah 110 cm dari lahir sampai 16 tahun || *Pertambahan paling besar terjadi pada lima tahun pertama || *Tinggi pada umur 10 tahun 137 cm || Tinggi tidak berubah setelah 5 tahun || Tinggi saat lahir 108 cm || 160 − 50 = 110.
+C Kuku yang Dipotong | Rini memotong kukunya setiap minggu dan mengukur pertumbuhannya selama empat minggu. Hasilnya ditulis pada tabel berikut dalam milimeter. Ia ingin tahu mengapa kuku selalu tumbuh lagi. | Minggu;Pertumbuhan (mm) / 1;0,8 / 2;0,7 / 3;0,8 / 4;0,7
+P Pertumbuhan kuku selama empat minggu adalah … || 3,0 mm || 0,8 mm || 4,0 mm || 0,7 mm || 0,8 + 0,7 + 0,8 + 0,7.
+G Tentukan Benar atau Salah. || Kuku tumbuh karena sel di pangkalnya membelah =B ;; Ujung kuku yang dipotong terasa sakit karena penuh saraf =S || Ujung kuku tersusun dari sel yang sudah mati.
+## 3
+C Teh Celup dalam Dua Gelas | Murid memasukkan teh celup ke dalam air panas dan air dingin tanpa mengaduknya. Waktu sampai warna merata dicatat pada tabel berikut. Mereka ingin menjelaskan bagaimana warna menyebar sendiri. | Suhu air (°C);Waktu sampai merata (menit) / 80;2 / 50;5 / 25;14
+P Warna teh menyebar karena zatnya bergerak dari … || tempat yang pekat ke tempat yang encer || tempat yang encer ke tempat yang pekat || dasar ke udara saja || gelas ke meja || Peristiwa ini disebut difusi.
+K Pernyataan mana yang sesuai dengan data? || *Makin panas air, makin cepat warna merata || *Air 25 °C memerlukan 14 menit || *Selisih waktu 80 °C dan 50 °C adalah 3 menit || Suhu tidak berpengaruh || Air dingin paling cepat || Partikel bergerak lebih cepat pada suhu tinggi.
+C Jari yang Berkeriput | Setelah berenang lama, jari terlihat berkeriput. Murid mencatat keadaan tiga bahan setelah direndam satu jam pada tabel berikut. Mereka menebak bahan mana yang kemasukan air dan mana yang kehilangan air. | Bahan;Direndam dalam;Perubahan / Kismis;air biasa;menggembung / Timun;air garam;mengerut / Kerikil;air biasa;tetap
+P Timun mengerut karena … || air keluar dari timun || air masuk ke timun || garam menjadi air || timun membelah || Air garam lebih pekat daripada isi timun.
+G Tentukan Benar atau Salah. || Kismis menggembung karena kemasukan air =B ;; Kerikil memiliki sel yang menyerap air =S || Kerikil bukan makhluk hidup dan tidak memiliki sel.
+## 4
+C Nasi yang Dikunyah Lama | Lima murid mengunyah nasi tanpa menelannya dan menilai rasa manis dari 0 sampai 5. Nilai rata-ratanya ditulis pada tabel berikut. Mereka heran karena nasi tidak diberi gula. | Lama mengunyah (detik);Nilai manis / 0;0 / 20;1 / 40;3 / 60;4
+P Rasa manis muncul karena … || tepung nasi diubah menjadi gula oleh air liur || nasi mengandung garam || gigi menghasilkan gula || air liur berisi sirop || Air liur mengandung enzim.
+K Pernyataan mana yang sesuai dengan data? || *Rasa manis bertambah dengan waktu || *Pada detik ke-40 nilainya 3 || *Pada awalnya nasi tidak terasa manis || Rasa manis berkurang || Nilai tertinggi terjadi pada detik ke-20 || Reaksi memerlukan waktu.
+C Susu di Tiga Tempat | Murid menyimpan susu segar di tiga tempat selama satu hari untuk melihat mana yang cepat rusak. Hasilnya ditulis pada tabel berikut. Data ini dipakai untuk membahas pengaruh suhu terhadap reaksi makhluk hidup. | Tempat;Suhu (°C);Keadaan setelah sehari / Lemari es;4;segar / Meja;29;asam / Pembeku;−18;beku dan segar
+P Susu di meja cepat asam karena … || mikroorganisme bekerja lebih cepat pada suhu itu || susu kehilangan air || suhunya terlalu rendah || cahaya menghapus gula || Reaksi makhluk hidup bergantung pada suhu.
+G Tentukan Benar atau Salah. || Suhu rendah memperlambat pembusukan =B ;; Susu di lemari es disimpan pada suhu 29 °C =S || Lemari es bersuhu 4 °C.
+## 5
+C Tanaman di Dalam Lemari | Dua pot cabai yang sama disiram setiap hari. Satu pot diletakkan di teras, satu lagi di dalam lemari gelap. Keadaannya setelah dua minggu ditulis pada tabel berikut. | Hal;Teras;Lemari gelap / Warna daun;hijau;kuning pucat / Banyak daun baru;6;0 / Tinggi batang (cm);18;23
+P Tanaman di lemari berdaun pucat karena … || kekurangan cahaya || kelebihan pupuk || terlalu banyak cahaya || kekurangan tanah || Klorofil dan makanan tidak terbentuk dengan baik.
+K Pernyataan mana yang sesuai dengan data? || *Tanaman di teras memiliki enam daun baru || *Batang di lemari lebih tinggi 5 cm || *Air saja tidak cukup untuk tumbuh sehat || Tanaman di lemari paling hijau || Cahaya tidak berpengaruh || Kedua pot disiram sama banyak.
+C Bekal dan Tenaga | Empat murid mencatat sarapan dan perasaannya saat pelajaran olahraga. Catatannya ditulis pada tabel berikut. Guru bertanya dari mana tenaga untuk bergerak berasal. | Murid;Sarapan;Keadaan saat olahraga / Ana;nasi dan telur;kuat / Beno;tidak sarapan;lemas / Cici;pisang rebus;kuat / Dodi;air putih;cepat lelah
+P Bahan utama penghasil tenaga pada sarapan Ana dan Cici adalah … || karbohidrat || air || garam || serat || Nasi dan pisang kaya karbohidrat.
+G Tentukan Benar atau Salah. || Tubuh memerlukan oksigen untuk melepaskan energi makanan secara tuntas =B ;; Air putih mengandung banyak energi =S || Air tidak mengandung energi makanan.
+## 6
+C Dua Cara Membuat Tape | Ibu Nur membuat tape singkong dengan dua perlakuan. Hasil setelah tiga hari ditulis pada tabel berikut. Murid diminta menentukan bahan yang membuat singkong menjadi manis dan lunak. | Hal;Diberi ragi;Tanpa ragi / Rasa;manis sedikit asam;tawar / Tekstur;lunak;keras / Bau;khas tape;singkong rebus
+P Singkong berubah menjadi tape karena … || ragi menguraikan tepungnya || airnya menguap || singkongnya bertambah besar || cahaya matahari || Ragi adalah mikroorganisme.
+K Pernyataan mana yang sesuai dengan percobaan? || *Singkong tanpa ragi menjadi pembanding || *Perbedaan perlakuannya hanya pada ragi || *Ragi mengubah tekstur singkong || Keduanya terasa manis || Singkong tanpa ragi menjadi lunak || Satu hal diubah, yang lain disamakan.
+C Merencanakan Percobaan Pupuk | Kelompok Zaki ingin mengetahui pengaruh pupuk terhadap tinggi kangkung. Rancangannya ditulis pada tabel berikut. Guru meminta mereka memeriksa apakah percobaannya adil. | Pot;Pupuk (g);Air (mL);Cahaya / 1;0;200;teras / 2;5;200;teras / 3;10;200;gudang gelap
+P Kesalahan pada rancangan itu adalah … || cahaya pot 3 berbeda || airnya sama banyak || ada pot tanpa pupuk || pupuknya berbeda-beda || Hanya pupuk yang boleh berbeda.
+G Tentukan Benar atau Salah. || Pot 1 berguna sebagai kontrol =B ;; Air harus dibuat berbeda pada setiap pot =S || Air disamakan agar percobaannya adil.
+## 7
+C Denyut Sebelum dan Sesudah Lari | Murid menghitung denyut nadi di pergelangan tangan sebelum dan sesudah berlari mengelilingi lapangan. Hasil tiga murid ditulis pada tabel berikut dalam denyut per menit. | Murid;Sebelum;Sesudah / Rani;76;132 / Sofyan;70;118 / Tika;82;150
+P Kenaikan denyut paling besar dialami oleh … || Tika || Rani || Sofyan || ketiganya sama || Naik 68 denyut.
+K Pernyataan mana yang sesuai dengan data? || *Denyut Rani naik 56 || *Denyut semua murid naik setelah berlari || *Denyut Sofyan paling rendah saat istirahat || Denyut Tika turun || Berlari tidak memengaruhi denyut || 132 − 76 = 56.
+C Jalan Udara ke Paru-Paru | Guru mengacak bagian jalan napas dan meminta murid mengurutkannya. Tugas setiap bagian ditulis pada tabel berikut. Murid pernah mempelajarinya di SMP. Urutan ini diperlukan untuk memahami perjalanan oksigen. | Bagian;Tugas / Hidung;menyaring dan menghangatkan udara / Trakea;menyalurkan udara / Bronkus;membagi udara ke dua paru-paru / Alveolus;tempat pertukaran gas
+P Oksigen masuk ke darah di … || alveolus || hidung || trakea || bronkus || Dindingnya sangat tipis.
+G Tentukan Benar atau Salah. || Udara melewati trakea sebelum bronkus =B ;; Hidung adalah tempat pertukaran gas =S || Hidung menyaring udara.
+## 8
+C Isi Piring Makan Siang | Murid mencatat makan siangnya dan zat gizi utama setiap makanan pada tabel berikut. Ia ingin memeriksa apakah piringnya sudah seimbang sebelum mempelajari pencernaan. | Makanan;Zat gizi utama / Nasi;karbohidrat / Ikan cakalang;protein / Kangkung;vitamin dan serat / Kerupuk;lemak dan karbohidrat
+P Bahan makanan untuk membangun otot pada piring itu adalah … || ikan cakalang || nasi || kerupuk || kangkung || Protein membangun jaringan.
+K Pernyataan mana yang benar? || *Nasi menyediakan energi || *Kangkung membantu buang air besar lancar || *Protein diuraikan di saluran pencernaan || Serat adalah sumber lemak || Ikan hanya mengandung gula || Serat memperlancar gerak usus.
+C Minum dan Buang Air | Pada hari panas, Yusran mencatat air yang masuk dan keluar dari tubuhnya. Perkiraannya ditulis pada tabel berikut dalam mililiter. Ia ingin tahu mengapa urinenya sedikit walaupun minumnya banyak. | Hal;Jumlah (mL) / Minum dan makanan;2.600 / Keringat;1.100 / Napas;400 / Urine;1.000 / Tinja;100
+P Air yang keluar seluruhnya adalah … || 2.600 mL || 1.100 mL || 1.500 mL || 3.000 mL || 1.100 + 400 + 1.000 + 100.
+G Tentukan Benar atau Salah. || Pada hari itu air masuk dan keluar seimbang =B ;; Air hanya keluar melalui urine =S || Air juga keluar melalui keringat, napas, dan tinja.
+## 9
+C Lima Indra | Murid mencocokkan rangsangan dengan alat indranya seperti yang dipelajari di SMP. Hasilnya ditulis pada tabel berikut. Guru bertanya ke mana pesan dari indra itu dikirim. | Rangsangan;Alat indra / Cahaya;mata / Bunyi;telinga / Bau;hidung / Panas;kulit / Rasa;lidah
+P Pesan dari alat indra dikirim ke otak melalui … || saraf || darah || tulang || rambut || Saraf menghantarkan impuls.
+K Pasangan mana yang benar? || *Kulit menerima panas || *Telinga menerima bunyi || *Mata menerima cahaya || Hidung menerima bunyi || Lidah menerima cahaya || Setiap indra memiliki penerima khusus.
+C Gerak Sadar dan Tidak Sadar | Murid mengelompokkan enam gerakan yang dilakukan tubuh pada tabel berikut. Mereka mencoba menjelaskan mengapa sebagian gerakan terjadi tanpa dipikirkan lebih dahulu. | Gerakan;Dipikirkan dahulu / Menulis;ya / Berkedip karena debu;tidak / Menendang bola;ya / Menarik tangan dari api;tidak
+P Contoh gerak refleks adalah … || menarik tangan dari api || menulis || menendang bola || membaca || Gerakannya terjadi sebelum dipikirkan.
+G Tentukan Benar atau Salah. || Berkedip melindungi mata =B ;; Menulis adalah gerak refleks =S || Menulis dilakukan dengan sadar.
+## 10
+C Luka yang Dibersihkan | Dua murid terluka saat bermain. Luka yang satu dicuci, yang lain dibiarkan kotor. Keadaannya ditulis pada tabel berikut. Guru mengaitkannya dengan kuman yang dipelajari di Kelas X. | Hari;Luka dicuci;Luka dibiarkan / 1;merah sedikit;merah / 2;mulai kering;bengkak / 3;kering;bernanah
+P Luka yang dibiarkan bernanah karena … || bakteri masuk dan dilawan tubuh || kulitnya terlalu bersih || kekurangan cahaya || terlalu banyak minum || Nanah berisi sel darah putih dan bakteri yang mati.
+K Pernyataan mana yang benar? || *Mencuci luka mengurangi kuman || *Kulit yang utuh menghalangi kuman || *Bengkak menandakan tubuh sedang melawan || Nanah adalah vitamin || Kuman hanya ada di rumah sakit || Tubuh memiliki pertahanan.
+C Kartu Imunisasi Adik | Ibu menunjukkan kartu imunisasi adik kepada Farid. Sebagian isinya disalin pada tabel berikut. Farid bertanya mengapa adiknya disuntik padahal tidak sedang sakit. | Vaksin;Penyakit yang dicegah / Campak rubela;campak dan rubela / Polio;polio / BCG;tuberkulosis berat pada anak
+P Vaksin diberikan ketika sehat agar … || tubuh siap sebelum kuman datang || anak cepat tidur || kumannya masuk lebih banyak || darahnya berkurang || Tubuh memerlukan waktu untuk membentuk kekebalan.
+G Tentukan Benar atau Salah. || BCG membantu mencegah tuberkulosis berat pada anak =B ;; Vaksin polio mencegah campak =S || Vaksin polio mencegah polio.
+## 11
+C Sifat dalam Satu Keluarga | Seorang murid mencatat tiga sifat pada ayah, ibu, dan dirinya seperti pada tabel berikut. Ia bertanya bagaimana sifat orang tua dapat muncul pada anak. | Sifat;Ayah;Ibu;Anak / Rambut;ikal;lurus;ikal / Lesung pipi;ada;tidak ada;ada / Bentuk daun telinga;menggantung;menempel;menggantung
+P Pembawa sifat dari orang tua kepada anak adalah … || gen || vitamin || antibodi || oksigen || Gen terdapat pada kromosom.
+K Pernyataan mana yang benar? || *Anak menerima gen dari ayah dan ibu || *Rambut anak sama dengan ayahnya || *Gen terdapat di dalam inti sel || Gen hanya berasal dari ayah || Sifat diturunkan melalui makanan || Setengah gen berasal dari setiap orang tua.
+C Sandi Tiga Huruf | Dalam permainan sandi, setiap tiga huruf mewakili satu kata. Kuncinya ditulis pada tabel berikut. Permainan ini dipakai sebagai pengantar cara sel membaca pesan. | Sandi;Arti / ABA;mulai / BAC;makan / CCA;ikan / CBB;berhenti
+P Pesan ABA BAC CCA CBB berarti … || mulai, makan, ikan, berhenti || makan, mulai, ikan, berhenti || ikan, makan, mulai, berhenti || berhenti, ikan, makan, mulai || Dibaca tiga huruf berurutan.
+G Tentukan Benar atau Salah. || Pesan 12 huruf berisi empat kata sandi =B ;; Urutan huruf tidak memengaruhi arti =S || Urutan menentukan arti setiap sandi.
+## 12
+C Salah Satu Huruf | Guru menuliskan tiga kalimat yang hurufnya berubah satu pada tabel berikut. Murid menilai apakah artinya ikut berubah. Kegiatan ini mengantar pembahasan perubahan pada pesan sel. | Kalimat asal;Setelah berubah;Arti / “Ibu beli paku”;“Ibu beli saku”;berubah / “Saya sudah mandi”;“Saya sudah mandy”;masih dimengerti / “Dia makan”;“Dia makam”;berubah
+P Pelajaran dari tabel itu adalah … || perubahan kecil kadang mengubah arti, kadang tidak || setiap perubahan pasti berbahaya || perubahan tidak pernah berpengaruh || kalimat harus panjang || Dua dari tiga kalimat artinya berubah.
+K Pernyataan mana yang sesuai? || *Satu huruf dapat mengubah arti || *Kalimat kedua masih dapat dimengerti || *Letak perubahan ikut menentukan || Semua kalimat tetap sama artinya || Hurufnya berubah tiga setiap kalimat || Setiap kalimat berubah satu huruf.
+C Berjemur Terlalu Lama | Dua murid membantu di pantai dari pagi sampai siang. Perlindungan dan keadaan kulitnya dicatat pada tabel berikut. Mereka diminta menjelaskan akibat sinar matahari yang berlebihan. | Murid;Topi dan lengan panjang;Keadaan kulit / Mira;ya;biasa / Joni;tidak;merah dan perih
+P Kulit Joni merah karena … || sel kulitnya rusak oleh sinar ultraviolet || kekurangan garam || terlalu banyak bayangan || airnya terlalu dingin || Pakaian melindungi kulit Mira.
+G Tentukan Benar atau Salah. || Topi membantu mengurangi paparan ultraviolet =B ;; Sinar matahari sama sekali tidak berguna bagi tubuh =S || Sinar matahari pagi membantu pembentukan vitamin D.

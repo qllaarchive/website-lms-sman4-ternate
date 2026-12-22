@@ -1,0 +1,258 @@
+## 7
+meta: sem=2 | el=2 | emoji=🫀 | model=PBL | mode=read | tp=F.2.1
+title: Sistem Pernapasan dan Peredaran Darah
+desc: Menganalisis keterkaitan struktur dan fungsi paru-paru, jantung, pembuluh, dan darah ketika tubuh merespons kegiatan fisik.
+tt: Masalah – napas terengah di lereng gunung
+mt: Jantung Dua Pendaki Gamalama
+text: Di lereng Gunung Gamalama, Ikbal dan pamannya berhenti untuk mengatur napas. Denyut nadi Ikbal 130 per menit, sedangkan pamannya yang merokok 165. Keduanya berjalan sama cepat.¶Otot kaki memerlukan oksigen lebih banyak saat mendaki. Udara masuk sampai [[alveolus]], yaitu gelembung kecil berdinding satu lapis sel. Di sana oksigen berdifusi ke darah dan karbon dioksida berdifusi keluar.¶Oksigen diikat oleh [[hemoglobin]] dalam sel darah merah. Jantung lalu memompanya. Saat istirahat, sekali denyut mengeluarkan sekitar 70 mL darah. Dengan 72 denyut, jantung memompa 70 × 72 = 5.040 mL atau sekitar 5 liter setiap menit.¶Asap rokok mengandung karbon monoksida yang mengikat hemoglobin jauh lebih kuat daripada oksigen. Tar melapisi alveolus dan nikotin menyempitkan pembuluh. Karena itu jantung paman harus berdenyut lebih sering untuk mengantar oksigen yang sama.¶Pusat pengatur di otak memantau kadar karbon dioksida dalam darah. Ketika kadarnya naik, otak mempercepat napas dan [[denyut jantung]]. Dua sistem organ menjawab satu rangsangan bersama-sama.
+focus: Alveolus = gelembung kecil di paru-paru tempat pertukaran oksigen dan karbon dioksida ;; Hemoglobin = protein dalam sel darah merah yang mengikat oksigen ;; Curah jantung = banyak darah yang dipompa jantung dalam satu menit
+fex: Curah jantung = isi sekuncup × denyut, misalnya 70 mL × 72 = 5.040 mL ;; Bernapas 16 kali semenit dengan 500 mL udara berarti 8.000 mL atau 8 liter semenit ;; Arteri berdinding tebal karena menahan tekanan tinggi
+quiz: Alveolus cocok untuk pertukaran gas karena … || dindingnya tipis, luas, dan dikelilingi kapiler || dindingnya tebal dan kaku || tidak memiliki pembuluh darah || berisi asam lambung || Jarak difusi menjadi sangat pendek.
+quiz: Isi sekuncup 80 mL dan denyut 150 per menit. Curah jantungnya adalah … || 12 liter per menit || 1,9 liter per menit || 230 mL per menit || 5 liter per menit || 80 × 150 = 12.000 mL.
+quiz: Karbon monoksida berbahaya karena … || menempati hemoglobin sehingga oksigen terangkut lebih sedikit || menambah jumlah sel darah merah || memperlebar alveolus || mempercepat difusi oksigen || Ikatannya jauh lebih kuat daripada oksigen.
+quiz: Rangsangan utama yang mempercepat napas adalah kenaikan … dalam darah. || karbon dioksida || nitrogen || gula || kalsium || Otak memantau kadar CO₂ dan pH darah.
+quiz: Darah dari paru-paru kembali ke jantung melalui … || vena pulmonalis || arteri pulmonalis || aorta || vena kava || Vena ini membawa darah kaya oksigen.
+task: Ukur denyut nadi dan banyak napas selama satu menit saat duduk, setelah berjalan, dan setelah berlari di tempat selama dua menit. Buat tabel, lalu jelaskan mengapa keduanya naik bersama.
+disc: Atlet sering berlatih di daerah tinggi yang oksigennya lebih sedikit. Setelah beberapa minggu sel darah merahnya bertambah. Apa keuntungan dan risikonya?
+pem: Kakimu yang berjalan, tetapi dadamu yang terengah. Bagaimana paru-paru dan jantung tahu bahwa kaki memerlukan lebih banyak oksigen? || Pendaki beristirahat di lereng gunung || sky(#d8ecfb,#ffffff) + mount(110,182,200,90) + ground(180,#a9cf95) + txt(90,167,"🫁",44) + txt(200,167,"🫀",46) + person(325,197,.85,#dc2626) + txt(190,40,"kaki berjalan, dada terengah?",19,#14306e) + txt(170,76,"72 → 130 denyut",14,#b91c1c) + txt(200,217,"hirup · ikat · pompa · antar",12,#14532d)
+lead: Paru-paru mengambil oksigen, darah mengangkutnya, dan jantung mengantarnya. Satu gagal, semua terganggu.
+sec: Jalan udara || Udara melewati hidung, faring, laring, trakea, bronkus, bronkiolus, dan alveolus. Silia dan lendir menangkap debu. || Asap rokok merusak silia
+sec: Pertukaran gas || Oksigen dan karbon dioksida berdifusi sesuai perbedaan tekanan gas antara alveolus dan darah. || O₂ masuk ke darah, CO₂ keluar
+sec: Jantung dan pembuluh || Bilik kanan memompa darah ke paru-paru, bilik kiri ke seluruh tubuh. Dinding bilik kiri lebih tebal. || Arteri menjauhi jantung, vena menuju jantung
+sec: Darah || Sel darah merah mengangkut oksigen, sel darah putih melawan kuman, dan trombosit membantu pembekuan. || Plasma mengangkut gula, hormon, dan CO₂
+sec: Tekanan darah || Angka atas adalah tekanan saat jantung memompa, angka bawah saat jantung mengendur. || 120/80 mmHg umum pada orang dewasa sehat
+lkpd: Denyut dan Napas Saat Bergerak || 80 menit || Ukur denyut nadi dan banyak napas temanmu saat duduk, setelah berjalan dua menit, dan setelah naik turun bangku dua menit. Ukur lagi setelah istirahat lima menit. Murid yang memiliki gangguan jantung atau asma bertugas mencatat. ;; Tabel pengamatan: || Denyut dan napas pada beberapa keadaan || Keadaan;Denyut (per menit);Napas (per menit);Perkiraan curah jantung (L per menit) / Duduk;…;…;… / Berjalan;…;…;… / Naik turun bangku;…;…;… / Istirahat 5 menit;…;…;…
+proj: Paru-Paru Peraga dari Botol || Kelompok (3–4 orang) || Bagaimana menunjukkan akibat rokok pada paru-paru dengan alat yang aman? || Model paru-paru dari botol dan balon, disertai penjelasan dua menit untuk murid SMP. || Pelajari gerak diafragma. ;; Rakit model dari botol bekas dan balon. ;; Bandingkan saluran lebar dan sempit. ;; Siapkan data bahaya rokok dari sumber resmi. ;; Peragakan dan jawab pertanyaan. || “Napas lega, jantung ringan.”
+game: Roket Jantung || 🫀 || rocket || Luncurkan roket dengan mengantar oksigen dari hidung sampai otot. || Pertukaran gas ;; Jantung dan pembuluh ;; Darah dan tekanan
+g1: Pertukaran gas di paru-paru terjadi di … || alveolus || trakea || laring
+g1: Otot utama untuk menarik napas adalah … || diafragma || bisep || betis
+g1: Oksigen berpindah ke darah dengan cara … || difusi || osmosis || eksositosis
+g1: Debu di saluran napas disapu oleh … || silia || kapiler || katup
+g1: Bernapas 20 kali semenit dengan 500 mL berarti … per menit. || 10 liter || 1 liter || 25 liter
+g2: Ruang jantung berdinding paling tebal adalah … || bilik kiri || serambi kanan || bilik kanan
+g2: Pembuluh yang membawa darah menjauhi jantung adalah … || arteri || vena || kapiler
+g2: Pembuluh berkatup di sepanjang tubuh adalah … || vena || arteri || kapiler
+g2: Darah kaya CO₂ dari tubuh masuk ke … || serambi kanan || serambi kiri || bilik kiri
+g2: Isi sekuncup 70 mL, denyut 100. Curah jantungnya … || 7 liter || 0,7 liter || 170 mL
+g3: Pengikat oksigen dalam darah adalah … || hemoglobin || insulin || amilase
+g3: Pembekuan darah dibantu oleh … || trombosit || limfosit || hemoglobin
+g3: Pada 120/80, angka 80 adalah tekanan saat jantung … || mengendur || memompa || berhenti
+g3: Gas pada asap rokok yang mengikat hemoglobin adalah … || karbon monoksida || nitrogen || uap air
+g3: Darah pucat dan mudah lelah karena hemoglobin rendah disebut … || anemia || asma || flu
+info: Napas dan Darah || 🫁:Alveolus:tempat gas bertukar ;; 🩸:Hemoglobin:mengikat oksigen ;; 🫀:Jantung:memompa 5 liter semenit ;; 🧠:Otak:mengatur kecepatan || Dua sistem, satu tujuan
+flow: Tubuh Menjawab Kegiatan Fisik || io:Input: otot bekerja dan CO₂ darah naik ;; p:Otak menerima rangsangan ;; p:Napas dan denyut jantung dipercepat ;; p:Oksigen diantar ke otot ;; d:Apakah CO₂ sudah normal?|Napas dan denyut tetap cepat ;; io:Output: tubuh kembali ke keadaan istirahat
+## 8
+meta: sem=2 | el=2 | emoji=🥤 | model=PBL | mode=read | tp=F.2.2
+title: Sistem Pencernaan dan Ekskresi
+desc: Menganalisis keterkaitan struktur dan fungsi organ pencernaan dan ekskresi dalam mengolah makanan, menyerap zat gizi, dan membuang sisa.
+tt: Masalah – minuman manis di kantin
+mt: Perjalanan Segelas Es Teh Manis
+text: Setiap siang Dinda membeli dua gelas es teh manis. Satu gelas berisi 30 g gula. Kementerian Kesehatan menganjurkan paling banyak 50 g gula sehari untuk setiap orang. Dua gelas itu saja sudah 60 g.¶Gula dan makanan lain diolah dalam saluran pencernaan. Lambung menguraikan protein dengan pepsin. Usus halus menerima empedu dari hati dan enzim dari pankreas. Zat gizi diserap melalui [[vili]], yaitu jonjot kecil yang memperluas permukaan usus.¶Setelah diserap, zat gizi dibawa darah ke hati, lalu ke seluruh tubuh. Sisa metabolisme juga dibawa darah. Racun amonia diubah hati menjadi urea, kemudian dibuang oleh ginjal.¶Di dalam ginjal, setiap [[nefron]] menyaring darah. Dalam sehari terbentuk sekitar 180 liter hasil saringan, tetapi urine hanya sekitar 1,5 liter. Lebih dari 99% air diserap kembali.¶Gula seharusnya tidak ada dalam urine karena semuanya diserap kembali. Jika kadar gula darah terlalu tinggi, sebagian lolos ke urine. Kebiasaan minum manis bertahun-tahun membebani pankreas, pembuluh darah, dan [[ginjal]].
+focus: Vili = jonjot pada dinding usus halus yang memperluas permukaan penyerapan ;; Nefron = satuan penyaring darah di dalam ginjal ;; Reabsorpsi = penyerapan kembali zat yang masih berguna dari hasil saringan ginjal
+fex: Batas anjuran gula, garam, dan lemak sehari adalah 50 g, 5 g, dan 67 g ;; Amilase, pepsin, dan lipase menguraikan tepung, protein, dan lemak ;; 180 liter saringan menjadi 1,5 liter urine berarti 178,5 liter diserap kembali
+quiz: Vili dan mikrovili membuat penyerapan lebih cepat karena … || memperluas permukaan usus || menghasilkan asam || menutup usus || mendorong darah || Bidang temu dengan makanan bertambah.
+quiz: Dua gelas teh masing-masing berisi 30 g gula melebihi anjuran 50 g sebanyak … || 10 g || 30 g || 60 g || 20 g || 60 − 50.
+quiz: Organ yang mengubah amonia menjadi urea adalah … || hati || ginjal || lambung || usus besar || Urea kemudian dibuang ginjal.
+quiz: Urutan pembentukan urine adalah … || penyaringan, penyerapan kembali, penambahan sisa || penyerapan kembali, penyaringan, penguapan || penambahan sisa, penyaringan, pencernaan || penyaringan, pencernaan, penguapan || Dikenal sebagai filtrasi, reabsorpsi, dan augmentasi.
+quiz: Glukosa ditemukan dalam urine seseorang. Kemungkinan penyebabnya adalah … || kadar gula darah terlalu tinggi || kurang minum susu || terlalu banyak tidur || lambungnya terlalu asam || Kemampuan ginjal menyerap kembali terlampaui.
+task: Catat semua minumanmu selama tiga hari. Baca kandungan gulanya pada label atau perkirakan dari sendok takar, bandingkan dengan 50 g sehari, lalu tulis satu perubahan yang dapat kamu jalankan.
+disc: Ginjal yang rusak dapat digantikan mesin cuci darah, tetapi pasien harus menjalaninya beberapa kali seminggu. Mengapa mesin itu tidak dapat sepenuhnya menggantikan ginjal?
+pem: Kamu minum segelas teh manis, dan satu jam kemudian ke kamar kecil. Apa saja yang dilewati air dan gulanya di antara kedua kejadian itu? || Murid membaca label minuman di kantin || sky(#fdeef2,#ffffff) + ground(180,#eecfd6) + txt(90,167,"🥤",50) + txt(195,167,"🏷️",46) + person(325,197,.85,#7c3aed) + txt(190,40,"ke mana perginya gula?",20,#14306e) + txt(150,82,"30 g + 30 g > 50 g",15,#b91c1c) + txt(200,217,"cerna · serap · saring · buang",12,#881337)
+lead: Tubuh mengambil yang berguna dan membuang yang berlebih. Pilihan makan kita menentukan beratnya pekerjaan itu.
+sec: Pencernaan mekanis dan kimiawi || Gigi dan gerak lambung menghaluskan makanan. Enzim memotong molekul besar menjadi molekul yang dapat diserap. || Tepung → glukosa, protein → asam amino, lemak → asam lemak dan gliserol
+sec: Kelenjar pencernaan || Hati membuat empedu untuk memecah butiran lemak. Pankreas menghasilkan enzim dan cairan basa. || Empedu bukan enzim
+sec: Penyerapan || Usus halus menyerap zat gizi, usus besar menyerap air. Serat membantu gerak usus. || Diare: air tidak sempat diserap
+sec: Kerja ginjal || Glomerulus menyaring darah, tubulus menyerap kembali zat berguna, dan sisa ditambahkan sebelum menjadi urine. || Protein dan sel darah tidak seharusnya lolos
+sec: Organ ekskresi lain || Paru-paru membuang CO₂ dan uap air, kulit membuang keringat, dan hati membuang zat warna empedu. || Empat organ membuang sisa yang berbeda
+lkpd: Membaca Label dan Menguji Makanan || 80 menit || Baca label lima minuman dan hitung gulanya untuk satu kemasan. Lalu uji tepung pada nasi, tahu, dan pisang dengan larutan iodin. Iodin tidak boleh tertelan dan makanan yang diuji tidak boleh dimakan. ;; Tabel pengamatan: || Gula dalam minuman kemasan || Minuman;Gula setiap sajian (g);Sajian setiap kemasan;Gula satu kemasan (g);Persentase dari 50 g / Minuman 1;…;…;…;… / Minuman 2;…;…;…;… / Minuman 3;…;…;…;… / Minuman 4;…;…;…;… / Minuman 5;…;…;…;…
+proj: Kantin Rendah Gula || Kelompok (4–5 orang) || Bagaimana mengurangi gula minuman kantin tanpa membuat pembelinya pergi? || Tiga resep minuman kurang manis, hasil uji rasa, dan papan info gula. || Data minuman terlaris dan gulanya. ;; Buat tiga takaran gula. ;; Uji rasa kepada 20 pembeli. ;; Hitung penghematan gula. ;; Usulkan menu kepada kantin. || “Manisnya cukup, sehatnya panjang.”
+game: Duel Cerna dan Saring || 🥤 || duel || Adu cepat menentukan organ, enzim, dan jalan pembuangan. || Pencernaan ;; Penyerapan dan gizi ;; Ekskresi
+g1: Protein mulai diuraikan di … || lambung || mulut || usus besar
+g1: Empedu dibuat di … || hati || lambung || ginjal
+g1: Tepung diuraikan menjadi … || glukosa || asam amino || gliserol
+g1: Lipase menguraikan … || lemak || protein || serat
+g1: Penyerapan zat gizi paling banyak terjadi di … || usus halus || usus besar || kerongkongan
+g2: Batas anjuran gula sehari adalah … || 50 g || 5 g || 67 g
+g2: Batas anjuran garam sehari adalah … || 5 g || 50 g || 15 g
+g2: Satu gelas mengandung 25 g gula. Tiga gelas mengandung … || 75 g || 50 g || 28 g
+g2: Serat paling banyak terdapat pada … || sayur dan buah || minyak || gula
+g2: Air diserap terutama di usus … || besar || buntu || dua belas jari
+g3: Satuan penyaring dalam ginjal adalah … || nefron || alveolus || vili
+g3: Zat sisa utama dalam urine adalah … || urea || glukosa || protein
+g3: Penyaringan darah terjadi di … || glomerulus || kandung kemih || ureter
+g3: Urine disimpan sementara di … || kandung kemih || nefron || hati
+g3: Paru-paru membuang … || karbon dioksida || urea || empedu
+info: Cerna dan Buang || 🍚:Cerna:molekul besar dipotong ;; 🧶:Vili:memperluas penyerapan ;; 🫘:Ginjal:menyaring 180 liter sehari ;; 🧂:Batas:gula 50 g, garam 5 g || Ambil yang perlu, buang yang sisa
+flow: Perjalanan Segelas Minuman Manis || io:Input: air dan gula diminum ;; p:Diserap oleh vili usus halus ;; p:Dibawa darah melalui hati ;; p:Disaring di ginjal dan gula diserap kembali ;; d:Apakah gula darah masih wajar?|Sebagian gula lolos ke urine ;; io:Output: urine tanpa gula
+## 9
+meta: sem=2 | el=2 | emoji=🧠 | model=Inkuiri | mode=read | tp=F.2.3
+title: Sistem Koordinasi: Saraf dan Hormon
+desc: Menganalisis kerja sama sistem saraf, indra, hormon, dan otot dalam merespons rangsangan serta menjaga keseimbangan gula darah.
+tt: Penyelidikan – menangkap penggaris jatuh
+mt: Kaget karena Klakson, Lemas karena Gula
+text: Saat hendak menyeberang di Jalan Sultan Babullah, Naufal mendengar klakson keras. Kakinya melompat mundur sebelum ia sempat berpikir. Jantungnya masih berdebar lima menit kemudian.¶Lompatan itu dijalankan oleh sistem [[saraf]]. Reseptor di telinga mengirim impuls listrik melalui neuron sensorik, diolah di sistem saraf pusat, lalu dikirim lewat neuron motorik ke otot. Di antara dua neuron terdapat celah yang disebut [[sinapsis]]. Impuls menyeberanginya dengan bantuan zat kimia.¶Debar jantung yang bertahan lama disebabkan hormon adrenalin. [[Hormon]] dibawa darah, sehingga kerjanya lebih lambat tetapi lebih lama daripada impuls saraf.¶Nenek Naufal menderita diabetes. Pada orang sehat, pankreas mengeluarkan insulin ketika gula darah naik setelah makan. Insulin membuat sel menyerap glukosa. Ketika gula darah turun, glukagon membuat hati melepaskan simpanan gula.¶Kerja saling berlawanan ini menjaga gula darah tetap seimbang dan disebut umpan balik negatif. Jika insulin kurang atau sel tidak lagi menanggapinya, gula darah tetap tinggi.
+focus: Neuron = sel saraf yang menghantarkan impuls listrik ;; Hormon = zat kimia dari kelenjar yang dibawa darah menuju organ sasaran ;; Umpan balik negatif = pengaturan yang melawan perubahan agar tubuh kembali seimbang
+fex: Gerak refleks: reseptor → neuron sensorik → sumsum tulang belakang → neuron motorik → otot ;; Insulin menurunkan gula darah, glukagon menaikkannya ;; Penggaris yang jatuh 20 cm sebelum ditangkap menunjukkan waktu reaksi sekitar 0,2 detik
+quiz: Tangan menjauh dari panci panas sebelum terasa sakit karena … || impuls diolah di sumsum tulang belakang lebih dahulu || hormon bekerja sangat cepat || otot berpikir sendiri || otak tidak pernah menerima impuls || Jalurnya lebih pendek.
+quiz: Setelah makan nasi, hormon yang dikeluarkan pankreas adalah … || insulin || glukagon || adrenalin || tiroksin || Gula darah sedang naik.
+quiz: Perbedaan utama saraf dan hormon adalah … || saraf cepat dan singkat, hormon lambat dan lebih lama || saraf memakai darah, hormon memakai listrik || hormon hanya ada pada hewan || saraf tidak memerlukan sel || Jalan pengirimannya berbeda.
+quiz: Zat kimia yang menyeberangi sinapsis disebut … || neurotransmiter || hemoglobin || enzim pepsin || antibodi || Zat ini dilepaskan ujung akson.
+quiz: Gula darah 70, naik menjadi 140, lalu kembali 90 mg/dL. Peristiwa ini menunjukkan … || umpan balik negatif || kerusakan pankreas || gerak refleks || pembelahan sel || Perubahan dilawan sampai seimbang.
+task: Minta teman menjatuhkan penggaris 30 cm di antara jarimu lima kali. Catat jarak jatuhnya, hitung rata-ratanya, lalu ulangi sambil mengobrol. Jelaskan perbedaan hasilnya.
+disc: Banyak kecelakaan terjadi ketika pengendara membaca pesan. Jelaskan dengan jalur impuls mengapa waktu reaksinya bertambah.
+pem: Kamu melompat karena klakson sebelum sempat berpikir, tetapi jantungmu berdebar lama. Mengapa yang satu sangat cepat dan yang lain bertahan lama? || Murid melompat mundur di tepi jalan || sky(#e9e7fb,#ffffff) + ground(180,#c9c6e6) + txt(85,167,"🚗",50) + txt(195,167,"🧠",46) + person(325,197,.85,#4338ca) + txt(190,40,"melompat sebelum berpikir?",20,#14306e) + txt(150,82,"saraf cepat, hormon lama",14,#b91c1c) + txt(200,217,"terima · hantarkan · olah · jawab",12,#312e81)
+lead: Tubuh memiliki dua pembawa pesan: listrik yang cepat dan hormon yang tahan lama.
+sec: Bagian neuron || Dendrit menerima impuls, badan sel mengolah, akson menghantarkan. Selubung mielin mempercepat hantaran. || Kecepatan pada saraf bermielin dapat mencapai sekitar 100 m per detik
+sec: Jalur sadar dan refleks || Gerak sadar diolah otak. Refleks diolah sumsum tulang belakang atau batang otak sehingga lebih cepat. || Refleks lutut dan kedipan mata
+sec: Sistem saraf || Saraf pusat terdiri atas otak dan sumsum tulang belakang. Saraf otonom mengatur organ dalam melalui simpatis dan parasimpatis. || Simpatis mempercepat jantung, parasimpatis memperlambat
+sec: Kelenjar dan hormon || Hipofisis, tiroid, pankreas, anak ginjal, ovarium, dan testis menghasilkan hormon dengan sasaran tertentu. || Tiroksin mengatur laju metabolisme
+sec: Pengaturan gula darah || Insulin dan glukagon bekerja berlawanan. Pada diabetes tipe 1 insulin tidak dibuat, pada tipe 2 sel kurang menanggapi insulin. || Gula darah puasa 126 mg/dL atau lebih perlu diperiksa ulang tenaga kesehatan
+lkpd: Waktu Reaksi dengan Penggaris || 80 menit || Berpasangan, jatuhkan penggaris 30 cm dan tangkap secepatnya. Lakukan lima kali dengan rangsangan mata, suara, dan sentuhan. Hitung waktu reaksi dengan t = √(2s ÷ 10), s dalam meter. ;; Tabel pengamatan: || Waktu reaksi terhadap tiga rangsangan || Rangsangan;Rata-rata jarak jatuh (cm);Waktu reaksi (detik);Urutan tercepat / Penglihatan;…;…;… / Suara;…;…;… / Sentuhan;…;…;…
+proj: Kampanye Tidur Cukup || Kelompok (4 orang) || Apakah kurang tidur membuat waktu reaksi murid lebih lambat? || Laporan data 20 murid, grafik, dan poster ajakan tidur cukup. || Susun pertanyaan dan hipotesis. ;; Catat lama tidur secara sukarela dan tanpa nama. ;; Ukur waktu reaksi dengan penggaris. ;; Buat grafik hubungannya. ;; Sampaikan hasil dan batasnya. || “Tidur cukup, tanggap selalu.”
+game: Kabur dari Sinapsis || 🧠 || escape || Pecahkan teka-teki agar impuls sampai ke otot tepat waktu. || Neuron dan refleks ;; Hormon ;; Gula darah
+g1: Bagian neuron yang menerima impuls adalah … || dendrit || akson || mielin
+g1: Neuron yang membawa perintah ke otot adalah neuron … || motorik || sensorik || penghubung
+g1: Celah antara dua neuron disebut … || sinapsis || nefron || alveolus
+g1: Pusat refleks lutut adalah … || sumsum tulang belakang || otak besar || hati
+g1: Saraf yang mempercepat jantung saat kaget adalah … || simpatis || parasimpatis || sensorik
+g2: Hormon dibawa ke organ sasaran oleh … || darah || udara || tulang
+g2: Hormon saat kaget atau takut adalah … || adrenalin || insulin || tiroksin
+g2: Hormon pertumbuhan dihasilkan oleh … || hipofisis || pankreas || ginjal
+g2: Laju metabolisme diatur oleh … || tiroksin || pepsin || glukagon
+g2: Dibandingkan impuls saraf, kerja hormon … || lebih lama bertahan || lebih cepat || tidak berpengaruh
+g3: Insulin membuat gula darah … || turun || naik || berhenti
+g3: Glukagon membuat hati … || melepaskan glukosa || menyimpan glukosa || membuat urine
+g3: Diabetes tipe 1 terjadi karena … || insulin tidak dibuat || terlalu banyak insulin || kurang glukagon
+g3: Penggaris jatuh 5 cm. Waktu reaksinya √(2 × 0,05 ÷ 10) = … || 0,1 detik || 0,5 detik || 1 detik
+g3: Pengaturan yang melawan perubahan disebut umpan balik … || negatif || positif || ganda
+info: Dua Pembawa Pesan || ⚡:Saraf:cepat dan singkat ;; 💉:Hormon:lambat dan tahan lama ;; 🍚:Insulin:menurunkan gula darah ;; 🔄:Umpan balik:melawan perubahan || Tubuh menjaga keseimbangan
+flow: Mengatur Gula Darah || io:Input: gula darah berubah ;; d:Apakah gula darah naik?|Jika turun, glukagon dikeluarkan dan hati melepas glukosa ;; p:Pankreas mengeluarkan insulin ;; p:Sel dan hati menyerap glukosa ;; p:Gula darah turun dan insulin berkurang ;; io:Output: gula darah kembali seimbang
+## 10
+meta: sem=2 | el=2 | emoji=🛡️ | model=PBL | mode=read | tp=F.2.4
+title: Sistem Imun
+desc: Menganalisis cara tubuh mengenali dan melawan kuman, kerja vaksin, serta gangguan kekebalan.
+tt: Masalah – campak di satu kelurahan
+mt: Mengapa Hanya Sebagian Anak yang Sakit?
+text: Bulan lalu campak menyebar di satu kelurahan. Dari 50 anak yang belum divaksin, 40 sakit. Dari 200 anak yang sudah divaksin lengkap, hanya 6 yang sakit. Virusnya sama, tetapi akibatnya sangat berbeda.¶Tubuh memiliki pertahanan umum. Kulit, lendir, dan asam lambung menghalangi kuman. Jika kuman lolos, sel darah putih [[fagosit]] menelannya. Pertahanan ini cepat, tetapi tidak membedakan jenis kuman.¶Pertahanan khusus dijalankan limfosit. Limfosit B membuat [[antibodi]], yaitu protein yang menempel pada penanda kuman atau antigen. Limfosit T menghancurkan sel tubuh yang sudah terinfeksi.¶Setelah kuman kalah, sebagian limfosit menjadi [[sel memori]]. Ketika kuman yang sama datang lagi, antibodi dibuat jauh lebih cepat dan lebih banyak. Orang itu sering tidak sempat sakit.¶Vaksin memperkenalkan kuman yang dilemahkan, dimatikan, atau hanya bagiannya. Tubuh membentuk sel memori tanpa harus sakit berat. Jika sebagian besar warga kebal, bayi yang belum boleh divaksin ikut terlindungi.
+focus: Antigen = penanda pada kuman yang dikenali sistem imun ;; Antibodi = protein yang menempel pada antigen dan membantu menghancurkan kuman ;; Sel memori = limfosit yang mengingat kuman sehingga tanggapan berikutnya lebih cepat
+fex: Persentase sakit pada kelompok tanpa vaksin: 40 dari 50 = 80% ;; Persentase sakit pada kelompok bervaksin: 6 dari 200 = 3% ;; Bayi memperoleh antibodi dari ASI, disebut kekebalan pasif alami
+quiz: Persentase anak bervaksin yang sakit adalah … || 3% || 6% || 80% || 12% || 6 dari 200.
+quiz: Tanggapan kedua terhadap kuman yang sama lebih cepat karena ada … || sel memori || sel darah merah || trombosit || enzim amilase || Kumannya sudah dikenali.
+quiz: Pertahanan yang tidak membedakan jenis kuman adalah … || kulit dan fagosit || antibodi || limfosit B || sel memori || Pertahanan umum bekerja terhadap semua kuman.
+quiz: Vaksin membuat seseorang kebal dengan cara … || melatih tubuh membentuk sel memori || membunuh semua kuman di udara || mengganti darah || menambah sel darah merah || Tubuh membuat antibodinya sendiri.
+quiz: HIV berbahaya karena menyerang … || limfosit T pembantu || sel darah merah || sel kulit || sel otot || Pengatur pertahanan khusus menjadi lemah.
+task: Tanyakan kepada orang tuamu vaksin apa saja yang pernah kamu terima. Cari penyakit yang dicegahnya dari sumber resmi, lalu buat tabel tiga kolom.
+disc: Seseorang berkata, “Saya tidak divaksin dan tidak pernah sakit, jadi vaksin tidak perlu.” Bagaimana kamu menanggapinya dengan sopan memakai data?
+pem: Dua anak bermain dengan teman yang sama-sama sakit campak. Yang satu demam seminggu, yang lain tetap sehat. Apa yang berbeda di dalam tubuhnya? || Petugas kesehatan dan anak di posyandu || sky(#e3f4ee,#ffffff) + ground(180,#c4e2d5) + txt(90,167,"🦠",48) + txt(195,167,"🛡️",48) + person(325,197,.85,#0369a1) + txt(190,40,"mengapa ia tetap sehat?",20,#14306e) + txt(150,82,"80% sakit ↔ 3% sakit",14,#b91c1c) + txt(200,217,"halangi · kenali · lawan · ingat",12,#065f46)
+lead: Sistem imun menghalangi, mengenali, melawan, dan mengingat.
+sec: Pertahanan umum || Kulit, lendir, silia, asam lambung, peradangan, demam, dan fagosit bekerja sejak menit pertama. || Bengkak dan merah menandakan darah dan fagosit datang
+sec: Pertahanan khusus || Limfosit B membuat antibodi untuk kuman di cairan tubuh. Limfosit T menyerang sel yang terinfeksi. || Satu antibodi cocok dengan satu antigen
+sec: Kekebalan aktif dan pasif || Aktif: tubuh membuat antibodi sendiri. Pasif: antibodi diterima dari luar sehingga cepat tetapi tidak lama. || Vaksin termasuk aktif buatan, serum termasuk pasif buatan
+sec: Kekebalan kelompok || Jika cukup banyak warga kebal, penularan terputus. Campak sangat menular sehingga memerlukan cakupan sekitar 95%. || Melindungi bayi dan orang yang tidak dapat divaksin
+sec: Gangguan kekebalan || Alergi adalah tanggapan berlebihan. Autoimun menyerang tubuh sendiri. AIDS membuat pertahanan sangat lemah. || Asma, lupus, dan AIDS
+lkpd: Simulasi Penularan dan Vaksin || 80 menit || Gunakan gelas berisi air, satu di antaranya berisi larutan basa. Bertukar tetes dengan tiga teman, lalu uji dengan indikator. Ulangi dengan sebagian murid “bervaksin” yang gelasnya tertutup. Jangan meminum isi gelas. ;; Tabel pengamatan: || Banyak murid tertular dalam simulasi || Putaran;Bervaksin (orang);Tidak bervaksin (orang);Tertular (orang);Persentase tertular / 1;0;…;…;… / 2;setengah kelas;…;…;… / 3;sembilan dari sepuluh;…;…;…
+proj: Jawaban untuk Kabar Vaksin || Kelompok (4 orang) || Bagaimana menjawab keraguan tentang vaksin dengan ramah dan benar? || Lima kartu jawaban bergambar yang telah diperiksa petugas puskesmas. || Kumpulkan lima keraguan warga. ;; Cari jawaban dari sumber resmi. ;; Tulis dengan bahasa sederhana. ;; Minta petugas kesehatan memeriksanya. ;; Bagikan dan catat tanggapannya. || “Kenali kumannya, lindungi teman.”
+game: Duel Penjaga Tubuh || 🛡️ || duel || Adu cepat memilih pertahanan yang tepat untuk setiap serangan. || Pertahanan umum ;; Antibodi dan memori ;; Vaksin dan gangguan
+g1: Pertahanan pertama tubuh adalah … || kulit || antibodi || sel memori
+g1: Sel yang menelan kuman disebut … || fagosit || trombosit || neuron
+g1: Demam ringan membantu karena … || memperlambat kuman || menambah kuman || menghentikan jantung
+g1: Kuman yang tertelan banyak dibunuh oleh … || asam lambung || empedu || urine
+g1: Merah dan bengkak di sekitar luka disebut … || peradangan || alergi || anemia
+g2: Antibodi dibuat oleh … || limfosit B || sel darah merah || trombosit
+g2: Penanda pada kuman disebut … || antigen || antibodi || hormon
+g2: Sel terinfeksi dihancurkan oleh … || limfosit T || limfosit B || sel otot
+g2: Sel yang mengingat kuman adalah sel … || memori || motorik || kelamin
+g2: Tanggapan kedua dibandingkan pertama … || lebih cepat dan kuat || lebih lambat || sama saja
+g3: Kekebalan dari vaksin termasuk … || aktif buatan || pasif alami || pasif buatan
+g3: Kekebalan dari ASI termasuk … || pasif alami || aktif buatan || aktif alami
+g3: Tanggapan berlebihan terhadap debu atau udang disebut … || alergi || AIDS || diabetes
+g3: Tubuh menyerang selnya sendiri disebut … || autoimun || imunisasi || infeksi
+g3: 5 dari 100 anak sakit berarti … || 5% || 20% || 95%
+info: Sistem Imun || 🧱:Halangi:kulit dan lendir ;; 🔎:Kenali:antigen kuman ;; ⚔️:Lawan:antibodi dan sel T ;; 📒:Ingat:sel memori || Vaksin melatih tanpa sakit berat
+flow: Tubuh Menghadapi Kuman || io:Input: kuman masuk ke tubuh ;; p:Kulit, lendir, dan fagosit menghadang ;; d:Apakah kuman sudah dikenal?|Limfosit belajar mengenalinya beberapa hari ;; p:Sel memori membuat antibodi dengan cepat ;; p:Kuman dihancurkan ;; io:Output: sembuh dan memiliki sel memori
+## 11
+meta: sem=2 | el=3 | emoji=🧬 | model=PBL | mode=read | tp=F.3.1
+title: DNA, RNA, dan Sintesis Protein
+desc: Menerapkan hubungan DNA, RNA, dan protein untuk menentukan urutan basa, kodon, serta asam amino yang terbentuk.
+tt: Masalah – membaca resep dalam sel
+mt: Buku Resep dengan Empat Huruf
+text: Semua sel tubuh Zahra memiliki DNA yang sama. Sel kulit kepalanya membuat keratin untuk rambut, sedangkan sel pankreasnya membuat insulin. Resepnya satu buku, tetapi halaman yang dibuka berbeda.¶DNA ditulis dengan empat basa: adenin (A), timin (T), guanin (G), dan sitosin (C). A berpasangan dengan T, dan G dengan C. Urutan basanya menentukan urutan asam amino dalam protein.¶Buku resep tidak pernah keluar dari inti. Karena itu sel membuat salinan berupa RNA duta melalui [[transkripsi]]. Pada RNA, timin diganti urasil (U). DNA cetakan TAC AAA CCG ATT disalin menjadi AUG UUU GGC UAA.¶Salinan itu dibaca di ribosom melalui [[translasi]]. Setiap tiga basa disebut [[kodon]] dan mewakili satu asam amino. AUG berarti metionin sekaligus tanda mulai. UUU berarti fenilalanin, GGC berarti glisin, dan UAA berarti berhenti.¶RNA transfer membawa asam amino yang sesuai. Asam amino dirangkai satu demi satu menjadi rantai, lalu dilipat menjadi protein. Protein inilah yang tampak sebagai sifat, misalnya bentuk rambut dan warna kulit.
+focus: Transkripsi = penyalinan urutan basa DNA menjadi RNA duta di dalam inti ;; Translasi = penerjemahan kodon RNA duta menjadi rantai asam amino di ribosom ;; Kodon = tiga basa berurutan pada RNA duta yang mewakili satu asam amino atau tanda berhenti
+fex: DNA cetakan TAC disalin menjadi AUG ;; RNA duta 12 basa terdiri atas 4 kodon ;; Jika adenin 30%, timin 30%, maka guanin dan sitosin masing-masing 20%
+quiz: DNA cetakan TAC GGA disalin menjadi RNA duta … || AUG CCU || ATG CCT || UAC GGA || AUC CCU || A berpasangan dengan U pada RNA.
+quiz: Translasi berlangsung di … || ribosom || nukleus || lisosom || mitokondria luar || Ribosom membaca kodon.
+quiz: RNA duta sepanjang 30 basa memiliki … kodon. || 10 || 30 || 90 || 3 || 30 : 3.
+quiz: Dalam suatu DNA terdapat 20% adenin. Persentase guaninnya adalah … || 30% || 20% || 60% || 80% || A = T = 20%, sisanya 60% dibagi dua.
+quiz: Sel kulit dan sel pankreas membuat protein yang berbeda karena … || gen yang diaktifkan berbeda || DNA-nya berbeda sama sekali || jumlah kromosomnya berbeda || sel kulit tidak memiliki ribosom || Resep yang dibaca tidak sama.
+task: Tulis DNA cetakan sepanjang 15 basa yang diawali TAC dan diakhiri ATT. Salin menjadi RNA duta, bagi menjadi kodon, lalu cari asam aminonya pada tabel kodon di buku atau sumber tepercaya.
+disc: Terdapat 64 kodon, tetapi hanya 20 asam amino. Apa keuntungan beberapa kodon mewakili asam amino yang sama?
+pem: DNA di sel rambut dan sel pankreasmu sama. Mengapa kepalamu tidak mengeluarkan insulin dan pankreasmu tidak menumbuhkan rambut? || Murid menyusun huruf basa pada papan || sky(#efe9fd,#ffffff) + ground(180,#d6cbf2) + txt(90,167,"🧬",50) + txt(195,167,"📖",48) + person(325,197,.85,#7c3aed) + txt(190,40,"empat huruf, ribuan resep?",20,#14306e) + txt(150,82,"DNA → RNA → protein",15,#b91c1c) + txt(200,217,"simpan · salin · terjemahkan · lipat",12,#4c1d95)
+lead: Sifat makhluk hidup berawal dari urutan basa. Dengan aturan pasangan basa, kita dapat membaca resepnya.
+sec: Struktur DNA dan RNA || DNA berupa rantai ganda dengan gula deoksiribosa dan basa timin. RNA umumnya rantai tunggal dengan gula ribosa dan basa urasil. || A–T dan G–C pada DNA, A–U pada RNA
+sec: Tiga jenis RNA || RNA duta membawa salinan resep, RNA transfer membawa asam amino, dan RNA ribosom menyusun ribosom. || mRNA, tRNA, rRNA
+sec: Transkripsi || Enzim RNA polimerase membaca DNA cetakan dan merangkai RNA duta di dalam inti. || TAC → AUG
+sec: Translasi || Ribosom mulai pada AUG, membaca setiap kodon, dan berhenti pada UAA, UAG, atau UGA. || AUG UUU GGC UAA → metionin, fenilalanin, glisin
+sec: Dari protein ke sifat || Urutan asam amino menentukan lipatan protein, dan lipatan menentukan tugasnya. || Hemoglobin, keratin, melanin, insulin
+lkpd: Membaca Resep Protein || 80 menit || Terima kartu DNA cetakan dari guru. Salin menjadi RNA duta, pisahkan menjadi kodon, lalu rangkai manik-manik sesuai asam aminonya. Tukar rangkaian dengan kelompok lain dan periksa kebenarannya. ;; Tabel pengamatan: || Dari DNA sampai asam amino || Kartu;DNA cetakan;RNA duta;Asam amino / 1;TAC AAA CCG ATT;…;… / 2;TAC CGA TTT ACT;…;… / 3;TAC GTA CAC ATC;…;… / 4;…;AUG GAA UGG UAG;…
+proj: Gelang Pesan Rahasia || Kelompok (3–4 orang) || Bagaimana mengajarkan sintesis protein dengan benda yang dapat dipakai? || Gelang manik-manik yang menyimpan urutan basa dan kartu cara membacanya. || Tentukan warna untuk setiap basa. ;; Rancang pesan dari asam amino. ;; Rangkai gelang DNA dan RNA. ;; Tulis kartu pembaca. ;; Uji apakah kelompok lain dapat membacanya. || “Empat huruf, sejuta cerita.”
+game: Roket Kodon || 🧬 || rocket || Luncurkan roket dengan menyalin DNA dan membaca kodon tanpa salah. || DNA dan RNA ;; Transkripsi ;; Translasi
+g1: Pasangan adenin pada DNA adalah … || timin || guanin || urasil
+g1: Basa yang hanya ada pada RNA adalah … || urasil || timin || sitosin
+g1: Gula pada DNA adalah … || deoksiribosa || ribosa || glukosa
+g1: RNA yang membawa asam amino adalah … || tRNA || mRNA || rRNA
+g1: Jika sitosin 35%, maka guanin … || 35% || 15% || 65%
+g2: Transkripsi berlangsung di … || nukleus || ribosom || lisosom
+g2: DNA cetakan CCA disalin menjadi … || GGU || GGT || CCU
+g2: DNA cetakan ATT disalin menjadi … || UAA || TAA || AUU
+g2: Enzim perangkai RNA adalah … || RNA polimerase || amilase || pepsin
+g2: Hasil transkripsi adalah … || RNA duta || protein || DNA baru
+g3: Kodon mulai adalah … || AUG || UAA || GGC
+g3: Kodon berikut yang berarti berhenti adalah … || UGA || UUU || AUG
+g3: 21 basa RNA duta terdiri atas … kodon. || 7 || 21 || 63
+g3: Bahan penyusun protein adalah … || asam amino || asam lemak || basa
+g3: RNA duta AUG GGC UAA menghasilkan … asam amino. || 2 || 3 || 9
+info: Dari Gen ke Sifat || 📖:DNA:buku resep di inti ;; 📝:Transkripsi:menyalin ke RNA ;; 🧵:Translasi:merangkai asam amino ;; 💪:Protein:tampak sebagai sifat || Tiga basa, satu asam amino
+flow: Menerjemahkan DNA Cetakan || io:Input: urutan DNA cetakan ;; p:Pasangkan A–U, T–A, G–C, C–G ;; p:Bagi RNA duta menjadi tiga-tiga ;; p:Mulai dari AUG dan cari asam aminonya ;; d:Apakah bertemu kodon berhenti?|Lanjutkan ke kodon berikutnya ;; io:Output: urutan asam amino
+## 12
+meta: sem=2 | el=3 | emoji=🔎 | model=PjBL | mode=project | tp=F.3.2
+title: Proyek Model DNA dan Penyelidikan Mutasi
+desc: Merancang model DNA dan menganalisis akibat perubahan urutan basa terhadap protein, sifat, dan kesehatan.
+tt: Proyek – satu huruf yang mengubah sel darah
+mt: Satu Huruf yang Berubah
+text: Kelompok Fadila membuat model DNA dari sedotan bekas untuk pameran sekolah. Seorang pengunjung bertanya, “Apa jadinya jika satu huruf saja salah?” Pertanyaan itu mereka jadikan proyek.¶Mereka memilih anemia sel sabit. Pada orang sehat, DNA cetakan CTC disalin menjadi GAG dan diterjemahkan menjadi asam glutamat. Pada penderita, satu basa berubah menjadi CAC, disalin menjadi GUG, dan diterjemahkan menjadi valin.¶Perubahan urutan basa disebut [[mutasi]]. Satu asam amino yang berbeda membuat hemoglobin menggumpal ketika oksigen rendah. Sel darah merah yang seharusnya bulat cekung menjadi berbentuk [[sabit]] dan mudah menyumbat pembuluh.¶Tidak semua mutasi berbahaya. GAA dan GAG sama-sama berarti asam glutamat, sehingga perubahan antara keduanya tidak mengubah protein. Sebaliknya, hilangnya satu basa menggeser semua kodon sesudahnya dan biasanya merusak protein.¶Sinar ultraviolet, asap rokok, dan radiasi termasuk [[mutagen]], yaitu penyebab mutasi. Kelompok Fadila menutup pamerannya dengan ajakan memakai topi, baju lengan panjang, dan tidak merokok.
+focus: Mutasi = perubahan urutan basa DNA atau jumlah dan susunan kromosom ;; Mutagen = sesuatu yang dapat menyebabkan mutasi, misalnya sinar ultraviolet dan asap rokok ;; Pergeseran bingkai = akibat basa yang bertambah atau hilang sehingga semua kodon sesudahnya berubah
+fex: GAG → GUG mengubah asam glutamat menjadi valin ;; GAA → GAG tetap asam glutamat sehingga proteinnya sama ;; UGG → UGA mengubah triptofan menjadi tanda berhenti
+quiz: Pada anemia sel sabit, asam glutamat digantikan oleh … || valin || glisin || lisin || metionin || GAG menjadi GUG.
+quiz: Mutasi GAA menjadi GAG tidak mengubah protein karena … || keduanya mewakili asam glutamat || keduanya kodon berhenti || basanya tidak berubah || ribosom memperbaikinya || Beberapa kodon memiliki arti yang sama.
+quiz: Hilangnya satu basa di awal gen biasanya lebih merusak daripada penggantian satu basa karena … || semua kodon sesudahnya bergeser || DNA-nya hilang semua || basanya kembali sendiri || jumlah kromosom bertambah || Bingkai bacaannya berubah.
+quiz: Contoh mutagen dalam kehidupan sehari-hari adalah … || sinar ultraviolet dan asap rokok || air putih dan sayur || suara dan warna || tidur dan olahraga || Keduanya dapat merusak DNA.
+quiz: Mutasi pada sel kulit seseorang … || tidak diwariskan kepada anaknya || selalu diwariskan || mengubah semua sel tubuhnya || membuat DNA hilang || Hanya mutasi pada sel kelamin yang dapat diwariskan.
+task: Buat RNA duta AUG GAA UUU GGC UAA. Ganti satu basa di tiga tempat berbeda, lalu tentukan asam aminonya. Tulis perubahan mana yang paling berpengaruh dan alasannya.
+disc: Pembawa satu gen sel sabit lebih tahan terhadap malaria. Mengapa gen itu masih banyak ditemukan di daerah yang banyak malarianya?
+pem: Satu huruf yang salah dalam cerita sering masih dapat dibaca. Apa akibatnya jika satu huruf salah dalam resep hemoglobin? || Murid memamerkan model DNA dari barang bekas || sky(#fdeaea,#ffffff) + ground(180,#eccaca) + txt(90,167,"🧬",50) + txt(195,167,"🩸",46) + person(325,197,.85,#b91c1c) + txt(190,40,"hanya satu huruf?",20,#14306e) + txt(150,82,"GAG → GUG",16,#b91c1c) + txt(200,217,"model · data · jelaskan · cegah",12,#7f1d1d)
+lead: Proyek ini menghubungkan model DNA, urutan basa, dan kesehatan yang dapat dijaga setiap hari.
+sec: Jenis mutasi gen || Penggantian basa dapat tidak mengubah protein, mengubah satu asam amino, atau membentuk tanda berhenti. Penambahan dan pengurangan basa menggeser bingkai. || Diam, salah arti, berhenti, bergeser
+sec: Mutasi kromosom || Bagian kromosom dapat hilang, berlipat, terbalik, atau berpindah. Jumlah kromosom juga dapat berubah. || Sindrom Down: 47 kromosom
+sec: Penyebab dan perbaikan || Kesalahan penyalinan terjadi alami dan sebagian besar diperbaiki enzim. Mutagen menambah kerusakan. || Ultraviolet, radiasi, zat dalam asap rokok
+sec: Merancang model || Model yang baik menunjukkan pasangan basa, rantai gula-fosfat, arah putaran, dan bagian yang berubah. || Skala dan warna diberi keterangan
+sec: Menyampaikan dengan hati-hati || Pembahasan penyakit keturunan tidak boleh menyalahkan atau menertawakan penderitanya. || Bicarakan penyakitnya, hormati orangnya
+lkpd: Merancang Model dan Uji Mutasi || 80 menit, dilanjutkan pembuatan model || Rancang model DNA 12 pasang basa dari barang bekas. Terjemahkan urutannya, lalu buat tiga perubahan: satu basa diganti, satu basa hilang, dan satu basa bertambah. Bandingkan asam amino yang terbentuk. ;; Tabel pengamatan: || Akibat tiga jenis perubahan basa || Keadaan;RNA duta;Asam amino;Akibat pada protein / Asal;AUG GAG UUU UAA;…;… / Satu basa diganti;…;…;… / Satu basa hilang;…;…;… / Satu basa bertambah;…;…;…
+proj: Pameran Satu Huruf || Kelompok (4–5 orang) || Bagaimana menjelaskan akibat perubahan satu basa kepada pengunjung yang belum belajar genetika? || Model DNA dari barang bekas, papan perbandingan protein, dan ajakan mencegah mutagen. || Pilih satu contoh mutasi. ;; Rancang dan buat model DNA. ;; Bandingkan urutan basa dan asam aminonya. ;; Cari cara pencegahan dari sumber resmi. ;; Pamerkan dan catat pertanyaan pengunjung. || “Jaga satu huruf, jaga satu hidup.”
+game: Kabur dari Laboratorium Gen || 🔎 || escape || Temukan huruf yang berubah agar pintu laboratorium terbuka. || Jenis mutasi ;; Membaca kodon ;; Mutagen dan pencegahan
+g1: Perubahan urutan basa DNA disebut … || mutasi || transkripsi || difusi
+g1: Mutasi yang tidak mengubah asam amino disebut mutasi … || diam || berhenti || bergeser
+g1: Penambahan satu basa menyebabkan … || pergeseran bingkai || pembelahan sel || osmosis
+g1: Mutasi yang dapat diwariskan terjadi pada sel … || kelamin || kulit || otot
+g1: Perubahan jumlah kromosom terdapat pada … || sindrom Down || flu || anemia kurang zat besi
+g2: GAG berarti … || asam glutamat || valin || berhenti
+g2: GUG berarti … || valin || asam glutamat || metionin
+g2: UGG berubah menjadi UGA. Akibatnya … || protein berhenti lebih awal || protein tetap sama || protein lebih panjang
+g2: AUG GAG UAA kehilangan huruf keempat menjadi … || AUG AGU AA || AUG GAG AA || AUG UAA
+g2: Sel darah merah penderita sel sabit … || mudah menyumbat pembuluh || membawa lebih banyak oksigen || tidak berubah
+g3: Mutagen dari matahari adalah … || sinar ultraviolet || cahaya merah || angin
+g3: Pelindung sederhana dari ultraviolet adalah … || topi dan baju lengan panjang || minuman manis || kipas angin
+g3: Zat penyebab mutasi pada asap rokok dapat memicu … || kanker || patah tulang || rabun jauh
+g3: Kesalahan penyalinan DNA sebagian besar diperbaiki oleh … || enzim || vitamin C || antibodi
+g3: Sikap terhadap penderita penyakit keturunan adalah … || menghormati dan mendukung || menyalahkan || menjauhi
+info: Mutasi Gen || 🔤:Ganti:satu basa berubah ;; ➖:Hilang:bingkai bergeser ;; 🤐:Diam:protein tetap sama ;; 🧢:Cegah:hindari mutagen || Satu huruf dapat berarti besar
+flow: Menilai Akibat Mutasi || io:Input: urutan RNA asal dan yang berubah ;; p:Terjemahkan keduanya menjadi asam amino ;; d:Apakah asam aminonya berbeda?|Mutasi diam, protein tetap sama ;; p:Periksa apakah bingkai bergeser atau berhenti lebih awal ;; p:Hubungkan dengan bentuk dan tugas protein ;; io:Output: perkiraan akibat pada tubuh
