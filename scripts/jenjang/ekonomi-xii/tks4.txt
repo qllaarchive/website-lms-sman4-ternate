@@ -1,0 +1,83 @@
+## uts-2
+C Neraca Awal Usaha Sewa Perahu | Pak Hasan membuka usaha sewa perahu. Ia menyetor uang Rp25 juta dan meminjam Rp15 juta dari koperasi, lalu membeli perahu Rp32 juta tunai. Keadaannya ditulis pada tabel berikut. | Unsur;Nilai (Rp) / Kas;… / Perahu;32.000.000 / Utang koperasi;15.000.000 / Modal;25.000.000
+P Berapa sisa kasnya? || Rp8.000.000 || Rp25.000.000 || Rp40.000.000 || Rp7.000.000 || 25 + 15 − 32 juta.
+K Pernyataan yang benar adalah … || *Jumlah asetnya Rp40.000.000 || *Pinjaman menambah kas dan utang || *Pembelian perahu tidak mengubah modal || Modalnya Rp40.000.000 || Perahu termasuk beban || Aset 8 + 32 = 15 + 25.
+C Transaksi Seminggu | Usaha servis pendingin ruangan mencatat transaksi seminggu pada tabel berikut (data contoh). Murid menghitung pengaruhnya pada modal dan membedakan transaksi yang tidak mengubah modal. | Transaksi;Jumlah (Rp) / Menerima jasa servis tunai;3.000.000 / Membayar upah;900.000 / Membeli alat tunai;1.200.000 / Membayar utang;500.000
+P Berapa kenaikan modal minggu itu? || Rp2.100.000 || Rp3.000.000 || Rp900.000 || Rp400.000 || 3.000.000 − 900.000.
+G Tentukan Benar atau Salah. || Membeli alat tunai tidak mengubah modal =B ;; Membayar utang mengurangi modal Rp500.000 =S || Kas dan utang sama-sama berkurang.
+C Menata Akun Warung Internet | Pemilik warung internet menulis saldo akunnya pada tabel berikut (data contoh). Murid mengelompokkan akun dan menghitung jumlah aset sebelum menyusun laporan. | Akun;Saldo (Rp) / Kas;4.000.000 / Komputer;28.000.000 / Utang Bank;12.000.000 / Pendapatan Jasa;7.000.000 / Beban Internet;1.500.000
+P Berapa jumlah asetnya? || Rp32.000.000 || Rp39.000.000 || Rp44.000.000 || Rp33.500.000 || 4 + 28 juta.
+K Pernyataan yang benar adalah … || *Utang Bank bersaldo kredit || *Beban Internet bersaldo debit || *Pendapatan Jasa masuk ke laporan laba rugi || Komputer termasuk beban || Kas bersaldo normal kredit || Aset dan beban bersaldo debit.
+C Menemukan Jurnal yang Keliru | Seorang pegawai baru membuat empat jurnal pada tabel berikut. Penyelianya menemukan satu jurnal yang salah sisi. Murid mencari jurnal itu dan menulis perbaikannya. | No;Kejadian;Debit;Kredit / 1;setor modal;Kas;Modal / 2;jasa belum dibayar pelanggan;Pendapatan;Piutang / 3;bayar sewa;Beban Sewa;Kas / 4;beli perlengkapan kredit;Perlengkapan;Utang
+P Jurnal yang keliru adalah nomor … || 2 || 1 || 3 || 4 || Seharusnya debit Piutang dan kredit Pendapatan.
+G Tentukan Benar atau Salah. || Piutang bertambah di sisi debit =B ;; Pembayaran sewa menambah utang =S || Sewa dibayar dengan kas.
+C Saldo Kas Usaha Katering | Perubahan kas usaha katering selama satu bulan disusun dari jurnal pada tabel berikut (data contoh). Murid menghitung saldo akhir untuk dipindahkan ke neraca saldo. | Tanggal;Keterangan;Debit (ribu Rp);Kredit (ribu Rp) / 1;saldo awal;6.000; / 7;penjualan;4.500; / 12;belanja bahan;;2.700 / 20;penjualan;3.800; / 28;gaji;;3.000
+P Berapa saldo akhir kas? || Rp8.600 ribu || Rp14.300 ribu || Rp5.700 ribu || Rp2.600 ribu || 14.300 − 5.700.
+K Pernyataan yang benar adalah … || *Jumlah debit Rp14.300 ribu || *Jumlah kredit Rp5.700 ribu || *Saldo kas bersisi debit || Kas berkurang selama bulan itu || Gaji menambah kas || Naik dari 6.000 menjadi 8.600.
+C Neraca Saldo Salon | Neraca saldo sebuah salon per 30 April ditulis pada tabel berikut, dalam ribu rupiah (data contoh). Jumlah kreditnya belum dihitung. Murid memeriksa apakah kedua sisi sama. | Akun;Debit;Kredit / Kas;5.200; / Peralatan;14.000; / Utang Usaha;;1.800 / Modal;;15.000 / Pendapatan;;6.400 / Beban;4.000;
+P Berapa jumlah kreditnya? || Rp23.200 ribu || Rp21.400 ribu || Rp19.200 ribu || Rp25.000 ribu || 1.800 + 15.000 + 6.400.
+G Tentukan Benar atau Salah. || Neraca saldo itu seimbang =B ;; Neraca saldo yang seimbang pasti bebas kesalahan =S || Debit 5.200 + 14.000 + 4.000 = 23.200.
+C Urutan Kerja Pembukuan | Koperasi sekolah menyusun jadwal pembukuan bulanan seperti pada tabel berikut. Satu langkah tertinggal. Murid melengkapi urutannya agar laporan tidak salah. | Langkah;Pekerjaan / 1;mengumpulkan bukti / 2;menjurnal / 3;… / 4;menyusun neraca saldo / 5;menyusun laporan
+P Langkah ke-3 adalah … || memindahkan jurnal ke buku besar || membagi laba || membayar pajak || membuang kuitansi || Neraca saldo disusun dari saldo buku besar.
+K Pernyataan yang benar adalah … || *Jurnal dibuat berdasarkan bukti || *Buku besar mengelompokkan catatan menurut akun || *Kesalahan ditelusuri mundur dari neraca saldo ke bukti || Laporan dibuat sebelum jurnal || Bukti hanya diperlukan untuk transaksi besar || Setiap langkah memakai hasil langkah sebelumnya.
+C Jumlah Transaksi Harian | Seorang kasir mencatat transaksi seminggu. Jumlah transaksi yang memiliki bukti dan yang dicatat dibandingkan pada tabel berikut. Pemilik usaha ingin menemukan hari yang catatannya tidak lengkap. | Hari;Bukti;Dicatat / Senin;18;18 / Selasa;22;22 / Rabu;25;21 / Kamis;19;19
+P Berapa transaksi yang belum dicatat? || 4 || 25 || 21 || 84 || 25 − 21 pada hari Rabu.
+G Tentukan Benar atau Salah. || Kesalahan itu tidak terlihat pada neraca saldo =B ;; Semua hari memiliki catatan lengkap =S || Transaksi yang hilang membuat kedua sisi sama-sama kurang.
+## uas-2
+C Memulai Usaha Percetakan | Keadaan percetakan pada akhir bulan pertama ditulis pada tabel berikut, dalam juta rupiah (data contoh). Modal awalnya 40 dan pemiliknya tidak mengambil uang. Murid menghitung laba dengan persamaan akuntansi. | Unsur;Nilai / Jumlah aset;58 / Jumlah utang;12 / Modal akhir;…
+P Berapa laba bulan pertama? || Rp6 juta || Rp18 juta || Rp46 juta || Rp12 juta || Modal akhir 46 − 40.
+K Pernyataan yang benar adalah … || *Modal akhir Rp46 juta || *Kenaikan modal berasal dari laba || *Aset sama dengan utang ditambah modal || Laba sama dengan jumlah aset || Utang menambah modal pemilik || 58 − 12 = 46.
+C Data Akhir Tahun Kios Ponsel | Kios ponsel menyiapkan penyesuaian akhir tahun. Datanya ditulis pada tabel berikut (data contoh). Laba sebelum penyesuaian Rp30 juta dan pemiliknya ingin segera membagikan semuanya. | Data;Nilai (Rp) / Perlengkapan awal;3.000.000 / Perlengkapan tersisa;800.000 / Penyusutan etalase setahun;1.800.000 / Gaji Desember belum dibayar;2.000.000
+P Berapa laba setelah penyesuaian? || Rp24.000.000 || Rp30.000.000 || Rp26.200.000 || Rp22.400.000 || 30 − 2,2 − 1,8 − 2 juta.
+G Tentukan Benar atau Salah. || Gaji yang belum dibayar tetap menjadi beban tahun itu =B ;; Membagikan Rp30 juta tidak berisiko =S || Laba sebenarnya hanya Rp24 juta.
+C Laporan Laba Rugi Dua Bulan | Usaha es kelapa membandingkan laporan laba rugi dua bulan pada tabel berikut, dalam ribu rupiah (data contoh). Penjualan naik, tetapi labanya justru turun. Murid mencari penyebabnya. | Pos;Juni;Juli / Pendapatan;12.000;14.000 / Beban bahan;5.000;7.800 / Beban lain;3.000;3.200 / Laba;4.000;…
+P Berapa laba bulan Juli? || Rp3.000 ribu || Rp4.000 ribu || Rp6.200 ribu || Rp11.000 ribu || 14.000 − 7.800 − 3.200.
+K Pernyataan yang benar adalah … || *Beban bahan naik paling besar || *Laba turun Rp1.000 ribu || *Pemilik perlu memeriksa harga dan pemakaian bahan || Pendapatan Juli turun || Beban lain adalah penyebab utama || Beban bahan naik 2.800 ribu.
+C Menyusun Neraca Akhir | Posisi keuangan usaha rental komputer per 31 Desember ditulis pada tabel berikut, dalam juta rupiah (data contoh). Murid memeriksa apakah modal yang dihitung dari laporan perubahan modal cocok dengan neraca. | Keterangan;Nilai / Kas;9 / Piutang;3 / Komputer bersih;30 / Utang;10 / Modal awal;27 / Laba;8 / Prive;3
+P Berapa modal akhirnya? || Rp32 juta || Rp35 juta || Rp38 juta || Rp42 juta || 27 + 8 − 3.
+G Tentukan Benar atau Salah. || Neraca itu seimbang pada Rp42 juta =B ;; Prive menambah modal akhir =S || Aset 9 + 3 + 30 = 42; utang 10 + modal 32 = 42.
+C Bank Menilai Tiga Pemohon | Tiga usaha mengajukan pinjaman. Rasionya dihitung petugas bank dan ditulis pada tabel berikut (data contoh). Bank hanya memiliki dana untuk satu pemohon. | Usaha;Rasio lancar;Margin laba (%);Utang/modal / Toko roti;0,7;12;2,8 / Bengkel;1,9;15;0,6 / Kafe;1,1;4;1,5
+P Usaha yang paling layak dibiayai adalah … || bengkel || toko roti || kafe || semuanya sama || Ketiga rasionya paling baik.
+K Pernyataan yang benar adalah … || *Toko roti kesulitan menutup utang jangka pendek || *Margin kafe paling tipis || *Bengkel paling sedikit bergantung pada utang || Toko roti paling aman || Rasio lancar kafe di bawah 1 || Rasio lancar 0,7 berarti aset lancarnya kurang.
+C Perubahan Rasio Lancar | Rasio lancar sebuah toko bangunan selama lima tahun disajikan pada grafik berikut. Pemiliknya merasa aman karena penjualannya selalu naik. Murid memberi peringatan berdasarkan data. | G:line|Rasio lancar toko bangunan contoh|2021,2022,2023,2024,2025|2.4,2.1,1.6,1.2,0.9|kali
+P Pada tahun berapa aset lancarnya mulai lebih kecil daripada utang jangka pendek? || 2025 || 2024 || 2023 || 2021 || Rasionya 0,9.
+G Tentukan Benar atau Salah. || Kemampuan membayar toko itu memburuk setiap tahun =B ;; Penjualan yang naik pasti memperbaiki rasio lancar =S || Rasio lancarnya turun walaupun penjualannya naik.
+C Titik Impas Kedai Jus | Kedai jus menghitung titik impas dengan dua rencana pada tabel berikut (data contoh). Rencana kedua menyewa tempat yang lebih ramai sehingga biaya tetapnya naik. | Rencana;Harga (Rp);Bahan (Rp);Biaya tetap sebulan (Rp);Perkiraan terjual / Tempat lama;10.000;6.000;2.000.000;700 / Tempat baru;10.000;6.000;3.600.000;1.200
+P Berapa titik impas di tempat baru? || 900 gelas || 500 gelas || 360 gelas || 1.200 gelas || 3.600.000/4.000.
+K Pernyataan yang benar adalah … || *Titik impas tempat lama 500 gelas || *Laba tempat baru Rp1.200.000 || *Laba tempat lama Rp800.000 || Tempat baru pasti rugi || Titik impas tidak dipengaruhi biaya tetap || 700 × 4.000 − 2 juta = 800.000.
+C Rekomendasi untuk Bu Rahma | Tim klinik keuangan menemukan beberapa masalah pada warung Bu Rahma dan nilainya sebulan seperti pada tabel berikut (data contoh). Mereka hanya dapat mendampingi dua masalah lebih dahulu. | Masalah;Kerugian sebulan (Rp) / Bahan terbuang;900.000 / Piutang tidak tertagih;600.000 / Listrik boros;150.000 / Uang kembalian salah;60.000
+P Berapa penghematan jika dua masalah terbesar diselesaikan? || Rp1.500.000 || Rp1.050.000 || Rp1.710.000 || Rp750.000 || 900.000 + 600.000.
+G Tentukan Benar atau Salah. || Memilih masalah berdasarkan besarnya kerugian adalah keputusan yang masuk akal =B ;; Tim boleh menyebarkan daftar pelanggan yang berutang =S || Data pelanggan harus dijaga.
+## rem-uts-2
+C Aset, Utang, dan Modal | Tiga usaha kecil melengkapi persamaan akuntansinya pada tabel berikut, dalam juta rupiah. Satu angka pada setiap baris belum diisi. Murid memakai rumus aset sama dengan utang ditambah modal. | Usaha;Aset;Utang;Modal / P;30;10;… / Q;…;5;20 / R;18;…;12
+P Berapa modal usaha P? || Rp20 juta || Rp40 juta || Rp10 juta || Rp30 juta || 30 − 10.
+K Pernyataan yang benar adalah … || *Aset usaha Q Rp25 juta || *Utang usaha R Rp6 juta || *Aset selalu sama dengan utang ditambah modal || Aset usaha Q Rp15 juta || Utang usaha R Rp30 juta || 5 + 20 = 25; 18 − 12 = 6.
+C Sisi Debit dan Kredit | Murid mengulang aturan debit dan kredit dengan tabel berikut. Satu baris dikosongkan. Ia mengingat bahwa aset dan beban bertambah di sisi yang sama, yaitu sisi kiri. | Kelompok akun;Bertambah di / Aset;debit / Utang;kredit / Pendapatan;kredit / Beban;…
+P Beban bertambah di sisi … || debit || kredit || keduanya || tidak dicatat || Sama seperti aset.
+G Tentukan Benar atau Salah. || Kas yang bertambah dicatat di debit =B ;; Modal bertambah di debit =S || Modal bertambah di kredit.
+C Menjurnal Langkah demi Langkah | Transaksi usaha tukang cukur dijurnal ulang pada tabel berikut. Satu akun belum diisi. Murid menentukan akun yang bertambah dan yang berkurang lebih dahulu. | Transaksi;Debit;Kredit / Terima uang cukur;Kas;Pendapatan Jasa / Bayar listrik;Beban Listrik;… / Beli kursi tunai;Peralatan;Kas
+P Akun yang dikredit saat membayar listrik adalah … || Kas || Modal || Peralatan || Pendapatan Jasa || Kas berkurang.
+K Pernyataan yang benar adalah … || *Setiap jurnal memiliki debit dan kredit || *Jumlah kedua sisi harus sama || *Pembelian kursi menukar kas dengan peralatan || Pendapatan dicatat di debit || Jurnal hanya memerlukan satu akun || Satu transaksi, dua akun.
+C Menghitung Saldo | Kas sebuah usaha pangkas rambut dicatat pada tabel berikut, dalam ribu rupiah. Murid mengulang cara menghitung saldo dengan menjumlahkan debit lalu mengurangkan semua kreditnya. | Keterangan;Debit;Kredit / Modal awal;2.000; / Pendapatan;900; / Beban;;400 / Peralatan;;700
+P Berapa saldo kasnya? || Rp1.800 ribu || Rp2.900 ribu || Rp1.100 ribu || Rp4.000 ribu || 2.900 − 1.100.
+G Tentukan Benar atau Salah. || Jumlah debitnya Rp2.900 ribu =B ;; Saldo kasnya berada di sisi kredit =S || Debit lebih besar daripada kredit.
+## rem-uas-2
+C Beban Perlengkapan dan Penyusutan | Murid mengulang dua penyesuaian dengan data pada tabel berikut. Perlengkapan yang terpakai diperoleh dari selisih, sedangkan penyusutan dari harga dibagi masa pakai. | Data;Nilai / Perlengkapan awal;Rp800.000 / Perlengkapan tersisa;Rp300.000 / Harga alat;Rp6.000.000 / Masa pakai;5 tahun
+P Berapa beban perlengkapannya? || Rp500.000 || Rp1.100.000 || Rp300.000 || Rp800.000 || 800.000 − 300.000.
+K Pernyataan yang benar adalah … || *Penyusutan setahun Rp1.200.000 || *Keduanya mengurangi laba || *Perlengkapan yang tersisa tetap menjadi aset || Penyusutan setahun Rp6.000.000 || Penyesuaian menambah kas || 6.000.000/5.
+C Menghitung Laba | Data usaha jus selama satu bulan ditulis pada tabel berikut (data contoh). Murid mengulang cara menyusun laporan laba rugi dengan mengurangkan semua beban. | Pos;Jumlah (Rp) / Pendapatan;5.000.000 / Beban bahan;2.000.000 / Beban upah;1.200.000 / Beban listrik;300.000
+P Berapa labanya? || Rp1.500.000 || Rp3.000.000 || Rp3.500.000 || Rp1.800.000 || 5.000.000 − 3.500.000.
+G Tentukan Benar atau Salah. || Jumlah bebannya Rp3.500.000 =B ;; Laba dihitung dengan menambahkan beban =S || Beban dikurangkan dari pendapatan.
+C Rasio Sederhana | Data usaha servis sepeda ditulis pada tabel berikut, dalam juta rupiah (data contoh). Murid mengulang cara menghitung dua rasio dengan membagi angka yang tepat. | Keterangan;Nilai / Aset lancar;12 / Utang jangka pendek;6 / Pendapatan;40 / Laba;8
+P Berapa rasio lancarnya? || 2 || 0,5 || 6 || 18 || 12/6.
+K Pernyataan yang benar adalah … || *Margin labanya 20% || *Aset lancar cukup menutup utang jangka pendek || *Rasio lancar membagi aset lancar dengan utang jangka pendek || Margin labanya 8% || Usaha itu merugi || 8/40 = 20%.
+C Menghitung Titik Impas | Penjual gorengan mencatat data hariannya pada tabel berikut (data contoh). Murid mengulang rumus titik impas, yaitu biaya tetap dibagi selisih harga dan biaya bahan. | Keterangan;Nilai (Rp) / Harga satu gorengan;2.000 / Bahan satu gorengan;1.200 / Biaya tetap sehari;80.000
+P Berapa gorengan yang harus terjual agar impas? || 100 || 40 || 80 || 67 || 80.000/800.
+G Tentukan Benar atau Salah. || Menjual 150 gorengan menghasilkan laba Rp40.000 =B ;; Menjual 60 gorengan sudah untung =S || 150 × 800 − 80.000 = 40.000.
+## enr-2
+C Dua Tahun Perusahaan Contoh | Ringkasan laporan keuangan sebuah perusahaan makanan contoh ditulis pada tabel berikut, dalam miliar rupiah. Murid menilai apakah pertumbuhan perusahaan itu sehat atau hanya didorong utang. | Keterangan;2024;2025 / Pendapatan;400;520 / Laba;48;41,6 / Aset lancar;120;130 / Utang jangka pendek;60;100 / Jumlah utang;150;290 / Modal;200;210
+P Berapa margin laba tahun 2025? || 8% || 12% || 41,6% || 10% || 41,6/520.
+K Penilaian yang tepat adalah … || *Pendapatan naik 30%, tetapi margin turun || *Rasio lancar turun dari 2 menjadi 1,3 || *Pertumbuhan banyak dibiayai utang || Semua rasio membaik || Laba naik 30% || Utang hampir dua kali lipat, modal hampir tetap.
+C Memilih Investasi Alat | Kedai kopi mempertimbangkan dua mesin yang sama-sama dipakai lima tahun. Datanya ditulis pada tabel berikut (data contoh). Pemiliknya cenderung memilih mesin yang harganya lebih murah. | Mesin;Harga (juta Rp);Tambahan laba sebelum penyusutan per tahun (juta Rp) / Murah;20;7 / Bagus;45;17
+P Berapa tambahan laba setahun dari mesin Bagus setelah penyusutan? || Rp8 juta || Rp17 juta || Rp9 juta || Rp3 juta || 17 − 45/5.
+G Tentukan Benar atau Salah. || Mesin Bagus memberi tambahan laba lebih besar walaupun harganya lebih mahal =B ;; Tambahan laba mesin Murah setelah penyusutan Rp7 juta =S || 7 − 20/5 = 3 juta.

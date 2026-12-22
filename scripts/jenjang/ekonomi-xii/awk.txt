@@ -1,0 +1,84 @@
+## 1
+C Barang di Rumah Dina | Dina memeriksa asal lima barang di rumahnya untuk tugas Ekonomi. Hasilnya ditulis pada tabel berikut (data contoh). Ia heran karena keluarganya memakai barang dari banyak negara sekaligus menjual cengkih ke luar negeri. | Barang;Asal / Beras;Indonesia / Ponsel;Tiongkok / Mesin perahu;Jepang / Gandum untuk mi;Australia / Cengkih kebun;Indonesia
+P Berapa barang yang berasal dari luar negeri? || 3 || 2 || 5 || 1 || Ponsel, mesin perahu, dan gandum.
+K Pernyataan yang benar adalah … || *Keluarga Dina memakai barang impor || *Menjual cengkih ke luar negeri disebut ekspor || *Setiap negara menghasilkan barang yang berbeda || Semua barang harus dibuat sendiri || Beras Dina adalah barang impor || Tabel menunjukkan asal setiap barang.
+C Dua Teman Berbagi Tugas | Dalam satu jam, Rani dan Tio dapat mengerjakan tugas seperti pada tabel berikut (data contoh). Mereka ingin membagi pekerjaan agar cepat selesai. Guru mengingatkan konsep biaya peluang yang sudah dipelajari di Kelas X. | Nama;Soal yang selesai;Gambar yang selesai / Rani;12;4 / Tio;6;6
+P Untuk satu gambar, berapa soal yang dikorbankan Rani? || 3 || 12 || 4 || 1 || 12/4 = 3.
+G Tentukan Benar atau Salah. || Sebaiknya Tio mengerjakan gambar =B ;; Rani mengorbankan lebih sedikit soal daripada Tio untuk satu gambar =S || Tio hanya mengorbankan 1 soal.
+## 2
+C Kerja Sama di Lingkungan Sekolah | Sekolah menjalankan beberapa kerja sama seperti pada tabel berikut (data contoh). Murid memakainya sebagai gambaran sebelum mempelajari kerja sama antarnegara yang pesertanya juga berbeda-beda jumlahnya. | Kerja sama;Peserta / Pertukaran buku;2 sekolah / Lomba bersama;semua SMA di Ternate / Olimpiade;sekolah dari seluruh dunia
+P Kerja sama yang mirip bilateral adalah … || pertukaran buku || lomba bersama || olimpiade || semuanya || Pesertanya dua pihak.
+K Manfaat kerja sama itu adalah … || *saling melengkapi sumber daya || *memperluas pengalaman || *membuka kesempatan baru || menghilangkan semua persaingan || membuat aturan tidak diperlukan || Kerja sama tetap memerlukan aturan.
+C Negara Tetangga di Kawasan | Murid mendata negara anggota ASEAN yang pernah dipelajari di IPS SMP. Sebagian datanya ditulis pada tabel berikut. Ia mencari alasan negara-negara bertetangga membuat kerja sama ekonomi. | Negara;Ibu kota;Contoh ekspor / Indonesia;Jakarta;minyak sawit / Thailand;Bangkok;beras / Vietnam;Hanoi;pakaian
+P Kawasan ketiga negara itu adalah … || Asia Tenggara || Asia Timur || Eropa || Afrika || Ketiganya anggota ASEAN.
+G Tentukan Benar atau Salah. || Jarak yang dekat mempermudah perdagangan =B ;; Negara bertetangga selalu menghasilkan barang yang sama =S || Ekspor ketiganya berbeda.
+## 3
+C Harga Sepatu di Toko | Sebuah toko menjual sepatu lokal dan sepatu impor. Harga keduanya sebelum dan sesudah pajak impor ditulis pada tabel berikut (data contoh). Pembeli bingung mengapa sepatu impor tiba-tiba lebih mahal. | Sepatu;Sebelum (Rp);Sesudah (Rp) / Lokal;230.000;230.000 / Impor;200.000;250.000
+P Berapa kenaikan harga sepatu impor? || Rp50.000 || Rp30.000 || Rp250.000 || Rp20.000 || 250.000 − 200.000.
+K Pernyataan yang benar adalah … || *Sepatu lokal menjadi lebih murah daripada impor || *Pembeli sepatu impor membayar lebih mahal || *Kenaikannya 25% || Harga sepatu lokal ikut naik || Sepatu impor menjadi lebih murah || 50.000/200.000 = 25%.
+C Aturan di Pintu Masuk | Murid membaca aturan barang yang masuk ke suatu negara contoh pada tabel berikut. Ia membandingkannya dengan aturan membawa makanan ke dalam kelas yang juga dibuat untuk menjaga kebersihan. | Barang;Aturan / Buah segar;harus bebas hama / Gula;paling banyak 100.000 ton setahun / Mainan;harus aman bagi anak
+P Aturan yang membatasi jumlah adalah untuk … || gula || buah segar || mainan || semuanya || Ada batas 100.000 ton.
+G Tentukan Benar atau Salah. || Aturan dapat dibuat untuk menjaga kesehatan =B ;; Semua aturan bertujuan menaikkan harga =S || Buah dan mainan diatur demi keamanan.
+## 4
+C Sisa Uang Perjalanan | Setelah mengikuti lomba di luar negeri, seorang murid memiliki sisa uang seperti pada tabel berikut. Ia mencari harga tukar setiap mata uang di sebuah laman resmi (data contoh) untuk mengetahui nilainya dalam rupiah. | Mata uang;Jumlah;Harga satu unit (Rp) / Dolar AS;20;16.400 / Ringgit Malaysia;50;3.800
+P Berapa rupiah nilai 20 dolar AS itu? || Rp328.000 || Rp32.800 || Rp164.000 || Rp3.280.000 || 20 × 16.400.
+K Pernyataan yang benar adalah … || *50 ringgit bernilai Rp190.000 || *Harga satu dolar lebih besar daripada satu ringgit || *Nilai tukar dapat berubah || Semua mata uang memiliki nilai yang sama || 50 ringgit lebih berharga daripada 20 dolar || 50 × 3.800 = 190.000.
+C Harga Cabai dan Harga Dolar | Di Kelas X murid belajar bahwa harga naik saat permintaan bertambah. Guru meminta mereka membandingkan cabai dan dolar pada tabel berikut (data contoh). Keduanya ternyata mengikuti pola yang sama. | Keadaan;Harga cabai (Rp);Harga dolar (Rp) / Biasa;60.000;16.000 / Banyak yang mencari;90.000;16.600
+P Mengapa harga dolar naik? || permintaannya bertambah || jumlah cabai berkurang || dolar rusak || pajak dihapus || Sama seperti cabai.
+G Tentukan Benar atau Salah. || Dolar yang lebih mahal membuat barang impor lebih mahal =B ;; Harga dolar tidak pernah berubah =S || Naik dari 16.000 menjadi 16.600.
+## 5
+C Jual Beli Dua Kampung | Kampung Pantai menjual ikan dan membeli beras dari Kampung Gunung. Nilai jual belinya selama tiga bulan ditulis pada tabel berikut (data contoh). Kepala kampung ingin tahu apakah kampungnya lebih banyak menjual atau membeli. | Bulan;Penjualan (juta Rp);Pembelian (juta Rp) / 1;40;30 / 2;35;38 / 3;45;33
+P Pada bulan ke-2, kampung itu … || lebih banyak membeli Rp3 juta || lebih banyak menjual Rp3 juta || seimbang || tidak membeli || 35 − 38 = −3.
+K Pernyataan yang benar adalah … || *Bulan ke-3 selisihnya paling besar || *Penjualan tiga bulan Rp120 juta || *Secara keseluruhan kampung lebih banyak menjual || Pembelian tiga bulan Rp120 juta || Bulan ke-1 lebih banyak membeli || Pembeliannya 101 juta.
+C Membaca Grafik | Grafik berikut menunjukkan penjualan pala sebuah koperasi contoh ke luar negeri. Murid mengulang cara membaca grafik karena kemampuan itu dipakai untuk membaca data ekspor dan impor Indonesia. | G:line|Ekspor pala koperasi contoh|2022,2023,2024,2025|12,15,14,18|ton
+P Tahun dengan ekspor terbanyak adalah … || 2025 || 2023 || 2024 || 2022 || 18 ton.
+G Tentukan Benar atau Salah. || Ekspor turun pada 2024 =B ;; Ekspor 2025 dua kali ekspor 2022 =S || 18/12 = 1,5 kali.
+## 6
+C Pala Mentah dan Pala Olahan | Seorang petani membandingkan harga pala mentah dan hasil olahannya pada tabel berikut (data contoh). Ia ingin tahu apakah mengolah pala memberi pendapatan lebih besar daripada menjualnya langsung. | Barang;Harga jual (Rp);Biaya tambahan (Rp) / 1 kg biji pala;80.000;0 / Sirop dari 1 kg pala;200.000;70.000
+P Berapa pendapatan bersih dari sirop setelah biaya tambahan? || Rp130.000 || Rp200.000 || Rp120.000 || Rp270.000 || 200.000 − 70.000.
+K Pernyataan yang benar adalah … || *Sirop memberi tambahan Rp50.000 dibanding menjual biji || *Pengolahan menambah nilai barang || *Biaya tambahan harus dihitung || Biji pala lebih menguntungkan || Sirop tidak memerlukan biaya || 130.000 − 80.000 = 50.000.
+C Pilihan Pembeli | Dua produk minyak pala dijual di lokapasar. Keterangannya ditulis pada tabel berikut (data contoh). Isi botolnya sama, tetapi jumlah pembelinya sangat berbeda. | Produk;Label;Sertifikat;Terjual sebulan / P;lengkap;ada;120 / Q;tidak ada;tidak ada;9
+P Produk yang lebih dipercaya pembeli adalah … || P || Q || keduanya sama || tidak ada || Terjual 120 botol.
+G Tentukan Benar atau Salah. || Label dan sertifikat memengaruhi keputusan pembeli =B ;; Isi yang sama selalu laku sama banyak =S || Q hanya terjual 9 botol.
+## 7
+C Kekayaan dan Utang Keluarga | Sebuah keluarga mendata kekayaan dan utangnya seperti pada tabel berikut (data contoh). Anak sulungnya ingin tahu berapa kekayaan yang benar-benar milik mereka setelah semua utang diperhitungkan. | Keterangan;Nilai (Rp) / Tabungan;6.000.000 / Motor;14.000.000 / Utang motor;5.000.000
+P Berapa kekayaan bersih keluarga itu? || Rp15.000.000 || Rp20.000.000 || Rp25.000.000 || Rp5.000.000 || 20.000.000 − 5.000.000.
+K Pernyataan yang benar adalah … || *Jumlah kekayaannya Rp20.000.000 || *Utang adalah milik pihak lain yang harus dikembalikan || *Motor termasuk kekayaan walaupun belum lunas || Utang menambah kekayaan bersih || Keluarga itu tidak memiliki utang || 6 + 14 = 20 juta.
+C Catatan Kas Kelas | Bendahara kelas menulis uang masuk dan uang keluar seperti pada tabel berikut (data contoh). Saldo akhirnya belum diisi. Murid mengulang cara menghitung saldo sebelum belajar akuntansi. | Tanggal;Masuk (Rp);Keluar (Rp) / 1;200.000;0 / 5;0;75.000 / 9;50.000;0 / 12;0;60.000
+P Berapa saldo akhirnya? || Rp115.000 || Rp250.000 || Rp135.000 || Rp385.000 || 250.000 − 135.000.
+G Tentukan Benar atau Salah. || Uang keluar mengurangi saldo =B ;; Saldo setelah tanggal 5 adalah Rp75.000 =S || 200.000 − 75.000 = 125.000.
+## 8
+C Mengelompokkan Barang dan Biaya | Pengelola kantin membuat daftar pada tabel berikut (data contoh). Ia diminta memisahkan kekayaan kantin dari biaya yang habis dipakai agar catatannya mudah dibaca. | Nama;Keterangan / Kompor;dipakai bertahun-tahun / Listrik bulan ini;habis dipakai / Uang di laci;dapat dipakai kapan saja / Upah penjaga;dibayar setiap minggu
+P Yang termasuk kekayaan kantin adalah … || kompor dan uang di laci || listrik dan upah || upah dan uang di laci || kompor dan listrik || Keduanya masih dimiliki kantin.
+K Pernyataan yang benar adalah … || *Listrik termasuk biaya || *Upah penjaga termasuk biaya || *Kompor bermanfaat lebih dari satu tahun || Semua daftar itu adalah kekayaan || Uang di laci termasuk biaya || Biaya habis dipakai untuk menjalankan usaha.
+C Dua Sisi Setiap Kejadian | Setiap transaksi usaha mengubah dua hal. Tiga contoh ditulis pada tabel berikut dan satu bagian dikosongkan. Murid melengkapinya dengan akal sehat sebelum mengenal istilah debit dan kredit. | Kejadian;Bertambah;Berkurang / Membeli kursi tunai;kursi;uang / Pelanggan membayar tunai;uang dan pendapatan;— / Membayar upah;biaya upah;…
+P Saat membayar upah, yang berkurang adalah … || uang || kursi || pelanggan || pendapatan masa lalu || Upah dibayar dengan uang.
+G Tentukan Benar atau Salah. || Membeli kursi tunai tidak mengubah jumlah seluruh kekayaan =B ;; Setiap transaksi hanya mengubah satu hal =S || Uang berubah menjadi kursi.
+## 9
+C Struk yang Hilang | Kas sebuah warung kurang dari catatan. Pemiliknya memeriksa bukti selama tiga hari pada tabel berikut (data contoh). Ia menyadari ada satu pembayaran yang tidak tertulis. | Hari;Uang masuk (Rp);Uang keluar menurut struk (Rp);Uang keluar yang dicatat (Rp) / Senin;500.000;200.000;200.000 / Selasa;450.000;180.000;0 / Rabu;600.000;250.000;250.000
+P Pembayaran yang lupa dicatat terjadi pada hari … || Selasa || Senin || Rabu || Kamis || Struknya Rp180.000, catatannya nol.
+K Pelajaran dari kejadian itu adalah … || *Struk harus disimpan || *Transaksi dicatat pada hari yang sama || *Catatan perlu dicocokkan dengan bukti || Struk boleh dibuang || Pengeluaran kecil tidak perlu dicatat || Bukti membantu menemukan kesalahan.
+C Urutan Pekerjaan | Seorang murid menyusun urutan pekerjaan mencatat keuangan usaha. Kartunya tercampur seperti pada tabel berikut. Kelompoknya diminta menyusun urutan yang paling masuk akal. | Kartu;Isi / A;menyusun laporan / B;mengumpulkan kuitansi / C;mencatat menurut tanggal / D;mengelompokkan menurut jenis
+P Langkah pertama adalah kartu … || B || A || C || D || Semua catatan berasal dari bukti.
+G Tentukan Benar atau Salah. || Laporan disusun paling akhir =B ;; Catatan dikelompokkan sebelum ada bukti =S || Bukti selalu lebih dulu.
+## 10
+C Untung Penjual Es | Seorang murid berjualan es selama satu hari. Catatannya ditulis pada tabel berikut (data contoh). Ia lupa bahwa sebagian gula yang dibelinya belum terpakai dan dapat dipakai besok. | Keterangan;Jumlah (Rp) / Penjualan;150.000 / Gula yang dibeli;60.000 / Gula yang tersisa;20.000 / Es batu dan plastik;30.000
+P Berapa nilai gula yang terpakai? || Rp40.000 || Rp60.000 || Rp20.000 || Rp80.000 || 60.000 − 20.000.
+K Pernyataan yang benar adalah … || *Untungnya Rp80.000 || *Gula yang tersisa bukan biaya hari itu || *Es batu dan plastik termasuk biaya || Untungnya Rp60.000 || Semua gula menjadi biaya hari itu || 150 − 40 − 30 = 80 ribu.
+C Sepeda yang Makin Tua | Seorang kurir membeli sepeda Rp3.600.000 dan memperkirakan sepeda itu dapat dipakai tiga tahun. Nilainya diturunkan sama besar setiap tahun seperti pada tabel berikut (data contoh). | Akhir tahun;Nilai sepeda (Rp) / 0;3.600.000 / 1;2.400.000 / 2;… / 3;0
+P Berapa nilai sepeda pada akhir tahun ke-2? || Rp1.200.000 || Rp2.400.000 || Rp600.000 || Rp1.800.000 || Berkurang Rp1.200.000 setiap tahun.
+G Tentukan Benar atau Salah. || Setiap tahun nilainya berkurang Rp1.200.000 =B ;; Barang yang dipakai tidak pernah kehilangan nilai =S || 3.600.000/3.
+## 11
+C Dua Warung Dibandingkan | Dua warung memiliki penjualan dan untung seperti pada tabel berikut (data contoh). Seorang murid berkata Warung A lebih baik karena untungnya lebih besar. Guru meminta ia menghitung persentasenya. | Warung;Penjualan (Rp);Untung (Rp) / A;10.000.000;1.000.000 / B;4.000.000;800.000
+P Berapa persen untung Warung B dari penjualannya? || 20% || 10% || 80% || 25% || 800.000/4.000.000.
+K Pernyataan yang benar adalah … || *Untung Warung A 10% dari penjualan || *Warung B lebih hemat biaya untuk setiap rupiah penjualan || *Untung dalam rupiah Warung A lebih besar || Persentase keduanya sama || Warung B merugi || Rupiah dan persentase perlu dibaca bersama.
+C Sanggupkah Membayar | Tiga orang memiliki uang siap pakai dan utang yang jatuh tempo minggu depan seperti pada tabel berikut (data contoh). Murid menentukan siapa yang sanggup membayar tanpa menjual barang. | Orang;Uang siap pakai (Rp);Utang minggu depan (Rp) / Ari;500.000;250.000 / Beni;300.000;600.000 / Caca;400.000;400.000
+P Siapa yang tidak sanggup membayar seluruh utangnya? || Beni || Ari || Caca || Ari dan Caca || 300.000 lebih kecil daripada 600.000.
+G Tentukan Benar atau Salah. || Uang Ari dua kali utangnya =B ;; Caca masih memiliki sisa uang setelah membayar =S || Uangnya tepat habis.
+## 12
+C Warung Nasi Bu Ona | Bu Ona menjual nasi kuning setiap pagi. Datanya ditulis pada tabel berikut (data contoh). Ia tidak pernah menghitung untung karena uang warung bercampur dengan uang belanja rumah. | Keterangan;Nilai (Rp) / Harga per bungkus;12.000 / Bahan per bungkus;9.000 / Terjual;120 bungkus
+P Berapa selisih harga dan bahan untuk semua bungkus? || Rp360.000 || Rp1.440.000 || Rp1.080.000 || Rp36.000 || 3.000 × 120.
+K Saran awal yang tepat untuk Bu Ona adalah … || *Memisahkan uang warung dan uang rumah || *Mencatat penjualan setiap hari || *Menghitung biaya gas dan sewa || Berhenti berjualan || Menebak untung setiap akhir tahun || Catatan membuat keadaan usaha terlihat.
+C Menjaga Kepercayaan | Murid akan membantu mencatat keuangan sebuah usaha. Mereka membahas beberapa tindakan pada tabel berikut dan memisahkan yang boleh dan yang tidak boleh dilakukan. | Tindakan;Penilaian / Meminta izin pemilik;boleh / Mengunggah laba usaha ke media sosial;tidak boleh / Memakai nama samaran;boleh / Menyimpan salinan tanpa izin;…
+P Penilaian untuk tindakan terakhir adalah … || tidak boleh || boleh || wajib || dianjurkan || Data itu milik pemilik usaha.
+G Tentukan Benar atau Salah. || Data keuangan orang lain harus dijaga =B ;; Nama asli usaha selalu harus dipamerkan =S || Gunakan nama samaran.

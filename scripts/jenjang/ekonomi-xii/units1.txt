@@ -1,0 +1,252 @@
+## 1
+meta: sem=1 | el=1 | emoji=🚢 | model=DL | mode=read | tp=F.1.1
+title: Perdagangan Internasional dan Keunggulan Komparatif
+desc: Menjelaskan sebab, manfaat, dan teori perdagangan internasional serta menghitung biaya peluang untuk menentukan spesialisasi.
+tt: Penemuan – mengapa negara saling membeli
+mt: Pala Pergi, Mesin Perahu Datang
+text: Pak Din mengirim pala dari Ternate ke Belanda. Perahunya sendiri memakai mesin buatan Jepang. “Mengapa kita tidak membuat semuanya sendiri?” tanya anaknya.¶Alam, iklim, keterampilan, dan modal setiap negara berbeda. Pala tumbuh baik di Maluku Utara, tetapi tidak di Belanda. Karena itu negara melakukan [[ekspor]], yaitu menjual ke luar negeri, dan impor, yaitu membeli dari luar negeri.¶Adam Smith menjelaskan [[keunggulan mutlak]]: suatu negara menghasilkan barang lebih banyak dengan tenaga yang sama. David Ricardo melangkah lebih jauh dengan keunggulan komparatif. Sebuah negara tetap untung berdagang jika ia membuat barang yang biaya peluangnya paling kecil.¶Misalkan dalam sehari Negara A menghasilkan 10 karung beras atau 5 lembar kain. Untuk selembar kain, A mengorbankan [[2 karung]] beras. Negara B menghasilkan 6 karung atau 6 lembar, jadi pengorbanannya hanya 1 karung.¶B sebaiknya membuat kain dan A menanam beras. Keduanya lalu bertukar dan memperoleh lebih banyak barang.
+focus: Ekspor dan impor = penjualan barang atau jasa ke luar negeri dan pembelian dari luar negeri ;; Keunggulan komparatif = kemampuan membuat barang dengan biaya peluang paling kecil dibandingkan negara lain ;; Spesialisasi = memusatkan produksi pada barang yang paling efisien dibuat
+fex: Indonesia mengekspor pala dan mengimpor mesin perahu ;; Negara B mengorbankan lebih sedikit beras untuk selembar kain ;; Satu desa memusatkan usahanya pada olahan ikan
+quiz: Menjual cengkih ke India termasuk kegiatan … || ekspor || impor || investasi || pajak || Barang dijual ke luar negeri.
+quiz: Sebab utama terjadinya perdagangan internasional adalah … || perbedaan sumber daya dan keterampilan antarnegara || semua negara menghasilkan barang yang sama || penduduk dunia berkurang || pajak setiap negara sama || Setiap negara memiliki kelebihan yang berbeda.
+quiz: Teori keunggulan komparatif dikemukakan oleh … || David Ricardo || Irving Fisher || J. M. Keynes || Max Weber || Ricardo memakai dasar biaya peluang.
+quiz: Negara P menghasilkan 8 beras atau 4 kain sehari. Biaya peluang satu kain adalah … || 2 beras || 4 beras || 8 beras || 0,5 beras || 8/4 = 2.
+quiz: Manfaat perdagangan internasional bagi pembeli adalah … || pilihan barang lebih banyak dan harga dapat lebih murah || semua barang menjadi gratis || tidak perlu bekerja || harga selalu naik || Persaingan dan spesialisasi menambah pilihan.
+task: Periksa 10 barang di rumahmu. Tulis negara pembuatnya, lalu jelaskan mengapa dua barang impor itu belum banyak dibuat di Indonesia.
+disc: Indonesia mampu menanam padi, tetapi kadang mengimpor beras. Kapan impor beras merugikan petani dan kapan impor itu diperlukan?
+pem: Seorang dokter pandai mengetik lebih cepat daripada sekretarisnya. Mengapa ia tetap membayar sekretaris? Apa hubungannya dengan perdagangan antarnegara? || Kapal membawa pala dan mesin perahu di antara dua pantai || sky(#e6f4ff,#ffffff) + sea(150,#3a9ac9,#12608f) + ground(196,#d9c69a) + boat(200,160,1.1) + palm(50,196,.6) + txt(330,140,"⚙️",40) + txt(140,85,"pala",16,#0f766e) + txt(330,95,"mesin",16,#c2410c) + txt(200,40,"mengapa saling membeli?",20,#14306e) + txt(200,218,"ekspor ↔ impor",14,#14306e)
+lead: Tidak ada negara yang memiliki segalanya. Karena itu negara saling menjual dan membeli.
+sec: Sebab dan manfaat || Perbedaan alam, keterampilan, modal, dan teknologi mendorong perdagangan. Manfaatnya devisa, lapangan kerja, dan pilihan barang. || ekspor → devisa masuk
+sec: Keunggulan mutlak || Suatu negara unggul mutlak jika hasilnya lebih banyak dengan tenaga yang sama. || 10 karung dibanding 6 karung sehari
+sec: Keunggulan komparatif || Suatu negara unggul komparatif jika biaya peluangnya paling kecil. || biaya peluang 1 kain = beras yang dikorbankan/kain yang dibuat
+sec: Spesialisasi dan pertukaran || Setiap negara memusatkan produksi pada keunggulannya, lalu bertukar pada nilai di antara kedua biaya peluang. || 1 kain ditukar dengan 1 sampai 2 karung beras
+lkpd: Dua Negara Bertukar || 80 menit || Hitung biaya peluang setiap negara, tentukan spesialisasinya, lalu bandingkan jumlah barang sebelum dan sesudah berdagang. ;; Tabel data contoh: || Hasil satu hari kerja || Negara;Beras (karung);Kain (lembar);Biaya peluang 1 kain;Biaya peluang 1 beras / A;10;5;…;… / B;6;6;…;… / Spesialisasi;…;…;;
+proj: Jejak Dagang Maluku Utara || Kelompok (3–4 orang) || Barang apa yang dijual dan dibeli Maluku Utara dari luar negeri? || Peta dagang yang memuat tiga ekspor, tiga impor, negara tujuan, dan alasannya. || Cari data ekspor dan impor di situs BPS provinsi. ;; Pilih tiga barang utama. ;; Tandai negaranya di peta. ;; Jelaskan keunggulannya. ;; Pajang peta di kelas. || “Dari rempah sampai nikel, kita terhubung dengan dunia.”
+game: Roket Ekspor || 🚢 || rocket || Luncurkan roket dengan mengenali ekspor, impor, dan biaya peluang. || Ekspor dan impor ;; Biaya peluang ;; Manfaat dan teori
+g1: Membeli gandum dari Australia termasuk … || impor || ekspor || pajak
+g1: Uang asing yang diperoleh dari ekspor disebut … || devisa || retribusi || dividen
+g1: Wisatawan asing yang menginap di Ternate termasuk ekspor … || jasa || barang || modal
+g1: Orang yang menjual barang ke luar negeri disebut … || eksportir || importir || debitur
+g1: Orang yang membeli barang dari luar negeri disebut … || importir || eksportir || kreditur
+g2: Negara Q membuat 12 ikan atau 4 garam. Biaya peluang 1 garam adalah … || 3 ikan || 4 ikan || 12 ikan
+g2: Negara R membuat 5 ikan atau 5 garam. Biaya peluang 1 garam adalah … || 1 ikan || 5 ikan || 10 ikan
+g2: Dari Q (3 ikan) dan R (1 ikan), yang sebaiknya membuat garam adalah … || R || Q || keduanya
+g2: Unggul komparatif berarti biaya peluangnya … || paling kecil || paling besar || nol
+g2: Hasil lebih banyak dengan tenaga sama disebut keunggulan … || mutlak || komparatif || kompetitif
+g3: Tokoh keunggulan mutlak adalah … || Adam Smith || David Ricardo || Keynes
+g3: Tokoh keunggulan komparatif adalah … || David Ricardo || Adam Smith || Fisher
+g3: Memusatkan produksi pada satu barang disebut … || spesialisasi || inflasi || devaluasi
+g3: Dampak buruk impor berlebihan adalah … || usaha lokal kalah bersaing || devisa bertambah || pekerja lokal bertambah
+g3: Manfaat ekspor bagi tenaga kerja adalah … || membuka lapangan kerja || mengurangi upah || menutup pabrik
+info: Perdagangan Internasional || 🚢:Ekspor:menjual ke luar negeri, devisa masuk ;; 📦:Impor:membeli dari luar negeri, devisa keluar ;; ⚖️:Komparatif:biaya peluang paling kecil ;; 🤝:Bertukar:kedua negara dapat lebih banyak || Buat yang paling efisien, tukar sisanya
+flow: Menentukan Spesialisasi || io:Input: hasil dua barang di dua negara ;; p:Hitung biaya peluang setiap barang ;; p:Bandingkan antarnegara ;; d:Apakah biaya peluangnya berbeda?|Tidak ada untung dari berdagang ;; p:Pilih barang dengan biaya peluang terkecil ;; io:Output: spesialisasi setiap negara
+## 2
+meta: sem=1 | el=1 | emoji=🤝 | model=PBL | mode=read | tp=F.1.2
+title: Kerja Sama Ekonomi Internasional
+desc: Menjelaskan bentuk kerja sama ekonomi internasional, lembaganya, dan manfaatnya bagi negara berkembang.
+tt: Kasus – perjanjian dagang dengan Uni Eropa
+mt: Tarif Nol Persen, Siapa yang Siap?
+text: Desember 2026, sebuah pengusaha ikan di Bitung membaca kabar baik. Perjanjian dagang Indonesia dan Uni Eropa atau IEU-CEPA akan berlaku mulai 1 Januari 2027. Sebagian besar barang Indonesia tidak lagi dikenai bea masuk di sana.¶Perjanjian antara dua pihak seperti ini disebut kerja sama [[bilateral]]. Jika anggotanya negara satu kawasan, seperti ASEAN, namanya kerja sama [[regional]]. Jika terbuka bagi negara di seluruh dunia, seperti WTO, namanya multilateral.¶Kerja sama memiliki tingkat kedalaman. Kawasan perdagangan bebas menghapus tarif antaranggota. Serikat pabean menambah tarif yang sama untuk pihak luar. Pasar bersama membebaskan pekerja dan modal bergerak. Uni ekonomi menyatukan kebijakan, bahkan mata uang.¶Negara berkembang memperoleh pasar, modal, dan [[teknologi]]. Namun, perusahaan asing juga lebih mudah masuk.¶Karena itu perjanjian hanya membuka pintu. Usaha yang mutunya tidak memenuhi syarat tetap tertahan di depan pintu.
+focus: Kerja sama bilateral = kerja sama antara dua pihak ;; Kerja sama regional = kerja sama negara dalam satu kawasan ;; Integrasi ekonomi = penyatuan pasar secara bertahap dari kawasan bebas tarif sampai uni ekonomi
+fex: Indonesia dan Jepang membuat perjanjian kemitraan ekonomi ;; ASEAN beranggotakan negara-negara Asia Tenggara ;; Negara pemakai euro memiliki mata uang yang sama
+quiz: Kerja sama antara Indonesia dan Jepang termasuk kerja sama … || bilateral || regional || multilateral || antardaerah || Pesertanya dua negara.
+quiz: Organisasi yang mengatur aturan perdagangan dunia adalah … || WTO || WHO || UNESCO || FIFA || World Trade Organization.
+quiz: Menghapus tarif antaranggota tanpa menyamakan tarif bagi pihak luar disebut … || kawasan perdagangan bebas || serikat pabean || pasar bersama || uni ekonomi || Contohnya kawasan perdagangan bebas ASEAN.
+quiz: Manfaat kerja sama ekonomi bagi negara berkembang adalah … || akses pasar, modal, dan teknologi || bebas dari semua persaingan || harga barang selalu naik || tidak perlu berproduksi || Pasar terbuka bagi barang yang bermutu.
+quiz: Lembaga yang memberi pinjaman saat negara kesulitan membayar kewajiban luar negeri adalah … || IMF || ILO || WTO || FAO || International Monetary Fund.
+task: Pilih satu perjanjian dagang yang diikuti Indonesia. Tulis anggotanya, satu manfaat bagi Maluku Utara, dan satu tantangannya.
+disc: Jika tarif barang dari negara ASEAN dihapus, siapa di Ternate yang diuntungkan dan siapa yang perlu dibantu agar tidak tertinggal?
+pem: Dua warung bertetangga sepakat saling membeli tanpa menaikkan harga. Warung ketiga tidak diajak. Siapa yang untung dan siapa yang rugi? || Orang dari beberapa negara berjabat tangan di depan bendera || sky(#eef5ff,#ffffff) + ground(180,#d8ccae) + flags + person(110,184,.9,#2563c9) + person(290,184,.9,#0f766e) + txt(200,125,"🤝",50) + txt(200,40,"kerja sama = pintu terbuka",20,#14306e) + txt(200,215,"bilateral · regional · multilateral",14,#c2410c)
+lead: Perjanjian membuka pintu pasar. Mutu barang menentukan siapa yang bisa masuk.
+sec: Bentuk menurut anggota || Bilateral melibatkan dua pihak, regional satu kawasan, multilateral banyak negara di dunia. || IEU-CEPA, ASEAN, WTO
+sec: Tingkat integrasi ekonomi || Kawasan perdagangan bebas, serikat pabean, pasar bersama, uni ekonomi. Makin tinggi, makin banyak aturan yang disamakan. || bebas tarif → tarif luar sama → pekerja bebas → mata uang sama
+sec: Lembaga internasional || WTO mengatur perdagangan, IMF menjaga kestabilan pembayaran, Bank Dunia membiayai pembangunan. || WTO, IMF, Bank Dunia
+sec: Manfaat dan tantangan || Pasar dan modal bertambah, tetapi persaingan dan ketergantungan juga dapat naik. || perlu mutu, sertifikat, dan bantuan bagi usaha kecil
+lkpd: Meja Perundingan Dagang || 80 menit || Setiap kelompok mewakili satu negara. Baca kartu kepentingan, rundingkan tarif tiga barang, lalu tulis hasil perjanjian dan akibatnya bagi petani, pabrik, dan pembeli. ;; Tabel perundingan: || Hasil perundingan tarif || Barang;Tarif awal;Usul negara kami;Hasil akhir;Pihak yang untung;Pihak yang perlu dibantu / Ikan olahan;12%;…;…;…;… / Sepatu;10%;…;…;…;… / Susu;8%;…;…;…;…
+proj: Siap Masuk Pasar Eropa || Kelompok (3–4 orang) || Syarat apa yang harus dipenuhi ikan atau rempah Maluku Utara untuk masuk ke Uni Eropa? || Daftar syarat mutu dan sertifikat serta rencana langkah untuk satu usaha kecil. || Pilih satu produk. ;; Cari syaratnya di situs Kementerian Perdagangan. ;; Wawancarai satu pelaku usaha. ;; Bandingkan syarat dan keadaannya. ;; Susun rencana perbaikan. || “Pintu terbuka, mutu yang membawa masuk.”
+game: Duel Kerja Sama || 🤝 || duel || Adu cepat mengenali bentuk, lembaga, dan tingkat kerja sama ekonomi. || Bentuk kerja sama ;; Lembaga dunia ;; Integrasi dan manfaat
+g1: Kerja sama dua negara disebut … || bilateral || regional || multilateral
+g1: ASEAN termasuk kerja sama … || regional || bilateral || antarkota
+g1: WTO termasuk kerja sama … || multilateral || bilateral || regional
+g1: Kerja sama Indonesia dan Australia termasuk … || bilateral || multilateral || domestik
+g1: Uni Eropa termasuk kerja sama … || regional || bilateral || antardesa
+g2: Lembaga pengatur aturan dagang dunia adalah … || WTO || IMF || UNICEF
+g2: Lembaga yang membiayai proyek pembangunan adalah … || Bank Dunia || FIFA || WTO
+g2: Lembaga yang membantu negara kesulitan neraca pembayaran adalah … || IMF || WHO || ILO
+g2: Kantor pusat ASEAN berada di … || Jakarta || Bangkok || Manila
+g2: Forum dua puluh ekonomi besar dunia disebut … || G20 || ASEAN || OPEC
+g3: Tahap yang memakai mata uang sama adalah … || uni ekonomi || kawasan bebas || serikat pabean
+g3: Tarif luar yang disamakan adalah ciri … || serikat pabean || kawasan bebas || bilateral
+g3: Pekerja bebas pindah antarnegara adalah ciri … || pasar bersama || kawasan bebas || serikat pabean
+g3: Tantangan perjanjian dagang bagi usaha kecil adalah … || persaingan barang asing || pasar mengecil || tarif naik
+g3: Agar memperoleh manfaat perjanjian, usaha harus … || memenuhi syarat mutu || menutup toko || menaikkan tarif
+info: Kerja Sama Ekonomi || 🤝:Bilateral:dua pihak ;; 🌏:Regional:satu kawasan, misalnya ASEAN ;; 🌐:Multilateral:banyak negara, misalnya WTO ;; 🚪:Manfaat:pasar, modal, teknologi || Perjanjian membuka pintu, mutu membawa masuk
+flow: Menilai Perjanjian Dagang || io:Input: satu perjanjian ;; p:Tentukan anggota dan bentuknya ;; p:Catat tarif yang berubah ;; d:Apakah usaha lokal siap memenuhi syaratnya?|Siapkan pelatihan dan sertifikat ;; p:Tentukan pihak yang untung dan yang perlu dibantu ;; io:Output: penilaian dan saran
+## 3
+meta: sem=1 | el=1 | emoji=🚧 | model=PBL | mode=read | tp=F.1.3
+title: Hambatan Perdagangan Internasional
+desc: Menjelaskan tarif, kuota, subsidi, larangan, dan syarat mutu serta menganalisis dampaknya bagi produsen, konsumen, dan negara.
+tt: Kasus – sepatu yang tertahan di pabean
+mt: Harga Naik Setelah Melewati Pabean
+text: Sepatu impor tiba di pelabuhan dengan harga Rp200.000. Petugas mengenakan bea masuk 25%. Harganya menjadi [[Rp250.000]] sebelum sampai ke toko.¶Bea masuk disebut juga [[tarif]]. Tarif membuat barang impor lebih mahal sehingga sepatu buatan dalam negeri lebih mudah bersaing. Negara juga memperoleh penerimaan. Pembeli membayar lebih mahal.¶Ada hambatan lain. [[Kuota]] membatasi jumlah barang yang boleh masuk. Larangan menutup pintu sepenuhnya, misalnya karena alasan kesehatan. Subsidi membantu produsen dalam negeri sehingga harganya lebih murah. Syarat mutu dan sertifikat juga dapat menjadi hambatan jika sulit dipenuhi.¶Mengapa negara memasang hambatan? Alasannya melindungi industri yang baru tumbuh, menjaga lapangan kerja, dan menjaga keselamatan.¶Perlindungan yang berlebihan membawa masalah. Negara lain dapat membalas, harga naik, dan perusahaan dalam negeri kehilangan dorongan untuk memperbaiki mutu.
+focus: Tarif = pajak atas barang yang masuk ke suatu negara ;; Kuota = batas jumlah barang yang boleh diimpor atau diekspor ;; Proteksi = perlindungan usaha dalam negeri dari persaingan barang asing
+fex: Sepatu Rp200.000 menjadi Rp250.000 setelah bea masuk 25% ;; Impor gula dibatasi 100.000 ton setahun ;; Pabrik kecil diberi waktu tumbuh sebelum bersaing bebas
+quiz: Barang seharga Rp400.000 dikenai bea masuk 10%. Harganya menjadi … || Rp440.000 || Rp410.000 || Rp360.000 || Rp400.000 || 400.000 + 40.000.
+quiz: Pembatasan jumlah barang impor disebut … || kuota || tarif || subsidi || devaluasi || Kuota membatasi jumlah.
+quiz: Pihak yang menanggung harga lebih mahal akibat tarif adalah … || pembeli barang impor || petugas pabean || negara pengimpor || produsen dalam negeri || Harga jualnya naik.
+quiz: Alasan melindungi industri muda adalah … || memberinya waktu tumbuh sebelum bersaing || agar mutunya tetap rendah || agar harga barang selalu tinggi || agar impor bertambah || Industri baru belum efisien.
+quiz: Tarif pembalasan dari negara lain merugikan … || eksportir || importir barang dalam negeri || pembeli di negara pembalas saja || tidak ada || Barang ekspor menjadi lebih mahal di sana.
+task: Cari satu berita tentang tarif atau larangan impor. Tulis barangnya, alasannya, serta pihak yang untung dan yang rugi.
+disc: Pemerintah ingin melindungi pembuat sepatu dalam negeri. Mana yang lebih baik: menaikkan tarif, membatasi jumlah, atau membantu pabrik memperbaiki mesin?
+pem: Jika semua negara menaikkan tarif untuk melindungi diri, apakah semua negara menjadi lebih aman atau justru lebih miskin? || Peti barang tertahan di depan palang pabean || sky(#fff1e6,#ffffff) + ground(180,#d6cbb0) + fort(300,182,.7) + txt(95,150,"📦",48) + txt(180,145,"🚧",50) + txt(95,95,"Rp200.000",16,#14306e) + txt(300,85,"Rp250.000",16,#b91c1c) + txt(200,40,"tarif 25%",22,#c2410c) + txt(200,215,"siapa yang membayar?",14,#14306e)
+lead: Hambatan dagang melindungi sebagian orang dan membebani sebagian lainnya.
+sec: Hambatan tarif || Bea masuk menaikkan harga barang impor dan menambah penerimaan negara. || harga setelah tarif = harga × (1 + tarif)
+sec: Hambatan bukan tarif || Kuota, larangan, perizinan, dan syarat mutu membatasi barang tanpa pajak. || kuota, larangan, sertifikat
+sec: Alasan proteksi || Industri muda, lapangan kerja, keselamatan, dan persaingan tidak adil seperti dumping. || dumping = menjual di luar negeri lebih murah daripada di dalam negeri
+sec: Dampak dan pembalasan || Produsen dalam negeri terbantu, pembeli membayar lebih mahal, dan negara lain dapat membalas. || proteksi berlebihan → mutu tidak berkembang
+lkpd: Menghitung Dampak Tarif || 80 menit || Hitung harga barang impor setelah tarif, bandingkan dengan harga barang lokal, lalu perkirakan pilihan pembeli dan penerimaan negara. ;; Tabel data contoh: || Pengaruh tarif pada sepatu impor (harga lokal Rp240.000) || Tarif;Harga impor sesudah tarif (Rp);Sepatu yang diimpor (pasang);Penerimaan negara (Rp) / 0%;200.000;10.000;0 / 10%;…;8.000;… / 25%;…;4.000;… / 50%;…;500;…
+proj: Debat Proteksi || Kelompok (4 orang) || Apakah Indonesia perlu menaikkan tarif untuk satu barang pilihan? || Naskah debat dua pihak dengan data harga, tenaga kerja, dan pembalasan. || Pilih satu barang. ;; Kumpulkan data harga lokal dan impor. ;; Susun alasan pihak produsen dan pembeli. ;; Lakukan debat. ;; Tulis keputusan kelas. || “Lindungi yang tumbuh, jangan manjakan yang malas.”
+game: Kabur dari Pabean || 🚧 || escape || Buka setiap gerbang dengan menghitung tarif dan mengenali hambatan dagang. || Hitungan tarif ;; Jenis hambatan ;; Dampak dan alasan
+g1: Rp100.000 dengan tarif 20% menjadi … || Rp120.000 || Rp102.000 || Rp80.000
+g1: Rp500.000 dengan tarif 5% menjadi … || Rp525.000 || Rp505.000 || Rp550.000
+g1: Bea masuk 10% dari Rp300.000 adalah … || Rp30.000 || Rp3.000 || Rp330.000
+g1: Harga Rp150.000 menjadi Rp180.000. Tarifnya … || 20% || 30% || 18%
+g1: Penerimaan dari 100 barang dengan bea Rp50.000 adalah … || Rp5 juta || Rp500 ribu || Rp50 juta
+g2: Batas jumlah impor disebut … || kuota || tarif || kurs
+g2: Pajak barang impor disebut … || tarif || kuota || upah
+g2: Bantuan biaya bagi produsen disebut … || subsidi || kuota || denda
+g2: Menjual di luar negeri lebih murah daripada di dalam negeri disebut … || dumping || barter || kurs
+g2: Syarat bebas bahan berbahaya termasuk hambatan … || mutu || kurs || pajak
+g3: Tarif menaikkan penerimaan … || negara || pembeli || pesaing asing
+g3: Tarif melindungi … || produsen dalam negeri || pembeli barang impor || negara tetangga
+g3: Proteksi terlalu lama membuat industri … || malas memperbaiki mutu || makin efisien || makin murah
+g3: Perang tarif membuat harga cenderung … || naik || turun || tetap
+g3: Larangan impor hewan sakit bertujuan menjaga … || kesehatan || kurs || devisa
+info: Hambatan Dagang || 💰:Tarif:pajak barang impor ;; 🔢:Kuota:batas jumlah barang ;; 🎁:Subsidi:bantuan bagi produsen lokal ;; 📜:Syarat mutu:sertifikat dan keamanan || Melindungi ada biayanya
+flow: Menilai Usul Tarif || io:Input: barang dan usul tarifnya ;; p:Hitung harga barang impor sesudah tarif ;; p:Bandingkan dengan harga barang lokal ;; d:Apakah industri lokal mampu tumbuh dan memenuhi permintaan?|Cari cara lain selain tarif ;; p:Hitung dampaknya bagi pembeli dan risiko pembalasan ;; io:Output: rekomendasi
+## 4
+meta: sem=1 | el=2 | emoji=💱 | model=DL | mode=read | tp=F.2.1
+title: Kurs dan Pembayaran Internasional
+desc: Menghitung pertukaran mata uang dengan kurs jual dan beli, menjelaskan sebab perubahan kurs, serta cara pembayaran internasional.
+tt: Penemuan – dua harga di papan kurs
+mt: Mengapa Dolarku Dihargai Berbeda?
+text: Nisa pulang dari lomba di Singapura dengan sisa 100 dolar AS. Di tempat penukaran uang ia melihat dua angka: beli Rp16.400 dan jual Rp16.700.¶Harga satu mata uang dalam mata uang lain disebut [[kurs]]. Pedagang uang membeli dolar Nisa dengan kurs [[beli]], jadi ia menerima 100 × Rp16.400 = Rp1.640.000. Orang yang membutuhkan dolar membayar dengan kurs [[jual]]. Selisihnya menjadi keuntungan pedagang.¶Kurs berubah setiap hari. Jika banyak orang membutuhkan dolar untuk mengimpor, harga dolar naik dan rupiah melemah atau terdepresiasi. Jika ekspor dan wisatawan bertambah, dolar banyak masuk dan rupiah menguat atau terapresiasi.¶Rupiah yang melemah membuat barang impor lebih mahal. Sebaliknya, barang ekspor kita terlihat lebih murah bagi pembeli asing.¶Eksportir dan importir jarang bertemu langsung. Mereka membayar lewat transfer bank, wesel, atau letter of credit, yaitu jaminan bank bahwa pembayaran dilakukan jika syaratnya terpenuhi.
+focus: Kurs = harga satu mata uang yang dinyatakan dalam mata uang lain ;; Kurs beli dan kurs jual = harga saat pedagang uang membeli dan menjual mata uang asing ;; Depresiasi = nilai mata uang turun terhadap mata uang lain karena pasar
+fex: Satu dolar AS seharga Rp16.400 ;; Nisa menukar dolar ke rupiah dengan kurs beli ;; Dolar naik dari Rp16.000 menjadi Rp16.500
+quiz: Nisa menukar 200 dolar ke rupiah. Kurs beli Rp16.400, kurs jual Rp16.700. Ia menerima … || Rp3.280.000 || Rp3.340.000 || Rp1.640.000 || Rp32.800 || 200 × 16.400.
+quiz: Importir yang membutuhkan dolar memakai kurs … || jual || beli || tengah saja || tetap || Pedagang menjual dolar kepadanya.
+quiz: Jika satu dolar naik dari Rp16.000 menjadi Rp16.800, rupiah … || melemah || menguat || tetap || dihapus || Diperlukan lebih banyak rupiah.
+quiz: Rupiah yang melemah membuat barang ekspor Indonesia bagi pembeli asing … || lebih murah || lebih mahal || terlarang || gratis || Pembeli memakai lebih sedikit dolar.
+quiz: Jaminan pembayaran dari bank untuk eksportir disebut … || letter of credit || kuitansi parkir || saham || polis || L/C diterbitkan bank importir.
+task: Catat kurs dolar AS di situs Bank Indonesia selama lima hari. Buat grafiknya dan tulis apakah rupiah menguat atau melemah.
+disc: Ketika rupiah melemah, eksportir pala senang dan pemilik bengkel perahu mengeluh. Mengapa?
+pem: Jika harga dolar naik 10%, apakah semua orang di Ternate merasakan dampaknya, termasuk yang tidak pernah memegang dolar? || Papan kurs dengan dua angka dan dua orang yang menukar uang || sky(#eefaf2,#ffffff) + ground(180,#d9caa2) + person(85,184,.95,#0f766e) + person(320,184,.95,#e0405a) + txt(200,95,"beli 16.400",18,#0f766e) + txt(200,122,"jual 16.700",18,#b91c1c) + txt(200,168,"💱",34) + txt(200,40,"dua harga, satu dolar",20,#14306e) + txt(200,215,"kurs berubah setiap hari",14,#c2410c)
+lead: Kurs adalah harga. Seperti harga lain, ia naik saat banyak yang mencari.
+sec: Kurs jual dan kurs beli || Pedagang uang membeli dengan kurs beli dan menjual dengan kurs jual. || dolar ke rupiah memakai kurs beli
+sec: Mengapa kurs berubah || Kebutuhan impor, ekspor, wisatawan, suku bunga, dan kepercayaan memengaruhi permintaan mata uang. || dolar banyak dicari → rupiah melemah
+sec: Dampak perubahan kurs || Rupiah melemah: impor mahal, ekspor lebih mudah bersaing. Rupiah menguat: kebalikannya. || depresiasi dan apresiasi
+sec: Cara pembayaran || Transfer, wesel, dan letter of credit membantu pembayaran jarak jauh dengan aman. || importir → bank → eksportir
+lkpd: Kantor Penukaran Uang || 80 menit || Bermain peran sebagai pedagang uang, wisatawan, eksportir, dan importir. Pilih kurs yang benar, hitung hasilnya, lalu ubah kurs pada putaran kedua dan bandingkan dampaknya. ;; Tabel transaksi contoh: || Transaksi mata uang (kurs beli 16.400, kurs jual 16.700) || Pelaku;Transaksi;Kurs yang dipakai;Hasil / Wisatawan;menukar 300 dolar ke rupiah;…;… / Importir;membeli 1.000 dolar;…;… / Eksportir;menerima 5.000 dolar;…;… / Pelajar;membutuhkan 50 dolar;…;…
+proj: Pantau Rupiah || Kelompok (3–4 orang) || Bagaimana perubahan kurs memengaruhi harga tiga barang di kota kita? || Grafik kurs satu bulan dan catatan harga tiga barang impor. || Catat kurs setiap hari kerja. ;; Pilih tiga barang impor. ;; Catat harganya setiap minggu. ;; Bandingkan kedua data. ;; Tulis kesimpulan yang hati-hati. || “Satu angka di papan, banyak akibat di pasar.”
+game: Roket Kurs || 💱 || rocket || Luncurkan roket dengan menghitung kurs dan menebak arah rupiah. || Kurs beli dan jual ;; Menguat atau melemah ;; Pembayaran
+g1: 10 dolar × Rp16.400 adalah … || Rp164.000 || Rp16.400 || Rp1.640.000
+g1: Menukar dolar menjadi rupiah memakai kurs … || beli || jual || tetap
+g1: Membeli dolar dengan rupiah memakai kurs … || jual || beli || nol
+g1: Selisih kurs jual dan beli menjadi … || laba pedagang uang || pajak negara || subsidi
+g1: Rp3.340.000 dengan kurs jual 16.700 memperoleh … || 200 dolar || 20 dolar || 2.000 dolar
+g2: Satu dolar turun dari 16.500 ke 16.200 berarti rupiah … || menguat || melemah || tetap
+g2: Impor bertambah membuat permintaan dolar … || naik || turun || hilang
+g2: Wisatawan asing bertambah membuat rupiah cenderung … || menguat || melemah || tetap
+g2: Rupiah melemah membuat mesin impor … || lebih mahal || lebih murah || gratis
+g2: Nilai mata uang turun karena pasar disebut … || depresiasi || apresiasi || inflasi
+g3: L/C diterbitkan oleh … || bank || toko || sekolah
+g3: Pihak yang menerima pembayaran ekspor adalah … || eksportir || importir || kurir
+g3: Kurs yang ditentukan permintaan dan penawaran disebut kurs … || mengambang || tetap || ganda
+g3: Kurs yang dipatok pemerintah disebut kurs … || tetap || mengambang || bebas
+g3: Alat pembayaran luar negeri milik negara disebut … || cadangan devisa || uang kartal || retribusi
+info: Kurs || 💱:Kurs beli:dolar ke rupiah ;; 🛒:Kurs jual:rupiah ke dolar ;; 📉:Melemah:perlu lebih banyak rupiah ;; 🏦:L/C:jaminan bank bagi eksportir || Dolar dicari, rupiah diuji
+flow: Menghitung Penukaran Uang || io:Input: jumlah uang dan papan kurs ;; d:Apakah kamu menjual mata uang asing?|Pakai kurs jual ;; p:Pakai kurs beli ;; p:Kalikan atau bagi dengan kursnya ;; p:Kurangi biaya jika ada ;; io:Output: uang yang diterima
+## 5
+meta: sem=1 | el=2 | emoji=📊 | model=PBL | mode=read | tp=F.2.2
+title: Neraca Perdagangan dan Neraca Pembayaran
+desc: Menghitung dan membaca neraca perdagangan serta neraca pembayaran Indonesia dan menganalisis sebab surplus atau defisit.
+tt: Kasus – surplus yang menyusut
+mt: Ekspor Naik, Mengapa Surplus Turun?
+text: Awal Desember 2026 Badan Pusat Statistik mengumumkan data perdagangan. Selama Januari sampai Oktober 2026, ekspor Indonesia US$249,07 miliar dan impornya US$236,81 miliar.¶Selisih ekspor dan impor barang disebut [[neraca perdagangan]]. Hasilnya 249,07 − 236,81 = US$12,26 miliar. Karena positif, neraca itu [[surplus]]. Jika impor lebih besar, neracanya defisit.¶Namun, surplus itu jauh lebih kecil daripada tahun sebelumnya. Ekspor memang naik, tetapi impor naik lebih cepat. Barang nonmigas surplus US$40,02 miliar, sedangkan minyak dan gas defisit US$27,76 miliar.¶Neraca perdagangan hanya sebagian dari neraca [[pembayaran]]. Catatan yang lebih besar itu memuat transaksi berjalan, yaitu barang, jasa, dan pendapatan, serta transaksi modal dan finansial, yaitu investasi dan pinjaman.¶Defisit tidak selalu buruk. Mengimpor mesin dapat menaikkan produksi. Yang berbahaya adalah defisit terus-menerus untuk barang konsumsi yang dibayar dengan utang.
+focus: Neraca perdagangan = selisih nilai ekspor dan impor barang ;; Surplus dan defisit = keadaan ekspor lebih besar atau lebih kecil daripada impor ;; Neraca pembayaran = catatan seluruh transaksi ekonomi penduduk suatu negara dengan luar negeri
+fex: Ekspor 249,07 dikurangi impor 236,81 menghasilkan surplus 12,26 ;; Minyak dan gas Indonesia mengalami defisit ;; Investasi pabrik asing dicatat pada transaksi finansial
+quiz: Ekspor 80 dan impor 95. Neraca perdagangannya … || defisit 15 || surplus 15 || seimbang || surplus 175 || 80 − 95 = −15.
+quiz: Neraca perdagangan surplus jika … || ekspor lebih besar daripada impor || impor lebih besar daripada ekspor || keduanya nol || utang bertambah || Hasil selisihnya positif.
+quiz: Kiriman uang pekerja migran ke keluarganya dicatat pada … || transaksi berjalan || transaksi finansial || cadangan emas || neraca perdagangan barang || Termasuk pendapatan sekunder.
+quiz: Investor asing membangun pabrik di Halmahera dicatat pada … || transaksi finansial || ekspor barang || impor jasa || bantuan pangan || Itu penanaman modal langsung.
+quiz: Surplus dapat menyusut walaupun ekspor naik jika … || impor naik lebih cepat || impor berhenti || penduduk berkurang || pajak dihapus || Selisihnya mengecil.
+task: Cari data ekspor dan impor Indonesia bulan terakhir di situs BPS. Hitung neracanya dan tulis satu barang yang paling banyak diekspor.
+disc: Indonesia mengimpor banyak bahan bakar. Apa yang dapat dilakukan keluarga, perusahaan, dan pemerintah untuk mengurangi defisit migas?
+pem: Sebuah keluarga berutang untuk membeli perahu, keluarga lain berutang untuk pesta. Keduanya defisit. Mana yang lebih sehat? || Timbangan dengan peti ekspor dan peti impor || sky(#eaf5ff,#ffffff) + ground(180,#d9caa2) + txt(200,130,"⚖️",60) + txt(90,120,"ekspor",17,#0f766e) + txt(90,145,"249,07",18,#14306e) + txt(312,120,"impor",17,#b91c1c) + txt(312,145,"236,81",18,#14306e) + txt(200,40,"surplus 12,26 miliar dolar",19,#14306e) + txt(200,215,"Januari–Oktober 2026 (BPS)",13,#c2410c)
+lead: Neraca memberi tahu apakah negara lebih banyak menjual atau membeli.
+sec: Neraca perdagangan || Ekspor barang dikurangi impor barang. Hasilnya surplus, defisit, atau seimbang. || neraca = ekspor − impor
+sec: Neraca pembayaran || Memuat transaksi berjalan, transaksi modal dan finansial, serta perubahan cadangan devisa. || berjalan + finansial ± cadangan devisa
+sec: Membaca sebabnya || Pisahkan migas dan nonmigas, harga dan jumlah, serta barang modal dan konsumsi. || nonmigas +40,02 dan migas −27,76
+sec: Cara memperbaiki || Tambah ekspor olahan, kurangi impor yang dapat dibuat sendiri, dan tarik wisatawan. || nilai tambah naik, impor energi turun
+lkpd: Membaca Data BPS || 80 menit || Hitung neraca perdagangan setiap tahun contoh, pisahkan migas dan nonmigas, lalu tulis penyebab perubahannya. ;; Tabel data contoh: || Perdagangan negara contoh (miliar dolar) || Tahun;Ekspor nonmigas;Impor nonmigas;Ekspor migas;Impor migas;Neraca / 1;180;150;15;25;… / 2;195;160;14;32;… / 3;200;178;13;38;…
+proj: Papan Neraca Kelas || Kelompok (3–4 orang) || Barang apa yang paling banyak memengaruhi neraca perdagangan Indonesia? || Infografik neraca 12 bulan terakhir dan tiga barang penyebabnya. || Unduh data dari BPS. ;; Hitung neraca setiap bulan. ;; Buat grafiknya. ;; Pilih tiga barang penting. ;; Tulis satu usul perbaikan. || “Baca selisihnya, cari sebabnya.”
+game: Duel Neraca || 📊 || duel || Adu cepat menghitung neraca dan menempatkan transaksi. || Hitungan neraca ;; Pos neraca pembayaran ;; Sebab dan solusi
+g1: Ekspor 60, impor 45. Neracanya … || surplus 15 || defisit 15 || surplus 105
+g1: Ekspor 30, impor 42. Neracanya … || defisit 12 || surplus 12 || defisit 72
+g1: Ekspor 50, impor 50. Neracanya … || seimbang || surplus || defisit
+g1: Nonmigas +20, migas −8. Neracanya … || +12 || +28 || −12
+g1: Surplus 10, impor 90. Ekspornya … || 100 || 80 || 90
+g2: Penjualan ikan ke Jepang dicatat sebagai … || ekspor barang || impor barang || pinjaman
+g2: Turis asing makan di Ternate dicatat sebagai … || ekspor jasa || impor jasa || investasi
+g2: Membeli saham perusahaan asing dicatat pada transaksi … || finansial || berjalan || barang
+g2: Uang kiriman pekerja migran termasuk transaksi … || berjalan || finansial || modal tetap
+g2: Persediaan mata uang asing bank sentral disebut … || cadangan devisa || uang giral || laba
+g3: Impor mesin pabrik termasuk barang … || modal || konsumsi || bekas
+g3: Cara mengurangi defisit migas adalah … || memakai energi terbarukan || menambah konsumsi bensin || menaikkan impor
+g3: Menjual minyak pala, bukan biji pala, menambah … || nilai ekspor || nilai impor || utang
+g3: Defisit karena barang mewah tergolong … || kurang sehat || sangat sehat || surplus
+g3: Lembaga yang merilis data ekspor impor adalah … || BPS || WHO || KPU
+info: Neraca Luar Negeri || 🚢:Ekspor:barang keluar, devisa masuk ;; 📦:Impor:barang masuk, devisa keluar ;; ➕:Surplus:ekspor lebih besar ;; 📒:Neraca pembayaran:semua transaksi dengan luar negeri || Hitung selisihnya, cari sebabnya
+flow: Menganalisis Neraca Perdagangan || io:Input: data ekspor dan impor ;; p:Hitung selisihnya ;; d:Apakah hasilnya positif?|Neraca defisit, periksa jenis barang impornya ;; p:Neraca surplus, periksa apakah bertahan ;; p:Pisahkan migas dan nonmigas ;; io:Output: penyebab dan saran
+## 6
+meta: sem=1 | el=2 | emoji=🏆 | model=PjBL | mode=project | tp=F.2.3
+title: Strategi Menghadapi Persaingan Global
+desc: Mengevaluasi strategi Indonesia menghadapi persaingan global dan merancang produk lokal yang siap ekspor.
+tt: Proyek – produk Maluku Utara siap ekspor
+mt: Dari Biji Pala Menjadi Merek
+text: Satu kilogram biji pala dijual petani Rp80.000. Setelah disuling menjadi minyak dan dikemas dalam botol kecil, nilainya dapat berlipat. Siapa yang menikmati tambahan nilai itu?¶Selama bertahun-tahun Indonesia banyak menjual bahan mentah. Negara lain mengolahnya, lalu menjualnya kembali dengan harga tinggi. Strategi mengolah bahan mentah di dalam negeri disebut [[hilirisasi]].¶Persaingan dunia tidak hanya tentang harga. Pembeli memperhatikan mutu, kemasan, sertifikat, ketepatan kirim, dan cerita di balik produk. Kemampuan memenuhi semuanya disebut [[daya saing]].¶Pemerintah membantu dengan perjanjian dagang, pelatihan, pembiayaan ekspor, dan jalan ke pelabuhan. Usaha kecil dapat menjual lewat lokapasar luar negeri atau bergabung dengan koperasi agar jumlahnya cukup.¶Setiap strategi perlu diperiksa hasilnya. Apakah pekerja lokal bertambah? Apakah [[lingkungan]] tetap terjaga? Pada proyek ini kelompokmu menilai satu strategi dan merancang satu produk siap ekspor.
+focus: Daya saing = kemampuan menjual barang yang mutu, harga, dan layanannya disukai pasar dunia ;; Hilirisasi = pengolahan bahan mentah di dalam negeri agar nilainya bertambah ;; Diversifikasi ekspor = memperbanyak jenis barang dan negara tujuan ekspor
+fex: Minyak pala bersertifikat lebih mudah masuk pasar Eropa ;; Nikel diolah sebelum dijual ke luar negeri ;; Koperasi menjual pala ke tiga negara, bukan satu
+quiz: Mengolah biji pala menjadi minyak sebelum diekspor termasuk … || hilirisasi || dumping || kuota || devaluasi || Nilainya bertambah di dalam negeri.
+quiz: Contoh meningkatkan daya saing adalah … || memperbaiki mutu dan kemasan || menaikkan harga tanpa alasan || mengurangi pelatihan || menolak sertifikat || Pembeli dunia menilai mutu.
+quiz: Risiko jika ekspor hanya ke satu negara adalah … || penjualan runtuh saat negara itu menghentikan pembelian || barang terlalu beragam || biaya pasti nol || kurs tetap || Karena itu tujuan ekspor perlu beragam.
+quiz: Usaha kecil dapat memenuhi jumlah pesanan ekspor yang besar dengan … || bergabung dalam koperasi || menolak pesanan || menjual barang palsu || menghapus merek || Hasil beberapa usaha digabungkan.
+quiz: Ukuran yang menunjukkan hilirisasi bermanfaat bagi daerah adalah … || pekerja lokal dan pendapatan warga bertambah || jumlah truk bertambah || asap makin tebal || pejabat makin sering datang || Manfaatnya harus dirasakan warga.
+task: Pilih satu bahan mentah dari Maluku Utara. Catat harga mentahnya, satu produk olahannya, dan harga produk itu di toko daring.
+disc: Hilirisasi nikel menambah ekspor, tetapi warga di sekitar pabrik mengeluhkan air dan udara. Bagaimana menilai kebijakan ini secara adil?
+pem: Dua botol minyak pala isinya sama. Yang satu tanpa label, yang satu bermerek dan bersertifikat. Mengapa harganya berbeda jauh? || Pohon pala, botol minyak, dan kapal ekspor || sky(#ecfbf3,#ffffff) + sea(160,#7cc6e6,#3b8fbd) + ground(192,#d9c69a) + palm(55,192,.5) + txt(165,152,"🫙",42) + boat(300,172,.9) + txt(75,70,"Rp80.000/kg",14,#14306e) + txt(165,108,"nilai tambah",14,#c2410c) + txt(200,40,"mentah atau olahan?",20,#0f766e) + txt(200,218,"mutu · kemasan · sertifikat",14,#14306e)
+lead: Negara tidak bersaing sendirian. Yang bersaing adalah petani, pekerja, dan usahanya.
+sec: Unsur daya saing || Mutu, harga, kemasan, sertifikat, jumlah pasokan, dan ketepatan kirim. || pembeli membayar kepastian
+sec: Strategi Indonesia || Hilirisasi, perjanjian dagang, dukungan usaha kecil, perbaikan pelabuhan, dan perluasan tujuan ekspor. || nilai tambah + pasar baru
+sec: Memilih produk ekspor || Periksa pasokan, pembeli, syarat, biaya kirim, dan dampaknya pada lingkungan. || harga jual − biaya = laba per unit
+sec: Menilai strategi || Bandingkan nilai ekspor, pekerja, pendapatan warga, dan mutu lingkungan sebelum dan sesudah. || ukur, jangan hanya mengklaim
+lkpd: Rancang Produk Siap Ekspor || 80 menit dan kerja kelompok 1 minggu || Pilih satu produk Maluku Utara. Lengkapi lembar kesiapan ekspor, hitung biaya dan harga dalam rupiah serta dolar, lalu nilai bagian yang masih lemah. ;; Lembar kesiapan: || Kesiapan ekspor produk pilihan || Unsur;Keadaan sekarang;Syarat pasar;Langkah perbaikan / Mutu;…;…;… / Kemasan dan label;…;…;… / Sertifikat;…;…;… / Jumlah pasokan sebulan;…;…;… / Biaya dan harga (Rp dan dolar);…;…;…
+proj: Pameran Produk Siap Ekspor || Kelompok (4–5 orang) || Bagaimana membuat satu produk Maluku Utara mampu bersaing di pasar dunia? || Contoh kemasan, lembar perhitungan harga, katalog dua bahasa, dan evaluasi strategi pemerintah. || Pilih produk dan negara tujuan. ;; Hitung biaya, harga, dan kursnya. ;; Buat kemasan dan katalog. ;; Pamerkan dan kumpulkan penilaian pengunjung. ;; Perbaiki dan tulis rekomendasi. || “Dari kebun sendiri, untuk meja dunia.”
+game: Duel Daya Saing || 🏆 || duel || Adu cepat memilih strategi, menghitung nilai tambah, dan mengenali syarat ekspor. || Unsur daya saing ;; Nilai tambah dan harga ;; Strategi dan evaluasi
+g1: Izin yang membuktikan mutu produk disebut … || sertifikat || kuitansi || karcis
+g1: Kemasan ekspor harus melindungi barang dan memuat … || label yang jelas || nama tetangga || pantun
+g1: Pembeli besar memerlukan pasokan yang … || tetap dan cukup || berubah tiap hari || sangat sedikit
+g1: Katalog untuk pembeli asing sebaiknya memakai bahasa … || Inggris || daerah saja || isyarat
+g1: Mengirim barang terlambat menurunkan … || kepercayaan || kurs || pajak
+g2: Bahan Rp80.000 dijual Rp200.000 setelah diolah. Nilai tambahnya … || Rp120.000 || Rp280.000 || Rp80.000
+g2: Biaya Rp150.000, harga Rp180.000. Labanya … || Rp30.000 || Rp330.000 || Rp15.000
+g2: Harga Rp164.000 dengan kurs 16.400 sama dengan … || 10 dolar || 100 dolar || 1 dolar
+g2: Laba Rp20.000 untuk 50 botol berjumlah … || Rp1 juta || Rp100 ribu || Rp10 juta
+g2: Biaya kirim naik membuat laba … || turun || naik || tetap
+g3: Mengolah nikel sebelum diekspor disebut … || hilirisasi || dumping || barter
+g3: Memperbanyak negara tujuan disebut … || diversifikasi pasar || monopoli || kuota
+g3: Program strategi dinilai dari … || hasil yang terukur || jumlah spanduk || panjang pidato
+g3: Usaha kecil memperoleh jumlah besar lewat … || koperasi || penimbunan || pemalsuan
+g3: Pertumbuhan ekspor harus tetap menjaga … || lingkungan || utang || kemacetan
+info: Daya Saing || ⭐:Mutu:memenuhi syarat pembeli ;; 🫙:Hilirisasi:nilai tambah tinggal di daerah ;; 🌍:Diversifikasi:banyak barang dan tujuan ;; 📏:Evaluasi:pekerja, pendapatan, lingkungan || Dari kebun sendiri, untuk meja dunia
+flow: Menyiapkan Produk Ekspor || io:Input: satu produk lokal ;; p:Pilih negara tujuan dan cari syaratnya ;; d:Apakah mutu dan pasokannya memenuhi syarat?|Perbaiki proses dan bergabung dalam koperasi ;; p:Hitung biaya, harga, dan kurs ;; p:Buat kemasan dan katalog ;; io:Output: produk siap ditawarkan

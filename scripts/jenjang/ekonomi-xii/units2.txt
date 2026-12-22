@@ -1,0 +1,252 @@
+## 7
+meta: sem=2 | el=3 | emoji=⚖️ | model=DL | mode=read | tp=F.3.1
+title: Akuntansi dan Persamaan Dasar Akuntansi
+desc: Menjelaskan fungsi akuntansi dan menganalisis pengaruh transaksi pada persamaan dasar akuntansi.
+tt: Penemuan – uang ada, tetapi milik siapa?
+mt: Laundry Ombak Hari Pertama
+text: Sari membuka usaha Laundry Ombak di Kalumata. Ia menyetor Rp20 juta dari tabungannya. Hari itu ia membeli mesin cuci Rp12 juta tunai dan sabun Rp1 juta yang akan dibayar bulan depan.¶Berapa kekayaan usahanya? Kas Rp8 juta, mesin Rp12 juta, dan sabun Rp1 juta. Jumlahnya Rp21 juta. Semua milik usaha ini disebut [[aset]].¶Dari mana asalnya? Rp1 juta berasal dari pemasok sabun. Itu [[utang]]. Sisanya Rp20 juta milik Sari, disebut modal atau ekuitas.¶Aset selalu sama dengan utang ditambah [[modal]]. Inilah persamaan dasar akuntansi: 21 = 1 + 20.¶Setiap transaksi mengubah paling sedikit dua hal, dan persamaannya tetap seimbang. Pendapatan menambah modal, sedangkan beban dan pengambilan pribadi menguranginya. Akuntansi mencatat semuanya agar pemilik, bank, dan kantor pajak mengetahui keadaan usaha yang sebenarnya.
+focus: Akuntansi = proses mencatat, mengelompokkan, dan melaporkan transaksi keuangan ;; Aset = kekayaan yang dimiliki usaha dan bermanfaat pada masa depan ;; Persamaan dasar akuntansi = aset sama dengan utang ditambah modal
+fex: Sari mencatat setiap uang masuk dan keluar ;; Mesin cuci, sabun, dan kas adalah aset ;; Rp21 juta = Rp1 juta + Rp20 juta
+quiz: Aset Rp50 juta dan utang Rp18 juta. Modalnya … || Rp32 juta || Rp68 juta || Rp18 juta || Rp50 juta || 50 − 18.
+quiz: Membeli mesin secara tunai menyebabkan … || kas berkurang dan peralatan bertambah || utang bertambah || modal bertambah || semua aset berkurang || Jumlah asetnya tetap.
+quiz: Pendapatan jasa yang diterima tunai menambah … || kas dan modal || utang dan kas || beban || peralatan saja || Pendapatan menambah modal.
+quiz: Membayar utang Rp400.000 menyebabkan … || kas dan utang berkurang || kas berkurang, modal bertambah || aset bertambah || tidak ada perubahan || Kedua sisi berkurang sama besar.
+quiz: Pihak luar yang memerlukan laporan keuangan usaha adalah … || bank pemberi pinjaman || pemilik usaha || kepala bagian produksi || kasir || Bank menilai kemampuan membayar.
+task: Tulis lima barang milik keluarga atau usaha kecil di rumah, perkirakan nilainya, catat utangnya, lalu hitung modalnya.
+disc: Mengapa uang usaha dan uang pribadi harus dipisahkan walaupun pemiliknya orang yang sama?
+pem: Dua warung memiliki kas Rp10 juta. Warung pertama tanpa utang, warung kedua berutang Rp9 juta. Apakah keduanya sama kaya? || Timbangan dengan aset di satu sisi serta utang dan modal di sisi lain || sky(#eef7ff,#ffffff) + ground(180,#d9caa2) + txt(200,130,"⚖️",64) + txt(85,115,"aset",18,#0f766e) + txt(85,142,"21 juta",17,#14306e) + txt(318,115,"utang + modal",16,#c2410c) + txt(318,142,"1 + 20 juta",17,#14306e) + txt(200,40,"selalu seimbang",22,#14306e) + txt(200,215,"Laundry Ombak, hari pertama",14,#0f766e)
+lead: Setiap rupiah kekayaan usaha memiliki asal. Persamaan akuntansi menunjukkan keduanya.
+sec: Fungsi dan pemakai akuntansi || Pemilik memakai laporan untuk mengambil keputusan; bank, investor, dan kantor pajak memakainya untuk menilai. || pihak dalam dan pihak luar
+sec: Tiga unsur utama || Aset adalah kekayaan, utang adalah kewajiban kepada pihak lain, modal adalah hak pemilik. || aset = utang + modal
+sec: Pengaruh transaksi || Setiap transaksi mengubah paling sedikit dua unsur dengan nilai yang sama. || beli tunai: aset bertukar bentuk
+sec: Pendapatan, beban, dan prive || Pendapatan menambah modal. Beban dan prive mengurangi modal. || modal akhir = modal awal + pendapatan − beban − prive
+lkpd: Papan Persamaan Laundry Ombak || 80 menit || Catat setiap transaksi Laundry Ombak pada tabel. Setelah setiap baris, periksa apakah jumlah aset sama dengan utang ditambah modal. ;; Tabel transaksi: || Transaksi Laundry Ombak bulan Januari (ribu rupiah) || Transaksi;Kas;Perlengkapan;Peralatan;Utang;Modal / Setor modal 20.000;20.000;0;0;0;20.000 / Beli mesin tunai 12.000;…;…;…;…;… / Beli sabun, belum dibayar 1.000;…;…;…;…;… / Terima pendapatan 6.000;…;…;…;…;… / Bayar gaji dan listrik 2.500;…;…;…;…;… / Bayar utang 400;…;…;…;…;… / Diambil pemilik 600;…;…;…;…;…
+proj: Buku Kekayaan Usaha Tetangga || Kelompok (3 orang) || Seperti apa susunan aset, utang, dan modal sebuah usaha kecil di dekat sekolah? || Tabel aset, utang, dan modal satu usaha dengan izin pemiliknya. || Minta izin kepada pemilik usaha. ;; Daftar aset dan perkirakan nilainya. ;; Catat utang usaha. ;; Hitung modalnya. ;; Kembalikan hasilnya kepada pemilik. || “Catat yang dimiliki, ketahui yang diutangi.”
+game: Roket Seimbang || ⚖️ || rocket || Luncurkan roket dengan menjaga persamaan akuntansi tetap seimbang. || Unsur persamaan ;; Pengaruh transaksi ;; Hitungan
+g1: Kas usaha termasuk … || aset || utang || beban
+g1: Pinjaman dari bank termasuk … || utang || aset || pendapatan
+g1: Hak pemilik atas usaha disebut … || modal || utang || beban
+g1: Uang yang diambil pemilik untuk keperluan pribadi disebut … || prive || laba || gaji
+g1: Upah karyawan termasuk … || beban || aset || modal
+g2: Setor modal tunai menambah … || kas dan modal || kas dan utang || beban dan kas
+g2: Beli perlengkapan dengan utang menambah … || perlengkapan dan utang || kas dan modal || beban dan kas
+g2: Bayar listrik mengurangi … || kas dan modal || utang dan kas || peralatan
+g2: Beli meja tunai membuat jumlah aset … || tetap || naik || turun
+g2: Menerima pembayaran piutang membuat … || kas naik, piutang turun || utang naik || modal turun
+g3: Utang 5 juta, modal 15 juta. Aset … || 20 juta || 10 juta || 15 juta
+g3: Aset 40 juta, modal 25 juta. Utang … || 15 juta || 65 juta || 25 juta
+g3: Modal awal 10, pendapatan 6, beban 4. Modal akhir … || 12 juta || 20 juta || 8 juta
+g3: Aset 30, utang 30. Modal … || 0 || 60 juta || 30 juta
+g3: Modal 20, prive 2, laba 5. Modal akhir … || 23 juta || 27 juta || 17 juta
+info: Persamaan Akuntansi || 🧺:Aset:kas, mesin, perlengkapan ;; 🤝:Utang:milik pihak lain ;; 👩:Modal:hak pemilik ;; ⚖️:Seimbang:aset = utang + modal || Setiap transaksi mengubah dua hal
+flow: Mencatat Transaksi pada Persamaan || io:Input: satu transaksi ;; p:Tentukan dua unsur yang berubah ;; p:Tentukan naik atau turunnya ;; p:Tulis nilainya ;; d:Apakah aset sama dengan utang ditambah modal?|Periksa lagi unsur dan tandanya ;; io:Output: persamaan yang seimbang
+## 8
+meta: sem=2 | el=3 | emoji=🗂️ | model=DL | mode=read | tp=F.3.2
+title: Akun dan Elemen Laporan Keuangan
+desc: Mengelompokkan akun, menerapkan aturan debit dan kredit, serta mengenali jenis laporan keuangan.
+tt: Penemuan – laci-laci dalam buku besar
+mt: Lemari Laci Sari
+text: Setelah sebulan, catatan Laundry Ombak penuh angka. Sari sulit menemukan jumlah biaya listriknya. Gurunya memberi saran, “Bayangkan sebuah lemari. Setiap jenis transaksi memiliki lacinya sendiri.”¶Laci itu disebut [[akun]]. Ada lima kelompok: aset, utang, modal, pendapatan, dan beban. Setiap akun memiliki dua sisi. Sisi kiri disebut [[debit]] dan sisi kanan disebut kredit.¶Aset dan beban bertambah di sisi debit. Utang, modal, dan pendapatan bertambah di sisi [[kredit]]. Jadi, ketika Sari menerima Rp6 juta dari pelanggan, kas didebit dan pendapatan dikredit dengan jumlah yang sama.¶Debit bukan berarti untung dan kredit bukan berarti rugi. Keduanya hanya nama sisi.¶Isi laci itu kemudian disusun menjadi laporan. Laporan laba rugi menunjukkan hasil usaha. Laporan perubahan modal menunjukkan hak pemilik. Laporan posisi keuangan atau neraca menunjukkan kekayaan pada satu tanggal. Laporan arus kas menunjukkan uang masuk dan keluar.
+focus: Akun = tempat mencatat perubahan satu jenis unsur keuangan ;; Debit dan kredit = sisi kiri dan sisi kanan sebuah akun ;; Laporan posisi keuangan = laporan aset, utang, dan modal pada tanggal tertentu
+fex: Kas, Utang Usaha, dan Beban Listrik adalah nama akun ;; Kas bertambah dicatat di debit ;; Neraca Laundry Ombak per 31 Januari
+quiz: Akun Beban Gaji bertambah di sisi … || debit || kredit || keduanya || tidak dicatat || Beban bersaldo normal debit.
+quiz: Akun yang bertambah di sisi kredit adalah … || Pendapatan Jasa || Kas || Beban Listrik || Peralatan || Pendapatan bersaldo normal kredit.
+quiz: Laporan yang memuat pendapatan dan beban adalah laporan … || laba rugi || posisi keuangan || arus kas saja || perubahan modal || Selisihnya laba atau rugi.
+quiz: Membayar listrik Rp500.000 dicatat … || debit Beban Listrik, kredit Kas || debit Kas, kredit Beban Listrik || debit Utang, kredit Modal || debit Kas, kredit Modal || Beban bertambah, kas berkurang.
+quiz: Neraca disusun untuk … || satu tanggal tertentu || satu periode setahun || masa depan || satu transaksi || Contohnya per 31 Januari.
+task: Kelompokkan 12 pengeluaran dan kekayaan keluargamu ke dalam aset, utang, pendapatan, atau beban. Beri nama akunnya.
+disc: Sebuah usaha mencatat laba besar, tetapi kasnya kosong. Bagaimana hal itu dapat terjadi?
+pem: Jika kata debit di kartu ATM berarti uangmu berkurang, mengapa kas yang bertambah juga dicatat di debit? || Lemari berlaci dengan nama akun || sky(#f3f0ff,#ffffff) + ground(180,#d8ccae) + person(80,184,.95,#e0405a) + txt(240,125,"🗄️",70) + txt(330,105,"kas",15,#0f766e) + txt(330,130,"utang",15,#b91c1c) + txt(330,155,"beban",15,#c2410c) + txt(200,40,"setiap transaksi punya laci",20,#14306e) + txt(200,215,"debit = kiri · kredit = kanan",14,#14306e)
+lead: Akun membuat ribuan transaksi menjadi rapi dan mudah dibaca.
+sec: Lima kelompok akun || Aset, utang, modal, pendapatan, dan beban. Akun aset dibagi menjadi lancar dan tetap. || kas = aset lancar, mesin = aset tetap
+sec: Aturan debit dan kredit || Aset dan beban bertambah di debit. Utang, modal, dan pendapatan bertambah di kredit. || jumlah debit = jumlah kredit
+sec: Kode akun || Setiap akun diberi nomor agar mudah dicari. || 1 aset, 2 utang, 3 modal, 4 pendapatan, 5 beban
+sec: Jenis laporan keuangan || Laba rugi, perubahan modal, posisi keuangan, arus kas, dan catatan penjelasan. || laba masuk ke modal, modal masuk ke neraca
+lkpd: Menata Laci Akun || 80 menit || Tentukan kelompok akun, saldo normal, dan pasangan debit-kredit untuk setiap transaksi Laundry Ombak. Periksa bahwa jumlah debit sama dengan kredit. ;; Tabel pencatatan: || Pasangan akun setiap transaksi || Transaksi;Akun didebit;Akun dikredit;Jumlah (Rp) / Setor modal;Kas;Modal Sari;20.000.000 / Beli mesin tunai;…;…;12.000.000 / Beli sabun dengan utang;…;…;1.000.000 / Terima pendapatan;…;…;6.000.000 / Bayar gaji;…;…;2.000.000 / Bayar listrik;…;…;500.000
+proj: Kartu Akun Usaha Sekolah || Kelompok (3–4 orang) || Akun apa saja yang diperlukan kantin atau koperasi sekolah? || Daftar akun berkode dan 15 kartu permainan debit-kredit. || Wawancarai pengelola kantin atau koperasi. ;; Daftar semua transaksinya. ;; Beri nama dan kode akun. ;; Buat kartu permainan. ;; Uji bersama kelas lain. || “Satu transaksi, dua laci.”
+game: Kabur dari Gudang Arsip || 🗂️ || escape || Buka setiap laci dengan menebak kelompok akun, sisi, dan laporannya. || Kelompok akun ;; Debit atau kredit ;; Jenis laporan
+g1: Piutang usaha termasuk … || aset || utang || beban
+g1: Sewa gedung yang dibayar untuk bulan ini termasuk … || beban || modal || utang
+g1: Utang gaji termasuk … || utang || beban || aset
+g1: Gedung milik usaha termasuk … || aset tetap || aset lancar || beban
+g1: Uang jasa dari pelanggan termasuk … || pendapatan || modal || utang
+g2: Kas bertambah dicatat di … || debit || kredit || keduanya
+g2: Utang bertambah dicatat di … || kredit || debit || keduanya
+g2: Utang berkurang dicatat di … || debit || kredit || tidak dicatat
+g2: Prive pemilik dicatat di … || debit || kredit || keduanya
+g2: Pendapatan bertambah dicatat di … || kredit || debit || tidak dicatat
+g3: Laba atau rugi terlihat pada laporan … || laba rugi || posisi keuangan || arus kas
+g3: Uang masuk dan keluar terlihat pada laporan … || arus kas || laba rugi || perubahan modal
+g3: Hak pemilik pada akhir bulan terlihat pada laporan … || perubahan modal || arus kas || produksi
+g3: Nama lain laporan posisi keuangan adalah … || neraca || jurnal || kuitansi
+g3: Akun berkode 5 biasanya kelompok … || beban || aset || modal
+info: Akun dan Laporan || 🗄️:Akun:laci setiap jenis transaksi ;; ⬅️:Debit:aset dan beban bertambah ;; ➡️:Kredit:utang, modal, pendapatan bertambah ;; 📑:Laporan:laba rugi, modal, neraca, arus kas || Satu transaksi, dua laci
+flow: Menentukan Debit dan Kredit || io:Input: satu transaksi ;; p:Tulis dua akun yang berubah ;; p:Tentukan kelompok setiap akun ;; d:Apakah aset atau beban bertambah?|Catat pertambahan utang, modal, atau pendapatan di kredit ;; p:Catat di sisi debit ;; io:Output: pasangan debit dan kredit yang sama besar
+## 9
+meta: sem=2 | el=3 | emoji=📒 | model=PBL | mode=read | tp=F.3.3
+title: Siklus Akuntansi: Jurnal sampai Neraca Saldo
+desc: Mencatat transaksi usaha jasa ke jurnal umum, memindahkannya ke buku besar, dan menyusun neraca saldo.
+tt: Kasus – kuitansi yang tercecer
+mt: Tanggal 7, Uangnya ke Mana?
+text: Kas Laundry Ombak kurang Rp400.000 dari catatan. Sari memeriksa semua kuitansi. Ternyata pembayaran utang sabun pada tanggal 20 belum dicatat.¶Agar kejadian itu tidak terulang, usaha memakai siklus akuntansi. Langkahnya selalu sama setiap bulan. Mula-mula kumpulkan [[bukti]] transaksi: kuitansi, faktur, dan nota.¶Setiap bukti dicatat dalam [[jurnal]] umum menurut tanggal: akun yang didebit, akun yang dikredit, dan jumlahnya. Jurnal seperti buku harian usaha.¶Isi jurnal lalu dipindahkan ke buku besar, yaitu kumpulan akun. Pemindahan ini disebut posting. Dari buku besar terlihat saldo setiap akun. Kas Laundry Ombak, misalnya, bersaldo Rp10,5 juta.¶Semua saldo disusun dalam neraca [[saldo]]. Jumlah debit dan kreditnya harus sama. Jika berbeda, pasti ada yang salah. Jika sama, belum tentu semuanya benar, karena transaksi yang lupa dicatat tidak membuat neraca saldo timpang.
+focus: Siklus akuntansi = urutan mengolah bukti transaksi sampai menjadi laporan keuangan ;; Jurnal umum = catatan transaksi menurut tanggal yang memuat akun debit dan kredit ;; Neraca saldo = daftar saldo semua akun pada satu tanggal
+fex: Kuitansi dicatat, diposting, disusun, lalu dilaporkan ;; 5 Januari: debit Beban Gaji, kredit Kas Rp2.000.000 ;; Jumlah debit dan kredit sama-sama Rp26.600.000
+quiz: Urutan yang benar adalah … || bukti, jurnal, buku besar, neraca saldo || jurnal, bukti, neraca saldo, buku besar || neraca saldo, jurnal, bukti, buku besar || buku besar, bukti, jurnal, neraca saldo || Pencatatan dimulai dari bukti.
+quiz: Memindahkan catatan jurnal ke buku besar disebut … || posting || audit || prive || kliring || Setiap akun menerima catatannya.
+quiz: Neraca saldo tidak seimbang. Penyebab yang mungkin adalah … || salah memindahkan angka || usaha memperoleh laba || kas bertambah || pelanggan bertambah || Debit dan kredit harus sama.
+quiz: Transaksi yang lupa dicatat sama sekali membuat neraca saldo … || tetap seimbang tetapi salah || pasti timpang || menjadi kosong || berlipat dua || Debit dan kreditnya sama-sama hilang.
+quiz: Jurnal menerima pendapatan jasa tunai adalah … || debit Kas, kredit Pendapatan Jasa || debit Pendapatan Jasa, kredit Kas || debit Kas, kredit Modal || debit Piutang, kredit Kas || Kas dan pendapatan bertambah.
+task: Kumpulkan lima struk atau nota di rumah. Susun jurnal sederhana seolah-olah keluarga adalah sebuah usaha.
+disc: Mengapa bukti transaksi harus disimpan walaupun jurnalnya sudah rapi?
+pem: Seorang kasir berkata, “Neraca saldonya seimbang, jadi pasti benar.” Dapatkah kamu menemukan kesalahan yang tidak terlihat? || Kuitansi, buku harian, dan buku besar berurutan || sky(#fff6e3,#ffffff) + ground(180,#d9caa2) + txt(65,140,"🧾",44) + txt(130,140,"→",26,#14306e) + txt(195,140,"📒",46) + txt(262,140,"→",26,#14306e) + txt(328,140,"📚",46) + txt(200,40,"dari kuitansi ke buku besar",20,#14306e) + txt(200,215,"bukti · jurnal · buku besar",14,#c2410c)
+lead: Usaha yang rapi dimulai dari satu kebiasaan: mencatat setiap bukti hari itu juga.
+sec: Bukti transaksi || Kuitansi, faktur, nota, dan bukti transfer menjadi dasar pencatatan. || tanpa bukti, tanpa catatan
+sec: Jurnal umum || Tulis tanggal, akun debit, akun kredit yang menjorok, keterangan, dan jumlah. || jumlah debit = jumlah kredit
+sec: Buku besar || Kumpulkan semua perubahan satu akun dan hitung saldonya. || kas: 26,0 masuk − 15,5 keluar = 10,5 juta
+sec: Neraca saldo || Susun saldo semua akun. Jika timpang, telusuri kembali dari buku besar ke jurnal. || seimbang belum tentu benar
+lkpd: Satu Bulan di Laundry Ombak || 80 menit || Buat jurnal dari transaksi Januari, posting ke buku besar, lalu susun neraca saldo per 31 Januari. ;; Neraca saldo yang harus dilengkapi: || Neraca saldo Laundry Ombak per 31 Januari (ribu rupiah) || Akun;Debit;Kredit / Kas;…; / Perlengkapan;…; / Peralatan;…; / Utang Usaha;;… / Modal Sari;;… / Prive Sari;…; / Pendapatan Jasa;;… / Beban Gaji;…; / Beban Listrik;…; / Jumlah;…;…
+proj: Pembukuan Kantin Satu Minggu || Kelompok (4 orang) || Dapatkah kantin sekolah memiliki pembukuan yang rapi dalam satu minggu? || Jurnal, buku besar, dan neraca saldo satu minggu dari kantin atau usaha kelas. || Minta izin pengelola. ;; Kumpulkan bukti setiap hari. ;; Catat ke jurnal. ;; Posting dan hitung saldo. ;; Serahkan hasilnya kepada pengelola. || “Catat hari ini, tenang besok.”
+game: Duel Jurnal || 📒 || duel || Adu cepat menyusun jurnal, menghitung saldo, dan menemukan kesalahan. || Urutan siklus ;; Menjurnal ;; Saldo dan kesalahan
+g1: Dasar pencatatan jurnal adalah … || bukti transaksi || tebakan || ingatan tetangga
+g1: Setelah jurnal, langkah berikutnya adalah … || buku besar || laporan pajak || bukti
+g1: Daftar saldo semua akun disebut … || neraca saldo || kuitansi || faktur
+g1: Jurnal disusun menurut … || tanggal || abjad || besar angka
+g1: Bukti pembelian secara kredit disebut … || faktur || karcis || polis
+g2: Setor modal: debit Kas, kredit … || Modal || Utang || Beban
+g2: Bayar gaji: debit Beban Gaji, kredit … || Kas || Modal || Piutang
+g2: Beli sabun kredit: debit Perlengkapan, kredit … || Utang Usaha || Kas || Modal
+g2: Bayar utang: debit Utang Usaha, kredit … || Kas || Modal || Beban
+g2: Jasa belum dibayar pelanggan: debit … || Piutang Usaha || Kas || Beban
+g3: Kas debit 26 juta, kredit 15,5 juta. Saldonya … || 10,5 juta || 41,5 juta || 15,5 juta
+g3: Utang kredit 1 juta, debit 400 ribu. Saldonya … || 600 ribu || 1,4 juta || 400 ribu
+g3: Debit 500 ribu ditulis 50 ribu membuat neraca saldo … || timpang || seimbang || kosong
+g3: Transaksi dicatat dua kali penuh membuat neraca saldo … || seimbang tetapi salah || timpang || nol
+g3: Mencari kesalahan dimulai dari memeriksa … || penjumlahan neraca saldo || nama toko || warna buku
+info: Siklus Akuntansi || 🧾:Bukti:kuitansi dan faktur ;; 📒:Jurnal:catatan harian ;; 📚:Buku besar:saldo setiap akun ;; ✅:Neraca saldo:debit = kredit || Catat hari ini, tenang besok
+flow: Menemukan Kesalahan Neraca Saldo || io:Input: neraca saldo ;; p:Jumlahkan kembali kedua sisi ;; d:Apakah debit sama dengan kredit?|Hitung selisihnya dan periksa salah tulis atau salah sisi ;; p:Cocokkan jumlah transaksi dengan bukti ;; p:Perbaiki dengan jurnal koreksi ;; io:Output: neraca saldo yang benar
+## 10
+meta: sem=2 | el=3 | emoji=📑 | model=PBL | mode=read | tp=F.3.4
+title: Penyesuaian dan Penyusunan Laporan Keuangan
+desc: Membuat jurnal penyesuaian sederhana serta menyusun laporan laba rugi, perubahan modal, dan posisi keuangan.
+tt: Kasus – laba yang ternyata lebih kecil
+mt: Benarkah Labanya Rp3,5 Juta?
+text: Akhir Januari Sari menghitung cepat. Pendapatan Rp6 juta dikurangi gaji dan listrik Rp2,5 juta. “Labaku Rp3,5 juta!” katanya.¶Gurunya bertanya, “Berapa sabun yang tersisa?” Dari sabun Rp1 juta, tersisa Rp300.000. Artinya [[perlengkapan]] Rp700.000 sudah terpakai dan harus menjadi beban.¶Mesin cuci juga tidak abadi. Harganya Rp12 juta dan diperkirakan dipakai 60 bulan. Setiap bulan nilainya berkurang Rp200.000. Pengurangan ini disebut [[penyusutan]].¶Kedua hal itu dicatat dalam jurnal penyesuaian. Laba yang sebenarnya 6 − 2 − 0,5 − 0,7 − 0,2 = [[Rp2,6 juta]].¶Laba itu masuk ke laporan perubahan modal: modal awal 20 + laba 2,6 − prive 0,6 = Rp22 juta. Modal akhir masuk ke neraca. Asetnya kas 10,5, sabun 0,3, dan mesin 11,8, berjumlah Rp22,6 juta. Utang 0,6 ditambah modal 22 juga Rp22,6 juta. Seimbang.
+focus: Jurnal penyesuaian = catatan akhir periode agar pendapatan dan beban sesuai keadaan sebenarnya ;; Penyusutan = pembagian harga aset tetap selama masa pakainya ;; Laba bersih = pendapatan dikurangi semua beban
+fex: Sabun yang terpakai dipindahkan menjadi beban ;; Mesin Rp12 juta dibagi 60 bulan menjadi Rp200.000 ;; Rp6 juta dikurangi Rp3,4 juta menghasilkan Rp2,6 juta
+quiz: Perlengkapan awal Rp900.000 dan sisanya Rp250.000. Beban perlengkapannya … || Rp650.000 || Rp1.150.000 || Rp250.000 || Rp900.000 || 900 − 250 ribu.
+quiz: Mesin Rp24 juta dipakai 4 tahun tanpa nilai sisa. Penyusutan setahun … || Rp6 juta || Rp4 juta || Rp24 juta || Rp2 juta || 24/4.
+quiz: Laba bersih pada laporan laba rugi dipindahkan ke laporan … || perubahan modal || arus produksi || neraca saldo lama || faktur || Laba menambah modal.
+quiz: Modal awal 30, laba 5, prive 2. Modal akhirnya … || 33 juta || 37 juta || 35 juta || 28 juta || 30 + 5 − 2.
+quiz: Jika beban penyusutan lupa dicatat, laba menjadi … || terlalu besar || terlalu kecil || nol || tetap benar || Bebannya kurang.
+task: Pilih satu alat di rumah, misalnya kulkas. Catat harganya, perkirakan masa pakainya, lalu hitung penyusutannya setiap bulan.
+disc: Apakah laba yang besar selalu berarti kasnya banyak? Jelaskan dengan contoh Laundry Ombak.
+pem: Jika kamu berjualan es dan lupa menghitung gula yang terpakai, apakah untungmu benar? Siapa yang akhirnya rugi? || Mesin cuci, botol sabun yang tinggal sedikit, dan laporan || sky(#e9f7ff,#ffffff) + ground(180,#d6cbb0) + txt(85,135,"🧴",48) + txt(200,135,"🧺",50) + txt(320,135,"📑",48) + txt(75,82,"sisa 300 ribu",13,#b91c1c) + txt(200,82,"susut 200 ribu",13,#c2410c) + txt(325,82,"laba 2,6 juta",13,#0f766e) + txt(200,40,"hitung yang sudah terpakai",20,#14306e) + txt(200,215,"laba rugi · modal · neraca",14,#14306e)
+lead: Laporan yang jujur memuat semua beban, termasuk yang tidak terlihat sebagai uang keluar.
+sec: Jurnal penyesuaian || Sesuaikan perlengkapan terpakai, penyusutan, beban yang belum dibayar, dan pendapatan yang belum diterima. || debit beban, kredit perlengkapan atau akumulasi penyusutan
+sec: Laporan laba rugi || Pendapatan dikurangi semua beban selama satu periode. || 6,0 − 3,4 = 2,6 juta
+sec: Laporan perubahan modal || Modal awal ditambah laba dikurangi prive. || 20 + 2,6 − 0,6 = 22 juta
+sec: Laporan posisi keuangan || Aset di satu sisi, utang dan modal di sisi lain pada satu tanggal. || 22,6 = 0,6 + 22 juta
+lkpd: Menyusun Tiga Laporan || 80 menit || Buat jurnal penyesuaian, susun laporan laba rugi, perubahan modal, dan posisi keuangan Laundry Ombak untuk Januari. Periksa keseimbangannya. ;; Data penyesuaian: || Data akhir bulan Laundry Ombak || Keterangan;Data;Beban bulan ini (Rp) / Perlengkapan awal;1.000.000; / Perlengkapan tersisa;300.000;… / Harga mesin;12.000.000; / Masa pakai;60 bulan;… / Laba sebelum penyesuaian;3.500.000; / Laba setelah penyesuaian;;…
+proj: Laporan Keuangan Usaha Kelas || Kelompok (4–5 orang) || Berapa laba sebenarnya dari usaha kecil yang dijalankan kelas selama satu minggu? || Tiga laporan keuangan usaha kelas dan penjelasan satu halaman. || Jalankan usaha kecil satu minggu. ;; Catat semua transaksi. ;; Hitung bahan yang tersisa. ;; Susun tiga laporan. ;; Presentasikan kepada kelas. || “Untung yang jujur, hitungannya lengkap.”
+game: Duel Laporan || 📑 || duel || Adu cepat menghitung penyesuaian, laba, modal, dan neraca. || Penyesuaian ;; Laba dan modal ;; Neraca
+g1: Perlengkapan 500 ribu, sisa 200 ribu. Bebannya … || 300 ribu || 700 ribu || 200 ribu
+g1: Alat 6 juta dipakai 5 tahun. Susut setahun … || 1,2 juta || 6 juta || 5 juta
+g1: Alat 2,4 juta dipakai 24 bulan. Susut sebulan … || 100 ribu || 240 ribu || 24 ribu
+g1: Gaji bulan ini belum dibayar dicatat sebagai … || utang gaji || piutang || pendapatan
+g1: Sewa setahun 12 juta. Beban sebulan … || 1 juta || 12 juta || 100 ribu
+g2: Pendapatan 9, beban 6. Laba … || 3 juta || 15 juta || 6 juta
+g2: Pendapatan 4, beban 5. Hasilnya … || rugi 1 juta || laba 1 juta || laba 9 juta
+g2: Modal 15, laba 3, prive 1. Modal akhir … || 17 juta || 19 juta || 13 juta
+g2: Modal 10, rugi 2. Modal akhir … || 8 juta || 12 juta || 10 juta
+g2: Laba Laundry Ombak setelah penyesuaian … || 2,6 juta || 3,5 juta || 6 juta
+g3: Aset 40, utang 12. Modal … || 28 juta || 52 juta || 12 juta
+g3: Mesin 12 juta, akumulasi susut 200 ribu. Nilai bukunya … || 11,8 juta || 12,2 juta || 200 ribu
+g3: Kas dan perlengkapan termasuk aset … || lancar || tetap || tak berwujud
+g3: Laporan yang memakai kata “per 31 Januari” adalah … || neraca || laba rugi || arus kas
+g3: Neraca tidak seimbang berarti … || ada kesalahan || untung besar || utang lunas
+info: Tiga Laporan || 🧮:Penyesuaian:hitung yang terpakai ;; 📈:Laba rugi:pendapatan − beban ;; 👩:Modal akhir:awal + laba − prive ;; ⚖️:Neraca:aset = utang + modal || Untung yang jujur, hitungannya lengkap
+flow: Menyusun Laporan Keuangan || io:Input: neraca saldo dan data akhir bulan ;; p:Buat jurnal penyesuaian ;; p:Hitung laba pada laporan laba rugi ;; p:Hitung modal akhir ;; p:Susun laporan posisi keuangan ;; d:Apakah aset sama dengan utang ditambah modal?|Telusuri kembali setiap angka ;; io:Output: tiga laporan keuangan
+## 11
+meta: sem=2 | el=3 | emoji=🔍 | model=PBL | mode=read | tp=F.3.5
+title: Menilai Kondisi Keuangan Usaha
+desc: Menganalisis laporan keuangan dengan rasio sederhana untuk menilai kemampuan membayar, laba, dan ketahanan usaha.
+tt: Kasus – bank memilih dua usaha
+mt: Laba Besar, tetapi Ditolak Bank
+text: Dua usaha mengajukan pinjaman ke bank. Kafe Ombak berlaba Rp20 juta, sedangkan Bengkel Jaya berlaba Rp12 juta. Bank justru memilih bengkel. Mengapa?¶Petugas bank tidak hanya melihat laba. Ia membandingkan aset lancar dengan utang yang harus dibayar dalam setahun. Hasil baginya disebut rasio [[lancar]]. Kafe itu memiliki aset lancar Rp10 juta dan utang jangka pendek Rp20 juta. Rasionya 0,5. Bengkel memiliki Rp30 juta dan Rp15 juta. Rasionya [[2]].¶Petugas juga menghitung margin laba, yaitu laba dibagi pendapatan. Kafe memperoleh Rp20 juta dari penjualan Rp200 juta, jadi [[10%]]. Bengkel Rp12 juta dari Rp60 juta, jadi 20%.¶Terakhir ia membandingkan utang dengan modal. Utang yang terlalu besar membuat usaha rapuh ketika penjualan turun.¶Satu angka tidak cukup untuk menilai usaha. Bandingkan beberapa rasio, beberapa tahun, dan usaha yang sejenis.
+focus: Rasio lancar = perbandingan aset lancar dengan utang jangka pendek ;; Margin laba bersih = persentase laba terhadap pendapatan ;; Rasio utang terhadap modal = perbandingan jumlah utang dengan modal
+fex: Rp30 juta dibagi Rp15 juta menghasilkan 2 ;; Laba Rp12 juta dari pendapatan Rp60 juta berarti 20% ;; Utang Rp40 juta dan modal Rp80 juta menghasilkan 0,5
+quiz: Aset lancar Rp45 juta dan utang jangka pendek Rp30 juta. Rasio lancarnya … || 1,5 || 0,67 || 15 || 75 || 45/30.
+quiz: Laba Rp8 juta dari pendapatan Rp100 juta. Margin labanya … || 8% || 80% || 12,5% || 0,8% || 8/100.
+quiz: Rasio lancar kurang dari 1 berarti … || aset lancar tidak cukup menutup utang jangka pendek || usaha pasti untung || modal bertambah || semua utang lunas || Utangnya lebih besar.
+quiz: Usaha yang lebih rapuh saat penjualan turun adalah usaha dengan … || utang besar dibanding modal || kas yang cukup || margin tinggi || utang kecil || Cicilannya tetap harus dibayar.
+quiz: Agar penilaian lebih adil, rasio sebaiknya dibandingkan dengan … || tahun lalu dan usaha sejenis || cuaca || jumlah tetangga || harga emas saja || Pembanding membuat angka bermakna.
+task: Cari laporan keuangan ringkas satu perusahaan di situs Bursa Efek Indonesia. Catat pendapatan dan labanya, lalu hitung margin labanya.
+disc: Jika kamu pemilik Kafe Ombak, apa tiga langkah pertama untuk memperbaiki keuangannya?
+pem: Orang yang bergaji besar bisa bangkrut dan yang bergaji kecil bisa menabung. Apa yang sebenarnya menentukan sehat tidaknya keuangan? || Dokter memeriksa laporan keuangan dengan kaca pembesar || sky(#edf6ff,#ffffff) + ground(180,#d8ccae) + stall(85,182,.8) + house(315,182,.8,#cfd8e3,#7c8aa0) + txt(200,130,"🔍",54) + txt(85,95,"rasio 0,5",16,#b91c1c) + txt(315,95,"rasio 2",16,#0f766e) + txt(200,40,"laba besar, sudah sehat?",20,#14306e) + txt(200,215,"kafe atau bengkel?",14,#c2410c)
+lead: Laporan keuangan seperti hasil pemeriksaan kesehatan. Angkanya perlu dibaca bersama-sama.
+sec: Kemampuan membayar || Rasio lancar menunjukkan apakah aset lancar cukup untuk utang jangka pendek. || aset lancar/utang lancar
+sec: Kemampuan menghasilkan laba || Margin laba membandingkan laba dengan pendapatan. Pengembalian aset membandingkan laba dengan aset. || laba/pendapatan dan laba/aset
+sec: Ketahanan modal || Rasio utang terhadap modal menunjukkan ketergantungan pada utang. || utang/modal
+sec: Menarik kesimpulan || Bandingkan antarperiode dan dengan usaha sejenis, lalu cari penyebab di balik angkanya. || angka → sebab → tindakan
+lkpd: Klinik Keuangan || 80 menit || Hitung empat rasio dari data dua usaha contoh, beri penilaian, lalu tulis satu saran untuk setiap usaha. ;; Data dua usaha: || Ringkasan laporan keuangan (juta rupiah) || Keterangan;Kafe Ombak;Bengkel Jaya / Aset lancar;10;30 / Utang jangka pendek;20;15 / Jumlah aset;160;90 / Jumlah utang;120;30 / Modal;40;60 / Pendapatan;200;60 / Laba;20;12 / Rasio lancar;…;… / Margin laba;…;… / Utang/modal;…;… / Laba/aset;…;…
+proj: Rapor Kesehatan Usaha || Kelompok (3–4 orang) || Seberapa sehat keuangan satu perusahaan atau usaha yang laporannya terbuka? || Rapor satu halaman berisi empat rasio dua tahun, grafik, dan saran. || Pilih perusahaan dengan laporan terbuka. ;; Ambil data dua tahun. ;; Hitung rasionya. ;; Buat grafik. ;; Tulis penilaian dan sarannya. || “Jangan terpukau laba, periksa semuanya.”
+game: Kabur dari Kebangkrutan || 🔍 || escape || Selamatkan usaha dengan menghitung rasio dan memilih tindakan yang tepat. || Hitung rasio ;; Baca artinya ;; Pilih tindakan
+g1: Aset lancar 40, utang lancar 20. Rasio lancar … || 2 || 0,5 || 20
+g1: Laba 15, pendapatan 60. Margin … || 25% || 15% || 45%
+g1: Utang 30, modal 60. Rasio utang/modal … || 0,5 || 2 || 30
+g1: Laba 9, aset 90. Laba/aset … || 10% || 9% || 81%
+g1: Aset lancar 12, utang lancar 16. Rasio lancar … || 0,75 || 1,33 || 4
+g2: Rasio lancar 2 berarti kemampuan membayar … || baik || buruk || tidak diketahui
+g2: Margin turun dari 20% ke 8% berarti … || beban memakan lebih banyak pendapatan || laba naik || utang hilang
+g2: Utang/modal 3 berarti usaha … || sangat bergantung pada utang || tanpa utang || sangat aman
+g2: Laba naik, kas turun. Kemungkinannya … || banyak piutang belum dibayar || pendapatan nol || modal hilang
+g2: Rasio paling berguna jika … || dibandingkan || dilihat sendiri || dirahasiakan
+g3: Kas seret karena piutang. Tindakannya … || menagih dan membatasi penjualan kredit || menambah piutang || menutup catatan
+g3: Beban listrik melonjak. Tindakannya … || berhemat dan memeriksa alat || membiarkan || menaikkan gaji sendiri
+g3: Utang terlalu besar. Tindakannya … || menunda pinjaman baru || meminjam lagi || menghapus catatan
+g3: Margin tipis. Tindakannya … || menekan biaya dan memperbaiki harga || menjual rugi || berhenti mencatat
+g3: Uang pribadi bercampur. Tindakannya … || memisahkan rekening || mencampur semua || menghapus prive
+info: Kesehatan Usaha || 💧:Rasio lancar:aset lancar/utang lancar ;; 📈:Margin:laba/pendapatan ;; 🧱:Utang/modal:ketahanan usaha ;; 🔁:Bandingkan:tahun lalu dan usaha sejenis || Jangan terpukau laba, periksa semuanya
+flow: Menilai Kondisi Keuangan || io:Input: laporan laba rugi dan neraca ;; p:Hitung rasio lancar, margin laba, dan utang/modal ;; p:Bandingkan dengan tahun lalu dan usaha sejenis ;; d:Apakah ada rasio yang memburuk?|Pertahankan dan pantau terus ;; p:Cari penyebabnya ;; io:Output: penilaian dan tindakan perbaikan
+## 12
+meta: sem=2 | el=3 | emoji=🩺 | model=PjBL | mode=project | tp=F.3.6
+title: Klinik Keuangan Usaha Kecil
+desc: Menyusun dan menilai laporan keuangan satu usaha kecil serta memberi rekomendasi perbaikan yang terukur.
+tt: Proyek – membantu usaha di sekitar sekolah
+mt: Bu Ona Belum Tahu Untungnya
+text: Warung nasi kuning Bu Ona selalu ramai. Namun, ketika ditanya labanya, ia menjawab, “Pokoknya masih bisa belanja besok.” Uang warung dan uang rumah bercampur dalam satu kaleng.¶Jutaan usaha kecil di Indonesia mengalami hal yang sama. Tanpa catatan, pemilik tidak tahu makanan mana yang menguntungkan. Bank sulit memberi pinjaman. Saat harga beras naik, usaha itu mudah goyah.¶Kelompokmu akan membuka [[klinik]] keuangan. Seperti dokter, mulailah dengan mendengar, lalu memeriksa, memberi diagnosis, dan menyarankan pengobatan.¶Catat transaksi satu usaha selama dua minggu dengan izin pemiliknya. Pisahkan uang usaha dan [[pribadi]]. Susun laporan laba rugi dan neraca sederhana, hitung rasionya, lalu tulis rekomendasi.¶Jaga [[kerahasiaan]] datanya. Angka keuangan seseorang bukan bahan cerita. Tampilkan hasil dengan nama samaran, dan serahkan buku catatan sederhana yang dapat diteruskan pemiliknya.
+focus: Titik impas = keadaan ketika pendapatan sama dengan seluruh biaya ;; Rekomendasi terukur = saran yang memuat tindakan, waktu, dan ukuran keberhasilan ;; Etika data keuangan = meminta izin, menjaga rahasia, dan jujur dalam melaporkan
+fex: Bu Ona perlu menjual 100 bungkus sehari agar tidak rugi ;; Pisahkan uang mulai Senin dan periksa kasnya setiap minggu ;; Nama usaha disamarkan dalam pameran
+quiz: Langkah pertama klinik keuangan adalah … || meminta izin dan mendengar masalah pemilik || langsung memberi nilai buruk || menyebarkan datanya || mengambil uang kasnya || Kepercayaan pemilik diperlukan.
+quiz: Biaya tetap Rp300.000 sehari dan laba kotor per bungkus Rp3.000. Titik impasnya … || 100 bungkus || 300 bungkus || 10 bungkus || 900 bungkus || 300.000/3.000.
+quiz: Rekomendasi yang terukur adalah … || memisahkan uang usaha mulai Senin dan mencatat kas setiap malam || berusahalah lebih baik || jangan boros || semoga laku || Tindakan dan waktunya jelas.
+quiz: Data keuangan usaha yang dibantu sebaiknya … || disamarkan dan dijaga kerahasiaannya || diunggah lengkap ke media sosial || dijual kepada pesaing || dibacakan di pasar || Itu etika data.
+quiz: Tanda bahwa klinik berhasil adalah … || pemilik meneruskan pencatatan sendiri || laporannya tebal || fotonya banyak || pemilik tidak boleh bertanya || Kebiasaan baik berlanjut.
+task: Temui satu usaha kecil, minta izin, lalu tanyakan cara mereka mencatat uang masuk dan keluar. Tulis tiga masalah yang kamu temukan.
+disc: Jika hasil hitunganmu menunjukkan usaha itu sebenarnya rugi, bagaimana menyampaikannya dengan jujur dan sopan?
+pem: Warung yang ramai bisa rugi, warung yang sepi bisa untung. Data apa yang kamu perlukan untuk membuktikannya? || Dua murid membantu pemilik warung membuka buku catatan || sky(#fff3df,#ffffff) + ground(180,#d9caa2) + stall(105,182,.95) + person(215,184,.9,#2563c9) + person(275,184,.9,#e0405a) + txt(345,140,"🩺",44) + txt(200,40,"ramai, tetapi untung?",20,#c2410c) + txt(200,215,"dengar · periksa · sarankan",14,#14306e)
+lead: Ilmu akuntansi paling berguna ketika membantu orang mengambil keputusan yang lebih baik.
+sec: Dengar dan minta izin || Jelaskan tujuan, minta izin tertulis, dan catat masalah menurut pemilik. || etika sebelum angka
+sec: Catat dan susun || Kumpulkan transaksi dua minggu, pisahkan uang pribadi, lalu susun laporan. || bukti → jurnal → laporan
+sec: Hitung titik impas || Bagi biaya tetap dengan selisih harga dan biaya bahan setiap unit. || biaya tetap/(harga − biaya bahan)
+sec: Beri rekomendasi || Tulis tindakan, penanggung jawab, waktu, dan ukuran keberhasilannya. || tindakan + waktu + ukuran
+lkpd: Lembar Pemeriksaan Usaha || 80 menit dan kerja lapangan 2 minggu || Hitung laba dan titik impas warung contoh sebelum turun ke lapangan. Setelah itu gunakan lembar yang sama untuk usaha yang kelompokmu bantu. ;; Data warung contoh: || Data satu hari warung nasi contoh || Keterangan;Nilai / Harga jual per bungkus;Rp12.000 / Biaya bahan per bungkus;Rp9.000 / Biaya tetap sehari (gas, upah, sewa);Rp300.000 / Terjual;140 bungkus / Laba sehari;… / Titik impas;… / Saran;…
+proj: Klinik Keuangan Sekolah || Kelompok (4–5 orang) || Bagaimana laporan keuangan sederhana membantu satu usaha kecil mengambil keputusan? || Laporan laba rugi dan neraca dua minggu, analisis rasio, rekomendasi, serta buku catatan sederhana untuk pemilik. || Pilih usaha dan minta izin. ;; Dampingi pencatatan dua minggu. ;; Susun laporan dan hitung rasionya. ;; Serahkan rekomendasi kepada pemilik. ;; Kunjungi lagi setelah satu bulan. || “Dengar, periksa, sarankan, dampingi.”
+game: Duel Klinik Keuangan || 🩺 || duel || Adu cepat menghitung titik impas, membaca masalah, dan memberi saran. || Titik impas dan laba ;; Diagnosis ;; Etika dan saran
+g1: Harga 10 ribu, bahan 6 ribu. Selisih per unit … || 4 ribu || 16 ribu || 6 ribu
+g1: Biaya tetap 200 ribu, selisih 4 ribu. Titik impas … || 50 unit || 200 unit || 5 unit
+g1: Jual 80 unit, selisih 5 ribu, biaya tetap 300 ribu. Laba … || 100 ribu || 400 ribu || 300 ribu
+g1: Menjual tepat di titik impas berarti laba … || nol || besar || minus
+g1: Biaya tetap naik membuat titik impas … || naik || turun || tetap
+g2: Uang rumah dan usaha satu kaleng. Masalahnya … || uang bercampur || harga terlalu murah || pelanggan sedikit
+g2: Ramai tetapi rugi. Periksa dulu … || biaya bahan per unit || warna spanduk || jumlah kursi
+g2: Banyak pembeli berutang. Masalahnya … || piutang || penyusutan || prive
+g2: Makanan banyak terbuang. Masalahnya … || persediaan berlebih || modal kecil || pajak
+g2: Tidak tahu laba karena … || tidak ada catatan || terlalu banyak kas || harga naik
+g3: Sebelum mencatat data orang lain, lakukan … || meminta izin || merekam diam-diam || menyebarkan
+g3: Nama usaha dalam pameran sebaiknya … || disamarkan || ditulis lengkap || ditertawakan
+g3: Saran yang baik memuat … || tindakan, waktu, dan ukuran || ejekan || angka tebakan
+g3: Jika hasilnya rugi, sampaikan dengan … || jujur dan sopan || berbohong || menertawakan
+g3: Setelah satu bulan, tim sebaiknya … || mengunjungi kembali || melupakan || meminta bayaran besar
+info: Klinik Keuangan || 👂:Dengar:izin dan masalah ;; 📒:Catat:dua minggu, uang dipisah ;; 🔍:Periksa:laba, titik impas, rasio ;; 💡:Sarankan:tindakan, waktu, ukuran || Dengar, periksa, sarankan, dampingi
+flow: Menjalankan Klinik Keuangan || io:Input: satu usaha yang bersedia ;; p:Minta izin dan dengarkan masalahnya ;; p:Catat transaksi dua minggu ;; p:Susun laporan dan hitung rasio ;; d:Apakah usaha melewati titik impas?|Cari biaya yang dapat ditekan atau harga yang perlu diperbaiki ;; p:Tulis rekomendasi terukur ;; io:Output: laporan dan pendampingan
