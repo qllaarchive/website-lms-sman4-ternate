@@ -1,0 +1,84 @@
+## 1
+C Gorengan yang Tersisa | Ibu Sri mencatat gorengan yang terjual selama lima hari seperti pada tabel berikut. Ia ingin menyiapkan jumlah yang pas untuk hari keenam agar tidak banyak tersisa dan tidak cepat habis. | Hari;Terjual / 1;50 / 2;54 / 3;52 / 4;56 / 5;54
+P Jumlah yang masuk akal untuk hari keenam adalah sekitar … || 54 || 20 || 100 || 5 || Dekat dengan penjualan beberapa hari terakhir.
+G Tentukan Benar atau Salah. || Hujan dapat membuat penjualan berbeda dari perkiraan =B ;; Penjualan hari keenam pasti tepat 54 =S || Perkiraan dapat meleset.
+C Tinggi Tanaman Cabai | Murid mengukur tinggi tanaman cabai setiap minggu. Hasilnya ditampilkan pada grafik berikut. Pertumbuhannya hampir sama setiap minggu, dan murid ingin memperkirakan tinggi pada minggu kelima. | G:line|Tinggi tanaman cabai|Minggu 1,Minggu 2,Minggu 3,Minggu 4|5,9,13,17|cm
+P Perkiraan tinggi pada minggu kelima adalah … || 21 cm || 17 cm || 25 cm || 13 cm || Bertambah 4 cm setiap minggu.
+K Pernyataan yang benar adalah … || *Tingginya naik setiap minggu || *Tanaman tidak akan naik 4 cm selamanya || *Perkiraan perlu dibandingkan dengan hasil ukur || Tingginya turun || Minggu keempat 9 cm || Pertumbuhan dapat melambat.
+## 2
+C Poster yang Dilewati | Panitia menempel poster donor buku. Murid mengamati 100 orang yang melewatinya dan mencatat tindakannya pada tabel berikut. Panitia berharap banyak orang membawa buku ke sekolah. | Tindakan;Banyak orang / Lewat;100 / Berhenti membaca;40 / Membawa buku;6
+P Orang yang melakukan tindakan yang diharapkan berjumlah … || 6 || 40 || 100 || 46 || Tujuannya membawa buku.
+G Tentukan Benar atau Salah. || Lebih dari setengah orang tidak berhenti membaca =B ;; Poster itu berhasil karena dilewati 100 orang =S || Lewat belum berarti bertindak.
+C Dua Papan Ajakan | Kantin mencoba dua papan ajakan mengembalikan piring. Setiap papan dipasang selama seminggu. Hasilnya ditulis pada tabel berikut dari 50 pembeli pada setiap minggu. | Papan;Mengembalikan piring dari 50 / “Kembalikan piring!”;20 / “Terima kasih sudah mengembalikan piring ke sini”;35
+P Papan kedua lebih berhasil dengan selisih … orang. || 15 || 35 || 20 || 55 || 35 − 20.
+K Hal yang perlu disamakan agar perbandingannya adil adalah … || *banyak pembeli || *tempat pemasangan || *jam pengamatan || nama penjual || hasil akhirnya || Hanya papannya yang berbeda.
+## 3
+C Meminta Izin Berkemah | Tiga murid meminta izin berkemah kepada orang tua. Cara mereka ditulis pada tabel berikut. Orang tua ingin mengetahui tempat, pendamping, dan waktu pulangnya. | Murid;Cara meminta / Amin;“Pokoknya aku ikut!” / Bela;“Kami ke Bukit Hijau, didampingi Bu Ani, pulang Minggu pukul 10.” / Cahya;“Teman-teman semua ikut.”
+P Cara yang paling menjawab pertanyaan orang tua adalah milik … || Bela || Amin || Cahya || semuanya || Menyebut tempat, pendamping, dan waktu.
+G Tentukan Benar atau Salah. || Pesan yang baik menjawab kekhawatiran pendengarnya =B ;; Semakin keras suaranya, semakin meyakinkan =S || Bukti lebih meyakinkan daripada suara keras.
+C Bercerita kepada Adik dan Kakek | Murid menjelaskan gempa kepada adiknya yang berumur enam tahun dan kepada kakeknya. Kalimatnya ditulis pada tabel berikut. Setiap pendengar memiliki pengalaman yang berbeda. | Pendengar;Kalimat / Adik;“Tanahnya bergoyang seperti perahu.” / Kakek;“Seperti gempa yang Kakek ceritakan dahulu, kita harus menjauh dari pantai.”
+P Kalimat kepada adik memakai … karena ia masih kecil. || perumpamaan sederhana || angka rumit || istilah asing || grafik || Perahu mudah dibayangkan.
+K Hal yang disesuaikan dengan pendengar adalah … || *pilihan kata || *contoh || *panjang penjelasan || kebenaran isinya || keselamatannya || Isi tetap benar bagi semua.
+## 4
+C Mengirim Foto Liburan | Ayah mengirim foto lewat ponsel di tempat bersinyal lemah. Ukuran dan lama pengirimannya ditulis pada tabel berikut. Ibu menunggu foto itu untuk dicetak kecil. | Foto;Ukuran (megabyte);Lama terkirim (detik) / Asli;8;80 / Dikecilkan;1;10
+P Foto yang dikecilkan terkirim lebih cepat … detik. || 70 || 80 || 10 || 90 || 80 − 10.
+G Tentukan Benar atau Salah. || Ukuran berkas memengaruhi lama pengiriman =B ;; Semua foto harus dikirim sebesar mungkin =S || Sesuaikan dengan keperluannya.
+C Menjelaskan Gambar lewat Telepon | Rudi menelepon neneknya yang tidak dapat melihat gambar. Ia menjelaskan foto ulang tahun dengan tiga cara seperti pada tabel berikut. Nenek ingin membayangkan suasananya. | Cara;Penjelasan / 1;“Fotonya bagus, Nek.” / 2;“Ada kue cokelat dengan lima lilin, dan Rani tertawa di sampingnya.” / 3;“Ini foto nomor tiga.”
+P Penjelasan yang paling membantu nenek adalah nomor … || 2 || 1 || 3 || tidak ada || Menyebut benda, orang, dan suasana.
+K Orang yang terbantu oleh keterangan gambar adalah … || *orang dengan gangguan penglihatan || *orang dengan internet lambat || *orang yang gambarnya gagal dimuat || hanya pembuat foto || hanya penjual ponsel || Keterangan menggantikan gambar.
+## 5
+C Kabar dari Jemuran | Ibu meminta Dika memberi kabar ketika hujan mulai turun agar jemuran dapat diangkat. Tiga cara memberi kabar ditulis pada tabel berikut beserta waktunya. | Cara;Waktu sampai / Berteriak dari halaman;5 detik / Menelepon;30 detik / Menulis surat;1 hari
+P Cara yang paling cepat adalah … || berteriak dari halaman || menelepon || menulis surat || semuanya sama || Hanya 5 detik.
+G Tentukan Benar atau Salah. || Kabar yang terlambat tidak lagi berguna untuk jemuran =B ;; Surat cocok untuk keadaan mendadak =S || Suratnya tiba sehari kemudian.
+C Memeriksa Suhu Kulkas | Penjual es memeriksa suhu kulkas beberapa kali sehari. Hasilnya ditulis pada tabel berikut. Es mulai meleleh jika suhunya di atas 0 °C, dan ia pernah rugi karena terlambat tahu. | Pukul;Suhu (°C) / 08.00;−5 / 12.00;−4 / 16.00;3 / 20.00;−3
+P Es berisiko meleleh pada pukul … || 16.00 || 08.00 || 12.00 || 20.00 || Suhunya di atas 0 °C.
+K Usul yang membantu penjual mengetahui lebih cepat adalah … || *memeriksa lebih sering || *memasang alat yang memberi tanda || *mencatat waktu listrik padam || menunggu sampai malam || membuka kulkas terus-menerus || Kerugian dicegah dengan kabar lebih awal.
+## 6
+C Kentungan di Kampung | Kampung memakai kentungan untuk memberi tanda bahaya. Kejadian selama sebulan ditulis pada tabel berikut. Warga mulai malas keluar rumah ketika mendengarnya. | Bunyi ke-;Keadaan sebenarnya / 1;anak bermain / 2;anak bermain / 3;kebakaran kecil / 4;anak bermain
+P Bunyi tanpa bahaya terjadi … kali. || 3 || 1 || 4 || 2 || Bunyi ke-1, 2, dan 4.
+G Tentukan Benar atau Salah. || Tanda yang sering keliru membuat warga tidak percaya =B ;; Tanda keliru tidak menimbulkan akibat =S || Bahaya sungguhan dapat diabaikan.
+C Batas Tinggi Air di Tiang | Warga mengecat tiang jembatan dengan tiga warna. Artinya ditulis pada tabel berikut. Pagi ini air mencapai bagian kuning dan hujan masih turun. Sebagian warga masih bekerja di kebun. | Warna;Arti / Hijau;aman / Kuning;bersiap / Merah;segera mengungsi
+P Tindakan warga pagi ini adalah … || bersiap || segera mengungsi || bermain di sungai || tidur kembali || Air mencapai warna kuning.
+K Persiapan yang tepat adalah … || *mengemas dokumen penting || *memantau air || *memastikan lansia siap || menunggu sampai merah untuk mulai berkemas || menghapus warna pada tiang || Waktu bersiap jangan disia-siakan.
+## 7
+C Menghitung Kancing Bersama | Kelas harus menghitung 1.200 kancing. Lama pengerjaan menurut banyak orang ditulis pada tabel berikut. Setiap orang menghitung bagiannya, lalu hasilnya dijumlahkan. | Banyak orang;Lama (menit) / 1;60 / 2;31 / 6;12
+P Dengan enam orang, pekerjaan lebih cepat … menit daripada seorang diri. || 48 || 12 || 60 || 72 || 60 − 12.
+G Tentukan Benar atau Salah. || Membagi pekerjaan mempercepat hitungan =B ;; Enam orang selesai tepat dalam 10 menit tanpa waktu tambahan =S || Ada waktu untuk membagi dan menjumlahkan.
+C Survei di Pintu Kantin | Murid ingin mengetahui kebiasaan sarapan semua murid. Mereka bertanya di pintu kantin saat istirahat. Hasilnya ditulis pada tabel berikut dari 80 orang yang ditanya. | Jawaban;Banyak / Sudah sarapan;25 / Belum sarapan;55
+P Murid yang tidak terjangkau survei ini adalah … || murid yang tidak pergi ke kantin || murid yang membeli nasi || murid yang mengantre || penjual kantin || Survei hanya di pintu kantin.
+K Cara memperbaiki survei adalah … || *bertanya juga di kelas || *memilih murid secara acak || *bertanya pada waktu berbeda || hanya bertanya kepada teman dekat || mengubah jawaban || Semua murid perlu berkesempatan terpilih.
+## 8
+C Ejaan Nama Desa | Dua petugas menulis nama desa dengan ejaan berbeda. Catatannya ditulis pada tabel berikut, dan ketiganya sebenarnya desa yang sama. Mereka ingin mengetahui jumlah bantuan yang diterima desa itu. | Tulisan;Bantuan (paket) / Suka Maju;20 / Sukamaju;15 / Ds. Suka Maju;10
+P Jumlah bantuan untuk desa itu adalah … paket. || 45 || 20 || 35 || 15 || 20 + 15 + 10.
+G Tentukan Benar atau Salah. || Ejaan harus disamakan sebelum dihitung =B ;; Komputer pasti tahu bahwa ketiganya sama =S || Ejaan berbeda dianggap berbeda.
+C Angka yang Aneh | Murid mencatat umur teman-temannya di kelas XII. Datanya ditulis pada tabel berikut. Guru meminta mereka memeriksa kembali satu angka sebelum menghitung rata-rata. | Nama;Umur (tahun) / Ari;17 / Bona;18 / Cici;170 / Deni;17
+P Angka yang perlu diperiksa adalah milik … || Cici || Ari || Bona || Deni || Umur 170 tahun tidak masuk akal.
+K Langkah yang tepat adalah … || *bertanya kepada Cici || *membetulkan jika salah tulis || *mencatat perubahannya || langsung menghapus Cici dari kelas || membiarkan rata-ratanya || Sumber data dapat ditanya.
+## 9
+C Aplikasi di Kios Pulsa | Pemilik kios mulai memakai aplikasi pembalas pesan otomatis. Pelayanannya sebelum dan sesudah ditulis pada tabel berikut. Beberapa pelanggan lansia tetap ingin dilayani langsung. | Hal;Sebelum;Sesudah / Pesan dibalas setiap jam;10;40 / Pelanggan yang datang langsung;15;15
+P Pesan yang dibalas menjadi … kali semula. || 4 || 30 || 50 || 2 || 40 : 10.
+G Tentukan Benar atau Salah. || Pemilik kios dapat melayani lebih banyak pesan =B ;; Semua pelanggan lebih suka dilayani mesin =S || Sebagian tetap ingin dilayani langsung.
+C Lagu yang Mirip | Seorang penyanyi kampung menemukan lagu buatan mesin yang sangat mirip dengan lagunya. Kejadiannya ditulis pada tabel berikut. Ia tidak pernah memberi izin. | Kejadian;Keterangan / Lagu asli;dibuat dalam dua minggu / Lagu buatan mesin;dibuat dalam satu menit / Pendapatan lagu buatan mesin;masuk ke orang lain
+P Hak yang dilanggar adalah hak … || cipta || pilih || cuti || suara dalam rapat || Karyanya ditiru tanpa izin.
+K Tindakan yang adil adalah … || *meminta izin sebelum memakai karya || *mencantumkan nama pencipta || *membagi pendapatan sesuai perjanjian || menyembunyikan sumbernya || mengaku sebagai pencipta || Pencipta harus dihormati.
+## 10
+C Alasan di Balik Jawaban | Tiga teman menjawab soal yang sama dengan benar. Alasannya ditulis pada tabel berikut. Guru ingin tahu siapa yang benar-benar memahami. Soalnya tentang luas segitiga. | Teman;Alasan / Ina;“Saya menghitung luasnya, lalu membagi dua.” / Joko;“Saya melihat jawaban teman.” / Kiki;“Saya menebak.”
+P Teman yang memahami adalah … || Ina || Joko || Kiki || semuanya || Alasannya sesuai cara yang benar.
+G Tentukan Benar atau Salah. || Jawaban benar dapat berasal dari alasan yang salah =B ;; Alasan tidak perlu ditanyakan jika jawabannya benar =S || Tebakan yang benar belum berarti paham.
+C Lampu yang Hemat | Sekolah membandingkan dua lampu dengan terang yang hampir sama. Pemakaian listriknya ditulis pada tabel berikut untuk 10 jam menyala setiap hari. Ada 40 lampu yang akan diganti. | Lampu;Terang;Listrik sehari (Wh) / Lama;100;600 / Baru;98;100
+P Lampu yang lebih bijak dipilih adalah … || lampu baru || lampu lama || keduanya sama || tidak ada || Listriknya jauh lebih hemat.
+K Pernyataan yang benar adalah … || *Lampu lama memakai listrik enam kali lipat || *Selisih terangnya kecil || *Hemat listrik membantu lingkungan || Lampu baru lebih boros || Lampu lama dua kali lebih terang || 600 : 100 = 6.
+## 11
+C Membagi Tugas Pesta Kelas | Kelas akan mengadakan syukuran. Pekerjaan besar itu dipecah seperti pada tabel berikut. Setiap tugas diberikan kepada orang yang paling tepat mengerjakannya. | Tugas;Penanggung jawab / Menghitung tamu;Sari yang teliti / Memasak;Bu Yuni dan tiga murid / Menghias ruang;kelompok seni
+P Tugas yang harus selesai lebih dahulu agar jumlah makanan tepat adalah … || menghitung tamu || memasak || menghias ruang || mencuci piring || Jumlah tamu menentukan jumlah makanan.
+G Tentukan Benar atau Salah. || Kesalahan menghitung tamu memengaruhi jumlah makanan =B ;; Semua tugas harus dikerjakan satu orang =S || Tugas dibagi menurut keahlian.
+C Pesan Berantai yang Berubah | Lima murid membisikkan pesan secara berurutan. Pesan awal dan akhirnya ditulis pada tabel berikut. Hasilnya membuat semua orang tertawa. Pesannya tentang waktu berkumpul besok. | Urutan;Pesan yang terdengar / 1;“Kumpul di aula pukul dua” / 3;“Kumpul di aula pukul lima” / 5;“Kumpulkan bola pukul lima”
+P Kesalahan pertama terjadi sebelum murid ke- … || 3 || 1 || 5 || 6 || Pukul dua menjadi pukul lima.
+K Cara mencegah pesan berubah adalah … || *memeriksa pada setiap perpindahan || *menulis pesannya || *mencocokkan dengan pesan awal || berbisik lebih pelan || menambah kata sendiri || Kesalahan kecil dapat membesar.
+## 12
+C Warung yang Mendadak Ramai | Warung Bu Nur biasanya melayani 20 pembeli setiap jam. Setelah diliput televisi, pembelinya bertambah seperti pada tabel berikut. Kompornya tetap satu. | Hal;Sebelum;Sesudah / Pembeli setiap jam;20;100 / Lama menunggu (menit);5;40
+P Pembeli menjadi … kali semula. || 5 || 80 || 120 || 8 || 100 : 20.
+G Tentukan Benar atau Salah. || Menambah kompor dan pelayan dapat memperpendek antrean =B ;; Cara lama pasti cukup untuk jumlah pembeli berapa pun =S || Lama menunggu naik menjadi 40 menit.
+C Memesan lewat Pelayan | Di rumah makan, pembeli tidak masuk ke dapur. Pelayan membawa pesanan dan kembali dengan makanan. Contohnya ditulis pada tabel berikut. Satu pesanan tidak dapat dipenuhi. | Pesanan;Jawaban pelayan / Nasi ikan;nasi ikan diantar / Teh hangat;teh hangat diantar / Es durian;“Maaf, es durian habis.”
+P Peran pelayan adalah … || penghubung pembeli dan dapur || juru masak || pembeli || pemilik sawah || Membawa permintaan dan jawaban.
+K Pelayan yang baik … || *menyampaikan pesanan dengan tepat || *memberi tahu jika pesanan habis || *memakai daftar menu yang jelas || membawa makanan sembarangan || diam ketika pesanan tidak ada || Permintaan dan jawabannya harus jelas.

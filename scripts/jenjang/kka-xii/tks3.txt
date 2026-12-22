@@ -1,0 +1,83 @@
+## uts-1
+C Penjualan Air Minum di Lapangan | Penjual air minum mencatat botol yang terjual setiap Sabtu. Datanya ditampilkan pada grafik berikut. Ia ingin menyiapkan persediaan untuk Sabtu keenam dengan rata-rata bergerak tiga minggu terakhir. | G:line|Botol terjual setiap Sabtu|Sabtu 1,Sabtu 2,Sabtu 3,Sabtu 4,Sabtu 5|60,66,72,75,81|botol
+P Prediksi untuk Sabtu keenam adalah … botol. || 76 || 71 || 81 || 66 || (72 + 75 + 81)/3.
+K Pernyataan yang benar adalah … || *Penjualannya memiliki tren naik || *Rata-rata bergerak dapat tertinggal dari tren naik || *Cuaca dapat membuat prediksi meleset || Prediksi pasti tepat || Penjualan turun sejak Sabtu ketiga || Karena trennya naik, hasil dapat lebih besar daripada 76.
+C Rentang Kebutuhan Kursi | Panitia pentas seni memprediksi 240 penonton. Kesalahan prediksi pada empat pentas sebelumnya ditulis pada tabel berikut. Penonton yang berdiri akan mengeluh, sedangkan kursi berlebih tidak merugikan banyak. | Pentas;Prediksi;Kenyataan / 1;200;212 / 2;180;172 / 3;220;236 / 4;210;206
+P Rata-rata selisih mutlaknya adalah … || 10 || 40 || 16 || 4 || (12 + 8 + 16 + 4)/4.
+G Tentukan Benar atau Salah. || Menyiapkan sekitar 250 kursi atau lebih masuk akal =B ;; Rentang 230 sampai 250 menjamin tidak ada kejutan =S || Pentas ketiga pernah meleset 16.
+C Kampanye Botol Minum | Sekolah mengampanyekan botol minum sendiri lewat unggahan. Ukurannya ditulis pada tabel berikut. Tujuannya mengurangi gelas plastik di kantin. Laporannya akan dibaca komite sekolah. | Ukuran;Sebelum;Sesudah / Jangkauan;0;1.500 / Murid yang mendaftar tantangan;0;120 / Gelas plastik sehari;400;260
+P Gelas plastik berkurang … || 35% || 14% || 65% || 40% || 140/400.
+K Pernyataan yang benar adalah … || *Konversi pendaftaran 8% || *Pengurangan gelas adalah ukuran dampak || *Hal lain seperti hari libur perlu diperiksa || Jangkauan membuktikan dampak || Gelas plastik bertambah || 120/1.500 = 8%.
+C Dua Judul Undangan | Perpustakaan menguji dua judul undangan klub baca kepada murid yang dibagi acak. Hasilnya ditulis pada tabel berikut. Isi undangannya sama persis. Undangan berikutnya akan dikirim minggu depan. | Judul;Penerima;Datang / “Klub Baca Perdana”;150;12 / “Temukan tokoh yang mirip kamu”;150;30
+P Tingkat kedatangan judul kedua adalah … || 20% || 30% || 8% || 12% || 30/150.
+G Tentukan Benar atau Salah. || Karena isinya sama, perbedaan dapat dikaitkan dengan judulnya =B ;; Judul pertama harus dipakai karena lebih resmi =S || Kedatangannya hanya 8%.
+C Ringkasan untuk Kepala Desa | Tim menulis ringkasan satu halaman tentang jembatan bambu yang lapuk. Bagian-bagiannya ditulis pada tabel berikut, dan satu bagian belum diisi. Kepala desa akan membacanya sebelum rapat. | Bagian;Isi / Masalah;tiga papan patah, dilewati 180 orang sehari / Bukti;foto dan hitungan selama lima hari / Usulan;ganti 12 papan, Rp2,4 juta / Ajakan bertindak;…
+P Isi yang tepat untuk bagian yang kosong adalah … || “Mohon perbaikan dimulai sebelum 1 Februari.” || “Terima kasih.” || “Jembatan itu penting.” || “Lihat foto.” || Menyebut tindakan dan waktunya.
+K Pernyataan yang benar adalah … || *Biaya setiap papan Rp200.000 || *Jumlah orang yang lewat memperkuat kepentingan perbaikan || *Batas pengamatan lima hari perlu disebut || Rincian harga harus dirahasiakan || Foto tidak berguna sebagai bukti || 2.400.000 : 12.
+C Pemaparan yang Terlalu Panjang | Tiga kelompok memaparkan hasil kepada pengurus koperasi yang memberi waktu lima menit. Datanya ditulis pada tabel berikut. Pengurus mengingat pesan utama hanya dari satu kelompok. | Kelompok;Salindia;Waktu (menit);Pesan utama disebut pada menit ke- / A;32;14;12 / B;5;5;1 / C;12;8;6
+P Kelompok yang diingat pesannya kemungkinan besar adalah … || B || A || C || tidak ada || Inti disampaikan pada menit pertama.
+G Tentukan Benar atau Salah. || Menghormati waktu audiens termasuk bagian dari pesan =B ;; Salindia yang banyak menunjukkan persiapan yang lebih baik =S || Pesannya justru terlambat.
+C Judul yang Memancing | Dua murid menulis judul untuk hasil pengamatan yang sama, yaitu 4 dari 200 sampel jajanan mengandung pewarna terlarang. Judulnya ditulis pada tabel berikut. Penjual jajanan khawatir kehilangan pembeli. | Murid;Judul / Hadi;“Jajanan Sekolah Beracun!” / Irma;“Empat dari 200 Sampel Jajanan Mengandung Pewarna Terlarang”
+P Persentase sampel yang bermasalah adalah … || 2% || 4% || 20% || 0,2% || 4/200.
+K Pernyataan yang benar adalah … || *Judul Irma sesuai data || *Judul Hadi merugikan penjual yang jujur || *Temuan tetap harus disampaikan kepada pihak berwenang || Temuan harus disembunyikan || Semua jajanan terbukti beracun || Judul harus tepat dan adil.
+C Mengukur yang Mudah atau yang Penting | Empat ukuran untuk kampanye antiperundungan ditulis pada tabel berikut. Tim hanya dapat memantau dua ukuran selama tiga bulan. Mereka memilih yang paling menunjukkan perubahan. | Ukuran;Mudah diukur;Menunjukkan perubahan / Banyak tayangan;ya;tidak / Banyak suka;ya;tidak / Laporan perundungan yang ditangani;sedang;ya / Murid yang merasa aman menurut survei;sedang;ya
+P Dua ukuran yang harus dipilih adalah … || laporan yang ditangani dan rasa aman murid || tayangan dan suka || suka dan rasa aman || tayangan dan laporan || Keduanya menunjukkan perubahan.
+G Tentukan Benar atau Salah. || Laporan yang bertambah pada awal kampanye dapat berarti murid makin berani melapor =B ;; Nama pelapor boleh ditampilkan dalam laporan kampanye =S || Pelapor harus dilindungi.
+## uas-1
+C Prediksi Penumpang Perahu | Dermaga contoh mencatat penumpang harian. Rata-rata hari biasa 80 orang, sedangkan hari pasar 140 orang. Jadwal empat hari berikutnya ditulis pada tabel berikut. Setiap perahu memuat 20 orang. | Hari;Jenis / Senin;biasa / Selasa;pasar / Rabu;biasa / Kamis;pasar
+P Banyak perahu yang diperlukan pada hari Selasa adalah … || 7 || 4 || 5 || 14 || 140 : 20.
+G Tentukan Benar atau Salah. || Memakai satu rata-rata untuk semua hari akan menipu =B ;; Perahu cadangan tidak diperlukan karena sudah ada prediksi =S || Kenyataan dapat melebihi prediksi.
+C Aplikasi Museum yang Diringankan | Aplikasi museum contoh diperbaiki dalam tiga langkah. Ukuran layar pertama dan waktu bukanya ditulis pada tabel berikut. Pengunjung menutup aplikasi jika menunggu lebih dari lima detik. | Langkah;Ukuran (megabyte);Waktu buka (detik) / Awal;48;16 / Foto dimampatkan;12;4 / Dimuat bertahap;3;1
+P Ukuran dari awal sampai akhir berkurang … || 93,75% || 75% || 45% || 6,25% || 45/48.
+K Pernyataan yang benar adalah … || *Setelah pemampatan, waktu bukanya sudah di bawah lima detik || *Waktu buka sebanding dengan ukuran || *Teks alternatif tetap harus ditambahkan || Foto harus dihapus semuanya || Langkah kedua tidak berpengaruh || 48 : 16 = 3 megabyte setiap detik.
+C Uji Kemudahan Akses | Delapan pengguna mencoba aplikasi angkutan umum. Kesulitan mereka ditulis pada tabel berikut. Tim memiliki waktu satu minggu untuk memperbaiki. Setiap pengguna menyebut satu kesulitan utama. | Kesulitan;Banyak pengguna / Huruf terlalu kecil;4 / Tombol tidak dibacakan pembaca layar;2 / Warna jalur mirip;1 / Tidak ada kesulitan;1
+P Pengguna yang mengalami kesulitan berjumlah … || 7 || 8 || 4 || 1 || 4 + 2 + 1.
+G Tentukan Benar atau Salah. || Menambahkan nama jalur selain warna membantu orang buta warna =B ;; Kesulitan yang dialami dua orang boleh diabaikan =S || Mereka tidak dapat memakai aplikasinya sama sekali.
+C Kandang Ayam yang Tersambung | Peternak memasang sensor suhu di kandang. Suhu yang baik 24 sampai 30 °C. Data setiap dua jam ditulis pada tabel berikut, dan kipas dinyalakan ketika suhu melewati batas. | Pukul;Suhu (°C) / 10.00;27 / 12.00;31 / 14.00;33 / 16.00;29
+P Suhu melewati batas pada pukul … || 12.00 dan 14.00 || 14.00 saja || 10.00 dan 16.00 || semua waktu || 31 dan 33 °C.
+K Usul yang memperbaiki sistem adalah … || *memperpendek selang pengiriman pada siang hari || *mengirim pesan ketika suhu mendekati 30 °C || *menyediakan sakelar tangan jika internet putus || mengirim data sekali sehari || memakai kata sandi bawaan || Kenaikan suhu harus cepat diketahui.
+C Menghitung Data Sensor | Kebun contoh memasang sensor kelembapan tanah. Banyak sensor dan selang waktunya ditulis pada tabel berikut. Paket internetnya hanya sanggup mengirim 5.000 data sehari. | Rancangan;Sensor;Selang (menit) / A;20;5 / B;20;15 / C;50;10
+P Banyak data sehari pada rancangan B adalah … || 1.920 || 5.760 || 96 || 300 || 20 × 96.
+G Tentukan Benar atau Salah. || Rancangan A dan C melampaui batas paket =B ;; Kelembapan tanah harus dikirim setiap detik =S || A 5.760 data dan C 7.200 data.
+C Peringatan Kebakaran Lahan | Sistem peringatan asap diuji selama sebulan. Hasilnya ditulis pada tabel berikut. Aturan lama memakai satu pembacaan, sedangkan aturan baru memakai tiga pembacaan berturut-turut. | Aturan;Kebakaran terdeteksi dari 4;Peringatan palsu / Lama;4;21 / Baru;4;3
+P Peringatan palsu berkurang sekitar … || 86% || 18% || 14% || 50% || 18/21.
+K Pernyataan yang benar adalah … || *Aturan baru tetap mendeteksi semua kebakaran dalam uji || *Kepercayaan warga lebih mudah dijaga || *Uji perlu dilanjutkan karena kejadiannya baru empat || Aturan lama lebih baik karena lebih sering berbunyi || Peringatan palsu tidak merugikan || 21 − 3 = 18.
+C Memilih Penerima Pesan | Sistem banjir mengirim pesan kepada beberapa penerima. Rancangannya ditulis pada tabel berikut. Pada uji coba malam hari, pesan tidak dibaca siapa pun selama 25 menit. | Penerima;Keadaan malam hari / Grup besar 300 warga;banyak yang mematikan bunyi / Kepala dusun;ponsel di samping tempat tidur / Penjaga malam;terjaga
+P Penerima utama yang paling tepat pada malam hari adalah … || penjaga malam || grup besar || tidak ada || penjual sensor || Ia terjaga dan dapat membunyikan sirene.
+G Tentukan Benar atau Salah. || Pesan sebaiknya memiliki lebih dari satu jalan, misalnya sirene =B ;; Mengirim ke grup besar menjamin pesan dibaca =S || Banyak anggota mematikan bunyinya.
+C Laporan Proyek kepada Camat | Tim menyusun laporan proyek IoT dalam satu halaman. Hasilnya ditulis pada tabel berikut. Camat akan memutuskan apakah sistem dipasang di empat desa lain. | Hal;Hasil / Waktu bersiap warga;35 menit / Peringatan palsu dalam enam minggu;1 / Biaya satu desa;Rp1,5 juta / Batas;belum diuji pada musim hujan penuh
+P Biaya untuk empat desa lain adalah … || Rp6 juta || Rp1,5 juta || Rp7,5 juta || Rp4 juta || 4 × 1,5 juta.
+K Bagian yang membuat laporan ini jujur dan berguna adalah … || *batas pengujian disebut || *manfaatnya diukur || *biayanya jelas || peringatan palsu disembunyikan || istilah teknis dipakai tanpa penjelasan || Pengambil keputusan mengetahui manfaat dan risikonya.
+## rem-uts-1
+C Menebak Pembeli Hari Kamis | Kantin mencatat pembeli selama tiga hari seperti pada tabel berikut. Petugas memakai rata-ratanya untuk memperkirakan pembeli hari Kamis dan menyiapkan makanan. | Hari;Pembeli / Senin;90 / Selasa;96 / Rabu;93
+P Perkiraan pembeli hari Kamis adalah … || 93 || 279 || 96 || 90 || 279 : 3.
+K Pernyataan yang benar adalah … || *Jumlah sebenarnya dapat berbeda || *Rentang 88 sampai 98 lebih jujur daripada satu angka || *Hasilnya perlu dicatat || Perkiraan pasti tepat || Data tidak diperlukan || Perkiraan harus diperiksa.
+C Poster Buang Sampah | Panitia mengamati 60 murid yang melihat poster ajakan membuang sampah. Hasilnya ditulis pada tabel berikut. Tujuannya agar murid membuang sampah pada tempatnya. | Tindakan;Banyak murid / Membuang pada tempatnya;45 / Tidak membuang pada tempatnya;15
+P Persentase murid yang melakukan ajakan adalah … || 75% || 45% || 25% || 60% || 45/60.
+G Tentukan Benar atau Salah. || Keadaan sebelum poster dipasang perlu diketahui juga =B ;; Banyak suka lebih penting daripada tindakan =S || Tujuannya adalah tindakan.
+C Pesan yang Jelas | Tiga murid meminta lapangan diperbaiki. Pesannya ditulis pada tabel berikut. Kepala sekolah hanya sempat membaca satu kalimat dari setiap murid. Ia akan menindaklanjuti satu pesan hari ini. | Murid;Pesan / Lia;“Tolonglah, Pak.” / Mika;“Ring basket patah sejak 3 Mei, mohon diperbaiki sebelum lomba 20 Mei.” / Nana;“Lapangannya jelek.”
+P Pesan yang paling jelas ditulis oleh … || Mika || Lia || Nana || semuanya || Menyebut masalah, permintaan, dan waktu.
+K Bukti yang dapat ditambahkan adalah … || *foto ring yang patah || *jumlah murid yang memakai lapangan || *perkiraan biaya || ejekan kepada petugas || cerita yang dibuat-buat || Bukti memperkuat permintaan.
+C Judul Berita Dinding | Hasil pengamatan menunjukkan 9 dari 10 murid puas dengan perpustakaan baru. Dua judul ditulis pada tabel berikut. Pengurus majalah dinding memilih yang sesuai data. | Kode;Judul / 1;“Semua Murid Puas” / 2;“Sembilan dari Sepuluh Murid Puas”
+P Judul yang sesuai data adalah nomor … || 2 || 1 || keduanya || tidak ada || Satu murid tidak puas.
+G Tentukan Benar atau Salah. || Pendapat satu murid yang tidak puas juga berguna =B ;; Judul boleh dilebihkan agar menarik =S || Judul harus benar.
+## rem-uas-1
+C Foto untuk Aplikasi Kelas | Tim menyiapkan lima foto untuk aplikasi kelas. Setiap foto dikecilkan seperti pada tabel berikut agar cepat terbuka di ponsel lama. Beberapa teman memakai ponsel berusia enam tahun. | Hal;Sebelum;Sesudah / Ukuran satu foto (megabyte);4;0,4 / Banyak foto;5;5
+P Jumlah ukuran setelah dikecilkan adalah … megabyte. || 2 || 20 || 0,4 || 5,4 || 5 × 0,4.
+K Pernyataan yang benar adalah … || *Ukurannya menjadi sepersepuluh || *Aplikasi lebih cepat terbuka || *Setiap foto tetap memerlukan keterangan || Foto makin berat || Jumlah fotonya berkurang || 0,4 dari 4.
+C Alarm Pintu Gudang | Sensor pintu gudang mengirim tanda ketika pintu terbuka lebih dari lima menit. Catatannya ditulis pada tabel berikut. Penjaga menerima pesan di ponselnya. | Pukul;Lama pintu terbuka (menit) / 09.00;2 / 13.00;8 / 17.00;4
+P Pesan dikirim pada kejadian pukul … || 13.00 || 09.00 || 17.00 || semuanya || Delapan menit melebihi batas.
+G Tentukan Benar atau Salah. || Lima menit adalah ambangnya =B ;; Penjaga tidak perlu memeriksa gudang =S || Pesan harus diikuti tindakan.
+C Data Setiap Setengah Jam | Sensor cahaya di taman mengirim data setiap 30 menit. Banyak data untuk beberapa waktu ditulis pada tabel berikut, dan satu jumlah belum dihitung. Datanya dipakai menyalakan lampu. | Lama;Banyak data / 1 jam;2 / 6 jam;12 / 24 jam;…
+P Banyak data dalam 24 jam adalah … || 48 || 24 || 30 || 720 || 24 × 2.
+K Bagian yang termasuk sistem itu adalah … || *sensor || *jaringan || *aplikasi penerima data || pagar taman || bangku taman || Data dibaca, dikirim, lalu ditampilkan.
+C Peringatan yang Benar dan Palsu | Alarm asap di asrama berbunyi enam kali. Keadaannya ditulis pada tabel berikut. Penghuni mulai mengabaikan bunyinya, dan pengurus ingin memperbaikinya. | Keadaan;Banyak bunyi / Ada asap berbahaya;1 / Uap air mandi;5
+P Banyak peringatan palsu adalah … || 5 || 1 || 6 || 4 || Disebabkan uap air mandi.
+G Tentukan Benar atau Salah. || Memindahkan alarm menjauh dari kamar mandi dapat mengurangi peringatan palsu =B ;; Alarm sebaiknya dilepas saja =S || Bahaya sungguhan harus tetap diketahui.
+## enr-1
+C Dua Cara Meramal | Tim membandingkan dua cara meramal kebutuhan beras asrama selama empat minggu. Selisihnya terhadap kenyataan ditulis pada tabel berikut dalam kilogram. Tanda minus berarti ramalan terlalu kecil. | Minggu;Cara 1;Cara 2 / 1;−6;+3 / 2;+6;+4 / 3;−8;+3 / 4;+8;+4
+P Rata-rata selisih mutlak cara 1 adalah … kg. || 7 || 0 || 3,5 || 28 || (6 + 6 + 8 + 8)/4.
+K Pernyataan yang benar adalah … || *Rata-rata biasa cara 1 bernilai nol dan menipu || *Rata-rata selisih mutlak cara 2 adalah 3,5 kg || *Cara 2 cenderung meramal terlalu banyak || Cara 1 lebih tepat karena rata-ratanya nol || Cara 2 selalu terlalu kecil || Selisih mutlak tidak saling menghapus.
+C Kepercayaan Warga terhadap Sirene | Tim menghitung berapa warga yang keluar rumah setiap kali sirene berbunyi. Datanya ditulis pada tabel berikut. Bunyi pertama sampai keempat palsu, dan bunyi kelima benar. | Bunyi ke-;Warga yang keluar dari 200 / 1;180 / 2;140 / 3;90 / 4;50 / 5;40
+P Persentase warga yang keluar pada bahaya sebenarnya adalah … || 20% || 40% || 90% || 25% || 40/200.
+G Tentukan Benar atau Salah. || Peringatan palsu mengurangi keselamatan pada bahaya berikutnya =B ;; Warga yang tidak keluar sepenuhnya bersalah =S || Sistemnya membuat mereka kehilangan kepercayaan.

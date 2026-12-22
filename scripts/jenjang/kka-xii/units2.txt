@@ -1,0 +1,258 @@
+## 7
+meta: sem=2 | el=1 | emoji=🌐 | model=Discovery | mode=read | tp=F.1.4
+title: Konsep Teknologi Mahadata
+desc: Menjelaskan ciri mahadata, cara mengolahnya bersama-sama, dan batas maknanya.
+tt: Kasus – sejuta ketukan kartu bus
+mt: Kota yang Berbicara Lewat Kartu
+text: Setiap hari penumpang bus kota contoh mengetukkan kartu 1,2 juta kali. Setiap ketukan mencatat halte, waktu, dan nomor bus. Jika satu orang membaca satu ketukan setiap detik tanpa tidur, ia memerlukan hampir 14 hari untuk membaca data satu hari.¶Data seperti ini disebut mahadata. Cirinya bukan hanya banyak. [[Volume]] menunjukkan jumlahnya yang besar. [[Kecepatan]] menunjukkan data yang terus mengalir. [[Keragaman]] menunjukkan bentuk yang berbeda: angka ketukan, foto kamera, laporan sopir, dan keluhan penumpang. Dua ciri lain adalah kebenaran dan nilai gunanya.¶Satu komputer memerlukan 10 jam untuk mengolahnya. Kota memakai cara gotong royong: data dibagi kepada 20 komputer, setiap komputer menghitung bagiannya, lalu hasilnya digabungkan. Waktunya menjadi sekitar 30 menit. Cara ini disebut [[pemrosesan terdistribusi]].¶Pola pun muncul. Halte Pasar penuh pukul 05.00, padahal bus pertama datang pukul 06.00. Jadwal diubah, dan pedagang tidak lagi menunggu dalam gelap.¶Namun kartu hanya bercerita tentang orang yang naik bus. Warga yang berjalan kaki karena tidak ada halte tidak pernah tercatat. Data yang sangat besar pun dapat melewatkan orang yang paling membutuhkan.
+focus: Volume = besarnya jumlah data ;; Keragaman = perbedaan bentuk dan sumber data ;; Pemrosesan terdistribusi = membagi pengolahan data kepada banyak komputer lalu menggabungkan hasilnya
+fex: 1,2 juta ketukan setiap hari ;; Angka, foto, laporan, dan keluhan ;; 20 komputer menghitung bersama
+quiz: Dengan pembagian kerja yang sempurna, tugas 10 jam oleh 20 komputer selesai dalam … || 30 menit || 2 jam || 200 jam || 20 menit || 600 menit : 20.
+quiz: Data berupa angka, foto, dan suara menunjukkan ciri … || keragaman || volume || kecepatan || nilai || Bentuknya berbeda-beda.
+quiz: Data yang mengalir setiap detik menunjukkan ciri … || kecepatan || keragaman || kebenaran || warna || Datangnya terus-menerus.
+quiz: Orang yang tidak terlihat dalam data kartu bus adalah … || warga yang berjalan kaki || pedagang yang naik bus || penumpang halte Pasar || pelajar pemegang kartu || Mereka tidak mengetukkan kartu.
+quiz: Data sangat besar belum tentu mewakili semua orang karena … || cara mengumpulkannya dapat melewatkan kelompok tertentu || angkanya sulit dibaca || komputernya banyak || warnanya berbeda || Besar tidak sama dengan lengkap.
+task: Perkirakan banyak data yang kamu hasilkan dalam sehari: pesan, foto, dan lokasi. Kalikan dengan jumlah murid di sekolah.
+disc: Kota ingin menjual data perjalanan yang sudah tanpa nama. Apakah itu cukup aman?
+pem: Sejuta ketukan setiap hari. Bagaimana menemukan satu pola yang berguna? || Bus kota dan aliran data || sky(#e6f3ff,#ffffff) + ground(180,#cfd9e4) + txt(95,168,"🚌",60) + txt(210,164,"💳",44) + person(325,197,.85,#7c3aed) + txt(200,40,"apa kata sejuta kartu?",20,#14306e) + txt(150,88,"1,2 juta setiap hari",15,#b91c1c) + txt(200,221,"volume · kecepatan · keragaman · nilai",12,#14306e)
+lead: Mahadata berguna jika pertanyaannya jelas dan orang yang tidak tercatat ikut dipikirkan.
+sec: Lima ciri mahadata || Volume, kecepatan, keragaman, kebenaran, dan nilai. || banyak · cepat · beragam · benar · berguna
+sec: Bekerja bersama || Data dibagi, diolah serentak, lalu digabungkan. || bagi → hitung → gabung
+sec: Data terstruktur dan tidak || Tabel mudah dihitung, sedangkan foto dan teks harus diolah dahulu. || kartu bus ↔ keluhan penumpang
+sec: Dari data ke nilai || Mulai dari pertanyaan, bukan dari tumpukan data. || kapan halte Pasar penuh?
+sec: Yang tidak tercatat || Cari kelompok yang tidak muncul dalam data dan dengarkan mereka langsung. || pejalan kaki tanpa halte
+lkpd: Gotong Royong Data || 80 menit || Hitung 400 kartu warna bersama-sama dengan cara bagi, hitung, dan gabung. Bandingkan waktunya dengan satu orang. ;; Tabel percobaan: || Pemrosesan bersama || Banyak orang;Waktu menghitung;Waktu menggabung;Jumlah waktu / 1;…;…;… / 4;…;…;… / 8;…;…;… / Kelompok yang tidak tercatat;…;…;…
+proj: Jejak Data Sekolah || Kelompok (3–4 orang) || Data apa saja yang dihasilkan sekolah setiap hari, dan siapa yang tidak tercatat? || Peta sumber data dengan lima ciri dan usulan pemakaian yang aman. || Daftar semua sumber data sekolah. ;; Perkirakan volume dan kecepatannya. ;; Golongkan bentuk datanya. ;; Temukan kelompok yang tidak tercatat. ;; Usulkan satu pertanyaan yang berguna. || “Besar datanya, jelas pertanyaannya.”
+game: Roket Sejuta Data || 🌐 || rocket || Bagi pekerjaan dan kenali ciri data agar mesinmu cukup cepat. || Ciri mahadata ;; Bagi dan gabung ;; Membaca batas data
+g1: Satu juta catatan sehari menunjukkan … || volume || keragaman || warna
+g1: Data tiba setiap detik menunjukkan … || kecepatan || kebenaran || volume kecil
+g1: Gabungan video, teks, dan angka menunjukkan … || keragaman || kecepatan || latensi
+g1: Data yang penuh kesalahan lemah pada … || kebenaran || volume || kecepatan
+g1: Data yang membantu keputusan memiliki … || nilai || hiasan || sandi
+g2: 60 menit kerja dibagi 6 komputer menjadi … || 10 menit || 66 menit || 360 menit
+g2: 1.000 kartu dibagi 5 orang, setiap orang memperoleh … || 200 || 5.000 || 995
+g2: Hasil bagian 12, 15, dan 13 digabung menjadi … || 40 || 15 || 27
+g2: Menambah komputer tidak selalu mempercepat karena … || ada waktu untuk membagi dan menggabung || komputernya berwarna || datanya hilang
+g2: Jika satu komputer rusak, bagiannya … || dikerjakan komputer lain || dilupakan || dikarang
+g3: Survei hanya lewat aplikasi melewatkan … || warga tanpa ponsel || pengguna aplikasi || pembuat aplikasi
+g3: Data tanpa nama masih dapat berbahaya jika … || polanya dapat dikenali || terlalu pendek || berwarna biru
+g3: Langkah pertama mengolah mahadata adalah … || menentukan pertanyaan || membeli komputer || membuat logo
+g3: Banyak data yang salah menghasilkan … || kesimpulan yang salah || kesimpulan pasti benar || data baru
+g3: Pola baru dari mahadata sebaiknya … || diperiksa di lapangan || langsung dipercaya || dirahasiakan dari warga
+info: Mahadata || 📦:Volume:sangat banyak ;; ⚡:Cepat:terus mengalir ;; 🎨:Beragam:banyak bentuk ;; 💎:Nilai:menjawab pertanyaan || Banyak, cepat, beragam, dan harus berguna
+flow: Bagi, Hitung, Gabung || io:Input: pertanyaan dan data sangat besar ;; p:Bagi data menjadi beberapa bagian ;; p:Hitung setiap bagian serentak ;; d:Apakah semua bagian sudah selesai?|Kerjakan ulang bagian yang gagal ;; p:Gabungkan hasil dan periksa kelompok yang tidak tercatat ;; io:Output: jawaban atas pertanyaan
+## 8
+meta: sem=2 | el=1 | emoji=🔎 | model=PBL | mode=read | tp=F.1.5
+title: Memanfaatkan Mahadata
+desc: Mengolah gabungan data dari berbagai sumber menjadi temuan dan keputusan yang aman.
+tt: Kasus – demam berdarah setelah hujan
+mt: Empat Minggu Lebih Awal
+text: Puskesmas contoh selalu terlambat. Pengasapan dilakukan setelah banyak orang sakit. Murid bertanya: dapatkah lonjakan demam berdarah diketahui lebih awal?¶Mereka meminta tiga data tanpa nama: jumlah kasus setiap minggu dari 30 puskesmas, curah hujan, dan laporan jentik dari kader. Tanggalnya ditulis dengan cara berbeda, dan nama desa memiliki tiga ejaan. Menyatukan data dari berbagai sumber dengan kunci yang sama disebut [[penggabungan data]].¶Satu angka tampak aneh: 480 kasus dalam satu minggu di satu desa kecil. Setelah ditelusuri, petugas salah mengetik 48. Nilai yang jauh berbeda dari yang lain disebut [[pencilan]]. Pencilan tidak langsung dibuang. Mungkin ia kesalahan, mungkin justru tanda bahaya.¶Setelah data bersih, mereka membuat grafik. Mengubah data menjadi gambar agar polanya terlihat disebut [[visualisasi]]. Pada grafik itu, kasus naik sekitar empat minggu setelah hujan lebat. Ketika jentik juga tinggi, kasus melonjak dari 12 menjadi 48 dalam sebulan.¶Kini pesan dikirim empat minggu lebih awal: “Kuras bak mandi minggu ini.” Desa dengan kurang dari lima kasus tidak ditampilkan namanya, karena orangnya mudah dikenali.
+focus: Penggabungan data = menyatukan data dari beberapa sumber dengan kunci yang sama ;; Pencilan = nilai yang jauh berbeda dari nilai lainnya ;; Visualisasi = penyajian data dalam bentuk gambar agar polanya terlihat
+fex: Kasus, hujan, dan jentik disatukan menurut desa dan minggu ;; 480 kasus di desa kecil ;; Grafik hujan dan kasus pada garis waktu yang sama
+quiz: Kasus naik dari 12 menjadi 48 berarti menjadi … kali semula. || 4 || 36 || 3 || 60 || 48 : 12.
+quiz: Tindakan pertama terhadap nilai 480 adalah … || menelusuri asalnya || langsung membuangnya || membiarkannya || mengalikan dua || Dapat berupa kesalahan atau bahaya.
+quiz: Kunci yang menghubungkan ketiga data itu adalah … || desa dan minggu || nama pasien || warna grafik || nomor telepon kader || Ada pada semua sumber.
+quiz: Desa dengan sedikit kasus tidak ditampilkan untuk … || melindungi orang yang mudah dikenali || menghemat tinta || menyembunyikan bahaya dari petugas || membuat grafik rapi || Data kesehatan harus dijaga.
+quiz: Temuan “hujan mendahului kasus” belum membuktikan sebab-akibat sendirian karena … || hal lain seperti jentik juga berperan || grafiknya terlalu kecil || hujan tidak dapat diukur || datanya hanya angka || Hubungan perlu dijelaskan dan diperiksa.
+task: Gabungkan dua data sederhana, misalnya cuaca dan banyak murid yang terlambat selama dua minggu. Gambarkan polanya.
+disc: Peta kasus penyakit membantu warga waspada, tetapi dapat membuat satu desa dijauhi. Bagaimana menyajikannya?
+pem: Kasus melonjak empat minggu setelah hujan lebat. Bagaimana kamu mengetahuinya sebelum terlambat? || Hujan, nyamuk, dan grafik || sky(#e2eef3,#ffffff) + ground(180,#ccdcd5) + txt(75,160,"🌧️",48) + txt(150,166,"🦟",40) + txt(230,166,"📈",50) + person(335,197,.85,#0f766e) + txt(200,40,"bisakah lebih awal?",20,#14306e) + txt(160,88,"hujan → 4 minggu → kasus",15,#b91c1c) + txt(200,221,"gabung · bersihkan · gambar · putuskan",12,#14532d)
+lead: Nilai mahadata muncul ketika data yang terpisah saling bercerita.
+sec: Bertanya dan mengumpulkan || Tulis pertanyaannya, lalu ambil data secukupnya dengan izin. || dapatkah lonjakan diketahui lebih awal?
+sec: Membersihkan dan menggabungkan || Samakan ejaan, tanggal, dan satuan sebelum digabung dengan kunci. || desa + minggu
+sec: Memeriksa pencilan || Telusuri nilai aneh sebelum memutuskan. || 480 atau 48?
+sec: Melihat pola || Pilih grafik yang sesuai dan bandingkan garis waktunya. || hujan mendahului kasus
+sec: Memutuskan dengan aman || Terjemahkan temuan menjadi tindakan dan lindungi kelompok kecil. || pesan 4 minggu lebih awal
+lkpd: Dari Tiga Data ke Satu Keputusan || 80 menit || Gabungkan tiga tabel kecil, temukan pencilan, dan tarik satu keputusan. ;; Tabel kerja: || Kerja mahadata || Langkah;Temuan;Keputusan / Menyamakan ejaan dan tanggal;…;… / Menggabungkan dengan kunci;…;… / Memeriksa pencilan;…;… / Menggambar pola;…;… / Melindungi data pribadi;…;…
+proj: Data yang Menolong || Kelompok (4–5 orang) || Dua atau tiga data apa di sekitar kita yang dapat digabung untuk mencegah masalah? || Data gabungan yang bersih, grafik, dan usulan tindakan. || Tentukan pertanyaan dan pemilik datanya. ;; Kumpulkan data terbuka atau tanpa nama. ;; Bersihkan dan gabungkan. ;; Buat grafik dan periksa pencilannya. ;; Sampaikan tindakan beserta batasnya. || “Data bergabung, bahaya terlihat.”
+game: Detektif Mahadata || 🔎 || escape || Gabungkan petunjuk, singkirkan kesalahan, dan temukan polanya. || Menggabungkan data ;; Pencilan dan pola ;; Memutuskan dengan aman
+g1: “Desa Jaya”, “Ds. Jaya”, dan “desa jaya” sebaiknya … || disamakan || dihitung sebagai tiga desa || dihapus
+g1: Data suhu dalam °C dan °F harus … || disamakan satuannya || langsung dijumlahkan || diabaikan
+g1: Menggabungkan nilai dan kehadiran murid memakai … || nomor induk || tinggi badan || warna tas
+g1: Baris yang tercatat dua kali harus … || dihapus salah satunya || dihitung dua kali || dikalikan
+g1: Tanggal 03/04 membingungkan karena … || urutan hari dan bulan tidak jelas || angkanya kecil || tidak ada warna
+g2: Data 5, 6, 5, 70, 6 memiliki pencilan … || 70 || 5 || 6
+g2: Pencilan yang ternyata benar sebaiknya … || dilaporkan sebagai temuan || dihapus || diganti rata-rata
+g2: Perubahan selama setahun paling cocok ditampilkan dengan … || grafik garis || gambar tunggal || daftar nama
+g2: Perbandingan lima desa paling cocok ditampilkan dengan … || grafik batang || peta harta || paragraf panjang
+g2: Dua garis naik bersama berarti … || berhubungan, belum tentu sebab-akibat || pasti sebab-akibat || tidak ada artinya
+g3: Data pasien dibagikan kepada murid dalam bentuk … || tanpa nama dan dikelompokkan || lengkap dengan alamat || foto kartu identitas
+g3: Kelompok berisi 2 orang sebaiknya … || tidak ditampilkan terpisah || disebut namanya || difoto
+g3: Temuan disampaikan kepada … || pihak yang dapat bertindak || pesaing || tidak seorang pun
+g3: Setelah tindakan dilakukan, data harus … || dipantau lagi || dihapus || dilupakan
+g3: Pola tahun lalu untuk tahun ini harus … || diperiksa lagi || dianggap pasti || dibuang
+info: Memakai Mahadata || 🧹:Bersih:samakan dahulu ;; 🔗:Gabung:dengan kunci ;; 👁️:Lihat:pola dan pencilan ;; 🛡️:Lindungi:orang di baliknya || Gabungkan, lihat, lalu bertindak
+flow: Mengolah Gabungan Data || io:Input: pertanyaan dan beberapa sumber data ;; p:Samakan ejaan, tanggal, dan satuan ;; p:Gabungkan dengan kunci yang sama ;; d:Apakah pencilannya sudah ditelusuri?|Tanyakan kepada pemilik data ;; p:Gambarkan pola dan lindungi kelompok kecil ;; io:Output: tindakan yang lebih awal
+## 9
+meta: sem=2 | el=3 | emoji=🏪 | model=PBL | mode=read | tp=F.3.1
+title: Dampak KA terhadap Ekonomi dan Bidang Lain
+desc: Menimbang manfaat dan kerugian KA bagi usaha, pertanian, kesehatan, pendidikan, dan seni.
+tt: Kasus – motif tenun yang ditiru
+mt: Tiga Hari Menenun, Tiga Detik Meniru
+text: Mama Rosa memerlukan tiga hari untuk merancang satu motif tenun. Anaknya memakai KA untuk menulis keterangan produk dalam bahasa Inggris dan membalas pesan pembeli. Pesanan naik dari 8 menjadi 20 kain sebulan. KA tampak seperti berkah.¶Dua bulan kemudian muncul kain cetak murah dengan motif yang sangat mirip. Seseorang memasukkan foto kain Mama Rosa ke alat pembuat gambar dan menghasilkan ratusan tiruan dalam sekejap. Alat yang sama menolong dan melukai.¶Begitulah dampak KA pada ekonomi. Hasil yang lebih banyak dari tenaga dan waktu yang sama disebut [[produktivitas]]. Petani memakai foto daun untuk mengenali hama. Dokter dibantu membaca foto paru. Guru lebih cepat menyiapkan latihan. Namun manfaatnya tidak tersebar rata.¶Usaha besar memiliki data, modal, dan komputer. Usaha kecil sering hanya menjadi pemakai. Jika segelintir perusahaan menguasai alatnya, mereka dapat menentukan harga. Perbedaan kesempatan memakai teknologi disebut [[kesenjangan digital]].¶Kelompok tenun itu lalu mendaftarkan motifnya, mencantumkan nama penenun, dan menjual cerita di balik kainnya. Perlindungan atas karya disebut [[hak kekayaan intelektual]]. Pembeli kini tahu mana yang ditenun tangan, dan bersedia membayar lebih.
+focus: Produktivitas = banyaknya hasil dari tenaga, waktu, atau biaya tertentu ;; Kesenjangan digital = perbedaan kesempatan memakai dan memperoleh manfaat teknologi ;; Hak kekayaan intelektual = perlindungan hukum atas karya dan temuan
+fex: Pesanan naik dari 8 menjadi 20 kain ;; Usaha besar memiliki data dan komputer, usaha kecil tidak ;; Pendaftaran motif tenun
+quiz: Pesanan naik dari 8 menjadi 20 kain, yaitu bertambah … || 150% || 12% || 250% || 60% || 12/8.
+quiz: Kain tiruan merugikan penenun terutama karena … || karyanya dipakai tanpa izin dan harganya dijatuhkan || warnanya lebih terang || kainnya lebih berat || pembelinya bertambah || Usaha merancang tidak dihargai.
+quiz: Contoh KA dalam pertanian adalah … || mengenali hama dari foto daun || menulis lagu || menilai esai || memilih film || Membantu petani bertindak lebih cepat.
+quiz: Kesenjangan digital terlihat ketika … || desa tanpa internet tidak dapat memakai alatnya || semua orang memiliki alat sama || harga beras tetap || cuaca berubah || Kesempatannya tidak sama.
+quiz: Tindakan yang melindungi penenun adalah … || mendaftarkan motif dan mencantumkan nama pembuat || menyembunyikan kain dari pembeli || melarang semua teknologi || menurunkan harga sampai rugi || Karya diakui dan dilindungi.
+task: Wawancarai satu pelaku usaha kecil. Tanyakan satu pekerjaan yang dapat dibantu KA dan satu yang ia khawatirkan.
+disc: Haruskah pembuat alat KA membayar seniman yang karyanya dipakai sebagai data latih?
+pem: Tiga hari menenun, tiga detik ditiru. Apakah KA menolong atau merugikan Mama Rosa? || Penenun, kain, dan mesin || sky(#fff1ec,#ffffff) + ground(180,#efd4c8) + person(75,197,.85,#be185d) + txt(190,166,"🧵",50) + txt(310,168,"🤖",56) + txt(200,40,"berkah atau ancaman?",20,#14306e) + txt(200,88,"3 hari ↔ 3 detik",15,#b91c1c) + txt(200,221,"manfaat · kerugian · kesempatan · hak",12,#7c2d12)
+lead: Dampak KA bergantung pada siapa yang memegang alat, data, dan haknya.
+sec: Manfaat bagi usaha || KA mempercepat pelayanan, penulisan, dan perkiraan persediaan. || 8 → 20 kain sebulan
+sec: Dampak pada berbagai bidang || Pertanian, kesehatan, pendidikan, dan seni memperoleh bantuan sekaligus risiko. || hama · foto paru · latihan · motif
+sec: Siapa yang menikmati || Periksa pembagian manfaat antara usaha besar, usaha kecil, dan pekerja. || data + modal + komputer
+sec: Melindungi karya || Catat pembuat, daftarkan karya, dan minta izin sebelum memakai. || nama penenun pada setiap kain
+sec: Kebijakan yang adil || Pelatihan, internet terjangkau, dan aturan persaingan memperluas manfaat. || kesempatan untuk semua
+lkpd: Timbangan Dampak || 80 menit || Pilih satu bidang di daerahmu. Timbang manfaat dan kerugian KA bagi tiga pihak. ;; Tabel timbangan: || Timbangan dampak || Pihak;Manfaat;Kerugian;Usulan / Pihak 1;…;…;… / Pihak 2;…;…;… / Pihak 3;…;…;… / Kesimpulan;…;…;…
+proj: KA untuk Usaha Tetangga || Kelompok (3–4 orang) || Bagaimana KA membantu satu usaha kecil tanpa mengambil haknya? || Contoh bantuan nyata, hitungan manfaat, dan aturan pemakaian. || Pilih usaha dan dengarkan kebutuhannya. ;; Coba satu bantuan KA bersama pemiliknya. ;; Ukur waktu atau penjualan sebelum dan sesudah. ;; Catat risiko dan izinnya. ;; Susun panduan satu halaman. || “Alatnya baru, haknya tetap.”
+game: Duel Timbangan || 🏪 || duel || Adu cepat menimbang manfaat, kerugian, dan hak dalam kasus KA. || Bidang dan dampak ;; Menghitung manfaat ;; Hak dan keadilan
+g1: KA membaca foto paru membantu bidang … || kesehatan || perikanan || olahraga
+g1: KA meramal panen membantu bidang … || pertanian || perbankan || perfilman
+g1: Chatbot yang menjawab pembeli membantu bidang … || perdagangan || pertambangan || astronomi
+g1: Gambar tiruan motif merugikan bidang … || seni dan kerajinan || pelayaran || peternakan
+g1: Latihan soal yang disesuaikan membantu bidang … || pendidikan || perhutanan || pertahanan
+g2: 10 pesanan menjadi 15 berarti naik … || 50% || 5% || 15%
+g2: Menulis keterangan 20 menit menjadi 5 menit berarti hemat … || 75% || 25% || 15%
+g2: Hasil 40 kain oleh 8 orang berarti setiap orang … || 5 || 32 || 48
+g2: Biaya aplikasi Rp50.000, tambahan untung Rp200.000. Manfaat bersihnya … || Rp150.000 || Rp250.000 || Rp200.000
+g2: 3 dari 12 desa belum memiliki internet, yaitu … || 25% || 3% || 75%
+g3: Memakai motif orang lain memerlukan … || izin || kecepatan || printer
+g3: Satu perusahaan menguasai semua alat. Risikonya adalah … || harga ditentukan sepihak || semua gratis || pesaing bertambah
+g3: Desa tanpa internet memerlukan … || akses dan pelatihan || ejekan || larangan
+g3: Kain buatan mesin dijual sebagai tenun tangan. Itu … || menipu pembeli || biasa saja || menguntungkan penenun
+g3: Pemakaian KA untuk iklan sebaiknya … || jujur tentang produknya || melebih-lebihkan || menyalin pesaing
+info: Dampak KA || 📈:Hasil:lebih produktif ;; ⚖️:Sebaran:siapa menikmati ;; ©️:Hak:karya dilindungi ;; 🌉:Akses:tutup kesenjangan || Manfaat besar perlu dibagi adil
+flow: Menimbang Pemakaian KA || io:Input: rencana memakai KA dalam usaha ;; p:Hitung manfaat dan biayanya ;; p:Daftar pihak yang terbantu dan dirugikan ;; d:Apakah hak dan izin semua pihak sudah terpenuhi?|Minta izin atau ubah rencana ;; p:Terapkan dalam skala kecil dan ukur ;; io:Output: pemakaian yang menguntungkan dan adil
+## 10
+meta: sem=2 | el=3 | emoji=🔦 | model=Discovery | mode=read | tp=F.3.2
+title: Transparansi, Keterjelasan, dan Keberlanjutan KA
+desc: Menilai apakah sistem KA terbuka, dapat dijelaskan, dan hemat sumber daya.
+tt: Kasus – model yang membaca huruf, bukan paru-paru
+mt: Benar karena Alasan yang Salah
+text: Sebuah model contoh menebak penyakit paru dari foto dengan ketepatan 94%. Semua orang kagum. Di rumah sakit lain ketepatannya turun menjadi 61%. Mengapa?¶Tim membuat peta yang menunjukkan bagian foto yang paling memengaruhi tebakan. Yang menyala bukan paru-paru, melainkan huruf kecil di sudut foto. Rumah sakit pertama menandai pasien gawat dengan huruf itu. Model menjawab benar karena alasan yang salah.¶Kemampuan menerangkan alasan sebuah keputusan disebut [[keterjelasan]]. Bedakan dengan [[transparansi]], yaitu keterbukaan tentang data, cara kerja, tujuan, dan pemilik sistem. Dokter memerlukan alasan untuk satu pasien. Masyarakat memerlukan keterbukaan tentang seluruh sistem.¶Ada persoalan ketiga yang jarang terlihat. Melatih dan menjalankan model besar memerlukan listrik dan air pendingin. Tim membandingkan dua model: yang besar memakai 500 kWh dan tepat 92%, yang kecil memakai 20 kWh dan tepat 91%. Untuk tugas itu, model kecil lebih bijak. Memenuhi kebutuhan sekarang tanpa merusak bagian generasi berikutnya disebut [[keberlanjutan]].¶Model diperbaiki. Hurufnya ditutup, datanya ditambah dari lima rumah sakit, dan setiap hasil disertai peta alasan. Ketepatannya 88% di semua tempat. Angkanya lebih rendah, tetapi kini dapat dipercaya.
+focus: Transparansi = keterbukaan tentang data, tujuan, cara kerja, dan pemilik sistem ;; Keterjelasan = kemampuan menerangkan alasan sebuah hasil ;; Keberlanjutan = memenuhi kebutuhan sekarang tanpa merusak bagian generasi berikutnya
+fex: Laporan sumber data dan pemilik model ;; Peta bagian foto yang memengaruhi tebakan ;; Memilih model 20 kWh untuk tugas yang sama
+quiz: Listrik model kecil dibandingkan model besar adalah … || 4% || 20% || 25% || 96% || 20/500.
+quiz: Ketepatan turun di rumah sakit lain karena … || huruf penanda tidak ada di sana || pasiennya lebih sehat || fotonya lebih besar || dokternya lebih sedikit || Model belajar dari penanda, bukan penyakit.
+quiz: Peta bagian foto yang memengaruhi tebakan mendukung … || keterjelasan || keberlanjutan || kecepatan || kerahasiaan || Menunjukkan alasan hasilnya.
+quiz: Mengumumkan asal data latih mendukung … || transparansi || keterjelasan satu hasil || penghematan listrik || penyandian || Masyarakat mengetahui sistemnya.
+quiz: Model 88% di semua tempat lebih baik daripada 94% di satu tempat karena … || dapat dipercaya pada keadaan nyata || angkanya lebih kecil || lebih mahal || lebih rumit || Pasien datang dari berbagai tempat.
+task: Pilih satu layanan KA. Cari keterangan tentang data, tujuan, dan pemiliknya. Beri nilai keterbukaannya 1 sampai 5.
+disc: Apakah kamu bersedia menerima keputusan yang tepat tetapi tidak dapat dijelaskan?
+pem: Modelnya benar 94%. Mengapa dokter tetap tidak mau memakainya? || Foto paru dengan senter dan dokter || sky(#eaf7f4,#ffffff) + ground(180,#cfe3dd) + txt(90,166,"🩻",56) + txt(205,166,"🔦",48) + person(325,197,.85,#0f766e) + txt(200,40,"benar, tetapi kenapa?",20,#14306e) + txt(150,88,"94% → 61%",16,#b91c1c) + txt(200,221,"terbuka · dapat dijelaskan · hemat",13,#14532d)
+lead: Ketepatan saja tidak cukup. Kita berhak tahu alasan dan biayanya.
+sec: Transparansi || Tanyakan data, tujuan, pemilik, dan batas sistem. || siapa, dari mana, untuk apa
+sec: Keterjelasan || Minta alasan setiap hasil penting dengan bahasa yang dimengerti. || “karena bagian ini …”
+sec: Memeriksa alasan yang salah || Tutup atau ubah satu bagian masukan, lalu lihat apakah hasilnya berubah. || huruf ditutup → tebakan berubah
+sec: Keberlanjutan || Pilih model secukupnya, pakai ulang model, dan hitung listriknya. || 20 kWh cukup, 500 kWh berlebih
+sec: Menimbang ketiganya || Untuk keputusan besar, pilih yang dapat dijelaskan walaupun sedikit kurang tepat. || 88% di semua tempat
+lkpd: Senter untuk KA || 80 menit || Periksa satu model atau aturan keputusan. Cari alasannya dengan mengubah satu masukan setiap kali. ;; Tabel pemeriksaan: || Pemeriksaan alasan || Masukan yang diubah;Hasil sebelum;Hasil sesudah;Kesimpulan / Bagian 1;…;…;… / Bagian 2;…;…;… / Bagian 3;…;…;… / Sumber data;…;…;… / Perkiraan listrik;…;…;…
+proj: Label Gizi untuk KA || Kelompok (3–4 orang) || Keterangan apa yang seharusnya menyertai setiap sistem KA, seperti label pada makanan? || Rancangan label KA beserta contoh untuk tiga layanan. || Daftar pertanyaan pengguna. ;; Rancang label tentang data, alasan, batas, dan energi. ;; Isi untuk tiga layanan. ;; Uji apakah temanmu memahaminya. ;; Perbaiki dan pamerkan. || “Baca labelnya sebelum percaya.”
+game: Kabur dari Kotak Hitam || 🔦 || escape || Temukan alasan di dalam kotak hitam dan pilih model yang bijak. || Terbuka atau tertutup ;; Mencari alasan ;; Menghitung sumber daya
+g1: Pemilik sistem diumumkan. Itu contoh … || transparansi || overfitting || penyandian
+g1: “Ditolak karena angsuran terlambat dua kali” adalah contoh … || keterjelasan || keberlanjutan || penipuan
+g1: Memilih model hemat listrik adalah contoh … || keberlanjutan || transparansi || keterjelasan
+g1: “Rahasia perusahaan” tanpa penjelasan lain menandakan sistem … || tertutup || terbuka || hemat
+g1: Dokter paling memerlukan … untuk satu pasien. || alasan hasilnya || logo pembuatnya || harga layarnya
+g2: Tanda sudut ditutup, tebakan berubah. Model memakai … || tanda sudut || paru-paru || suara
+g2: Warna latar diubah, tebakan tetap. Latar … || tidak memengaruhi || sangat memengaruhi || salah
+g2: Model menebak serigala dari salju. Alasannya … || salah || tepat || lengkap
+g2: Tepat 95% di kota, 60% di desa. Model harus … || dilatih dengan data desa || dipuji saja || dipakai di desa
+g2: Cara mencari alasan adalah mengubah … || satu masukan setiap kali || semua masukan || nama model
+g3: 400 kWh dibandingkan 100 kWh berarti … kali lebih boros. || 4 || 300 || 500
+g3: Tugas sederhana sebaiknya memakai … || model kecil || model terbesar || sepuluh model
+g3: Memakai ulang model yang sudah ada … || menghemat energi || selalu dilarang || menambah listrik
+g3: Menjalankan model berat sebaiknya memakai listrik … || bersih || sebanyak mungkin || curian
+g3: Selisih ketepatan 1% dengan listrik 25 kali lipat harus … || ditimbang manfaatnya || selalu dipilih || diabaikan
+info: KA yang Dapat Dipercaya || 🔓:Terbuka:data dan tujuan ;; 💬:Jelas:ada alasannya ;; 🌱:Hemat:secukupnya ;; ✅:Uji:di banyak tempat || Tahu alasannya, tahu biayanya
+flow: Memilih Model yang Bijak || io:Input: tugas dan beberapa model ;; p:Uji ketepatan di beberapa tempat ;; p:Periksa alasan hasilnya ;; d:Apakah alasannya masuk akal dan datanya terbuka?|Perbaiki data atau pilih model lain ;; p:Bandingkan pemakaian listriknya ;; io:Output: model yang dapat dipercaya dan hemat
+## 11
+meta: sem=2 | el=3 | emoji=🍚 | model=PBL | mode=read | tp=F.3.3
+title: Memecahkan Masalah Kompleks dengan KA
+desc: Merangkai beberapa kemampuan KA dan penilaian manusia untuk menyelesaikan masalah nyata.
+tt: Kasus – nasi yang terbuang di asrama
+mt: Empat Puluh Lima Kilogram Setiap Hari
+text: Setiap malam dapur asrama contoh membuang 45 kg makanan. Juru masak Pak Darwis sudah bertanya, menebak, dan mengurangi porsi. Kadang nasi tetap tersisa, kadang murid kelaparan. Masalahnya bukan satu.¶Kelas XII memecahnya menjadi tiga pertanyaan. Berapa murid yang makan malam ini? Makanan apa yang paling sering tersisa? Mengapa? Setiap pertanyaan memerlukan kemampuan berbeda. Membagi masalah besar menjadi tugas kecil yang dapat dikerjakan alat atau manusia disebut [[dekomposisi tugas]].¶Untuk pertanyaan pertama, mereka memakai prediksi dari data izin pulang dan jadwal lomba. Untuk kedua, model pengenal gambar memperkirakan sisa pada nampan tanpa memotret wajah. Untuk ketiga, model bahasa merangkum 300 komentar tanpa nama. Hasil satu alat menjadi masukan alat berikutnya. Susunan ini disebut [[rantai alat]].¶Rangkuman model bahasa menulis, “Murid tidak suka sayur.” Pak Darwis ragu. Mereka membaca komentar aslinya: sayurnya disukai, tetapi datang dalam keadaan dingin. Memeriksa keluaran dengan sumber asli disebut [[verifikasi]].¶Dapur mengubah jam memasak sayur dan menyiapkan porsi sesuai prediksi. Sisa makanan turun menjadi 18 kg sehari. KA memberi petunjuk. Keputusan dan rasa masakan tetap milik Pak Darwis.
+focus: Dekomposisi tugas = membagi masalah menjadi tugas kecil untuk alat atau manusia yang tepat ;; Rantai alat = susunan alat yang hasilnya menjadi masukan alat berikutnya ;; Verifikasi = memeriksa keluaran KA dengan sumber asli atau kenyataan
+fex: Tiga pertanyaan tentang makanan sisa ;; Prediksi jumlah murid → jumlah porsi ;; Membaca komentar asli tentang sayur
+quiz: Sisa makanan turun dari 45 menjadi 18 kg, yaitu … || 60% || 27% || 40% || 18% || 27/45.
+quiz: Kesalahan rangkuman model bahasa ditemukan karena … || tim membaca komentar aslinya || modelnya meminta maaf || sayurnya habis || komentar dihapus || Itulah verifikasi.
+quiz: Alat yang tepat untuk memperkirakan jumlah murid yang makan adalah … || model prediksi || penerjemah || pembuat gambar || pengenal suara || Menebak angka dari data.
+quiz: Nampan difoto tanpa wajah untuk … || menjaga privasi || menghemat lampu || mempercantik foto || mempercepat makan || Identitas murid tidak diperlukan.
+quiz: Kesalahan kecil di awal rantai alat dapat … || membesar pada langkah berikutnya || hilang sendiri || memperbaiki hasil akhir || tidak pernah terjadi || Hasilnya menjadi masukan berikutnya.
+task: Pecah satu masalah rumah menjadi empat tugas. Tentukan mana yang dikerjakan KA, mana yang manusia, dan cara memeriksanya.
+disc: Jika KA menyarankan mengurangi porsi, bagaimana memastikan tidak ada murid yang kelaparan dan malu mengatakannya?
+pem: 45 kg makanan terbuang setiap malam. Bagian mana yang dapat dibantu KA? || Dapur asrama dengan juru masak dan robot || sky(#fff7e6,#ffffff) + ground(180,#ead9b6) + txt(85,166,"🍚",52) + txt(200,168,"🤖",52) + person(325,197,.85,#b45309) + txt(200,40,"kenapa selalu tersisa?",20,#14306e) + txt(150,88,"45 kg → 18 kg",16,#b91c1c) + txt(200,221,"pecah · rangkai · periksa · putuskan",13,#7c2d12)
+lead: Masalah kompleks memerlukan beberapa alat, satu tujuan, dan manusia yang memeriksa.
+sec: Memecah masalah || Tulis pertanyaan kecil yang masing-masing dapat dijawab. || berapa · apa · mengapa
+sec: Memilih kemampuan KA || Cocokkan tugas dengan prediksi, pengenalan gambar, atau pengolahan bahasa. || angka · gambar · teks
+sec: Merangkai alat || Tentukan masukan, keluaran, dan urutan setiap langkah. || prediksi → porsi → sisa → perbaikan
+sec: Memeriksa setiap sambungan || Ambil contoh hasil dan cocokkan dengan sumbernya. || rangkuman ↔ komentar asli
+sec: Menyerahkan keputusan || Orang yang mengenal keadaan memutuskan dan bertanggung jawab. || Pak Darwis memilih menunya
+lkpd: Merangkai Solusi || 80 menit || Pecah satu masalah sekolah, pilih alat yang tepat, dan rancang pemeriksaannya. ;; Tabel rantai solusi: || Rantai solusi || Tugas;Alat atau orang;Masukan;Keluaran;Cara memeriksa / Tugas 1;…;…;…;… / Tugas 2;…;…;…;… / Tugas 3;…;…;…;… / Keputusan akhir;…;…;…;…
+proj: Satu Masalah, Banyak Alat || Kelompok (4–5 orang) || Masalah sekolah apa yang memerlukan lebih dari satu kemampuan KA? || Rantai solusi yang diuji, catatan verifikasi, dan hasil sebelum–sesudah. || Pilih masalah dan ukur keadaannya. ;; Pecah menjadi tugas kecil. ;; Rangkai alat dan tentukan pemeriksanya. ;; Jalankan selama satu minggu. ;; Bandingkan hasil dan laporkan kesalahan alat. || “KA menyarankan, manusia memutuskan.”
+game: Roket Rantai Alat || 🍚 || rocket || Rangkai alat dengan urutan yang tepat dan periksa setiap hasilnya. || Memecah tugas ;; Memilih alat ;; Memeriksa hasil
+g1: “Berapa pengunjung besok?” dijawab dengan … || prediksi || penerjemahan || pembuatan gambar
+g1: “Buah mana yang busuk pada foto?” dijawab dengan … || pengenalan gambar || rangkuman teks || prediksi cuaca
+g1: “Apa keluhan terbanyak?” dijawab dengan … || pengolahan bahasa || pengenalan wajah || sensor suhu
+g1: “Siapa yang harus dimaafkan?” dijawab oleh … || manusia || model gambar || kalkulator
+g1: Membagi masalah besar disebut … || dekomposisi || dekorasi || distribusi
+g2: Sisa 40 kg menjadi 10 kg berarti turun … || 75% || 30% || 25%
+g2: Prediksi 200 orang, porsi 150 gram. Bahan yang disiapkan … || 30 kg || 3 kg || 350 kg
+g2: 12 dari 60 rangkuman keliru, yaitu … || 20% || 12% || 5%
+g2: Langkah pertama 90% tepat, langkah kedua 90%. Keduanya tepat sekitar … || 81% || 90% || 180%
+g2: 25 komentar diperiksa dari 500, yaitu … || 5% || 25% || 20%
+g3: Rangkuman terasa aneh. Langkah berikutnya … || membaca sumber aslinya || langsung dipakai || dihapus tanpa dibaca
+g3: Foto nampan memuat wajah. Tim harus … || memotong wajahnya atau meminta izin || mengunggahnya || menjualnya
+g3: Alat gagal di tengah rantai. Rantai harus … || berhenti dan memberi tahu || meneruskan data kosong || mengarang data
+g3: Porsi dikurangi. Yang harus dipantau adalah … || murid yang masih lapar || warna piring || harga kompor
+g3: Keputusan akhir di dapur dibuat oleh … || juru masak dan pengelola || model bahasa || penonton
+info: Merangkai Solusi KA || ✂️:Pecah:tugas kecil ;; 🧰:Pilih:alat yang tepat ;; 🔗:Rangkai:hasil jadi masukan ;; ✅:Periksa:dengan sumber asli || Banyak alat, satu tujuan
+flow: Rantai Solusi || io:Input: masalah dan data berizin ;; p:Pecah menjadi tugas kecil ;; p:Jalankan alat yang tepat untuk setiap tugas ;; d:Apakah contoh hasilnya cocok dengan sumber asli?|Perbaiki langkah itu sebelum melanjutkan ;; p:Serahkan pilihan kepada orang yang mengenal keadaan ;; io:Output: keputusan dan hasil yang diukur
+## 12
+meta: sem=2 | el=3 | emoji=🏗️ | model=PjBL | mode=project | tp=F.3.4
+title: Proyek Penskalaan dan Integrasi Model KA
+desc: Memperluas pemakaian model KA dan memadukannya ke dalam aplikasi dengan aman.
+tt: Proyek – dari satu sekolah ke empat puluh sekolah
+mt: Ketika Banyak yang Memakai
+text: Model pengenal sampah buatan kakak kelas bekerja baik di satu sekolah contoh. Dalam sehari ada 200 permintaan. Lalu dinas pendidikan bertanya, “Dapatkah 40 sekolah memakainya?” Pada hari pertama, 8.000 permintaan masuk. Jawaban yang biasanya 0,4 detik menjadi 6 detik. Kemudian peladennya berhenti.¶Memperluas sistem agar melayani jauh lebih banyak pemakai disebut [[penskalaan]] atau upscaling. Ada beberapa cara. Modelnya diperkecil dari 200 menjadi 50 megabyte sehingga dapat berjalan di ponsel. Pekerjaan dibagi kepada beberapa peladen. Hasil yang sama disimpan sementara agar tidak dihitung ulang.¶Agar aplikasi lain dapat memakai model, mereka membuat [[antarmuka pemrograman]] atau API. Aplikasi mengirim foto, API mengembalikan jenis sampah dan tingkat keyakinannya. Pembuat aplikasi tidak perlu mengetahui isi modelnya.¶Sebulan kemudian ketepatannya turun dari 90% menjadi 76%. Sekolah di daerah pantai membuang tempurung kelapa dan jaring, yang tidak ada dalam data latih. Dunia berubah, modelnya tidak. Karena itu sistem memerlukan [[pemantauan]] terus-menerus dan pelatihan ulang.¶Mereka menambah data dari semua sekolah, menyediakan tombol “tebakan keliru”, dan menetapkan siapa yang menjawab keluhan. Pada proyek ini kelompokmu merancang jalan agar satu model kecil dapat dipakai lebih luas dengan aman.
+focus: Penskalaan = memperluas sistem agar melayani lebih banyak pemakai atau data ;; Antarmuka pemrograman (API) = jalan bagi aplikasi untuk memakai layanan aplikasi lain ;; Pemantauan = pemeriksaan terus-menerus terhadap kinerja sistem setelah dipakai
+fex: Dari 200 menjadi 8.000 permintaan sehari ;; Aplikasi mengirim foto, API mengembalikan jenis sampah ;; Ketepatan diperiksa setiap minggu
+quiz: Permintaan naik dari 200 menjadi 8.000, yaitu … kali. || 40 || 7.800 || 4 || 400 || 8.000 : 200.
+quiz: Ukuran model turun dari 200 menjadi 50 megabyte, yaitu berkurang … || 75% || 25% || 150% || 50% || 150/200.
+quiz: API berguna karena … || aplikasi lain dapat memakai model tanpa mengetahui isinya || model menjadi rahasia selamanya || listrik tidak diperlukan || data tidak perlu izin || Ada jalan yang teratur.
+quiz: Ketepatan turun setelah sebulan karena … || keadaan baru berbeda dari data latih || modelnya bosan || ponselnya terlalu baru || sekolahnya terlalu rajin || Tempurung dan jaring belum pernah dilihat.
+quiz: Jawaban API yang baik ketika model ragu adalah … || memberi tingkat keyakinan rendah dan meminta pemeriksaan manusia || menebak dengan yakin || diam || mematikan aplikasi || Pengguna mengetahui ketidakpastiannya.
+task: Pilih satu aplikasi yang memakai layanan lain, misalnya peta. Gambarkan masukan dan keluaran di antara keduanya.
+disc: Model gratis buatan murid dipakai 40 sekolah. Siapa yang bertanggung jawab jika keliru setelah mereka lulus?
+pem: Satu sekolah lancar, empat puluh sekolah macet. Apa yang harus diubah? || Banyak sekolah menuju satu robot || sky(#eceafd,#ffffff) + ground(180,#d8d4ee) + txt(65,166,"🏫",44) + txt(125,166,"🏫",44) + txt(225,168,"🤖",52) + person(335,197,.85,#4f46e5) + txt(200,40,"sanggupkah melayani semua?",19,#14306e) + txt(160,88,"200 → 8.000 sehari",15,#b91c1c) + txt(200,221,"perkecil · bagi · hubungkan · pantau",12,#312e81)
+lead: Model yang berguna harus sanggup melayani, terhubung, dan dirawat.
+sec: Menghitung beban || Perkirakan permintaan, waktu jawab, dan biaya sebelum memperluas. || 40 × 200 = 8.000 sehari
+sec: Cara memperluas || Perkecil model, bagi pekerjaan, dan simpan hasil yang berulang. || 200 MB → 50 MB
+sec: Menghubungkan lewat API || Tentukan masukan, keluaran, pesan kesalahan, dan batas pemakaian. || foto → jenis + keyakinan
+sec: Memantau setelah dipakai || Periksa ketepatan setiap kelompok dan latih ulang ketika keadaan berubah. || 90% → 76% → latih ulang
+sec: Menjaga keamanan dan tanggung jawab || Lindungi data, sediakan jalan mengadu, dan tentukan perawatnya. || nama penanggung jawab
+lkpd: Lembar Proyek Penskalaan || 80 menit dan pengerjaan 4 minggu || Rancang perluasan satu model dari kelas ke seluruh sekolah atau kota. Hitung beban dan rancang API-nya. ;; Tabel rancangan: || Rancangan penskalaan || Bagian;Sekarang;Setelah diperluas / Banyak pemakai dan permintaan;…;… / Waktu menjawab;…;… / Cara memperkecil atau membagi beban;…;… / Masukan dan keluaran API;…;… / Data baru yang diperlukan;…;… / Pemantauan;…;… / Penanggung jawab;…;…
+proj: Dari Kelas ke Kota || Kelompok (4–5 orang) || Bagaimana model kecil buatan kelas dapat membantu lebih banyak orang tanpa menjadi berbahaya? || Rancangan atau purwarupa terintegrasi, uji beban, dan rencana perawatan. || Pilih model atau layanan KA yang sudah ada. ;; Hitung beban dan biaya perluasannya. ;; Rancang API dan pesan kesalahannya. ;; Uji dengan data dari tempat baru. ;; Susun rencana pemantauan dan penanggung jawab. || “Tumbuh besar, tetap bertanggung jawab.”
+game: Menara Peladen || 🏗️ || escape || Bagi beban dan jaga mutu model agar menara peladen tidak runtuh. || Menghitung beban ;; Merancang API ;; Memantau model
+g1: 10 sekolah × 150 permintaan menghasilkan … || 1.500 || 160 || 15.000
+g1: Satu peladen melayani 2.000 permintaan. Untuk 8.000 diperlukan … || 4 peladen || 2 peladen || 16 peladen
+g1: Model 80 megabyte diperkecil menjadi seperempatnya, yaitu … || 20 megabyte || 40 megabyte || 60 megabyte
+g1: Hasil yang sering diminta sebaiknya … || disimpan sementara || dihitung ulang terus || dihapus
+g1: Waktu jawab 0,4 detik menjadi 6 detik berarti … kali lebih lama. || 15 || 5,6 || 2,4
+g2: Masukan API pengenal sampah adalah … || foto || kata sandi guru || nama kota
+g2: Keluarannya sebaiknya memuat jenis dan … || tingkat keyakinan || warna ponsel || nama pemotret
+g2: Foto kosong dikirim. API harus … || memberi pesan kesalahan yang jelas || menebak botol || mati
+g2: Batas pemakaian dibuat untuk … || mencegah penyalahgunaan || menyulitkan semua orang || menambah kesalahan
+g2: Data yang dikirim lewat API harus … || terenkripsi || dipublikasikan || dicetak
+g3: Ketepatan turun dari 90% menjadi 76%. Tindakannya … || memeriksa data baru dan melatih ulang || menaikkan angka laporan || menunggu
+g3: Tombol “tebakan keliru” berguna untuk … || mengumpulkan bahan perbaikan || hiasan || menyalahkan pemakai
+g3: Model diperbarui. Sebelum dipasang harus … || diuji di beberapa tempat || diumumkan sempurna || dirahasiakan
+g3: Versi baru lebih buruk. Tim harus … || kembali ke versi lama || memaksakannya || menghapus semua
+g3: Setelah pembuatnya lulus, model memerlukan … || perawat yang jelas || nama baru || poster
+info: Memperluas Model || 📊:Beban:hitung dahulu ;; 🪶:Kecilkan:bagi pekerjaan ;; 🔌:Hubungkan:lewat API ;; 🩺:Pantau:lalu latih ulang || Besar jangkauannya, terjaga mutunya
+flow: Memperluas Model || io:Input: model yang teruji di satu tempat ;; p:Hitung beban dan perkecil atau bagi pekerjaannya ;; p:Hubungkan lewat API dan uji di tempat baru ;; d:Apakah ketepatannya tetap baik di semua tempat?|Tambah data dan latih ulang ;; p:Pasang pemantauan dan penanggung jawab ;; io:Output: layanan KA yang luas dan terjaga

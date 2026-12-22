@@ -1,0 +1,258 @@
+## 1
+meta: sem=1 | el=1 | emoji=🔮 | model=PBL | mode=read | tp=F.1.1
+title: Prediksi Berdasarkan Data
+desc: Membuat prediksi dari pola data dan menyatakan ketidakpastiannya dengan jujur.
+tt: Kasus – persediaan darah menjelang libur
+mt: Berapa Kantong Darah Minggu Depan?
+text: Setiap libur panjang, unit donor darah contoh kekurangan persediaan. Pendonor pulang kampung, sedangkan kebutuhan rumah sakit tetap. Petugas menebak dengan perasaan. Kadang kurang, kadang berlebih hingga darah melewati masa simpan.¶Murid membuka catatan enam minggu terakhir: 40, 44, 42, 46, 50, dan 48 kantong. Angkanya naik turun, tetapi arahnya meningkat. Arah perubahan jangka panjang disebut [[tren]]. Pola yang berulang pada waktu tertentu, misalnya setiap libur, disebut [[pola musiman]].¶Cara sederhana untuk meramal adalah rata-rata bergerak. Ambil tiga minggu terakhir: 46, 50, dan 48. Rata-ratanya 48. Jadi minggu depan diperkirakan sekitar 48 kantong. Bandingkan dengan rata-rata enam minggu, yaitu 45, yang tertinggal dari trennya.¶Satu angka tidak cukup. Prediksi mereka biasanya meleset sekitar 4 kantong. Maka mereka menulis 44 sampai 52 kantong. Ini disebut [[rentang prediksi]]. Petugas menyiapkan batas atasnya karena kekurangan darah lebih berbahaya daripada sedikit kelebihan.¶Setelah minggu itu berlalu, mereka mencatat kenyataannya: 51 kantong. Selisih 3 dicatat untuk memperbaiki ramalan berikutnya. Prediksi yang baik selalu siap diperiksa.
+focus: Tren = arah perubahan data dalam waktu yang panjang ;; Pola musiman = kenaikan atau penurunan yang berulang pada waktu tertentu ;; Rentang prediksi = batas bawah dan atas yang mungkin terjadi
+fex: Kebutuhan darah naik dari 40 menjadi 48 ;; Persediaan turun setiap libur panjang ;; 44 sampai 52 kantong
+quiz: Rata-rata bergerak dari 46, 50, dan 48 adalah … || 48 || 45 || 50 || 144 || (46 + 50 + 48)/3.
+quiz: Rata-rata enam minggu lebih rendah daripada rata-rata tiga minggu terakhir karena … || datanya memiliki tren naik || petugas salah menghitung || datanya terlalu sedikit || minggu depan libur || Data lama yang kecil ikut dihitung.
+quiz: Rentang prediksi 44 sampai 52 lebih jujur daripada satu angka karena … || menunjukkan ketidakpastian || angkanya lebih banyak || pasti selalu benar || membuat laporan panjang || Kenyataan dapat berbeda.
+quiz: Selisih prediksi 48 dan kenyataan 51 adalah … || 3 || 99 || 4 || 51 || 51 − 48.
+quiz: Petugas menyiapkan batas atas karena … || kekurangan darah lebih berbahaya || darah tidak memiliki masa simpan || jumlah pendonor selalu naik || angka besar lebih indah || Akibat setiap kesalahan berbeda.
+task: Catat satu data harian selama dua minggu, misalnya lama perjalananmu. Buat prediksi hari ke-15 beserta rentangnya.
+disc: Lebih baik salah meramal terlalu banyak atau terlalu sedikit? Berikan contoh yang jawabannya berbeda.
+pem: Libur panjang sudah dekat. Berapa kantong darah yang harus disiapkan? || Petugas dengan kantong darah dan grafik || sky(#fff0f2,#ffffff) + ground(180,#f0d3d6) + txt(85,168,"🩸",50) + txt(200,168,"📈",54) + person(325,197,.85,#e0405a) + txt(200,40,"berapa minggu depan?",20,#14306e) + txt(150,88,"44 … 48 … 52",16,#b91c1c) + txt(200,221,"tren · pola · rentang · periksa",13,#7f1d1d)
+lead: Prediksi yang baik memakai pola, menyebut rentang, dan berani diperiksa.
+sec: Membaca pola || Cari tren, pola musiman, dan kejadian luar biasa sebelum menghitung. || 40 → 48 = tren naik
+sec: Rata-rata bergerak || Rata-ratakan beberapa data terakhir agar naik turun kecil tidak menipu. || (46 + 50 + 48) : 3 = 48
+sec: Menyatakan rentang || Gunakan besar kesalahan yang biasa terjadi sebagai batas bawah dan atas. || 48 ± 4 → 44 sampai 52
+sec: Mengukur kesalahan || Bandingkan prediksi dan kenyataan, lalu rata-ratakan selisih mutlaknya. || selisih 48 dan 51 = 3
+sec: Mengambil keputusan || Pilih persediaan dengan menimbang akibat kekurangan dan kelebihan. || berbahaya jika kurang → siapkan lebih
+lkpd: Peramal yang Jujur || 80 menit || Buat prediksi dari data yang tersedia dengan rata-rata bergerak. Tulis rentang dan periksa kesalahannya. ;; Tabel prediksi: || Prediksi dan kenyataan || Minggu;Data;Rata-rata tiga minggu;Selisih / 4;46;…;… / 5;50;…;… / 6;48;…;… / 7;…;…;… / Rentang prediksi;…;…;…
+proj: Ramalan untuk Sekolah || Kelompok (3–4 orang) || Kebutuhan apa di sekolah yang dapat disiapkan lebih baik dengan prediksi? || Data dua minggu, prediksi beserta rentang, dan laporan ketepatannya. || Pilih satu kebutuhan yang berubah setiap hari. ;; Catat datanya selama dua minggu. ;; Hitung rata-rata bergerak dan rentangnya. ;; Bandingkan dengan kenyataan selama tiga hari. ;; Sarankan persediaan yang tepat. || “Meramal dengan data, bersiap dengan rentang.”
+game: Roket Peramal || 🔮 || rocket || Baca pola data dan tebak nilai berikutnya agar roketmu tetap di jalur. || Membaca pola ;; Rata-rata bergerak ;; Rentang dan keputusan
+g1: Data 10, 12, 14, 16 memiliki tren … || naik || turun || tetap
+g1: Es laris setiap siang. Ini contoh pola … || berulang || acak || hilang
+g1: Data 5, 5, 5, 5 memiliki tren … || tetap || naik || turun
+g1: Penjualan melonjak sekali karena konser. Itu kejadian … || luar biasa || musiman || tren panjang
+g1: Pengunjung ramai setiap Desember termasuk … || pola musiman || kesalahan data || rentang prediksi
+g2: Rata-rata bergerak 6, 9, 12 adalah … || 9 || 27 || 6
+g2: Rata-rata bergerak 20, 22, 24 adalah … || 22 || 66 || 24
+g2: Prediksi 30, kenyataan 26. Selisih mutlaknya … || 4 || 56 || −4
+g2: Selisih 2, 4, dan 6 memiliki rata-rata … || 4 || 12 || 6
+g2: Prediksi 50 ± 5 berarti rentangnya … || 45 sampai 55 || 50 sampai 55 || 5 sampai 50
+g3: Obat darurat sebaiknya disiapkan mendekati batas … || atas || bawah || nol
+g3: Roti yang cepat basi sebaiknya … || tidak disiapkan jauh berlebih || disiapkan dua kali lipat || disimpan sebulan
+g3: Prediksi meleset. Tindakan yang tepat adalah … || mencatat dan memperbaiki || menghapus data || menyalahkan data
+g3: Meramal 10 tahun ke depan dari data 2 minggu … || tidak dapat dipercaya || pasti tepat || lebih mudah
+g3: Rentang yang makin lebar menunjukkan … || ketidakpastian lebih besar || kepastian lebih besar || data hilang
+info: Prediksi yang Jujur || 📊:Pola:tren dan musim ;; ➗:Hitung:rata-rata bergerak ;; ↔️:Rentang:bukan satu angka ;; 🔁:Periksa:lalu perbaiki || Data memberi arah, rentang memberi kejujuran
+flow: Membuat Prediksi || io:Input: data beberapa waktu terakhir ;; p:Periksa kejadian luar biasa dan pola musiman ;; d:Apakah datanya cukup dan wajar?|Tambah atau bersihkan data ;; p:Hitung rata-rata bergerak dan rentangnya ;; p:Bandingkan dengan kenyataan ;; io:Output: keputusan persediaan
+## 2
+meta: sem=1 | el=2 | emoji=📣 | model=Discovery | mode=read | tp=F.2.1
+title: Evaluasi Dampak Konten Digital
+desc: Menilai apakah konten digital dilihat, dipahami, dan benar-benar mengubah sesuatu.
+tt: Kasus – ditonton banyak orang, tidak mengubah apa pun
+mt: Dua Belas Ribu Tayangan dan Sabun yang Tetap Utuh
+text: Video cuci tangan buatan sekolah contoh ditonton 12.000 kali. Semua orang gembira. Seminggu kemudian petugas kebersihan berkata, “Sabunnya masih sama banyak.” Ternyata banyak yang melihat, tetapi sedikit yang berubah.¶Tim mulai membedakan ukuran. Banyaknya orang yang menerima konten disebut [[jangkauan]]. Suka, komentar, dan membagikan disebut [[keterlibatan]]. Orang yang melakukan tindakan yang diharapkan disebut [[konversi]]. Dari 12.000 orang, 600 memberi suka dan hanya 84 mendaftar menjadi duta cuci tangan.¶Dampak lebih dalam lagi. Tim menghitung sabun yang terpakai dan mengamati wastafel. Mereka menemukan penyebabnya: videonya lucu, tetapi tidak menyebut kapan harus mencuci tangan. Wastafel di lantai dua juga rusak.¶Mereka membuat dua versi baru. Versi A menampilkan data kuman, versi B menampilkan teman sekelas yang mencontohkan langkahnya. Setiap versi ditampilkan kepada 200 murid yang dipilih acak. Perbandingan seperti ini disebut [[uji A/B]]. Versi B membuat 46 murid mencuci tangan sebelum makan, versi A hanya 22.¶Versi B dipakai, dan wastafel diperbaiki. Pemakaian sabun naik dari 2 menjadi 5 liter seminggu. Kini angkanya bukan hanya tayangan.
+focus: Jangkauan = banyaknya orang yang menerima konten ;; Konversi = orang yang melakukan tindakan yang diharapkan ;; Uji A/B = membandingkan dua versi pada kelompok yang serupa
+fex: 12.000 orang melihat video ;; 84 orang mendaftar ;; Versi A dan B masing-masing untuk 200 murid
+quiz: Tingkat konversi 84 dari 12.000 adalah … || 0,7% || 7% || 84% || 5% || 84/12.000.
+quiz: Tingkat suka 600 dari 12.000 adalah … || 5% || 6% || 0,5% || 50% || 600/12.000.
+quiz: Ukuran yang paling menunjukkan dampak adalah … || pemakaian sabun naik || banyak tayangan || banyak suka || durasi video || Menunjukkan perubahan perilaku.
+quiz: Pada uji A/B, murid dibagi secara acak agar … || kedua kelompok serupa || kelompoknya berbeda umur || videonya lebih pendek || hasilnya pasti sama || Perbedaan hasil dapat dikaitkan dengan versinya.
+quiz: Versi B berhasil pada 46 dari 200 murid, yaitu … || 23% || 46% || 11% || 92% || 46/200.
+task: Pilih satu poster di sekolahmu. Tentukan tindakan yang diharapkan, lalu amati 20 orang yang melewatinya.
+disc: Konten yang memancing amarah sering dibagikan. Apakah konten itu berhasil?
+pem: Ditonton 12.000 kali, tetapi sabunnya tetap utuh. Apakah videonya berhasil? || Ponsel, sabun, dan pembuat konten || sky(#e8f7fb,#ffffff) + ground(180,#cfe4ea) + txt(90,166,"📱",54) + txt(205,166,"🧼",50) + person(325,197,.85,#0f766e) + txt(200,40,"berhasil atau tidak?",20,#14306e) + txt(150,88,"12.000 tayangan",15,#b91c1c) + txt(200,221,"dilihat · disukai · dilakukan · berdampak",12,#164e63)
+lead: Konten berhasil jika mengubah hal yang ingin kita ubah.
+sec: Menentukan tujuan || Tulis tindakan yang diharapkan sebelum membuat konten. || siapa melakukan apa, kapan
+sec: Tangga ukuran || Naik dari dilihat, disukai, dilakukan, sampai berdampak. || 12.000 → 600 → 84 → sabun
+sec: Menghitung tingkat || Bagi banyaknya tindakan dengan jangkauannya. || 84 : 12.000 = 0,7%
+sec: Uji A/B || Bandingkan dua versi pada kelompok serupa dan ubah satu hal saja. || A 11%, B 23%
+sec: Mencari hambatan lain || Kadang masalahnya bukan kontennya, tetapi keadaannya. || wastafel rusak
+lkpd: Tangga Dampak || 80 menit || Nilai satu konten sekolah dari jangkauan sampai dampaknya. Rancang satu uji A/B. ;; Tabel evaluasi: || Evaluasi konten || Tangga;Ukuran;Hasil;Arti / Jangkauan;…;…;… / Keterlibatan;…;…;… / Konversi;…;…;… / Dampak;…;…;… / Rencana uji A/B;…;…;…
+proj: Konten yang Bekerja || Kelompok (4–5 orang) || Konten seperti apa yang benar-benar mengubah satu kebiasaan di sekolah? || Dua versi konten, hasil uji A/B, dan laporan dampak. || Pilih satu kebiasaan dan ukur keadaannya. ;; Buat dua versi konten. ;; Uji pada dua kelompok serupa. ;; Hitung konversi dan dampaknya. ;; Pakai versi terbaik dan laporkan hambatannya. || “Dilihat itu awal, berubah itu tujuan.”
+game: Duel Angka Konten || 📣 || duel || Adu cepat membaca angka konten dan menilai dampaknya. || Istilah ukuran ;; Menghitung tingkat ;; Menilai dampak
+g1: Banyak orang yang menerima konten disebut … || jangkauan || konversi || durasi
+g1: Menyukai dan berkomentar termasuk … || keterlibatan || jangkauan || anggaran
+g1: Mendaftar setelah melihat poster termasuk … || konversi || jangkauan || takarir
+g1: Membandingkan dua versi disebut … || uji A/B || uji kompetensi || uji tuntas
+g1: Berkurangnya sampah setelah kampanye termasuk … || dampak || tayangan || tanda suka
+g2: 30 dari 600 orang mendaftar. Tingkatnya … || 5% || 30% || 20%
+g2: 90 suka dari 1.800 tayangan sama dengan … || 5% || 9% || 20%
+g2: Versi A 12 dari 100, versi B 18 dari 100. Yang lebih baik … || B || A || sama
+g2: Naik dari 2 menjadi 5 liter berarti bertambah … || 3 liter || 7 liter || 5 liter
+g2: 200 klik, 10 pembelian. Konversinya … || 5% || 10% || 20%
+g3: Banyak tayangan, tidak ada tindakan. Yang diperiksa adalah … || ajakan dan hambatannya || warna ponsel penonton || cuaca di kutub
+g3: Komentar terbanyak berisi kemarahan. Kesimpulannya … || belum tentu berhasil || pasti berhasil || tidak perlu dibaca
+g3: Uji A/B mengubah … || satu hal || semua hal || tujuan
+g3: Data penonton dikumpulkan dengan … || izin dan secukupnya || diam-diam || sebanyak-banyaknya
+g3: Dampak diukur … || sebelum dan sesudah || hanya sesudah || tidak pernah
+info: Tangga Dampak || 👀:Dilihat:jangkauan ;; 👍:Disukai:keterlibatan ;; ✋:Dilakukan:konversi ;; 🌱:Berubah:dampak || Naik sampai anak tangga terakhir
+flow: Mengevaluasi Konten || io:Input: tujuan dan data konten ;; p:Hitung jangkauan, keterlibatan, dan konversi ;; d:Apakah perilaku yang diharapkan berubah?|Cari hambatan dan uji versi baru ;; p:Pertahankan versi yang berhasil ;; p:Catat pelajaran untuk konten berikutnya ;; io:Output: laporan dampak yang jujur
+## 3
+meta: sem=1 | el=2 | emoji=🧑‍💼 | model=Kooperatif | mode=read | tp=F.2.2
+title: Menyampaikan Karya kepada Audiens Profesional
+desc: Mengemas temuan dan karya digital untuk pengambil keputusan dengan ringkas dan berbukti.
+tt: Kasus – empat puluh salindia yang gagal
+mt: Lima Menit untuk Sebuah Zebra Cross
+text: Dalam dua minggu, murid sekolah contoh mencatat 14 kejadian nyaris celaka di jalan depan gerbang. Mereka mendatangi dinas perhubungan dengan 40 salindia. Pada salindia kesembilan, kepala bidang melihat jam. “Maaf, saya ada rapat. Intinya apa?”¶Mereka pulang dengan malu, lalu belajar. Setiap [[audiens]] memiliki pertanyaan berbeda. Orang tua bertanya apakah anaknya aman. Teknisi bertanya ukuran jalannya. Kepala bidang bertanya: apa masalahnya, apa buktinya, apa yang diminta, dan berapa biayanya?¶Versi kedua hanya lima salindia dan satu halaman [[ringkasan eksekutif]]. Kalimat pertamanya langsung ke inti: “Sebelas dari 14 kejadian terjadi pukul 06.45 sampai 07.05. Kami meminta satu zebra cross dan petugas selama 20 menit setiap pagi.”¶Mereka menambahkan peta, satu grafik, dan sumber datanya. Batasnya juga disebut: “Kami baru mengamati dua minggu.” Kejujuran itu justru membuat kepala bidang percaya. Kalimat penutupnya berupa [[ajakan bertindak]] yang jelas: “Dapatkah tim Bapak meninjau lokasi sebelum tanggal 20?”¶Tiga minggu kemudian garis putih itu dicat. Datanya sama dengan salindia pertama. Yang berubah adalah cara menyampaikannya.
+focus: Audiens = orang yang menerima pesan beserta kebutuhan dan pertanyaannya ;; Ringkasan eksekutif = satu halaman berisi inti masalah, bukti, dan usulan bagi pengambil keputusan ;; Ajakan bertindak = permintaan jelas tentang siapa melakukan apa dan kapan
+fex: Kepala bidang yang hanya memiliki lima menit ;; Masalah, bukti, usulan, biaya, dan batas ;; “Meninjau lokasi sebelum tanggal 20”
+quiz: Kejadian pada pukul 06.45 sampai 07.05 adalah 11 dari 14, yaitu sekitar … || 79% || 11% || 14% || 50% || 11/14.
+quiz: Kalimat pembuka yang paling tepat bagi pengambil keputusan adalah … || inti masalah dan permintaan || sejarah sekolah sejak berdiri || daftar nama semua anggota || cuaca pagi itu || Waktunya terbatas.
+quiz: Menyebut batas data membuat penyaji … || lebih dipercaya || terlihat lemah selalu || harus berhenti || kehilangan data || Kejujuran menunjukkan ketelitian.
+quiz: Ajakan bertindak yang jelas adalah … || “Mohon tim meninjau lokasi sebelum tanggal 20.” || “Semoga jalan lebih baik.” || “Terima kasih sudah datang.” || “Pokoknya harus berubah.” || Menyebut siapa, apa, dan kapan.
+quiz: Rincian perhitungan sebaiknya diletakkan pada … || lampiran || salindia pertama || judul || sampul belakang tanpa keterangan || Tersedia bagi yang memerlukan.
+task: Tulis satu temuan yang sama dalam tiga kalimat untuk orang tua, teknisi, dan kepala sekolah.
+disc: Bagaimana sikapmu jika data yang kamu miliki melemahkan permintaanmu sendiri?
+pem: Kepala dinas hanya punya lima menit. Salindia mana yang kamu tunjukkan dahulu? || Penyaji di depan pengambil keputusan || sky(#eef2ff,#ffffff) + ground(180,#d5dbee) + person(75,197,.85,#2563c9) + txt(200,160,"📊",58) + person(330,197,.85,#475569) + txt(200,40,"“intinya apa?”",22,#14306e) + txt(200,86,"40 salindia → 5",15,#b91c1c) + txt(200,221,"masalah · bukti · usulan · batas",13,#14306e)
+lead: Karya yang baik memerlukan pesan yang sampai kepada orang yang dapat bertindak.
+sec: Mengenal audiens || Tanyakan apa yang harus mereka putuskan dan berapa waktunya. || orang tua ≠ teknisi ≠ kepala bidang
+sec: Inti di depan || Mulai dari kesimpulan dan permintaan, lalu bukti. || masalah → bukti → usulan
+sec: Satu salindia, satu pesan || Judul salindia ditulis sebagai kalimat kesimpulan. || “11 dari 14 kejadian terjadi pagi hari”
+sec: Bukti dan batas || Sertakan sumber, cara mengumpulkan, dan keterbatasannya. || 14 kejadian, dua minggu
+sec: Menjawab pertanyaan || Dengarkan, ulangi intinya, jawab dengan data, dan akui jika belum tahu. || “Kami akan mengirim datanya besok.”
+lkpd: Satu Halaman yang Didengar || 80 menit || Ubah laporan panjang menjadi ringkasan satu halaman untuk audiens tertentu. ;; Tabel ringkasan: || Ringkasan eksekutif || Bagian;Isi / Audiens dan keputusannya;… / Masalah dalam satu kalimat;… / Bukti utama;… / Usulan dan biaya;… / Batas data;… / Ajakan bertindak;…
+proj: Suara Murid di Ruang Rapat || Kelompok (4–5 orang) || Temuan apa dari sekolah kita yang layak didengar pengambil keputusan? || Ringkasan satu halaman, lima salindia, dan pemaparan lima menit. || Pilih temuan dari proyek sebelumnya. ;; Tentukan audiens dan keputusannya. ;; Tulis ringkasan dan salindia. ;; Latihan dengan pertanyaan sulit. ;; Sampaikan dan catat tindak lanjutnya. || “Ringkas, berbukti, dan sopan.”
+game: Kabur dari Ruang Rapat || 🧑‍💼 || escape || Susun pesan yang tepat bagi setiap audiens agar pintu ruang rapat terbuka. || Mengenal audiens ;; Menyusun pesan ;; Menjawab pertanyaan
+g1: Kepala sekolah paling ingin mengetahui … || keputusan dan biayanya || kode programnya || merek laptopmu
+g1: Teknisi paling memerlukan … || ukuran dan rancangan || kisah ketua kelas || daftar tamu
+g1: Orang tua paling bertanya tentang … || keselamatan anak || laju data || versi berkas
+g1: Waktu lima menit cocok untuk … salindia. || 5 || 40 || 100
+g1: Istilah teknis untuk warga sebaiknya … || dijelaskan dengan contoh || ditambah || dibaca cepat
+g2: Judul salindia yang baik adalah … || “Antrean turun setengah setelah loket ditambah” || “Data” || “Grafik 1”
+g2: Urutan yang tepat bagi pengambil keputusan adalah … || masalah, bukti, usulan || ucapan terima kasih, sejarah, data || lampiran, sampul, judul
+g2: Sumber data ditulis agar … || dapat diperiksa || salindia penuh || terlihat rumit
+g2: Satu salindia sebaiknya memuat … pesan. || satu || lima || sepuluh
+g2: Permintaan yang jelas menyebut … || siapa, apa, dan kapan || rasa kecewa || nama musuh
+g3: Pertanyaan yang belum kamu ketahui dijawab … || “Saya periksa dan kirim besok.” || dengan mengarang || dengan marah
+g3: Audiens salah memahami grafik. Penyaji harus … || menjelaskan dengan cara lain || menertawakan || melewatinya
+g3: Data hanya dua minggu. Penyaji sebaiknya … || menyebutkannya || menyembunyikannya || menulis dua tahun
+g3: Setelah pertemuan, tim sebaiknya … || mengirim ringkasan dan tindak lanjut || melupakannya || menghapus data
+g3: Usul ditolak dengan alasan biaya. Langkah baiknya … || menawarkan pilihan lebih murah || berdebat kasar || memalsukan biaya
+info: Pesan untuk Profesional || 🎯:Audiens:apa keputusannya ;; ⬆️:Inti:di depan ;; 📎:Bukti:dan batasnya ;; 📅:Ajakan:siapa dan kapan || Lima menit yang membuat orang bertindak
+flow: Menyiapkan Pemaparan || io:Input: temuan dan audiens ;; p:Tulis inti dan permintaan dalam dua kalimat ;; p:Pilih bukti terkuat dan sebutkan batasnya ;; d:Apakah orang awam memahami intinya dalam satu menit?|Sederhanakan dan coba lagi ;; p:Latihan menjawab pertanyaan ;; io:Output: pemaparan yang mendorong tindakan
+## 4
+meta: sem=1 | el=2 | emoji=🧩 | model=PBL | mode=read | tp=F.2.3
+title: Memadukan Konten Digital dalam Aplikasi
+desc: Mengintegrasikan gambar, suara, dan teks ke dalam aplikasi agar cepat, mudah diakses, dan mudah diperbarui.
+tt: Kasus – aplikasi benteng yang lambat
+mt: Delapan Belas Detik di Depan Benteng
+text: Murid membuat aplikasi panduan benteng tua contoh. Fotonya indah, rekaman pemandunya jelas. Pada hari peluncuran, wisatawan berdiri di bawah matahari dan menunggu. Layar utama baru terbuka setelah 18 detik. Sebagian besar menutupnya.¶Tim memeriksa isinya. Layar utama memuat 10 foto, masing-masing 6 megabyte. Jumlahnya 60 megabyte, padahal sinyal di sana lemah. Foto itu berukuran untuk poster, bukan untuk layar ponsel. Mereka mengecilkannya menjadi 0,3 megabyte. Mengurangi ukuran berkas disebut [[pemampatan]].¶Mereka juga memuat foto hanya ketika akan dilihat. Cara ini disebut [[pemuatan bertahap]]. Sekarang layar pertama terbuka dalam dua detik. Bagi pengunjung tanpa sinyal, paket panduan dapat diunduh di loket.¶Kemudian datang Bu Wati yang tidak dapat melihat. Pembaca layarnya hanya mengucapkan “gambar, gambar, gambar”. Tim menulis [[teks alternatif]] pada setiap foto: “Gerbang batu melengkung dengan tahun 1612 di atasnya.” Bu Wati tersenyum. Kini ia tahu apa yang ada di depannya.¶Terakhir, isi dipisahkan dari program. Petugas benteng dapat mengganti jam buka tanpa menyentuh kode. Aplikasi yang baik terus hidup setelah pembuatnya lulus.
+focus: Pemampatan = pengurangan ukuran berkas agar lebih cepat dimuat ;; Pemuatan bertahap = memuat konten hanya ketika akan dilihat ;; Teks alternatif = keterangan gambar yang dibacakan pembaca layar
+fex: Foto 6 megabyte menjadi 0,3 megabyte ;; Foto keempat dimuat setelah layar digeser ;; “Gerbang batu melengkung dengan tahun 1612”
+quiz: Sepuluh foto berukuran 0,3 megabyte berjumlah … || 3 megabyte || 30 megabyte || 0,03 megabyte || 60 megabyte || 10 × 0,3.
+quiz: Ukuran foto berkurang dari 60 menjadi 3 megabyte, yaitu … || 95% || 57% || 5% || 20% || 57/60.
+quiz: Teks alternatif yang baik untuk foto gerbang adalah … || “Gerbang batu melengkung dengan tahun 1612” || “gambar1” || “foto bagus” || “klik di sini” || Menjelaskan isi yang penting.
+quiz: Isi dipisahkan dari kode agar … || petugas dapat memperbaruinya sendiri || aplikasinya lebih berat || pembuatnya selalu diperlukan || fotonya hilang || Perawatan menjadi mudah.
+quiz: Pemuatan bertahap membuat layar pertama … || lebih cepat terbuka || tidak memiliki foto || lebih gelap || selalu luring || Hanya konten yang terlihat yang dimuat.
+task: Buka tiga halaman web. Catat waktu muatnya dan periksa apakah gambarnya memiliki teks alternatif.
+disc: Foto warga setempat membuat aplikasi menarik. Izin apa yang diperlukan, dan bagaimana jika mereka berubah pikiran?
+pem: Wisatawan menunggu 18 detik lalu menutup aplikasimu. Apa yang membuatnya lambat? || Benteng tua dengan ponsel dan wisatawan || sky(#fff6e2,#ffffff) + ground(180,#e6d3ac) + fort(80,178,.6) + txt(205,166,"📱",56) + person(325,197,.85,#a16207) + txt(200,40,"kenapa lama sekali?",20,#14306e) + txt(235,86,"18 detik → 2 detik",15,#b91c1c) + txt(200,221,"ringan · bertahap · mudah diakses",13,#7c2d12)
+lead: Konten terbaik adalah konten yang benar-benar sampai ke layar setiap orang.
+sec: Memilih ukuran yang tepat || Sesuaikan lebar gambar dengan layar dan mampatkan tanpa merusak isi. || 6 MB → 0,3 MB
+sec: Memuat bertahap || Tampilkan teks dahulu, lalu gambar yang terlihat, kemudian sisanya. || 18 detik → 2 detik
+sec: Konten untuk semua || Sediakan teks alternatif, takarir, kontras, dan ukuran huruf yang dapat diperbesar. || pembaca layar membaca keterangan
+sec: Memisahkan isi dan program || Simpan isi dalam berkas atau basis data yang dapat diubah petugas. || jam buka diubah tanpa kode
+sec: Izin dan sumber || Catat pemilik foto, suara, dan cerita beserta syarat pemakaiannya. || nama + izin + tanggal
+lkpd: Klinik Aplikasi || 80 menit || Periksa satu layar aplikasi. Hitung ukuran kontennya dan buat daftar perbaikan. ;; Tabel pemeriksaan: || Pemeriksaan konten || Konten;Ukuran;Masalah;Perbaikan / Foto 1;…;…;… / Foto 2;…;…;… / Suara;…;…;… / Teks;…;…;… / Kemudahan akses;…;…;…
+proj: Panduan Saku Tempat Kita || Kelompok (4–5 orang) || Bagaimana aplikasi ringan dapat memperkenalkan satu tempat di sekitar sekolah kepada semua orang? || Purwarupa aplikasi dengan foto, suara, teks alternatif, dan panduan pembaruan. || Pilih tempat dan minta izin pengelolanya. ;; Kumpulkan foto, suara, dan cerita. ;; Mampatkan dan tulis teks alternatif. ;; Susun layar yang memuat bertahap. ;; Uji pada ponsel lama dan pembaca layar. || “Ringan dibuka, mudah dipahami, siapa pun pemakainya.”
+game: Roket Ringan || 🧩 || rocket || Kurangi beban konten agar roket aplikasimu dapat lepas landas. || Ukuran konten ;; Kemudahan akses ;; Merawat aplikasi
+g1: 5 foto × 2 megabyte berukuran … || 10 megabyte || 7 megabyte || 2,5 megabyte
+g1: 8 megabyte menjadi 2 megabyte berarti berkurang … || 75% || 25% || 60%
+g1: Foto untuk layar ponsel tidak perlu berukuran … || poster || layar || kecil
+g1: Yang dimuat lebih dahulu sebaiknya … || teks dan gambar yang terlihat || semua video || iklan
+g1: 20 megabyte pada laju 2 megabyte per detik memerlukan … || 10 detik || 40 detik || 22 detik
+g2: Keterangan gambar untuk pembaca layar disebut … || teks alternatif || takarir suara || tanda air
+g2: Rekaman suara pemandu perlu disertai … || naskah tertulis || lagu keras || kata sandi
+g2: Huruf abu-abu muda pada latar putih … || sulit dibaca || sangat jelas || wajib dipakai
+g2: Teks alternatif untuk garis hiasan sebaiknya … || dikosongkan || sepanjang halaman || berisi iklan
+g2: Aplikasi untuk tempat tanpa sinyal memerlukan … || mode luring || video langsung || sinyal lebih kuat saja
+g3: Jam buka berubah. Yang seharusnya diubah adalah … || berkas isi || seluruh kode || nama aplikasi
+g3: Foto milik warga dipakai setelah … || ada izin tertulis || diunduh || diberi hiasan
+g3: Pemilik foto menarik izinnya. Tim harus … || menghapus fotonya || mengabaikannya || mengganti namanya
+g3: Uji pada ponsel lama berguna untuk … || mengetahui batas terberat || pamer || memilih warna
+g3: Panduan pembaruan ditulis untuk … || petugas pengganti || pesaing || pembuat ponsel
+info: Konten dalam Aplikasi || 🪶:Ringan:mampatkan ;; ⏳:Bertahap:yang terlihat dahulu ;; ♿:Akses:teks alternatif ;; 🔄:Rawat:pisahkan isi || Cepat dibuka, mudah dirawat
+flow: Memasang Konten || io:Input: foto, suara, dan teks berizin ;; p:Sesuaikan ukuran dan mampatkan ;; p:Tulis teks alternatif dan naskah suara ;; d:Apakah layar pertama terbuka dalam tiga detik?|Kurangi atau tunda konten yang berat ;; p:Simpan isi terpisah dari kode ;; io:Output: aplikasi yang ringan dan mudah diakses
+## 5
+meta: sem=1 | el=1 | emoji=📡 | model=Discovery | mode=read | tp=F.1.2
+title: Konsep Internet untuk Segala
+desc: Menjelaskan lapisan, data, dan keamanan sistem Internet untuk Segala (IoT).
+tt: Kasus – lemari vaksin yang mati tengah malam
+mt: Pesan Pukul Dua Pagi
+text: Listrik di pulau contoh padam pukul dua pagi. Lemari pendingin puskesmas berhenti bekerja. Di dalamnya ada vaksin yang harus disimpan antara 2 dan 8 °C. Tahun lalu kejadian seperti ini baru diketahui pada pagi hari, dan semua vaksin terbuang.¶Malam ini ponsel Pak Mus bergetar: “Suhu 7,4 °C dan naik.” Ia datang membawa kotak es. Vaksinnya selamat. Pesan itu berasal dari sebuah sensor kecil. Benda yang membaca keadaan, tersambung ke jaringan, dan bertukar data disebut bagian dari [[Internet untuk Segala]] atau IoT.¶Sistemnya memiliki empat lapisan. Perangkat membaca suhu. Jaringan mengirimkannya. Peladen menyimpan dan mengolah. Aplikasi menampilkan dan memberi peringatan. Alat penghubung antara banyak sensor dan internet disebut [[gerbang data]].¶Sensor mengirim suhu setiap 5 menit, jadi 288 data sehari. Mengapa tidak setiap detik? Datanya menjadi 86.400, baterainya cepat habis, dan suhu lemari tidak berubah secepat itu. Jeda antara pengiriman dan penerimaan disebut [[latensi]].¶Perangkat kecil juga menjadi pintu bagi penjahat. Kata sandi bawaan pabrik harus diganti, perangkat diperbarui, dan jaringannya dipisahkan dari komputer data pasien.
+focus: Internet untuk Segala = benda yang tersambung ke jaringan, membaca keadaan, dan bertukar data ;; Gerbang data = penghubung antara banyak sensor dan internet ;; Latensi = jeda antara pengiriman dan penerimaan data
+fex: Sensor suhu lemari vaksin ;; Alat di puskesmas yang mengumpulkan data tiga lemari ;; Pesan tiba dua detik setelah suhu naik
+quiz: Pengiriman setiap 5 menit menghasilkan … data sehari. || 288 || 1.440 || 120 || 5 || 24 × 60 : 5.
+quiz: Lapisan yang memberi peringatan kepada Pak Mus adalah … || aplikasi || perangkat || jaringan listrik || kabel || Aplikasi menampilkan data dan pesan.
+quiz: Suhu yang aman untuk vaksin pada cerita itu adalah … || 5 °C || 9 °C || −2 °C || 12 °C || Antara 2 dan 8 °C.
+quiz: Sensor tidak mengirim setiap detik terutama karena … || menghemat baterai dan suhu berubah lambat || sensornya malas || internet melarang || vaksinnya sedikit || Selang waktu disesuaikan dengan kebutuhan.
+quiz: Langkah pertama mengamankan perangkat baru adalah … || mengganti kata sandi bawaan || menempelkan kata sandinya || mematikan pembaruan || menyatukannya dengan data pasien || Kata sandi bawaan diketahui banyak orang.
+task: Rancang satu benda di sekolah yang berguna jika tersambung. Tulis data, selang waktu, dan orang yang menerima pesannya.
+disc: Apakah semua benda perlu tersambung ke internet? Sebutkan benda yang lebih baik tidak.
+pem: Listrik padam pukul dua pagi. Bagaimana petugas tahu vaksinnya dalam bahaya? || Lemari pendingin, sinyal, dan petugas || sky(#e3ebfb,#ffffff) + moon(370,78,13) + ground(180,#cfd8ea) + txt(90,166,"🧊",54) + txt(200,166,"📡",52) + person(300,197,.85,#0f766e) + txt(190,40,"siapa yang berjaga malam?",19,#14306e) + txt(150,88,"7,4 °C dan naik",15,#b91c1c) + txt(200,221,"perangkat · jaringan · peladen · aplikasi",12,#14306e)
+lead: Benda yang tersambung dapat berjaga ketika manusia beristirahat.
+sec: Empat lapisan || Perangkat membaca, jaringan mengirim, peladen mengolah, aplikasi menyampaikan. || sensor → jaringan → peladen → ponsel
+sec: Selang pengiriman || Sesuaikan dengan kecepatan perubahan, baterai, dan bahaya. || tiap 5 menit = 288 data sehari
+sec: Memilih jaringan || Wi-Fi cepat tetapi boros, jaringan jarak jauh hemat tetapi lambat. || jarak · daya · kecepatan
+sec: Ketika jaringan putus || Perangkat menyimpan data sementara dan tetap memberi tanda di tempat. || simpan → kirim kembali
+sec: Keamanan perangkat || Ganti kata sandi, perbarui, dan pisahkan jaringannya. || IoT ≠ jaringan data pasien
+lkpd: Merancang Penjaga Digital || 80 menit || Uraikan empat lapisan sistem IoT untuk satu masalah. Hitung banyak datanya dan tentukan keamanannya. ;; Tabel lapisan: || Lapisan sistem || Lapisan;Pilihan;Alasan / Perangkat dan sensor;…;… / Selang waktu dan banyak data;…;… / Jaringan;…;… / Peladen;…;… / Aplikasi dan penerima pesan;…;… / Keamanan;…;…
+proj: Benda yang Berjaga || Kelompok (3–4 orang) || Benda apa di sekitar kita yang dapat mencegah kerugian jika dapat memberi kabar? || Rancangan empat lapisan dan simulasi pesan peringatan. || Cari kerugian yang diketahui terlambat. ;; Tentukan data dan batas amannya. ;; Gambar empat lapisan sistem. ;; Simulasikan keadaan aman dan bahaya. ;; Periksa keamanan dan cadangannya. || “Berjaga tanpa mengganggu.”
+game: Duel Lapisan || 📡 || duel || Adu cepat menyusun lapisan, menghitung data, dan menjaga perangkat. || Lapisan IoT ;; Menghitung data ;; Keamanan perangkat
+g1: Membaca suhu adalah tugas lapisan … || perangkat || aplikasi || peladen
+g1: Menyimpan data berbulan-bulan adalah tugas … || peladen || sensor || baterai
+g1: Menampilkan grafik di ponsel adalah tugas … || aplikasi || jaringan || perangkat
+g1: Menghubungkan banyak sensor ke internet adalah tugas … || gerbang data || layar || pencetak
+g1: Jeda pengiriman disebut … || latensi || resolusi || lisensi
+g2: Data setiap 10 menit selama sehari berjumlah … || 144 || 240 || 60
+g2: Data setiap jam selama seminggu berjumlah … || 168 || 24 || 7
+g2: 3 sensor, masing-masing 288 data sehari, menghasilkan … || 864 || 291 || 288
+g2: Suhu aman 2–8 °C. Suhu 8,6 °C berarti … || melewati batas || aman || terlalu dingin
+g2: Selang waktu diperpanjang membuat baterai … || lebih awet || cepat habis || meledak
+g3: Kata sandi bawaan perangkat harus … || diganti || dibagikan || dihafal semua orang
+g3: Kamera IoT dan data pasien sebaiknya berada di jaringan … || terpisah || sama || terbuka
+g3: Internet putus. Perangkat yang baik … || menyimpan data sementara || berhenti selamanya || menghapus semua
+g3: Pesan peringatan dikirim kepada … || orang yang dapat bertindak || semua orang di kota || tidak ada
+g3: Perangkat yang tidak lagi diperbarui sebaiknya … || diganti || dibiarkan || dipasang lebih banyak
+info: Internet untuk Segala || 🌡️:Perangkat:membaca ;; 📶:Jaringan:mengirim ;; 🗄️:Peladen:mengolah ;; 🔔:Aplikasi:memberi tahu || Empat lapisan, satu peringatan
+flow: Memantau Lemari Vaksin || io:Input: suhu setiap lima menit ;; p:Kirim suhu ke peladen lewat gerbang data ;; d:Apakah suhu berada antara 2 dan 8 °C?|Kirim peringatan kepada petugas ;; p:Simpan data dan perbarui grafik ;; p:Tunggu lima menit ;; io:Output: vaksin yang terpantau
+## 6
+meta: sem=1 | el=1 | emoji=🌊 | model=PjBL | mode=project | tp=F.1.3
+title: Proyek Aplikasi Internet untuk Segala
+desc: Mengembangkan aplikasi atau simulasi IoT yang mengirim peringatan yang dapat dipercaya.
+tt: Proyek – peringatan dini sungai
+mt: Sungai yang Naik dalam Empat Puluh Menit
+text: Hujan di hulu tidak selalu terlihat di hilir. Tahun lalu sungai contoh naik dalam 40 menit, dan warga baru sadar ketika air masuk dapur. Kelas XII ingin memberi mereka waktu untuk bersiap.¶Mereka memasang sensor jarak di bawah jembatan. Warga membantu menentukan [[ambang]], yaitu nilai yang memicu tindakan: 120 cm berarti siaga, 160 cm berarti awas. Setiap pembacaan dikirim ke aplikasi dan sirene kecil.¶Minggu pertama gagal. Sirene berbunyi lima kali padahal air tenang. Setiap kali perahu lewat, sensor mengira airnya naik. Peringatan yang muncul tanpa bahaya disebut [[peringatan palsu]]. Pada peringatan kelima, warga mulai tidak peduli. Itu lebih berbahaya daripada tidak ada sirene.¶Mereka mengubah aturannya. Peringatan hanya dikirim jika tiga pembacaan berturut-turut melewati ambang. Perahu lewat dalam beberapa detik, banjir tidak. Selama enam minggu berikutnya hanya ada satu peringatan palsu, dan satu peringatan benar datang 35 menit sebelum air masuk rumah.¶Aplikasi juga memuat tindakan: ke mana pergi dan siapa yang dibantu dahulu. Pada proyek ini kelompokmu membuat aplikasi IoT sendiri. Jika tidak ada perangkat, pakailah [[simulasi]] dengan data buatan.
+focus: Ambang = nilai yang memicu tindakan atau peringatan ;; Peringatan palsu = peringatan yang muncul tanpa bahaya ;; Simulasi = tiruan keadaan dengan data buatan untuk menguji sistem
+fex: 120 cm siaga, 160 cm awas ;; Sirene berbunyi karena perahu lewat ;; Deret angka tinggi air yang dibuat sendiri
+quiz: Pembacaan 118, 165, 119 cm dengan aturan tiga kali berturut-turut menghasilkan … || tidak ada peringatan || peringatan awas || peringatan siaga || alat rusak || Hanya satu pembacaan melewati ambang.
+quiz: Pembacaan 162, 164, 167 cm menghasilkan … || peringatan awas || peringatan siaga || tidak ada peringatan || peringatan palsu || Tiga kali berturut-turut di atas 160 cm.
+quiz: Peringatan palsu yang sering berbahaya karena … || warga tidak lagi percaya || baterainya bertambah || airnya surut || sensornya membesar || Peringatan sungguhan dapat diabaikan.
+quiz: Pesan peringatan yang paling membantu berbunyi … || “Awas, air 162 cm. Pindah ke balai desa sekarang.” || “Data 162.” || “Perhatian!” || “Kode merah 7.” || Menyebut keadaan dan tindakan.
+quiz: Jika tiga pembacaan diambil setiap 2 menit, peringatan datang paling cepat … setelah pembacaan pertama yang melewati ambang. || 4 menit || 6 menit || 2 menit || 0 menit || Ada dua selang waktu di antara tiga pembacaan.
+task: Tulis sepuluh angka tinggi air buatan. Terapkan aturan tiga kali berturut-turut dan tentukan saat peringatannya.
+disc: Lebih baik terlalu sering memperingatkan atau terlambat memperingatkan? Siapa yang harus ikut menentukan ambangnya?
+pem: Sirene berbunyi lima kali minggu ini, tetapi tidak ada banjir. Apa yang akan dilakukan warga pada bunyi keenam? || Sungai, sirene, dan warga || sky(#dcecf5,#ffffff) + sea(150,#7cb9d6,#2f7fa8) + ground(185,#d6cfb4) + house(75,180,.6,#f3d9a4,#b45309) + txt(200,150,"🚨",46) + person(325,197,.85,#2563c9) + txt(200,40,"masih percaya sirenenya?",19,#14306e) + txt(200,80,"siaga 120 cm, awas 160 cm",14,#b91c1c) + txt(200,221,"ambang · uji · percaya · bertindak",13,#7c2d12)
+lead: Peringatan hanya berguna jika dipercaya dan disertai tindakan.
+sec: Menentukan ambang || Gunakan data lama dan pengalaman warga untuk memilih batas. || siaga 120 cm, awas 160 cm
+sec: Mengurangi peringatan palsu || Periksa beberapa pembacaan sebelum bertindak. || 3 kali berturut-turut
+sec: Menulis pesan || Sebutkan keadaan, tempat, waktu, dan tindakan. || apa + di mana + lakukan apa
+sec: Menguji dengan simulasi || Siapkan data tenang, naik perlahan, naik cepat, dan data rusak. || uji sebelum hujan
+sec: Merawat sistem || Tentukan pemeriksa baterai, sensor, dan nomor penerima pesan. || nama + jadwal
+lkpd: Lembar Proyek IoT || 80 menit dan pengerjaan 4 minggu || Kembangkan aplikasi atau simulasi IoT dengan ambang, pesan, dan pengujian. ;; Tabel pengembangan: || Pengembangan aplikasi || Bagian;Isi;Hasil uji / Masalah dan penerima manfaat;…;… / Sensor dan selang waktu;…;… / Ambang dan aturannya;…;… / Pesan peringatan;…;… / Peringatan palsu;…;… / Ketika jaringan putus;…;… / Perawatan;…;…
+proj: Penjaga Kampung || Kelompok (4–5 orang) || Peringatan apa yang dapat memberi warga waktu untuk bersiap? || Aplikasi atau simulasi, laporan uji, dan panduan tindakan warga. || Wawancarai warga tentang bahaya yang pernah terjadi. ;; Tentukan data, ambang, dan aturannya. ;; Buat aplikasi atau simulasinya. ;; Uji dengan empat keadaan dan kurangi peringatan palsu. ;; Latih tindakan bersama warga. || “Peringatan yang dipercaya menyelamatkan.”
+game: Kabur dari Banjir || 🌊 || escape || Atur ambang dan pesan yang tepat sebelum air mencapai pintu. || Menerapkan ambang ;; Peringatan palsu ;; Pesan dan tindakan
+g1: Siaga 120 cm. Air 110 cm berarti … || belum siaga || siaga || awas
+g1: Awas 160 cm. Air 171 cm berarti … || awas || aman || belum siaga
+g1: Air naik 20 cm setiap 10 menit. Dari 120 ke 160 cm perlu … || 20 menit || 40 menit || 10 menit
+g1: Ambang yang terlalu rendah menyebabkan … || terlalu sering berbunyi || tidak pernah berbunyi || sensor hilang
+g1: Ambang yang terlalu tinggi menyebabkan … || peringatan terlambat || peringatan terlalu sering || air surut
+g2: Aturan tiga berturut-turut: 121, 119, 125. Hasilnya … || tidak ada peringatan || siaga || awas
+g2: Aturan sama: 122, 126, 131. Hasilnya … || siaga || awas || tidak ada
+g2: 5 peringatan palsu dari 6 peringatan. Yang benar … || 1 || 5 || 6
+g2: Daun menutupi sensor. Perbaikannya … || dibersihkan berkala || dibiarkan || dicat merah
+g2: Data −50 cm harus dianggap … || keliru || banjir || aman
+g3: Pesan yang baik menyebut … || tindakan yang harus dilakukan || kode sensor saja || nama pembuat
+g3: Yang dibantu lebih dahulu saat mengungsi adalah … || lansia, anak, dan orang sakit || televisi || motor
+g3: Internet putus. Peringatan tetap terdengar lewat … || sirene di tempat || surel || unggahan
+g3: Sistem diuji … || sebelum musim hujan || saat banjir saja || tidak pernah
+g3: Ambang ditentukan bersama … || warga dan ahli || penjual sensor saja || murid sendiri saja
+info: Peringatan Dini || 📏:Ambang:batas yang disepakati ;; 🔁:Pastikan:beberapa pembacaan ;; 📣:Pesan:sebut tindakannya ;; 🧰:Rawat:sebelum bahaya || Dipercaya, jelas, dan tepat waktu
+flow: Peringatan Dini Sungai || io:Input: tinggi air setiap dua menit ;; p:Buang nilai yang mustahil ;; d:Apakah tiga pembacaan berturut-turut melewati ambang?|Simpan data dan tunggu pembacaan berikutnya ;; p:Bunyikan sirene dan kirim pesan tindakan ;; p:Catat apakah peringatannya benar ;; io:Output: warga yang siap bertindak
