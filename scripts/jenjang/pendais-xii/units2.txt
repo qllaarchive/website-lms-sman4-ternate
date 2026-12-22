@@ -1,0 +1,258 @@
+## 7
+meta: sem=2 | el=2 | emoji=📜 | model=Inquiry | mode=read | tp=F.2.3
+title: Mawaris: Ahli Waris dan Bagiannya
+desc: Menganalisis ketentuan waris dalam QS an-Nisa’/4: 7, 11, dan 12 tentang ahli waris, kewajiban sebelum pembagian, dan bagian masing-masing.
+tt: Kisah – kebun cengkih yang diperebutkan
+mt: Kebun Cengkih yang Diperebutkan
+text: Belum tujuh hari Pak Salim wafat, anak-anaknya sudah bertengkar tentang kebun cengkih. Ada yang ingin menjualnya, ada yang merasa paling berhak karena paling lama merawat ayah.¶Bu Salim menghentikan mereka. “Ayah masih punya utang di koperasi, dan pernah berwasiat untuk musala.” Mereka terdiam. Tidak ada yang mengingatnya.¶Mereka menemui Ustaz Karim. Beliau menulis urutan di kertas: biaya pengurusan jenazah, pelunasan utang, lalu [[wasiat]] paling banyak sepertiga harta. Baru sisanya dibagi sebagai warisan. Urutan ini disebut dalam QS an-Nisa’/4: 11–12, “setelah dipenuhi wasiat dan dibayar utangnya.”¶Kemudian beliau menjelaskan dua kelompok utama ahli waris. [[Ashabul furudh]] memperoleh bagian tertentu, misalnya istri seperdelapan jika ada anak. [[Asabah]] menerima sisa, misalnya anak laki-laki bersama anak perempuan.¶“Mengapa Allah merinci bagian ini sampai angkanya?” tanya si bungsu. Ustaz tersenyum, “Karena Allah tahu, urusan harta paling mudah memutus persaudaraan.” Malam itu mereka kembali duduk satu tikar, seperti ketika ayah masih ada.
+focus: Mawaris = ilmu tentang pembagian harta peninggalan kepada yang berhak ;; Ashabul furudh = ahli waris yang bagiannya sudah ditentukan ;; Asabah = ahli waris yang menerima sisa harta
+fex: Menghitung bagian istri, ibu, ayah, dan anak ;; Istri mendapat 1/8 jika pewaris mempunyai anak ;; Anak laki-laki bersama anak perempuan menerima sisa
+quiz: Yang didahulukan sebelum warisan dibagi adalah … || biaya jenazah, utang, dan wasiat || pesta keluarga || pembagian tanah || hadiah untuk tamu || Disebut dalam QS an-Nisa’/4: 11–12.
+quiz: Wasiat paling banyak … harta setelah utang dilunasi. || sepertiga || setengah || seluruh || dua pertiga || Agar ahli waris tidak dirugikan.
+quiz: Bagian istri jika pewaris mempunyai anak adalah … || 1/8 || 1/4 || 1/2 || 1/6 || Jika tidak ada anak, bagiannya 1/4.
+quiz: Ahli waris yang menerima sisa disebut … || asabah || ashabul furudh || wasi || kreditur || Contohnya anak laki-laki.
+quiz: Orang yang membunuh pewaris … || tidak berhak mewarisi || mendapat bagian dua kali || mendapat setengah || tetap mewarisi seperti biasa || Pembunuhan menghalangi warisan.
+task: Buat pohon keluarga dari satu contoh yang disamarkan. Tandai siapa yang termasuk ahli waris dan siapa yang terhalang, lengkap dengan alasannya.
+disc: Seorang anak perempuan merawat ayahnya bertahun-tahun. Bagaimana keluarga dapat menghargai jasanya tanpa melanggar ketentuan waris?
+pem: Semua mengingat kebun, tidak ada yang mengingat utang. Apa yang harus diselesaikan lebih dahulu? || Ustaz menjelaskan urutan pembagian || sky(#eef3e2,#ffffff) + ground(180,#cbd9ab) + txt(90,167,"📜",46) + txt(195,167,"🌳",50) + person(325,197,.85,#0f766e) + txt(190,40,"utang dahulu, baru warisan",19,#14306e) + txt(150,82,"QS an-Nisa’/4: 11–12",15,#b91c1c) + txt(200,217,"jenazah · utang · wasiat · waris",12,#3f6212)
+lead: Allah merinci pembagian warisan agar harta tidak memutus tali persaudaraan.
+sec: Dasar hukum waris || Laki-laki dan perempuan sama-sama berhak atas peninggalan orang tua dan kerabat, sedikit atau banyak. || لِلرِّجَالِ نَصِيبٌ مِمَّا تَرَكَ الْوَالِدَانِ وَالْأَقْرَبُونَ
+sec: Kewajiban sebelum pembagian || Biaya pengurusan jenazah, pelunasan utang, dan wasiat paling banyak sepertiga. Harta bersama suami istri dipisahkan lebih dahulu menurut aturan yang berlaku. || Harta Rp90 juta, utang Rp15 juta, sisa Rp75 juta
+sec: Sebab dan penghalang || Sebabnya adalah keturunan dan perkawinan yang sah. Penghalangnya antara lain membunuh pewaris dan perbedaan agama. || Pembunuh tidak mewarisi
+sec: Bagian tertentu || Suami 1/2 atau 1/4, istri 1/4 atau 1/8, ibu 1/3 atau 1/6, ayah 1/6 jika ada anak, anak perempuan tunggal 1/2, dua atau lebih 2/3. || Bagian berubah menurut ada tidaknya anak
+sec: Penerima sisa || Anak laki-laki, atau anak laki-laki bersama anak perempuan dengan perbandingan dua banding satu. Tanggung jawab nafkah laki-laki menjadi salah satu hikmahnya. || لِلذَّكَرِ مِثْلُ حَظِّ الْأُنْثَيَيْنِ
+lkpd: Pohon Ahli Waris || 80 menit || Baca empat keadaan keluarga. Gambarlah pohon keluarganya, tentukan ahli waris, yang terhalang, dan bagian setiap ashabul furudh. ;; Tabel pengamatan: || Menentukan bagian || Kasus;Ahli waris;Bagian tertentu;Penerima sisa / Istri dan 2 anak laki-laki;…;…;… / Suami dan ibu, tanpa anak;…;…;… / Ibu, ayah, 1 anak laki-laki;…;…;… / 2 anak perempuan dan ayah;…;…;…
+proj: Klinik Waris Keluarga || Kelompok (4–5 orang) || Bagaimana menjelaskan ketentuan waris kepada keluarga dengan sederhana dan damai? || Bagan alur, daftar bagian, dan video penjelasan lima menit. || Pelajari ayat dan ketentuannya. ;; Buat bagan alur sebelum pembagian. ;; Susun daftar bagian ahli waris. ;; Minta guru atau penyuluh memeriksa. ;; Rekam penjelasan untuk warga. || “Tahu bagiannya, terjaga rukunnya.”
+game: Kabur dari Kebun Warisan || 📜 || escape || Buka gerbang kebun dengan menentukan ahli waris, urutan, dan bagiannya. || Istilah dan urutan ;; Ahli waris ;; Bagian
+g1: Orang yang meninggal dan meninggalkan harta disebut … || pewaris || ahli waris || saksi
+g1: Orang yang berhak menerima warisan disebut … || ahli waris || pewaris || wali nikah
+g1: Ilmu waris juga disebut ilmu … || faraid || tajwid || falak
+g1: Ayat utama tentang pembagian waris terdapat dalam surah … || an-Nisa’ || al-Fatihah || an-Nas
+g1: Sebelum dibagi, harta dipakai untuk melunasi … || utang pewaris || utang tetangga || biaya pesta
+g2: Suami mendapat … jika istri yang wafat tidak mempunyai anak. || 1/2 || 1/4 || 1/8
+g2: Istri mendapat … jika suami yang wafat tidak mempunyai anak. || 1/4 || 1/8 || 1/2
+g2: Ibu mendapat … jika pewaris mempunyai anak. || 1/6 || 1/3 || 1/2
+g2: Anak perempuan tunggal tanpa anak laki-laki mendapat … || 1/2 || 1/8 || 1/6
+g2: Dua anak perempuan tanpa anak laki-laki mendapat … || 2/3 || 1/3 || 1/4
+g3: Anak laki-laki dan anak perempuan menerima sisa dengan perbandingan … || 2 : 1 || 1 : 2 || 3 : 1
+g3: Harta 60 juta, utang 12 juta. Sisa sebelum wasiat … || 48 juta || 72 juta || 12 juta
+g3: Wasiat paling banyak dari sisa 48 juta adalah … || 16 juta || 24 juta || 12 juta
+g3: Hal yang menghalangi warisan adalah … || membunuh pewaris || tinggal di kota lain || masih sekolah
+g3: Ahli waris yang masih kecil … || tetap mendapat bagiannya || tidak mendapat bagian || menunggu izin kakaknya
+info: Sebelum Warisan Dibagi || ⚰️:Jenazah:biaya yang wajar ;; 💳:Utang:lunasi seluruhnya ;; ✍️:Wasiat:paling banyak sepertiga ;; 👨‍👩‍👧:Waris:bagi menurut ketentuan || Selesaikan kewajiban, jaga persaudaraan
+flow: Menyiapkan Pembagian Warisan || io:Input: harta peninggalan ;; p:Keluarkan biaya jenazah dan pisahkan harta bersama ;; d:Apakah semua utang sudah dilunasi?|Lunasi lebih dahulu ;; p:Laksanakan wasiat paling banyak sepertiga ;; p:Tentukan ahli waris dan penghalangnya ;; io:Output: harta siap dibagi
+## 8
+meta: sem=2 | el=2 | emoji=🧮 | model=PBL | mode=read | tp=F.2.4
+title: Mawaris: Menghitung dan Bermusyawarah
+desc: Menghitung pembagian warisan pada berbagai keadaan keluarga dan menyelesaikan perbedaan dengan musyawarah.
+tt: Masalah – angka yang membuat lega
+mt: Angka yang Membuat Lega
+text: Setelah biaya jenazah, utang, dan wasiat dibayar, harta Pak Salim tersisa Rp96.000.000. Ahli warisnya seorang istri, satu anak laki-laki, dan dua anak perempuan.¶Si sulung mengambil kalkulator. Ibu mendapat 1/8, yaitu Rp12.000.000. Sisanya Rp84.000.000 untuk anak-anak. Anak laki-laki dihitung dua bagian, setiap anak perempuan satu bagian. Jumlahnya empat bagian, sehingga satu bagian Rp21.000.000. Anak laki-laki menerima Rp42.000.000, setiap anak perempuan Rp21.000.000.¶Mereka memeriksa: 12 + 42 + 21 + 21 = 96. Tepat. Tidak ada yang hilang, tidak ada yang dicurigai.¶Lalu terjadi sesuatu yang tidak ada dalam [[kalkulator]]. Si sulung berkata, “Bagianku kuserahkan sebagian untuk Adik yang merawat Ayah.” Ustaz mengangguk. Setelah setiap orang mengetahui haknya, mereka boleh berdamai dan memberi dengan rela. Dalam Kompilasi Hukum Islam, kesepakatan seperti itu diakui sesudah masing-masing menyadari bagiannya.¶Kertas perhitungan dan [[kesepakatan]] ditandatangani di atas meterai. Yang tersisa dari malam itu bukan angka, melainkan rasa [[lega]].
+focus: Asal masalah = penyebut yang dipakai untuk menghitung bagian ahli waris ;; Pemeriksaan = menjumlahkan semua bagian agar sama dengan harta ;; Perdamaian = kesepakatan rela setelah semua ahli waris mengetahui haknya
+fex: Bagian 1/8 dan 1/6 memakai asal masalah 24 ;; 12 + 42 + 21 + 21 = 96 juta ;; Kakak menyerahkan sebagian haknya kepada adik
+quiz: Harta Rp96.000.000. Bagian istri 1/8 adalah … || Rp12.000.000 || Rp24.000.000 || Rp8.000.000 || Rp16.000.000 || 96 : 8.
+quiz: Sisa Rp84.000.000 untuk satu anak laki-laki dan dua anak perempuan. Satu bagian bernilai … || Rp21.000.000 || Rp28.000.000 || Rp42.000.000 || Rp12.000.000 || 84 : 4 bagian.
+quiz: Setelah menghitung, hasilnya diperiksa dengan … || menjumlahkan semua bagian || menebak || mengundi || menanyakan tetangga || Harus sama dengan harta yang dibagi.
+quiz: Perdamaian pembagian yang benar dilakukan … || setelah semua mengetahui haknya dan rela || sebelum haknya dijelaskan || dengan ancaman || tanpa memberi tahu adik bungsu || Kerelaan memerlukan pengetahuan.
+quiz: Asal masalah untuk bagian 1/6 dan 1/8 adalah … || 24 || 14 || 48 || 6 || Kelipatan persekutuan terkecil dari 6 dan 8.
+task: Buat satu soal waris dari keluarga rekaan dengan tiga ahli waris. Selesaikan, periksa jumlahnya, lalu tukar dengan temanmu.
+disc: Keluarga ingin membagi warisan sama rata. Dalam keadaan apa hal itu dapat dilakukan tanpa menzalimi siapa pun?
+pem: Setelah dihitung, tidak ada lagi yang curiga. Mengapa kejelasan angka dapat menyelamatkan persaudaraan? || Keluarga menghitung warisan bersama || sky(#e7f0fb,#ffffff) + ground(180,#c4d6ec) + txt(150,167,"🧮",48) + txt(235,167,"🤝",46) + person(60,197,.85,#1d4ed8) + person(325,197,.85,#be185d) + txt(190,40,"12 + 42 + 21 + 21 = 96",20,#14306e) + txt(190,82,"tepat, lalu ikhlas",16,#b91c1c) + txt(200,217,"hitung · periksa · rela · tulis",12,#1e3a8a)
+lead: Hitungan yang jelas menjaga hak, musyawarah yang tulus menjaga hati.
+sec: Langkah menghitung || Tentukan harta bersih, ahli waris, bagian tertentu, sisa, lalu bagikan sisa kepada asabah. Akhiri dengan pemeriksaan. || Harta bersih Rp96 juta
+sec: Contoh dengan istri dan anak || Istri 1/8. Sisa 7/8 untuk anak dengan perbandingan dua banding satu antara laki-laki dan perempuan. || 84 juta : 4 bagian = 21 juta
+sec: Contoh dengan orang tua || Jika ada anak laki-laki, ayah dan ibu masing-masing 1/6, sisanya untuk anak laki-laki. || Harta 60 juta: ayah 10, ibu 10, anak 40 juta
+sec: Contoh suami tanpa anak || Suami mendapat 1/2. Jika hanya bersama saudara laki-laki kandung, sisanya untuk saudara tersebut. || Harta 50 juta: suami 25, saudara 25 juta
+sec: Musyawarah dan pencatatan || Setelah hak diketahui, ahli waris boleh berdamai. Hasilnya ditulis dan disaksikan. Jika berselisih, pengadilan agama dapat membantu. || Surat kesepakatan keluarga
+lkpd: Bengkel Hitung Waris || 80 menit || Selesaikan tiga kasus waris secara bertahap, periksa jumlahnya, lalu perankan musyawarah untuk salah satu kasus. ;; Tabel pengamatan: || Perhitungan waris || Kasus;Bagian tertentu;Sisa;Setiap orang (Rp);Pemeriksaan / Istri, 1 anak laki-laki, harta 80 juta;…;…;…;… / Ayah, ibu, 1 anak laki-laki, harta 60 juta;…;…;…;… / Istri, 2 anak laki-laki, 3 anak perempuan, harta 64 juta;…;…;…;…
+proj: Lembar Hitung Waris || Kelompok (4–5 orang) || Bagaimana membuat alat bantu hitung waris yang mudah dipakai keluarga? || Lembar sebar dengan rumus sederhana, petunjuk, dan lima kasus uji. || Tentukan jenis keluarga yang dapat dihitung. ;; Susun rumus bagian dan sisa. ;; Uji dengan lima kasus. ;; Minta guru PAI dan guru Matematika memeriksa. ;; Tulis batas pemakaian alatnya. || “Jelas hitungannya, rukun keluarganya.”
+game: Roket Hitung Waris || 🧮 || rocket || Luncurkan roket dengan menghitung bagian ahli waris secara tepat. || Bagian dan pecahan ;; Hitungan ;; Musyawarah
+g1: 1/8 dari Rp80.000.000 adalah … || Rp10.000.000 || Rp8.000.000 || Rp20.000.000
+g1: 1/6 dari Rp60.000.000 adalah … || Rp10.000.000 || Rp6.000.000 || Rp12.000.000
+g1: 1/2 dari Rp50.000.000 adalah … || Rp25.000.000 || Rp50.000.000 || Rp12.500.000
+g1: 1/4 dari Rp40.000.000 adalah … || Rp10.000.000 || Rp4.000.000 || Rp20.000.000
+g1: 2/3 dari Rp90.000.000 adalah … || Rp60.000.000 || Rp30.000.000 || Rp45.000.000
+g2: Istri dan 1 anak laki-laki, harta 80 juta. Bagian anak … || Rp70.000.000 || Rp80.000.000 || Rp60.000.000
+g2: Sisa 60 juta untuk 1 anak laki-laki dan 1 anak perempuan. Anak perempuan … || Rp20.000.000 || Rp40.000.000 || Rp30.000.000
+g2: Sisa 56 juta untuk 2 anak laki-laki dan 3 anak perempuan. Satu bagian … || Rp8.000.000 || Rp11.200.000 || Rp14.000.000
+g2: Suami dan saudara laki-laki kandung, harta 50 juta. Suami mendapat … || Rp25.000.000 || Rp12.500.000 || Rp50.000.000
+g2: Ayah, ibu, dan anak laki-laki, harta 60 juta. Anak mendapat … || Rp40.000.000 || Rp20.000.000 || Rp50.000.000
+g3: Adik yang belum dewasa tidak tahu haknya. Kesepakatan sebaiknya … || ditunda sampai haknya dijelaskan dan dilindungi || diteruskan || dirahasiakan
+g3: Perselisihan waris yang buntu dapat dibawa ke … || pengadilan agama || kantor pos || pasar
+g3: Kesepakatan waris sebaiknya … || ditulis dan disaksikan || diucapkan saja || dilupakan
+g3: Memberikan sebagian hak dengan rela termasuk … || kebaikan || kewajiban semua orang || pelanggaran
+g3: Menyembunyikan harta peninggalan termasuk … || khianat || hemat || sabar
+info: Lima Langkah Menghitung || 💼:Bersihkan:kurangi utang dan wasiat ;; 👥:Tentukan:siapa ahli warisnya ;; ➗:Bagi:bagian tertentu lalu sisa ;; ✔️:Periksa:jumlahnya harus sama || Hitung tepat, hati tenang
+flow: Menghitung Warisan || io:Input: harta bersih dan daftar ahli waris ;; p:Hitung bagian tertentu ;; p:Bagikan sisanya kepada asabah ;; d:Apakah jumlah semua bagian sama dengan harta?|Periksa kembali perhitungannya ;; p:Musyawarahkan dan tulis kesepakatan ;; io:Output: warisan terbagi dengan rukun
+## 9
+meta: sem=2 | el=2 | emoji=📲 | model=PBL | mode=read | tp=F.2.5
+title: Muamalah Masa Kini: Belanja, Utang, dan Uang Digital
+desc: Menganalisis transaksi digital seperti jual beli daring, bayar nanti, pinjaman daring, dan dompet digital menurut ketentuan muamalah.
+tt: Kasus – sepatu yang dibayar tiga kali
+mt: Sepatu yang Dibayar Tiga Kali
+text: Sepatu itu berharga Rp400.000. Dafa menekan tombol [[bayar nanti]]. Ia lupa tanggalnya. Denda datang, lalu bunga, lalu ia meminjam dari aplikasi lain untuk menutupnya. Lima bulan kemudian ia sudah membayar Rp1.180.000, hampir tiga kali harga sepatunya.¶Pesan ancaman masuk ke nomor ibunya. Foto Dafa disebarkan kepada teman-temannya. Ternyata salah satu aplikasi itu tidak berizin.¶Bersama guru PAI dan guru Ekonomi, kelas membedah kasusnya. Masalahnya bukan ponselnya, melainkan akadnya. Tambahan karena menunda pembayaran utang adalah riba. Biaya yang tidak dijelaskan mengandung [[gharar]]. Menyebarkan foto peminjam adalah kezaliman.¶Lalu mereka menulis perbandingan. Jual beli daring dibolehkan jika barang, harga, dan waktu kirimnya jelas, serta pembeli memiliki hak memilih atau [[khiyar]] ketika barang cacat. QS an-Nisa’/4: 29 menegaskan perdagangan harus atas dasar saling rela.¶Dafa melapor, melunasi pokoknya, dan menghapus tiga aplikasi. Di dinding kamarnya ada satu kalimat baru: ingin bukan berarti [[butuh]].
+focus: Khiyar = hak memilih meneruskan atau membatalkan jual beli ;; Gharar = ketidakjelasan yang dapat merugikan salah satu pihak ;; Riba utang = tambahan yang disyaratkan karena menunda pembayaran utang
+fex: Mengembalikan sepatu yang robek ;; Biaya layanan yang tidak dijelaskan sebelum menekan setuju ;; Denda yang masuk ke pendapatan pemberi utang dan terus bertambah
+quiz: Syarat jual beli daring yang baik adalah … || barang, harga, dan waktu kirim jelas || fotonya paling menarik || penjual tanpa nama || pembeli tidak boleh bertanya || Kejelasan mencegah gharar.
+quiz: Hak membatalkan jual beli karena barang cacat disebut … || khiyar || ijab || idah || nisbah || Melindungi pembeli.
+quiz: Dafa membayar Rp1.180.000 untuk sepatu Rp400.000. Kelebihannya adalah … || Rp780.000 || Rp1.580.000 || Rp400.000 || Rp680.000 || 1.180.000 − 400.000.
+quiz: Sebelum meminjam secara daring, yang diperiksa adalah … || izin, akad, seluruh biaya, dan kemampuan membayar || warna aplikasinya || jumlah pengikutnya || hadiahnya || Izin dapat diperiksa di laman OJK.
+quiz: Menyebarkan foto peminjam untuk menagih utang … || kezaliman yang dilarang || boleh jika terlambat || termasuk nasihat || kewajiban penagih || Kehormatan manusia dijaga.
+task: Periksa satu aplikasi belanja atau dompet digital di rumahmu. Catat biaya, akad, dan cara mengajukan keluhan, lalu nilai kejelasannya.
+disc: Ulama berbeda pendapat tentang beberapa produk keuangan digital yang baru. Bagaimana seorang murid bersikap sebelum memakai produk semacam itu?
+pem: Sepatu yang sama dibayar hampir tiga kali. Di langkah mana Dafa seharusnya berhenti? || Murid memeriksa tagihan di ponsel || sky(#ebe9fb,#ffffff) + ground(180,#cfcaf0) + txt(90,167,"👟",48) + txt(195,167,"📲",46) + person(325,197,.85,#5b21b6) + txt(190,40,"ingin atau butuh?",21,#14306e) + txt(150,82,"400 ribu → 1,18 juta",15,#b91c1c) + txt(200,217,"jelas · rela · mampu · berizin",12,#4c1d95)
+lead: Teknologi mengubah cara bertransaksi, tetapi jujur, jelas, dan rela tetap menjadi ukurannya.
+sec: Prinsip yang tetap || Akad jelas, barang halal, saling rela, dan bebas dari riba, gharar, maisir, serta kezaliman. || إِلَّا أَنْ تَكُونَ تِجَارَةً عَنْ تَرَاضٍ مِنْكُمْ
+sec: Jual beli daring || Penjual menjelaskan barang dengan jujur. Pembeli membaca keterangan, menyimpan bukti, dan memakai haknya jika barang tidak sesuai. || Foto asli dan ukuran yang benar
+sec: Bayar nanti dan pinjaman daring || Periksa apakah ada tambahan atas utang, denda, dan biaya tersembunyi. Hindari utang untuk keinginan. || Menabung lima bulan untuk sepatu
+sec: Dompet digital || Uang di dalamnya adalah titipan atau alat bayar. Jaga kode rahasia dan pahami syarat potongan harga. || Kode OTP tidak dibagikan
+sec: Memenuhi janji transaksi || Bayar tepat waktu, kirim sesuai kesepakatan, dan selesaikan keluhan dengan baik. || أَوْفُوا بِالْعُقُودِ
+lkpd: Bedah Transaksi Digital || 80 menit || Periksa empat transaksi digital. Temukan akad, biaya, unsur yang bermasalah, dan saran perbaikannya. ;; Tabel pengamatan: || Pemeriksaan transaksi || Transaksi;Akad;Biaya dan risiko;Unsur bermasalah;Saran / Belanja daring;…;…;…;… / Bayar nanti;…;…;…;… / Pinjaman daring;…;…;…;… / Dompet digital;…;…;…;…
+proj: Klinik Belanja Cerdas || Kelompok (4–5 orang) || Bagaimana membantu teman dan keluarga bertransaksi digital dengan aman dan sesuai syariat? || Panduan satu halaman, simulasi biaya, dan layanan tanya jawab sehari. || Kumpulkan masalah yang sering terjadi. ;; Pelajari akad dan aturan resminya. ;; Buat simulasi biaya. ;; Susun panduan yang mudah. ;; Buka klinik dan catat pertanyaan. || “Baca dulu, baru setuju.”
+game: Duel Belanja Cerdas || 📲 || duel || Adu cepat mengenali akad, menghitung biaya, dan memilih transaksi yang aman. || Istilah ;; Hitungan ;; Keputusan
+g1: Saling rela dalam perdagangan disebut dalam QS … || an-Nisa’/4: 29 || al-Fil/105: 1 || al-Qadr/97: 1
+g1: Tambahan yang disyaratkan atas utang adalah … || riba || mahar || infak
+g1: Perintah memenuhi akad terdapat dalam QS … || al-Ma’idah/5: 1 || an-Nas/114: 1 || al-‘Asr/103: 1
+g1: Lembaga yang mengawasi jasa keuangan di Indonesia adalah … || OJK || BMKG || KUA
+g1: Penjual menyembunyikan cacat barang berarti … || menipu || berhemat || bersedekah
+g2: Harga 400 ribu, ongkos kirim 25 ribu, potongan 40 ribu. Yang dibayar … || Rp385.000 || Rp465.000 || Rp360.000
+g2: Menabung 80 ribu sebulan untuk sepatu 400 ribu memerlukan … bulan. || 5 || 4 || 8
+g2: Pinjam 500 ribu, kembali 650 ribu. Tambahannya … || Rp150.000 || Rp1.150.000 || Rp50.000
+g2: Denda 5 ribu per hari selama 12 hari menjadi … || Rp60.000 || Rp17.000 || Rp600.000
+g2: Tiga cicilan 150 ribu untuk barang 400 ribu. Tambahannya … || Rp50.000 || Rp450.000 || Rp150.000
+g3: Aplikasi meminta kode OTP. Kamu … || tidak memberikannya || mengirimkannya || membacakannya lewat telepon
+g3: Barang yang datang berbeda dari gambar. Kamu … || mengajukan pengembalian dengan bukti || memaki penjual || diam sambil menjelekkannya
+g3: Pinjaman daring tanpa izin menawarkan proses cepat. Kamu … || menolak || mencoba sedikit || mengajak teman
+g3: Terlanjur berutang dan diancam. Langkah yang tepat … || bercerita kepada orang tua dan melapor || meminjam lagi || bersembunyi
+g3: Ketentuan produk digital belum kamu pahami. Kamu … || bertanya kepada ahlinya sebelum memakai || langsung memakainya || mengikuti orang terkenal
+info: Empat Pertanyaan Sebelum Setuju || 🔎:Jelas:barang, harga, dan biaya ;; 🤝:Rela:tanpa tipu dan paksaan ;; 🏛️:Berizin:lembaganya resmi ;; 💰:Mampu:sanggup membayar || Ingin bukan berarti butuh
+flow: Memutuskan Transaksi Digital || io:Input: tawaran di layar ponsel ;; p:Tanyakan apakah ini kebutuhan ;; d:Apakah akad, biaya, dan izinnya jelas?|Tutup dan cari cara lain ;; p:Hitung seluruh biaya dan kemampuan membayar ;; p:Simpan bukti dan penuhi janji ;; io:Output: transaksi yang halal dan aman
+## 10
+meta: sem=2 | el=2 | emoji=🧱 | model=PBL | mode=read | tp=F.2.6
+title: Melawan Korupsi dan Kekerasan
+desc: Menganalisis bahaya korupsi, suap, perundungan, dan kekerasan sebagai penyakit sosial serta membangun budaya jujur dan damai.
+tt: Kasus – jembatan yang retak
+mt: Jembatan yang Retak
+text: Jembatan kecil di kampung Rahman retak pada bulan keempat. Anggarannya Rp200.000.000. Menurut laporan, semen yang dibeli 400 sak. Penjaga gudang hanya pernah menerima 260 sak.¶“Yang hilang cuma semen,” kata seseorang. Rahman teringat anak-anak yang menyeberang setiap pagi. Yang hilang adalah keselamatan mereka.¶Al-Qur’an melarang memakan harta sesama dengan jalan [[batil]] dan membawanya kepada penguasa untuk mendapatkan harta orang lain dengan dosa (QS al-Baqarah/2: 188). Rasulullah saw. juga melaknat pemberi dan penerima [[suap]].¶Kecurangan besar sering berlatih dari yang kecil: menitip absen, menyontek, memakai uang kas, menekan adik kelas agar diam. [[Perundungan]] pun bekerja dengan cara serupa. Orang yang kuat mengambil hak orang yang lemah, dan penonton memilih diam.¶Warga kampung lalu membuat papan laporan. Setiap pengeluaran ditempel dengan notanya. Di sekolah, OSIS membuka kotak suara dan pelatihan menengahi masalah. Pada bulan kesepuluh jembatan diperbaiki. Kali ini 400 sak semen benar-benar [[datang]].
+focus: Korupsi = menyalahgunakan kepercayaan untuk mengambil harta yang bukan haknya ;; Suap = pemberian untuk mengubah keputusan secara tidak adil ;; Perundungan = kekerasan berulang terhadap orang yang lebih lemah
+fex: Melaporkan 400 sak semen, padahal hanya 260 yang datang ;; Memberi uang agar lulus seleksi ;; Mengejek dan memeras adik kelas setiap pekan
+quiz: Larangan memakan harta sesama dengan jalan batil terdapat dalam … || QS al-Baqarah/2: 188 || QS al-Kausar/108: 1 || QS al-Ikhlas/112: 1 || QS an-Nasr/110: 1 || Termasuk melalui suap kepada penguasa.
+quiz: Selisih semen pada kasus itu adalah … || 140 sak || 260 sak || 660 sak || 400 sak || 400 − 260.
+quiz: Orang yang terkena laknat dalam hadis tentang suap adalah … || pemberi dan penerima suap || penerima saja || saksi yang jujur || pelapor || HR Abu Dawud dan at-Tirmidzi.
+quiz: Kecurangan kecil yang melatih korupsi contohnya … || menitip absen || mengantre || mengembalikan buku || mengakui kesalahan || Kebiasaan tidak jujur dimulai dari hal kecil.
+quiz: Penonton perundungan sebaiknya … || menolong korban dan melapor || merekam sambil tertawa || pergi dan melupakan || ikut mengejek || Menolong orang yang dizalimi.
+task: Periksa satu kebiasaan tidak jujur di sekitarmu. Tulis siapa yang dirugikan, mengapa terus terjadi, dan satu cara menghentikannya.
+disc: Seorang pejabat menyumbangkan uang hasil korupsi untuk membangun masjid. Apakah kebaikannya menghapus kesalahannya? Jelaskan.
+pem: Jembatan baru empat bulan sudah retak. Siapa sebenarnya yang membayar harga kecurangan itu? || Warga memeriksa jembatan yang retak || sky(#f1efe9,#ffffff) + sea(170,#9cc7d6,#5d98ad) + ground(188,#c9bda0) + txt(90,163,"🧱",46) + txt(195,163,"🌉",50) + person(325,197,.85,#92400e) + txt(190,40,"ke mana 140 sak semen?",19,#14306e) + txt(150,82,"400 dilaporkan, 260 datang",14,#b91c1c) + txt(200,217,"jujur · terbuka · berani · damai",12,#57340c)
+lead: Korupsi dan kekerasan memiliki akar yang sama: mengambil hak orang lain karena merasa lebih kuat.
+sec: Korupsi dan suap || Mengkhianati amanah, merusak pelayanan, dan mengorbankan orang banyak. Pelakunya wajib bertobat dan mengembalikan harta itu. || وَلَا تَأْكُلُوا أَمْوَالَكُمْ بَيْنَكُمْ بِالْبَاطِلِ
+sec: Ghulul || Mengambil harta bersama sebelum dibagi disebut gulul. QS Ali ‘Imran/3: 161 memperingatkan pelakunya. || Memakai uang kas untuk keperluan pribadi
+sec: Perundungan dan kekerasan || Merendahkan, memeras, dan menyakiti dilarang. Orang yang melihatnya wajib menolong sesuai kemampuan. || Mencegah pelaku berarti menolongnya juga
+sec: Budaya terbuka || Catat, tempel laporan, pisahkan tugas pemegang uang dan pencatat, serta sediakan jalur pengaduan yang aman. || Nota ditempel setiap pekan
+sec: Berani dengan bijak || Kumpulkan bukti, ajak orang yang dipercaya, dan laporkan melalui jalur yang benar. Jangan memfitnah. || Melapor kepada guru, orang tua, atau lembaga berwenang
+lkpd: Audit Kejujuran || 80 menit || Periksa contoh laporan kegiatan yang disediakan guru. Temukan selisih, tentukan penyebab yang mungkin, dan rancang aturan agar tidak terulang. ;; Tabel pengamatan: || Audit laporan kegiatan || Barang;Dilaporkan;Bukti nota;Selisih;Pertanyaan / Konsumsi;…;…;…;… / Spanduk;…;…;…;… / Transportasi;…;…;…;… / Hadiah;…;…;…;…
+proj: Sekolah Bersih dan Damai || Satu kelas dibagi tim || Sistem apa yang membuat orang mudah berbuat jujur dan sulit menindas? || Papan laporan keuangan kelas, kotak pengaduan aman, dan pelatihan penengah sebaya. || Survei masalah tanpa menyebut nama. ;; Rancang aturan dan jalur pengaduan. ;; Uji papan laporan selama sebulan. ;; Latih penengah sebaya bersama guru BK. ;; Bandingkan data sebelum dan sesudah. || “Terbuka laporannya, aman orangnya.”
+game: Kabur dari Gudang Gelap || 🧱 || escape || Temukan selisih, kenali bentuk kecurangan, dan pilih cara melapor yang benar. || Dalil dan istilah ;; Menghitung selisih ;; Bertindak benar
+g1: Mengambil harta bersama sebelum dibagi disebut … || gulul || khiyar || rujuk
+g1: Suap dalam bahasa Arab disebut … || risywah || mahar || nafkah
+g1: Batil berarti … || tidak benar || sangat baik || tertunda
+g1: Menyalahgunakan jabatan untuk mengambil harta disebut … || korupsi || infak || wakaf
+g1: Kekerasan berulang kepada yang lemah disebut … || perundungan || persaingan || pertandingan
+g2: Dilaporkan 400 sak, datang 260 sak. Selisihnya … || 140 sak || 660 sak || 160 sak
+g2: 140 sak × Rp75.000 = … || Rp10.500.000 || Rp1.050.000 || Rp15.000.000
+g2: Kas masuk 900 ribu, keluar 650 ribu, tersisa 200 ribu. Yang belum jelas … || Rp50.000 || Rp250.000 || Rp450.000
+g2: Selisih 140 dari 400 sak adalah … || 35% || 14% || 40%
+g2: Laporan tanpa nota sebaiknya … || ditanyakan dan dilengkapi || disetujui || dibuang
+g3: Teman menawarkan uang agar kamu meloloskannya. Kamu … || menolak dan menjelaskan aturannya || menerima || menawar lebih tinggi
+g3: Kamu menemukan kecurangan. Langkah yang tepat … || kumpulkan bukti dan lapor lewat jalur yang benar || unggah tuduhan || diam
+g3: Adik kelas diperas setiap pekan. Kamu … || mendampinginya melapor || menyuruhnya sabar saja || ikut memeras
+g3: Uang hasil korupsi harus … || dikembalikan || disedekahkan lalu dianggap selesai || disembunyikan
+g3: Pelaku perundungan yang menyesal perlu … || meminta maaf, memperbaiki diri, dan didampingi || dibalas ramai-ramai || dikeluarkan dari pergaulan selamanya
+info: Benteng Jujur dan Damai || 🧾:Terbuka:laporan dapat diperiksa ;; ✋:Tolak:suap sekecil apa pun ;; 🛟:Tolong:korban didampingi ;; 📣:Lapor:dengan bukti dan jalur benar || Hak orang lain bukan milik yang kuat
+flow: Menangani Dugaan Kecurangan || io:Input: selisih atau laporan warga ;; p:Kumpulkan nota, data, dan keterangan ;; d:Apakah buktinya cukup dan tidak berdasarkan prasangka?|Periksa lagi tanpa menuduh ;; p:Laporkan kepada pihak yang berwenang ;; p:Pulihkan hak korban dan perbaiki sistem ;; io:Output: kepercayaan kembali tumbuh
+## 11
+meta: sem=2 | el=3 | emoji=🌙 | model=Inquiry | mode=read | tp=F.3.2
+title: Peran Organisasi Islam di Indonesia
+desc: Menganalisis sejarah, tokoh, dan peran organisasi Islam di Indonesia dalam pendidikan, sosial, kebangsaan, dan persatuan.
+tt: Kisah – dua kakek di teras masjid
+mt: Dua Kakek di Teras Masjid
+text: Setiap sore dua kakek duduk di teras masjid. Kakek Hamid sejak muda aktif di [[Nahdlatul Ulama]]. Kakek Yunus aktif di [[Muhammadiyah]]. Mereka sering berdebat tentang qunut, lalu tertawa dan berbagi pisang goreng.¶“Dulu sekolah kakek didirikan Muhammadiyah,” kata Kakek Yunus. KH Ahmad Dahlan mendirikannya di Yogyakarta pada 18 November 1912. “Guru mengaji kakek dari pesantren NU,” sahut Kakek Hamid. NU lahir di Surabaya pada 31 Januari 1926, dipimpin KH Hasyim Asy‘ari.¶Cucu mereka, Aisyah, menambahkan. Teman sebangkunya bersekolah di madrasah [[Alkhairaat]], yang dirintis Sayyid Idrus bin Salim al-Jufri di Palu pada tahun 1930 dan menyebar di Indonesia timur.¶Aisyah menemukan pola. Jalannya berbeda, tetapi semuanya membangun sekolah, menolong orang sakit dan miskin, serta ikut memperjuangkan kemerdekaan. Pada 22 Oktober 1945 para ulama NU mengeluarkan Resolusi Jihad untuk mempertahankan negeri.¶“Jadi siapa yang paling benar, Kek?” tanya Aisyah. Kedua kakek berpandangan. “Yang paling banyak [[bermanfaat]],” jawab mereka hampir bersamaan.
+focus: Organisasi Islam = wadah umat untuk berdakwah, mendidik, dan melayani masyarakat ;; Amal usaha = lembaga pelayanan seperti sekolah, rumah sakit, dan panti ;; Ukhuwah islamiyah = persaudaraan sesama muslim di atas perbedaan
+fex: Muhammadiyah, NU, Persis, Al-Irsyad, dan Alkhairaat ;; Rumah sakit dan sekolah yang dikelola organisasi ;; Tetap bersahabat walaupun berbeda tentang qunut
+quiz: Muhammadiyah didirikan oleh … || KH Ahmad Dahlan || KH Hasyim Asy‘ari || Haji Zamzam || Ahmad Surkati || Yogyakarta, 18 November 1912.
+quiz: Nahdlatul Ulama berdiri di kota … || Surabaya || Bandung || Yogyakarta || Palu || 31 Januari 1926.
+quiz: Alkhairaat dirintis di Palu oleh … || Sayyid Idrus bin Salim al-Jufri || KH Ahmad Dahlan || Haji Zamzam || Mohammad Natsir || Dikenal sebagai Guru Tua, tahun 1930.
+quiz: Persamaan organisasi-organisasi itu adalah … || berperan dalam pendidikan, dakwah, dan sosial || memiliki pendapat fikih yang sama persis || didirikan pada tahun yang sama || hanya berada di Pulau Jawa || Jalannya berbeda, pengabdiannya sejalan.
+quiz: Resolusi Jihad yang menjadi dasar Hari Santri dikeluarkan pada … || 22 Oktober 1945 || 17 Agustus 1945 || 18 November 1912 || 12 September 1923 || Untuk mempertahankan kemerdekaan.
+task: Data satu sekolah, madrasah, panti, atau klinik milik organisasi Islam di daerahmu. Tulis pendirinya, tahun berdiri, dan jumlah orang yang dilayani.
+disc: Perbedaan cabang fikih antarorganisasi kadang dipertajam di media sosial. Bagaimana generasimu merawat persaudaraan tanpa menghapus perbedaan?
+pem: Dua kakek berbeda pendapat selama puluhan tahun dan tetap berbagi pisang goreng. Apa rahasianya? || Dua kakek bercakap di teras masjid || sky(#e5f0ea,#ffffff) + ground(180,#bfd8c8) + txt(150,167,"🌙",46) + txt(235,167,"🏫",48) + person(60,197,.85,#166534) + person(325,197,.85,#1d4ed8) + txt(190,40,"berbeda jalan, satu tujuan",19,#14306e) + txt(190,82,"1912 · 1923 · 1926 · 1930",15,#b91c1c) + txt(200,217,"mendidik · menolong · bersatu",12,#14532d)
+lead: Sekolah, rumah sakit, dan pesantren di sekitar kita menyimpan jejak panjang organisasi Islam.
+sec: Awal abad ke-20 || Sarekat Dagang Islam yang dirintis Haji Samanhudi berkembang menjadi Sarekat Islam yang dipimpin HOS Tjokroaminoto. Al-Irsyad berdiri pada 1914 dengan tokoh Ahmad Surkati. || Pedagang bersatu melawan ketidakadilan
+sec: Muhammadiyah dan Persis || Muhammadiyah (1912) menekankan pendidikan dan pelayanan sosial. Persis (Bandung, 1923) menekankan kembali kepada Al-Qur’an dan sunah. || ‘Aisyiyah memajukan perempuan sejak 1917
+sec: Nahdlatul Ulama || NU (1926) menjaga tradisi pesantren dan mazhab, mengembangkan pendidikan, serta berperan mempertahankan kemerdekaan. || Resolusi Jihad, 22 Oktober 1945
+sec: Alkhairaat di Indonesia timur || Madrasah Alkhairaat tumbuh dari Palu ke berbagai daerah di Sulawesi, Maluku, dan sekitarnya. || Guru Tua dan ratusan madrasah
+sec: Persatuan dalam perbedaan || Perbedaan cabang tidak boleh memutus persaudaraan. Kerja sama untuk umat dan bangsa diutamakan. || وَاعْتَصِمُوا بِحَبْلِ اللَّهِ جَمِيعًا وَلَا تَفَرَّقُوا
+lkpd: Peta Pengabdian || 80 menit || Bandingkan empat organisasi dari sumber resmi. Catat tahun, tokoh, bidang pengabdian, dan contohnya di Maluku Utara, lalu temukan persamaannya. ;; Tabel pengamatan: || Perbandingan organisasi || Organisasi;Tahun dan tokoh;Bidang pengabdian;Contoh di daerah / Muhammadiyah;…;…;… / Nahdlatul Ulama;…;…;… / Persis;…;…;… / Alkhairaat;…;…;…
+proj: Jejak Pengabdian di Kampungku || Kelompok (4–5 orang) || Apa jasa organisasi Islam yang masih dirasakan warga sampai sekarang? || Peta lokasi, tiga kisah narasumber, dan garis waktu bergambar. || Tentukan lembaga yang dikunjungi. ;; Minta izin dan siapkan pertanyaan. ;; Wawancarai pengurus dan warga. ;; Periksa data dengan dokumen. ;; Sajikan peta dan kisahnya secara adil. || “Berbeda jalan, satu pengabdian.”
+game: Roket Pengabdian || 🌙 || rocket || Luncurkan roket dengan mengenali tokoh, tahun, dan peran organisasi Islam. || Tokoh dan organisasi ;; Tahun dan tempat ;; Peran dan persatuan
+g1: Pendiri NU yang menjadi Rais Akbar adalah … || KH Hasyim Asy‘ari || KH Ahmad Dahlan || Haji Samanhudi
+g1: Tokoh Al-Irsyad adalah … || Ahmad Surkati || Haji Zamzam || Tjokroaminoto
+g1: Pemimpin Sarekat Islam yang terkenal adalah … || HOS Tjokroaminoto || Ahmad Dahlan || Sayyid Idrus
+g1: Organisasi perempuan Muhammadiyah adalah … || ‘Aisyiyah || Diniyah Putri || Fatayat
+g1: Guru Tua adalah sebutan bagi pendiri … || Alkhairaat || Persis || Muhammadiyah
+g2: Muhammadiyah berdiri tahun … || 1912 || 1926 || 1930
+g2: Persis berdiri di kota … || Bandung || Surabaya || Palu
+g2: Dari 1912 sampai 1926 berjarak … tahun. || 14 || 24 || 4
+g2: Urutan berdiri yang benar adalah … || Muhammadiyah, Persis, NU, Alkhairaat || NU, Muhammadiyah, Persis, Alkhairaat || Alkhairaat, NU, Persis, Muhammadiyah
+g2: Hari Santri diperingati setiap … || 22 Oktober || 18 November || 31 Januari
+g3: Rumah sakit milik organisasi melayani … || semua orang yang membutuhkan || anggotanya saja || pengurus saja
+g3: Perbedaan qunut termasuk … || perbedaan cabang fikih || perbedaan rukun iman || perbedaan kitab suci
+g3: Mengejek organisasi lain di media sosial … || merusak persaudaraan || termasuk dakwah || dianjurkan
+g3: Persaudaraan sesama muslim disebut ukhuwah … || islamiyah || insaniyah || wataniyah
+g3: Cara menilai peran organisasi secara adil adalah … || memakai data dan sumber resmi || mengikuti kabar grup || memilih yang diikuti keluarga
+info: Jejak Pengabdian || 🏫:Mendidik:sekolah dan pesantren ;; 🏥:Melayani:rumah sakit dan panti ;; 🇮🇩:Berjuang:mempertahankan negeri ;; 🤝:Bersatu:hormat pada perbedaan || Yang terbaik adalah yang paling bermanfaat
+flow: Mempelajari Organisasi Secara Adil || io:Input: nama organisasi ;; p:Baca laman resmi dan buku sejarah ;; d:Apakah datanya didukung lebih dari satu sumber?|Cari sumber pembanding ;; p:Catat tokoh, tahun, dan pengabdiannya ;; p:Bandingkan tanpa merendahkan ;; io:Output: pengetahuan yang mempererat persaudaraan
+## 12
+meta: sem=2 | el=3 | emoji=🤲 | model=PjBL | mode=project | tp=F.3.3
+title: Proyek Aksi Pengabdian untuk Umat
+desc: Merancang dan melaksanakan aksi pengabdian yang meneladani organisasi Islam, dengan pencatatan yang amanah dan evaluasi jujur.
+tt: Proyek – tiga puluh hari kebaikan
+mt: Tiga Puluh Hari Kebaikan
+text: Kelas XII akan berpisah tiga bulan lagi. Mereka sepakat meninggalkan sesuatu yang lebih awet daripada coretan di baju. “Kalau organisasi besar dimulai dari satu madrasah, kita mulai dari satu kelurahan,” kata Aisyah.¶Mereka membentuk panitia kecil lengkap dengan [[musyawarah]], pembagian tugas, dan buku kas terbuka. Hasil survei menunjukkan tiga kebutuhan: anak yang belum lancar membaca Al-Qur’an, lansia yang hidup sendiri, dan pedagang yang terjerat utang.¶Tidak semuanya dapat mereka tangani. Mereka memilih dua. Setiap sore dua belas murid mengajar 45 anak mengaji dan berhitung. Setiap Ahad rombongan lain mengantar makanan dan menemani lansia berbincang.¶Pekan kedua berjalan buruk. Relawan berkurang, uang kas selisih Rp15.000, dan dua orang bertengkar. Mereka tidak menutupinya. Selisih ditulis, jadwal disusun ulang, permintaan maaf diucapkan. Itulah pelajaran [[istikamah]] yang tidak ada di buku.¶Pada hari ketiga puluh, 31 dari 45 anak naik tingkat bacaannya. Yang lebih penting, adik kelas meminta izin meneruskan program itu. [[Kaderisasi]] sudah dimulai.
+focus: Pengabdian = pelayanan kepada masyarakat yang diniatkan karena Allah ;; Istikamah = teguh dan terus-menerus dalam kebaikan ;; Kaderisasi = menyiapkan penerus agar kebaikan berlanjut
+fex: Mengajar mengaji dan menemani lansia ;; Tetap mengajar walaupun relawan berkurang ;; Melatih adik kelas menjadi pengajar
+quiz: Perintah tolong-menolong dalam kebaikan dan takwa terdapat dalam … || QS al-Ma’idah/5: 2 || QS al-Lahab/111: 1 || QS al-Fil/105: 1 || QS al-Humazah/104: 1 || Wa ta‘awanu ‘alal birri wat taqwa.
+quiz: Persentase anak yang naik tingkat bacaan, 31 dari 45, adalah sekitar … || 69% || 31% || 45% || 76% || 31 : 45.
+quiz: Ketika kas selisih Rp15.000, panitia yang amanah … || mencatat dan mencari sebabnya || mengubah angkanya || menutupinya || menyalahkan orang || Kejujuran menjaga kepercayaan.
+quiz: Survei kebutuhan sebelum aksi berguna untuk … || memilih kegiatan yang benar-benar diperlukan || memperbanyak foto || menghabiskan waktu || menentukan pemenang || Pengabdian dimulai dengan mendengar.
+quiz: Program diteruskan adik kelas. Hal itu menunjukkan keberhasilan … || kaderisasi || kampanye || promosi || pertandingan || Kebaikan berlanjut tanpa pendirinya.
+task: Tulis surat untuk adik kelas yang akan meneruskan programmu. Ceritakan satu keberhasilan, satu kegagalan, dan tiga nasihat.
+disc: Lebih baik satu program kecil yang bertahan lama atau satu acara besar yang ramai sehari? Jelaskan dengan hadis tentang amal yang terus-menerus.
+pem: Mereka hampir gagal pada pekan kedua. Apa yang membuat program itu tetap hidup sampai hari ketiga puluh? || Murid mengajar anak-anak mengaji || sky(#fdf1e0,#ffffff) + ground(180,#e7cda0) + txt(150,167,"🤲",46) + txt(235,167,"📖",46) + person(60,197,.85,#0f766e) + person(325,197,.85,#b45309) + txt(190,40,"kecil, tetapi terus-menerus",19,#14306e) + txt(190,82,"31 dari 45 anak naik tingkat",14,#b91c1c) + txt(200,217,"dengar · layani · catat · teruskan",12,#78350f)
+lead: Proyek terakhir ini menjadikan seluruh pelajaran PAI selama tiga tahun sebagai tindakan nyata.
+sec: Mendengar kebutuhan || Mulailah dengan survei dan percakapan. Pilih masalah yang sesuai dengan kemampuan kelompok. || Tiga kebutuhan, dua yang dipilih
+sec: Menata panitia || Niat, tujuan, pembagian tugas, jadwal, dan buku kas terbuka. Pemegang uang dan pencatat dipisahkan. || Ketua, bendahara, pencatat, dan penghubung
+sec: Melayani dengan ihsan || Menjaga kehormatan penerima bantuan, meminta izin sebelum memotret, dan menepati janji waktu. || Mengantar makanan tanpa mempermalukan
+sec: Mengukur dan memperbaiki || Tentukan ukuran keberhasilan, catat setiap pekan, akui kesalahan, lalu ubah rencana. || 31 dari 45 anak naik tingkat
+sec: Meneruskan kebaikan || Siapkan penerus, panduan, dan sisa dana yang jelas. || وَتَعَاوَنُوا عَلَى الْبِرِّ وَالتَّقْوَىٰ
+lkpd: Rancangan Aksi 30 Hari || 2 × 80 menit || Olah hasil survei warga, pilih satu kebutuhan, lalu susun tujuan, jadwal, anggaran, pembagian tugas, dan ukuran keberhasilannya. ;; Tabel pengamatan: || Rancangan aksi || Bagian;Isi;Penanggung jawab;Ukuran keberhasilan / Kebutuhan dan sasaran;…;…;… / Kegiatan mingguan;…;…;… / Anggaran dan sumber dana;…;…;… / Risiko dan cara mengatasinya;…;…;… / Penerus program;…;…;…
+proj: Tiga Puluh Hari Mengabdi || Satu kelas dibagi tim || Kebaikan apa yang dapat kita mulai sekarang dan tetap berjalan setelah kita lulus? || Program 30 hari, laporan kegiatan dan keuangan, serta panduan bagi penerus. || Survei kebutuhan dan minta izin pihak terkait. ;; Susun panitia, jadwal, dan anggaran. ;; Laksanakan dan catat setiap hari. ;; Evaluasi setiap pekan dengan jujur. ;; Serahkan panduan dan kas kepada penerus. || “Kita lulus, kebaikannya tinggal.”
+game: Duel Pengabdian || 🤲 || duel || Adu cepat merencanakan, mencatat, dan menilai aksi pengabdian. || Dalil dan niat ;; Data dan kas ;; Memimpin dan meneruskan
+g1: Amal yang paling dicintai Allah adalah yang … || terus-menerus walaupun sedikit || paling ramai || paling mahal
+g1: Teguh dalam kebaikan disebut … || istikamah || istirahat || istigfar
+g1: Manusia terbaik menurut hadis adalah yang … || paling bermanfaat bagi manusia || paling terkenal || paling kaya
+g1: Niat pengabdian yang benar adalah … || karena Allah || karena pujian || karena hadiah
+g1: Tolong-menolong dilarang dalam … || dosa dan permusuhan || kebaikan || ketakwaan
+g2: Kas masuk 1,2 juta, keluar 950 ribu. Sisa yang seharusnya ada … || Rp250.000 || Rp2.150.000 || Rp350.000
+g2: 45 anak dibimbing 9 kelompok. Setiap kelompok … anak. || 5 || 9 || 36
+g2: 24 kunjungan dalam 4 pekan. Rata-rata setiap pekan … || 6 || 20 || 28
+g2: Sasaran 40 anak, hadir 34. Kehadirannya … || 85% || 34% || 74%
+g2: Kegiatan berhasil dinilai dari … || perubahan yang diukur || banyaknya foto || panjangnya sambutan
+g3: Relawan berkurang pada pekan kedua. Pemimpin yang baik … || menyusun ulang jadwal bersama || marah di grup || membubarkan tim
+g3: Memotret penerima bantuan sebaiknya … || dengan izin dan menjaga kehormatannya || tanpa izin || untuk mengejek
+g3: Dua anggota bertengkar. Kamu … || mempertemukan dan mendamaikan || memihak || membiarkan
+g3: Sebelum lulus, panitia menyerahkan … || panduan, data, dan sisa kas || foto saja || utang
+g3: Program tidak sesuai kebutuhan warga. Yang dilakukan … || bertanya lagi dan mengubah rencana || meneruskan karena sudah direncanakan || menyalahkan warga
+info: Mengabdi seperti Organisasi || 👂:Dengar:kenali kebutuhan warga ;; 📒:Catat:kas dan data terbuka ;; 🔁:Istikamah:kecil tetapi terus ;; 🌿:Teruskan:siapkan penerus || Kita lulus, kebaikannya tinggal
+flow: Menjalankan Aksi Pengabdian || io:Input: hasil survei kebutuhan ;; p:Pilih satu kebutuhan dan susun rencana ;; p:Laksanakan dengan catatan terbuka ;; d:Apakah sasaran pekan ini tercapai?|Cari sebabnya dan ubah cara kerja ;; p:Siapkan penerus dan panduan ;; io:Output: kebaikan yang berlanjut

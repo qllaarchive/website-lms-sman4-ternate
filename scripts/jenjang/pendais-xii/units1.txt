@@ -1,0 +1,258 @@
+## 1
+meta: sem=1 | el=1 | emoji=⚖️ | model=PBL | mode=read | tp=F.1.1
+title: Moderasi Beragama: Umat yang Adil dan di Tengah
+desc: Menganalisis QS al-Baqarah/2: 143 dan hadis tentang moderasi beragama serta menerapkannya dalam kehidupan berbangsa.
+tt: Kisah – dua grup, satu masjid
+mt: Dua Grup, Satu Masjid
+text: Remaja masjid di kampung Rahman terbelah menjadi dua grup percakapan. Grup pertama menolak semua kesenian daerah dan mudah menyebut orang sesat. Grup kedua menganggap semua aturan agama boleh ditawar. Keduanya merasa paling benar, sedangkan jadwal azan kosong tiga hari.¶Rahman mengajak mereka duduk bersama. Ustaz Karim membuka QS al-Baqarah/2: 143. Umat Islam disebut [[ummatan wasathan]], umat yang adil, pilihan, dan berada di tengah. “Tengah bukan berarti setengah-setengah,” katanya. “Tengah berarti adil: tidak melebihi batas dan tidak mengurangi kewajiban.”¶Beliau mengingatkan hadis riwayat al-Bukhari bahwa agama itu mudah, dan orang yang mempersulit diri akan kalah. Sikap melampaui batas disebut [[guluw]]. Sikap meremehkan disebut [[tafrit]].¶Mereka lalu menyusun empat janji: mencintai tanah air, menghormati perbedaan, menolak kekerasan, dan ramah terhadap budaya yang tidak bertentangan dengan agama.¶Sebulan kemudian kedua grup melebur. Tarian daerah tetap tampil pada malam budaya, dan ketika azan Isya berkumandang musiknya berhenti. Jadwal azan pun penuh sampai akhir tahun.
+focus: Moderasi beragama = cara beragama yang adil, seimbang, dan tidak melampaui batas ;; Guluw = berlebih-lebihan dalam beragama ;; Tafrit = meremehkan atau mengabaikan ajaran agama
+fex: Teguh melaksanakan salat sambil menghormati orang yang berbeda ;; Mudah menyebut orang lain sesat tanpa ilmu ;; Meninggalkan kewajiban karena dianggap tidak penting
+quiz: QS al-Baqarah/2: 143 menyebut umat Islam sebagai … || ummatan wasathan || ulul azmi || ansar || ahli waris || Umat yang adil dan di tengah.
+quiz: Berlebih-lebihan dalam beragama disebut … || guluw || tafrit || tasamuh || tawakal || Lawannya adalah tafrit.
+quiz: Moderasi beragama berarti … || beragama secara adil dan tidak melampaui batas || mengurangi kewajiban agama || mencampur semua agama || mengikuti pendapat terbanyak || Tengah bukan setengah-setengah.
+quiz: Empat penanda moderasi beragama adalah komitmen kebangsaan, toleransi, antikekerasan, dan … || ramah terhadap budaya lokal || menolak semua perubahan || bebas dari aturan || memusuhi perbedaan || Selama budayanya tidak bertentangan dengan agama.
+quiz: Hadis riwayat al-Bukhari menegaskan bahwa agama itu … || mudah || berat || rahasia || mahal || Orang yang mempersulit diri akan kalah.
+task: Amati satu tradisi di kampungmu. Tulis nilai baiknya, bagian yang perlu disesuaikan dengan ajaran Islam, dan cara membicarakannya dengan santun.
+disc: Seseorang menyebut temannya kafir karena cara salatnya berbeda. Mengapa sikap itu berbahaya bagi dirinya dan bagi masyarakat?
+pem: Dua grup merasa paling benar, tetapi tidak ada yang mengumandangkan azan. Apa yang hilang dari cara mereka beragama? || Dua remaja masjid berdialog || sky(#e6f4ef,#ffffff) + ground(180,#c0dcd0) + txt(150,167,"⚖️",48) + txt(235,167,"🕌",48) + person(60,197,.85,#0f766e) + person(325,197,.85,#b45309) + txt(190,40,"adil, bukan setengah-setengah",18,#14306e) + txt(190,82,"QS al-Baqarah/2: 143",15,#b91c1c) + txt(200,217,"teguh · adil · damai · ramah",12,#134e4a)
+lead: Beragama di tengah berarti setia pada ajaran sekaligus adil kepada manusia.
+sec: Kandungan QS al-Baqarah/2: 143 || Umat Islam dijadikan umat yang adil dan terpilih agar menjadi saksi atas perbuatan manusia. Menjadi saksi menuntut ilmu dan keadilan. || وَكَذَٰلِكَ جَعَلْنَاكُمْ أُمَّةً وَسَطًا
+sec: Dua ujung yang dihindari || Guluw menambah beban yang tidak diperintahkan dan mudah menghakimi. Tafrit meninggalkan kewajiban dengan alasan kemudahan. || Puasa tanpa berbuka dan tidak berpuasa tanpa uzur
+sec: Penanda moderasi beragama || Komitmen kebangsaan, toleransi, antikekerasan, dan ramah terhadap budaya lokal. || Musik berhenti ketika azan
+sec: Berilmu sebelum menilai || Menuduh orang sesat atau kafir adalah perkara berat. Serahkan penilaian kepada ulama dan lembaga yang berwenang. || Bertanya, bukan menghakimi
+sec: Moderasi di sekolah || Berdiskusi santun, memimpin doa dengan adil, menolak ajakan kekerasan, dan memeriksa ceramah dari internet. || Melaporkan ajakan membenci kelompok lain
+lkpd: Garis Sikap Beragama || 80 menit || Letakkan delapan sikap pada garis dari meremehkan sampai berlebihan. Jelaskan alasannya dengan ayat atau hadis, lalu tulis sikap yang adil untuk setiap kasus. ;; Tabel pengamatan: || Analisis sikap || Sikap;Meremehkan/adil/berlebihan;Alasan;Sikap yang disarankan / Menyebut orang lain sesat;…;…;… / Salat tepat waktu;…;…;… / Meninggalkan puasa karena malas;…;…;… / Menolak bertetangga dengan nonmuslim;…;…;…
+proj: Duta Moderasi Sekolah || Kelompok (4–5 orang) || Bagaimana mengajak teman beragama dengan teguh, adil, dan damai? || Kampanye sepekan berupa siniar, poster, dan dialog antarkelompok. || Petakan sikap berlebihan dan meremehkan di sekitar sekolah. ;; Pelajari dalil dan penjelasan ulama. ;; Susun pesan yang tidak menghakimi. ;; Adakan dialog. ;; Catat perubahan pendapat peserta. || “Teguh, adil, dan damai.”
+game: Roket Wasathiyah || ⚖️ || rocket || Luncurkan roket dengan mengenali sikap adil, berlebihan, dan meremehkan. || Ayat dan istilah ;; Mengenali sikap ;; Kasus di masyarakat
+g1: Ummatan wasathan berarti umat yang … || adil dan di tengah || paling kaya || paling banyak
+g1: QS al-Baqarah adalah surah ke- … || 2 || 143 || 3
+g1: Lawan dari guluw adalah … || tafrit || takwa || tartil
+g1: Agama itu mudah, diriwayatkan oleh … || al-Bukhari || Ibnu Sina || al-Khawarizmi
+g1: Menjadi saksi atas manusia memerlukan … || ilmu dan keadilan || kekuasaan || harta
+g2: Tidak salat karena “agama itu mudah” termasuk … || tafrit || guluw || moderat
+g2: Menyebut semua orang di luar kelompoknya sesat termasuk … || guluw || tafrit || moderat
+g2: Mengikuti upacara bendera dengan khidmat mencerminkan … || komitmen kebangsaan || guluw || syirik
+g2: Menolak ajakan merusak rumah ibadah mencerminkan … || antikekerasan || tafrit || kelemahan
+g2: Menjaga tarian daerah yang sopan mencerminkan … || ramah terhadap budaya || guluw || lalai
+g3: Ceramah daring mengajak membenci tetangga. Kita … || tidak menyebarkan dan melaporkannya || membagikannya || mengikutinya
+g3: Teman qunut, kamu tidak. Sikapmu … || saling menghormati || memisahkan diri || membatalkan salatnya
+g3: Orang tua memilih tradisi yang meragukan. Cara membahasnya … || bertanya dan berdialog santun || memarahi || pergi dari rumah
+g3: Menilai seseorang kafir adalah urusan … || ulama dan lembaga berwenang || grup kelas || pengikut terbanyak
+g3: Moderasi membuat seseorang … || tetap taat dan adil || bebas dari kewajiban || ragu pada agamanya
+info: Empat Penanda Moderasi || 🇮🇩:Kebangsaan:setia pada tanah air ;; 🤝:Toleransi:hormat pada perbedaan ;; 🕊️:Antikekerasan:damai dalam berdakwah ;; 🎶:Budaya:ramah pada tradisi yang baik || Tengah berarti adil
+flow: Menimbang Sikap Beragama || io:Input: sebuah sikap atau ajakan ;; p:Cari dalil dan penjelasan ulama ;; d:Apakah sesuai kewajiban dan tidak menzalimi orang?|Tinggalkan dan jelaskan dengan santun ;; p:Laksanakan dengan teguh ;; p:Hormati orang yang berbeda ;; io:Output: beragama yang adil
+## 2
+meta: sem=1 | el=1 | emoji=🕋 | model=Inquiry | mode=read | tp=F.1.2
+title: Iman, Islam, dan Ihsan
+desc: Menganalisis hadis Jibril tentang keterkaitan iman, Islam, dan ihsan serta mewujudkannya dalam ibadah dan pekerjaan.
+tt: Kisah – tukang batu yang tidak dilihat
+mt: Tukang Batu yang Tidak Dilihat
+text: Pak Musa menyusun batu fondasi musala. Bagian itu akan tertimbun tanah dan tidak akan dilihat siapa pun. Namun ia tetap meluruskan setiap baris dan membersihkan sisa adukan.¶“Mengapa serapi itu? Tidak ada yang memeriksa,” tanya Dinda. Pak Musa tertawa. “Ada, Nak. Allah melihat.”¶Di kelas, Dinda teringat hadis yang diriwayatkan Umar bin al-Khattab. Seorang laki-laki berpakaian sangat putih datang kepada Nabi saw. dan bertanya tentang [[Islam]], [[iman]], dan [[ihsan]]. Islam dijelaskan dengan lima rukunnya, iman dengan enam rukunnya. Ihsan adalah beribadah seakan-akan melihat Allah, dan jika tidak mampu, meyakini bahwa Allah melihat kita. Laki-laki itu ternyata Malaikat Jibril (HR Muslim).¶Dinda membuat gambar rumah. Iman menjadi fondasi, Islam menjadi dinding dan atap, ihsan menjadi keindahan dan ketelitian yang membuat penghuninya tenteram. Rumah tanpa fondasi roboh, fondasi tanpa rumah tidak memberi teduh.¶Sejak itu ia mengerjakan ujian dengan cara berbeda. Pengawas boleh keluar ruangan, tetapi rasa diawasi Allah atau [[muraqabah]] tidak pernah keluar dari hatinya.
+focus: Iman = keyakinan dalam hati yang diucapkan dan dibuktikan dengan perbuatan ;; Islam = kepatuhan kepada Allah yang tampak dalam rukun Islam ;; Ihsan = beribadah dan berbuat baik seakan-akan melihat Allah
+fex: Yakin kepada Allah, malaikat, kitab, rasul, hari akhir, serta qada dan qadar ;; Syahadat, salat, zakat, puasa, dan haji ;; Merapikan fondasi yang tidak akan dilihat orang
+quiz: Orang yang bertanya dalam hadis tentang Islam, iman, dan ihsan adalah … || Malaikat Jibril || Malaikat Israfil || Abu Bakar || Bilal bin Rabah || HR Muslim dari Umar bin al-Khattab.
+quiz: Beribadah seakan-akan melihat Allah disebut … || ihsan || iman || islah || infak || Jika tidak mampu, yakin Allah melihat kita.
+quiz: Rukun iman berjumlah … || enam || lima || empat || tujuh || Rukun Islam berjumlah lima.
+quiz: Salat, zakat, dan puasa dalam hadis itu termasuk penjelasan tentang … || Islam || iman || ihsan || hari kiamat || Amal yang tampak.
+quiz: Tidak menyontek walaupun pengawas keluar ruangan mencerminkan … || muraqabah || riya’ || israf || taklid || Merasa selalu diawasi Allah.
+task: Pilih satu pekerjaan yang biasanya kamu lakukan asal-asalan. Kerjakan dengan ihsan selama sepekan dan tulis perbedaan hasil serta perasaanmu.
+disc: Ada orang rajin salat tetapi curang dalam berdagang. Ada orang jujur tetapi meninggalkan salat. Bagian mana dari iman, Islam, dan ihsan yang perlu diperkuat masing-masing?
+pem: Fondasi itu akan tertimbun tanah. Mengapa Pak Musa tetap merapikannya? || Tukang batu menyusun fondasi musala || sky(#fdf4e3,#ffffff) + ground(180,#e6cfa1) + txt(90,167,"🧱",48) + txt(195,167,"🕋",48) + person(325,197,.85,#92400e) + txt(190,40,"Allah melihat",22,#14306e) + txt(150,82,"iman · Islam · ihsan",15,#b91c1c) + txt(200,217,"fondasi · bangunan · keindahan",12,#78350f)
+lead: Iman, Islam, dan ihsan bukan tiga pilihan, melainkan tiga bagian dari satu bangunan.
+sec: Hadis Jibril || Jibril datang dalam rupa manusia untuk mengajarkan agama melalui pertanyaan. Nabi menjawab tentang Islam, iman, ihsan, dan tanda hari kiamat. || Bertanya adalah cara belajar yang mulia
+sec: Iman || Keyakinan kepada Allah, malaikat, kitab, rasul, hari akhir, serta qada dan qadar. Iman bertambah dengan ketaatan. || Yakin rezeki halal lebih berkah
+sec: Islam || Syahadat, salat, zakat, puasa Ramadan, dan haji bagi yang mampu. Amal lahir menjadi bukti kepatuhan. || Salat tepat waktu
+sec: Ihsan || Puncak kesadaran bahwa Allah selalu melihat. Ihsan membuat ibadah khusyuk dan pekerjaan teliti. || أَنْ تَعْبُدَ اللَّهَ كَأَنَّكَ تَرَاهُ
+sec: Keterkaitan ketiganya || Iman tanpa amal tidak tampak, amal tanpa iman kosong, dan keduanya menjadi indah dengan ihsan. || Fondasi, bangunan, dan keindahan
+lkpd: Rumah Iman, Islam, Ihsan || 80 menit || Gambarlah rumah yang menunjukkan hubungan ketiganya. Tempelkan perilaku sehari-hari pada bagian yang sesuai, lalu temukan bagian yang masih lemah pada diri kelompokmu. ;; Tabel pengamatan: || Perilaku dan bagiannya || Perilaku;Iman/Islam/ihsan;Alasan;Cara memperkuat / Salat berjamaah;…;…;… / Tidak menyontek;…;…;… / Yakin pada takdir;…;…;… / Bekerja teliti;…;…;…
+proj: Sepekan dengan Ihsan || Individu dan kelompok (4 orang) || Apa yang berubah jika kita bekerja dengan kesadaran bahwa Allah melihat? || Jurnal sepekan dan satu hasil karya yang dikerjakan dengan ihsan. || Pilih satu ibadah dan satu pekerjaan. ;; Tentukan ukuran mutunya. ;; Kerjakan tanpa mengumumkannya. ;; Bandingkan hasil sebelum dan sesudah. ;; Ceritakan pelajarannya. || “Dilihat atau tidak, tetap rapi.”
+game: Duel Tiga Tingkatan || 🕋 || duel || Adu cepat membedakan rukun iman, rukun Islam, dan wujud ihsan. || Hadis Jibril ;; Membedakan ;; Kasus sehari-hari
+g1: Rukun Islam berjumlah … || lima || enam || tujuh
+g1: Percaya kepada malaikat termasuk rukun … || iman || Islam || ihsan
+g1: Haji bagi yang mampu termasuk rukun … || Islam || iman || khotbah
+g1: Hadis Jibril diriwayatkan oleh sahabat … || Umar bin al-Khattab || Khalid bin Walid || Salman al-Farisi
+g1: Merasa selalu diawasi Allah disebut … || muraqabah || murabahah || musyawarah
+g2: Meyakini hari akhir termasuk … || iman || Islam || muamalah
+g2: Menunaikan zakat termasuk … || Islam || hanya ihsan || rukun iman
+g2: Khusyuk seakan melihat Allah termasuk … || ihsan || rukun Islam yang keenam || rukun iman yang ketujuh
+g2: Amal tanpa iman diibaratkan rumah tanpa … || fondasi || cat || pagar
+g2: Iman tanpa amal berarti keyakinannya … || belum tampak dalam perbuatan || sudah sempurna || tidak diperlukan
+g3: Menolak kembalian yang berlebih walaupun penjual tidak tahu menunjukkan … || ihsan || israf || taklid
+g3: Rajin ibadah agar dipuji berarti kehilangan … || keikhlasan || kesehatan || kecerdasan
+g3: Mengerjakan tugas kelompok dengan teliti meski namamu tidak disebut adalah … || ihsan || riya’ || gharar
+g3: Orang jujur yang meninggalkan salat perlu memperkuat … || amal Islamnya || hartanya || kepandaiannya bicara
+g3: Pedagang rajin salat tetapi curang perlu memperkuat … || kejujuran dan rasa diawasi Allah || modalnya || jumlah pelanggan
+info: Satu Bangunan Agama || 🧱:Iman:fondasi keyakinan ;; 🕌:Islam:bangunan amal ;; ✨:Ihsan:keindahan dan ketelitian ;; 👁️:Muraqabah:Allah selalu melihat || Dilihat atau tidak, tetap baik
+flow: Bekerja dengan Ihsan || io:Input: ibadah atau pekerjaan ;; p:Luruskan niat karena Allah ;; p:Pelajari cara yang benar ;; d:Apakah hasilnya pantas dipersembahkan kepada Allah?|Perbaiki lagi dengan tekun ;; p:Serahkan hasilnya tanpa pamer ;; io:Output: amal yang ikhlas dan bermutu
+## 3
+meta: sem=1 | el=1 | emoji=🌱 | model=PBL | mode=read | tp=F.1.3
+title: Cabang Iman: Jujur, Amanah, Malu, dan Sabar
+desc: Menganalisis cabang iman berupa jujur, amanah, malu, dan sabar serta melatihnya dalam pengambilan keputusan.
+tt: Kisah – dompet di kapal malam
+mt: Dompet di Kapal Malam
+text: Kapal malam menuju Bacan penuh. Di bawah kursi, Naya menemukan dompet berisi Rp2.300.000 dan kartu nama. Uang kuliahnya masih kurang Rp2.000.000. Tidak ada kamera di dek itu.¶Tangannya dingin. Ia merasa [[malu]], bukan kepada penumpang, melainkan kepada Allah. Rasulullah saw. menyebut malu sebagai bagian dari iman. Rasa malu itulah yang menahannya.¶Naya menyerahkan dompet kepada petugas dan meminta pengumuman. Pemiliknya seorang nelayan yang hendak membayar pengobatan istrinya. Ia menangis dan ingin memberi imbalan. Naya hanya meminta doa.¶Uang kuliahnya tetap kurang. Ia memilih [[sabar]]: mengajukan keringanan, mengajar les, dan menabung. Sabar ternyata bukan diam, melainkan bertahan di jalan yang benar sambil berusaha.¶Tiga bulan kemudian petugas kapal menelepon. Koperasi pelabuhan mencari bendahara muda yang [[amanah]]. Namanya diusulkan karena cerita dompet itu. Naya tidak pernah menceritakannya. Kejujuran rupanya berjalan lebih jauh daripada kapal.
+focus: Jujur = sesuai antara hati, ucapan, dan kenyataan ;; Amanah = menjaga dan menunaikan yang dipercayakan ;; Malu = perasaan yang menahan diri dari perbuatan buruk
+fex: Menyerahkan dompet beserta seluruh isinya ;; Bendahara mencatat setiap uang yang keluar ;; Tidak jadi mengambil walaupun tidak ada kamera
+quiz: Hadis menyebut malu sebagai bagian dari … || iman || harta || ilmu falak || kelemahan || Al-haya’ minal iman.
+quiz: Perintah menunaikan amanah kepada yang berhak terdapat dalam … || QS an-Nisa’/4: 58 || QS al-Fil/105: 1 || QS al-Kausar/108: 1 || QS al-Masad/111: 1 || Disertai perintah menetapkan hukum dengan adil.
+quiz: Sabar yang benar adalah … || bertahan di jalan yang benar sambil berusaha || diam menunggu nasib || menyerah kepada orang zalim || menahan lapar tanpa bekerja || Sabar disertai ikhtiar.
+quiz: Malu yang tercela adalah malu … || bertanya tentang ilmu yang diperlukan || berbuat curang || membuka aurat || mengambil milik orang || Malu tidak boleh menghalangi kebenaran.
+quiz: Naya jujur walaupun membutuhkan uang karena … || menyadari Allah melihat || takut kepada kamera || ingin imbalan || dipaksa petugas || Tidak ada kamera di dek itu.
+task: Selama tujuh hari catat satu keputusan sulit setiap hari. Tandai apakah kamu memakai jujur, amanah, malu, atau sabar, dan apa akibatnya.
+disc: Kamu mengetahui bendahara kelas, sahabatmu sendiri, memakai uang kas dan berjanji menggantinya. Bagaimana memadukan jujur, amanah, dan menjaga persahabatan?
+pem: Uang di dompet itu cukup untuk menutup biaya kuliah Naya. Tidak ada kamera. Apa yang menahannya? || Murid menemukan dompet di kapal || sky(#1e2f52,#51699c) + stars() + sea(168,#24406f,#152a4d) + ground(188,#5b4632) + txt(90,167,"👛",46) + txt(195,167,"🌙",40) + person(325,197,.85,#0f766e) + txt(190,40,"tidak ada kamera",20,#ffffff) + txt(150,82,"tetapi ada yang melihat",15,#fde68a) + txt(200,217,"jujur · amanah · malu · sabar",12,#e2e8f0)
+lead: Cabang iman diuji bukan ketika ramai, melainkan ketika tidak ada orang yang tahu.
+sec: Jujur || Jujur dalam niat, ucapan, perbuatan, dan data. Kejujuran mengantar kepada kebaikan dan kebaikan mengantar ke surga (HR al-Bukhari dan Muslim). || وَكُونُوا مَعَ الصَّادِقِينَ
+sec: Amanah || Amanah meliputi titipan, jabatan, waktu, rahasia, dan tubuh. Ditunaikan kepada yang berhak. || أَنْ تُؤَدُّوا الْأَمَانَاتِ إِلَىٰ أَهْلِهَا
+sec: Malu || Malu kepada Allah, kepada manusia, dan kepada diri sendiri. Malu yang terpuji menahan keburukan, bukan kebaikan. || الْحَيَاءُ مِنَ الْإِيمَانِ
+sec: Sabar || Sabar dalam ketaatan, sabar menjauhi maksiat, dan sabar menghadapi musibah. || Mengajar les sambil menunggu keringanan
+sec: Saling menguatkan || Malu menjaga jujur, jujur melahirkan amanah, dan sabar membuatnya bertahan. || Kepercayaan tumbuh sedikit demi sedikit
+lkpd: Lima Persimpangan || 80 menit || Bahas lima keadaan sulit. Tentukan cabang iman yang diuji, pilihan yang mungkin, akibatnya, dan keputusan kelompok. ;; Tabel pengamatan: || Keputusan di persimpangan || Keadaan;Cabang iman;Pilihan dan akibat;Keputusan / Menemukan uang;…;…;… / Diminta memalsukan tanda tangan;…;…;… / Mendapat nilai karena salah koreksi;…;…;… / Diejek karena taat;…;…;… / Memegang kas kelas;…;…;…
+proj: Kantin Kejujuran || Satu kelas dibagi tim || Bagaimana membangun kebiasaan jujur tanpa pengawas? || Kantin tanpa penjaga selama dua pekan, laporan selisih, dan renungan. || Tentukan barang, harga, dan aturan. ;; Siapkan catatan yang terbuka. ;; Jalankan tanpa penjaga. ;; Hitung selisih setiap hari. ;; Evaluasi tanpa menuduh. || “Tidak dijaga, tetapi terjaga.”
+game: Kabur dari Kapal Malam || 🌱 || escape || Pecahkan teka-teki jujur, amanah, malu, dan sabar untuk sampai ke dermaga. || Dalil dan arti ;; Memilih sikap ;; Kasus sulit
+g1: As-sidq berarti … || jujur || sabar || malu
+g1: Lawan amanah adalah … || khianat || syukur || ikhlas
+g1: Al-haya’ berarti … || malu || berani || hemat
+g1: Sabar menjauhi maksiat termasuk … || sabar yang terpuji || kelemahan || kemalasan
+g1: “Wa kunu ma‘ash shadiqin” mengajak bersama orang yang … || jujur || kaya || kuat
+g2: Nilai ujian salah dihitung menjadi lebih tinggi. Sikap jujur adalah … || memberi tahu guru || diam || merayakannya
+g2: Kas berkurang Rp50.000 karena lalai mencatat. Bendahara … || mengaku dan menggantinya || mengubah catatan || menuduh teman
+g2: Malu bertanya kepada guru membuat ilmu … || tertinggal || bertambah || sempurna
+g2: Rahasia jabatan termasuk … || amanah || gibah || hadiah
+g2: Menunggu tanpa berusaha disebut … || malas, bukan sabar || sabar || tawakal
+g3: Kantin tanpa penjaga: terjual Rp480.000, uang yang ada Rp456.000. Selisihnya … || Rp24.000 || Rp936.000 || Rp4.800
+g3: Selisih Rp24.000 dari Rp480.000 adalah … || 5% || 24% || 20%
+g3: Sahabatmu berbuat curang. Kamu sebaiknya … || menasihatinya secara pribadi dan mengajaknya mengaku || menyebarkannya || ikut curang
+g3: Diejek karena menolak menyontek. Sikapmu … || sabar dan tetap jujur || membalas || menyerah
+g3: Imbalan tidak diterima karena menolong. Hal itu menunjukkan … || ikhlas || riya’ || kikir
+info: Empat Cabang yang Menguatkan || 🗝️:Jujur:sama di depan dan di belakang ;; 📦:Amanah:tunaikan kepada yang berhak ;; 🛑:Malu:rem dari keburukan ;; ⛰️:Sabar:bertahan sambil berusaha || Iman diuji ketika sepi
+flow: Memutuskan di Persimpangan || io:Input: pilihan yang sulit ;; p:Tanyakan hak siapa yang terlibat ;; p:Bayangkan Allah dan orang tua melihatnya ;; d:Apakah pilihannya jujur dan amanah?|Tinggalkan walaupun menguntungkan ;; p:Jalankan dengan sabar ;; io:Output: keputusan yang menenangkan hati
+## 4
+meta: sem=1 | el=2 | emoji=💍 | model=Inquiry | mode=read | tp=F.2.1
+title: Munakahat: Ketentuan Pernikahan dalam Islam
+desc: Menganalisis hukum, rukun, syarat, dan pencatatan pernikahan serta mempertimbangkan kesiapan sebelum menikah.
+tt: Kisah – undangan yang ditunda
+mt: Undangan yang Ditunda
+text: Tetangga Sari, Mira, berusia 17 tahun. Keluarganya sudah memilih warna undangan. Alasannya, daripada menjadi bahan omongan, lebih baik segera dinikahkan.¶Sari dan ibunya datang membawa pertanyaan. Apakah Mira rela? Siapa yang akan menafkahi? Bagaimana sekolahnya? Penghulu yang diundang menjelaskan dengan sabar. [[Rukun nikah]] ada lima: calon suami, calon istri, wali, dua orang saksi, serta ijab dan kabul. Calon istri juga berhak atas [[mahar]].¶Kemudian beliau membuka aturan negara. Undang-Undang Nomor 16 Tahun 2019 menetapkan perkawinan hanya diizinkan jika laki-laki dan perempuan sudah berumur 19 tahun. Pernikahan harus dicatat di KUA supaya hak istri dan anak terlindungi. “Agama menyuruh kita mencegah mudarat,” katanya.¶Rasulullah saw. menganjurkan pemuda yang sudah [[mampu]] untuk menikah, dan yang belum mampu untuk berpuasa. Mampu berarti siap badan, akal, ilmu, dan nafkah, bukan sekadar siap pesta.¶Undangan itu akhirnya ditunda. Dua tahun kemudian Mira lulus sekolah keperawatan. Ia berkata kepada Sari, “Terima kasih sudah bertanya waktu itu.”
+focus: Munakahat = bagian fikih yang membahas pernikahan dan keluarga ;; Rukun nikah = hal yang harus ada agar akad nikah sah ;; Mahar = pemberian wajib dari calon suami kepada calon istri
+fex: Ketentuan memilih pasangan, akad, nafkah, dan hak anak ;; Calon suami, calon istri, wali, dua saksi, ijab dan kabul ;; Seperangkat alat salat atau uang yang disepakati
+quiz: Rukun nikah menurut mazhab Syafi‘i berjumlah … || lima || tiga || tujuh || sepuluh || Calon suami, calon istri, wali, dua saksi, ijab kabul.
+quiz: Usia paling rendah untuk menikah menurut UU Nomor 16 Tahun 2019 adalah … || 19 tahun bagi laki-laki dan perempuan || 16 tahun bagi perempuan || 17 tahun bagi keduanya || 21 tahun bagi laki-laki saja || Aturan 16 tahun sudah diganti.
+quiz: Pernikahan umat Islam di Indonesia dicatat di … || Kantor Urusan Agama || kantor pos || sekolah || pasar || Agar hak suami, istri, dan anak terlindungi.
+quiz: Pemuda yang belum mampu menikah dianjurkan … || berpuasa || berutang untuk pesta || menikah diam-diam || menjauhi masjid || HR al-Bukhari dan Muslim.
+quiz: Mahar adalah hak … || istri || wali || penghulu || saksi || QS an-Nisa’/4: 4.
+task: Wawancarai petugas KUA, penghulu, atau orang tua tentang persiapan yang paling penting sebelum menikah. Tulis lima pelajaran untuk masa depanmu.
+disc: Sebagian orang menganggap menikahkan anak di bawah umur dapat menyelesaikan masalah. Masalah apa yang justru muncul, dan bagaimana ajaran mencegah mudarat menjawabnya?
+pem: Undangan sudah dipilih, tetapi pertanyaannya belum dijawab. Apa saja yang harus siap sebelum akad? || Penghulu menjelaskan kepada murid || sky(#fbeff4,#ffffff) + ground(180,#e8c9d6) + txt(90,167,"💍",46) + txt(195,167,"📖",46) + person(325,197,.85,#9d174d) + txt(190,40,"siap, bukan sekadar pesta",19,#14306e) + txt(150,82,"minimal 19 tahun",16,#b91c1c) + txt(200,217,"rela · mampu · sah · tercatat",12,#831843)
+lead: Al-Qur’an menyebut akad nikah sebagai perjanjian yang kuat, sehingga harus dimasuki dengan ilmu dan kesiapan.
+sec: Hukum menikah || Asalnya dianjurkan. Hukumnya dapat menjadi wajib, sunah, mubah, makruh, atau haram menurut keadaan orangnya. || Haram jika berniat menyakiti
+sec: Rukun dan syarat || Calon suami dan istri yang jelas dan rela, wali, dua saksi yang adil, serta ijab dan kabul yang tegas. || “Saya terima nikahnya …”
+sec: Mahar || Diberikan dengan rela, tidak memberatkan, dan menjadi milik istri. || وَآتُوا النِّسَاءَ صَدُقَاتِهِنَّ نِحْلَةً
+sec: Orang yang tidak boleh dinikahi || Mahram karena keturunan, persusuan, dan perkawinan, sebagaimana dijelaskan dalam QS an-Nisa’/4: 22–24. || Ibu, saudara kandung, dan saudara sepersusuan
+sec: Aturan negara || Usia 19 tahun, pendaftaran paling lambat 10 hari kerja sebelum akad, dan buku nikah sebagai bukti. || Pencatatan melindungi istri dan anak
+lkpd: Kelayakan Sebuah Akad || 80 menit || Periksa empat rencana pernikahan yang disamarkan. Tentukan rukun, syarat, dan aturan negara yang sudah atau belum terpenuhi, lalu tulis saran yang bijak. ;; Tabel pengamatan: || Pemeriksaan rencana || Rencana;Rukun yang belum ada;Aturan negara;Saran / A;…;…;… / B;…;…;… / C;…;…;… / D;…;…;…
+proj: Buku Saku Siap Dewasa || Kelompok (4–5 orang) || Kesiapan apa yang perlu dibangun sejak remaja sebelum memikirkan pernikahan? || Buku saku tentang kesiapan ilmu, akhlak, kesehatan, dan keuangan. || Kumpulkan pertanyaan teman tanpa nama. ;; Wawancarai penghulu dan tenaga kesehatan. ;; Susun jawaban berdasarkan dalil dan aturan. ;; Hitung contoh kebutuhan keluarga. ;; Bagikan dan minta masukan. || “Siapkan diri, bukan hanya pesta.”
+game: Roket Akad yang Sah || 💍 || rocket || Luncurkan roket dengan memahami rukun, syarat, dan aturan pernikahan. || Istilah dan rukun ;; Syarat dan aturan ;; Kesiapan
+g1: Ucapan penyerahan dari wali disebut … || ijab || kabul || mahar
+g1: Jawaban penerimaan dari calon suami disebut … || kabul || ijab || khotbah
+g1: Saksi nikah paling sedikit … orang. || dua || satu || empat
+g1: Al-Qur’an menyebut pernikahan sebagai mitsaqan ghalizha, artinya … || perjanjian yang kuat || pesta yang besar || jual beli
+g1: Orang yang haram dinikahi disebut … || mahram || musafir || muallaf
+g2: Akad tanpa wali menurut mazhab Syafi‘i … || tidak sah || sah || makruh saja
+g2: Usia 17 tahun mendaftar menikah. Menurut undang-undang … || belum diizinkan || boleh tanpa syarat || boleh jika pestanya kecil
+g2: Pendaftaran di KUA paling lambat … sebelum akad. || 10 hari kerja || 1 jam || 1 tahun
+g2: Bukti pernikahan yang dicatat adalah … || buku nikah || kartu undangan || foto pesta
+g2: Mahar ditentukan berdasarkan … || kesepakatan dan kerelaan || paksaan || keinginan tetangga
+g3: Calon istri dipaksa dan menangis. Pernikahan itu … || harus dihentikan karena kerelaan diperlukan || diteruskan || dipercepat
+g3: Mampu dalam hadis berarti … || siap lahir, batin, ilmu, dan nafkah || memiliki kendaraan || berani berutang
+g3: Pesta dibiayai pinjaman berbunga. Saran yang tepat … || menyederhanakan pesta || menambah undangan || menunda membayar mahar selamanya
+g3: Pernikahan tanpa pencatatan paling merugikan … || istri dan anak || tamu || fotografer
+g3: Cara menjaga diri bagi remaja adalah … || menjaga pergaulan, belajar, dan berpuasa || menikah diam-diam || mengasingkan diri selamanya
+info: Akad yang Kuat || ✅:Rukun:lima hal yang harus ada ;; 🎁:Mahar:hak istri ;; 📘:Tercatat:hak terlindungi ;; 🎓:Siap:usia, ilmu, dan nafkah || Perjanjian kuat perlu persiapan kuat
+flow: Memeriksa Rencana Pernikahan || io:Input: rencana pernikahan ;; d:Apakah kedua calon rela dan berusia minimal 19 tahun?|Tunda dan bicarakan bersama keluarga ;; p:Periksa mahram, wali, saksi, dan mahar ;; p:Daftarkan di KUA ;; p:Laksanakan ijab dan kabul ;; io:Output: pernikahan sah dan tercatat
+## 5
+meta: sem=1 | el=2 | emoji=🏡 | model=PBL | mode=read | tp=F.2.2
+title: Membangun Keluarga Sakinah
+desc: Menganalisis hak dan kewajiban suami istri, penyelesaian masalah keluarga, serta ketentuan talak, idah, dan rujuk.
+tt: Kisah – papan tulis di dapur
+mt: Papan Tulis di Dapur
+text: Di dapur rumah Yusuf tergantung papan tulis kecil. Ada tiga kolom: yang perlu dibayar, yang perlu dikerjakan, dan yang perlu dibicarakan. Ayah dan ibunya menulis di sana setiap Ahad malam.¶Papan itu lahir dari pertengkaran besar lima tahun lalu. Ayah merasa lelah mencari nafkah. Ibu merasa semua pekerjaan rumah menjadi bebannya. Mereka hampir berpisah. Kakek mengusulkan dua orang bijak dari kedua keluarga untuk menengahi, seperti petunjuk QS an-Nisa’/4: 35.¶Dari sana mereka belajar lagi makna QS ar-Rum/30: 21. Pernikahan diciptakan agar timbul ketenangan atau [[sakinah]], serta cinta dan kasih sayang, [[mawaddah]] dan [[rahmah]]. Ketenangan ternyata harus dirawat dengan pembagian tugas, ucapan terima kasih, dan permintaan maaf.¶Ayah sekarang mencuci piring dan merasa tidak kehilangan wibawa. Aisyah pernah menceritakan bahwa Rasulullah saw. membantu pekerjaan keluarganya (HR al-Bukhari).¶Yusuf memotret papan itu. Suatu hari nanti, katanya, ia juga akan menggantung papan yang sama. Kolom pertamanya sudah ia tentukan: yang perlu [[disyukuri]].
+focus: Sakinah = ketenangan dan ketenteraman dalam keluarga ;; Mawaddah = cinta yang diwujudkan dengan perbuatan ;; Rahmah = kasih sayang yang membuat saling memaafkan dan menolong
+fex: Rumah tempat semua anggota merasa aman ;; Menyiapkan obat ketika pasangan sakit ;; Memaafkan kekurangan dan membantunya berubah
+quiz: Tujuan pernikahan berupa sakinah, mawaddah, dan rahmah terdapat dalam … || QS ar-Rum/30: 21 || QS al-Ma’idah/5: 90 || QS al-‘Alaq/96: 1 || QS al-Kafirun/109: 6 || Tanda kebesaran Allah.
+quiz: Penengah dari kedua keluarga ketika terjadi pertikaian disebut … || hakam || khatib || muazin || nazir || QS an-Nisa’/4: 35.
+quiz: Masa menunggu bagi istri setelah berpisah disebut … || idah || mahar || rujuk || walimah || Ada ketentuan lamanya menurut keadaan.
+quiz: Kembalinya suami kepada istri dalam masa idah talak raj‘i disebut … || rujuk || khuluk || fasakh || ijab || Talak raj‘i memungkinkan rujuk.
+quiz: Kekerasan dalam rumah tangga … || bertentangan dengan perintah bergaul secara baik || dibenarkan untuk mendidik || urusan pribadi yang harus dirahasiakan || tanda cinta || QS an-Nisa’/4: 19.
+task: Amati pembagian tugas di rumahmu selama sepekan. Usulkan satu tugas baru yang akan kamu ambil dan lakukan tanpa disuruh.
+disc: Apakah suami yang membantu pekerjaan rumah dan istri yang bekerja di luar rumah bertentangan dengan ajaran Islam? Jelaskan dengan dalil dan musyawarah.
+pem: Lima tahun lalu keluarga ini hampir berpisah. Apa yang membuat sebuah papan tulis dapat menyelamatkannya? || Keluarga bermusyawarah di rumah || sky(#eef6e6,#ffffff) + ground(180,#cbdfb6) + house(195,180,.62,#fdf0d5,#b45309) + person(60,197,.85,#0f766e) + person(325,197,.85,#be185d) + txt(190,40,"tenang itu dirawat",20,#14306e) + txt(190,82,"sakinah · mawaddah · rahmah",14,#b91c1c) + txt(200,217,"bagi tugas · syukuri · maafkan",12,#365314)
+lead: Keluarga sakinah bukan keluarga tanpa masalah, melainkan keluarga yang tahu cara menyelesaikannya.
+sec: Tujuan pernikahan || Ketenangan, cinta, dan kasih sayang adalah anugerah yang perlu dirawat setiap hari. || وَجَعَلَ بَيْنَكُمْ مَوَدَّةً وَرَحْمَةً
+sec: Hak dan kewajiban || Suami menafkahi dan melindungi. Istri menjaga amanah keluarga. Keduanya saling menghormati, bermusyawarah, dan mendidik anak. || وَعَاشِرُوهُنَّ بِالْمَعْرُوفِ
+sec: Menyelesaikan masalah || Berbicara dengan tenang, saling menasihati, meminta penengah, dan mencari bantuan ahli. Kekerasan tidak pernah menjadi jalan. || Dua penengah dari kedua keluarga
+sec: Talak, idah, dan rujuk || Perceraian dibolehkan sebagai jalan terakhir dan diputuskan di pengadilan agama. Setelah talak raj‘i, suami istri dapat rujuk dalam masa idah. || Hak istri dan anak tetap dipenuhi
+sec: Anak sebagai amanah || Anak berhak atas nama baik, kasih sayang, pendidikan, dan nafkah, termasuk ketika orang tuanya berpisah. || Mendengar cerita anak setiap malam
+lkpd: Meja Musyawarah Keluarga || 80 menit || Perankan musyawarah keluarga tentang keuangan, pembagian tugas, atau pilihan sekolah. Catat keinginan setiap anggota dan kesepakatannya. ;; Tabel pengamatan: || Musyawarah keluarga || Anggota;Keinginan;Perasaan;Kesepakatan / Ayah;…;…;… / Ibu;…;…;… / Anak pertama;…;…;… / Anak kedua;…;…;…
+proj: Program Rumahku Tenteram || Individu dan keluarga || Kebiasaan apa yang paling cepat menambah ketenteraman di rumah? || Program keluarga selama 14 hari dan catatan perubahannya. || Tanyakan harapan setiap anggota keluarga. ;; Pilih satu kebiasaan bersama. ;; Jalankan selama 14 hari. ;; Catat perasaan sebelum dan sesudah. ;; Ceritakan pelajarannya tanpa membuka aib keluarga. || “Tenang itu dirawat bersama.”
+game: Duel Keluarga Sakinah || 🏡 || duel || Adu cepat memahami hak, kewajiban, dan cara menyelesaikan masalah keluarga. || Istilah ;; Hak dan kewajiban ;; Menyelesaikan masalah
+g1: Sakinah berarti … || ketenangan || kekayaan || kemenangan
+g1: Mawaddah berarti … || cinta || takut || iri
+g1: Mencari nafkah adalah kewajiban utama … || suami || tetangga || saksi
+g1: Masa idah dijalani oleh … || istri || wali || saksi
+g1: Perceraian atas permintaan istri dengan mengembalikan mahar disebut … || khuluk || rujuk || walimah
+g2: Suami menahan nafkah padahal mampu berarti … || melalaikan kewajiban || berhemat || beribadah
+g2: Keputusan besar keluarga sebaiknya diambil dengan … || musyawarah || paksaan || undian
+g2: Istri yang bekerja dengan kesepakatan keluarga … || dibolehkan || haram || membatalkan nikah
+g2: Setelah orang tua berpisah, anak … || tetap berhak atas nafkah dan kasih sayang || kehilangan semua hak || harus bekerja
+g2: Membantu pekerjaan rumah … || dicontohkan Rasulullah saw. || menurunkan wibawa || dilarang bagi laki-laki
+g3: Pasangan bertengkar hebat. Langkah awal yang baik … || menenangkan diri lalu berbicara || mengunggahnya || mengusir
+g3: Anak melihat kekerasan di rumah. Ia berhak … || mencari pertolongan orang dewasa yang dipercaya || diam selamanya || membalas dengan kekerasan
+g3: Penghasilan 4 juta, kebutuhan 3,2 juta. Sisa yang dapat ditabung … || Rp800.000 || Rp1.200.000 || Rp7.200.000
+g3: Kata yang merawat keluarga setiap hari adalah … || terima kasih dan maaf || terserah || kamu selalu salah
+g3: Penengah keluarga sebaiknya bersikap … || adil dan menjaga rahasia || memihak || menyebarkan cerita
+info: Merawat Ketenangan || 🧺:Tugas:dibagi bersama ;; 🗣️:Bicara:tenang dan jujur ;; 🙏:Maaf:cepat dan tulus ;; ⚖️:Penengah:adil dan amanah || Sakinah dirawat setiap hari
+flow: Menyelesaikan Masalah Keluarga || io:Input: masalah dalam keluarga ;; d:Apakah semua anggota aman dari kekerasan?|Cari perlindungan dan pertolongan segera ;; p:Tenangkan diri dan pilih waktu bicara ;; p:Musyawarahkan dengan saling mendengar ;; p:Minta penengah jika belum selesai ;; io:Output: keputusan yang adil dan menenteramkan
+## 6
+meta: sem=1 | el=3 | emoji=🕯️ | model=PjBL | mode=project | tp=F.3.1
+title: Proyek Tokoh Pembaruan Islam
+desc: Menganalisis peran tokoh ulama pembaru di dunia dan pengaruhnya bagi Indonesia, lalu menyajikannya dalam forum.
+tt: Proyek – majalah yang menyeberangi lautan
+mt: Majalah yang Menyeberangi Lautan
+text: Sebuah majalah tipis berbahasa Arab tiba di pelabuhan Nusantara pada awal abad ke-20. Namanya [[al-Manar]], terbit di Kairo sejak 1898. Isinya mengajak umat Islam kembali membaca Al-Qur’an dengan akal yang terbuka, membangun sekolah, dan meninggalkan khurafat.¶Kelompok Halima menelusuri asalnya. Rasyid Ridha menerbitkannya, terinspirasi gurunya, [[Muhammad Abduh]], yang memperbarui pendidikan di al-Azhar. Abduh sendiri pernah bekerja bersama Jamaluddin al-Afghani, penyeru persatuan umat melawan penjajahan.¶Di India, Sayyid Ahmad Khan mendirikan perguruan di Aligarh pada tahun 1875. Muhammad Iqbal menulis puisi yang membangunkan semangat. Di Padang Panjang, Rahmah el-Yunusiyah mendirikan sekolah [[Diniyah Putri]] pada tahun 1923, sehingga Al-Azhar pernah mengundang dan menghormatinya.¶Halima menyadari sesuatu. Pembaruan atau [[tajdid]] tidak berarti mengganti agama. Yang diperbarui adalah cara memahami dan mengamalkannya agar menjawab zaman.¶Dalam forum kelas, setiap kelompok menjawab satu pertanyaan: jika tokohmu hidup sekarang di Ternate, masalah apa yang akan ia tangani lebih dahulu?
+focus: Tajdid = pembaruan cara memahami dan mengamalkan ajaran Islam sesuai Al-Qur’an dan sunah ;; Khurafat = cerita dan kepercayaan yang tidak memiliki dasar ;; Pembaru = tokoh yang mengajak umat bangkit melalui ilmu, pendidikan, dan persatuan
+fex: Membuka sekolah yang mengajarkan agama dan ilmu umum ;; Percaya benda tertentu dapat menolak bala ;; Muhammad Abduh, Sayyid Ahmad Khan, dan Rahmah el-Yunusiyah
+quiz: Majalah al-Manar diterbitkan oleh … || Rasyid Ridha || Muhammad Iqbal || Ibnu Sina || Imam al-Bukhari || Terbit di Kairo sejak 1898.
+quiz: Tokoh yang mendirikan perguruan di Aligarh, India, adalah … || Sayyid Ahmad Khan || Jamaluddin al-Afghani || Rasyid Ridha || Ahmad Dahlan || Didirikan pada tahun 1875.
+quiz: Tajdid berarti … || memperbarui cara memahami dan mengamalkan agama || mengganti ajaran agama || meninggalkan Al-Qur’an || menolak ilmu || Pokok ajarannya tetap.
+quiz: Rahmah el-Yunusiyah dikenal sebagai pendiri … || Diniyah Putri Padang Panjang || al-Qarawiyyin || Baitul Hikmah || al-Azhar || Sekolah bagi perempuan sejak 1923.
+quiz: Ayat yang mendorong perubahan dimulai dari diri sendiri adalah … || QS ar-Ra‘d/13: 11 || QS al-Fil/105: 5 || QS al-Lahab/111: 1 || QS al-Kausar/108: 3 || Allah tidak mengubah keadaan suatu kaum sampai mereka mengubah diri mereka.
+task: Bacalah kisah hidup satu tokoh pembaru dari dua sumber. Tulis masalah zamannya, cara ia menjawabnya, dan satu hal yang belum kamu setujui beserta alasannya.
+disc: Seorang tokoh pembaru dikritik oleh ulama lain pada zamannya. Bagaimana kita mempelajari kedua pihak secara adil?
+pem: Sebuah majalah tipis menempuh ribuan kilometer dan mengubah banyak sekolah. Apa kekuatan sebuah gagasan? || Dua murid membaca majalah tua || sky(#f3ecdd,#ffffff) + ground(180,#d8c49a) + txt(150,167,"📰",46) + txt(235,167,"🕯️",46) + person(60,197,.85,#0f766e) + person(325,197,.85,#4338ca) + txt(190,40,"gagasan menyeberangi lautan",18,#14306e) + txt(190,82,"Kairo → India → Nusantara",15,#b91c1c) + txt(200,217,"baca · kritisi · perbarui · amalkan",12,#78350f)
+lead: Proyek semester ini mempertemukan gagasan para pembaru dengan masalah nyata di sekitar kita.
+sec: Mesir || Jamaluddin al-Afghani menyerukan persatuan, Muhammad Abduh memperbarui pendidikan, dan Rasyid Ridha menyebarkan gagasan lewat majalah. || Al-Manar, 1898
+sec: India || Sayyid Ahmad Khan membuka pendidikan modern di Aligarh. Muhammad Iqbal membangkitkan semangat melalui puisi dan filsafat. || Perguruan Aligarh, 1875
+sec: Pengaruh bagi Nusantara || Pelajar dan jamaah haji membawa pulang gagasan pembaruan. Lahir sekolah, surat kabar, dan organisasi Islam. || Diniyah Putri, 1923
+sec: Tajdid dan batasnya || Yang diperbarui adalah pemahaman dan cara. Akidah serta ibadah pokok dijaga. Perbedaan pendapat dibahas dengan adab. || إِنَّ اللَّهَ لَا يُغَيِّرُ مَا بِقَوْمٍ حَتَّىٰ يُغَيِّرُوا مَا بِأَنْفُسِهِمْ
+sec: Menyusun forum tokoh || Tentukan masalah zaman, gagasan, tindakan, kritik, dan pelajaran untuk hari ini. Sebutkan sumbernya. || “Jika beliau hidup di Ternate …”
+lkpd: Peta Gagasan Pembaru || 2 × 80 menit || Bandingkan tiga tokoh dari paling sedikit dua sumber. Temukan masalah, gagasan, tindakan, dan kritik terhadapnya, lalu hubungkan dengan satu masalah di daerahmu. ;; Tabel pengamatan: || Perbandingan tokoh || Bagian;Tokoh 1;Tokoh 2;Tokoh 3 / Tempat dan masa;…;…;… / Masalah zamannya;…;…;… / Gagasan dan tindakan;…;…;… / Kritik;…;…;… / Pelajaran bagi kita;…;…;…
+proj: Forum Pembaru Lintas Zaman || Kelompok (4–5 orang) || Jika tokoh pembaru hidup di daerah kita, masalah apa yang ia tangani lebih dahulu? || Forum bermain peran, makalah dua halaman, dan satu usul nyata bagi sekolah. || Pilih tokoh dan bagi tugas. ;; Kumpulkan data dari dua sumber. ;; Tulis gagasan dan kritiknya. ;; Perankan forum tanya jawab. ;; Rumuskan satu usul dan sampaikan kepada sekolah. || “Baca zamannya, jawab zaman kita.”
+game: Kabur dari Percetakan Kairo || 🕯️ || escape || Cocokkan tokoh, gagasan, dan karya untuk menyelamatkan majalah terakhir. || Tokoh dan karya ;; Gagasan ;; Pelajaran masa kini
+g1: Guru Rasyid Ridha adalah … || Muhammad Abduh || Muhammad Iqbal || Sayyid Ahmad Khan
+g1: Al-Manar terbit di kota … || Kairo || Delhi || Padang
+g1: Tokoh yang terkenal sebagai penyair dan filsuf dari India adalah … || Muhammad Iqbal || Jamaluddin al-Afghani || Rasyid Ridha
+g1: Penyeru persatuan umat melawan penjajahan adalah … || Jamaluddin al-Afghani || Ibnu Sina || al-Khawarizmi
+g1: Diniyah Putri berada di … || Padang Panjang || Yogyakarta || Surabaya
+g2: Kepercayaan tanpa dasar disebut … || khurafat || tajdid || ijtihad
+g2: Memasukkan ilmu umum ke sekolah agama termasuk … || pembaruan pendidikan || khurafat || taklid
+g2: Yang tidak diubah dalam tajdid adalah … || akidah dan ibadah pokok || cara mengajar || bahan bacaan
+g2: Gagasan pembaruan sampai ke Nusantara antara lain melalui … || pelajar, jamaah haji, dan majalah || satelit || film
+g2: Dari 1875 sampai 1923 berjarak … tahun. || 48 || 98 || 25
+g3: Mempelajari tokoh yang dikritik sebaiknya … || membaca kedua pihak || memilih yang disukai || menolak semuanya
+g3: Murid memperbarui cara belajar dengan … || diskusi dan proyek nyata || menghafal tanpa paham || menyalin
+g3: Usul untuk sekolah harus disertai … || alasan dan data || ancaman || sindiran
+g3: Perubahan dimulai dari … || diri sendiri || orang lain || keajaiban
+g3: Pendidikan bagi perempuan yang diperjuangkan Rahmah el-Yunusiyah menunjukkan … || ilmu adalah hak laki-laki dan perempuan || perempuan tidak perlu sekolah || ilmu hanya untuk bangsawan
+info: Jalan Pembaruan || 📖:Kembali:Al-Qur’an dan sunah ;; 🧠:Berpikir:buka akal, buang khurafat ;; 🏫:Mendidik:sekolah untuk semua ;; 🤝:Bersatu:saling menguatkan || Pokoknya tetap, caranya diperbarui
+flow: Menyiapkan Forum Tokoh || io:Input: tokoh yang dipilih ;; p:Baca dua sumber dan catat masalah zamannya ;; d:Apakah gagasan dan kritiknya sudah lengkap?|Cari sumber tambahan ;; p:Hubungkan dengan masalah di daerah ;; p:Berlatih tanya jawab ;; io:Output: forum dan usul nyata

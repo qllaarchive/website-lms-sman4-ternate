@@ -1,0 +1,84 @@
+## 1
+C Delapan Sikap Remaja Masjid | Rahman menilai sikap delapan puluh remaja masjid terhadap perbedaan cara ibadah. Hasilnya ditulis pada tabel berikut. Ia ingin mengetahui apakah mereka cenderung adil, berlebihan, atau meremehkan. | Sikap;Banyak remaja / Menghormati dan bertanya alasannya;52 / Langsung menyebut sesat;12 / Menganggap ibadah tidak penting;16
+P Persentase remaja yang bersikap adil adalah … || 65% || 52% || 15% || 20% || 52 : 80.
+K Pernyataan mana yang sesuai dengan QS al-Baqarah/2: 143? || *Sikap adil memerlukan ilmu || *Menyebut orang lain sesat tanpa ilmu termasuk guluw || *Menganggap ibadah tidak penting termasuk tafrit || Di tengah berarti mengurangi salat || Yang paling keras adalah yang paling benar || Umat yang adil dan pilihan.
+C Malam Budaya dan Azan | Panitia malam budaya menyusun acara di halaman dekat masjid. Dua susunan acara dibandingkan pada tabel berikut. Mereka ingin menampilkan tarian daerah tanpa mengabaikan ibadah. | Waktu;Susunan A;Susunan B / 18.30;tarian;salat Magrib dan persiapan / 19.30;tarian;berhenti untuk salat Isya / 20.00;musik sampai 24.00;tarian dan musik sampai 22.00
+P Susunan yang lebih sesuai dengan moderasi beragama adalah … || B || A || keduanya sama || tidak ada || Budaya ditampilkan dan ibadah dijaga.
+G Tentukan Benar atau Salah. || Tarian daerah yang sopan boleh ditampilkan =B ;; Moderasi berarti waktu salat boleh diabaikan =S || Kewajiban tetap dilaksanakan.
+## 2
+C Pekerjaan yang Tidak Dilihat | Pengawas menilai mutu pekerjaan dua tukang di musala. Nilainya ditulis pada tabel berikut dengan skala 1–100. Sebagian pekerjaan akan tertutup dan tidak terlihat lagi oleh orang. | Bagian;Tukang A;Tukang B / Dinding yang terlihat;92;90 / Fondasi yang tertutup tanah;55;91 / Rangka di atas plafon;60;89
+P Rata-rata nilai Tukang B adalah … || 90 || 69 || 91 || 89 || 270 : 3.
+K Pernyataan mana yang tepat? || *Mutu Tukang B sama baik di tempat yang tidak terlihat || *Ihsan tampak ketika orang tidak mengawasi || *Fondasi yang buruk membahayakan jamaah || Tukang A bekerja dengan ihsan || Bagian yang tertutup tidak perlu dinilai || Allah melihat setiap pekerjaan.
+C Mengelompokkan Perilaku | Dinda menulis lima perilaku dan mengelompokkannya menurut hadis Jibril. Hasilnya ditulis pada tabel berikut. Satu perilaku ternyata salah tempat. Temannya diminta menemukan dan memperbaikinya. | Perilaku;Kelompok / Yakin pada hari akhir;iman / Menunaikan zakat;Islam / Puasa Ramadan;iman / Salat khusyuk seakan melihat Allah;ihsan / Percaya kepada malaikat;iman
+P Perilaku yang salah tempat adalah … || puasa Ramadan || menunaikan zakat || percaya kepada malaikat || salat khusyuk || Puasa termasuk rukun Islam.
+G Tentukan Benar atau Salah. || Iman, Islam, dan ihsan saling melengkapi =B ;; Orang cukup memilih salah satunya =S || Ketiganya satu bangunan.
+## 3
+C Kantin Tanpa Penjaga | Kelas membuka kantin kejujuran selama lima hari. Selisih antara uang yang seharusnya dan uang yang ada ditampilkan pada grafik berikut. Setelah hari kedua mereka menempel hadis tentang malu di dekat kotak uang. | G:line|Selisih uang kantin|Hari 1,Hari 2,Hari 3,Hari 4,Hari 5|24,20,10,4,0|ribu rupiah
+P Jumlah selisih selama lima hari adalah … || Rp58.000 || Rp24.000 || Rp44.000 || Rp54.000 || 24 + 20 + 10 + 4 + 0.
+K Kesimpulan yang tepat adalah … || *selisih semakin kecil || *rasa malu kepada Allah dapat menahan kecurangan || *kejujuran perlu dilatih || semua murid pasti jujur selamanya || kantin tidak memerlukan catatan || Catatan tetap diperlukan.
+C Titipan yang Beragam | Naya menulis amanah yang ia pegang pekan ini. Keadaannya ditulis pada tabel berikut. Ia ingin menunaikan semuanya sebelum hari Ahad. Tidak satu pun amanah itu diumumkan kepada orang lain. | Amanah;Keadaan / Uang kas Rp300.000;disimpan dan dicatat / Rahasia teman;dijaga / Tugas menjadi pengibar bendera;belum berlatih / Buku pinjaman;terlambat dua hari
+P Amanah yang belum ditunaikan dengan baik adalah … || berlatih dan mengembalikan buku || uang kas dan rahasia || uang kas saja || rahasia saja || Belum berlatih dan terlambat.
+G Tentukan Benar atau Salah. || Jabatan dan waktu juga termasuk amanah =B ;; Terlambat mengembalikan buku tidak melanggar amanah =S || Janji waktu harus dipenuhi.
+## 4
+C Memeriksa Empat Rencana Akad | Petugas KUA memeriksa empat rencana pernikahan yang disamarkan. Keadaannya ditulis pada tabel berikut. Murid diminta menentukan rencana yang dapat dilanjutkan. | Rencana;Usia calon;Wali;Saksi;Kerelaan / A;24 dan 22;ada;2;rela / B;20 dan 17;ada;2;rela / C;25 dan 23;ada;1;rela / D;27 dan 21;ada;2;calon istri dipaksa
+P Rencana yang dapat dilanjutkan adalah … || A || B || C || D || Memenuhi usia, wali, saksi, dan kerelaan.
+K Alasan rencana lain belum dapat dilanjutkan adalah … || *B belum memenuhi usia 19 tahun || *C kekurangan saksi || *D tanpa kerelaan calon istri || A terlalu tua || C terlalu banyak saksi || Rukun dan aturan negara harus dipenuhi.
+C Anggaran Sebelum Akad | Seorang calon suami menghitung penghasilan dan kebutuhan setelah menikah. Rinciannya ditulis pada tabel berikut. Ia sedang menimbang pesta mewah yang dibiayai utang. | Uraian;Jumlah setiap bulan (Rp) / Penghasilan;3.500.000 / Sewa rumah;800.000 / Makan dan listrik;1.700.000 / Transportasi;400.000
+P Uang yang tersisa setiap bulan adalah … || Rp600.000 || Rp1.000.000 || Rp2.900.000 || Rp300.000 || 3.500.000 − 2.900.000.
+G Tentukan Benar atau Salah. || Pesta sederhana lebih sesuai dengan kemampuannya =B ;; Pesta mewah termasuk rukun nikah =S || Walimah dianjurkan sesuai kemampuan.
+## 5
+C Papan Tugas Keluarga | Yusuf menghitung waktu pekerjaan rumah sebelum dan sesudah keluarga membagi tugas. Hasilnya ditulis pada tabel berikut dalam jam setiap pekan. Pertengkaran kecil di rumah juga berkurang. | Anggota;Sebelum;Sesudah / Ibu;28;16 / Ayah;4;10 / Yusuf;2;6 / Adik;0;2
+P Waktu pekerjaan Ibu berkurang sebanyak … || 12 jam || 16 jam || 28 jam || 6 jam || 28 − 16.
+K Pernyataan mana yang sesuai dengan ajaran Islam? || *Membantu pekerjaan rumah dicontohkan Rasulullah saw. || *Musyawarah merawat ketenangan keluarga || *Kasih sayang tampak dalam perbuatan || Pekerjaan rumah merendahkan laki-laki || Anak tidak perlu membantu orang tua || HR al-Bukhari dari Aisyah.
+C Urutan Menyelesaikan Masalah | Sebuah keluarga menghadapi pertengkaran tentang keuangan. Empat langkah yang mungkin ditulis pada tabel berikut dalam urutan acak. Tidak ada kekerasan dalam masalah itu. | Kode;Langkah / A;meminta penengah dari kedua keluarga / B;menenangkan diri dan berbicara berdua / C;mengajukan perkara ke pengadilan agama / D;menyusun anggaran bersama
+P Langkah yang sebaiknya dilakukan pertama kali adalah … || B || A || C || D || Bicara dengan tenang sebelum melibatkan orang lain.
+G Tentukan Benar atau Salah. || Penengah dari kedua keluarga dianjurkan QS an-Nisa’/4: 35 =B ;; Perceraian adalah langkah pertama setiap ada masalah =S || Perceraian jalan terakhir.
+## 6
+C Perjalanan Sebuah Gagasan | Kelompok Halima menyusun garis waktu tokoh dan lembaga pembaruan. Tahunnya ditulis pada tabel berikut. Mereka mencari hubungan antara peristiwa di luar negeri dan di Nusantara. | Peristiwa;Tahun / Perguruan Aligarh dirintis;1875 / Majalah al-Manar terbit;1898 / Muhammadiyah berdiri;1912 / Diniyah Putri berdiri;1923
+P Jarak terbitnya al-Manar dan berdirinya Muhammadiyah adalah … || 14 tahun || 23 tahun || 25 tahun || 37 tahun || 1912 − 1898.
+K Pernyataan mana yang tepat? || *Gagasan menyebar melalui majalah dan pelajar || *Pendidikan menjadi jalan pembaruan || *Perempuan ikut memperoleh pendidikan || Pembaruan berarti mengganti rukun iman || Aligarh berada di Mesir || Yang diperbarui adalah cara memahami dan mengamalkan.
+C Kepercayaan yang Diuji | Warga percaya sebuah paku tua menjauhkan perahu dari badai. Catatan nelayan selama setahun ditulis pada tabel berikut. Seorang guru mengajak mereka menilai dengan akal dan tauhid. | Kelompok perahu;Banyak perahu;Terkena badai / Membawa paku;20;4 / Tanpa paku;20;4
+P Kesimpulan dari data itu adalah … || paku tidak berpengaruh || paku menolak badai || paku mendatangkan badai || data tidak dapat dibaca || Hasil kedua kelompok sama.
+G Tentukan Benar atau Salah. || Kepercayaan itu termasuk khurafat =B ;; Memeriksa cuaca dan berdoa bertentangan dengan tauhid =S || Ikhtiar dan doa sesuai dengan tauhid.
+## 7
+C Harta Pak Salim | Keluarga Pak Salim mendata harta sebelum membaginya. Rinciannya ditulis pada tabel berikut. Mereka mengikuti urutan dalam QS an-Nisa’/4: 11–12 agar tidak ada hak yang terlewat. | Uraian;Jumlah (Rp) / Harta peninggalan;120.000.000 / Biaya jenazah;6.000.000 / Utang di koperasi;9.000.000 / Wasiat untuk musala;9.000.000
+P Harta yang dibagikan kepada ahli waris adalah … || Rp96.000.000 || Rp105.000.000 || Rp114.000.000 || Rp111.000.000 || 120 − 6 − 9 − 9 juta.
+K Pernyataan mana yang benar? || *Utang dilunasi sebelum warisan dibagi || *Wasiat Rp9.000.000 tidak melebihi sepertiga || *Biaya jenazah diambil dari harta peninggalan || Wasiat boleh seluruh harta || Utang ditanggung tetangga || Sepertiga dari 105 juta adalah 35 juta.
+C Siapa yang Berhak | Seorang ibu wafat dan meninggalkan keluarga seperti pada tabel berikut. Murid diminta menentukan bagian masing-masing menurut ketentuan waris. Utang dan biaya jenazahnya sudah diselesaikan. | Orang;Keadaan / Suami;hidup / Ibu kandung;hidup / Satu anak laki-laki;berumur 10 tahun / Anak angkat;tinggal serumah
+P Bagian suami dalam keadaan itu adalah … || 1/4 || 1/2 || 1/8 || 1/6 || Pewaris mempunyai anak.
+G Tentukan Benar atau Salah. || Anak laki-laki berumur 10 tahun tetap menjadi ahli waris =B ;; Anak angkat otomatis menjadi ahli waris seperti anak kandung =S || Anak angkat dapat menerima melalui wasiat.
+## 8
+C Membagi Harta Rp96.000.000 | Ahli waris Pak Salim terdiri atas seorang istri, satu anak laki-laki, dan dua anak perempuan. Perhitungan si sulung ditulis pada tabel berikut dan satu angka sengaja dikosongkan. | Ahli waris;Bagian;Jumlah (Rp) / Istri;1/8;12.000.000 / Anak laki-laki;2 bagian;42.000.000 / Anak perempuan pertama;1 bagian;… / Anak perempuan kedua;1 bagian;21.000.000
+P Jumlah untuk anak perempuan pertama adalah … || Rp21.000.000 || Rp42.000.000 || Rp12.000.000 || Rp28.000.000 || 84 juta : 4 bagian.
+K Cara memeriksa perhitungan itu adalah … || *menjumlahkan semua bagian menjadi Rp96.000.000 || *memastikan perbandingan anak 2 : 1 : 1 || *memastikan 1/8 dihitung dari harta bersih || menambah bagian anak sulung || menghapus bagian istri || 12 + 42 + 21 + 21 = 96.
+C Kesepakatan Tiga Saudara | Setelah mengetahui haknya, tiga saudara membuat kesepakatan. Bagian sebelum dan sesudahnya ditulis pada tabel berikut. Semua sudah dewasa dan menandatanganinya tanpa paksaan. | Orang;Hak (Rp);Setelah kesepakatan (Rp) / Kakak laki-laki;40.000.000;30.000.000 / Adik perempuan pertama;20.000.000;20.000.000 / Adik perempuan yang merawat ayah;20.000.000;30.000.000
+P Jumlah yang diberikan kakak kepada adiknya adalah … || Rp10.000.000 || Rp30.000.000 || Rp20.000.000 || Rp40.000.000 || 40 − 30 juta.
+G Tentukan Benar atau Salah. || Kesepakatan itu sah karena hak diketahui dan semua rela =B ;; Kesepakatan boleh dibuat dengan menyembunyikan hak adik =S || Kerelaan memerlukan pengetahuan.
+## 9
+C Belanja Jaket di Tiga Toko | Laila membandingkan jaket yang sama di tiga toko daring. Keterangannya ditulis pada tabel berikut. Ia ingin harga yang wajar dan akad yang jelas. Uangnya berasal dari tabungan sendiri. | Toko;Harga (Rp);Ongkos kirim (Rp);Keterangan barang / P;180.000;30.000;lengkap, boleh dikembalikan / Q;150.000;25.000;tanpa ukuran dan bahan / R;200.000;0;lengkap, boleh dikembalikan
+P Toko dengan jumlah bayar paling rendah dan keterangan lengkap adalah … || R || P || Q || P dan Q || R Rp200.000, P Rp210.000.
+K Alasan menghindari toko Q adalah … || *ukuran dan bahannya tidak jelas || *mengandung gharar || *pembeli dapat dirugikan || harganya terlalu mahal || ongkos kirimnya gratis || Barang harus jelas.
+C Bayar Nanti yang Bertumpuk | Dafa membeli sepatu Rp400.000 dengan bayar nanti. Jumlah yang sudah ia bayar setiap bulan ditampilkan pada grafik berikut (data contoh). Tagihannya terus bertambah karena denda. | G:bar|Pembayaran Dafa|Bulan 1,Bulan 2,Bulan 3,Bulan 4,Bulan 5|120,160,230,300,370|ribu rupiah
+P Jumlah pembayaran Dafa selama lima bulan adalah … || Rp1.180.000 || Rp400.000 || Rp780.000 || Rp810.000 || 120 + 160 + 230 + 300 + 370 ribu.
+G Tentukan Benar atau Salah. || Kelebihan bayarnya Rp780.000 =B ;; Menabung lebih dahulu akan membuatnya membayar lebih banyak =S || Menabung cukup Rp400.000.
+## 10
+C Semen yang Hilang | Warga memeriksa pembangunan jembatan kampung. Data laporan dan catatan gudang ditulis pada tabel berikut. Harga semen Rp75.000 setiap sak. Jembatan itu retak pada bulan keempat. | Bahan;Dilaporkan;Datang / Semen (sak);400;260 / Besi (batang);120;120 / Pasir (truk);10;8
+P Nilai semen yang tidak sesuai laporan adalah … || Rp10.500.000 || Rp19.500.000 || Rp30.000.000 || Rp1.050.000 || 140 × 75.000.
+K Langkah warga yang tepat adalah … || *mengumpulkan nota dan catatan gudang || *melapor kepada pihak yang berwenang || *meminta laporan ditempel secara terbuka || menuduh semua pekerja || menerima uang agar diam || Bukti dahulu, lalu jalur yang benar.
+C Laporan Perundungan | OSIS mencatat laporan perundungan setelah membuka kotak pengaduan. Jumlahnya ditampilkan pada grafik berikut. Pelatihan penengah sebaya dimulai pada bulan Oktober. | G:line|Laporan perundungan|Agu,Sep,Okt,Nov,Des|6,14,12,7,3|laporan
+P Kenaikan laporan pada bulan September paling mungkin karena … || murid mulai berani melapor || kotaknya hilang || semua murid pindah || pelatihan sudah selesai || Kotak pengaduan baru dibuka.
+G Tentukan Benar atau Salah. || Laporan menurun setelah pelatihan penengah =B ;; Korban sebaiknya diminta diam demi nama baik sekolah =S || Korban harus ditolong.
+## 11
+C Garis Waktu Organisasi | Aisyah menyusun garis waktu organisasi Islam di Indonesia. Data berdirinya ditulis pada tabel berikut. Ia ingin menunjukkan bahwa semuanya tumbuh pada masa penjajahan. | Organisasi;Tahun;Kota / Muhammadiyah;1912;Yogyakarta / Persis;1923;Bandung / Nahdlatul Ulama;1926;Surabaya / Alkhairaat;1930;Palu
+P Organisasi yang berdiri 14 tahun setelah Muhammadiyah adalah … || Nahdlatul Ulama || Persis || Alkhairaat || tidak ada || 1926 − 1912.
+K Persamaan keempatnya adalah … || *mendirikan lembaga pendidikan || *lahir sebelum Indonesia merdeka || *berdakwah dan melayani masyarakat || berpusat di kota yang sama || memiliki pendapat fikih yang sama persis || Jalannya berbeda, pengabdiannya sejalan.
+C Lembaga di Sebuah Kota | Kelompok murid mendata lembaga yang dikelola organisasi Islam di kota mereka. Banyaknya ditampilkan pada grafik berikut (data contoh). Mereka menilai jenis pelayanan yang paling banyak. | G:bar|Lembaga milik organisasi Islam|Sekolah dan madrasah,Panti,Klinik,Masjid|24,4,3,29|lembaga
+P Lembaga pendidikan, panti, dan klinik seluruhnya berjumlah … || 31 || 24 || 60 || 29 || 24 + 4 + 3.
+G Tentukan Benar atau Salah. || Klinik organisasi melayani warga tanpa membedakan keanggotaan =B ;; Banyak lembaga menentukan organisasi mana yang paling benar ajarannya =S || Data menunjukkan pelayanan, bukan kebenaran ajaran.
+## 12
+C Hasil Tiga Puluh Hari | Kelas XII mengajar 45 anak mengaji selama sebulan. Banyak anak yang naik tingkat setiap pekan ditampilkan pada grafik berikut. Pada pekan kedua relawan berkurang, lalu jadwal disusun ulang. | G:bar|Anak yang naik tingkat|Pekan 1,Pekan 2,Pekan 3,Pekan 4|6,3,9,13|anak
+P Anak yang naik tingkat selama sebulan berjumlah … || 31 || 13 || 45 || 18 || 6 + 3 + 9 + 13.
+K Pelajaran dari data tersebut adalah … || *berkurangnya relawan memengaruhi hasil || *perbaikan jadwal membantu || *istikamah membuahkan hasil || program harus dihentikan pada pekan kedua || hasil pekan kedua sebaiknya dihapus || Data jujur membantu perbaikan.
+C Buku Kas Pengabdian | Bendahara menulis kas kegiatan selama sebulan. Ringkasannya ditulis pada tabel berikut. Uang yang ada di kotak dihitung bersama dua saksi. Semua nota ditempel di papan kelas. | Uraian;Jumlah (Rp) / Uang masuk;1.250.000 / Uang keluar;985.000 / Uang di kotak;250.000
+P Selisih yang harus dicari sebabnya adalah … || Rp15.000 || Rp265.000 || Rp250.000 || Rp735.000 || 265.000 − 250.000.
+G Tentukan Benar atau Salah. || Menulis selisih apa adanya termasuk amanah =B ;; Angka pengeluaran sebaiknya diubah agar cocok =S || Mengubah angka berarti berdusta.
