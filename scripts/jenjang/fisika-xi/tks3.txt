@@ -11,6 +11,28 @@ G Tentukan Benar atau Salah. || Massa wahana di Bulan tetap 600 kg =B ;; Berat w
 C Energi Wahana Air | Pengelola kolam renang mengukur kelajuan pengunjung bermassa 50 kg di dasar dua seluncuran setinggi 5 m. Hasilnya disajikan pada tabel berikut (data contoh, g = 10 m/s²). Seluncuran yang terlalu cepat akan diberi peredam. | Seluncuran;Kelajuan di dasar (m/s) / Lurus berair;9 / Berkelok kering;6
 P Berapa energi yang hilang pada seluncuran berkelok kering? || 1.600 J || 900 J || 2.500 J || 475 J || 2.500 − ½ × 50 × 6² = 1.600.
 K Pernyataan mana yang benar? || *Energi potensial awal pengunjung 2.500 J || *Tanpa gesekan, kelajuan di dasar 10 m/s || *Air mengurangi gesekan pada seluncuran || Energi yang hilang lebih besar pada seluncuran berair || Kelajuan di dasar bergantung pada massa jika tanpa gesekan || √(2 × 10 × 5) = 10.
+C Mobil Mogok Didorong | Empat orang mendorong mobil mogok bermassa 1.200 kg di jalan datar. Gaya setiap orang searah dan disajikan pada tabel berikut (data contoh). Gaya gesek total 300 N. Mereka ingin mobil mencapai 2 m/s agar mesinnya dapat dihidupkan. | Orang;Gaya dorong (N) / 1;250 / 2;200 / 3;250 / 4;200
+P Berapa percepatan mobil? || 0,5 m/s² || 0,75 m/s² || 1 m/s² || 0,25 m/s² || (900 − 300)/1.200 = 0,5.
+K Pernyataan mana yang benar? || *Resultan gayanya 600 N || *Mobil mencapai 2 m/s dalam 4 detik || *Jika satu orang berhenti mendorong, percepatannya berkurang || Mobil langsung bergerak 2 m/s || Gaya gesek membantu mobil dipercepat || t = 2/0,5 = 4 s.
+C Orbit Dua Satelit | Dua satelit mengelilingi planet yang sama. Jari-jari orbit dan kelajuannya dibandingkan pada tabel berikut. Tim pengendali ingin memastikan data satelit kedua masuk akal sebelum mengirim perintah. | Satelit;Jari-jari orbit;Kelajuan (km/s) / P;r;6 / Q;4r;belum diisi
+P Berapa kelajuan satelit Q? || 3 km/s || 1,5 km/s || 12 km/s || 24 km/s || v sebanding dengan 1/√r.
+G Tentukan Benar atau Salah. || Periode satelit Q 8 kali periode satelit P =B ;; Satelit Q mendapat gravitasi yang lebih kuat =S || Medan gravitasinya 1/16 kali.
+C Kelajuan di Lintasan Roller Coaster | Kereta wahana bermassa 400 kg bergerak dari puncak A yang tingginya 20 m tanpa kecepatan awal. Ketinggian beberapa titik disajikan pada tabel berikut (g = 10 m/s²). Gesekan diabaikan. | Titik;Ketinggian (m) / A;20 / B;0 / C;15 / D;5
+P Berapa kelajuan kereta di titik B? || 20 m/s || 10 m/s || 40 m/s || 200 m/s || √(2 × 10 × 20) = 20.
+G Tentukan Benar atau Salah. || Kelajuan di C adalah 10 m/s =B ;; Kereta dapat mencapai puncak setinggi 25 m tanpa mesin tambahan =S || Energi awalnya hanya cukup untuk 20 m.
+C Satelit Komunikasi Tiga Orbit | Badan antariksa membandingkan tiga satelit yang mengelilingi Bumi. Jari-jari orbit dan periodenya disajikan pada tabel berikut dengan satuan yang disederhanakan. Satu periode belum dihitung karena peserta diminta memakai hukum III Kepler. | Satelit;Jari-jari orbit (satuan);Periode (jam) / A;1;2 / B;4;16 / C;9;…
+P Berapa periode satelit C? || 54 jam || 18 jam || 36 jam || 81 jam || T² sebanding dengan r³: √729 = 27, lalu 27 × 2 = 54.
+K Pernyataan mana yang benar? || *Makin jauh orbitnya, makin lama periodenya || *Satelit A bergerak paling cepat || *Gaya gravitasi menjadi gaya sentripetal satelit || Periode semua satelit sama || Satelit C mendapat percepatan gravitasi paling besar || v = √(G × M/r).
+## uas-1
+C Bantalan Dermaga | Pelabuhan menguji tiga bantalan untuk mengurangi benturan kapal kecil 5.000 kg yang merapat dengan kelajuan 0,4 m/s. Waktu yang dibutuhkan kapal untuk berhenti disajikan pada tabel berikut (data contoh). | Bantalan;Waktu berhenti (s) / Kayu;0,2 / Ban bekas;1,0 / Karet khusus;2,0
+P Berapa gaya rata-rata dengan bantalan ban bekas? || 2.000 N || 10.000 N || 1.000 N || 200 N || 5.000 × 0,4/1,0 = 2.000.
+K Pernyataan mana yang benar? || *Perubahan momentum kapal sama untuk ketiga bantalan || *Gaya pada bantalan kayu 10.000 N || *Karet khusus menghasilkan gaya paling kecil || Kayu paling baik melindungi kapal || Bantalan mengurangi massa kapal || Δp = 2.000 kg m/s.
+C Tangga Bersandar | Petugas mengamati tangga yang bersandar pada dinding licin dengan beberapa sudut terhadap lantai. Keadaan tangga saat dinaiki disajikan pada tabel berikut (data contoh). Lantai agak kasar. Petugas menyusun aturan keselamatan kerja. | Sudut terhadap lantai;Keadaan tangga saat dinaiki / 40°;tergelincir / 60°;hampir tergelincir / 75°;aman
+P Sudut mana yang sebaiknya dipakai? || 75° || 60° || 40° || Semuanya aman || Tangga tidak tergelincir.
+G Tentukan Benar atau Salah. || Gaya gesek lantai mencegah kaki tangga bergeser =B ;; Tangga setimbang walaupun resultan momen gayanya tidak nol =S || Setimbang jika Στ = 0.
+C Kawat Baja dan Kawat Tembaga | Dua kawat dengan panjang dan penampang yang sama diberi beban yang sama. Pertambahan panjangnya disajikan pada tabel berikut (data contoh). Panjang awal setiap kawat 2 m. | Kawat;Pertambahan panjang (mm) / Baja;0,6 / Tembaga;1,0
+P Berapa regangan kawat baja? || 0,0003 || 0,3 || 0,0006 || 1,2 || 0,0006/2 = 0,0003.
+G Tentukan Benar atau Salah. || Modulus Young baja lebih besar daripada tembaga =B ;; Kawat tembaga lebih kaku daripada baja =S || Tembaga meregang lebih banyak.
 C Impuls pada Bola Sepak | Pelatih merekam empat tendangan bola bermassa 0,4 kg dari keadaan diam. Kelajuan bola dan lama kontak kaki disajikan pada tabel berikut (data contoh). Ia ingin membandingkan gaya rata-rata setiap tendangan. | Tendangan;Kelajuan bola (m/s);Lama kontak (s) / 1;20;0,010 / 2;25;0,010 / 3;20;0,008 / 4;15;0,012
 P Berapa gaya rata-rata pada tendangan pertama? || 800 N || 80 N || 8 N || 2.000 N || 0,4 × 20/0,010 = 800.
 G Tentukan Benar atau Salah. || Tendangan 2 dan 3 memiliki gaya rata-rata yang sama besar =B ;; Impuls tendangan 4 paling besar =S || Keduanya 1.000 N, sedangkan impuls tendangan 4 hanya 6 N s.
@@ -23,31 +45,9 @@ G Tentukan Benar atau Salah. || Momen gaya Gita lebih besar daripada Feri =B ;; 
 C Uji Pegas Kasur | Pabrik menguji tiga jenis pegas untuk kasur dengan beban 200 N. Pemendekan setiap pegas disajikan pada tabel berikut (data contoh). Kasur untuk pasien memerlukan pegas yang tidak terlalu kaku dan tidak terlalu lunak, yaitu 4.000 sampai 6.000 N/m. | Pegas;Pemendekan (cm) / P;2 / Q;4 / R;8
 P Pegas mana yang memenuhi syarat? || Q || P || R || Tidak ada || 200/0,04 = 5.000 N/m.
 K Pernyataan mana yang benar? || *Pegas P paling kaku || *Tetapan pegas R 2.500 N/m || *Energi yang disimpan pegas Q 4 J || Pegas R paling kaku || Pemendekan besar berarti tetapan pegas besar || ½ × 5.000 × 0,04² = 4 J.
-## uas-1
-C Mobil Mogok Didorong | Empat orang mendorong mobil mogok bermassa 1.200 kg di jalan datar. Gaya setiap orang searah dan disajikan pada tabel berikut (data contoh). Gaya gesek total 300 N. Mereka ingin mobil mencapai 2 m/s agar mesinnya dapat dihidupkan. | Orang;Gaya dorong (N) / 1;250 / 2;200 / 3;250 / 4;200
-P Berapa percepatan mobil? || 0,5 m/s² || 0,75 m/s² || 1 m/s² || 0,25 m/s² || (900 − 300)/1.200 = 0,5.
-K Pernyataan mana yang benar? || *Resultan gayanya 600 N || *Mobil mencapai 2 m/s dalam 4 detik || *Jika satu orang berhenti mendorong, percepatannya berkurang || Mobil langsung bergerak 2 m/s || Gaya gesek membantu mobil dipercepat || t = 2/0,5 = 4 s.
-C Orbit Dua Satelit | Dua satelit mengelilingi planet yang sama. Jari-jari orbit dan kelajuannya dibandingkan pada tabel berikut. Tim pengendali ingin memastikan data satelit kedua masuk akal sebelum mengirim perintah. | Satelit;Jari-jari orbit;Kelajuan (km/s) / P;r;6 / Q;4r;belum diisi
-P Berapa kelajuan satelit Q? || 3 km/s || 1,5 km/s || 12 km/s || 24 km/s || v sebanding dengan 1/√r.
-G Tentukan Benar atau Salah. || Periode satelit Q 8 kali periode satelit P =B ;; Satelit Q mendapat gravitasi yang lebih kuat =S || Medan gravitasinya 1/16 kali.
-C Kelajuan di Lintasan Roller Coaster | Kereta wahana bermassa 400 kg bergerak dari puncak A yang tingginya 20 m tanpa kecepatan awal. Ketinggian beberapa titik disajikan pada tabel berikut (g = 10 m/s²). Gesekan diabaikan. | Titik;Ketinggian (m) / A;20 / B;0 / C;15 / D;5
-P Berapa kelajuan kereta di titik B? || 20 m/s || 10 m/s || 40 m/s || 200 m/s || √(2 × 10 × 20) = 20.
-G Tentukan Benar atau Salah. || Kelajuan di C adalah 10 m/s =B ;; Kereta dapat mencapai puncak setinggi 25 m tanpa mesin tambahan =S || Energi awalnya hanya cukup untuk 20 m.
-C Bantalan Dermaga | Pelabuhan menguji tiga bantalan untuk mengurangi benturan kapal kecil 5.000 kg yang merapat dengan kelajuan 0,4 m/s. Waktu yang dibutuhkan kapal untuk berhenti disajikan pada tabel berikut (data contoh). | Bantalan;Waktu berhenti (s) / Kayu;0,2 / Ban bekas;1,0 / Karet khusus;2,0
-P Berapa gaya rata-rata dengan bantalan ban bekas? || 2.000 N || 10.000 N || 1.000 N || 200 N || 5.000 × 0,4/1,0 = 2.000.
-K Pernyataan mana yang benar? || *Perubahan momentum kapal sama untuk ketiga bantalan || *Gaya pada bantalan kayu 10.000 N || *Karet khusus menghasilkan gaya paling kecil || Kayu paling baik melindungi kapal || Bantalan mengurangi massa kapal || Δp = 2.000 kg m/s.
-C Tangga Bersandar | Petugas mengamati tangga yang bersandar pada dinding licin dengan beberapa sudut terhadap lantai. Keadaan tangga saat dinaiki disajikan pada tabel berikut (data contoh). Lantai agak kasar. Petugas menyusun aturan keselamatan kerja. | Sudut terhadap lantai;Keadaan tangga saat dinaiki / 40°;tergelincir / 60°;hampir tergelincir / 75°;aman
-P Sudut mana yang sebaiknya dipakai? || 75° || 60° || 40° || Semuanya aman || Tangga tidak tergelincir.
-G Tentukan Benar atau Salah. || Gaya gesek lantai mencegah kaki tangga bergeser =B ;; Tangga setimbang walaupun resultan momen gayanya tidak nol =S || Setimbang jika Στ = 0.
-C Kawat Baja dan Kawat Tembaga | Dua kawat dengan panjang dan penampang yang sama diberi beban yang sama. Pertambahan panjangnya disajikan pada tabel berikut (data contoh). Panjang awal setiap kawat 2 m. | Kawat;Pertambahan panjang (mm) / Baja;0,6 / Tembaga;1,0
-P Berapa regangan kawat baja? || 0,0003 || 0,3 || 0,0006 || 1,2 || 0,0006/2 = 0,0003.
-G Tentukan Benar atau Salah. || Modulus Young baja lebih besar daripada tembaga =B ;; Kawat tembaga lebih kaku daripada baja =S || Tembaga meregang lebih banyak.
-C Tekanan di Bendungan | Insinyur menghitung tekanan hidrostatis pada dinding bendungan di beberapa kedalaman. Hasilnya disajikan pada tabel berikut (massa jenis air 1.000 kg/m³, g = 10 m/s²). Hitungan ini menentukan ketebalan dinding. | Kedalaman (m);Tekanan hidrostatis (kPa) / 5;50 / 15;150 / 30;300
-P Di kedalaman berapa dinding harus paling tebal? || 30 m || 15 m || 5 m || Tebalnya sama saja || Tekanannya terbesar.
-K Pernyataan mana yang benar? || *Tekanan sebanding dengan kedalaman || *Pada 20 m, tekanannya 200 kPa || *Tekanan tidak bergantung pada luas permukaan waduk || Tekanan di dasar waduk nol || Tekanan pada 15 m dua kali tekanan pada 5 m || Ph = ρ × g × h.
-C Gelombang pada Tali | Murid menggetarkan ujung tali dengan frekuensi berbeda dan mengukur panjang gelombangnya. Tegangan tali dijaga tetap. Datanya disajikan pada tabel berikut (data contoh). | Frekuensi (Hz);Panjang gelombang (m) / 2;3,0 / 4;1,5 / 6;1,0 / 12;belum diisi
-P Berapa panjang gelombang pada 12 Hz? || 0,5 m || 2,0 m || 6,0 m || 0,2 m || 6/12 = 0,5.
-K Pernyataan mana yang benar? || *Cepat rambat gelombang pada tali 6 m/s || *Panjang gelombang berbanding terbalik dengan frekuensi || *Gelombang pada tali termasuk gelombang transversal || Cepat rambat bertambah jika frekuensinya bertambah || Tali ikut berpindah bersama gelombang || 2 × 3 = 4 × 1,5 = 6 × 1.
+C Lomba Kereta Luncur | Kereta luncur bermassa 20 kg dilepas dari keadaan diam di puncak bidang setinggi 5 m. Panitia mencatat kelajuannya di dasar bidang pada dua permukaan yang berbeda pada tabel berikut (data contoh, g = 10 m/s²). Mereka ingin menaksir energi yang hilang. | Permukaan;Kelajuan di dasar (m/s) / Sangat licin;10 / Kasar;8
+P Berapa energi yang hilang karena gesekan di permukaan kasar? || 360 J || 640 J || 1.000 J || 200 J || 20 × 10 × 5 − ½ × 20 × 8² = 1.000 − 640 = 360.
+K Pernyataan mana yang benar? || *Di permukaan licin energi mekaniknya kekal || *Energi potensial awalnya 1.000 J || *Gaya gesek melakukan usaha negatif || Energi yang hilang lenyap dari alam || Kelajuan di dasar bertambah karena gesekan || Energi itu berubah menjadi panas.
 ## rem-uts-1
 C Dorongan dan Gesekan | Tiga meja kelas dengan massa yang sama, yaitu 10 kg, didorong dengan gaya berbeda. Gaya gesek setiap meja 20 N. Datanya disajikan pada tabel berikut. Murid diminta menghitung resultan gaya sebelum mencari percepatannya. | Meja;Gaya dorong (N) / A;20 / B;40 / C;60
 P Berapa percepatan meja C? || 4 m/s² || 6 m/s² || 2 m/s² || 8 m/s² || (60 − 20)/10 = 4.
@@ -55,25 +55,25 @@ G Tentukan Benar atau Salah. || Jika sudah bergerak, meja A bergerak dengan kece
 C Energi Kelapa di Pohon | Buah kelapa 2 kg bergantung di ketinggian 10 m. Energi potensialnya pada beberapa ketinggian saat jatuh disajikan pada tabel berikut (g = 10 m/s², hambatan udara diabaikan). Murid diminta mencari energi kinetiknya. | Ketinggian (m);Energi potensial (J) / 10;200 / 5;100 / 0;0
 P Berapa energi kinetik kelapa pada ketinggian 5 m? || 100 J || 200 J || 50 J || 0 J || 200 − 100.
 G Tentukan Benar atau Salah. || Di tanah, seluruh energinya menjadi energi kinetik =B ;; Energi mekaniknya berkurang menjadi 100 J di ketinggian 5 m =S || Energi mekaniknya tetap 200 J.
-C Momentum Tiga Bola | Tiga bola menggelinding di lapangan dengan massa dan kecepatan berbeda. Datanya disajikan pada tabel berikut. Murid diminta mengurutkan bola dari momentum terkecil ke terbesar. | Bola;Massa (kg);Kecepatan (m/s) / Tenis;0,06;20 / Basket;0,6;5 / Sepak;0,4;10
-P Bola mana yang momentumnya paling besar? || Bola sepak || Bola basket || Bola tenis || Semuanya sama || 0,4 × 10 = 4 kg m/s.
-G Tentukan Benar atau Salah. || Momentum bola basket 3 kg m/s =B ;; Bola paling cepat pasti memiliki momentum terbesar =S || Bola tenis hanya 1,2 kg m/s.
-C Seimbang di Penggaris | Murid menaruh koin pada penggaris yang ditumpu di tengah. Jumlah koin dan jaraknya dari tumpuan disajikan pada tabel berikut. Setiap koin memiliki berat yang sama. | Percobaan;Kiri;Kanan / 1;2 koin, 10 cm;4 koin, 5 cm / 2;3 koin, 8 cm;2 koin, 10 cm / 3;1 koin, 15 cm;3 koin, 5 cm
-P Percobaan mana yang tidak seimbang? || Percobaan 2 || Percobaan 1 || Percobaan 3 || Semuanya seimbang || 24 tidak sama dengan 20.
-K Pernyataan mana yang benar? || *Pada percobaan 2 penggaris miring ke kiri || *Momen kiri dan kanan percobaan 1 sama besar || *Beban ringan dapat mengimbangi beban berat jika lengannya lebih panjang || Jumlah koin harus selalu sama agar seimbang || Jarak koin tidak berpengaruh || Momen = berat × lengan.
-## rem-uas-1
-C Benda di dalam Air | Tiga benda dengan volume sama, yaitu 100 cm³, dimasukkan ke dalam air. Massanya disajikan pada tabel berikut. Massa jenis air 1 g/cm³. Murid diminta meramalkan keadaan setiap benda. | Benda;Massa (g) / Kayu;70 / Plastik;100 / Batu;250
-P Benda mana yang melayang di dalam air? || Plastik || Kayu || Batu || Tidak ada || Massa jenisnya 1 g/cm³.
-G Tentukan Benar atau Salah. || Kayu terapung dengan 70% bagiannya tercelup =B ;; Batu mendapat gaya apung nol =S || Batu tetap mendapat gaya apung 1 N.
-C Debit Tiga Selang | Petugas taman membandingkan tiga selang untuk mengisi kolam 600 liter. Waktu pengisiannya disajikan pada tabel berikut (data contoh). Selang dengan debit terbesar akan dipakai setiap hari. | Selang;Waktu mengisi (menit) / Merah;20 / Biru;15 / Hijau;30
-P Selang mana yang debitnya terbesar? || Biru || Merah || Hijau || Semuanya sama || 600/15 = 40 liter per menit.
-G Tentukan Benar atau Salah. || Debit selang merah 30 liter per menit =B ;; Selang hijau dua kali lebih deras daripada selang biru =S || Justru setengahnya.
-C Periode dan Frekuensi | Murid mencatat jumlah getaran dan waktu dari tiga sumber getar. Datanya disajikan pada tabel berikut. Mereka diminta menghitung frekuensi dan periode setiap sumber. | Sumber;Jumlah getaran;Waktu (s) / Bandul;10;20 / Pegas;30;10 / Penggaris;50;5
-P Sumber mana yang frekuensinya paling besar? || Penggaris || Pegas || Bandul || Semuanya sama || 50/5 = 10 Hz.
-G Tentukan Benar atau Salah. || Periode bandul 2 s =B ;; Frekuensi pegas 300 Hz =S || 30/10 = 3 Hz.
+C Berat di Dua Tempat | Siswa remedial menghitung berat tas 6 kg di Bumi dan di Bulan. Percepatan gravitasi dan hasil hitungannya disajikan pada tabel berikut. Satu bagian belum diisi sehingga perlu dihitung kembali bersama guru. | Tempat;Percepatan gravitasi (m/s²);Berat (N) / Bumi;10;60 / Bulan;1,6;…
+P Berapa berat tas di Bulan? || 9,6 N || 60 N || 6 N || 1,6 N || 6 × 1,6 = 9,6.
+G Tentukan Benar atau Salah. || Massa tas di Bulan tetap 6 kg =B ;; Berat tas sama di kedua tempat =S || Yang berubah adalah percepatan gravitasinya.
 C Hukum Newton Sehari-hari | Seorang murid mencocokkan empat peristiwa dengan hukum Newton yang paling sesuai. Hasilnya disajikan pada tabel berikut. Guru meminta teman sekelasnya mencari satu pasangan yang keliru. | Peristiwa;Hukum Newton / Penumpang terdorong ke depan saat bus direm;hukum I / Gerobak kosong lebih mudah dipercepat;hukum II / Perahu maju saat dayung mendorong air;hukum III / Buku diam di atas meja;hukum III
 P Pasangan mana yang keliru? || Buku diam di atas meja – hukum III || Penumpang terdorong ke depan – hukum I || Gerobak kosong lebih mudah dipercepat – hukum II || Perahu maju saat dayung mendorong air – hukum III || Buku diam karena ΣF = 0, yaitu hukum I.
 K Contoh lain hukum III Newton adalah … || *Roket mendorong gas dan gas mendorong roket || *Kaki mendorong tanah saat berjalan || *Senapan terdorong ke belakang saat menembak || Mobil melaju dengan kecepatan tetap || Batu jatuh lebih cepat di Jupiter || Aksi dan reaksi pada dua benda.
+## rem-uas-1
+C Momentum Tiga Bola | Tiga bola menggelinding di lapangan dengan massa dan kecepatan berbeda. Datanya disajikan pada tabel berikut. Murid diminta mengurutkan bola dari momentum terkecil ke terbesar. | Bola;Massa (kg);Kecepatan (m/s) / Tenis;0,06;20 / Basket;0,6;5 / Sepak;0,4;10
+P Bola mana yang momentumnya paling besar? || Bola sepak || Bola basket || Bola tenis || Semuanya sama || 0,4 × 10 = 4 kg m/s.
+G Tentukan Benar atau Salah. || Momentum bola basket 3 kg m/s =B ;; Bola paling cepat pasti memiliki momentum terbesar =S || Bola tenis hanya 1,2 kg m/s.
+C Impuls Sederhana | Siswa remedial menghitung impuls dari gaya dan selang waktunya. Hasilnya disajikan pada tabel berikut. Mereka ingin memahami mengapa helm berbusa lebih aman daripada helm yang keras tanpa busa saat terjadi benturan. | Gaya (N);Selang waktu (s);Impuls (N s) / 100;0,2;20 / 200;0,1;20 / 400;…;20
+P Berapa selang waktu pada gaya 400 N? || 0,05 s || 0,5 s || 0,2 s || 20 s || 20/400 = 0,05.
+G Tentukan Benar atau Salah. || Pada impuls yang sama, waktu yang lebih lama memperkecil gaya =B ;; Busa helm mempersingkat waktu benturan =S || Busa memperlama waktu benturan.
+C Pegas Sederhana | Siswa remedial menggantungkan beban pada pegas dan mencatat pertambahan panjangnya pada tabel berikut (data contoh). Mereka diminta menemukan tetapan pegas dari data yang rapi sebelum mengerjakan soal yang lebih sulit. | Gaya (N);Pertambahan panjang (m) / 2;0,01 / 4;0,02 / 6;0,03 / 8;…
+P Berapa pertambahan panjang untuk gaya 8 N? || 0,04 m || 0,08 m || 0,05 m || 0,4 m || Bertambah 0,01 m setiap 2 N.
+G Tentukan Benar atau Salah. || Tetapan pegasnya 200 N/m =B ;; Pegas selalu kembali ke bentuk semula berapa pun gayanya =S || 2/0,01 = 200, selama belum melewati batas elastis.
+C Seimbang di Penggaris | Murid menaruh koin pada penggaris yang ditumpu di tengah. Jumlah koin dan jaraknya dari tumpuan disajikan pada tabel berikut. Setiap koin memiliki berat yang sama. | Percobaan;Kiri;Kanan / 1;2 koin, 10 cm;4 koin, 5 cm / 2;3 koin, 8 cm;2 koin, 10 cm / 3;1 koin, 15 cm;3 koin, 5 cm
+P Percobaan mana yang tidak seimbang? || Percobaan 2 || Percobaan 1 || Percobaan 3 || Semuanya seimbang || 24 tidak sama dengan 20.
+K Pernyataan mana yang benar? || *Pada percobaan 2 penggaris miring ke kiri || *Momen kiri dan kanan percobaan 1 sama besar || *Beban ringan dapat mengimbangi beban berat jika lengannya lebih panjang || Jumlah koin harus selalu sama agar seimbang || Jarak koin tidak berpengaruh || Momen = berat × lengan.
 ## enr-1
 C Merancang Jembatan Gantung Desa | Sebuah desa di Halmahera merencanakan jembatan gantung sepanjang 20 m. Setiap kabel boleh menahan gaya paling besar 10.000 N agar tetap aman. Beban yang direncanakan disajikan pada tabel berikut (data contoh). Beban dibagi rata ke semua kabel. | Beban;Berat (N) / Lantai dan rangka;24.000 / 20 orang penyeberang;12.000 / Barang bawaan;4.000 / Cadangan untuk angin;8.000
 P Berapa jumlah kabel paling sedikit yang diperlukan? || 5 kabel || 4 kabel || 3 kabel || 6 kabel || 48.000/10.000 = 4,8, dibulatkan menjadi 5.

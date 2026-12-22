@@ -2,9 +2,9 @@
 C Alat Pengukur Tekanan Buatan | Kelompok membuat manometer dari selang U berisi air dan mencelupkan corongnya ke dalam ember. Selisih tinggi air di selang pada beberapa kedalaman disajikan pada tabel berikut (data contoh). Mereka ingin menguji hubungan tekanan dan kedalaman. | Kedalaman corong (cm);Selisih tinggi air (cm) / 5;5 / 10;10 / 15;12 / 20;20
 P Data mana yang perlu diukur ulang? || kedalaman 15 cm || kedalaman 5 cm || kedalaman 10 cm || kedalaman 20 cm || Seharusnya sekitar 15 cm.
 K Kemungkinan penyebab data itu menyimpang adalah … || *Ada kebocoran udara pada sambungan corong || *Skala dibaca dari arah miring || *Corong belum benar-benar berada di kedalaman 15 cm || Tekanan air tidak bergantung pada kedalaman || Air menjadi lebih ringan pada 15 cm || Data lain sesuai pola.
-C Rem Hidrolik Mobil | Pedal rem mobil menekan pengisap kecil seluas 2 cm² dengan gaya 100 N. Tekanan minyak rem diteruskan ke pengisap di setiap roda. Luas pengisap roda disajikan pada tabel berikut (data contoh). | Roda;Luas pengisap (cm²) / Depan;12 / Belakang;8
-P Berapa gaya pada satu pengisap roda depan? || 600 N || 1.200 N || 400 N || 100 N || 100 × 12/2 = 600.
-G Tentukan Benar atau Salah. || Gaya pada pengisap roda belakang 400 N =B ;; Tekanan minyak di roda depan lebih besar daripada di roda belakang =S || Tekanannya sama, yaitu 50 N/cm².
+C Tekanan di Bendungan | Insinyur menghitung tekanan hidrostatis pada dinding bendungan di beberapa kedalaman. Hasilnya disajikan pada tabel berikut (massa jenis air 1.000 kg/m³, g = 10 m/s²). Hitungan ini menentukan ketebalan dinding. | Kedalaman (m);Tekanan hidrostatis (kPa) / 5;50 / 15;150 / 30;300
+P Di kedalaman berapa dinding harus paling tebal? || 30 m || 15 m || 5 m || Tebalnya sama saja || Tekanannya terbesar.
+K Pernyataan mana yang benar? || *Tekanan sebanding dengan kedalaman || *Pada 20 m, tekanannya 200 kPa || *Tekanan tidak bergantung pada luas permukaan waduk || Tekanan di dasar waduk nol || Tekanan pada 15 m dua kali tekanan pada 5 m || Ph = ρ × g × h.
 C Kapal Selam Mainan | Murid membuat kapal selam dari botol yang dapat diisi air. Volume botol 1.000 cm³ dan massanya berubah sesuai jumlah air di dalamnya. Datanya disajikan pada tabel berikut (data contoh). Massa jenis air 1 g/cm³. | Air di dalam botol (cm³);Massa total (g) / 0;300 / 400;700 / 700;1.000 / 900;1.200
 P Pada isi air berapa kapal selam melayang? || 700 cm³ || 0 cm³ || 400 cm³ || 900 cm³ || Massa total 1.000 g untuk 1.000 cm³.
 G Tentukan Benar atau Salah. || Dengan 900 cm³ air, kapal selam tenggelam =B ;; Kapal selam naik ke permukaan jika airnya ditambah =S || Airnya harus dikeluarkan.
@@ -17,25 +17,25 @@ G Tentukan Benar atau Salah. || Beban 4 kali membuat periode 2 kali =B ;; Frekue
 C Ombak di Tiga Pantai | Tim pariwisata mencatat ombak di tiga pantai Pulau Ternate untuk menentukan tempat berenang yang aman. Panjang gelombang, frekuensi, dan tinggi ombak disajikan pada tabel berikut (data contoh). | Pantai;Panjang gelombang (m);Frekuensi (Hz);Tinggi (m) / Jikomalamo;8;0,25;0,3 / Sulamadaha;12;0,25;0,6 / Kastela;20;0,20;1,4
 P Berapa cepat rambat ombak di Pantai Kastela? || 4 m/s || 100 m/s || 20 m/s || 2 m/s || 20 × 0,20 = 4.
 K Pernyataan mana yang sesuai dengan data? || *Ombak Jikomalamo merambat 2 m/s || *Pantai Jikomalamo paling tenang || *Periode ombak di Kastela 5 s || Ombak Sulamadaha paling tinggi || Frekuensi ombak Kastela paling besar || 8 × 0,25 = 2 dan 1/0,20 = 5.
+C Gelombang pada Tali | Murid menggetarkan ujung tali dengan frekuensi berbeda dan mengukur panjang gelombangnya. Tegangan tali dijaga tetap. Datanya disajikan pada tabel berikut (data contoh). | Frekuensi (Hz);Panjang gelombang (m) / 2;3,0 / 4;1,5 / 6;1,0 / 12;belum diisi
+P Berapa panjang gelombang pada 12 Hz? || 0,5 m || 2,0 m || 6,0 m || 0,2 m || 6/12 = 0,5.
+K Pernyataan mana yang benar? || *Cepat rambat gelombang pada tali 6 m/s || *Panjang gelombang berbanding terbalik dengan frekuensi || *Gelombang pada tali termasuk gelombang transversal || Cepat rambat bertambah jika frekuensinya bertambah || Tali ikut berpindah bersama gelombang || 2 × 3 = 4 × 1,5 = 6 × 1.
+C Rem Hidrolik Mobil | Pedal rem mobil menekan pengisap kecil seluas 2 cm² dengan gaya 100 N. Tekanan minyak rem diteruskan ke pengisap di setiap roda. Luas pengisap roda disajikan pada tabel berikut (data contoh). | Roda;Luas pengisap (cm²) / Depan;12 / Belakang;8
+P Berapa gaya pada satu pengisap roda depan? || 600 N || 1.200 N || 400 N || 100 N || 100 × 12/2 = 600.
+G Tentukan Benar atau Salah. || Gaya pada pengisap roda belakang 400 N =B ;; Tekanan minyak di roda depan lebih besar daripada di roda belakang =S || Tekanannya sama, yaitu 50 N/cm².
+## uas-2
 C Mengukur Jarak Tebing | Tiga murid berteriak menghadap tebing di Batu Angus dan mengukur selang waktu gema. Hasilnya disajikan pada tabel berikut (data contoh). Cepat rambat bunyi di udara 340 m/s. | Murid;Selang waktu gema (s) / Ira;1,0 / Joko;1,5 / Kiki;0,5
 P Berapa jarak Joko dari tebing? || 255 m || 510 m || 170 m || 340 m || 340 × 1,5/2 = 255.
 G Tentukan Benar atau Salah. || Kiki berdiri paling dekat dengan tebing =B ;; Jarak Ira dari tebing 340 m =S || 340 × 1,0/2 = 170 m.
-C Jarak dan Kebisingan Pengeras Suara | Panitia pentas seni mengukur taraf intensitas pengeras suara pada beberapa jarak. Hasilnya disajikan pada tabel berikut (data contoh). Mereka ingin menentukan jarak kursi penonton yang aman, yaitu paling tinggi 80 dB. | Jarak (m);Taraf intensitas (dB) / 1;100 / 10;80 / 100;60
-P Berapa jarak kursi terdekat yang aman? || 10 m || 1 m || 5 m || 100 m || Tarafnya tepat 80 dB.
-K Pernyataan mana yang benar? || *Jarak 10 kali membuat intensitas menjadi 1/100 kali || *Taraf intensitas turun 20 dB setiap jarak 10 kali || *Penonton di jarak 1 m berisiko mengalami gangguan pendengaran || Intensitas sebanding dengan jarak || Pada jarak 100 m bunyi tidak terdengar || Intensitas sebanding dengan 1/r².
-## uas-2
-C Tabung Penyelam | Volume gelembung udara yang dilepas penyelam bertambah saat naik ke permukaan. Tekanan dan volumenya pada suhu tetap disajikan pada tabel berikut (data contoh). Murid diminta melengkapi volume di permukaan. | Kedalaman (m);Tekanan (kPa);Volume (cm³) / 30;400;2 / 10;200;4 / 0;100;belum diisi
-P Berapa volume gelembung di permukaan? || 8 cm³ || 6 cm³ || 16 cm³ || 2 cm³ || 400 × 2 = 100 × V.
-K Pernyataan mana yang benar? || *Hasil kali tekanan dan volume tetap || *Penyelam tidak boleh menahan napas saat naik || *Tekanan berkurang saat penyelam naik || Gelembung mengecil saat naik || Suhu gelembung menjadi empat kali || Udara di paru-paru juga memuai.
 C Menyiram Tanaman dengan Tangki | Kelompok memasang tangki air di atas menara untuk menyiram kebun tanpa pompa. Tinggi menara dan kelajuan air di keran disajikan pada tabel berikut (gesekan diabaikan, g = 10 m/s²). Luas penampang keran 2 cm². | Tinggi menara (m);Kelajuan air di keran (m/s) / 1,25;5 / 5;10 / 3,2;belum diisi
 P Berapa kelajuan air pada menara setinggi 3,2 m? || 8 m/s || 6,4 m/s || 16 m/s || 32 m/s || √(2 × 10 × 3,2) = 8.
 G Tentukan Benar atau Salah. || Debit keran pada menara 5 m adalah 2 liter setiap detik =B ;; Tinggi menara 4 kali membuat kelajuan air 4 kali =S || 2 cm² × 1.000 cm/s = 2.000 cm³/s.
 C Pipa Organa Bambu | Murid membuat suling dari bambu yang kedua ujungnya terbuka dengan panjang berbeda. Frekuensi nada dasarnya disajikan pada tabel berikut. Cepat rambat bunyi 340 m/s. Hasil hitungnya dibandingkan dengan aplikasi penyetem. | Panjang (cm);Frekuensi hitung (Hz);Frekuensi terukur (Hz) / 34;500;488 / 42,5;400;391 / 50;340;333
 P Mengapa frekuensi terukur sedikit lebih rendah? || Panjang efektif kolom udara sedikit lebih panjang daripada bambu. || Bunyi merambat lebih cepat di bambu. || Aplikasi selalu menambah frekuensi. || Bambu tidak dapat bergetar. || Ada koreksi pada ujung pipa.
 G Tentukan Benar atau Salah. || Suling yang lebih pendek menghasilkan nada lebih tinggi =B ;; Frekuensi hitung suling 42,5 cm keliru =S || 340/(2 × 0,425) = 400.
-C Es untuk Ikan Cakalang | Nelayan ingin mendinginkan 10 kg ikan dari 30 °C menjadi 0 °C. Kalor jenis ikan 3.360 J/kg °C dan kalor lebur es 336.000 J/kg. Tabel berikut menyajikan tiga pilihan jumlah es bersuhu 0 °C yang dapat dibeli. | Pilihan;Massa es (kg) / A;2 / B;3 / C;5
-P Berapa massa es paling sedikit yang harus melebur? || 3 kg || 2 kg || 5 kg || 1 kg || 10 × 3.360 × 30/336.000 = 3.
-G Tentukan Benar atau Salah. || Pilihan A tidak cukup untuk mendinginkan ikan sampai 0 °C =B ;; Kotak tanpa isolator membutuhkan es lebih sedikit =S || Kalor dari luar membuat es lebih cepat habis.
+C Jarak dan Kebisingan Pengeras Suara | Panitia pentas seni mengukur taraf intensitas pengeras suara pada beberapa jarak. Hasilnya disajikan pada tabel berikut (data contoh). Mereka ingin menentukan jarak kursi penonton yang aman, yaitu paling tinggi 80 dB. | Jarak (m);Taraf intensitas (dB) / 1;100 / 10;80 / 100;60
+P Berapa jarak kursi terdekat yang aman? || 10 m || 1 m || 5 m || 100 m || Tarafnya tepat 80 dB.
+K Pernyataan mana yang benar? || *Jarak 10 kali membuat intensitas menjadi 1/100 kali || *Taraf intensitas turun 20 dB setiap jarak 10 kali || *Penonton di jarak 1 m berisiko mengalami gangguan pendengaran || Intensitas sebanding dengan jarak || Pada jarak 100 m bunyi tidak terdengar || Intensitas sebanding dengan 1/r².
 C Angin Darat dan Angin Laut | Murid mencatat suhu daratan dan laut di pesisir Ternate pada empat waktu. Datanya disajikan pada tabel berikut (data contoh). Nelayan ingin mengetahui waktu terbaik untuk berangkat melaut dengan bantuan angin. | Waktu;Suhu daratan (°C);Suhu laut (°C) / 02.00;24;28 / 08.00;29;28 / 14.00;34;29 / 20.00;27;28,5
 P Pada pukul berapa angin laut bertiup paling kuat? || 14.00 || 02.00 || 08.00 || 20.00 || Daratan 5 °C lebih panas.
 K Pernyataan mana yang benar? || *Pukul 02.00 bertiup angin darat || *Nelayan dapat berangkat melaut dengan angin darat || *Suhu laut berubah lebih sedikit daripada suhu daratan || Angin laut terjadi pada malam hari || Laut memiliki kalor jenis lebih kecil daripada daratan || Angin bertiup ke tempat yang lebih panas.
@@ -55,12 +55,12 @@ G Tentukan Benar atau Salah. || Telinga terasa lebih tertekan di bagian kolam ya
 C Selang yang Dipencet | Air mengalir dalam selang dengan debit tetap. Luas ujung selang diubah dengan cara dipencet. Data kelajuan airnya disajikan pada tabel berikut (data contoh). Murid diminta mencari pola yang tetap. | Luas ujung (cm²);Kelajuan (m/s) / 6;1 / 3;2 / 2;3
 P Berapa kelajuan air jika luas ujungnya 1 cm²? || 6 m/s || 4 m/s || 1 m/s || 3 m/s || 6 × 1 = 1 × v.
 G Tentukan Benar atau Salah. || Hasil kali luas dan kelajuan selalu 6 =B ;; Memencet selang menambah debit air =S || Debitnya tetap.
-C Mengenal Gelombang | Murid mengukur gelombang pada slinki dan mencatat besarannya pada tabel berikut. Ia menghitung cepat rambat dengan rumus v = λ × f, tetapi satu hasilnya salah. | Percobaan;Panjang gelombang (m);Frekuensi (Hz);Cepat rambat hasil hitung (m/s) / 1;0,5;4;2 / 2;1,0;2;2 / 3;2,0;1;3
-P Percobaan mana yang hasil hitungnya salah? || Percobaan 3 || Percobaan 1 || Percobaan 2 || Tidak ada || Seharusnya 2 m/s.
-G Tentukan Benar atau Salah. || Cepat rambat tetap karena medianya sama =B ;; Panjang gelombang bertambah jika frekuensinya bertambah =S || Berbanding terbalik.
-C Bunyi dan Keselamatan | Petugas kesehatan membagikan tabel lama paparan bunyi yang masih aman setiap hari. Datanya disajikan pada tabel berikut (nilai pedoman umum). Murid diminta menilai kebiasaannya mendengarkan musik. | Taraf intensitas (dB);Batas waktu aman per hari / 85;8 jam / 88;4 jam / 91;2 jam / 94;1 jam
-P Berapa lama batas aman mendengarkan musik 91 dB? || 2 jam || 8 jam || 4 jam || 1 jam || Baca baris 91 dB.
-K Tindakan mana yang melindungi pendengaran? || *Mengecilkan volume musik || *Memberi waktu istirahat bagi telinga || *Memakai pelindung telinga di dekat mesin || Menaikkan volume agar bunyi luar tidak terdengar || Mendengarkan musik 94 dB selama 8 jam || Setiap naik 3 dB, waktunya menjadi setengah.
+C Benda di dalam Air | Tiga benda dengan volume sama, yaitu 100 cm³, dimasukkan ke dalam air. Massanya disajikan pada tabel berikut. Massa jenis air 1 g/cm³. Murid diminta meramalkan keadaan setiap benda. | Benda;Massa (g) / Kayu;70 / Plastik;100 / Batu;250
+P Benda mana yang melayang di dalam air? || Plastik || Kayu || Batu || Tidak ada || Massa jenisnya 1 g/cm³.
+G Tentukan Benar atau Salah. || Kayu terapung dengan 70% bagiannya tercelup =B ;; Batu mendapat gaya apung nol =S || Batu tetap mendapat gaya apung 1 N.
+C Periode dan Frekuensi | Murid mencatat jumlah getaran dan waktu dari tiga sumber getar. Datanya disajikan pada tabel berikut. Mereka diminta menghitung frekuensi dan periode setiap sumber. | Sumber;Jumlah getaran;Waktu (s) / Bandul;10;20 / Pegas;30;10 / Penggaris;50;5
+P Sumber mana yang frekuensinya paling besar? || Penggaris || Pegas || Bandul || Semuanya sama || 50/5 = 10 Hz.
+G Tentukan Benar atau Salah. || Periode bandul 2 s =B ;; Frekuensi pegas 300 Hz =S || 30/10 = 3 Hz.
 ## rem-uas-2
 C Menghitung Kalor Air | Murid memanaskan air dengan massa berbeda dan mencatat kenaikan suhunya. Datanya disajikan pada tabel berikut. Kalor jenis air 4.200 J/kg °C. Murid diminta menghitung kalor yang diperlukan. | Massa (kg);Kenaikan suhu (°C) / 1;10 / 2;10 / 1;30
 P Berapa kalor untuk 2 kg air dengan kenaikan 10 °C? || 84.000 J || 42.000 J || 126.000 J || 8.400 J || 2 × 4.200 × 10.
