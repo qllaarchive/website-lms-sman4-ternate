@@ -5,10 +5,8 @@ ELEMENTS = {
        "cp": "Murid mampu menjelaskan daya hantar listrik dan sifat koligatif larutan serta penerapannya."},
  "2": {"name": "Elektrokimia", "id": "Redoks, Sel Volta & Elektrolisis", "key": "e2", "icon": "🔋",
        "cp": "Murid mampu menjelaskan sel elektrokimia dalam kehidupan sehari-hari dengan menerapkan konsep reaksi oksidasi-reduksi."},
- "3": {"name": "Senyawa Karbon", "id": "Hidrokarbon, Gugus Fungsi & Benzena", "key": "e3", "icon": "⬡",
-       "cp": "Murid mampu menjelaskan senyawa karbon serta penerapannya dalam kehidupan sehari-hari."},
- "4": {"name": "Makromolekul", "id": "Makromolekul Pangan & Polimer", "key": "e4", "icon": "🔗",
-       "cp": "Murid mampu menjelaskan makromolekul serta penerapannya dalam kehidupan sehari-hari."},
+ "3": {"name": "Senyawa Karbon", "id": "Senyawa Karbon & Makromolekul", "key": "e3", "icon": "⬡",
+       "cp": "Murid mampu menjelaskan senyawa karbon dan makromolekul serta penerapannya dalam kehidupan sehari-hari."},
 }
 
 TP = {
@@ -52,11 +50,11 @@ TP = {
            "ev": "Murid mampu menjelaskan resonansi benzena, menamai turunannya dengan orto, meta, dan para, serta menilai manfaat dan bahayanya.",
            "ex": "Benzena dengan gugus –OH bernama fenol.", "lang": [["Resonansi", "elektron ikatan yang tersebar merata"], ["Para", "kedudukan dua gugus pada karbon 1 dan 4"]],
            "act": ["Menyusun struktur turunan benzena", "Membaca label pengawet", "Menilai keamanan bahan"]},
- "F.4.1": {"t": "Menjelaskan struktur, uji, dan fungsi karbohidrat, protein, dan lemak.",
+ "F.3.5": {"t": "Menjelaskan struktur, uji, dan fungsi karbohidrat, protein, dan lemak.",
            "ev": "Murid mampu menjelaskan monomer dan ikatannya, menguji kandungan makanan, serta menghitung energi dari karbohidrat, protein, dan lemak.",
            "ex": "10 g lemak menghasilkan 90 kkal, sedangkan 10 g karbohidrat 40 kkal.", "lang": [["Ikatan peptida", "ikatan antara dua asam amino"], ["Denaturasi", "rusaknya bentuk protein"]],
            "act": ["Menguji makanan lokal", "Menghitung energi makanan", "Menyusun menu seimbang"]},
- "F.4.2": {"t": "Menjelaskan polimer serta merancang pengelolaan sampah plastik.",
+ "F.3.6": {"t": "Menjelaskan polimer serta merancang pengelolaan sampah plastik.",
            "ev": "Murid mampu membedakan polimerisasi adisi dan kondensasi, mengenali jenis plastik dan sifatnya, serta merancang aksi pengurangan sampah plastik.",
            "ex": "Polietena dengan Mr 28.000 tersusun atas 1.000 monomer etena.", "lang": [["Monomer", "molekul kecil penyusun polimer"], ["Termoplastik", "plastik yang melunak saat dipanaskan"]],
            "act": ["Mengaudit sampah plastik", "Membuat plastik pati", "Merancang aksi pengurangan"]},
@@ -71,7 +69,7 @@ PANDUAN = {
  "tp": [
   {"k": "ATP 8", "t": "Menganalisis daya hantar listrik dan sifat koligatif larutan serta penerapannya.", "lms": ["F.1.1", "F.1.2", "F.1.3"], "unit": [1, 2, 3]},
   {"k": "ATP 9", "t": "Menerapkan konsep reaksi oksidasi-reduksi dalam sel elektrokimia.", "lms": ["F.2.1", "F.2.2", "F.2.3"], "unit": [4, 5, 6]},
-  {"k": "ATP 10", "t": "Menjelaskan senyawa karbon dan makromolekul serta penerapannya dalam kehidupan sehari-hari.", "lms": ["F.3.1", "F.3.2", "F.3.3", "F.3.4", "F.4.1", "F.4.2"], "unit": [7, 8, 9, 10, 11, 12]},
+  {"k": "ATP 10", "t": "Menjelaskan senyawa karbon dan makromolekul serta penerapannya dalam kehidupan sehari-hari.", "lms": ["F.3.1", "F.3.2", "F.3.3", "F.3.4", "F.3.5", "F.3.6"], "unit": [7, 8, 9, 10, 11, 12]},
  ],
  "kp": [["Mengamati dan mempertanyakan", "mencatat gejala dan merumuskan hipotesis"], ["Menyelidiki dan menganalisis data", "mengendalikan variabel, mengukur, dan membuat grafik"], ["Mengevaluasi dan mengomunikasikan", "menilai ketidakpastian dan menyajikan hasil"]],
  "dpl": {"1": ["Penalaran Kritis", "Kesehatan", "Kolaborasi"], "2": ["Penalaran Kritis", "Kemandirian", "Komunikasi"], "3": ["Penalaran Kritis", "Kolaborasi", "Kesehatan"],

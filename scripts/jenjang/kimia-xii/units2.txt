@@ -167,7 +167,7 @@ g3: Uap benzena dapat menyebabkan … || kanker darah || karang gigi || rabun se
 info: Benzena || ⬡:Struktur:segi enam datar ;; 🔄:Resonansi:elektron tersebar ;; 🔁:Reaksi:substitusi ;; 💊:Turunan:obat dan pengawet || Bermanfaat jika dipakai dengan benar
 flow: Menamai Turunan Benzena || io:Input: cincin dengan satu atau dua gugus ;; p:Kenali gugus yang memiliki nama khusus ;; d:Apakah ada dua gugus?|Sebut nama turunannya langsung ;; p:Tentukan kedudukan orto, meta, atau para ;; p:Gabungkan kedudukan dan nama gugus ;; io:Output: nama senyawa
 ## 11
-meta: sem=2 | el=4 | emoji=🍚 | model=PBL | mode=read | tp=F.4.1
+meta: sem=2 | el=3 | emoji=🍚 | model=PBL | mode=read | tp=F.3.5
 title: Karbohidrat, Protein, dan Lemak
 desc: Menjelaskan struktur, uji, dan fungsi karbohidrat, protein, dan lemak serta menilai kandungan gizi makanan lokal.
 tt: Masalah kontekstual – piring makan
@@ -209,7 +209,7 @@ g3: Lemak dalam makanan diuji sederhana dengan … || kertas buram || lakmus || 
 info: Makromolekul Pangan || 🍚:Karbohidrat:rantai glukosa ;; 🐟:Protein:rantai asam amino ;; 🥜:Lemak:gliserol dan asam lemak ;; 🔥:Energi:4, 4, 9 kkal/g || Seimbangkan ketiganya di piringmu
 flow: Mengidentifikasi Kandungan Makanan || io:Input: contoh makanan yang dihaluskan ;; p:Tetesi lugol dan amati warnanya ;; p:Uji dengan biuret dan Benedict ;; d:Apakah ada warna yang berubah?|Uji noda pada kertas buram ;; p:Cocokkan warna dengan jenis zatnya ;; io:Output: kandungan makanan
 ## 12
-meta: sem=2 | el=4 | emoji=♻️ | model=PjBL | mode=project | tp=F.4.2
+meta: sem=2 | el=3 | emoji=♻️ | model=PjBL | mode=project | tp=F.3.6
 title: Polimer dan Sampah Plastik
 desc: Membedakan polimer adisi dan kondensasi, mengenali jenis plastik, serta merancang pengurangan dan pengolahan sampah plastik.
 tt: Proyek – plastik di Pantai Kastela
