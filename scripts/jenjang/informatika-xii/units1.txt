@@ -1,0 +1,255 @@
+## 1
+meta: sem=1 | el=1 | emoji=🥞 | model=Discovery | mode=read | tp=F.1.1
+title: Tumpukan dan Antrean
+desc: Memakai struktur data tumpukan dan antrean untuk menyelesaikan masalah sehari-hari.
+tt: Kasus – tombol urungkan dan antrean cetak
+mt: Yang Terakhir Masuk, Yang Pertama Keluar
+text: Sari menghapus satu paragraf penting. Ia menekan tombol urungkan, dan paragraf itu kembali. Bagaimana komputer tahu tindakan mana yang harus dibatalkan lebih dahulu?¶Setiap tindakan disimpan seperti piring yang ditumpuk. Piring terakhir berada paling atas, sehingga diambil paling awal. Struktur data ini disebut [[tumpukan]] atau stack. Menaruh data di atas disebut push, mengambilnya disebut pop. Aturannya: terakhir masuk, pertama keluar.¶Pencetak sekolah bekerja dengan cara berbeda. Berkas yang dikirim lebih dahulu dicetak lebih dahulu. Struktur data ini disebut [[antrean]] atau queue. Aturannya: pertama masuk, pertama keluar.¶Unit gawat darurat tidak memakai aturan itu. Pasien dengan keadaan paling gawat dilayani lebih dahulu walaupun datang terakhir. Inilah [[antrean prioritas]].¶Memilih struktur data berarti memilih aturan. Jika kasir toko memakai tumpukan, pembeli yang datang pertama akan pulang paling akhir. Programnya berjalan, tetapi tidak adil.
+focus: Tumpukan = struktur data dengan aturan terakhir masuk, pertama keluar ;; Antrean = struktur data dengan aturan pertama masuk, pertama keluar ;; Antrean prioritas = antrean yang mendahulukan data dengan tingkat kepentingan tertinggi
+fex: Riwayat tombol urungkan ;; Daftar berkas yang menunggu dicetak ;; Pasien gawat di rumah sakit
+quiz: Data A, B, C dimasukkan ke tumpukan secara berurutan. Data yang keluar pertama adalah … || C || A || B || semuanya bersamaan || Yang terakhir masuk berada di atas.
+quiz: Data A, B, C dimasukkan ke antrean secara berurutan. Data yang keluar pertama adalah … || A || C || B || tidak ada || Yang pertama masuk dilayani dahulu.
+quiz: Tombol urungkan memakai … || tumpukan || antrean || antrean prioritas || graf || Tindakan terakhir dibatalkan lebih dahulu.
+quiz: Setelah push 5, push 8, pop, push 2, isi tumpukan dari bawah ke atas adalah … || 5, 2 || 8, 2 || 5, 8, 2 || 2, 5 || Angka 8 sudah dikeluarkan.
+quiz: Kasir sebaiknya memakai antrean karena … || adil bagi pembeli yang datang lebih dahulu || lebih indah || memorinya tidak terpakai || pembeli terakhir harus didahulukan || Aturannya sesuai urutan datang.
+task: Cari tiga contoh tumpukan dan tiga contoh antrean di rumah atau sekolah. Tulis operasi masuk dan keluarnya.
+disc: Apakah adil jika murid yang sakit mendahului antrean makan? Siapa yang menentukan tingkat prioritasnya?
+pem: Kamu menekan tombol urungkan tiga kali. Tindakan mana yang dibatalkan lebih dahulu? || Tumpukan piring dan barisan orang || sky(#fff3ee,#ffffff) + ground(178,#e8d3c6) + txt(85,175,"🥞",60) + person(205,197,.75,#2563c9) + person(260,197,.75,#e0405a) + person(315,197,.75,#0f766e) + txt(200,40,"siapa keluar lebih dahulu?",20,#14306e) + txt(85,95,"tumpukan",15,#b91c1c) + txt(262,82,"antrean",15,#1d4ed8) + txt(200,221,"masuk · keluar · aturan",13,#7c2d12)
+lead: Struktur data yang tepat membuat program sederhana, cepat, dan adil.
+sec: Tumpukan || Push menaruh data di atas, pop mengambil data teratas, dan peek melihat tanpa mengambil. || terakhir masuk → pertama keluar
+sec: Antrean || Data masuk dari belakang dan keluar dari depan. || pertama masuk → pertama keluar
+sec: Antrean prioritas || Setiap data memiliki tingkat kepentingan. Jika sama, yang datang lebih dahulu didahulukan. || prioritas, lalu waktu datang
+sec: Memeriksa kurung || Tumpukan dapat memeriksa pasangan kurung: buka disimpan, tutup mengambil pasangannya. || ( [ ] ) cocok, ( [ ) ] tidak
+lkpd: Mainkan Datanya || 80 menit || Gunakan kartu untuk menjalankan operasi tumpukan dan antrean. Tulis isi setelah setiap operasi. ;; Tabel operasi: || Jejak operasi || Operasi;Isi tumpukan;Isi antrean / Masuk 7;…;… / Masuk 3;…;… / Keluar;…;… / Masuk 9;…;… / Keluar;…;…
+proj: Sistem Antrean Kantin || Kelompok (3–4 orang) || Struktur data apa yang membuat layanan kantin lebih adil dan cepat? || Program atau simulasi antrean dengan aturan prioritas yang disepakati. || Amati antrean kantin selama tiga hari. ;; Tentukan aturan dan pengecualiannya. ;; Buat simulasi dengan kartu atau program. ;; Uji dengan 20 pesanan. ;; Bandingkan waktu menunggunya. || “Aturan yang jelas, antrean yang tenang.”
+game: Duel Tumpukan dan Antrean || 🥞 || duel || Adu cepat menelusuri operasi dan memilih struktur data. || Menelusuri operasi ;; Memilih struktur ;; Istilah
+g1: Push 1, push 2, pop menghasilkan … || 2 || 1 || 3
+g1: Antrean menerima 4, 6, 9 lalu satu keluar. Yang keluar adalah … || 4 || 9 || 6
+g1: Push 3, push 7, pop, pop. Isi tumpukan … || kosong || 3 || 7
+g1: Antrean 5, 8, 2 setelah dua keluar menyisakan … || 2 || 5 || 8
+g1: Kurung ( [ ) ] termasuk … || tidak cocok || cocok || kosong
+g2: Riwayat halaman pada tombol kembali memakai … || tumpukan || antrean || graf
+g2: Pesan yang menunggu dikirim berurutan memakai … || antrean || tumpukan || pohon
+g2: Pasien gawat darurat memakai … || antrean prioritas || tumpukan || antrean biasa
+g2: Memutar daftar lagu dari awal memakai … || antrean || tumpukan || tabel acak
+g2: Memeriksa pasangan kurung memakai … || tumpukan || antrean || antrean prioritas
+g3: Menaruh data di atas tumpukan disebut … || push || pop || ping
+g3: Mengambil data teratas disebut … || pop || push || print
+g3: Aturan terakhir masuk pertama keluar dimiliki … || tumpukan || antrean || antrean prioritas
+g3: Mengambil dari tumpukan kosong menimbulkan … || kesalahan || data baru || prioritas
+g3: Aturan pertama masuk pertama keluar dimiliki … || antrean || tumpukan || kamus
+info: Tumpukan dan Antrean || 🥞:Tumpukan:terakhir keluar dahulu ;; 🚶:Antrean:pertama keluar dahulu ;; 🚑:Prioritas:yang paling penting ;; 🧭:Pilih:sesuai aturan || Struktur adalah aturan
+flow: Memilih Struktur Data || io:Input: data yang menunggu diolah ;; p:Tentukan urutan keluarnya ;; d:Apakah yang datang pertama harus dilayani pertama?|Pakai tumpukan atau antrean prioritas ;; p:Pakai antrean ;; p:Uji dengan beberapa data ;; io:Output: urutan pelayanan
+## 2
+meta: sem=1 | el=1 | emoji=🕸️ | model=PBL | mode=read | tp=F.1.2
+title: Graf, Pohon, dan Rute Terpendek
+desc: Memodelkan hubungan dengan graf dan pohon serta mencari rute terpendek.
+tt: Kasus – kapal obat ke Pulau Cempaka
+mt: Jalan Memutar yang Lebih Cepat
+text: Kapal harus membawa obat dari Pulau Tanjung ke Pulau Cempaka. Nakhoda memilih rute lewat Anggrek karena hanya satu kali singgah: 4 jam lalu 5 jam. Seorang murid menunjukkan rute lain dengan dua kali singgah yang selesai dalam 8 jam. Kok bisa?¶Murid itu menggambar pulau sebagai titik dan jalur kapal sebagai garis. Gambar hubungan seperti ini disebut [[graf]]. Titiknya disebut simpul, garisnya disebut sisi, dan lamanya perjalanan disebut [[bobot]].¶Dari Tanjung ke Bakau 2 jam, Bakau ke Anggrek 1 jam, dan Anggrek ke Cempaka 5 jam. Jumlahnya 8 jam. Rute langsung Tanjung ke Anggrek justru 4 jam. Rute dengan lebih banyak singgah ternyata lebih cepat.¶Algoritma Dijkstra mencari rute terpendek dengan cara teratur: mulai dari titik awal, pilih simpul terdekat yang belum selesai, lalu perbarui jarak tetangganya. Aplikasi peta memakai gagasan yang sama.¶Graf tanpa putaran yang bercabang dari satu akar disebut [[pohon]]. Silsilah keluarga dan susunan folder adalah pohon. Jaringan pertemanan dan jalan raya adalah graf.
+focus: Graf = susunan simpul dan sisi untuk menggambarkan hubungan ;; Bobot = nilai pada sisi, misalnya jarak, waktu, atau biaya ;; Pohon = graf bercabang tanpa putaran yang memiliki satu akar
+fex: Pulau dihubungkan jalur kapal ;; Dua jam dari Tanjung ke Bakau ;; Susunan folder di komputer
+quiz: Rute tercepat dari Tanjung ke Cempaka memerlukan … || 8 jam || 9 jam || 10 jam || 5 jam || 2 + 1 + 5.
+quiz: Pada graf jalur kapal, pulau digambarkan sebagai … || simpul || sisi || bobot || akar || Titik pada graf.
+quiz: Pohon berbeda dari graf umum karena … || tidak memiliki putaran || selalu berwarna hijau || tidak memiliki simpul || semua bobotnya nol || Setiap simpul hanya memiliki satu jalan ke akar.
+quiz: Algoritma Dijkstra pada setiap langkah memilih … || simpul terdekat yang belum selesai || simpul terjauh || simpul dengan nama terpendek || sisi secara acak || Lalu jarak tetangganya diperbarui.
+quiz: Rute dengan paling sedikit singgah … || belum tentu tercepat || pasti tercepat || pasti termahal || tidak dapat dihitung || Bobot setiap sisi berbeda.
+task: Gambar graf perjalanan dari rumah ke sekolah dengan minimal lima simpul. Beri bobot menit dan cari rute tercepat.
+disc: Aplikasi peta mengarahkan semua orang ke jalan kampung yang sempit. Siapa yang dirugikan, dan apa yang harus dipertimbangkan selain waktu?
+pem: Satu kali singgah 9 jam, dua kali singgah 8 jam. Bagaimana menemukan rute terbaik tanpa menebak? || Peta pulau dengan jalur kapal || sky(#e5f5ff,#ffffff) + sea(110,#7cc6e6,#3b8fbd) + mount(60,140,80,30) + mount(180,140,70,28) + mount(300,140,80,32) + boat(120,185,.75) + boat(250,185,.75) + txt(60,95,"Tanjung",13,#14306e) + txt(180,95,"Bakau",13,#14306e) + txt(300,95,"Cempaka",13,#14306e) + txt(200,40,"lebih jauh, tetapi lebih cepat?",19,#14306e) + txt(200,221,"simpul · sisi · bobot",13,#ffffff)
+lead: Dunia penuh hubungan. Graf membantu kita melihat dan menghitungnya.
+sec: Menggambar graf || Tentukan simpul, sisi, arah, dan bobotnya. Simpan dalam daftar tetangga. || Tanjung: Bakau 2, Anggrek 4
+sec: Menelusuri graf || Penelusuran melebar memeriksa tetangga terdekat dahulu dengan antrean. Penelusuran mendalam mengikuti satu cabang dengan tumpukan. || melebar ↔ antrean, mendalam ↔ tumpukan
+sec: Rute terpendek || Dijkstra memperbarui jarak setiap simpul sampai tujuan tercapai. Syaratnya bobot tidak negatif. || jarak baru = jarak simpul + bobot
+sec: Pohon || Akar berada di atas, cabang di tengah, dan daun di ujung. || akar → cabang → daun
+lkpd: Mencari Rute Tercepat || 80 menit || Gunakan graf lima pulau. Lengkapi tabel jarak dengan algoritma Dijkstra dari Pulau Tanjung. ;; Tabel langkah: || Langkah Dijkstra || Langkah;Simpul dipilih;Jarak Bakau;Jarak Anggrek;Jarak Cempaka / Awal;Tanjung;2;4;belum ada / 1;…;…;…;… / 2;…;…;…;… / 3;…;…;…;…
+proj: Graf Layanan Kampung || Kelompok (3–4 orang) || Bagaimana graf membantu menentukan rute layanan yang adil? || Graf layanan dengan rute terpendek dan usul perbaikan jalur. || Pilih layanan, misalnya sampah atau puskesmas keliling. ;; Data tempat dan waktu tempuhnya. ;; Gambar graf dan hitung rutenya. ;; Uji rute di lapangan bersama pendamping. ;; Sampaikan usulan. || “Rute yang baik tidak melupakan simpul terjauh.”
+game: Kabur dari Labirin Graf || 🕸️ || escape || Temukan rute terpendek dan kenali pohon untuk keluar dari labirin. || Mengenal graf ;; Menghitung rute ;; Pohon dan penelusuran
+g1: Garis yang menghubungkan dua simpul disebut … || sisi || akar || daun
+g1: Nilai jarak pada garis disebut … || bobot || simpul || cabang
+g1: Jaringan pertemanan digambarkan sebagai … || graf || tumpukan || antrean
+g1: Jalan satu arah digambarkan sebagai sisi … || berarah || tanpa bobot || kosong
+g1: Dua simpul yang dihubungkan satu sisi disebut … || bertetangga || berakar || berputar
+g2: A–B 3, B–C 4, A–C 9. Jarak terpendek A ke C … || 7 || 9 || 12
+g2: A–B 6, B–C 5, A–C 10. Jarak terpendek A ke C … || 10 || 11 || 5
+g2: P–Q 2, Q–R 2, R–S 2, P–S 7. Jarak terpendek P ke S … || 6 || 7 || 8
+g2: Rute 2 + 1 + 5 memerlukan … || 8 || 7 || 10
+g2: Syarat Dijkstra adalah bobot … || tidak negatif || selalu sama || selalu ganjil
+g3: Simpul teratas pada pohon disebut … || akar || daun || sisi
+g3: Simpul tanpa cabang disebut … || daun || akar || bobot
+g3: Susunan folder komputer berbentuk … || pohon || antrean || lingkaran
+g3: Penelusuran melebar memakai … || antrean || tumpukan || kamus
+g3: Penelusuran mendalam memakai … || tumpukan || antrean || tabel nilai
+info: Graf || ⚪:Simpul:tempat atau orang ;; ➖:Sisi:hubungan ;; 🔢:Bobot:jarak atau waktu ;; 🌳:Pohon:tanpa putaran || Hubungkan, lalu hitung
+flow: Mencari Rute Terpendek || io:Input: graf dan titik awal ;; p:Beri jarak 0 pada titik awal ;; p:Pilih simpul terdekat dan perbarui tetangganya ;; d:Apakah tujuan sudah selesai?|Pilih simpul terdekat berikutnya ;; p:Telusuri balik rutenya ;; io:Output: rute dan jarak terpendek
+## 3
+meta: sem=1 | el=1 | emoji=🧱 | model=PBL | mode=read | tp=F.1.3
+title: Program Modular dan Pustaka
+desc: Menyusun program dari fungsi dan memanfaatkan pustaka yang tersedia secara bertanggung jawab.
+tt: Kasus – tiga ratus baris yang menjadi dua belas
+mt: Jangan Membuat Roda Lagi
+text: Yusuf menulis program untuk mengolah 1.200 nilai ujian. Ia membuat sendiri cara menghitung rata-rata, median, dan grafiknya. Hasilnya 300 baris, dan grafiknya masih salah. Temannya menyelesaikan tugas yang sama dengan 12 baris.¶Rahasianya adalah [[pustaka]] atau library, yaitu kumpulan kode siap pakai yang dibuat dan diuji orang lain. Dalam bahasa Python, pustaka statistics menghitung rata-rata, dan pustaka lain menggambar grafik.¶Program yang rapi juga dipecah menjadi [[fungsi]]. Setiap fungsi mengerjakan satu tugas, menerima masukan yang disebut parameter, dan mengembalikan hasil. Fungsi hitungRata(nilai) dapat dipakai untuk kelas mana pun tanpa menulis ulang.¶Memakai karya orang lain memiliki aturan. Periksa [[lisensi]]-nya: bolehkah dipakai, diubah, atau dijual? Periksa pula apakah pustakanya masih dirawat dan berasal dari sumber resmi. Nama pustaka palsu sering dibuat mirip dengan yang asli.¶Yusuf akhirnya menulis fungsi sendiri untuk aturan khusus sekolahnya dan memakai pustaka untuk hal yang umum. Itulah keseimbangan yang baik.
+focus: Pustaka = kumpulan kode siap pakai yang dapat dipanggil program lain ;; Fungsi = bagian program bernama yang menerima masukan dan mengembalikan hasil ;; Lisensi = aturan pemakaian, pengubahan, dan penyebaran suatu karya
+fex: statistics.mean untuk menghitung rata-rata ;; hitungRata(nilai) mengembalikan 78 ;; Lisensi MIT dan GPL
+quiz: Keuntungan memakai pustaka adalah … || kodenya sudah dibuat dan diuji banyak orang || tidak perlu memahami masalah || programnya pasti tanpa bug || tidak memerlukan lisensi || Waktu dipakai untuk hal yang khas.
+quiz: Masukan yang diterima fungsi disebut … || parameter || lisensi || keluaran || modul || Misalnya daftar nilai.
+quiz: Fungsi luas(p, l) mengembalikan p × l. Hasil luas(6, 4) adalah … || 24 || 10 || 20 || 64 || 6 × 4.
+quiz: Sebelum memakai pustaka, kita harus memeriksa … || lisensi, sumber, dan perawatannya || warna situsnya || jumlah hurufnya || nama hewan peliharaan pembuatnya || Agar legal dan aman.
+quiz: Program dari 300 menjadi 12 baris berarti berkurang … || 96% || 12% || 4% || 88% || 288/300.
+task: Ambil satu program lamamu. Tandai bagian yang berulang dan ubah menjadi satu fungsi.
+disc: Jika pustaka mengerjakan hampir semuanya, apa yang tetap harus dipahami pembuat program?
+pem: Temanmu menyelesaikan 300 baris programmu dengan 12 baris. Apakah ia curang? || Balok bangunan tersusun menjadi rumah || sky(#eef6ff,#ffffff) + ground(178,#d3dceb) + txt(85,170,"🧱🧱",34) + txt(85,135,"🧱",34) + house(210,180,.8,#f2c879,#c2410c) + person(330,197,.85,#2563c9) + txt(200,40,"tulis sendiri atau pakai yang ada?",18,#14306e) + txt(85,90,"300 → 12 baris",15,#b91c1c) + txt(200,221,"fungsi · pustaka · lisensi",13,#14306e)
+lead: Pemrogram yang baik tahu kapan menulis sendiri dan kapan memakai karya orang lain.
+sec: Fungsi || Beri nama yang jelas, satu tugas, masukan, dan nilai kembali. || nama(parameter) → hasil
+sec: Modul || Fungsi yang sejenis dikumpulkan dalam satu berkas agar mudah dicari dan diuji. || nilai.py, grafik.py, laporan.py
+sec: Memakai pustaka || Impor, baca dokumentasi, coba contoh kecil, lalu gabungkan. || import statistics
+sec: Memilih dengan aman || Periksa lisensi, jumlah pemakai, tanggal pembaruan, dan ejaan namanya. || resmi, dirawat, sesuai lisensi
+sec: Antarmuka layanan || API memungkinkan program meminta data dari layanan lain dengan format yang disepakati. || permintaan → jawaban data
+lkpd: Memecah Program || 80 menit || Baca program panjang dari guru. Pecah menjadi fungsi, tentukan masukan dan hasilnya, lalu cari bagian yang dapat diganti pustaka. ;; Tabel pemecahan: || Rancangan fungsi || Nama fungsi;Masukan;Hasil;Buat sendiri atau pustaka / …;…;…;… / …;…;…;… / …;…;…;…
+proj: Pustaka Mini Kelas || Kelompok (3–4 orang) || Fungsi apa yang paling sering diperlukan kelas kita? || Satu berkas berisi lima fungsi yang diuji, didokumentasikan, dan diberi lisensi. || Kumpulkan kebutuhan kelas. ;; Tulis lima fungsi. ;; Buat tiga kasus uji untuk setiap fungsi. ;; Tulis petunjuk pemakaian dan lisensinya. ;; Minta kelompok lain memakainya. || “Tulis sekali, pakai berkali-kali.”
+game: Roket Modular || 🧱 || rocket || Rakit roket dengan fungsi, pustaka, dan lisensi yang tepat. || Fungsi ;; Pustaka dan API ;; Lisensi dan keamanan
+g1: kali(3, 5) mengembalikan 3 × 5, hasilnya … || 15 || 8 || 35
+g1: Fungsi yang baik mengerjakan … || satu tugas || semua tugas || tidak ada tugas
+g1: Nilai yang dikirim kembali oleh fungsi disebut … || hasil || lisensi || bug
+g1: Kode yang ditulis tiga kali sebaiknya dijadikan … || fungsi || komentar || gambar
+g1: Nama fungsi yang paling jelas adalah … || hitungRataNilai || f1 || abc
+g2: Kumpulan kode siap pakai disebut … || pustaka || antrean || paket data
+g2: Cara memakai pustaka dijelaskan dalam … || dokumentasi || lisensi jalan || kwitansi
+g2: Program meminta data cuaca dari layanan lain melalui … || API || UPS || RAM
+g2: Perintah untuk memakai pustaka dalam Python adalah … || import || export || airport
+g2: Sebelum dipakai penuh, pustaka dicoba dengan … || contoh kecil || data rahasia || semua data langsung
+g3: Aturan pemakaian karya disebut … || lisensi || parameter || resolusi
+g3: Pustaka bernama mirip dengan yang asli perlu … || dicurigai || langsung dipasang || disebarkan
+g3: Pustaka yang lima tahun tidak diperbarui berisiko … || memiliki celah keamanan || terlalu baru || terlalu cepat
+g3: Memakai kode orang harus menyertakan … || atribusi sesuai lisensi || foto pembuatnya || kata sandi
+g3: Lisensi yang melarang pemakaian dagang berarti kode itu … || tidak boleh dipakai pada produk jualan || bebas dijual || milik kita
+info: Program Modular || 🧩:Fungsi:satu tugas ;; 📚:Pustaka:siap pakai ;; 📜:Lisensi:aturan pakai ;; 🧪:Uji:setiap bagian || Tulis sekali, pakai lagi
+flow: Memilih Menulis atau Memakai || io:Input: satu tugas program ;; p:Cari pustaka yang mengerjakannya ;; d:Apakah lisensi dan sumbernya aman?|Tulis fungsi sendiri ;; p:Coba dengan contoh kecil ;; p:Gabungkan dan uji ;; io:Output: program modular
+## 4
+meta: sem=1 | el=1 | emoji=🔧 | model=PBL | mode=read | tp=F.1.4
+title: Kualitas dan Pemeliharaan Program
+desc: Menilai mutu program, merapikan kode, mencatat versi, dan memeliharanya.
+tt: Kasus – program yang tidak berani disentuh
+mt: Variabel Bernama x7
+text: Aplikasi nilai buatan kakak kelas berhenti bekerja setelah aturan rapor berubah. Fikri membuka kodenya. Nama variabelnya x1 sampai x40, tidak ada catatan, dan satu fungsi berisi 240 baris. Mengubah satu angka memerlukan dua hari.¶Program tidak hanya dibaca komputer. Program juga dibaca manusia. Kode yang mudah dibaca, diuji, dan diubah disebut kode bermutu. Fikri mulai merapikan tanpa mengubah hasilnya. Kegiatan ini disebut [[refaktorisasi]].¶Sebelum mengubah apa pun, ia menulis 15 kasus uji dari hasil lama. Setiap kali selesai merapikan satu bagian, semua uji dijalankan lagi. Jika ada yang gagal, ia tahu bagian mana penyebabnya. Pengujian ulang seperti ini disebut [[uji regresi]].¶Ia juga memakai [[kendali versi]]. Setiap perubahan disimpan dengan pesan singkat. Ketika perubahan ke-6 keliru, ia kembali ke versi ke-5 dalam beberapa detik.¶Seminggu kemudian, 240 baris menjadi 90 baris dalam tujuh fungsi. Aturan rapor berikutnya diubah dalam 20 menit. Pemeliharaan bukan pekerjaan sisa. Sebagian besar umur program dihabiskan di sana.
+focus: Refaktorisasi = merapikan susunan kode tanpa mengubah hasilnya ;; Uji regresi = pengujian ulang untuk memastikan perubahan tidak merusak bagian lama ;; Kendali versi = pencatatan setiap perubahan sehingga dapat dilihat dan dikembalikan
+fex: x7 diganti menjadi nilaiAkhir ;; Lima belas uji dijalankan setelah setiap perubahan ;; Kembali ke versi ke-5
+quiz: Kode 240 baris menjadi 90 baris, yaitu berkurang … || 62,5% || 37,5% || 150% || 90% || 150/240.
+quiz: Refaktorisasi harus menjaga agar … || hasil program tetap sama || jumlah barisnya bertambah || nama variabel makin pendek || kasus uji dihapus || Yang berubah susunannya.
+quiz: Kasus uji ditulis sebelum merapikan agar … || perubahan yang merusak langsung diketahui || program menjadi lambat || kode tidak perlu dibaca || versi lama terhapus || Hasil lama menjadi pembanding.
+quiz: Nama variabel yang paling baik untuk nilai akhir adalah … || nilaiAkhir || x7 || a || data2baru || Menjelaskan isinya.
+quiz: Manfaat kendali versi adalah … || dapat kembali ke keadaan sebelum kesalahan || program tidak pernah salah || kode tidak dapat dilihat || internet lebih cepat || Setiap perubahan tercatat.
+task: Pilih satu program lamamu. Perbaiki lima nama variabel, tambahkan satu catatan, dan jalankan tiga kasus uji.
+disc: Program lama masih berjalan walaupun kodenya berantakan. Kapan waktu yang tepat untuk merapikannya?
+pem: Program sekolah rusak dan pembuatnya sudah lulus. Kode seperti apa yang akan membuatmu berterima kasih kepadanya? || Murid memperbaiki layar dengan obeng || sky(#f3f0ff,#ffffff) + ground(178,#d8d2ea) + txt(230,165,"🖥️",70) + txt(320,165,"🔧",40) + person(95,197,.9,#7c3aed) + txt(200,40,"apa arti x7?",20,#14306e) + txt(275,92,"240 → 90 baris",15,#b91c1c) + txt(200,221,"baca · uji · rapikan · catat",13,#4c1d95)
+lead: Kode yang baik adalah surat untuk orang yang akan merawatnya, termasuk dirimu sendiri.
+sec: Ukuran mutu || Benar, mudah dibaca, efisien, aman, dan mudah diubah. || benar + terbaca + terawat
+sec: Merapikan || Ganti nama, pecah fungsi panjang, hapus pengulangan, dan tambahkan catatan yang menjelaskan alasan. || bentuk berubah, hasil tetap
+sec: Menguji ulang || Jalankan semua kasus uji setelah setiap perubahan kecil. || ubah sedikit → uji → simpan
+sec: Mencatat versi || Simpan perubahan dengan pesan yang jelas dan gunakan cabang untuk mencoba hal baru. || “Perbaiki batas nilai lulus menjadi 75”
+sec: Tinjauan sejawat || Orang lain membaca kode sebelum digabungkan. Yang dinilai kodenya, bukan orangnya. || dua pasang mata
+lkpd: Klinik Kode || 80 menit || Periksa program contoh dari guru. Temukan masalah mutunya, tulis kasus uji, lalu rapikan sedikit demi sedikit. ;; Tabel klinik: || Pemeriksaan kode || Masalah;Akibat;Perbaikan;Uji setelah diperbaiki / Nama tidak jelas;…;…;… / Fungsi terlalu panjang;…;…;… / Kode berulang;…;…;… / Tanpa pemeriksaan masukan;…;…;…
+proj: Warisan Kode || Kelompok (3–4 orang) || Bagaimana membuat program yang dapat dirawat adik kelas? || Program yang dirapikan, dokumentasi, dan riwayat versi yang siap diwariskan. || Pilih program proyek tahun lalu. ;; Tulis kasus uji dari hasil lamanya. ;; Rapikan bertahap dengan kendali versi. ;; Tulis petunjuk memasang dan mengubahnya. ;; Minta adik kelas mencoba mengubah satu fitur. || “Rapi hari ini, ringan esok hari.”
+game: Kabur dari Kode Kusut || 🔧 || escape || Rapikan kode, jalankan uji, dan catat versi untuk membuka pintu. || Nama dan susunan ;; Pengujian ;; Versi dan tinjauan
+g1: Fungsi 200 baris sebaiknya … || dipecah || diperpanjang || dihapus tanpa pengganti
+g1: Catatan kode yang berguna menjelaskan … || alasan || jumlah huruf || nama pacar pembuat
+g1: Kode yang sama di empat tempat sebaiknya … || dijadikan satu fungsi || disalin lagi || disembunyikan
+g1: Nama yang baik untuk jumlah murid adalah … || jumlahMurid || jm2x || q
+g1: Merapikan tanpa mengubah hasil disebut … || refaktorisasi || kompilasi || enkripsi
+g2: Setelah mengubah satu bagian, kita menjalankan … || semua kasus uji || tidak ada uji || iklan
+g2: Dari 20 uji, 18 berhasil, yaitu … || 90% || 18% || 80%
+g2: Uji yang tadinya berhasil lalu gagal menandakan … || perubahan merusak sesuatu || program makin baik || komputer penuh
+g2: Uji batas untuk syarat paling sedikit 75 adalah … || 74 dan 75 || 10 dan 20 || 99 dan 100
+g2: Bug yang diperbaiki sebaiknya ditambah … || kasus uji baru || hiasan || variabel acak
+g3: Pesan versi yang baik adalah … || “Perbaiki hitungan denda hari ke-7” || “ubah” || “asdf”
+g3: Mencoba fitur baru tanpa mengganggu program utama dilakukan pada … || cabang || tempat sampah || kertas
+g3: Tinjauan sejawat menilai … || kodenya || orangnya || laptopnya
+g3: Kembali ke versi lama dilakukan ketika … || perubahan baru keliru || kopi habis || layar kotor
+g3: Kegiatan terbanyak selama umur program adalah … || pemeliharaan || pembuatan logo || pelepasan pertama
+info: Kode Bermutu || 🔤:Terbaca:nama jelas ;; 🧪:Teruji:uji regresi ;; 🧹:Rapi:refaktorisasi ;; 🕒:Tercatat:kendali versi || Untuk perawat berikutnya
+flow: Merapikan Kode || io:Input: program yang sulit diubah ;; p:Tulis kasus uji dari hasil lama ;; p:Rapikan satu bagian kecil ;; d:Apakah semua uji masih berhasil?|Kembali ke versi sebelumnya ;; p:Simpan versi dengan pesan jelas ;; io:Output: program yang mudah dirawat
+## 5
+meta: sem=1 | el=1 | emoji=☁️ | model=PBL | mode=read | tp=F.1.5
+title: Konfigurasi TCP/IP dan Layanan Awan
+desc: Mengatur alamat jaringan, menelusuri gangguan, dan memilih layanan komputasi awan.
+tt: Kasus – dua komputer dengan satu alamat
+mt: Alamat yang Kembar
+text: Setelah komputer baru dipasang di laboratorium, komputer nomor 7 dan 12 bergantian kehilangan internet. Kabelnya baik. Penyebabnya ditemukan pada pengaturan: keduanya memakai alamat 192.168.1.25. Dua rumah dengan satu nomor membuat tukang pos bingung.¶Agar dapat terhubung, komputer memerlukan empat pengaturan: alamat IP, [[subnet mask]], gateway, dan DNS. Subnet mask menentukan siapa saja yang berada dalam jaringan yang sama. [[Gateway]] adalah pintu keluar menuju jaringan lain.¶Dengan subnet mask 255.255.255.0, tersedia 256 alamat. Dua di antaranya dipakai untuk nama jaringan dan siaran, sehingga paling banyak 254 perangkat. DHCP membagikan alamat secara otomatis agar tidak ada yang kembar.¶Banyak layanan sekolah kini berada di awan. Ada yang menyewa aplikasi siap pakai, ada yang menyewa tempat menjalankan program, dan ada yang menyewa komputer virtual. Janji ketersediaan 99,9% berarti layanan boleh mati sekitar 8,8 jam setahun.¶Awan memudahkan, tetapi juga membuat kita bergantung. Karena itu periksalah [[ketersediaan]], letak data, biaya, dan cara memindahkan data jika suatu hari ingin pindah.
+focus: Subnet mask = penanda bagian alamat yang menunjukkan jaringan yang sama ;; Gateway = alamat pintu keluar dari jaringan lokal menuju jaringan lain ;; Ketersediaan = persentase waktu suatu layanan dapat dipakai
+fex: 255.255.255.0 ;; 192.168.1.1 pada router sekolah ;; 99,9% dalam setahun
+quiz: Dua komputer memakai alamat IP yang sama. Akibatnya … || sambungan keduanya terganggu || kecepatannya dua kali lipat || keduanya lebih aman || layarnya menyatu || Disebut konflik alamat IP.
+quiz: Banyak perangkat pada jaringan dengan subnet mask 255.255.255.0 paling banyak … || 254 || 255 || 256 || 1.000 || 256 − 2.
+quiz: Cara termudah mencegah alamat kembar adalah … || memakai DHCP || mematikan router || mengganti layar || memakai nama yang sama || Alamat dibagikan otomatis.
+quiz: Komputer dapat membuka berkas di komputer sebelah, tetapi tidak dapat membuka internet. Pengaturan yang harus diperiksa adalah … || gateway || kecerahan layar || pencetak || papan ketik || Pintu keluar jaringan.
+quiz: Ketersediaan 99% setahun berarti layanan boleh mati sekitar … || 87,6 jam || 8,8 jam || 1 jam || 365 jam || 1% dari 8.760 jam.
+task: Buka pengaturan jaringan di satu komputer. Catat alamat IP, subnet mask, gateway, dan DNS-nya, lalu jelaskan kegunaan masing-masing.
+disc: Sekolah menyimpan data nilai di layanan awan luar negeri. Apa yang harus diperiksa sebelum memutuskan?
+pem: Kabel baik, komputer baik, tetapi internet hidup dan mati bergantian. Apa yang salah? || Dua komputer dengan nomor alamat sama || sky(#e6f4ff,#ffffff) + ground(180,#c9d8e8) + txt(90,165,"🖥️",58) + txt(310,165,"🖥️",58) + txt(200,110,"☁️",44) + txt(90,200,"192.168.1.25",12,#b91c1c) + txt(310,200,"192.168.1.25",12,#b91c1c) + txt(200,40,"satu alamat, dua rumah",20,#14306e) + txt(200,222,"alamat · mask · gateway · DNS",13,#14306e)
+lead: Jaringan yang rapi dimulai dari alamat yang jelas.
+sec: Empat pengaturan || Alamat IP mengenali perangkat, subnet mask mengenali jaringan, gateway menjadi pintu keluar, dan DNS menerjemahkan nama. || IP + mask + gateway + DNS
+sec: Alamat pribadi || Alamat seperti 192.168.x.x dan 10.x.x.x dipakai di dalam jaringan lokal dan diterjemahkan router ketika keluar. || lokal ↔ internet
+sec: Menelusuri lapis demi lapis || Periksa kabel, alamat, gateway, DNS, lalu aplikasi. Ubah satu hal setiap kali. || kabel → IP → gateway → DNS → aplikasi
+sec: Jenis layanan awan || SaaS berupa aplikasi siap pakai, PaaS berupa tempat menjalankan program, dan IaaS berupa komputer virtual. || makin ke bawah, makin banyak yang diatur sendiri
+sec: Memilih layanan || Bandingkan ketersediaan, letak data, biaya, dan kemudahan memindahkan data. || 99,9% ≈ 8,8 jam mati setahun
+lkpd: Dokter Jaringan || 80 menit || Baca lima pengaturan komputer. Temukan yang keliru, jelaskan akibatnya, dan betulkan. ;; Tabel pemeriksaan: || Pengaturan komputer || Komputer;Alamat IP;Gateway;Masalah;Perbaikan / 1;192.168.1.20;192.168.1.1;…;… / 2;192.168.1.20;192.168.1.1;…;… / 3;192.168.5.30;192.168.1.1;…;… / 4;192.168.1.40;kosong;…;…
+proj: Rencana Jaringan dan Awan || Kelompok (3–4 orang) || Layanan mana yang sebaiknya di sekolah dan mana yang di awan? || Rencana alamat jaringan dan perbandingan tiga layanan awan untuk sekolah. || Data perangkat sekolah. ;; Bagi alamat untuk guru, murid, dan tamu. ;; Bandingkan tiga layanan awan. ;; Hitung biaya dan waktu matinya. ;; Presentasikan kepada operator. || “Alamat rapi, layanan teruji.”
+game: Roket Awan || ☁️ || rocket || Luncurkan roket dengan pengaturan jaringan dan layanan awan yang tepat. || Pengaturan jaringan ;; Menelusuri gangguan ;; Layanan awan
+g1: Pintu keluar jaringan lokal disebut … || gateway || subnet || folder
+g1: Alamat 192.168.1.x termasuk alamat … || pribadi || rahasia negara || surel
+g1: Subnet mask 255.255.255.0 menyediakan … alamat perangkat. || 254 || 24 || 512
+g1: Pembagi alamat otomatis disebut … || DHCP || HTTP || USB
+g1: Penerjemah nama situs disebut … || DNS || DHCP || UPS
+g2: Dua perangkat dengan alamat sama mengalami … || konflik IP || percepatan || enkripsi
+g2: Ping ke gateway gagal berarti masalah berada di … || jaringan lokal || negara lain || aplikasi musik
+g2: Ping alamat berhasil, nama situs gagal. Periksa … || DNS || kabel daya || kursi
+g2: Saat memperbaiki, ubahlah … || satu hal setiap kali || semuanya sekaligus || tidak ada yang dicatat
+g2: Komputer dengan alamat 192.168.5.30 dan gateway 192.168.1.1 (mask 255.255.255.0) … || tidak berada dalam jaringan yang sama || pasti tersambung || lebih cepat
+g3: Surel sekolah yang dipakai lewat peramban termasuk … || SaaS || IaaS || kabel
+g3: Menyewa komputer virtual termasuk … || IaaS || SaaS || DNS
+g3: Tempat menjalankan program tanpa mengurus komputernya termasuk … || PaaS || UPS || LAN
+g3: Ketersediaan 99,9% setahun berarti mati sekitar … || 8,8 jam || 99 jam || 9 hari
+g3: Sebelum memakai layanan awan, periksa … || letak data dan cara memindahkannya || warna awannya || cuaca
+info: Jaringan dan Awan || 🏷️:Alamat:tidak kembar ;; 🚪:Gateway:pintu keluar ;; 🔤:DNS:nama ke alamat ;; ☁️:Awan:sewa layanan || Rapi, terukur, tidak bergantung
+flow: Memperbaiki Sambungan || io:Input: komputer gagal terhubung ;; p:Periksa kabel dan alamat IP ;; p:Ping gateway, lalu alamat luar ;; d:Apakah gateway menjawab?|Betulkan alamat, mask, atau kabel ;; p:Periksa DNS dan aplikasinya ;; io:Output: sambungan pulih dan catatan
+## 6
+meta: sem=1 | el=1 | emoji=🤖 | model=PjBL | mode=project | tp=F.1.6
+title: Proyek Program dan Perangkat Cerdas
+desc: Merancang program yang membaca sensor, mengambil keputusan, dan mengendalikan perangkat.
+tt: Proyek – tandon air yang meluap
+mt: Air yang Mengalir Semalaman
+text: Setiap malam tandon sekolah contoh meluap karena penjaga lupa mematikan pompa. Dalam sebulan sekitar 14.000 liter air terbuang. Kelas XII mengusulkan alat yang mematikan pompa sendiri.¶Alat itu memiliki tiga bagian. [[Sensor]] mengukur tinggi air. Mikrokontroler menjalankan program. [[Aktuator]] berupa sakelar menghidupkan atau mematikan pompa. Alat yang terhubung ke internet dan saling bertukar data seperti ini disebut Internet untuk Segala atau IoT.¶Aturan pertama mereka sederhana: jika air di bawah 90%, pompa menyala; jika tidak, mati. Hasilnya buruk. Di sekitar 90% pompa menyala dan mati berulang kali. Mereka memakai dua batas: menyala di bawah 40%, mati di atas 90%. Selisih kedua batas ini disebut [[histeresis]].¶Program juga harus siap ketika sensor rusak. Jika nilainya mustahil, misalnya 250%, pompa dimatikan dan pesan peringatan dikirim. Keadaan gagal harus tetap aman.¶Setelah dua bulan, air yang terbuang turun menjadi 1.400 liter sebulan. Pada proyek ini kelompokmu merancang alat lain. Jika perangkatnya tidak tersedia, gunakan simulasi.
+focus: Sensor = alat yang mengubah keadaan sekitar menjadi data ;; Aktuator = alat yang melakukan tindakan berdasarkan perintah program ;; Histeresis = pemakaian dua batas agar alat tidak menyala dan mati berulang kali
+fex: Pengukur tinggi air pada tandon ;; Sakelar pompa ;; Menyala di bawah 40%, mati di atas 90%
+quiz: Air yang terbuang turun dari 14.000 menjadi 1.400 liter, yaitu berkurang … || 90% || 10% || 14% || 80% || 12.600/14.000.
+quiz: Bagian yang mematikan pompa adalah … || aktuator || sensor || pustaka || peramban || Melaksanakan perintah program.
+quiz: Dengan dua batas 40% dan 90%, ketika air 65% dan pompa sedang menyala, pompa … || tetap menyala || langsung mati || menyala dan mati berulang || rusak || Baru mati di atas 90%.
+quiz: Sensor membaca 250%. Tindakan program yang aman adalah … || mematikan pompa dan mengirim peringatan || menyalakan pompa terus || mengabaikannya || menghapus program || Nilainya mustahil.
+quiz: Jika perangkat tidak tersedia, proyek dapat dilakukan dengan … || simulasi || menyalin laporan || membatalkan pembelajaran || menebak hasil || Logikanya tetap dapat diuji.
+task: Tulis aturan “jika … maka …” untuk satu alat di rumah. Tambahkan satu keadaan darurat.
+disc: Alat otomatis di sekolah merekam gerak orang untuk menyalakan lampu. Di mana batas antara berguna dan mengawasi?
+pem: Pompa menyala dan mati dua puluh kali dalam semenit. Apa yang keliru pada aturannya? || Tandon air meluap dengan pompa || sky(#e7f7ff,#ffffff) + ground(178,#cddcc9) + txt(110,165,"🛢️",70) + txt(175,175,"💧💧",26) + txt(255,165,"🤖",48) + person(335,197,.85,#0f766e) + txt(200,40,"siapa yang mematikan pompa?",19,#14306e) + txt(200,92,"14.000 → 1.400 liter",15,#b91c1c) + txt(200,221,"sensor · program · tindakan",13,#14532d)
+lead: Program dapat menyentuh dunia nyata. Karena itu ia harus tepat dan aman.
+sec: Membaca keadaan || Tentukan sensor, satuan, dan seberapa sering data dibaca. || dunia → sensor → angka
+sec: Mengambil keputusan || Tulis aturan dengan batas yang jelas dan dua batas jika diperlukan. || < 40% nyala, > 90% mati
+sec: Bertindak dengan aman || Tentukan yang terjadi ketika sensor, listrik, atau internet gagal. || gagal → keadaan aman
+sec: Menguji dan mencatat || Uji setiap batas, catat data, lalu bandingkan sebelum dan sesudah. || 14.000 → 1.400 liter
+lkpd: Lembar Proyek Perangkat || 80 menit dan pengerjaan 3 minggu || Rancang alat cerdas untuk satu masalah sekolah. Lengkapi sensor, aturan, keadaan gagal, dan cara mengujinya. ;; Tabel rancangan: || Rancangan alat || Bagian;Isi;Penanggung jawab / Masalah dan pengguna;…;… / Sensor dan satuannya;…;… / Aturan dan batasnya;…;… / Aktuator;…;… / Keadaan gagal yang aman;…;… / Kasus uji;…;… / Ukuran sebelum dan sesudah;…;…
+proj: Alat Cerdas Sekolahku || Kelompok (4–5 orang) || Alat atau simulasi apa yang dapat menghemat atau mengamankan sekolah kita? || Alat atau simulasi, program, laporan uji, dan pengukuran dampak. || Ukur masalahnya selama seminggu. ;; Rancang sensor, aturan, dan aktuator. ;; Buat program atau simulasinya. ;; Uji keadaan biasa, batas, dan gagal. ;; Pasang bersama pendamping dan ukur dampaknya. || “Cerdas berarti aman ketika gagal.”
+game: Kabur dari Tandon || 🤖 || escape || Atur sensor, batas, dan keadaan aman untuk menghentikan banjir. || Bagian alat ;; Menelusuri aturan ;; Keamanan dan dampak
+g1: Pengukur suhu termasuk … || sensor || aktuator || pustaka
+g1: Lampu yang dinyalakan program termasuk … || aktuator || sensor || lisensi
+g1: Otak yang menjalankan program pada alat adalah … || mikrokontroler || kabel || baterai
+g1: Alat yang bertukar data lewat internet disebut … || IoT || SMS || PDF
+g1: Sensor cahaya mengubah terang menjadi … || angka || suara || air
+g2: Aturan: nyala di bawah 40%, mati di atas 90%. Air 30%, pompa … || menyala || mati || rusak
+g2: Aturan sama, air 95%, pompa … || mati || menyala || berkedip
+g2: Aturan sama, air 60% dan pompa sedang mati, pompa … || tetap mati || menyala || berkedip
+g2: Kipas menyala di atas 30°C. Suhu 28°C, kipas … || mati || menyala || berputar mundur
+g2: Dua batas dipakai agar alat … || tidak berkedip-kedip || lebih mahal || lebih berat
+g3: Nilai suhu −200°C di kelas berarti sensor … || rusak || benar || lapar
+g3: Ketika internet putus, alat pompa harus … || tetap menjalankan aturan aman || terus menyala || menghapus program
+g3: Listrik alat dekat air dipasang oleh … || orang yang terlatih || siapa saja || murid sendirian
+g3: 200 liter menjadi 50 liter berarti turun … || 75% || 25% || 50%
+g3: Kamera pada alat memerlukan … || izin dan pemberitahuan || kerahasiaan || kata sandi umum
+info: Perangkat Cerdas || 👁️:Sensor:membaca ;; 🧠:Program:memutuskan ;; 💪:Aktuator:bertindak ;; 🛟:Aman:saat gagal || Baca, putuskan, bertindak
+flow: Mengendalikan Pompa || io:Input: tinggi air dari sensor ;; p:Periksa apakah nilainya masuk akal ;; d:Apakah nilainya antara 0% dan 100%?|Matikan pompa dan kirim peringatan ;; p:Nyalakan jika di bawah 40%, matikan jika di atas 90% ;; p:Catat data dan tunggu pembacaan berikutnya ;; io:Output: pompa yang terkendali

@@ -1,0 +1,84 @@
+## 1
+C Tumpukan Piring di Kantin | Petugas menumpuk empat piring setelah mencucinya. Urutan menaruhnya ditulis pada tabel berikut. Piring selalu diambil dari atas ketika ada murid yang memerlukannya. | Urutan menaruh;Warna piring / 1;merah / 2;biru / 3;hijau / 4;kuning
+P Piring yang diambil pertama adalah … || kuning || merah || biru || hijau || Berada paling atas.
+K Pernyataan yang benar adalah … || *Piring merah diambil paling akhir || *Piring terakhir ditaruh diambil paling awal || *Setelah kuning, piring berikutnya hijau || Piring merah diambil paling awal || Urutan mengambil sama dengan urutan menaruh || Inilah aturan tumpukan.
+C Antrean di Loket | Empat orang datang ke loket dengan waktu berbeda seperti pada tabel berikut. Loket melayani menurut urutan datang, kecuali ada keadaan darurat. Petugas mencatatnya dengan teliti. | Nama;Waktu datang;Keadaan / Ali;08.00;biasa / Bunga;08.03;biasa / Candra;08.05;darurat / Dewi;08.07;biasa
+P Orang yang dilayani lebih dahulu karena darurat adalah … || Candra || Ali || Bunga || Dewi || Keadaannya darurat.
+G Tentukan Benar atau Salah. || Tanpa keadaan darurat, Ali dilayani pertama =B ;; Dewi dilayani sebelum Bunga =S || Bunga datang lebih dahulu.
+## 2
+C Tiga Jalan ke Pasar | Dari rumah ke pasar ada tiga jalan. Waktu setiap bagian jalan ditulis pada tabel berikut. Ibu selalu memilih jalan yang paling sedikit beloknya. Semua waktu ditulis dalam menit. | Jalan;Waktu bagian 1;Waktu bagian 2;Waktu bagian 3 / Besar;20;0;0 / Sawah;6;7;0 / Sungai;5;4;8
+P Jalan tercepat adalah … || Sawah || Besar || Sungai || semuanya sama || 6 + 7 = 13 menit.
+K Pernyataan yang benar adalah … || *Jalan paling sedikit belok belum tentu tercepat || *Jalan Sungai memerlukan 17 menit || *Jumlahkan semua bagian untuk membandingkan || Jalan Besar tercepat || Jalan Sawah memerlukan 20 menit || Jalan Besar 20 menit.
+C Silsilah Keluarga | Nenek memiliki dua anak. Hubungan keluarganya ditulis pada tabel berikut. Murid diminta menggambarnya sebagai cabang mulai dari nenek. Kakek tidak ditulis pada daftar itu. | Orang;Anaknya / Nenek;Paman, Ibu / Paman;Sita / Ibu;Adi, Bela
+P Banyak cucu nenek adalah … || 3 || 2 || 5 || 1 || Sita, Adi, dan Bela.
+G Tentukan Benar atau Salah. || Gambarnya bercabang dari satu titik =B ;; Adi adalah anak Paman =S || Adi anak Ibu.
+## 3
+C Resep yang Dipakai Berulang | Juru masak menulis resep sambal sekali, lalu memakainya untuk tiga masakan seperti pada tabel berikut. Temannya menulis ulang resep itu di setiap masakan. | Masakan;Memakai resep / Ikan bakar;sambal / Tempe goreng;sambal / Nasi campur;sambal
+P Jika takaran cabai diubah, juru masak yang menulis resep sekali harus mengubah … tempat. || 1 || 3 || 2 || 6 || Resepnya hanya ada satu.
+K Pernyataan yang benar adalah … || *Menulis sekali memudahkan perubahan || *Menulis ulang menambah kemungkinan keliru || *Resep yang sama dapat dipakai berkali-kali || Setiap masakan memerlukan resep sambal baru || Mengulang selalu lebih baik || Mirip fungsi dalam program.
+C Membuat Sendiri atau Memakai yang Ada | Tim memerlukan tiga hal untuk pameran. Pilihannya ditulis pada tabel berikut beserta waktu yang diperlukan. Mereka hanya memiliki empat hari. Semua pekerjaan dilakukan bergantian. | Keperluan;Membuat sendiri;Memakai yang ada / Meja;3 hari;meminjam 1 jam / Poster isi pameran;1 hari;tidak ada / Pengeras suara;10 hari;meminjam 1 jam
+P Keperluan yang harus dibuat sendiri adalah … || poster isi pameran || meja || pengeras suara || semuanya || Tidak tersedia di tempat lain.
+G Tentukan Benar atau Salah. || Meminjam memerlukan izin pemiliknya =B ;; Membuat pengeras suara sendiri cukup dalam empat hari =S || Diperlukan sepuluh hari.
+## 4
+C Catatan yang Sulit Dibaca | Dua murid mencatat hasil percobaan yang sama. Sebulan kemudian gurunya meminta mereka menjelaskan catatan itu. Contohnya ditulis pada tabel berikut. Hanya satu yang langsung dipahami. | Murid;Catatan / Eko;“a=3, b=7, hasil 21” / Fani;“panjang 3 cm, lebar 7 cm, luas 21 cm²”
+P Catatan yang lebih mudah dipahami adalah milik … || Fani || Eko || keduanya sama || tidak ada || Nama dan satuannya jelas.
+K Kebiasaan mencatat yang baik adalah … || *memakai nama yang menjelaskan isinya || *menulis satuan || *mencatat tanggal || memakai huruf acak || menghapus catatan lama || Orang lain juga harus dapat membacanya.
+C Menyimpan Beberapa Versi | Rara menyimpan laporannya setiap hari dengan nama berbeda seperti pada tabel berikut. Pada hari keempat ia tidak sengaja menghapus satu bab. Laporannya harus dikumpulkan sore itu. | Hari;Nama berkas;Isi / 1;laporan-1;bab 1 / 2;laporan-2;bab 1 dan 2 / 3;laporan-3;bab 1, 2, dan 3 / 4;laporan-4;bab 1 dan 3
+P Berkas yang dapat memulihkan bab 2 adalah … || laporan-3 || laporan-1 || laporan-4 || tidak ada || Memuat bab 1 sampai 3.
+G Tentukan Benar atau Salah. || Menyimpan versi membantu memulihkan kesalahan =B ;; Rara harus menulis ulang semuanya =S || Versi hari ketiga masih ada.
+## 5
+C Nomor Rumah yang Sama | Tukang pos membawa empat surat. Alamatnya ditulis pada tabel berikut. Dua rumah memakai nomor yang sama sehingga surat sering tertukar. Warga mulai mengeluh kepada ketua RT. | Rumah;Nomor / Pak Hadi;12 / Bu Ina;15 / Pak Joko;12 / Bu Kiki;18
+P Rumah yang suratnya sering tertukar adalah milik … || Pak Hadi dan Pak Joko || Bu Ina dan Bu Kiki || Pak Hadi dan Bu Ina || semua orang || Keduanya bernomor 12.
+K Jalan keluar yang tepat adalah … || *memberi nomor berbeda || *membuat petugas yang membagikan nomor || *mencatat nomor yang sudah dipakai || menghapus semua nomor || mengirim surat dua kali || Mirip pembagian alamat pada jaringan.
+C Layanan yang Kadang Mati | Tiga layanan berbagi berkas dicatat lama matinya dalam setahun seperti pada tabel berikut (data contoh). Sekolah memilih layanan untuk ujian daring. Ujian berlangsung lima hari. | Layanan;Mati dalam setahun (jam) / Awan A;9 / Awan B;90 / Awan C;30
+P Layanan yang paling dapat diandalkan adalah … || Awan A || Awan B || Awan C || semuanya sama || Paling singkat matinya.
+G Tentukan Benar atau Salah. || Tidak ada layanan yang selalu hidup sehingga perlu cadangan =B ;; Awan B lebih andal daripada Awan C =S || Awan B mati lebih lama.
+## 6
+C Lampu yang Menyala Sendiri | Lampu taman sekolah menyala menurut terang di sekitarnya. Catatannya ditulis pada tabel berikut. Murid menebak aturan yang dipakai alat itu. Terang diukur dengan angka 0 sampai 1.000. | Waktu;Terang;Lampu / 12.00;900;mati / 17.30;300;mati / 18.15;80;menyala / 22.00;5;menyala
+P Aturan yang sesuai adalah lampu menyala jika terang … || di bawah 100 || di atas 100 || tepat 300 || di atas 900 || Menyala pada 80 dan 5.
+K Pernyataan yang benar adalah … || *Alat membaca terang sebelum menyalakan lampu || *Pada pukul 12.00 lampu tidak diperlukan || *Aturan dapat ditulis “jika … maka …” || Lampu menyala paling terang pada siang hari || Alat tidak memerlukan pengukuran || Terang diukur oleh sensor.
+C Air di Ember | Adik mengisi ember dan harus menutup keran sebelum meluap. Tinggi air dicatat setiap menit pada tabel berikut. Ember setinggi 30 cm. Aliran air dari keran selalu tetap selama pengisian. | Menit;Tinggi air (cm) / 1;8 / 2;16 / 3;24 / 4;…
+P Jika keran tidak ditutup, pada menit ke-4 air … || meluap || setinggi 24 cm || berkurang || setinggi 28 cm || 32 cm melebihi 30 cm.
+G Tentukan Benar atau Salah. || Keran sebaiknya ditutup sebelum menit ke-4 =B ;; Tinggi air bertambah 6 cm setiap menit =S || Bertambah 8 cm.
+## 7
+C Dua Pintu, Satu Rumah | Rumah Pak Lutfi memiliki beberapa pelindung seperti pada tabel berikut. Minggu lalu kunci pagarnya rusak, tetapi pencuri tetap tidak dapat masuk. Polisi memuji caranya. | Pelindung;Keadaan / Pagar;rusak / Pintu depan;terkunci / Lampu teras;menyala / Tetangga;menjaga
+P Pencuri gagal masuk karena … || masih ada pelindung lain || pagarnya rusak || rumahnya kosong || lampunya mati || Perlindungannya berlapis.
+K Pernyataan yang benar adalah … || *Satu pelindung dapat gagal || *Beberapa lapis lebih aman || *Pagar tetap harus diperbaiki || Satu kunci selalu cukup || Tetangga tidak berguna || Prinsip ini berlaku juga di jaringan.
+C Pesan Berkode | Dua sahabat mengirim pesan dengan menggeser setiap huruf satu langkah: A menjadi B, B menjadi C, dan seterusnya. Contohnya ditulis pada tabel berikut. Satu pesan belum selesai. | Pesan asli;Pesan berkode / IKAN;JLBO / BUKU;CVLV / PALA;…
+P Pesan berkode untuk PALA adalah … || QBMB || PALA || OZKZ || QALA || P→Q, A→B, L→M, A→B.
+G Tentukan Benar atau Salah. || Penerima perlu mengetahui aturan gesernya =B ;; Orang yang mengetahui aturannya tidak dapat membaca pesan =S || Aturan itu berperan sebagai kunci.
+## 8
+C Foto di Grup Kelas | Empat unggahan muncul di grup kelas. Izinnya dicatat pada tabel berikut. Ketua kelas diminta menentukan unggahan yang harus dihapus. Grup itu berisi murid dan wali kelas. | Unggahan;Izin orang di foto / Foto bersama saat upacara;semua setuju / Foto teman menangis;tidak ada / Foto pemandangan;tidak ada orang / Foto pemenang lomba;pemenang setuju
+P Unggahan yang harus dihapus adalah … || foto teman menangis || foto bersama || foto pemandangan || foto pemenang lomba || Diunggah tanpa izin dan mempermalukan.
+K Sikap yang tepat adalah … || *meminta izin sebelum mengunggah || *meminta maaf jika keliru || *menghapus unggahan yang merugikan orang || menambah ejekan || menyebarkan ke grup lain || Ada orang di balik foto.
+C Kritik atau Hinaan | Empat kalimat ditulis murid di papan saran seperti pada tabel berikut. Guru meminta mereka memilih kalimat yang membantu perbaikan. Papan itu dibaca oleh kepala sekolah. | Kode;Kalimat / A;“Toilet lantai dua bocor sejak Senin, mohon diperbaiki.” / B;“Petugasnya bodoh!” / C;“Usul: tambah tempat sampah di lapangan.” / D;“Si Dodi jelek.”
+P Kalimat yang memuat fakta dan permintaan perbaikan adalah … || A || B || D || tidak ada || Menyebut tempat, waktu, dan permintaan.
+G Tentukan Benar atau Salah. || Kalimat C berisi usul yang membangun =B ;; Kalimat D termasuk kritik terhadap layanan =S || Kalimat itu menghina orang.
+## 9
+C Harga Akhir | Tiga toko daring menjual buku yang sama. Harga dan ongkos kirimnya ditulis pada tabel berikut. Murid ingin membayar semurah mungkin. Mutu dan lama pengirimannya sama. | Toko;Harga (Rp);Ongkos kirim (Rp) / A;45.000;20.000 / B;55.000;5.000 / C;50.000;12.000
+P Toko dengan harga akhir termurah adalah … || B || A || C || semuanya sama || 55.000 + 5.000 = 60.000.
+K Pernyataan yang benar adalah … || *Harga barang termurah belum tentu harga akhirnya termurah || *Harga akhir toko A Rp65.000 || *Ongkos kirim harus dihitung || Toko A paling murah || Ongkos kirim tidak penting || Toko C Rp62.000.
+C Uang Dititipkan Dahulu | Dua cara membeli barang daring dibandingkan pada tabel berikut. Barang yang dipesan ternyata tidak pernah dikirim. Murid membandingkan akibatnya. Harga barangnya sama besar. | Cara;Uang disimpan oleh;Setelah barang tidak dikirim / Lewat aplikasi;aplikasi;uang kembali / Transfer langsung;penjual;uang hilang
+P Cara yang lebih aman adalah … || lewat aplikasi || transfer langsung || keduanya sama || tidak ada || Uang ditahan sampai barang diterima.
+G Tentukan Benar atau Salah. || Tawaran bayar di luar aplikasi perlu dicurigai =B ;; Transfer langsung selalu melindungi pembeli =S || Uangnya langsung diterima penjual.
+## 10
+C Memilih Ketua Kelas | Kelas berisi 32 murid memilih ketua. Hasil pemungutan suaranya ditulis pada tabel berikut. Setelah dihitung, muncul masalah pada jumlahnya. Setiap murid seharusnya memilih satu kali. | Calon;Suara / Nadia;18 / Omar;17 / Tidak sah;1
+P Jumlah suara yang masuk adalah … || 36 || 32 || 35 || 18 || 18 + 17 + 1.
+K Kesimpulan yang tepat adalah … || *jumlah suara melebihi jumlah murid || *pemungutan suara perlu diperiksa || *setiap orang seharusnya memilih sekali || Nadia pasti menang dengan sah || hasilnya tidak perlu diperiksa || Kelebihan empat suara.
+C Berita dari Dua Sumber | Dua sumber memberitakan rencana taman baru. Isinya ditulis pada tabel berikut. Murid ingin memahami keadaan secara lengkap sebelum berpendapat. Keduanya media tepercaya. | Sumber;Isi / 1;taman menambah tempat bermain anak / 2;pembangunan taman menggusur 12 pedagang
+P Cara terbaik memahami rencana itu adalah … || membaca kedua sumber || membaca sumber 1 saja || membaca sumber 2 saja || tidak membaca apa pun || Masing-masing memuat hal yang berbeda.
+G Tentukan Benar atau Salah. || Dua sumber dapat sama-sama benar =B ;; Mendengar satu pihak sudah cukup =S || Keduanya menekankan sisi berbeda.
+## 11
+C Menebak Jumlah Pembeli | Penjual es mencatat suhu dan jumlah pembeli selama empat hari pada tabel berikut. Besok suhunya diperkirakan 33 °C. Ia harus menyiapkan es batu malam ini agar tidak kehabisan. | Suhu (°C);Pembeli / 29;40 / 30;50 / 31;60 / 32;70
+P Perkiraan pembeli besok adalah … || 80 || 70 || 75 || 103 || Setiap satu derajat bertambah 10.
+K Pernyataan yang benar adalah … || *Ada pola antara suhu dan pembeli || *Perkiraan dapat meleset || *Hujan dapat mengubah jumlah pembeli || Perkiraan pasti tepat || Suhu tidak berhubungan dengan pembeli || Pola membantu menyiapkan es.
+C Banyak Sekali Data | Sebuah kantor memiliki tiga kumpulan data seperti pada tabel berikut. Petugas mempertimbangkan apakah datanya dapat dibaca dengan tangan. Waktunya hanya satu hari kerja. | Kumpulan data;Banyak baris / Daftar tamu hari ini;25 / Nilai satu sekolah;8.000 / Catatan perjalanan kapal;4.000.000
+P Data yang paling memerlukan bantuan program adalah … || catatan perjalanan kapal || daftar tamu || nilai satu kelas || semuanya sama || Empat juta baris.
+G Tentukan Benar atau Salah. || Data yang banyak perlu dikelompokkan agar mudah dipahami =B ;; Empat juta baris dapat dibaca satu per satu dalam satu jam =S || Terlalu banyak untuk dibaca manusia.
+## 12
+C Gim untuk Siapa | Tim membuat gim berhitung untuk anak kelas 1 SD. Hasil uji dengan lima anak ditulis pada tabel berikut. Mereka ingin memperbaikinya sebelum dibagikan. Anak-anak itu mencobanya sendiri. | Kesulitan;Banyak anak / Hurufnya terlalu kecil;4 / Tidak mengerti petunjuk tertulis;3 / Musiknya terlalu keras;1
+P Perbaikan yang paling diperlukan adalah … || memperbesar huruf || menambah musik || memperkecil gambar || menambah tulisan || Dialami empat anak.
+K Perbaikan lain yang tepat adalah … || *petunjuk dengan suara atau gambar || *tombol mengecilkan musik || *menguji lagi bersama anak || petunjuk satu halaman penuh || membiarkan apa adanya || Anak kelas 1 baru belajar membaca.
+C Izin Memakai Lagu | Tim memerlukan musik untuk videonya. Tiga pilihan ditulis pada tabel berikut. Video akan dibagikan kepada umum. Guru mengingatkan bahwa karya orang lain memiliki pemilik. | Pilihan;Izin / Lagu terkenal;tidak ada / Musik berlisensi terbuka;boleh dengan menyebut pembuatnya / Musik buatan teman;teman mengizinkan
+P Pilihan yang tidak boleh dipakai adalah … || lagu terkenal || musik berlisensi terbuka || musik buatan teman || semuanya || Tidak memiliki izin.
+G Tentukan Benar atau Salah. || Pembuat musik perlu disebutkan =B ;; Lisensi terbuka berarti boleh mengaku sebagai pembuatnya =S || Atribusi tetap diperlukan.

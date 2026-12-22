@@ -1,0 +1,255 @@
+## 7
+meta: sem=2 | el=2 | emoji=🛡️ | model=PBL | mode=read | tp=F.2.1
+title: Keamanan Jaringan Lanjut
+desc: Menerapkan enkripsi, tembok api, VPN, dan pembagian jaringan pada sambungan kabel maupun nirkabel.
+tt: Kasus – Wi-Fi gratis di samping pelabuhan
+mt: Dua Wi-Fi Bernama Sama
+text: Di ruang tunggu pelabuhan muncul dua jaringan bernama “Pelabuhan-Gratis”. Rizal memilih yang sinyalnya lebih kuat, lalu membuka situs belanjanya. Malam itu akunnya dibobol. Salah satu jaringan ternyata milik penipu.¶Jaringan tiruan seperti itu disebut kembaran jahat. Pemiliknya berdiri di antara korban dan internet, lalu mencoba membaca data yang lewat. Pelindung pertama adalah [[enkripsi]], yaitu mengacak data sehingga hanya pemilik kunci yang dapat membacanya. Situs beralamat https memakai enkripsi antara peramban dan peladen.¶Gembok pada peramban bukan jaminan segalanya. Situs palsu pun dapat memakai https. Yang aman hanya jalannya, belum tentu orang di ujungnya. Karena itu ejaan alamat tetap harus diperiksa.¶Di sekolah, perlindungan dibuat berlapis. [[Tembok api]] menyaring lalu lintas yang masuk dan keluar. Jaringan tamu dipisahkan dari jaringan data nilai. Pemisahan ini disebut [[segmentasi]]. Wi-Fi memakai pengamanan WPA2 atau WPA3 dengan kata sandi panjang.¶Lapisan terakhir adalah kebiasaan: memperbarui perangkat, mematikan sambung otomatis, dan memakai jaringan seluler untuk urusan uang. Tidak ada satu lapis pun yang sempurna, tetapi bersama-sama mereka kuat.
+focus: Enkripsi = pengacakan data sehingga hanya pemilik kunci yang dapat membacanya ;; Tembok api = penyaring lalu lintas jaringan berdasarkan aturan ;; Segmentasi = pemisahan jaringan menjadi beberapa bagian agar gangguan tidak menyebar
+fex: Alamat situs berawalan https ;; Aturan yang menolak sambungan tidak dikenal ;; Wi-Fi tamu terpisah dari data nilai
+quiz: Situs memakai https. Artinya … || data dalam perjalanan terenkripsi || pemiliknya pasti jujur || barangnya pasti asli || situs tidak dapat dibobol || Yang diamankan adalah jalurnya.
+quiz: Jaringan tamu dipisahkan dari jaringan data nilai agar … || gangguan dari tamu tidak menjangkau data nilai || tamu tidak mendapat internet || kabelnya lebih pendek || router tidak menyala || Itulah segmentasi.
+quiz: Tindakan paling aman untuk urusan perbankan di ruang tunggu adalah … || memakai jaringan seluler sendiri || memilih Wi-Fi terkuat || memakai Wi-Fi tanpa kata sandi || meminjam ponsel orang || Tidak melewati jaringan orang lain.
+quiz: Tugas tembok api adalah … || menyaring lalu lintas berdasarkan aturan || memadamkan api || mempercepat pencetak || menyimpan foto || Sambungan yang tidak sesuai ditolak.
+quiz: Pembaruan perangkat penting karena … || menutup celah keamanan || mengubah warna || menghapus kata sandi || menambah iklan || Celah lama sudah diketahui penyerang.
+task: Periksa pengaturan Wi-Fi rumah: jenis pengamanan, panjang kata sandi, dan nama jaringannya. Tulis satu perbaikan tanpa menuliskan kata sandinya.
+disc: Sekolah menyaring situs tertentu di jaringannya. Apa batas yang wajar antara melindungi murid dan membatasi pengetahuan?
+pem: Ada dua Wi-Fi bernama sama. Bagaimana kamu tahu mana yang asli? || Dua sinyal Wi-Fi dengan nama sama || sky(#eaf0ff,#ffffff) + ground(180,#cdd6ea) + txt(90,150,"📶",56) + txt(310,150,"📶",56) + person(200,197,.9,#2563c9) + txt(90,178,"Pelabuhan-Gratis",12,#14306e) + txt(310,178,"Pelabuhan-Gratis",12,#b91c1c) + txt(200,40,"yang mana yang asli?",20,#14306e) + txt(200,67,"🔒 https ≠ pasti jujur",14,#1d4ed8) + txt(200,221,"enkripsi · tembok api · segmentasi",13,#14306e)
+lead: Keamanan jaringan seperti rumah: pintu, pagar, dan kebiasaan mengunci harus bekerja bersama.
+sec: Enkripsi || Kunci simetris memakai satu kunci yang sama. Kunci asimetris memakai kunci publik dan kunci pribadi. || data + kunci → sandi
+sec: Mengamankan Wi-Fi || Pakai WPA2 atau WPA3, kata sandi panjang, dan ganti kata sandi bawaan router. || jangan pernah memakai jaringan terbuka untuk data penting
+sec: Tembok api dan segmentasi || Izinkan yang diperlukan, tolak yang lain, dan pisahkan tamu, murid, serta data penting. || tamu ≠ murid ≠ data nilai
+sec: VPN || VPN membuat jalur terenkripsi menuju jaringan lain. Pilih penyedia tepercaya karena ia dapat melihat lalu lintasmu. || perangkat → jalur terenkripsi → tujuan
+sec: Berlapis || Gabungkan pembaruan, cadangan, hak akses, dan pelatihan. || jika satu lapis gagal, lapis lain menahan
+lkpd: Merancang Jaringan Aman || 80 menit || Rancang jaringan sekolah untuk tamu, murid, guru, dan data nilai. Tentukan aturan akses dan pengamanannya. ;; Tabel aturan: || Aturan akses || Kelompok;Boleh mengakses;Tidak boleh mengakses;Pengamanan / Tamu;…;…;… / Murid;…;…;… / Guru;…;…;… / Peladen nilai;…;…;…
+proj: Audit Jaringan Sekolah || Kelompok (3–4 orang) || Seberapa berlapis perlindungan jaringan sekolah kita? || Laporan audit dengan izin operator dan tiga usul perbaikan. || Minta izin tertulis. ;; Data jenis pengamanan bersama operator. ;; Bandingkan dengan daftar periksa. ;; Tulis risiko dan prioritasnya. ;; Serahkan laporan secara tertutup. || “Memeriksa dengan izin, melapor dengan santun.”
+game: Duel Penjaga Jaringan || 🛡️ || duel || Adu cepat memilih lapisan perlindungan yang tepat. || Enkripsi dan Wi-Fi ;; Aturan akses ;; Mengenali serangan
+g1: Data yang diacak dengan kunci disebut … || terenkripsi || terkompresi || tercetak
+g1: Pengamanan Wi-Fi terbaru di antara pilihan ini adalah … || WPA3 || WEP || tanpa pengamanan
+g1: Kunci yang boleh dibagikan pada enkripsi asimetris adalah kunci … || publik || pribadi || rumah
+g1: Alamat yang mengenkripsi perjalanan data berawalan … || https || http || ftp
+g1: Kata sandi bawaan router sebaiknya … || diganti || dibiarkan || ditempel di dinding
+g2: Tamu yang memerlukan internet diberi akses ke … || jaringan tamu || peladen nilai || semua komputer
+g2: Prinsip aturan tembok api yang aman adalah … || izinkan yang perlu, tolak yang lain || izinkan semua || tolak internet selamanya
+g2: Hak mengubah nilai diberikan kepada … || guru yang berwenang || semua murid || tamu
+g2: Memisahkan jaringan disebut … || segmentasi || kompilasi || animasi
+g2: Akun pegawai yang sudah pindah sebaiknya … || dinonaktifkan || dipakai bersama || dibiarkan
+g3: Wi-Fi tiruan bernama sama disebut … || kembaran jahat || kuda laut || cermin baik
+g3: Program yang mengunci berkas dan meminta tebusan disebut … || ransomware || spreadsheet || firmware
+g3: Perlindungan terbaik dari kehilangan akibat tebusan adalah … || cadangan terpisah || membayar cepat || mematikan layar
+g3: Lampiran dari pengirim asing sebaiknya … || tidak dibuka || dibuka di komputer sekolah || diteruskan
+g3: Memeriksa jaringan orang lain tanpa izin adalah … || pelanggaran hukum || latihan yang baik || tugas sekolah
+info: Berlapis-lapis || 🔒:Enkripsi:data diacak ;; 🧱:Tembok api:menyaring ;; 🚧:Segmentasi:dipisahkan ;; 🔄:Pembaruan:tutup celah || Tidak bergantung pada satu lapis
+flow: Memilih Jaringan yang Aman || io:Input: tempat umum dengan Wi-Fi ;; p:Tanyakan nama jaringan resmi kepada petugas ;; d:Apakah urusannya menyangkut uang atau data pribadi?|Pakai Wi-Fi resmi dan periksa https ;; p:Pakai jaringan seluler sendiri ;; p:Putuskan sambungan setelah selesai ;; io:Output: data yang lebih aman
+## 8
+meta: sem=2 | el=2 | emoji=⚖️ | model=Inquiry | mode=read | tp=F.2.2
+title: Hukum Digital: UU ITE dan UU PDP
+desc: Memahami hak, kewajiban, dan batas hukum dalam kegiatan digital di Indonesia.
+tt: Kasus – foto teman yang diunggah
+mt: Hanya Bercanda, Katanya
+text: Beni mengunggah foto temannya yang sedang tidur di kelas, lengkap dengan nama, alamat rumah, dan ejekan. “Hanya bercanda,” katanya. Dalam dua jam unggahan itu dilihat 1.500 orang. Temannya tidak berani masuk sekolah selama seminggu.¶Ruang digital memiliki hukum. Undang-Undang Informasi dan Transaksi Elektronik atau UU ITE mengatur informasi dan transaksi elektronik. Perubahan keduanya adalah UU Nomor 1 Tahun 2024. Undang-Undang Nomor 27 Tahun 2022 tentang [[Pelindungan Data Pribadi]] atau UU PDP mengatur data tentang orang. Aturan pelaksananya terbit melalui PP Nomor 33 Tahun 2026.¶UU PDP membedakan dua jenis data. Data [[umum]] misalnya nama lengkap, jenis kelamin, dan agama. Data [[spesifik]] misalnya data kesehatan, biometrik, keuangan pribadi, dan data anak. Data spesifik memerlukan pelindungan lebih karena akibat kebocorannya lebih berat.¶Pemilik data berhak mengetahui tujuan pemakaian datanya, memperbaikinya, dan menarik persetujuan. Pengelola data wajib menjaga dan memberi tahu jika terjadi kebocoran, paling lambat 3 × 24 jam.¶Hukum juga melindungi kritik. Pada April 2025 Mahkamah Konstitusi menegaskan bahwa pasal pencemaran nama baik dalam UU ITE melindungi orang perseorangan, bukan lembaga pemerintah atau perusahaan. Kritik disertai fakta berbeda dengan hinaan terhadap seseorang.
+focus: Pelindungan Data Pribadi = upaya hukum menjaga data tentang seseorang beserta haknya ;; Data umum = data pribadi seperti nama lengkap, jenis kelamin, dan agama ;; Data spesifik = data pribadi yang lebih peka seperti kesehatan, biometrik, keuangan, dan data anak
+fex: Hak meminta datanya diperbaiki ;; Nama lengkap dan status perkawinan ;; Rekam medis dan sidik jari
+quiz: Data kesehatan murid termasuk data … || pribadi yang bersifat spesifik || pribadi yang bersifat umum || terbuka || cuaca || Memerlukan pelindungan lebih.
+quiz: Undang-undang tentang pelindungan data pribadi adalah … || UU Nomor 27 Tahun 2022 || UU Nomor 26 Tahun 2007 || UU Nomor 11 Tahun 1945 || UU Nomor 1 Tahun 1990 || Disingkat UU PDP.
+quiz: Kesalahan Beni yang utama adalah … || menyebarkan data dan ejekan tentang orang lain tanpa izin || mengambil foto pemandangan || memakai internet || terlambat mengunggah || Merugikan dan melanggar hak temannya.
+quiz: Kritik yang bertanggung jawab ditandai dengan … || fakta dan usul tentang kebijakan || ejekan tentang tubuh seseorang || alamat rumah sasaran || ancaman || Membahas tindakan, bukan merendahkan orang.
+quiz: Jika data pelanggan bocor, pengelolanya wajib … || memberi tahu pemilik data paling lambat 3 × 24 jam || menyembunyikannya || menunggu setahun || menyalahkan pelanggan || Diatur dalam UU PDP.
+task: Baca kebijakan privasi satu aplikasi. Tulis tiga data yang dikumpulkan, tujuannya, dan cara menghapus akun.
+disc: Temanmu ingin mengkritik kantin di media sosial. Bagaimana menulisnya agar tetap jujur, sopan, dan berguna?
+pem: “Hanya bercanda.” Apakah kalimat itu menghapus akibat dari sebuah unggahan? || Timbangan dengan ponsel dan orang || sky(#fdf3f3,#ffffff) + ground(178,#e4d1d1) + txt(200,155,"⚖️",70) + txt(85,160,"📱",44) + person(325,197,.85,#e0405a) + txt(200,40,"hanya bercanda?",20,#14306e) + txt(85,95,"1.500 orang",15,#b91c1c) + txt(200,85,"dalam dua jam",14,#7c2d12) + txt(200,221,"hak · izin · akibat",14,#7c2d12)
+lead: Hukum digital melindungi orang di balik layar, termasuk dirimu.
+sec: UU ITE || Mengakui dokumen dan tanda tangan elektronik, serta melarang perbuatan seperti penipuan, akses tanpa izin, dan pencemaran nama baik. || UU 11/2008, diubah terakhir dengan UU 1/2024
+sec: UU PDP || Mengatur jenis data, hak pemilik data, dan kewajiban pengelola data. || UU 27/2022 dan PP 33/2026
+sec: Kritik dan pencemaran || Kritik membahas kebijakan atau layanan dengan fakta. Pencemaran menyerang kehormatan seseorang. || fakta + usul ≠ hinaan
+sec: Jika menjadi korban || Simpan bukti, minta penghapusan, ceritakan kepada orang dewasa tepercaya, lalu laporkan. || bukti → bantuan → laporan
+lkpd: Sidang Kasus Digital || 80 menit || Baca empat kasus. Tentukan data yang terlibat, hak yang dilanggar, dan penyelesaian yang adil. ;; Tabel kasus: || Meja sidang || Kasus;Jenis data;Hak yang dilanggar;Penyelesaian / Foto teman diunggah;…;…;… / Daftar nilai disebar;…;…;… / Akun orang dibuka;…;…;… / Ulasan jujur tentang toko;…;…;…
+proj: Piagam Digital Sekolah || Kelompok (4–5 orang) || Aturan apa yang membuat warga sekolah aman dan tetap bebas berpendapat? || Piagam satu halaman beserta contoh kasus dan jalur bantuan. || Kumpulkan masalah digital di sekolah. ;; Baca aturan hukum dari sumber resmi. ;; Susun lima janji bersama. ;; Uji dengan tiga kasus. ;; Sahkan bersama OSIS dan guru. || “Bebas berpendapat, tetap menghormati.”
+game: Roket Hukum Digital || ⚖️ || rocket || Luncurkan roket dengan mengenali hak, data, dan batas yang tepat. || Jenis data ;; Hak dan kewajiban ;; Kritik atau pelanggaran
+g1: Sidik jari termasuk data … || spesifik || umum || terbuka
+g1: Nama lengkap termasuk data … || umum || spesifik || rahasia dagang
+g1: Rekam medis termasuk data … || spesifik || umum || cuaca
+g1: Data anak termasuk data … || spesifik || umum || iklan
+g1: Suhu udara kota termasuk … || bukan data pribadi || data spesifik || data umum seseorang
+g2: Meminta data yang keliru dibetulkan adalah … || hak pemilik data || pelanggaran || kewajiban tetangga
+g2: Menjaga data pelanggan adalah kewajiban … || pengelola data || pelanggan lain || pembuat ponsel
+g2: Persetujuan pemakaian data dapat … || ditarik kembali || dijual || dipaksakan
+g2: Mengunggah foto teman harus dengan … || izinnya || musik || filter
+g2: Kebocoran data harus diberitahukan paling lambat … || 3 × 24 jam || 3 bulan || 1 tahun
+g3: “Antrean kantin lama, saya usul dua kasir” termasuk … || kritik || pencemaran || peretasan
+g3: Membuka akun teman tanpa izin termasuk … || pelanggaran || kritik || bantuan
+g3: Menyebarkan alamat rumah seseorang untuk mengancamnya termasuk … || pelanggaran || ulasan || berita cuaca
+g3: Ulasan “barang datang terlambat 5 hari” dengan bukti termasuk … || ulasan jujur || ancaman || akses ilegal
+g3: Menjadi korban perundungan daring, langkah pertama … || menyimpan bukti || membalas ejekan || menghapus akun tanpa bercerita
+info: Hukum Digital || 📜:UU ITE:informasi dan transaksi ;; 🔏:UU PDP:data pribadi ;; 🗣️:Kritik:fakta dan usul ;; 🆘:Korban:bukti dan bantuan || Ada orang di balik layar
+flow: Sebelum Mengunggah || io:Input: foto atau tulisan tentang orang lain ;; p:Periksa kebenaran dan data pribadinya ;; d:Apakah orang itu sudah memberi izin?|Jangan unggah atau samarkan identitasnya ;; p:Bayangkan akibatnya bagi orang itu ;; p:Tulis dengan sopan dan sebutkan fakta ;; io:Output: unggahan yang bertanggung jawab
+## 9
+meta: sem=2 | el=2 | emoji=🛒 | model=PBL | mode=read | tp=F.2.3
+title: Lokapasar, Bank Digital, dan Dompet Digital
+desc: Memakai layanan keuangan dan perdagangan digital dengan perhitungan dan keamanan yang baik.
+tt: Kasus – sepatu murah di luar lokapasar
+mt: Transfer Langsung Saja, Kak
+text: Mira menemukan sepatu seharga Rp180.000 di lokapasar, padahal di toko lain Rp450.000. Penjualnya menulis, “Transfer langsung saja, Kak, lebih murah Rp20.000.” Mira hampir menekan tombol kirim. Kakaknya bertanya, “Kalau barangnya tidak datang, siapa yang menahan uangmu?”¶[[Lokapasar]] mempertemukan penjual dan pembeli. Uang pembeli biasanya ditahan dahulu di [[rekening bersama]] dan baru diteruskan setelah barang diterima. Jika transfer dilakukan di luar aplikasi, perlindungan itu hilang.¶Bank digital menyimpan uang sebagai tabungan. Simpanan di bank dijamin Lembaga Penjamin Simpanan sampai Rp2 miliar per nasabah per bank dengan syarat tertentu. Dompet digital menyimpan saldo untuk pembayaran cepat, misalnya lewat kode QRIS. Keduanya harus berizin.¶Harga murah belum tentu murah. Hitung semuanya: harga, ongkos kirim, biaya layanan, dan potongan. Bayar nanti juga berarti utang. Belanja Rp300.000 dengan bunga 4% per bulan selama tiga bulan menambah biaya Rp36.000, belum termasuk denda.¶Kakak Mira memeriksa tiga hal: usia toko, isi [[ulasan]] yang disertai foto, dan izin layanan keuangannya. Mira akhirnya membeli di toko lain. Ia kehilangan potongan, tetapi tidak kehilangan uang.
+focus: Lokapasar = tempat daring yang mempertemukan banyak penjual dan pembeli ;; Rekening bersama = penahanan uang pembeli sampai barang diterima ;; Ulasan = penilaian pembeli tentang barang dan penjual
+fex: Aplikasi belanja dengan ribuan toko ;; Uang diteruskan setelah tombol “pesanan diterima” ditekan ;; Foto sepatu dari pembeli sebelumnya
+quiz: Alasan utama tidak mentransfer di luar lokapasar adalah … || uang tidak lagi ditahan sampai barang diterima || ongkosnya lebih murah || penjualnya lebih ramah || barangnya lebih ringan || Perlindungan pembeli hilang.
+quiz: Bunga 4% per bulan dari Rp300.000 selama tiga bulan adalah … || Rp36.000 || Rp12.000 || Rp4.000 || Rp360.000 || 3 × 12.000.
+quiz: Simpanan bank dijamin LPS paling banyak … || Rp2 miliar per nasabah per bank || Rp200 juta per hari || Rp20 miliar per kota || tanpa batas || Dengan syarat yang ditetapkan.
+quiz: Barang Rp120.000, ongkos kirim Rp15.000, potongan Rp20.000. Yang dibayar … || Rp115.000 || Rp155.000 || Rp105.000 || Rp100.000 || 120 + 15 − 20 ribu.
+quiz: Ulasan yang paling dapat dipercaya adalah … || rinci dan disertai foto barang || “bagus” sebanyak 100 kali dalam satu jam || ditulis penjualnya || kosong || Menunjukkan pengalaman nyata.
+task: Bandingkan harga akhir satu barang di tiga toko daring: harga, ongkos kirim, biaya layanan, dan potongan.
+disc: Fitur bayar nanti memudahkan ibu penjual kue membeli bahan. Kapan fitur itu membantu dan kapan menjerat?
+pem: Harga sepatu itu kurang dari separuh harga toko lain. Pertanyaan apa yang kamu ajukan sebelum membayar? || Ponsel dengan sepatu dan tanda harga || sky(#fff1f6,#ffffff) + ground(178,#ecd2de) + txt(200,165,"👟",60) + txt(95,155,"📱",50) + person(325,197,.85,#e0405a) + txt(200,40,"murah, atau jebakan?",20,#14306e) + txt(130,85,"450.000 → 180.000",15,#b91c1c) + txt(200,221,"hitung · periksa · tahan",13,#831843)
+lead: Kemudahan membayar harus diimbangi kebiasaan menghitung dan memeriksa.
+sec: Cara kerja lokapasar || Pembeli membayar, uang ditahan, barang dikirim, pembeli memeriksa, lalu uang diteruskan. || bayar → tahan → terima → teruskan
+sec: Bank dan dompet digital || Bank menyimpan dan menyalurkan dana. Dompet digital melayani pembayaran. Periksa izinnya di situs resmi OJK atau Bank Indonesia. || berizin dahulu, unduh kemudian
+sec: Menghitung harga akhir || Jumlahkan semua biaya dan kurangi potongan. || harga + ongkos + layanan − potongan
+sec: Bayar nanti || Hitung bunga dan dendanya. Batasi untuk kebutuhan yang mampu dilunasi. || pokok + bunga × bulan
+sec: Menjaga transaksi || Periksa nama penerima QRIS, jangan membagikan PIN dan OTP, serta aktifkan pemberitahuan. || cek nama → cek jumlah → bayar
+lkpd: Detektif Belanja || 80 menit || Periksa empat tawaran barang. Hitung harga akhir, temukan tanda bahaya, dan tentukan tawaran terbaik. ;; Tabel tawaran: || Pemeriksaan tawaran || Tawaran;Harga akhir;Tanda bahaya;Keputusan dan alasan / 1;…;…;… / 2;…;…;… / 3;…;…;… / 4;…;…;…
+proj: Toko Daring Kelas || Kelompok (4–5 orang) || Bagaimana menjual produk sekolah secara jujur dan aman? || Rancangan toko daring dengan foto, harga, hitungan biaya, dan kebijakan pembeli. || Pilih produk karya murid. ;; Hitung biaya, komisi, dan harga jual. ;; Tulis keterangan yang jujur. ;; Buat simulasi pesanan dan pengembalian. ;; Laporkan untung dan pelajarannya. || “Jujur dalam gambar, tepat dalam hitungan.”
+game: Roket Belanja Aman || 🛒 || rocket || Luncurkan roket dengan menghitung harga dan mengenali jebakan. || Menghitung biaya ;; Layanan keuangan ;; Tanda bahaya
+g1: Harga Rp80.000 dengan potongan 25% menjadi … || Rp60.000 || Rp55.000 || Rp20.000
+g1: Barang Rp50.000 dan ongkos Rp12.000, dibayar … || Rp62.000 || Rp38.000 || Rp50.000
+g1: Komisi 5% dari penjualan Rp200.000 adalah … || Rp10.000 || Rp5.000 || Rp100.000
+g1: Utang Rp500.000 dengan bunga 3% sebulan selama 2 bulan berbunga … || Rp30.000 || Rp15.000 || Rp60.000
+g1: Tiga barang Rp25.000 dengan gratis ongkos dibayar … || Rp75.000 || Rp28.000 || Rp50.000
+g2: Kode untuk pembayaran yang dipakai banyak layanan di Indonesia adalah … || QRIS || PDF || GPS
+g2: Lembaga yang mengawasi jasa keuangan adalah … || OJK || BMKG || KPU
+g2: Lembaga yang menjamin simpanan di bank adalah … || LPS || BPOM || BPS
+g2: Menahan uang sampai barang diterima adalah fungsi … || rekening bersama || papan ketik || galeri
+g2: Sebelum memasang aplikasi pinjaman, periksa … || izinnya || warna ikonnya || lagunya
+g3: “Transfer di luar aplikasi saja” adalah … || tanda bahaya || cara teraman || aturan resmi
+g3: Nama penerima QRIS berbeda dengan nama toko, sebaiknya … || bertanya dahulu || langsung membayar || menambah jumlah
+g3: Pinjaman yang meminta akses semua kontak perlu … || ditolak || diterima || disebarkan
+g3: Barang yang diterima berbeda, langkah pertama adalah … || memfoto dan mengajukan pengembalian || menekan “diterima” || membuangnya
+g3: Seratus ulasan sama dalam satu jam menandakan … || ulasan palsu || barang terbaik || toko resmi
+info: Belanja Digital || 🏪:Lokapasar:uang ditahan ;; 🏦:Bank:berizin dan dijamin ;; 📱:Dompet:cek nama penerima ;; 🧮:Hitung:semua biaya || Murah belum tentu hemat
+flow: Sebelum Membayar || io:Input: tawaran barang ;; p:Hitung harga akhir dan bandingkan ;; p:Periksa toko, ulasan, dan izin layanan ;; d:Apakah pembayaran tetap di dalam aplikasi?|Batalkan tawaran ;; p:Cek nama penerima dan jumlahnya ;; io:Output: pembelian yang aman
+## 10
+meta: sem=2 | el=2 | emoji=🗳️ | model=Discovery | mode=read | tp=F.2.4
+title: Teknologi Digital dalam Demokrasi
+desc: Menilai manfaat dan risiko teknologi digital bagi partisipasi, informasi, dan pemilihan.
+tt: Simulasi – pemilihan ketua OSIS secara digital
+mt: Satu Orang, Satu Suara, Satu Klik
+text: OSIS sekolah contoh mengganti kertas suara dengan formulir daring. Hasilnya keluar dalam semenit: 812 suara. Masalahnya, jumlah murid hanya 740. Siapa yang memilih dua kali?¶Pemilihan yang baik memiliki syarat: hanya yang berhak yang memilih, setiap orang satu suara, pilihannya rahasia, dan hasilnya dapat diperiksa ulang. Teknologi harus memenuhi semuanya sekaligus. Kemampuan memeriksa ulang jalannya pemilihan disebut [[audit]].¶Panitia memperbaiki sistemnya. Setiap murid menerima satu kode acak yang hanya berlaku sekali. Daftar pemilih dan isi suara disimpan terpisah sehingga pilihan tidak dapat dihubungkan dengan nama. Hasil digital dicocokkan dengan bukti cetak dari beberapa bilik.¶Teknologi juga mengubah cara kita menerima informasi. Algoritma media sosial cenderung menampilkan hal yang kita sukai. Lama-kelamaan kita hanya mendengar pendapat yang sama. Keadaan ini disebut [[ruang gema]]. Akun palsu yang bergerak bersama dapat membuat satu pendapat tampak didukung banyak orang.¶Di sisi lain, warga kini dapat melapor lewat kanal pengaduan resmi, menandatangani [[petisi daring]], dan membaca rancangan peraturan. Teknologi memberi suara. Kitalah yang memastikan suaranya jujur.
+focus: Audit = pemeriksaan ulang terhadap jalannya dan hasil suatu proses ;; Ruang gema = keadaan ketika seseorang terus menerima pendapat yang serupa dengan pendapatnya ;; Petisi daring = permintaan bersama yang didukung orang melalui internet
+fex: Mencocokkan hasil digital dengan bukti cetak ;; Linimasa yang hanya berisi pendapat yang sama ;; Seribu dukungan untuk perbaikan halte
+quiz: Suara yang melebihi jumlah murid pada kasus itu adalah … || 72 || 740 || 812 || 1.552 || 812 − 740.
+quiz: Kode acak sekali pakai menjamin … || setiap orang hanya memilih satu kali || semua orang memilih sama || hasilnya rahasia selamanya || internet lebih cepat || Kode tidak dapat dipakai lagi.
+quiz: Nama pemilih dan isi suara disimpan terpisah agar … || pilihan tetap rahasia || data lebih besar || hasil dapat diubah || panitia tahu pilihan setiap murid || Kerahasiaan suara terjaga.
+quiz: Ruang gema dapat dikurangi dengan … || membaca beberapa sumber yang berbeda pandangan || mengikuti satu akun saja || memblokir semua pendapat || menyukai semua unggahan || Sudut pandang menjadi lebih luas.
+quiz: Dukungan 1.000 akun belum tentu dukungan 1.000 orang karena … || sebagian dapat berupa akun palsu || angka seribu terlalu kecil || internet tidak dapat menghitung || semua orang memakai nama sama || Akun palsu dapat digerakkan bersama.
+task: Buka dua sumber berita tepercaya tentang satu kebijakan yang sama. Tulis persamaan, perbedaan, dan hal yang tidak disebutkan salah satunya.
+disc: Lebih baik mana untuk OSIS: pemilihan digital yang cepat atau kertas suara yang mudah diperiksa? Apa syaratnya?
+pem: Ada 740 murid, tetapi 812 suara. Bagaimana merancang pemilihan digital yang dapat dipercaya? || Kotak suara dan ponsel || sky(#eef7f2,#ffffff) + ground(178,#cfe0d5) + txt(200,165,"🗳️",70) + txt(95,155,"📱",46) + person(325,197,.85,#0f766e) + txt(200,40,"satu orang, satu suara",20,#14306e) + txt(110,90,"740 murid, 812 suara",15,#b91c1c) + txt(200,221,"berhak · rahasia · jujur · diperiksa",13,#14532d)
+lead: Demokrasi memerlukan warga yang mendapat informasi benar dan suara yang dihitung dengan jujur.
+sec: Syarat pemilihan digital || Pemilih sah, satu suara, rahasia, dan dapat diaudit. || berhak + sekali + rahasia + audit
+sec: Informasi dan algoritma || Linimasa disusun menurut minat dan keterlibatan, bukan menurut kebenaran. || disukai ≠ benar
+sec: Akun palsu dan kampanye tersembunyi || Kenali akun baru, unggahan serempak, dan isi yang sama persis. || pola yang terlalu seragam
+sec: Partisipasi warga || Kanal pengaduan resmi, petisi, dan rapat daring memperluas kesempatan bersuara. || melapor → ditanggapi → dipantau
+lkpd: Merancang Pemilihan OSIS || 80 menit || Rancang sistem pemilihan yang memenuhi empat syarat. Tentukan cara menguji dan mengatasinya jika internet putus. ;; Tabel rancangan: || Syarat dan rancangan || Syarat;Rancangan;Cara menguji / Hanya murid yang berhak;…;… / Satu orang satu suara;…;… / Pilihan rahasia;…;… / Dapat diaudit;…;… / Tetap berjalan saat gangguan;…;…
+proj: Kanal Suara Murid || Kelompok (4–5 orang) || Bagaimana usul murid dapat didengar dan ditindaklanjuti? || Kanal usul daring dengan aturan, pemantauan, dan laporan bulanan. || Tanyakan hambatan menyampaikan usul. ;; Rancang formulir yang melindungi identitas. ;; Tentukan siapa yang menanggapi dan batas waktunya. ;; Uji selama dua minggu. ;; Laporkan usul yang ditindaklanjuti. || “Didengar, dijawab, dipantau.”
+game: Kabur dari Ruang Gema || 🗳️ || escape || Temukan informasi beragam dan jaga kejujuran suara untuk keluar. || Syarat pemilihan ;; Informasi dan algoritma ;; Partisipasi warga
+g1: Setiap pemilih hanya boleh memberikan … || satu suara || dua suara || suara tanpa batas
+g1: Pilihan seseorang harus … || rahasia || diumumkan || dijual
+g1: Memeriksa ulang hasil disebut … || audit || edit || kompilasi
+g1: 95% dari 740 murid yang memilih adalah … || 703 || 740 || 37
+g1: Kode pemilih sebaiknya … || acak dan sekali pakai || nama lengkap || nomor urut yang mudah ditebak
+g2: Terus menerima pendapat serupa disebut … || ruang gema || ruang kelas || ruang server
+g2: Linimasa media sosial disusun menurut … || keterlibatan pengguna || kebenaran || abjad
+g2: Seratus akun menulis kalimat sama persis pada menit yang sama menandakan … || gerakan akun terkoordinasi || kebetulan biasa || penelitian
+g2: Cara keluar dari ruang gema adalah … || mencari sumber beragam || menyukai lebih banyak || berhenti belajar
+g2: Unggahan yang paling ramai … || belum tentu benar || pasti benar || pasti salah
+g3: Laporan jalan rusak sebaiknya dikirim ke … || kanal pengaduan resmi || grup gim || akun acak
+g3: Laporan warga yang baik memuat … || tempat, waktu, dan foto || ejekan || gosip
+g3: Petisi daring menunjukkan … || dukungan terhadap usul || keputusan hukum || hasil pemilu
+g3: Pendapat berbeda dalam musyawarah sebaiknya … || didengar || dilarang || diejek
+g3: Anak yang tidak memiliki ponsel dalam pemilihan digital harus … || disediakan bilik atau alat || dilewati || diwakili temannya
+info: Demokrasi Digital || 🔑:Berhak:kode sekali pakai ;; 🤫:Rahasia:nama terpisah ;; 🔎:Audit:dapat diperiksa ;; 🌈:Beragam:banyak sumber || Suara yang jujur
+flow: Menjalankan Pemilihan Digital || io:Input: daftar pemilih yang sah ;; p:Bagikan kode acak sekali pakai ;; p:Terima suara tanpa menyimpan nama ;; d:Apakah jumlah suara sesuai dengan kode terpakai?|Hentikan dan lakukan pemeriksaan ;; p:Cocokkan dengan bukti cetak ;; io:Output: hasil yang dapat dipercaya
+## 11
+meta: sem=2 | el=3 | emoji=📈 | model=Inquiry | mode=read | tp=F.3.1
+title: Mahadata dan Model Prediksi
+desc: Mengolah data bervolume besar, membangun model prediksi sederhana, dan menilai kesalahannya.
+tt: Kasus – berapa penumpang akhir pekan ini
+mt: Kapal yang Setengah Kosong
+text: Setiap Jumat, kapal penyeberangan contoh kadang penuh sesak, kadang setengah kosong. Pengelola memiliki catatan 260 minggu, tetapi tidak pernah dibaca. “Terlalu banyak,” katanya. Bagi komputer, itu justru sedikit.¶Data yang jumlahnya besar, datang cepat, dan bentuknya beragam disebut [[mahadata]]. Data seperti ini tidak dapat dibaca satu per satu. Kita membersihkan, mengelompokkan, lalu mencari polanya dengan program.¶Dari catatan itu murid menemukan pola. Pada minggu biasa penumpang sekitar 200 orang. Setiap hari libur yang menempel pada akhir pekan menambah sekitar 60 orang. Aturannya dapat ditulis: penumpang = 200 + 60 × jumlah hari libur. Inilah [[model]], yaitu gambaran sederhana dari kenyataan untuk membuat prediksi.¶Model harus diuji dengan data yang belum pernah dilihatnya. Mereka memakai 208 minggu untuk melatih dan 52 minggu untuk menguji. Rata-rata selisihnya 14 penumpang. Cukup baik untuk menentukan ukuran kapal.¶Model yang hanya hafal data lama tetapi gagal pada data baru mengalami [[overfitting]]. Model juga mewarisi kekurangan datanya. Jika data hanya diambil pada musim tenang, prediksinya keliru pada musim ombak.
+focus: Mahadata = data berjumlah besar, datang cepat, dan beragam bentuknya ;; Model = gambaran sederhana dari pola data untuk membuat prediksi ;; Overfitting = keadaan model yang terlalu menghafal data latih sehingga gagal pada data baru
+fex: Jutaan catatan perjalanan kapal dan cuaca ;; Penumpang = 200 + 60 × hari libur ;; Tepat pada data lama, meleset pada data baru
+quiz: Menurut model, penumpang pada akhir pekan dengan 2 hari libur adalah … || 320 || 260 || 262 || 520 || 200 + 60 × 2.
+quiz: Persentase data yang dipakai untuk menguji adalah … || 20% || 52% || 80% || 25% || 52/260.
+quiz: Model diuji dengan data baru agar … || kemampuannya memprediksi terlihat || datanya habis || hasilnya selalu sempurna || programnya lebih pendek || Data latih sudah pernah dilihat.
+quiz: Prediksi 260 dan kenyataan 245, selisihnya … || 15 || 505 || 245 || 5 || 260 − 245.
+quiz: Data hanya dari musim tenang membuat model … || keliru pada musim ombak || lebih adil || tidak dapat dihitung || selalu benar || Datanya tidak mewakili semua keadaan.
+task: Catat satu hal selama sepuluh hari, misalnya lama perjalanan ke sekolah. Buat aturan prediksi dan uji pada lima hari berikutnya.
+disc: Sebuah model memprediksi murid yang mungkin putus sekolah. Bagaimana memakainya untuk menolong, bukan memberi cap?
+pem: Catatan lima tahun ada di lemari, tetapi kapal tetap setengah kosong. Apa yang dapat ditemukan dari catatan itu? || Kapal di laut dengan grafik naik || sky(#e8f4ff,#ffffff) + sea(140,#7cc6e6,#3b8fbd) + boat(130,172,1.1) + txt(310,130,"📈",56) + txt(200,40,"berapa penumpang Jumat ini?",19,#14306e) + txt(150,95,"200 + 60 × hari libur",15,#b91c1c) + txt(200,220,"kumpulkan · latih · uji · perbaiki",13,#ffffff)
+lead: Data besar tidak otomatis pintar. Kitalah yang mengajukan pertanyaan dan menguji jawabannya.
+sec: Ciri mahadata || Volume besar, kecepatan tinggi, beragam bentuk, dan mutu yang harus diperiksa. || besar, cepat, beragam, benar
+sec: Menyiapkan data || Hapus data ganda, samakan satuan, tangani kekosongan, dan lindungi identitas. || rapikan sebelum menghitung
+sec: Membangun model || Pilih faktor yang berpengaruh dan tentukan aturannya dari data latih. || y = a + b × x
+sec: Menguji model || Hitung selisih prediksi dengan kenyataan pada data uji. || rata-rata selisih mutlak
+sec: Menilai keadilan || Periksa apakah model sama baiknya bagi semua kelompok. || tepat untuk siapa?
+lkpd: Model Penumpang || 80 menit || Gunakan data sepuluh minggu untuk membuat aturan prediksi, lalu uji pada empat minggu berikutnya. ;; Tabel pengujian: || Menguji model || Minggu;Hari libur;Prediksi;Kenyataan;Selisih / 11;0;…;…;… / 12;1;…;…;… / 13;0;…;…;… / 14;2;…;…;…
+proj: Prediksi untuk Sekolah || Kelompok (4–5 orang) || Keputusan sekolah apa yang dapat dibantu prediksi sederhana? || Kumpulan data, model, laporan kesalahan, dan saran pemakaian. || Pilih keputusan dan minta izin data. ;; Bersihkan dan bagi datanya. ;; Buat model dari data latih. ;; Hitung kesalahannya pada data uji. ;; Tulis batas dan cara memakainya. || “Prediksi membantu, manusia memutuskan.”
+game: Duel Prediksi || 📈 || duel || Adu cepat memakai model dan menilai kesalahannya. || Memakai model ;; Data dan pengujian ;; Batas dan keadilan
+g1: y = 200 + 60x. Untuk x = 1, y = … || 260 || 200 || 320
+g1: y = 10 + 5x. Untuk x = 4, y = … || 30 || 60 || 19
+g1: Setiap tambahan satu derajat menambah 8 botol. Naik 3 derajat menambah … || 24 botol || 11 botol || 8 botol
+g1: Prediksi 90, kenyataan 100, selisihnya … || 10 || 190 || 90
+g1: Selisih 4, 6, dan 8 memiliki rata-rata … || 6 || 18 || 8
+g2: Data untuk membangun model disebut data … || latih || uji || rahasia
+g2: Data untuk menilai model disebut data … || uji || latih || ganda
+g2: 80% dari 500 data adalah … || 400 || 80 || 100
+g2: Data ganda sebelum dipakai harus … || dibersihkan || digandakan lagi || dirahasiakan
+g2: Ciri mahadata antara lain … || besar, cepat, dan beragam || kecil dan tetap || kosong
+g3: Model yang hafal data lama tetapi gagal pada data baru mengalami … || overfitting || enkripsi || segmentasi
+g3: Model dari data kota besar dipakai di pulau kecil, hasilnya … || dapat meleset || pasti tepat || selalu nol
+g3: Prediksi sebaiknya disampaikan dengan … || rentang kesalahannya || janji pasti || rahasia
+g3: Jika model lebih sering keliru bagi satu kelompok, model itu … || perlu diperbaiki || sudah adil || harus dirahasiakan
+g3: Keputusan akhir tentang murid diambil oleh … || manusia dengan pertimbangan || model saja || undian
+info: Model Prediksi || 🗄️:Mahadata:besar dan beragam ;; 🏋️:Latih:temukan pola ;; 🧪:Uji:data baru ;; ⚖️:Adil:bagi semua || Berguna walau tidak sempurna
+flow: Membangun Model || io:Input: kumpulan data yang bersih ;; p:Bagi menjadi data latih dan data uji ;; p:Buat model dari data latih ;; d:Apakah selisihnya kecil pada data uji?|Perbaiki faktor atau tambah data ;; p:Tulis batas pemakaiannya ;; io:Output: model dan laporan kesalahan
+## 12
+meta: sem=2 | el=3 | emoji=🎮 | model=PjBL | mode=project | tp=F.3.2
+title: Proyek Karya Digital untuk Masyarakat
+desc: Membuat karya digital yang memakai data, bantuan KA, dan uji pengguna untuk menjawab kebutuhan masyarakat.
+tt: Proyek – gim kosakata bahasa daerah
+mt: Bahasa Nenek di Layar Kecil
+text: Dari 15 kata sehari-hari dalam bahasa daerah, rata-rata anak SD di satu kampung contoh hanya mengenal 4. Nenek mereka mengenal semuanya. Kelas XII ingin menjembatani keduanya dengan gim sederhana.¶Mereka tidak langsung membuat gambar. Mereka merekam pengucapan dari tiga penutur, meminta izin, dan mencatat namanya sebagai narasumber. Karya untuk masyarakat dibuat bersama masyarakat. Cara kerja ini disebut [[perancangan partisipatif]].¶Alat KA dipakai untuk mencari gagasan tingkat permainan dan membantu menulis kode. Semua hasilnya diperiksa. Dua terjemahan dari KA ternyata keliru dan dibetulkan oleh penutur. Bantuan KA dicantumkan dalam halaman tentang gim.¶Gim itu harus dapat dimainkan semua anak. Hurufnya besar, warnanya kontras, suaranya memiliki teks, dan gim tetap berjalan tanpa internet. Kemudahan bagi beragam pemakai disebut [[aksesibilitas]].¶Dua puluh anak mencobanya selama dua minggu. Rata-rata kata yang dikenal naik dari 4 menjadi 11. Gim dibagikan gratis dengan [[lisensi terbuka]] agar kampung lain dapat mengganti kosakatanya. Kini giliran kelompokmu.
+focus: Perancangan partisipatif = pembuatan karya bersama orang yang akan memakainya ;; Aksesibilitas = kemudahan pemakaian bagi orang dengan beragam kemampuan dan keadaan ;; Lisensi terbuka = izin yang membolehkan orang memakai dan mengembangkan karya sesuai syaratnya
+fex: Penutur bahasa memeriksa setiap kata ;; Huruf besar, teks pada suara, dan dapat dimainkan luring ;; Kampung lain mengganti kosakatanya
+quiz: Kenaikan rata-rata kata yang dikenal adalah … || 7 kata || 11 kata || 4 kata || 15 kata || 11 − 4.
+quiz: Persentase kata yang dikenal setelah bermain sekitar … || 73% || 11% || 47% || 27% || 11/15.
+quiz: Terjemahan dari KA dibetulkan oleh … || penutur bahasa || mesin pencari gambar || pemain gim || pembuat ponsel || Penutur mengetahui makna yang tepat.
+quiz: Contoh aksesibilitas adalah … || teks yang menyertai suara || huruf sangat kecil || hanya dapat dimainkan daring || warna yang mirip || Membantu anak yang tidak dapat mendengar.
+quiz: Lisensi terbuka dipilih agar … || kampung lain dapat mengembangkannya || gim tidak dapat dibuka || nama narasumber dihapus || gim dijual mahal || Sesuai syarat lisensinya.
+task: Temui satu orang yang akan memakai karyamu. Tanyakan tiga kesulitannya dan catat kata-katanya sendiri.
+disc: Pengetahuan lama milik satu kampung dimasukkan ke dalam aplikasi. Siapa yang berhak memutuskan isi dan pemakaiannya?
+pem: Anak-anak mengenal 4 kata, nenek mengenal 15. Karya digital apa yang dapat mempertemukan mereka? || Nenek dan anak dengan gim di ponsel || sky(#fff4ea,#ffffff) + ground(178,#e8d4bd) + person(80,197,.85,#a16207) + person(320,197,.65,#2563c9) + txt(200,160,"🎮",60) + txt(200,40,"bahasa nenek di layar kecil",19,#14306e) + txt(200,85,"4 → 11 kata",18,#b91c1c) + txt(200,221,"dengar · buat · uji · bagikan",13,#7c2d12)
+lead: Karya terbaik lahir ketika pembuat mau mendengar.
+sec: Mendengar kebutuhan || Temui calon pemakai, ukur keadaan awal, dan minta izin. || 4 dari 15 kata
+sec: Membuat dengan jujur || Gunakan alat bantu, periksa hasilnya, dan sebutkan sumber serta narasumber. || KA membantu, manusia memeriksa
+sec: Merancang untuk semua || Huruf besar, kontras cukup, teks untuk suara, dan dapat dipakai luring. || uji dengan pemakai yang beragam
+sec: Mengukur dan membagikan || Bandingkan sebelum dan sesudah, lalu pilih lisensi yang sesuai. || 4 → 11 kata
+lkpd: Lembar Proyek Karya Digital || 80 menit dan pengerjaan 4 minggu || Rencanakan karya digital untuk satu kelompok masyarakat. Lengkapi kebutuhan, isi, izin, uji, dan ukuran keberhasilannya. ;; Tabel rencana: || Rencana karya || Bagian;Isi;Penanggung jawab / Pemakai dan kebutuhannya;…;… / Keadaan awal yang diukur;…;… / Isi dan narasumber;…;… / Izin dan lisensi;…;… / Bantuan KA dan pemeriksaannya;…;… / Aksesibilitas;…;… / Hasil uji dan dampak;…;…
+proj: Karya untuk Kampungku || Kelompok (4–5 orang) || Karya digital apa yang benar-benar diperlukan masyarakat di sekitar kita? || Gim, aplikasi, situs, atau video interaktif dengan laporan uji dan dampak. || Temui calon pemakai dan ukur keadaan awal. ;; Kumpulkan isi bersama narasumber dan izin. ;; Buat karya dan periksa bantuan KA. ;; Uji dengan sepuluh pemakai yang beragam. ;; Ukur dampaknya, beri lisensi, dan bagikan. || “Dibuat bersama, dipakai bersama.”
+game: Kabur dari Layar Kosong || 🎮 || escape || Dengarkan pemakai, periksa isi, dan rancang untuk semua agar pintu terbuka. || Mendengar pemakai ;; Isi dan kejujuran ;; Aksesibilitas dan dampak
+g1: Langkah pertama membuat karya untuk masyarakat adalah … || menemui pemakainya || memilih musik || membuat logo
+g1: Keadaan awal diukur agar … || dampaknya dapat dibandingkan || laporannya tebal || pemakainya malu
+g1: Usul pemakai yang berbeda dengan rencana sebaiknya … || dipertimbangkan || diabaikan || dihapus
+g1: Orang yang berbagi pengetahuan disebut … || narasumber || peladen || pelanggan
+g1: Uji coba sebaiknya melibatkan … || calon pemakai || pembuatnya saja || tidak ada orang
+g2: Terjemahan KA harus … || diperiksa penutur || langsung dipakai || dirahasiakan
+g2: Rekaman suara nenek dipakai dengan … || izinnya || diam-diam || nama palsu
+g2: Bantuan KA dalam karya sebaiknya … || disebutkan || disembunyikan || dibantah
+g2: Gambar dari internet dipakai sesuai … || lisensinya || seleranya || ukurannya
+g2: Kesalahan isi yang ditemukan pemakai harus … || diperbaiki || ditertawakan || dibiarkan
+g3: Teks pada video membantu orang yang … || tidak dapat mendengar || berlari || mengantuk
+g3: Kontras warna yang cukup membantu orang … || membaca dengan mudah || mendengar || mengetik cepat
+g3: Dapat dipakai luring penting bagi daerah yang … || sinyalnya lemah || ramai || sejuk
+g3: Rata-rata 5 menjadi 9 kata berarti naik … || 80% || 4% || 44%
+g3: Izin agar orang lain boleh mengembangkan karya disebut … || lisensi terbuka || hak rahasia || kata sandi
+info: Karya untuk Masyarakat || 👂:Dengar:kebutuhan nyata ;; 🤝:Buat bersama:narasumber ;; ♿:Aksesibel:untuk semua ;; 🌱:Bagikan:lisensi terbuka || Dari kampung, untuk kampung
+flow: Membuat Karya Digital || io:Input: kebutuhan masyarakat ;; p:Ukur keadaan awal dan kumpulkan isi ;; p:Buat purwarupa lalu periksa isinya ;; d:Apakah beragam pemakai dapat memakainya?|Perbaiki aksesibilitasnya ;; p:Ukur dampak dan beri lisensi ;; io:Output: karya yang dibagikan
