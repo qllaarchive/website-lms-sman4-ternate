@@ -2456,12 +2456,14 @@ const BOT = [
  {k:["spreadsheet","kirim","nilai","presensi","absen"],a:"After a quiz/assignment/lab is saved, press the green button 'Send to the teacher's Spreadsheet'. A confirmation tab will open; close it and return to the LMS. Make sure your profile (name, class, roll number) is filled in under Settings."}
 ];
 let CHAT=[{me:0,t:"Hi! I'm English Buddy 🤖 — the material guide bot in this LMS (not AI). Ask about a topic or type: meaning mangrove"}];
+const botChips=()=>{const g=[...new Set(GLOSSARY.map(x=>x[0]))].filter(w=>w.length<=20),k=Math.max(1,Math.floor(g.length/6));return g.filter((_,i)=>i%k===0).slice(0,6)};
+const botElse=s=>{const g=GLOSSARY.filter(x=>s.includes(x[0].toLowerCase())).sort((a,b)=>b[0].length-a[0].length)[0];return g?`“${g[0]}” means: ${g[1]}.`:`Hmm, I don't understand yet. Try typing one of these: ${botChips().join(", ")} — or 'meaning <word>'.`};
 function botReply(t){
   const s=" "+t.toLowerCase()+" ";
   const m=s.match(/(?:arti|meaning of|meaning)\s+([a-z\- ]+)/);
   if(m){const w=m[1].trim();const g=GLOSSARY.find(x=>x[0]===w||x[0].startsWith(w));return g?`“${g[0]}” means: ${g[1]}.`:`The word “${w}” is not in the LMS glossary yet. Try a dictionary or ask your teacher.`}
   const hit=BOT.find(b=>b.k.some(k=>s.includes(k)));
-  return hit?hit.a:"Hmm, I don't understand yet. Try typing one of these: simple past, connectors, opinion, argument, main idea, explicit, inference, poster, future, recount, noun phrase, TKA — or 'meaning <kata>'.";
+  return hit?hit.a:botElse(s);
 }
 function bot(){
   return `<div class="sec-h"><span class="ic">🤖</span><h2>English Buddy</h2><span class="pill">Material guide bot</span></div>

@@ -2,12 +2,12 @@
 """Buat LMS Kelas XI/XII dari LMS Kelas X: salin berkas mapel, ganti seluruh data konten dengan paket jenjang.
 pakai: python3 jj_gen.py <slug> <XI|XII>      paket: /home/claude/jj/<slug>-<j>/ (meta.py, units.txt, awk.txt, tks.txt, qb*.txt)
 Hasil: public/mapel/<slug>-<j>.html; berkas Kelas X dialihkan ke sana bila dibuka dengan ?j=<J>.
-Fitur khusus Kelas X yang belum punya isi Fase F (E-Book, Lab Maya) disembunyikan dari menu."""
+E-book, glosarium, bank rumus, chatbot, latihan TKA, dan kalender dibuat dari paket; Lab Maya Kelas X dilepas."""
 import base64, io, importlib.util, json, re, subprocess, sys
 import openpyxl
 sys.path.insert(0, "/home/claude/jj")
 from jsscan import replace_const, drop_stmts, lit_end
-from jjfix import jj_head, jj_engine, jj_neutral
+from jjfix import jj_head, jj_engine, jj_neutral, jj_bot, jj_side
 from pack import units as read_units, cases as read_cases, qbk as read_qbk, P, L, tbl
 
 PUB = "/home/claude/website-lms-sman4-ternate/public/mapel/"
@@ -282,6 +282,11 @@ for m in reversed(list(re.finditer(r"QBANK\[\d+\]=`", s))):
 if re.search(r"const QB_ADD\s*=", s): s, _ = replace_const(s, "QB_ADD", "{}")  # bank soal tambahan Kelas X (LMS Bahasa Inggris)
 s = jj_neutral(s, UNITS)
 for a, b in getattr(M, "REPL", []): s = s.replace(a, b)  # teks khusus mapel (mis. menu Virtual Lab)
+def tks_case(items):  # 5 soal bank satu stimulus -> satu teks format TKA
+    st = items[0]["s"]; assert all(i["s"]["t"] == st["t"] for i in items)
+    return {**st, "q": [{"t": "pg", "q": i["q"], "o": i["o"], "a": 0, "w": i["e"]} for i in items]}
+s = jj_side(s, M, [{**x, "fex0": (L(u["fex"]) if u.get("fex") else [""])[0]} for x, u in zip(UNITS, U)], PROJECTS, {u["n"]: [t[2] for t in u["sec"]] for u in U}, QBK, tks_case)
+s = jj_bot(s)
 # studi kasus di Materi memakai tabel/grafik
 old = '<div class="stim"><span class="eyebrow">📍 Situation</span><div>${esc(c.sit)}</div></div>'
 if old in s:
@@ -290,8 +295,8 @@ if old in s:
 s = s.replace('if(typeof LMS_JENJANG==="string"&&LMS_JENJANG!=="X") return; /* blok ini khusus Kelas X (Fase E) */',
               f'if(typeof LMS_JENJANG==="string"&&LMS_JENJANG!=="{J}") return; /* blok ini khusus Kelas {J} (Fase F) */')
 s = s.replace("Capaian Pembelajaran Fase E", "Capaian Pembelajaran Fase F")
-# menu: E-Book dan Lab Maya Kelas X disembunyikan
-s = re.sub(r'\["lab","[^"]*",1\],', "", s).replace('["ebook","E-Book",1],', "")
+# menu: Lab Maya Kelas X disembunyikan (E-Book kini dibuat dari teks unit)
+s = re.sub(r'\["lab","[^"]*",1\],', "", s)
 s = s.replace('<p class="pst-exm"><b>Contoh:</b> ${e(s[2])}</p>', '${s[2]?`<p class="pst-exm"><b>Contoh:</b> ${e(s[2])}</p>`:""}')
 # sisa ajakan Lab Maya di beranda, progres siswa, dan opsi refleksi
 s = re.sub(r'\["lab","[^"]{1,4}","[^"]*",1\],', "", s)
@@ -300,7 +305,7 @@ s = s.replace("coba Lab Maya, ", "").replace("Lab Maya: ${p.labs}/4 · ", "").re
 s = re.sub(r'const app=document\.querySelector\("\.app"\); if\(app&&!document\.querySelector\("\.rangka-note"\)\)\{.*?app\.parentNode\.insertBefore\(d,app\)\}\n', "", s, count=1, flags=re.S)
 # label jenjang
 s = re.sub(r"Kelas X(?![I\w-])", "Kelas " + J, s); s = re.sub(r"Class X(?![I\w-])", "Class " + J, s); s = re.sub(r"KELAS X(?![I\w-])", "KELAS " + J, s)
-s = s.replace("Fase E", "Fase F").replace("(usia 15-16)", "(usia 16-17)" if J == "XI" else "(usia 17-18)")
+s = s.replace("Fase E", "Fase F").replace("(usia 15-16)", "(usia 16-17)" if J == "XI" else "(usia 17-18)").replace("(age 15-16)", "(age 16-17)" if J == "XI" else "(age 17-18)")
 s = re.sub(r"(PROTA_PROMES_[A-Za-z_]+)_X\b", r"\1_" + J, s)
 # Bank Soal: QBK
 open(PK + "qbk.json", "w").write(js(QBK))
@@ -312,8 +317,9 @@ subprocess.run(["python3", "/home/claude/skgen/inject.py", out, "sk_none", "--qb
 D = {"UNITS": UNITS, "TP": M.TP, "LKPD": LKPD, "MATERI": MATERI, "GAMES": GAMES, "PROJECTS": PROJECTS, "PEM": PEM, "PANDUAN": M.PANDUAN}
 json.dump(D, open(PK + "rpm_d.json", "w"), ensure_ascii=False); json.dump(M.RPMCFG, open(PK + "rpm_cfg.json", "w"), ensure_ascii=False)
 subprocess.run(["python3", "/home/claude/sync/rpm_pm.py", PK + "rpm_d.json", out, PK + "rpm_cfg.json"], check=True)
+t = open(out, encoding="utf-8").read().replace("Glosarium, Lab Maya)", "Glosarium, E-Book)"); open(out, "w", encoding="utf-8").write(t)
 # pengalih di berkas Kelas X
-xs = jj_engine(jj_head(open(PUB + slug + ".html", encoding="utf-8").read()))
+xs = jj_bot(jj_engine(jj_head(open(PUB + slug + ".html", encoding="utf-8").read())), own=slug in ("matematika", "bahasa-inggris", "bahasa-indonesia"))
 mm = re.search(r"/\*JJ\*/var LMS_JJ=(\[.*?\]);", xs)
 have = set(json.loads(mm.group(1))) if mm else set(); have.add(J)
 red = (f'/*JJ*/var LMS_JJ={js(sorted(have))};if(LMS_JJ.indexOf(LMS_JENJANG)>=0)'

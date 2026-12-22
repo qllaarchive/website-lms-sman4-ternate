@@ -1779,7 +1779,7 @@ function flowStdHTML(n){
   const F=FLOWX[n], u=UNITS.find(x=>x.n===n);
   return `<figure class="flowx ${elKey(u.el)}"><figcaption><span class="eyebrow">🔀 Flow chart</span><b>${esc(F.t)}</b></figcaption>
    <div class="flowx-scroll">${flowSVG(n)}</div>
-   <div class="flowx-legend"><span><i class="lg-t"></i>Mulai / Selesai</span><span><i class="lg-io"></i>Masukan / Keluaran</span><span><i class="lg-p"></i>Process</span><span><i class="lg-d"></i>Keputusan</span><span><i class="lg-f"></i>Perbaiki (jika Tidak)</span></div></figure>`;
+   <div class="flowx-legend"><span><i class="lg-t"></i>Mulai / Selesai</span><span><i class="lg-io"></i>Masukan / Keluaran</span><span><i class="lg-p"></i>Proses</span><span><i class="lg-d"></i>Keputusan</span><span><i class="lg-f"></i>Perbaiki (jika Tidak)</span></div></figure>`;
 }
 </script>
 <script>
@@ -2137,7 +2137,7 @@ function forum(){
   <div class="card pad"><p>Setiap unit punya satu pertanyaan diskusi. Tulis jawabanmu dengan langkah yang runtut (boleh pakai Bank Rumus), lalu kirim ke guru. Tanggapan terpilih akan dibahas bersama di kelas.</p></div>
   ${UNITS.map(u=>{const f=S.forum[u.n];return `<div class="card pad stack"><div class="row"><span class="pill ${elKey(u.el)}">Unit ${u.n} · ${esc(u.title)}</span></div>
     <h3 style="font-size:17px">💭 ${esc(u.disc)}</h3>
-    <textarea id="fo-${u.n}" data-in="draft" data-k="fo${u.n}" style="min-height:80px" aria-label="Tanggapan diskusi unit ${u.n}" placeholder="I think…">${esc(S.drafts["fo"+u.n]||(f&&f.t)||"")}</textarea>
+    <textarea id="fo-${u.n}" data-in="draft" data-k="fo${u.n}" style="min-height:80px" aria-label="Tanggapan diskusi unit ${u.n}" placeholder="Menurut saya…">${esc(S.drafts["fo"+u.n]||(f&&f.t)||"")}</textarea>
     <div class="row"><button class="btn sm" data-act="submitForum" data-n="${u.n}">Simpan tanggapan</button>${f?`<span class="pill good">Tersimpan ${esc(f.at)}</span>`:""}</div>
     ${f?sendBox({type:"forum",aktivitas:"Forum",unit:`Unit ${u.n}`,skor:"-",ket:f.t}):""}</div>`}).join("")}`;
 }
@@ -2171,7 +2171,7 @@ function res(){
   return `<div class="sec-h"><span class="ic">📚</span><h2>Sumber Belajar</h2></div>
   <h3 style="font-size:20px">Bank Rumus</h3>
   <div class="grid3">${LANG_BANK.map(b=>`<div class="card pad"><b style="font-family:var(--display);font-size:17px;color:var(--blue)">${esc(b.t)}</b><ul style="margin:6px 0 0;padding-left:18px">${b.i.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`).join("")}</div>
-  <div class="card pad stack"><div class="row" style="justify-content:space-between"><h3 style="font-size:20px">🔤 Glosarium</h3><input type="text" id="gq" data-in="gq" placeholder="Cari kata…" value="${esc(R.gq||"")}" aria-label="Cari glossary"></div>
+  <div class="card pad stack"><div class="row" style="justify-content:space-between"><h3 style="font-size:20px">🔤 Glosarium</h3><input type="text" id="gq" data-in="gq" placeholder="Cari kata…" value="${esc(R.gq||"")}" aria-label="Cari glosarium"></div>
    <div class="tbl-wrap"><table><thead><tr><th>Istilah</th><th>Arti</th><th></th></tr></thead><tbody id="gbody">${glossRows(q)}</tbody></table></div></div>
   <div class="card pad stack"><h3 style="font-size:20px">🌐 Sumber belajar terbuka</h3>
    <div class="grid3">
@@ -2201,12 +2201,14 @@ const BOT = [
  {k:["terima kasih","makasih","thanks","thx"],a:"Sama-sama! Terus amati lingkunganmu dan tetap siaga ya. 🌏"}
 ];
 let CHAT=[{me:0,t:"Halo! Aku Sahabat Geografi 🤖 — bot panduan materi di LMS ini (bukan AI). Tanyakan topik materi atau ketik: arti diskriminan"}];
+const botChips=()=>{const g=[...new Set(GLOSSARY.map(x=>x[0]))].filter(w=>w.length<=20),k=Math.max(1,Math.floor(g.length/6));return g.filter((_,i)=>i%k===0).slice(0,6)};
+const botElse=s=>{const g=GLOSSARY.filter(x=>s.includes(x[0].toLowerCase())).sort((a,b)=>b[0].length-a[0].length)[0];return g?`“${g[0]}” artinya: ${g[1]}.`:`Hmm, aku belum paham. Coba ketik salah satu: ${botChips().join(", ")} — atau 'arti <istilah>'.`};
 function botReply(t){
   const s=" "+t.toLowerCase()+" ";
   const m=s.match(/(?:arti|makna)\s+([a-z0-9\- +]+)/);
   if(m){const w=m[1].trim();const g=GLOSSARY.find(x=>x[0]===w||x[0].startsWith(w));return g?`“${g[0]}” artinya: ${g[1]}.`:`Kata “${w}” belum ada di glossary LMS. Coba cek kamus atau tanyakan ke guru.`}
   const hit=BOT.find(b=>b.k.some(k=>s.includes(k)));
-  return hit?hit.a:"Hmm, aku belum paham. Coba ketik salah satu: pangkat, akar, notasi ilmiah, SPtLDV, persamaan kuadrat, diskriminan, parabola, eksponensial, trigonometri, klinometer, box plot, histogram, diagram pencar, matriks, TKA — atau 'arti <istilah>'.";
+  return hit?hit.a:botElse(s);
 }
 function bot(){
   return `<div class="sec-h"><span class="ic">🤖</span><h2>Sahabat Geografi</h2><span class="pill">Bot panduan materi</span></div>
@@ -2598,9 +2600,9 @@ function ebRight(b,s){
   if(s===0) return `${head}<div class="eb-title"><span class="eb-type" style="background:${T.c}">${T.icon} Cerita ${esc(b.type)}</span><h3>${esc(b.title)}</h3><p class="eb-by">oleh ${esc(b.author)}</p>
     <div class="eb-meta"><p><b>Tujuan:</b> ${esc(T.purpose)}</p><p><b>Struktur:</b> ${esc(T.struct)}</p><p><b>Dipakai di:</b> ${esc(b.unit)}</p><p><b>Halaman:</b> ${b.pages.length} · <b>Glosarium:</b> ${Object.keys(b.gloss).length} kata</p></div>
     <div class="eb-start"><button class="btn" data-act="ebGo" data-s="1">Mulai membaca ▶</button><button class="btn ghost" data-act="ebRead">🔊 Bacakan</button></div></div>`;
-  if(s>b.pages.length){const sv=S.quiz["eb-"+b.id];return `${head}<div class="eb-title"><h3>Literacy & Numeracy</h3><p>You have finished <b>${esc(b.title)}</b>! 🎉</p>
-    <div class="eb-meta"><p>📖 6 soal pemahaman: isi cerita, istilah, dan konsep geografi di dalamnya.</p>${sv?`<p><b>Your best score:</b> ${sv.best}</p>`:""}</div>
-    <div class="eb-start"><button class="btn green" data-act="ebQuiz">✍️ Kerjakan soal</button><button class="btn ghost" data-act="ebGo" data-s="1">↺ Read again</button></div></div>`}
+  if(s>b.pages.length){const sv=S.quiz["eb-"+b.id];return `${head}<div class="eb-title"><h3>Literasi & Numerasi</h3><p>Kamu sudah menamatkan <b>${esc(b.title)}</b>! 🎉</p>
+    <div class="eb-meta"><p>📖 6 soal pemahaman: isi cerita, istilah, dan konsep geografi di dalamnya.</p>${sv?`<p><b>Nilai terbaikmu:</b> ${sv.best}</p>`:""}</div>
+    <div class="eb-start"><button class="btn green" data-act="ebQuiz">✍️ Kerjakan soal</button><button class="btn ghost" data-act="ebGo" data-s="1">↺ Baca lagi</button></div></div>`}
   const p=b.pages[s-1];
   return `${head}${EBR.struct?`<span class="eb-lab" style="background:${T.c}">${esc(p.lab)}</span>`:""}<p class="eb-text">${ebTextHTML(b,s-1)}</p><span class="eb-no">${s}</span>`;
 }
@@ -2608,7 +2610,7 @@ function ebToolbar(b){const L=ebLast(b);return `<button class="btn ghost sm" dat
   <span class="eb-tb-ctl"><button class="btn ghost sm" data-act="ebToc" aria-pressed="${EBR.toc}">☰ Isi</button><button class="btn ghost sm ${EBR.struct?"on":""}" data-act="ebStruct" aria-pressed="${EBR.struct}">🏷 Struktur</button>
   <button class="btn ghost sm" data-act="ebPrev" ${EBR.s<=0?"disabled":""} aria-label="Halaman sebelumnya">◀</button><span class="eb-pg">${EBR.s===0?"Sampul":EBR.s>b.pages.length?"Selesai":`${EBR.s} / ${b.pages.length}`}</span><button class="btn ghost sm" data-act="ebNext" ${EBR.s>=L?"disabled":""} aria-label="Halaman berikutnya">▶</button>
   <button class="btn sm ${EBR.reading?"orange":""}" data-act="${EBR.reading?"ebStop":"ebRead"}">${EBR.reading?"⏸ Berhenti":"🔊 Bacakan"}</button><button class="btn ghost sm" data-act="ebRate">${EBR.rate<0.85?"🐢 0.75×":"1×"}</button></span>`}
-function ebToc(b){return `<div class="eb-toc"><b>Daftar isi</b><button data-act="ebGo" data-s="0" class="${EBR.s===0?"on":""}">Sampul</button>${b.pages.map((p,i)=>`<button data-act="ebGo" data-s="${i+1}" class="${EBR.s===i+1?"on":""}"><span>${i+1}</span>${esc(p.lab)}</button>`).join("")}<button data-act="ebGo" data-s="${ebLast(b)}" class="${EBR.s===ebLast(b)?"on":""}">✍️ Literacy & Numeracy</button></div>`}
+function ebToc(b){return `<div class="eb-toc"><b>Daftar isi</b><button data-act="ebGo" data-s="0" class="${EBR.s===0?"on":""}">Sampul</button>${b.pages.map((p,i)=>`<button data-act="ebGo" data-s="${i+1}" class="${EBR.s===i+1?"on":""}"><span>${i+1}</span>${esc(p.lab)}</button>`).join("")}<button data-act="ebGo" data-s="${ebLast(b)}" class="${EBR.s===ebLast(b)?"on":""}">✍️ Literasi & Numerasi</button></div>`}
 function ebookView(){
   if(!R.book){
     const done=EBOOKS.filter(b=>(S.eb||{})[b.id]&&S.eb[b.id].done).length;
@@ -2970,8 +2972,7 @@ var BUDDY_SYSTEM = 'Kamu adalah "Sahabat Geografi", tutor Geografi yang ramah un
   'at SMA Negeri 4 Kota Ternate, North Maluku, Indonesia (Kurikulum Merdeka, Fase E). ' +
   'Selalu jawab dalam bahasa Indonesia yang sederhana, tunjukkan langkah penyelesaian satu per satu, dan beri contoh. Bimbing siswa berpikir, jangan langsung memberi jawaban akhir untuk soal tugas. ' +
   'Keep answers short (max about 150 words), clear, and encouraging, using local Ternate contexts when helpful. ' +
-  'Topik: bilangan berpangkat, bentuk akar, notasi ilmiah, sistem pertidaksamaan linear dua variabel, persamaan dan fungsi kuadrat, ' +
-  'fungsi eksponensial, perbandingan trigonometri dan klinometer, kuartil, box plot, histogram, diagram pencar, matriks, dan evaluasi laporan statistika. ' +
+  'Topik: Konsep Dasar dan Ruang Lingkup Geografi; Konsep Esensial, Prinsip, dan Pendekatan Geografi; Peta dan Pemetaan; Penginderaan Jauh; Sistem Informasi Geografis; Penelitian Geografi; Litosfer: Tenaga Endogen; Litosfer: Tenaga Eksogen dan Tanah; Atmosfer: Cuaca dan Iklim; Hidrosfer; Mitigasi Bencana; Biosfer dan Antroposfer. ' +
   'Jika siswa salah menghitung, tunjukkan letak kesalahan dengan lembut dan beri langkah yang benar. ' +
   'Jaga jawaban tetap pantas untuk sekolah. Jika ditanya hal di luar pelajaran, jawab singkat lalu ajak kembali belajar Geografi.';
 
@@ -4432,7 +4433,7 @@ document.addEventListener("click",e=>{
    API key disimpan di Script Properties Apps Script guru (GROQ_API_KEY dan/atau GEMINI_API_KEY), tidak di file ini.
    Jika server tidak bisa dihubungi, Buddy memakai jawaban panduan offline (botReply).          */
 const BUDDY_LIMIT=50;
-CHAT=[{me:0,t:"Halo! Aku Sahabat Geografi 🤖✨ Sekarang aku didukung AI. Tanyakan apa saja tentang belajar Geografi — konsep, langkah penyelesaian soal, atau contoh dalam kehidupan sehari-hari. Aku menjawab dalam bahasa Indonesia dengan langkah-langkah. Contoh: “Bagaimana cara menentukan titik puncak f(x) = x² − 4x + 3?”"}];
+CHAT=[{me:0,t:"Halo! Aku Sahabat Geografi 🤖✨ Sekarang aku didukung AI. Tanyakan apa saja tentang belajar Geografi — konsep, langkah penyelesaian soal, atau contoh dalam kehidupan sehari-hari. Aku menjawab dalam bahasa Indonesia dengan langkah-langkah. Contoh: “Jelaskan "+botChips()[0]+" dengan contoh.”"}];
 let BUSY=false;
 /* tampilkan jawaban AI yang memakai format markdown sederhana (**tebal**, *miring*, > kutipan, - daftar) */
 function mdLite(t){return esc(t).split("\n").map(l=>{let x=l.replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/(^|[^*])\*(?!\s)(.+?)\*(?!\*)/g,"$1<i>$2</i>").replace(/`([^`]+)`/g,"<code>$1</code>");
@@ -4469,7 +4470,7 @@ bot=function(){
   const c=buddyCount();
   return `<div class="sec-h"><span class="ic">🤖</span><h2>Sahabat Geografi</h2><span class="pill lab">AI · Geografi</span><span class="pill">${Math.max(0,BUDDY_LIMIT-c.n)} / ${BUDDY_LIMIT} pertanyaan hari ini</span></div>
   <div class="card pad stack"><div class="chat" id="chat" aria-live="polite">${CHAT.map(m=>`<div class="msg ${m.me?"me":"bot"}" ${m.typing?'style="opacity:.6;font-style:italic"':""}>${m.ai&&!m.me?mdLite(m.t):esc(m.t)}${m.ai&&!m.me?`<div style="margin-top:6px"><button class="btn ghost sm" data-act="speakTxt" data-txt="${esc(m.t.replace(/[*_#>`]/g,"").slice(0,600))}">🔊 Dengarkan</button></div>`:""}</div>`).join("")}</div>
-   <div class="chips">${["Jelaskan sifat-sifat bilangan berpangkat","Periksa langkahku: x² − 5x + 6 = 0, x = 2 dan 3","Bagaimana menghitung tinggi pohon dengan klinometer?","Beri contoh soal SPtLDV tentang usaha kue","Apa beda histogram dan diagram batang?"].map(x=>`<button data-act="ask" data-q="${esc(x)}">${esc(x)}</button>`).join("")}</div>
+   <div class="chips">${(c=>["Jelaskan "+c[0]+" dengan contoh","Apa arti "+c[1]+"?","Beri contoh soal tentang "+c[2],"Mengapa "+c[3]+" penting dipelajari?","Bantu aku memahami "+UNITS[5].title])(botChips()).map(x=>`<button data-act="ask" data-q="${esc(x)}">${esc(x)}</button>`).join("")}</div>
    <form class="row" data-form="chat" style="flex-wrap:nowrap"><input type="text" id="chatIn" maxlength="600" placeholder="Tulis pertanyaanmu…" style="flex:1;min-width:0" aria-label="Pertanyaan" ${BUSY?"disabled":""}><button class="btn" ${BUSY?"disabled":""}>Kirim</button></form>
    <p class="small muted" style="margin:0">Sahabat Geografi memakai AI dan bisa keliru — cek kembali dengan guru atau materi. Jangan menuliskan data pribadi (alamat, nomor HP) di chat.</p></div>`;
 };
@@ -4609,14 +4610,14 @@ function certSVG(n){
   <rect x="40" y="40" width="1043" height="714" fill="none" stroke="#c9a227" stroke-width="3"/>
   ${corner(52,52,0)}${corner(1071,52,90)}${corner(1071,742,180)}${corner(52,742,270)}
   <path d="M0 0 H300 L230 120 H0Z" fill="#14306e" opacity=".07"/><path d="M1123 794 H823 L893 674 H1123Z" fill="#14306e" opacity=".07"/>
-  ${T(561,108,"SMA NEGERI 1 KOTA TERNATE",22,700,"#14306e","Arial, Helvetica, sans-serif",'letter-spacing="4"')}
+  ${T(561,108,"SMA NEGERI 4 KOTA TERNATE",22,700,"#14306e","Arial, Helvetica, sans-serif",'letter-spacing="4"')}
   ${T(561,136,"LMS Geografi · Kelas X (Fase E)",17,400,"#5a6683","Arial, Helvetica, sans-serif")}
-  ${T(561,210,"CERTIFICATE",64,700,"#14306e")}
-  ${T(561,248,"OF ACHIEVEMENT",26,700,"#c9a227","Georgia, serif",'letter-spacing="8"')}
+  ${T(561,210,"SERTIFIKAT",64,700,"#14306e")}
+  ${T(561,248,"PENCAPAIAN BELAJAR",26,700,"#c9a227","Georgia, serif",'letter-spacing="8"')}
   ${T(561,306,"Sertifikat ini diberikan dengan bangga kepada",20,400,"#3a4566","Georgia, serif",'font-style="italic"')}
-  ${T(561,374,st.nama||"Student",52,700,"#0e2a6e","Georgia, 'Times New Roman', serif")}
+  ${T(561,374,st.nama||"Siswa",52,700,"#0e2a6e","Georgia, 'Times New Roman', serif")}
   <line x1="300" y1="392" x2="823" y2="392" stroke="#c9a227" stroke-width="2"/>
-  ${T(561,420,`Class ${st.kelas||"X"}${st.absen?" · No. "+st.absen:""}`,17,400,"#5a6683","Arial, Helvetica, sans-serif")}
+  ${T(561,420,`Kelas ${st.kelas||"X"}${st.absen?" · No. "+st.absen:""}`,17,400,"#5a6683","Arial, Helvetica, sans-serif")}
   ${T(561,466,"atas keberhasilan menyelesaikan semua misi",19,400,"#3a4566")}
   ${T(561,506,`Unit ${n}: ${u.title}`,32,700,"#14306e")}
   ${T(561,538,`Elemen ${u.el}: ${E.name} · Tujuan pembelajaran ${u.tp.join(", ")}`,16,400,"#5a6683","Arial, Helvetica, sans-serif")}
@@ -4626,7 +4627,7 @@ function certSVG(n){
    <path d="M-34 52 L-44 98 L-20 86 L-8 106 L4 60Z" fill="#14306e"/><path d="M34 52 L44 98 L20 86 L8 106 L-4 60Z" fill="#14306e"/></g>
   ${T(561,662,certDate(c.at),18,700,"#14306e","Arial, Helvetica, sans-serif")}
   <line x1="471" y1="672" x2="651" y2="672" stroke="#14306e" stroke-width="1.5"/>
-  ${T(561,694,"Date",14,400,"#5a6683","Arial, Helvetica, sans-serif")}
+  ${T(561,694,"Tanggal",14,400,"#5a6683","Arial, Helvetica, sans-serif")}
   <path d="M800 650 C820 618 838 668 858 636 C872 616 886 660 904 640 C916 628 930 648 944 636" stroke="#14306e" stroke-width="2.5" fill="none" stroke-linecap="round"/>
   <line x1="770" y1="672" x2="990" y2="672" stroke="#14306e" stroke-width="1.5"/>
   ${T(880,694,CERT_TEACHER.name,17,700,"#14306e","Arial, Helvetica, sans-serif")}
@@ -5797,7 +5798,7 @@ IC.words='<path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 
 function mwView(){const L=S.words||[], q=(R.mwq||"").toLowerCase();
  const f=L.filter(x=>!q||x.w.includes(q)||(x.m||"").toLowerCase().includes(q));
  return `<div class="sec-h"><span class="ic">📒</span><h2>Glosariumku</h2></div>
- <div class="card pad stack mw-tip"><p style="margin:0"><b>Tips:</b> klik dua kali (di HP: ketuk dua kali atau tekan lama) istilah geografi mana saja di LMS, misalnya <i>percepatan</i>, <i>angka penting</i>, atau <i>efek rumah kaca</i>, untuk melihat artinya dan menyimpannya di sini.</p></div>
+ <div class="card pad stack mw-tip"><p style="margin:0"><b>Tips:</b> klik dua kali (di HP: ketuk dua kali atau tekan lama) istilah geografi mana saja di LMS, misalnya ${botChips().slice(0,3).map(x=>`<i>${x}</i>`).join(", ")}, untuk melihat artinya dan menyimpannya di sini.</p></div>
  <div class="row" style="gap:8px;flex-wrap:wrap"><input type="search" id="mwQ" value="${esc(R.mwq||"")}" placeholder="Cari istilah…" aria-label="Cari istilah" style="flex:1;min-width:200px">
   <span class="pill">${L.length} istilah</span>${L.length?`<button class="btn ghost sm" data-act="mwQuiz">🎯 Kuis cepat</button><button class="btn ghost sm" data-act="mwCsv">⬇️ Unduh (.csv)</button>`:""}</div>
  ${R.mwQuiz?mwQuizBox():""}
@@ -6824,7 +6825,7 @@ function lmsGuruOk(v){let x=2166136261>>>0;for(const c of new TextEncoder().enco
   const h=_nf(st);
   if(!ROS.list.length) return h;
   return h.replace('</select></label>','<option value="__manual__">➕ Namaku tidak ada di daftar</option></select></label>')
-   +`<p class="small muted" style="margin:2px 0 0">Can't find your name? Choose <b>“➕ Namaku tidak ada di daftar”</b> and type it yourself.</p>`};
+   +`<p class="small muted" style="margin:2px 0 0">Namamu tidak ada? Pilih <b>“➕ Namaku tidak ada di daftar”</b> lalu ketik sendiri.</p>`};
  document.addEventListener("change",e=>{if(e.target.id==="lgNama"&&e.target.value==="__manual__"){ROS.manual=true; ROS.manualSt={}; namaRefresh(); const n=document.getElementById("lgNama"); if(n) n.focus()}
   if(e.target.id==="lgKelas"){ROS.manual=null; ROS.manualSt=null}},true);
  document.addEventListener("click",e=>{if(e.target.closest("[data-act=lgList]")){e.preventDefault(); ROS.manual=false; ROS.manualSt=null; namaRefresh()}});
@@ -7219,7 +7220,7 @@ function lmsGuruOk(v){let x=2166136261>>>0;for(const c of new TextEncoder().enco
  const num=v=>{const x=Number(v); return v!==""&&v!=null&&isFinite(x)?x:null};
  /* status satu unit dari tiga komponen */
  function judge(aw,fo,lk){const miss=[],low=[];
-  [["Initial Assessment",aw],["Formative",fo],["LKPD",lk]].forEach(([l,v])=>{if(v===""||v==null) miss.push(l); else{const x=num(v); if(x!=null&&x<KK) low.push(l+" "+x)}});
+  [["Asesmen Awal",aw],["Formatif",fo],["LKPD",lk]].forEach(([l,v])=>{if(v===""||v==null) miss.push(l); else{const x=num(v); if(x!=null&&x<KK) low.push(l+" "+x)}});
   return {rem:miss.length>0||low.length>0,miss,low}}
  const esc2=s=>typeof esc==="function"?esc(s):String(s);
 
@@ -7286,15 +7287,15 @@ function lmsGuruOk(v){let x=2166136261>>>0;for(const c of new TextEncoder().enco
   const btn=(n,t,l)=>`<button class="btn sm" data-act="rmGo" data-n="${n}" data-t="${t}">${l}</button>`;
   return `<div class="sec-h"><span class="ic">🔁</span><h2>Remedial & Pengayaan · Semester 1</h2></div>
   <div class="card pad stack" style="background:linear-gradient(180deg,${rem.length?"#fff4e5":"#eafaf0"},var(--card))">
-   <h3 style="margin:0;font-size:20px">${rem.length?`🔁 You have ${rem.length} unit${rem.length>1?"s":""} to complete (remedial)`:"🌟 Great job! You are ready for enrichment"}</h3>
-   <p class="small muted" style="margin:0">Each unit needs the Initial Assessment, the Formative test, and the LKPD, all with a score of at least ${KK}.</p></div>
+   <h3 style="margin:0;font-size:20px">${rem.length?`🔁 Ada ${rem.length} unit yang perlu kamu selesaikan (remedial)`:"🌟 Hebat! Kamu siap mengerjakan pengayaan"}</h3>
+   <p class="small muted" style="margin:0">Setiap unit tuntas bila Asesmen Awal, Formatif, dan LKPD sudah dikerjakan dengan nilai minimal ${KK}.</p></div>
   <div class="rm-cards">${L.map(x=>`<div class="card pad stack rm-card ${x.rem?"bad":"good"}">
-    <div class="row" style="justify-content:space-between;align-items:center"><b>${UL(x.n)} · ${esc2(UT(x.n))}</b>${x.rem?'<span class="pill bad">Remedial</span>':'<span class="pill good">Enrichment</span>'}</div>
-    <div class="small">Initial Assessment: <b>${x.aw===""?"not done":x.aw}</b> · Formative: <b>${x.fo===""?"not done":x.fo}</b> · LKPD: <b>${x.lk===""?"not done":x.lk}</b></div>
-    ${x.rem?`<div class="row" style="gap:6px;flex-wrap:wrap">${(x.aw===""||num(x.aw)<KK)?btn(x.n,"awal","📝 Initial Assessment"):""}${(x.lk===""||num(x.lk)<KK)?btn(x.n,"lkpd","📄 LKPD"):""}${(x.fo===""||num(x.fo)<KK)?btn(x.n,"kuis","✅ Formative"):""}</div>`
-     :`<div class="row" style="gap:6px;flex-wrap:wrap"><button class="btn green sm" data-act="rmEnr">🌟 Enrichment task</button><button class="btn ghost sm" data-act="go" data-v="qbank">🎯 Question Bank</button></div>`}
+    <div class="row" style="justify-content:space-between;align-items:center"><b>${UL(x.n)} · ${esc2(UT(x.n))}</b>${x.rem?'<span class="pill bad">Remedial</span>':'<span class="pill good">Pengayaan</span>'}</div>
+    <div class="small">Asesmen Awal: <b>${x.aw===""?"belum":x.aw}</b> · Formatif: <b>${x.fo===""?"belum":x.fo}</b> · LKPD: <b>${x.lk===""?"belum":x.lk}</b></div>
+    ${x.rem?`<div class="row" style="gap:6px;flex-wrap:wrap">${(x.aw===""||num(x.aw)<KK)?btn(x.n,"awal","📝 Asesmen Awal"):""}${(x.lk===""||num(x.lk)<KK)?btn(x.n,"lkpd","📄 LKPD"):""}${(x.fo===""||num(x.fo)<KK)?btn(x.n,"kuis","✅ Formatif"):""}</div>`
+     :`<div class="row" style="gap:6px;flex-wrap:wrap"><button class="btn green sm" data-act="rmEnr">🌟 Tugas pengayaan</button><button class="btn ghost sm" data-act="go" data-v="qbank">🎯 Bank Soal</button></div>`}
   </div>`).join("")}</div>
-  <p class="small muted">If a friend sent your group's LKPD, your teacher's list will count it for you.</p>`}
+  <p class="small muted">Kalau LKPD kelompokmu dikirim temanmu, nilaimu tetap dihitung di daftar guru.</p>`}
 
  /* ---------- pasang ke aplikasi ---------- */
  const _render=render;
