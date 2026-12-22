@@ -1,0 +1,258 @@
+## 7
+meta: sem=2 | el=2 | emoji=🍳 | model=PjBL | mode=read | tp=F.2.1
+title: Produksi Pangan yang Aman dan Efisien
+desc: Membuat produk olahan pangan sesuai proposal dengan resep baku, kebersihan, titik kendali, dan pembagian kerja yang efisien.
+tt: Produksi – hari pertama dapur abon
+mt: Hari Pertama di Dapur Abon
+text: Pukul tujuh pagi, dapur sekolah sudah ramai. Kelompok Nabila memulai produksi abon cakalang pertama. Nabila memeriksa daftar: ikan dingin, meja bersih, rambut tertutup, tangan dicuci 20 detik.¶Setiap langkah ditulis dalam [[prosedur kerja]]. Isinya urutan, takaran, suhu, waktu, dan penanggung jawab. Dengan prosedur itu, anggota yang baru datang pun dapat bekerja dengan benar.¶Beberapa langkah lebih menentukan keamanan daripada yang lain. Langkah seperti ini disebut [[titik kendali kritis]]. Pada abon, titiknya adalah penerimaan ikan, pemasakan, dan pengeringan. Suhu ikan harus 4 °C atau lebih dingin. Abon harus kering sebelum dikemas agar tidak berjamur.¶Bakteri berkembang cepat antara 5 °C dan 60 °C. Rentang ini disebut zona bahaya. Makanan matang tidak boleh dibiarkan lebih dari dua jam pada suhu itu. Pisau dan talenan ikan mentah dipisahkan dari yang matang untuk mencegah [[kontaminasi silang]].¶Pada hari pertama mereka memerlukan 9 jam untuk 80 bungkus. Ternyata tiga orang sering menunggu satu wajan. Setelah urutan kerja diubah, produksi berikutnya selesai dalam 6 jam.
+focus: Titik kendali kritis = langkah yang harus dikendalikan agar bahaya pangan dapat dicegah ;; Kontaminasi silang = perpindahan kuman dari bahan mentah atau alat kotor ke makanan matang ;; Prosedur kerja = petunjuk tertulis tentang urutan, takaran, suhu, waktu, dan penanggung jawab
+fex: Suhu penyimpanan dingin 4 °C atau kurang, makanan panas di atas 60 °C ;; Delapan puluh bungkus dalam 6 jam berarti sekitar 13 bungkus setiap jam ;; Talenan merah untuk ikan mentah, hijau untuk sayur
+quiz: Rentang suhu yang membuat bakteri cepat berkembang adalah … || 5–60 °C || −18–0 °C || 80–100 °C || 100–120 °C || Disebut zona bahaya.
+quiz: Abon harus kering sebelum dikemas agar … || jamur tidak tumbuh || beratnya bertambah || warnanya pucat || bumbunya hilang || Air mendukung pertumbuhan mikroorganisme.
+quiz: Pisau bekas ikan mentah dipakai memotong abon matang. Bahayanya adalah … || kontaminasi silang || rendemen naik || biaya tetap turun || pajak bertambah || Kuman berpindah melalui alat.
+quiz: Waktu produksi turun dari 9 jam menjadi 6 jam. Penghematannya adalah … || sepertiga || separuh || dua pertiga || 6% || 3 dari 9 jam.
+quiz: Prosedur kerja tertulis berguna agar … || hasil sama walaupun pekerjanya berganti || pekerja tidak perlu dilatih || resepnya berubah setiap hari || biaya bahan hilang || Setiap orang mengikuti petunjuk yang sama.
+task: Amati dapur di rumah. Tulis tiga kebiasaan yang sudah aman dan dua yang berisiko, lalu usulkan perbaikannya dengan sopan.
+disc: Pesanan mendadak bertambah dua kali lipat dan waktu sangat sempit. Langkah mana yang boleh dipercepat, dan mana yang tidak boleh dilewati?
+pem: Dua kelompok memakai resep yang sama. Produk yang satu tahan sebulan, yang lain berjamur dalam seminggu. Apa yang berbeda di dapurnya? || Murid memasak dengan celemek dan penutup kepala || sky(#fff0dc,#ffffff) + ground(180,#e6cba0) + pot(95,170,.75) + txt(195,167,"🌡️",44) + person(325,197,.85,#dc2626) + txt(190,40,"resep sama, hasil berbeda?",20,#14306e) + txt(150,82,"zona bahaya 5–60 °C",14,#b91c1c) + txt(200,217,"bersih · takar · kendalikan · catat",12,#7c2d12)
+lead: Produk yang aman dibuat oleh kebiasaan yang tertib, bukan oleh keberuntungan.
+sec: Kebersihan pekerja dan tempat || Cuci tangan, tutup rambut, lepas perhiasan, dan jangan bekerja ketika sakit perut atau batuk. || Cuci tangan 20 detik dengan sabun
+sec: Titik kendali kritis || Tentukan bahaya, batas aman, cara memeriksa, dan tindakan jika batas dilewati. || Ikan di atas 4 °C ditolak
+sec: Mengatur alur kerja || Tata alat mengikuti urutan agar bahan mentah tidak bertemu produk matang. || Terima – cuci – masak – kering – kemas
+sec: Menghitung efisiensi || Cari langkah yang membuat orang menunggu. Bagi tugas atau ubah urutannya. || Satu wajan menjadi penghambat
+sec: Catatan produksi || Tulis tanggal, kode, jumlah bahan, hasil, produk rusak, dan nama petugas. || Kode 220126-A berarti dibuat 22 Januari 2026, kelompok A
+lkpd: Produksi Pertama || 2 × 80 menit || Laksanakan produksi sesuai proposal. Satu anggota mencatat waktu setiap langkah, satu orang memeriksa suhu dan kebersihan. Pakai celemek, penutup kepala, dan sarung tangan tahan panas. ;; Tabel pengamatan: || Catatan produksi || Langkah;Waktu (menit);Suhu (°C);Petugas;Masalah / Penerimaan bahan;…;…;…;… / Persiapan;…;–;…;… / Pemasakan;…;…;…;… / Pengeringan atau pendinginan;…;…;…;… / Pengemasan;…;–;…;…
+proj: Dapur Percontohan || Kelompok (4–5 orang) || Bagaimana menata dapur kecil agar pangan aman dan pekerjaannya tidak bertabrakan? || Denah dapur, prosedur kerja bergambar, dan daftar periksa harian. || Gambar denah sekarang. ;; Catat gerak setiap pekerja. ;; Temukan titik silang bahan mentah dan matang. ;; Rancang denah baru dan daftar periksa. ;; Uji dalam satu kali produksi. || “Bersih alurnya, aman isinya.”
+game: Roket Dapur Aman || 🍳 || rocket || Luncurkan roket dengan memilih suhu, urutan, dan kebiasaan yang aman. || Kebersihan ;; Suhu dan titik kendali ;; Alur dan efisiensi
+g1: Mencuci tangan dengan sabun dilakukan sekitar … || 20 detik || 2 detik || 20 menit
+g1: Pekerja yang diare sebaiknya … || tidak mengolah pangan || tetap memasak || mencicipi masakan
+g1: Rambut harus ditutup agar … || tidak jatuh ke makanan || cepat panjang || tidak panas
+g1: Talenan ikan mentah dan sayur matang harus … || dipisah || ditumpuk || dicuci seminggu sekali
+g1: Perhiasan dilepas karena … || dapat menyimpan kotoran dan terjatuh || terlalu mahal || mengubah rasa
+g2: Suhu lemari pendingin yang aman adalah … || 4 °C || 15 °C || 25 °C
+g2: Makanan panas dijaga pada suhu di atas … || 60 °C || 30 °C || 45 °C
+g2: Batas makanan matang di suhu ruang adalah … || 2 jam || 8 jam || 24 jam
+g2: Langkah yang wajib dikendalikan demi keamanan disebut … || titik kendali kritis || titik impas || titik tolak
+g2: Ikan tiba dengan suhu 12 °C sebaiknya … || ditolak || langsung digoreng tanpa diperiksa || dijemur
+g3: 90 bungkus dalam 6 jam berarti … bungkus per jam. || 15 || 54 || 84
+g3: Langkah yang membuat pekerja lain menunggu disebut … || penghambat || pelengkap || pemasok
+g3: Urutan yang benar adalah … || cuci, masak, dinginkan, kemas || kemas, masak, cuci || dinginkan, cuci, masak
+g3: Kode produksi memudahkan … || penelusuran jika ada masalah || kenaikan harga || pengurangan berat
+g3: Produk rusak harus … || dicatat dan dicari penyebabnya || dijual diam-diam || dilupakan
+info: Produksi Aman || 🧼:Bersih:tangan, alat, tempat ;; 🌡️:Suhu:hindari 5–60 °C ;; 🔀:Alur:mentah terpisah dari matang ;; 🗒️:Catat:kode, waktu, masalah || Tertib membuat mutu tetap
+flow: Mengendalikan Satu Langkah Kritis || io:Input: langkah yang berbahaya jika salah ;; p:Tentukan batas amannya ;; p:Ukur suhu atau waktunya ;; d:Apakah masih dalam batas?|Hentikan, perbaiki, atau tolak bahannya ;; p:Lanjutkan dan catat hasilnya ;; io:Output: produk aman untuk langkah berikutnya
+## 8
+meta: sem=2 | el=2 | emoji=📦 | model=PjBL | mode=read | tp=F.2.2
+title: Kemasan, Label, dan Legalitas Pangan
+desc: Mengemas produk olahan pangan dengan bahan yang sesuai, label yang lengkap dan jujur, serta memahami izin dan sertifikasinya.
+tt: Pengemasan – keripik yang melempem
+mt: Keripik Renyah yang Tiba-Tiba Melempem
+text: Keripik sagu kelompok Rahmi renyah ketika dibuat, tetapi melempem setelah lima hari. Resepnya tidak salah. Penyebabnya plastik tipis yang mudah ditembus uap air.¶Kemasan memiliki empat tugas: melindungi, memuat, memberi keterangan, dan menarik perhatian. Bahan dipilih sesuai musuh produknya. Keripik takut [[uap air]], abon takut minyaknya teroksidasi, dan sirup takut bocor.¶Rahmi menguji tiga bahan. Dalam plastik tipis, keripik melempem pada hari ke-5. Dalam plastik tebal pada hari ke-20. Dalam kemasan berlapis aluminium, keripik tetap renyah setelah 60 hari. Harganya berbeda Rp900 setiap bungkus.¶Bagian depan kemasan harus terbaca dalam tiga detik. Bagian belakang memuat [[label]]: nama produk, daftar bahan, berat bersih, nama dan alamat pembuat, kode produksi, tanggal kedaluwarsa, dan nomor izin. Keterangan alergi seperti kacang kenari dan ikan harus jelas.¶Pangan olahan rumah tangga yang berisiko rendah memerlukan nomor [[P-IRT]] yang diurus secara daring. Sejak 18 Oktober 2026, makanan dan minuman usaha mikro dan kecil juga wajib bersertifikat halal. Label yang jujur melindungi pembeli dan pembuatnya.
+focus: Label pangan = keterangan pada kemasan tentang isi, pembuat, dan keamanan produk ;; P-IRT = nomor pangan produksi industri rumah tangga untuk pangan olahan berisiko rendah ;; Umur simpan = lama produk tetap aman dan bermutu dalam kemasannya
+fex: Kemasan berlapis aluminium menahan uap air dan cahaya ;; “Mengandung ikan dan kacang kenari” adalah peringatan alergi ;; Berat bersih 80 g berarti berat isi tanpa kemasan
+quiz: Keripik melempem karena kemasannya mudah ditembus … || uap air || suara || panas matahari saja || listrik || Keripik menyerap air dari udara.
+quiz: Keterangan yang wajib ada pada label pangan adalah … || daftar bahan dan tanggal kedaluwarsa || nama guru pembimbing || harga bahan mentah || jumlah pesaing || Keduanya melindungi pembeli.
+quiz: Berat isi 100 g dan berat kemasan 12 g. Berat bersih yang ditulis adalah … || 100 g || 112 g || 88 g || 12 g || Kemasannya tidak dihitung.
+quiz: Produk mengandung kenari. Hal yang harus ditulis jelas adalah … || peringatan alergi || asal kota pembeli || resep lengkapnya || jumlah pekerja || Alergi kacang dapat berbahaya.
+quiz: Klaim yang tidak boleh ditulis tanpa bukti adalah … || menyembuhkan diabetes || mengandung kenari || berat bersih 80 g || dibuat di Ternate || Klaim kesehatan harus terbukti dan diizinkan.
+task: Kumpulkan tiga kemasan pangan bekas. Periksa kelengkapan labelnya dengan daftar periksa, lalu beri nilai dan saran perbaikannya.
+disc: Kemasan besar dengan isi sedikit membuat produk terlihat banyak. Apakah itu strategi pemasaran atau menipu pembeli?
+pem: Keripik yang sama tahan lima hari di satu kemasan dan dua bulan di kemasan lain. Apa yang dijaga oleh kemasan itu? || Murid memasang label pada kemasan keripik || sky(#e8f3fb,#ffffff) + ground(180,#c4dbea) + txt(90,167,"📦",50) + txt(195,167,"🏷️",46) + person(325,197,.85,#0369a1) + txt(190,40,"kemasan menjaga apa?",20,#14306e) + txt(150,82,"5 hari → 60 hari",15,#b91c1c) + txt(200,217,"lindungi · jelaskan · tarik · patuhi",12,#1e3a5f)
+lead: Kemasan adalah pelindung produk sekaligus janji pembuat kepada pembelinya.
+sec: Memilih bahan kemasan || Kenali musuh produk: air, udara, cahaya, benturan, atau serangga. Pilih bahan yang menahannya dan aman bagi pangan. || Kaca untuk sirup, aluminium berlapis untuk keripik
+sec: Menguji umur simpan || Simpan contoh pada kondisi sama, periksa setiap beberapa hari, dan hentikan jika mutunya turun. || Tulis tanggal lebih awal daripada batas uji
+sec: Isi label || Nama produk, daftar bahan dari yang terbanyak, berat bersih, pembuat, kode, kedaluwarsa, nomor izin, dan keterangan halal. || Huruf harus mudah dibaca
+sec: Legalitas || Nomor induk berusaha dan P-IRT diurus melalui layanan daring pemerintah. Pangan berisiko tinggi seperti daging beku memerlukan izin BPOM. || Tanyakan ke dinas kesehatan setempat
+sec: Desain yang jujur || Gambar harus sesuai isi. Hindari klaim yang belum terbukti. || Foto kenari hanya jika produknya mengandung kenari
+lkpd: Uji Kemasan dan Rancangan Label || 80 menit, dilanjutkan pengamatan 10 hari || Kemas produk kering yang sama dalam tiga bahan. Periksa kerenyahan setiap dua hari dengan skala 1 sampai 5. Rancang label lengkap untuk produk kelompok dan periksa silang dengan kelompok lain. ;; Tabel pengamatan: || Nilai kerenyahan dalam tiga kemasan || Hari;Plastik tipis;Plastik tebal;Berlapis aluminium / 0;5;5;5 / 2;…;…;… / 4;…;…;… / 6;…;…;… / 8;…;…;… / 10;…;…;…
+proj: Wajah Baru Produk Lokal || Kelompok (4–5 orang) || Bagaimana memperbaiki kemasan produk tetangga agar lebih tahan, lengkap, dan menarik? || Rancangan kemasan baru, label lengkap, dan hitungan tambahan biayanya. || Pilih produk warga yang bersedia. ;; Tanyakan masalah kemasannya. ;; Uji dua bahan kemasan. ;; Rancang label sesuai ketentuan. ;; Serahkan berkas dan ajarkan pemakaiannya. || “Kemasan jujur, pembeli percaya.”
+game: Duel Kemasan || 📦 || duel || Adu cepat memilih bahan kemasan, isi label, dan izin yang tepat. || Bahan kemasan ;; Label ;; Izin dan kejujuran
+g1: Kemasan terbaik untuk menahan uap air adalah … || berlapis aluminium || kertas tipis || daun kering
+g1: Sirup pala sebaiknya dikemas dalam … || botol kaca || kantong kertas || kotak kardus tanpa pelapis
+g1: Cahaya merusak minyak pada abon, jadi kemasannya sebaiknya … || tidak tembus cahaya || bening || berlubang
+g1: Kemasan yang bersentuhan dengan makanan harus … || aman untuk pangan || berwarna mencolok || bekas koran
+g1: Umur simpan ditentukan melalui … || uji penyimpanan || tebakan || permintaan pembeli
+g2: Daftar bahan ditulis mulai dari yang … || terbanyak || termurah || terakhir dibeli
+g2: Berat isi tanpa kemasan disebut berat … || bersih || kotor || jenis
+g2: Kode produksi berguna untuk … || menelusuri produk bermasalah || menentukan warna || menaikkan harga
+g2: “Baik digunakan sebelum” menunjukkan … || batas mutu produk || tanggal lahir pembuat || jam buka toko
+g2: Peringatan alergi ditujukan kepada … || pembeli yang peka terhadap bahan itu || pesaing || kurir
+g3: Nomor izin pangan rumah tangga berisiko rendah adalah … || P-IRT || NISN || NPSN
+g3: Daging olahan beku memerlukan izin dari … || BPOM || kantor pos || sekolah
+g3: Gambar pada kemasan harus … || sesuai dengan isi || lebih indah daripada isi || disalin dari merek lain
+g3: Meniru logo merek terkenal adalah … || pelanggaran || kreativitas || kewajiban
+g3: Klaim “tanpa pengawet” boleh ditulis jika … || benar dan dapat dibuktikan || pembeli menyukainya || produknya mahal
+info: Kemasan dan Label || 🛡️:Lindungi:air, udara, cahaya ;; 🏷️:Jelaskan:bahan dan kedaluwarsa ;; ✅:Patuhi:izin dan halal ;; 🤝:Jujur:gambar sesuai isi || Kemasan adalah janji
+flow: Merancang Kemasan || io:Input: sifat produk dan pembelinya ;; p:Tentukan hal yang merusak produk ;; p:Pilih dan uji bahan kemasan ;; d:Apakah umur simpannya cukup?|Ganti bahan atau perbaiki proses ;; p:Susun label lengkap dan desainnya ;; io:Output: kemasan siap cetak dan diurus izinnya
+## 9
+meta: sem=2 | el=2 | emoji=📣 | model=PjBL | mode=read | tp=F.2.3
+title: Strategi Pemasaran Produk Pangan
+desc: Menerapkan strategi produk, harga, tempat, dan promosi untuk meningkatkan daya saing produk secara jujur.
+tt: Pemasaran – seribu yang melihat, sepuluh yang membeli
+mt: Seribu Mata, Sepuluh Pembeli
+text: Video abon kelompok Nabila ditonton 5.000 kali. Mereka bersorak, lalu bingung. Hanya 50 orang yang membeli. Apakah pemasarannya berhasil?¶Pemasaran bukan hanya promosi. Ada empat unsur yang harus cocok: produk, harga, tempat, dan [[promosi]]. Abon yang enak dengan harga tepat tetap sulit laku jika pembeli tidak tahu tempat membelinya.¶Nabila menggambar perjalanan pembeli seperti [[corong]]. Dari 5.000 penonton, 250 bertanya atau 5%. Dari 250 yang bertanya, 50 membeli atau 20%. Bagian yang paling sempit perlu diperbaiki lebih dahulu. Ternyata banyak yang tidak menemukan harga dan cara memesan.¶Video baru dibuat. Isinya proses memasak yang bersih, harga, cara memesan, dan testimoni pembeli sungguhan. Penontonnya hanya 3.000, tetapi pembelinya 120 orang.¶Mereka berjanji menjaga kepercayaan. Tidak ada testimoni palsu, tidak ada foto dari internet, dan keluhan dijawab dalam satu hari. Pembeli yang puas kembali membeli dan menceritakannya. Itulah promosi [[paling murah]] sekaligus paling kuat.
+focus: Bauran pemasaran = perpaduan produk, harga, tempat, dan promosi ;; Corong pemasaran = tahap calon pembeli mulai dari melihat, bertanya, sampai membeli ;; Testimoni = pendapat jujur pembeli yang sudah memakai produk
+fex: 250 dari 5.000 penonton berarti 5% ;; Titip jual di pelabuhan memperpendek jarak ke pembeli oleh-oleh ;; Biaya promosi Rp300.000 untuk 60 pembeli baru berarti Rp5.000 setiap pembeli
+quiz: Dari 3.000 penonton terdapat 120 pembeli. Persentasenya adalah … || 4% || 12% || 40% || 25% || 120 : 3.000.
+quiz: Banyak yang bertanya tetapi sedikit yang membeli karena cara memesan tidak jelas. Yang harus diperbaiki adalah … || informasi pemesanan || jumlah penonton || warna abon || nama kelompok || Bagian sempit pada corong diperbaiki dahulu.
+quiz: Menaruh produk di pelabuhan termasuk unsur … || tempat || harga || produk || promosi || Pembeli oleh-oleh berada di sana.
+quiz: Memakai testimoni palsu berbahaya karena … || menipu pembeli dan merusak kepercayaan || membuat produk terlalu laku || menambah berat produk || mengurangi biaya || Kepercayaan sulit dikembalikan.
+quiz: Biaya promosi Rp400.000 menghasilkan 80 pembeli baru. Biaya setiap pembeli adalah … || Rp5.000 || Rp320.000 || Rp50.000 || Rp4.800 || 400.000 : 80.
+task: Buat rancangan satu unggahan untuk produk pangan lokal: foto, tiga kalimat, harga, dan cara memesan. Minta dua orang menilai kejelasannya.
+disc: Pembeli menulis ulasan buruk yang tidak sepenuhnya benar. Apakah sebaiknya dihapus, dibantah, atau dijawab? Tulis contoh jawabannya.
+pem: Lima ribu orang melihat, tetapi hanya lima puluh yang membeli. Di mana pembeli lainnya berhenti? || Murid memotret produk dengan ponsel || sky(#fdeaf3,#ffffff) + ground(180,#eccadb) + txt(90,167,"📱",48) + txt(195,167,"📣",46) + person(325,197,.85,#be185d) + txt(190,40,"di mana pembeli berhenti?",20,#14306e) + txt(150,82,"5.000 → 250 → 50",15,#b91c1c) + txt(200,217,"produk · harga · tempat · promosi",12,#831843)
+lead: Pemasaran mempertemukan produk yang tepat dengan orang yang memerlukannya.
+sec: Produk dan harga || Tonjolkan satu keunggulan. Harga harus sesuai HPP, pesaing, dan nilai yang dirasakan pembeli. || Paket tiga bungkus Rp85.000
+sec: Tempat dan pengiriman || Jual langsung, titip jual, pesan daring, atau lewat penjual kembali. Hitung potongan setiap jalur. || Titip jual dengan potongan 15%
+sec: Isi promosi || Foto terang, manfaat nyata, harga, dan cara memesan. Satu unggahan, satu pesan. || Proses memasak yang bersih menarik perhatian
+sec: Mengukur hasil || Catat yang melihat, bertanya, membeli, dan membeli lagi. || Perbaiki tahap yang paling sempit
+sec: Melayani pembeli || Jawab cepat, akui kesalahan, ganti produk rusak, dan ucapkan terima kasih. || Pelanggan lama lebih murah daripada pelanggan baru
+lkpd: Rencana Pemasaran Dua Minggu || 80 menit, dilanjutkan pelaksanaan || Susun bauran pemasaran, buat jadwal enam unggahan atau kegiatan, lalu catat hasilnya. Pakai akun usaha yang diawasi guru dan jangan mencantumkan data pribadi pembeli. ;; Tabel pengamatan: || Hasil pemasaran dua minggu || Kegiatan;Melihat;Bertanya;Membeli;Biaya (Rp) / Unggahan 1;…;…;…;… / Unggahan 2;…;…;…;… / Titip jual;…;…;…;… / Bazar kelas;…;…;…;… / Pesan berantai;…;…;…;…
+proj: Pekan Pasar Murid || Kelompok (4–5 orang) || Strategi apa yang paling banyak mendatangkan pembeli dengan biaya paling kecil? || Pelaksanaan dua jalur penjualan, data corong, dan rekomendasi. || Pilih dua jalur penjualan. ;; Siapkan isi promosi yang jujur. ;; Jalankan selama satu pekan. ;; Hitung biaya setiap pembeli. ;; Bandingkan dan putuskan jalur terbaik. || “Jujur mengenalkan, setia dilanggani.”
+game: Kabur dari Corong Sempit || 📣 || escape || Pecahkan teka-teki pemasaran agar pembeli sampai ke akhir corong. || Bauran pemasaran ;; Corong dan angka ;; Kejujuran dan layanan
+g1: Unsur bauran pemasaran adalah produk, harga, tempat, dan … || promosi || pajak || pabrik
+g1: Paket hemat tiga bungkus termasuk strategi … || harga || tempat || resep
+g1: Titip jual di koperasi termasuk unsur … || tempat || produk || harga
+g1: Keunggulan produk sebaiknya … || satu dan jelas || sepuluh sekaligus || dirahasiakan
+g1: Foto produk yang baik adalah foto … || produk sendiri dengan cahaya terang || milik merek lain || yang gelap
+g2: 200 dari 4.000 penonton bertanya. Persentasenya … || 5% || 20% || 2%
+g2: 40 dari 200 penanya membeli. Persentasenya … || 20% || 40% || 5%
+g2: Biaya Rp150.000 untuk 30 pembeli. Setiap pembeli … || Rp5.000 || Rp4.500 || Rp15.000
+g2: Potongan titip jual 15% dari Rp30.000 adalah … || Rp4.500 || Rp15.000 || Rp1.500
+g2: Tahap yang diperbaiki lebih dahulu adalah yang … || paling sempit || paling lebar || paling baru
+g3: Testimoni harus berasal dari … || pembeli sungguhan || anggota kelompok yang menyamar || aplikasi pembuat ulasan
+g3: Keluhan pembeli sebaiknya … || dijawab cepat dan sopan || diabaikan || dibalas dengan marah
+g3: Data nomor telepon pembeli … || dijaga dan tidak disebarkan || dijual || dipajang
+g3: Produk rusak saat dikirim sebaiknya … || diganti || disalahkan kepada pembeli || dibiarkan
+g3: Pembeli yang puas biasanya … || membeli lagi dan bercerita || melupakan produk || meminta uang kembali
+info: Strategi Pemasaran || 🎁:Produk:satu keunggulan jelas ;; 🏷️:Harga:sesuai biaya dan nilai ;; 📍:Tempat:dekat dengan pembeli ;; 📣:Promosi:jujur dan terukur || Kepercayaan adalah modal
+flow: Memperbaiki Penjualan || io:Input: jumlah yang melihat, bertanya, dan membeli ;; p:Hitung persentase setiap tahap ;; p:Temukan tahap yang paling sempit ;; d:Apakah penyebabnya sudah diketahui?|Tanyakan kepada lima calon pembeli ;; p:Perbaiki satu hal dan ukur lagi ;; io:Output: strategi yang terbukti lebih baik
+## 10
+meta: sem=2 | el=3 | emoji=📒 | model=PBL | mode=read | tp=F.3.1
+title: Pencatatan Keuangan dan Laba Rugi
+desc: Mengevaluasi kesehatan usaha melalui catatan kas, laporan laba rugi, piutang, dan persediaan.
+tt: Masalah – uang di laci tidak cocok
+mt: Uang di Laci Tidak Cocok dengan Catatan
+text: Setelah satu bulan berjualan, uang di laci kelompok Nabila Rp1.150.000. Menurut ingatan mereka seharusnya lebih dari dua juta. Tidak ada yang mencuri. Yang tidak ada adalah catatan.¶Bu Guru memberi dua aturan. Pertama, uang usaha dipisahkan dari uang pribadi. Kedua, setiap uang masuk dan keluar dicatat pada hari itu juga dalam [[buku kas]], lengkap dengan buktinya.¶Dari bukti yang terkumpul, mereka menyusun laporan [[laba rugi]]. Penjualan Rp4.800.000, harga pokok barang yang terjual Rp3.200.000, dan beban lain Rp700.000. Labanya 4.800.000 − 3.200.000 − 700.000 = Rp900.000. Usaha itu untung.¶Lalu mengapa kasnya sedikit? Sebagian penjualan belum dibayar oleh toko titip jual. Uang yang belum diterima ini disebut [[piutang]], jumlahnya Rp600.000. Sebagian lagi berubah menjadi stok kemasan untuk dua bulan.¶Laba menunjukkan apakah usaha menguntungkan. Kas menunjukkan apakah usaha mampu membayar besok pagi. Usaha yang untung pun dapat berhenti jika kasnya habis. Karena itu keduanya diperiksa setiap minggu.
+focus: Buku kas = catatan semua uang yang masuk dan keluar ;; Laporan laba rugi = perhitungan pendapatan dikurangi semua biaya dalam satu masa ;; Piutang = uang usaha yang belum dibayar pembeli atau toko
+fex: Laba = penjualan − harga pokok barang terjual − beban ;; Saldo akhir = saldo awal + uang masuk − uang keluar ;; Toko membayar setiap dua minggu, jadi penjualannya menjadi piutang dahulu
+quiz: Penjualan Rp3.000.000, harga pokok Rp1.800.000, dan beban Rp500.000. Labanya adalah … || Rp700.000 || Rp1.200.000 || Rp2.500.000 || Rp5.300.000 || 3.000.000 − 1.800.000 − 500.000.
+quiz: Usaha untung tetapi kasnya sedikit. Penyebab yang mungkin adalah … || banyak piutang dan stok || tidak ada pembeli || harga jual terlalu tinggi || rendemen naik || Uangnya belum diterima atau berubah menjadi barang.
+quiz: Saldo awal Rp500.000, uang masuk Rp900.000, uang keluar Rp650.000. Saldo akhirnya adalah … || Rp750.000 || Rp1.400.000 || Rp250.000 || Rp2.050.000 || 500.000 + 900.000 − 650.000.
+quiz: Uang usaha dipisahkan dari uang pribadi agar … || untung dan rugi terlihat jelas || uangnya lebih berat || pajaknya hilang || pembelinya bertambah || Pencampuran membuat catatan kacau.
+quiz: Transaksi sebaiknya dicatat … || pada hari terjadinya || setahun sekali || jika ingat saja || setelah uangnya habis || Ingatan mudah keliru.
+task: Catat uang saku yang masuk dan keluar selama satu minggu. Hitung saldonya setiap hari dan bandingkan dengan uang yang benar-benar ada.
+disc: Teman dekat ingin mengambil produk dan membayar bulan depan. Bagaimana kelompok membuat aturan piutang tanpa merusak persahabatan?
+pem: Buku catatan mengatakan untung Rp900.000, tetapi laci hampir kosong. Mana yang benar? || Murid mencocokkan buku kas dan uang || sky(#e6f4ea,#ffffff) + ground(180,#c3dfc9) + txt(90,167,"📒",48) + txt(195,167,"💵",46) + person(325,197,.85,#15803d) + txt(190,40,"untung, tetapi laci kosong?",20,#14306e) + txt(150,82,"laba ≠ kas",17,#b91c1c) + txt(200,217,"catat · pisahkan · hitung · cocokkan",12,#14532d)
+lead: Catatan keuangan adalah cermin usaha. Tanpa cermin, kita tidak tahu apa yang harus diperbaiki.
+sec: Buku kas harian || Tulis tanggal, keterangan, masuk, keluar, dan saldo. Simpan buktinya. || Cocokkan dengan uang di laci setiap sore
+sec: Laporan laba rugi || Hanya biaya barang yang terjual yang dikurangkan, ditambah beban seperti listrik, promosi, dan ongkos. || Stok yang belum terjual bukan biaya bulan ini
+sec: Piutang dan utang || Tulis nama, jumlah, dan tanggal janji bayar. Batasi jumlahnya. || Toko A: Rp600.000, dibayar tanggal 15
+sec: Persediaan || Catat bahan dan produk yang masuk dan keluar. Pakai yang lebih lama dahulu. || Yang masuk pertama keluar pertama
+sec: Membagi laba || Sebagian ditabung untuk usaha, sebagian dibagi, sebagian untuk kegiatan sosial sesuai kesepakatan. || Contoh: 50% usaha, 40% anggota, 10% sosial
+lkpd: Menyusun Laporan Usaha || 80 menit || Dari dua puluh bukti transaksi rekaan, susun buku kas, hitung saldonya, lalu buat laporan laba rugi satu bulan. Jelaskan perbedaan laba dan kas kepada kelompok lain. ;; Tabel pengamatan: || Laporan laba rugi satu bulan || Pos;Jumlah (Rp) / Penjualan;… / Harga pokok barang terjual;… / Laba kotor;… / Beban listrik dan gas;… / Beban promosi;… / Beban lain;… / Laba bersih;…
+proj: Buku Kas Digital Sederhana || Kelompok (4 orang) || Bagaimana membuat catatan keuangan yang mudah dipakai pedagang kecil setiap hari? || Lembar kerja dengan rumus otomatis, contoh isian, dan panduan satu halaman. || Tanyakan kebiasaan mencatat tiga pedagang. ;; Rancang kolom sesedikit mungkin. ;; Buat rumus saldo dan laba. ;; Uji selama satu minggu. ;; Perbaiki dan bagikan. || “Catat hari ini, tenang esok hari.”
+game: Roket Buku Kas || 📒 || rocket || Luncurkan roket dengan menghitung saldo, laba, dan piutang tanpa salah. || Buku kas ;; Laba rugi ;; Piutang dan stok
+g1: Buku kas mencatat … || uang masuk dan keluar || resep || nama pesaing
+g1: Saldo Rp200.000, masuk Rp300.000, keluar Rp100.000. Saldo baru … || Rp400.000 || Rp600.000 || Rp0
+g1: Bukti pembelian disebut … || nota || proposal || label
+g1: Uang usaha sebaiknya disimpan … || terpisah dari uang pribadi || bersama uang jajan || tanpa catatan
+g1: Buku kas dicocokkan dengan uang di laci … || setiap hari || setiap tahun || tidak perlu
+g2: Penjualan Rp2.000.000, harga pokok Rp1.200.000. Laba kotornya … || Rp800.000 || Rp3.200.000 || Rp1.200.000
+g2: Laba kotor Rp800.000, beban Rp300.000. Laba bersihnya … || Rp500.000 || Rp1.100.000 || Rp300.000
+g2: Promosi termasuk … || beban || penjualan || persediaan
+g2: Penjualan Rp1.500.000, semua biaya Rp1.700.000. Hasilnya … || rugi Rp200.000 || laba Rp200.000 || impas
+g2: Laba Rp1.000.000 dibagi 10% untuk sosial. Bagian sosialnya … || Rp100.000 || Rp10.000 || Rp900.000
+g3: Uang yang belum dibayar pembeli disebut … || piutang || utang || kas
+g3: Uang yang harus kita bayar kepada pemasok disebut … || utang || piutang || laba
+g3: Bahan yang masuk lebih dahulu sebaiknya … || dipakai lebih dahulu || dipakai terakhir || dibuang
+g3: Stok kemasan yang menumpuk membuat kas … || berkurang || bertambah || berlipat
+g3: Usaha untung dapat berhenti jika … || kasnya habis || labanya besar || pembelinya banyak
+info: Kesehatan Keuangan || 📒:Kas:masuk, keluar, saldo ;; 📊:Laba:penjualan kurang biaya ;; ⏳:Piutang:uang yang belum datang ;; 📦:Stok:lama dipakai dahulu || Untung harus menjadi uang
+flow: Memeriksa Keuangan Mingguan || io:Input: bukti transaksi satu minggu ;; p:Tulis ke buku kas dan hitung saldo ;; d:Apakah saldo cocok dengan uang di laci?|Telusuri bukti yang belum dicatat ;; p:Hitung penjualan dan biayanya ;; p:Periksa piutang dan stok ;; io:Output: keadaan kas dan laba minggu ini
+## 11
+meta: sem=2 | el=3 | emoji=📊 | model=PBL | mode=read | tp=F.3.2
+title: Evaluasi Mutu Produk dan Proses Berbasis Data
+desc: Melakukan evaluasi berbasis data terhadap kualitas produk dan proses untuk menemukan penyebab utama masalah.
+tt: Masalah – tiga puluh enam bungkus dikembalikan
+mt: Tiga Puluh Enam Bungkus yang Kembali
+text: Dari 200 bungkus bagea yang dikirim, 36 dikembalikan. Berarti 18% cacat. Ikram ingin membeli oven baru karena mengira bagea hancur akibat oven lama. Untung kelompoknya menghitung dahulu.¶Mereka mengelompokkan cacatnya. Kemasan bocor 18 bungkus, bagea hancur 9, label miring 6, dan berat kurang 3. Kemasan bocor saja sudah separuh dari semua cacat. Data yang diurutkan dari terbesar seperti ini disebut diagram [[Pareto]].¶Lalu mereka bertanya “mengapa” berulang kali. Mengapa bocor? Karena segelnya tidak rapat. Mengapa? Karena suhu alat segel terlalu rendah. Mengapa? Karena alat dipakai sebelum cukup panas. Penyebab terdalam ini disebut [[akar masalah]].¶Perbaikannya murah: menunggu tiga menit sampai alat panas dan menguji satu bungkus dengan menekannya di dalam air. Pada pengiriman berikutnya, bocor turun dari 18 menjadi 2 bungkus.¶Ikram tersenyum malu. Oven baru seharga tiga juta tidak akan menyelesaikan masalah. [[Data]] membuat kelompoknya memperbaiki hal yang benar, bukan hal yang paling mudah disalahkan.
+focus: Cacat produk = produk yang tidak memenuhi ukuran mutu yang ditetapkan ;; Diagram Pareto = grafik penyebab masalah yang diurutkan dari yang terbesar ;; Akar masalah = penyebab paling dasar yang jika diperbaiki akan mencegah masalah berulang
+fex: 36 dari 200 bungkus cacat berarti 18% ;; Kemasan bocor 18 dari 36 cacat berarti 50% ;; Bertanya “mengapa” sampai lima kali membantu menemukan akar masalah
+quiz: Dari 150 produk, 12 cacat. Persentase cacatnya adalah … || 8% || 12% || 18% || 1,25% || 12 : 150.
+quiz: Diagram Pareto membantu kita … || mendahulukan masalah terbesar || menghapus data || menaikkan harga || memilih warna kemasan || Penyebab diurutkan dari yang terbesar.
+quiz: Bertanya “mengapa” berulang kali bertujuan … || menemukan akar masalah || mencari orang yang disalahkan || memperlama rapat || menambah biaya || Yang diperbaiki adalah penyebabnya.
+quiz: Setelah perbaikan, kebocoran turun dari 18 menjadi 2 bungkus. Penurunannya sekitar … || 89% || 16% || 50% || 11% || 16 : 18.
+quiz: Ukuran mutu yang baik adalah … || berat 100 g dengan toleransi 3 g || rasanya lumayan || kemasannya bagus || terlihat enak || Dapat diukur dan diperiksa.
+task: Periksa sepuluh barang yang sama di rumah, misalnya butir telur atau bungkus mi. Ukur beratnya, catat, lalu tentukan berapa yang menyimpang dari rata-ratanya.
+disc: Seorang anggota sering membuat produk cacat. Bagaimana mengevaluasi prosesnya tanpa mempermalukan orangnya?
+pem: Kelompok ini hampir membeli oven tiga juta rupiah untuk masalah yang selesai dengan menunggu tiga menit. Apa yang menyelamatkan mereka? || Murid memeriksa bungkus produk dan mencatat || sky(#eceafb,#ffffff) + ground(180,#cfcaea) + txt(90,167,"📊",48) + txt(195,167,"🔎",46) + person(325,197,.85,#6d28d9) + txt(190,40,"perbaiki yang mana dahulu?",20,#14306e) + txt(150,82,"bocor 18 dari 36",15,#b91c1c) + txt(200,217,"hitung · urutkan · tanya · perbaiki",12,#3b2a7a)
+lead: Data menunjukkan masalah yang sebenarnya, sehingga perbaikan tepat sasaran.
+sec: Menetapkan ukuran mutu || Tentukan berat, ukuran, warna, kerenyahan, dan kerapatan segel dengan angka atau contoh acuan. || 100 g ± 3 g
+sec: Mengambil contoh || Tidak semua produk harus diperiksa. Ambil contoh secara acak dari awal, tengah, dan akhir produksi. || 10 dari setiap 100 bungkus
+sec: Mengelompokkan cacat || Hitung setiap jenis cacat, urutkan, lalu hitung persentase kumulatifnya. || 50%, 75%, 92%, 100%
+sec: Menemukan akar masalah || Periksa bahan, alat, cara, orang, dan lingkungan. Uji dugaan dengan data. || Suhu alat segel diukur
+sec: Memeriksa hasil perbaikan || Bandingkan cacat sebelum dan sesudah pada jumlah produksi yang setara. || 18% menjadi 9%
+lkpd: Pareto Produk Kelompok || 80 menit || Periksa 50 produk atau kartu produk rekaan. Catat jenis cacatnya, buat diagram Pareto, lakukan lima “mengapa” untuk masalah terbesar, lalu tulis satu perbaikan yang murah. ;; Tabel pengamatan: || Jenis cacat dan persentasenya || Jenis cacat;Banyak;Persentase;Persentase kumulatif / 1. …;…;…;… / 2. …;…;…;… / 3. …;…;…;… / 4. …;…;…;… / Jumlah;…;100%;–
+proj: Dokter Mutu || Kelompok (4–5 orang) || Masalah mutu apa yang paling merugikan usaha kita dan bagaimana mengatasinya dengan biaya kecil? || Laporan evaluasi: data, Pareto, akar masalah, perbaikan, dan hasilnya. || Tetapkan ukuran mutu produk. ;; Kumpulkan data satu kali produksi. ;; Temukan masalah terbesar dan akarnya. ;; Coba satu perbaikan. ;; Bandingkan hasil sebelum dan sesudah. || “Ukur dulu, perbaiki kemudian.”
+game: Duel Mutu || 📊 || duel || Adu cepat menghitung cacat, mengurutkan penyebab, dan menemukan akarnya. || Ukuran mutu ;; Persentase dan Pareto ;; Akar masalah
+g1: Berat 80 g ± 2 g. Produk yang diterima adalah … || 81 g || 77 g || 84 g
+g1: Mengambil contoh secara acak bertujuan agar … || mewakili semua produk || cepat habis || hanya yang bagus terlihat
+g1: Produk yang tidak memenuhi ukuran disebut … || cacat || unggul || baku
+g1: Ukuran mutu yang dapat diperiksa adalah … || diameter 5 cm || cukup besar || agak manis
+g1: Contoh sebaiknya diambil dari … || awal, tengah, dan akhir produksi || akhir saja || produk terbaik
+g2: 5 dari 50 produk cacat berarti … || 10% || 5% || 50%
+g2: Cacat 20, 10, 6, 4. Persentase yang terbesar … || 50% || 20% || 40%
+g2: Cacat turun dari 10% menjadi 4%. Penurunannya … || 6 poin || 40 poin || 14 poin
+g2: Pada Pareto, batang pertama adalah yang … || terbesar || terkecil || terbaru
+g2: Dari 400 produk dengan cacat 3%, yang cacat … || 12 || 3 || 30
+g3: Penyebab paling dasar suatu masalah disebut … || akar masalah || akibat || gejala
+g3: Segel bocor karena alat belum panas. Perbaikannya … || menunggu alat panas dan mengujinya || mengganti pembeli || mengecilkan label
+g3: Evaluasi yang baik mencari … || penyebab dalam proses || orang yang disalahkan || alasan untuk berhenti
+g3: Dugaan penyebab harus … || diuji dengan data || langsung dipercaya || dirahasiakan
+g3: Setelah diperbaiki, langkah berikutnya adalah … || mengukur hasilnya || melupakan masalahnya || menaikkan harga
+info: Evaluasi Mutu || 📏:Ukur:tetapkan batas mutu ;; 🎲:Contoh:ambil secara acak ;; 📊:Pareto:dahulukan yang terbesar ;; ❓:Mengapa:sampai ke akarnya || Data menunjuk masalah yang benar
+flow: Menyelesaikan Masalah Mutu || io:Input: data produk cacat ;; p:Kelompokkan dan urutkan jenisnya ;; p:Pilih masalah terbesar ;; p:Tanyakan mengapa sampai akar masalah ;; d:Apakah perbaikannya menurunkan cacat?|Periksa dugaan lain dan ulangi ;; io:Output: cara kerja baru yang dibakukan
+## 12
+meta: sem=2 | el=3 | emoji=🔄 | model=PjBL | mode=project | tp=F.3.3
+title: Proyek Perbaikan Berkelanjutan dari Umpan Balik Pasar
+desc: Menerapkan strategi perbaikan berkelanjutan melalui umpan balik pembeli terhadap produk olahan pangan.
+tt: Proyek – abon versi kedua
+mt: Abon Versi Kedua
+text: Setelah tiga bulan, kelompok Nabila mengumpulkan 60 tanggapan pembeli. Nilai rata-ratanya 3,6 dari 5. Mereka tidak kecewa. Tanggapan itu menjadi bahan proyek terakhir tahun ini.¶Keluhan dikelompokkan. Terlalu berminyak 24 orang, kemasan sulit ditutup kembali 15, kurang pedas 12, dan harga mahal 9. Empat puluh persen pembeli mengeluhkan minyak. Itulah yang diperbaiki lebih dahulu.¶Mereka memakai [[daur perbaikan]] empat langkah: rencanakan, lakukan, periksa, dan tindak lanjuti. Rencananya memeras abon dengan alat pres. Mereka mencobanya pada satu produksi kecil, lalu meminta 20 pembeli lama menilai.¶Nilainya naik menjadi [[4,4]]. Biaya bertambah Rp500 setiap bungkus, tetapi minyak perasan dapat dipakai lagi dan umur simpan bertambah dua minggu. Cara baru itu ditulis ke dalam prosedur kerja.¶Perbaikan tidak berhenti di sana. Daftar berikutnya sudah menunggu: kemasan dengan penutup ulang. Usaha yang bertahan bukan yang tidak pernah salah, melainkan yang selalu [[mendengarkan]] dan belajar.
+focus: Umpan balik = tanggapan pembeli yang dipakai untuk memperbaiki produk atau layanan ;; Daur perbaikan = rencanakan, lakukan, periksa, tindak lanjuti, lalu ulangi ;; Produksi kecil = percobaan terbatas sebelum perubahan diterapkan pada semua produk
+fex: 24 dari 60 keluhan berarti 40% ;; Nilai naik dari 3,6 menjadi 4,4 berarti bertambah 0,8 ;; Tambahan biaya Rp500 dibandingkan dengan umur simpan yang lebih lama
+quiz: Keluhan yang harus didahulukan adalah … || yang paling banyak dan berpengaruh pada pembeli || yang paling mudah diabaikan || yang disampaikan teman dekat || yang paling lucu || Data menentukan urutannya.
+quiz: Urutan daur perbaikan adalah … || rencanakan, lakukan, periksa, tindak lanjuti || periksa, lupakan, lakukan, rencanakan || lakukan, jual, ganti, berhenti || tindak lanjuti, rencanakan, lakukan, periksa || Setelah selesai, daurnya diulang.
+quiz: Perubahan diuji pada produksi kecil agar … || kerugiannya terbatas jika gagal || pembeli tidak tahu || biayanya lebih besar || resepnya hilang || Risiko dibatasi sebelum diterapkan luas.
+quiz: Dari 60 tanggapan, 15 mengeluhkan kemasan. Persentasenya adalah … || 25% || 15% || 45% || 4% || 15 : 60.
+quiz: Setelah cara baru terbukti baik, langkahnya adalah … || menuliskannya dalam prosedur kerja || merahasiakannya dari anggota || kembali ke cara lama || berhenti mendengarkan pembeli || Hasil baik dibakukan.
+task: Minta tiga orang memberi umpan balik tentang satu karyamu. Pilih satu masukan, perbaiki, lalu tunjukkan lagi kepada mereka.
+disc: Pembeli A menginginkan lebih pedas, pembeli B menginginkan tidak pedas sama sekali. Bagaimana memutuskan tanpa mengecewakan salah satunya?
+pem: Nilai 3,6 dari 5 dapat dianggap gagal atau dianggap petunjuk. Apa yang dilakukan usaha yang bertahan lama? || Murid membaca tanggapan pembeli di papan || sky(#e5f5f3,#ffffff) + ground(180,#bfe0db) + txt(90,167,"💬",48) + txt(195,167,"🔄",46) + person(325,197,.85,#0d9488) + txt(190,40,"dengar, perbaiki, ulangi",20,#14306e) + txt(150,82,"nilai 3,6 → 4,4",16,#b91c1c) + txt(200,217,"rencana · lakukan · periksa · tindak",12,#134e4a)
+lead: Proyek penutup ini mengubah suara pembeli menjadi produk yang lebih baik.
+sec: Mengumpulkan umpan balik || Pakai kartu singkat, pesan setelah pembelian, atau percakapan di tempat jual. Tanyakan hal yang spesifik. || Apa satu hal yang harus kami perbaiki?
+sec: Mengolah tanggapan || Kelompokkan, hitung persentase, dan bedakan selera dengan cacat produk. || Berminyak 40%, kemasan 25%
+sec: Merencanakan perbaikan || Tentukan target, cara, biaya, dan ukuran keberhasilannya. || Nilai rata-rata paling rendah 4,2
+sec: Menguji dan memeriksa || Coba pada produksi kecil, minta pembeli lama menilai, lalu bandingkan angkanya. || 20 pembeli, 40 bungkus
+sec: Membakukan dan melanjutkan || Tulis cara baru dalam prosedur, beri tahu pembeli, dan pilih masalah berikutnya. || Versi 3: kemasan dengan penutup ulang
+lkpd: Rencana Perbaikan Versi Dua || 80 menit, dilanjutkan dua minggu pelaksanaan || Kelompokkan tanggapan pembeli, pilih satu masalah, tulis target dan caranya, lalu jalankan produksi kecil. Ukur hasilnya dengan pertanyaan yang sama seperti sebelumnya. ;; Tabel pengamatan: || Daur perbaikan kelompok || Langkah;Yang dilakukan;Ukuran;Hasil / Rencanakan;…;target: …;– / Lakukan;…;jumlah: …;… / Periksa;…;nilai sebelum: …;nilai sesudah: … / Tindak lanjuti;…;–;…
+proj: Peluncuran Versi Dua || Kelompok (4–5 orang) || Bagaimana menunjukkan bahwa suara pembeli benar-benar memperbaiki produk kita? || Produk versi dua, papan data sebelum dan sesudah, serta pemaparan tujuh menit pada bazar akhir tahun. || Kumpulkan paling sedikit 30 tanggapan. ;; Pilih masalah dan tetapkan target. ;; Jalankan daur perbaikan. ;; Bandingkan data sebelum dan sesudah. ;; Luncurkan dan sampaikan terima kasih kepada pembeli. || “Didengar, diperbaiki, disajikan lagi.”
+game: Kabur dari Keluhan || 🔄 || escape || Ubah keluhan menjadi perbaikan sebelum pelanggan pergi. || Umpan balik ;; Daur perbaikan ;; Membandingkan hasil
+g1: Tanggapan pembeli yang dipakai memperbaiki produk disebut … || umpan balik || piutang || penyusutan
+g1: Pertanyaan umpan balik yang baik adalah … || apa satu hal yang harus kami perbaiki || produk kami sempurna, bukan || mengapa Anda cerewet
+g1: 18 dari 45 pembeli mengeluhkan rasa asin. Persentasenya … || 40% || 18% || 27%
+g1: Benda asing di dalam produk termasuk … || cacat yang harus segera ditangani || masalah selera || pujian
+g1: Keluhan sebaiknya dianggap sebagai … || petunjuk perbaikan || serangan pribadi || gangguan
+g2: Langkah pertama daur perbaikan adalah … || merencanakan || memeriksa || menindaklanjuti
+g2: Mencoba perubahan pada 40 bungkus termasuk langkah … || lakukan || rencanakan || tindak lanjuti
+g2: Membandingkan nilai sebelum dan sesudah termasuk langkah … || periksa || lakukan || rencanakan
+g2: Menulis cara baru ke prosedur termasuk langkah … || tindak lanjuti || periksa || lakukan
+g2: Setelah satu daur selesai, usaha sebaiknya … || memulai daur berikutnya || berhenti belajar || menghapus datanya
+g3: Nilai naik dari 3,5 menjadi 4,2. Kenaikannya … || 0,7 || 7,7 || 1,7
+g3: Biaya naik Rp500 dan harga tetap Rp30.000. Laba setiap bungkus … || turun Rp500 || naik Rp500 || tetap
+g3: Agar perbandingan adil, pertanyaan survei harus … || sama || berbeda || lebih mudah
+g3: Keluhan minyak turun dari 24 menjadi 6 orang. Penurunannya … || 75% || 18% || 25%
+g3: Pembeli yang memberi masukan sebaiknya … || diberi tahu hasil perbaikannya || diabaikan || dihapus nomornya
+info: Perbaikan Berkelanjutan || 💬:Dengar:kumpulkan tanggapan ;; 🎯:Rencana:satu masalah, satu target ;; 🧪:Coba:produksi kecil dahulu ;; 📖:Bakukan:lalu ulangi daurnya || Selalu ada versi yang lebih baik
+flow: Menjalankan Daur Perbaikan || io:Input: tanggapan pembeli ;; p:Kelompokkan dan pilih masalah terbesar ;; p:Rencanakan perubahan dan targetnya ;; p:Coba pada produksi kecil dan ukur ;; d:Apakah targetnya tercapai?|Ubah rencana dan coba lagi ;; io:Output: prosedur baru dan masalah berikutnya

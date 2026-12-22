@@ -1,0 +1,84 @@
+## 1
+C Bahan di Pasar Pagi | Sebelum belajar, murid mencatat harga empat bahan pangan lokal di pasar pagi. Datanya ditulis pada tabel berikut. Mereka diminta menebak bahan mana yang mudah diperoleh untuk diolah menjadi produk. | Bahan;Harga (Rp per kg);Ketersediaan / Pisang;8.000;sepanjang tahun / Kenari kupas;120.000;musiman / Ubi kayu;6.000;sepanjang tahun / Ikan cakalang;35.000;tergantung cuaca
+P Bahan termurah yang tersedia sepanjang tahun adalah … || ubi kayu || pisang || kenari kupas || ikan cakalang || Harganya Rp6.000 per kilogram.
+K Pernyataan mana yang sesuai dengan data? || *Kenari kupas paling mahal || *Pisang tersedia sepanjang tahun || *Pasokan ikan dipengaruhi cuaca || Kenari tersedia setiap hari || Ubi kayu lebih mahal daripada pisang || Rp6.000 lebih murah daripada Rp8.000.
+C Ikan Segar Menjadi Ikan Asap | Di Kelas X murid pernah mempelajari olahan ikan. Seorang pengasap menimbang ikan sebelum dan sesudah diasap. Hasil tiga kali kerja ditulis pada tabel berikut dalam kilogram. | Kerja;Ikan segar;Ikan asap / 1;10;6 / 2;20;12 / 3;15;9
+P Bagian ikan yang menjadi ikan asap adalah … || 60% || 40% || 6% || 90% || 6 : 10.
+G Tentukan Benar atau Salah. || Berat ikan berkurang karena airnya keluar =B ;; Hasil ketiga kerja memiliki perbandingan berbeda =S || Semuanya 60%.
+## 2
+C Sampah Dapur Kantin | Petugas kantin menimbang sampah selama satu hari. Hasilnya ditulis pada tabel berikut. Murid mengingat kembali cara mengolah sampah yang pernah dipelajari di Kelas X. | Jenis;Berat (kg) / Kulit buah dan sayur;6 / Plastik;2 / Sisa nasi;3 / Kertas;1
+P Sampah yang dapat dijadikan kompos berjumlah … || 9 kg || 6 kg || 12 kg || 3 kg || Kulit buah dan sisa nasi.
+K Tindakan yang tepat adalah … || *memisahkan sampah sejak awal || *mengurangi plastik sekali pakai || *mengambil nasi secukupnya || membakar semuanya || membuangnya ke got || Mencegah lebih baik daripada membuang.
+C Ikan Kecil dan Ikan Dewasa | Nelayan mencatat ukuran ikan yang ditangkap pada dua tahun. Datanya ditulis pada tabel berikut dalam persen. Warga khawatir karena jumlah tangkapan terus menurun. | Tahun;Ikan kecil (%);Ikan dewasa (%) / 2022;20;80 / 2026;65;35
+P Bahaya menangkap banyak ikan kecil adalah … || ikan tidak sempat berkembang biak || ikannya terlalu berat || lautnya menjadi tawar || harganya selalu turun || Induk masa depan ikut habis.
+G Tentukan Benar atau Salah. || Ikan kecil sebaiknya dilepaskan =B ;; Ikan dewasa yang ditangkap bertambah pada 2026 =S || Turun dari 80% menjadi 35%.
+## 3
+C Camilan Favorit Kelas | Ketua kelas bertanya tentang camilan yang disukai 40 temannya. Hasilnya ditulis pada tabel berikut. Koperasi ingin menambah satu jenis camilan bulan depan. | Camilan;Banyak murid / Keripik pisang;18 / Kue basah;10 / Permen;5 / Buah potong;7
+P Persentase murid yang menyukai keripik pisang adalah … || 45% || 18% || 40% || 22% || 18 : 40.
+K Pernyataan mana yang tepat? || *Keripik pisang paling disukai || *Data membantu koperasi memilih || *Semua murid di kelas itu berjumlah 40 || Permen paling disukai || Koperasi harus menebak saja || 18 + 10 + 5 + 7 = 40.
+C Dua Cara Bertanya | Dua murid menanyakan pendapat tentang minuman buatannya. Pertanyaan dan jawabannya ditulis pada tabel berikut. Guru bertanya pertanyaan mana yang lebih berguna. | Murid;Pertanyaan;Jawaban / Ali;Enak, kan?;Iya / Budi;Apa yang harus diperbaiki?;Terlalu manis
+P Pertanyaan yang lebih berguna untuk perbaikan adalah pertanyaan … || Budi || Ali || keduanya tidak || pembeli || Menghasilkan masukan yang jelas.
+G Tentukan Benar atau Salah. || Pertanyaan Ali mengarahkan jawaban =B ;; Jawaban “iya” sudah cukup untuk memperbaiki resep =S || Tidak menunjukkan apa yang harus diubah.
+## 4
+C Dua Adonan Kue | Murid membuat kue dengan dua takaran gula dan bahan lain yang sama. Nilai rasa dari lima teman ditulis pada tabel berikut. Mereka ingin memilih takaran terbaik. | Takaran gula;Nilai lima teman / 100 g;4, 4, 5, 4, 3 / 200 g;2, 3, 2, 3, 2
+P Rata-rata nilai kue dengan 100 g gula adalah … || 4 || 20 || 5 || 2,4 || 20 : 5.
+K Pernyataan mana yang tepat? || *Kue 100 g gula lebih disukai || *Hanya gula yang dibedakan || *Lebih manis belum tentu lebih enak || Kue 200 g mendapat nilai tertinggi || Semua bahan diubah || Rata-rata kue 200 g hanya 2,4.
+C Resep Nenek | Resep nenek ditulis dengan takaran dapur. Cucunya mengubahnya menjadi gram seperti pada tabel berikut. Tujuannya agar kue selalu sama setiap kali dibuat. | Takaran nenek;Hasil timbangan / Tiga genggam sagu;250 g / Sedikit garam;3 g / Gula secukupnya;120 g
+P Alasan memakai gram adalah … || hasilnya dapat diulang dengan sama || kuenya lebih berat || nenek lupa resepnya || garamnya hilang || Genggaman setiap orang berbeda.
+G Tentukan Benar atau Salah. || “Secukupnya” dapat berarti berbeda bagi setiap orang =B ;; Timbangan membuat rasa kue hilang =S || Timbangan membuat takarannya pasti.
+## 5
+C Biaya Es Buah | Kelompok murid menjual es buah dalam bazar Kelas X. Biayanya ditulis pada tabel berikut. Mereka membuat 50 gelas dan menjualnya seharga Rp6.000 setiap gelas. | Biaya;Jumlah (Rp) / Buah;100.000 / Gula dan susu;50.000 / Gelas;25.000 / Es;25.000
+P Seluruh biayanya adalah … || Rp200.000 || Rp300.000 || Rp150.000 || Rp100.000 || 100 + 50 + 25 + 25 ribu.
+K Pernyataan mana yang benar jika semua gelas terjual? || *Pendapatannya Rp300.000 || *Labanya Rp100.000 || *Biaya setiap gelas Rp4.000 || Mereka rugi || Pendapatannya Rp200.000 || 50 × 6.000 = 300.000.
+C Dua Penjual Pisang Goreng | Dua penjual menjual pisang goreng yang sama besar. Biaya dan harganya ditulis pada tabel berikut dalam rupiah setiap potong. Murid menentukan siapa yang untung. | Penjual;Biaya;Harga jual / Ani;1.500;2.000 / Beni;1.800;1.700
+P Penjual yang rugi adalah … || Beni || Ani || keduanya || tidak ada || Harga jualnya lebih rendah daripada biayanya.
+G Tentukan Benar atau Salah. || Laba Ani Rp500 setiap potong =B ;; Beni akan untung jika menjual lebih banyak dengan harga itu =S || Kerugiannya justru bertambah.
+## 6
+C Rencana Bazar | Ketua kelompok menulis rencana bazar pada tabel berikut. Guru bertanya bagian apa yang masih kurang sebelum rencana itu disetujui. Bazar akan berlangsung minggu depan dengan modal dari kas kelas. | Bagian;Isi / Produk;puding pala / Pembeli;murid dan guru / Waktu;Jumat, pukul 10.00 / Biaya;…
+P Bagian yang belum diisi adalah … || biaya || produk || pembeli || waktu || Biaya diperlukan untuk menilai usaha.
+K Rencana yang baik memuat … || *siapa pembelinya || *berapa biayanya || *siapa mengerjakan apa || hanya judul || cerita yang tidak berhubungan || Pembagian tugas perlu ditambahkan.
+C Rencana yang Hujan | Kelompok A dan B berjualan di halaman ketika hujan turun. Persiapan dan hasilnya ditulis pada tabel berikut. Murid membahas manfaat bersiap terhadap hal buruk. | Kelompok;Persiapan;Terjual / A;membawa tenda dan izin memakai aula;45 dari 50 / B;tidak ada;8 dari 50
+P Kelompok A menjual lebih banyak karena … || menyiapkan jalan keluar || produknya gratis || tidak terkena hujan || pembelinya dipaksa || Risiko hujan sudah dipikirkan.
+G Tentukan Benar atau Salah. || Kemungkinan buruk perlu dipikirkan sejak awal =B ;; Kelompok B menjual lebih dari separuh produknya =S || Hanya 8 dari 50.
+## 7
+C Tangan Sebelum Memasak | Murid menempelkan jari pada media agar sebelum dan sesudah mencuci tangan. Banyak koloni bakteri ditulis pada tabel berikut (data contoh). Semakin banyak koloni, semakin kotor tangan yang diuji. | Keadaan;Koloni / Belum dicuci;85 / Dibilas air saja;40 / Dicuci sabun 20 detik;5
+P Cara terbaik mengurangi bakteri adalah … || mencuci dengan sabun 20 detik || membilas air saja || mengelap di baju || tidak menyentuh air || Koloninya tinggal 5.
+K Pernyataan mana yang benar? || *Sabun lebih baik daripada air saja || *Tangan kotor dapat memindahkan bakteri || *Lama mencuci berpengaruh || Tangan yang terlihat bersih pasti bebas kuman || Bakteri hanya ada di tanah || Bakteri tidak terlihat mata.
+C Nasi yang Ditinggal | Murid mengamati nasi matang di tiga tempat selama satu malam. Keadaannya ditulis pada tabel berikut. Mereka mengingat materi keamanan pangan di Kelas X. | Tempat;Suhu (°C);Keadaan esok hari / Meja;29;berlendir dan berbau / Lemari es;4;baik / Penghangat;65;baik
+P Nasi di meja rusak karena suhunya … || cocok untuk pertumbuhan bakteri || terlalu dingin || terlalu panas || sama dengan lemari es || Berada di antara 5 dan 60 °C.
+G Tentukan Benar atau Salah. || Suhu di atas 60 °C menghambat bakteri =B ;; Makanan aman dibiarkan semalam di meja =S || Nasinya sudah berlendir.
+## 8
+C Memeriksa Kemasan Jajanan | Murid membawa tiga bungkus jajanan dan memeriksa keterangannya. Hasilnya ditulis pada tabel berikut. Mereka menentukan jajanan mana yang paling aman dipilih. | Keterangan;Jajanan 1;Jajanan 2;Jajanan 3 / Tanggal kedaluwarsa;ada;tidak ada;ada / Daftar bahan;ada;tidak ada;ada / Nomor izin;ada;tidak ada;tidak ada
+P Jajanan dengan keterangan paling lengkap adalah … || 1 || 2 || 3 || semuanya sama || Ketiga keterangannya ada.
+K Alasan tanggal kedaluwarsa penting adalah … || *mutu makanan menurun seiring waktu || *pembeli dapat menghindari makanan rusak || *penjual dapat menarik produk lama || membuat rasa lebih enak || menambah berat produk || Tanggal melindungi pembeli.
+C Kerupuk di Dua Wadah | Kerupuk yang sama disimpan dalam stoples tertutup dan piring terbuka. Keadaannya setelah tiga hari ditulis pada tabel berikut. Nilai 5 berarti sangat renyah dan nilai 1 berarti lembek. | Wadah;Kerenyahan (1–5) / Stoples tertutup;5 / Piring terbuka;1
+P Kerupuk di piring melempem karena … || menyerap uap air || kehilangan garam || terlalu banyak cahaya || beratnya berkurang || Udara mengandung uap air.
+G Tentukan Benar atau Salah. || Wadah tertutup menjaga kerenyahan =B ;; Kerupuk di piring terbuka tetap renyah =S || Nilainya hanya 1.
+## 9
+C Poster Dua Kelompok | Dua kelompok membuat poster untuk bazar. Isinya dibandingkan pada tabel berikut. Pengunjung diminta menyebutkan apa yang mereka ingat setelah melihat poster selama lima detik. | Hal;Poster 1;Poster 2 / Banyak kata;120;18 / Harga;tidak ada;ada / Tempat;tidak ada;ada / Pengunjung yang ingat produknya;4 dari 20;16 dari 20
+P Poster yang lebih baik adalah … || poster 2 || poster 1 || keduanya sama || tidak ada || Diingat 16 dari 20 orang.
+K Alasan poster 2 berhasil adalah … || *kata-katanya sedikit || *harganya jelas || *tempatnya disebutkan || hurufnya paling banyak || pengunjungnya lebih pintar || Pesannya singkat dan lengkap.
+C Tempat Berjualan | Penjual kue mencatat hasil di tiga tempat pada hari yang berbeda dengan harga yang sama. Datanya ditulis pada tabel berikut. Ia ingin memilih satu tempat untuk berjualan setiap minggu. | Tempat;Orang lewat;Terjual / Gerbang sekolah;300;60 / Halaman belakang;40;10 / Terminal;500;50
+P Penjualan terbanyak terjadi di … || gerbang sekolah || halaman belakang || terminal || ketiganya sama || Terjual 60 kue.
+G Tentukan Benar atau Salah. || Tempat yang ramai belum tentu menjual paling banyak =B ;; Di terminal terjual 20% dari orang yang lewat =S || 50 : 500 = 10%.
+## 10
+C Uang Kas Kelas | Bendahara kelas menulis uang masuk dan keluar selama seminggu pada tabel berikut dalam ribuan rupiah. Saldo awalnya Rp200.000. Teman-teman ingin mengetahui sisa uangnya. | Hari;Masuk;Keluar / Senin;72;0 / Rabu;0;50 / Jumat;36;30
+P Saldo akhirnya adalah … || Rp228.000 || Rp308.000 || Rp108.000 || Rp200.000 || 200 + 108 − 80.
+K Pernyataan mana yang benar? || *Uang masuk seluruhnya Rp108.000 || *Uang keluar seluruhnya Rp80.000 || *Catatan membantu semua orang memeriksa || Saldo berkurang dari awal || Catatan tidak diperlukan || Saldo naik Rp28.000.
+C Untung atau Rugi | Hasil tiga kegiatan jualan kelas ditulis pada tabel berikut dalam ribuan rupiah. Murid menghitung kegiatan mana yang menguntungkan. Hasilnya akan dilaporkan dalam rapat kelas berikutnya. | Kegiatan;Pendapatan;Biaya / Bazar;450;300 / Kantin Jumat;200;220 / Pesanan guru;150;90
+P Kegiatan yang rugi adalah … || Kantin Jumat || Bazar || Pesanan guru || tidak ada || Biayanya lebih besar daripada pendapatan.
+G Tentukan Benar atau Salah. || Laba bazar Rp150.000 =B ;; Pesanan guru merugi Rp60.000 =S || Justru untung Rp60.000.
+## 11
+C Memeriksa Telur | Sebelum membuat kue, murid memeriksa 30 butir telur. Hasilnya ditulis pada tabel berikut. Telur yang rusak dipisahkan agar tidak merusak adonan. Pemeriksaan dilakukan satu per satu di mangkuk kecil. | Keadaan;Banyak / Baik;27 / Retak;2 / Busuk;1
+P Persentase telur yang tidak baik adalah … || 10% || 3% || 27% || 30% || 3 : 30.
+K Alasan memeriksa bahan sebelum dipakai adalah … || *satu telur busuk dapat merusak adonan || *biaya terbuang dapat dicegah || *kesehatan pembeli terlindungi || telur menjadi lebih besar || waktu kerja selalu bertambah banyak || Mencegah lebih murah.
+C Mengapa Terlambat | Kelompok piket sering terlambat. Mereka mencatat penyebabnya selama 20 kali pada tabel berikut. Guru bertanya penyebab mana yang harus diatasi lebih dahulu. | Penyebab;Banyak / Bangun kesiangan;12 / Hujan;5 / Ban bocor;3
+P Penyebab yang didahulukan adalah … || bangun kesiangan || hujan || ban bocor || semuanya bersamaan || Terjadi 12 dari 20 kali.
+G Tentukan Benar atau Salah. || Mengatasi penyebab terbesar memberi hasil paling banyak =B ;; Ban bocor adalah penyebab terbanyak =S || Hanya 3 kali.
+## 12
+C Masukan untuk Puding | Setelah bazar, 25 pembeli menulis masukan tentang puding pala. Hasilnya ditulis pada tabel berikut. Kelompok ingin memperbaikinya untuk bazar berikutnya. | Masukan;Banyak / Terlalu manis;13 / Porsinya kecil;7 / Sudah enak;5
+P Hal yang sebaiknya diperbaiki lebih dahulu adalah … || rasa terlalu manis || porsi kecil || tidak ada || nama puding || Disampaikan 13 dari 25 pembeli.
+K Sikap yang tepat terhadap masukan adalah … || *berterima kasih || *mencatatnya || *mencoba memperbaiki satu hal || marah kepada pembeli || menghapus catatannya || Masukan membantu usaha.
+C Sebelum dan Sesudah | Kelompok lain mengurangi gula dan bertanya lagi kepada pembeli yang sama. Nilai rata-ratanya ditulis pada tabel berikut dengan skala 1 sampai 5. Bahan lain, ukuran, dan kemasannya tidak diubah. | Waktu;Rasa;Tampilan / Sebelum;3,1;4,0 / Sesudah;4,2;4,0
+P Kenaikan nilai rasa adalah … || 1,1 || 4,2 || 7,3 || 0,2 || 4,2 − 3,1.
+G Tentukan Benar atau Salah. || Perubahan gula memperbaiki rasa =B ;; Nilai tampilan ikut naik =S || Nilainya tetap 4,0.

@@ -1,0 +1,257 @@
+## 1
+meta: sem=1 | el=1 | emoji=🌰 | model=PjBL | mode=read | tp=F.1.1
+title: Mengobservasi Potensi Pangan Lokal
+desc: Mengobservasi bahan dan produk olahan pangan di sekitar untuk menemukan peluang usaha yang berangkat dari potensi daerah.
+tt: Pengamatan – kenari yang jatuh di halaman
+mt: Kenari di Belakang Rumah Nenek
+text: Setiap musim kenari, halaman rumah nenek Safira penuh buah yang jatuh. Sebagian dipungut, sebagian dibiarkan membusuk. Di pasar, kenari kupas dijual Rp120.000 per kilogram. Safira mulai bertanya mengapa kenari di halaman tidak diolah.¶Ia mengamati dengan teliti. Satu pohon menghasilkan sekitar 50 kg buah kering semusim. Setelah dipecah, bijinya hanya 10 kg. Angka ini disebut [[rendemen]], yaitu perbandingan hasil dengan bahan awal. Rendemennya 10 : 50 = 20%.¶Safira juga mencatat siapa yang membeli kenari. Pembuat kue bagea dan halua memerlukannya sepanjang tahun, tetapi pasokan hanya banyak pada musimnya. Jarak antara kebutuhan dan pasokan itulah yang disebut [[peluang usaha]].¶Peluang tidak sama dengan ide. Ide adalah gagasan, sedangkan peluang adalah gagasan yang dibutuhkan orang, dapat dibuat, dan mampu menghasilkan keuntungan. Kue yang enak belum menjadi peluang jika bahannya sulit diperoleh.¶Catatan Safira memuat bahan, musim, harga, pembeli, dan masalahnya. Catatan [[observasi]] seperti itu lebih berguna daripada tebakan. Dari sanalah usaha yang masuk akal dimulai.
+focus: Observasi = pengamatan terencana yang hasilnya dicatat sebagai data ;; Rendemen = perbandingan berat hasil dengan berat bahan awal, dinyatakan dalam persen ;; Peluang usaha = gagasan yang dibutuhkan orang, dapat dibuat, dan berpotensi menguntungkan
+fex: 20 kg ikan segar menghasilkan 8 kg abon, berarti rendemennya 40% ;; Pisang mulu bebe, sagu, pala, dan ikan cakalang termasuk potensi pangan Maluku Utara ;; Pembeli yang sering kehabisan bagea menunjukkan adanya peluang
+quiz: Lima puluh kilogram kenari utuh menghasilkan 10 kg biji. Rendemennya adalah … || 20% || 5% || 50% || 10% || 10 : 50.
+quiz: Gagasan disebut peluang usaha jika … || dibutuhkan orang, dapat dibuat, dan menguntungkan || belum pernah dipikirkan siapa pun || disukai oleh pembuatnya saja || memerlukan modal besar || Ketiga syaratnya harus dipenuhi.
+quiz: Catatan observasi yang paling berguna adalah … || kenari melimpah bulan Juli, harga turun Rp30.000 || kenari itu bagus || nenek suka kenari || pasar ramai sekali || Memuat waktu dan angka.
+quiz: Kenari hanya melimpah pada musimnya. Cara mengurangi masalah itu adalah … || mengeringkan dan menyimpannya dengan benar || menunggu tahun depan || menjual semuanya hari itu dengan harga murah || berhenti memakai kenari || Penyimpanan memperpanjang ketersediaan.
+quiz: Orang yang paling tepat ditanyai tentang musim dan pasokan bahan adalah … || petani dan pedagang bahan itu || teman yang belum pernah melihatnya || pembuat iklan || orang yang lewat || Mereka mengalaminya langsung.
+task: Pilih satu bahan pangan di sekitar rumahmu. Catat musimnya, harganya, siapa yang membelinya, dan berapa bagian yang terbuang. Tulis satu peluang usaha dari catatan itu.
+disc: Banyak daerah menjual bahan mentah murah, lalu membeli kembali olahannya dengan harga mahal. Apa yang menghalangi warga mengolah bahannya sendiri?
+pem: Kenari di halaman membusuk, padahal di pasar harganya mahal. Apa yang tidak dilihat oleh pemilik halaman? || Murid memungut kenari di bawah pohon || sky(#f3ead8,#ffffff) + ground(180,#cdb98a) + txt(85,167,"🌳",56) + txt(195,167,"🌰",48) + person(325,197,.85,#92400e) + txt(195,40,"peluang di halaman sendiri?",20,#14306e) + txt(170,82,"50 kg → 10 kg biji",14,#b91c1c) + txt(200,217,"lihat · catat · hitung · tanya",12,#5b3a10)
+lead: Usaha yang kuat berawal dari pengamatan yang teliti terhadap bahan, orang, dan kebutuhan di sekitar.
+sec: Yang diamati pada bahan || Jenis, musim, jumlah, mutu, harga, daya simpan, dan bagian yang terbuang. || Kenari: puncak musim, harga turun
+sec: Yang diamati pada pembeli || Siapa yang membeli, kapan, berapa banyak, dan apa keluhannya. || Pembuat kue memerlukan kenari sepanjang tahun
+sec: Menghitung rendemen || Timbang bahan awal dan hasil akhirnya. Rendemen rendah berarti biaya bahan lebih tinggi. || Rendemen = hasil : bahan × 100%
+sec: Dari data menjadi peluang || Cari jarak antara yang dibutuhkan dan yang tersedia. Periksa apakah kita mampu mengisinya. || Butuh – ada – mampu – untung
+lkpd: Peta Potensi Pangan Kelurahan || 80 menit || Berkelompok, amati pasar atau warung terdekat. Wawancarai dua penjual dengan sopan, catat lima bahan pangan lokal, lalu tentukan bahan yang paling berpeluang diolah. ;; Tabel pengamatan: || Potensi lima bahan pangan lokal || Bahan;Musim;Harga (Rp per kg);Pembeli utama;Bagian yang terbuang / 1. …;…;…;…;… / 2. …;…;…;…;… / 3. …;…;…;…;… / 4. …;…;…;…;… / 5. …;…;…;…;…
+proj: Katalog Pangan Kita || Kelompok (4–5 orang) || Bahan pangan lokal apa di kelurahan kita yang paling layak menjadi usaha murid? || Katalog sepuluh bahan dengan foto, musim, harga, rendemen, dan peluangnya. || Bagi wilayah pengamatan. ;; Wawancarai petani, nelayan, dan pedagang. ;; Uji rendemen dua bahan. ;; Susun katalog dan peringkatnya. ;; Pilih satu bahan untuk usaha kelompok. || “Lihat dekat, temukan peluang.”
+game: Roket Peluang || 🌰 || rocket || Luncurkan roket dengan membaca data bahan dan menemukan peluangnya. || Mengamati bahan ;; Rendemen ;; Peluang usaha
+g1: Pengamatan terencana yang dicatat disebut … || observasi || promosi || distribusi
+g1: Bahan pangan pokok khas Maluku dari pohon adalah … || sagu || gandum || kentang
+g1: Data musim bahan paling tepat ditanyakan kepada … || petani || kasir bank || sopir pesawat
+g1: Informasi yang berupa angka disebut data … || kuantitatif || kualitatif || rahasia
+g1: Mencatat keluhan pembeli berguna untuk … || menemukan kebutuhan || mengejek pesaing || menaikkan pajak
+g2: 25 kg bahan menghasilkan 10 kg produk. Rendemennya … || 40% || 25% || 15%
+g2: Rendemen 30%. Dari 60 kg bahan diperoleh … || 18 kg || 30 kg || 20 kg
+g2: Untuk memperoleh 5 kg produk dengan rendemen 50% diperlukan bahan … || 10 kg || 2,5 kg || 55 kg
+g2: Rendemen rendah membuat biaya bahan setiap produk … || lebih tinggi || lebih rendah || nol
+g2: Rendemen dihitung dari hasil dibagi … || bahan awal || harga jual || jumlah pekerja
+g3: Gagasan yang dibutuhkan dan menguntungkan disebut … || peluang || kerugian || keluhan
+g3: Pasokan melimpah tetapi belum diolah menunjukkan … || potensi || larangan || kegagalan
+g3: Pembeli sering kehabisan produk berarti permintaan … || lebih besar daripada pasokan || nol || lebih kecil daripada pasokan
+g3: Langkah sebelum memilih produk adalah … || mengumpulkan data || mencetak spanduk || meminjam uang
+g3: Bahan yang mudah busuk memerlukan … || pengolahan atau penyimpanan cepat || penjemuran berbulan-bulan || iklan mahal
+info: Menemukan Peluang || 👀:Amati:bahan dan orang ;; ⚖️:Hitung:rendemen dan harga ;; ❓:Tanya:petani dan pembeli ;; 💡:Pilih:dibutuhkan dan mampu dibuat || Peluang lahir dari data
+flow: Dari Bahan Menjadi Peluang || io:Input: bahan pangan di sekitar ;; p:Catat musim, jumlah, dan harganya ;; p:Hitung rendemen jika diolah ;; d:Apakah ada orang yang membutuhkannya?|Cari produk lain dari bahan itu ;; p:Periksa alat dan kemampuan kelompok ;; io:Output: satu peluang usaha yang dipilih
+## 2
+meta: sem=1 | el=1 | emoji=♻️ | model=PBL | mode=read | tp=F.1.2
+title: Keberlanjutan Bahan dan Lingkungan dalam Usaha Pangan
+desc: Mengeksplorasi produk olahan pangan yang menjaga ketersediaan bahan, mengurangi limbah, dan memberi manfaat bagi warga.
+tt: Masalah – ikan julung-julung yang makin sulit
+mt: Sambal Laris, Ikan Menghilang
+text: Usaha sambal ikan milik Pak Hamid berkembang pesat. Dua tahun lalu ia memerlukan 20 kg ikan asap seminggu. Sekarang 100 kg. Nelayan mulai menangkap ikan yang masih kecil agar pesanan terpenuhi. Tahun ini ikan makin sulit diperoleh.¶Usaha pangan bergantung pada alam. Jika bahan diambil lebih cepat daripada kemampuannya pulih, usaha akan berhenti. Karena itu usaha harus [[berkelanjutan]], yaitu memenuhi kebutuhan sekarang tanpa menghabiskan bagian generasi berikutnya.¶Pak Hamid mengubah caranya. Ia hanya membeli ikan berukuran dewasa, memakai dua jenis ikan bergantian, dan mengurangi pesanan pada musim memijah. Kepala dan tulang ikan yang dulu dibuang kini diolah menjadi tepung kaldu.¶Cara ini disebut ekonomi [[sirkular]]: sisa satu proses menjadi bahan proses lain. Dari 100 kg ikan, dulu 40 kg terbuang. Sekarang hanya 10 kg. Biaya turun, pendapatan bertambah, dan pantai lebih bersih.¶Keberlanjutan memiliki tiga sisi yang dijaga bersama: [[lingkungan]], ekonomi, dan sosial. Usaha yang untung tetapi mencemari sungai tidak berkelanjutan. Usaha yang ramah lingkungan tetapi selalu rugi juga tidak akan bertahan.
+focus: Berkelanjutan = memenuhi kebutuhan sekarang tanpa merugikan generasi berikutnya ;; Ekonomi sirkular = cara usaha yang mengolah kembali sisa menjadi bahan yang berguna ;; Limbah = sisa kegiatan yang tidak dipakai lagi
+fex: Kulit pisang dapat diolah menjadi keripik, pupuk, atau pakan ;; Air cucian ikan disaring dahulu sebelum dibuang ;; Limbah turun dari 40 kg menjadi 10 kg berarti berkurang 75%
+quiz: Tindakan Pak Hamid yang menjaga ketersediaan ikan adalah … || membeli ikan dewasa dan mengurangi pesanan saat musim memijah || menaikkan harga sambal || membeli semua ikan kecil || memakai kemasan yang lebih besar || Ikan sempat berkembang biak.
+quiz: Limbah turun dari 40 kg menjadi 10 kg. Penurunannya adalah … || 75% || 30% || 25% || 40% || 30 : 40.
+quiz: Contoh ekonomi sirkular adalah … || tulang ikan menjadi tepung kaldu || membuang kulit ke sungai || membakar plastik || membeli bahan dari luar negeri || Sisa menjadi bahan baru.
+quiz: Tiga sisi keberlanjutan adalah … || lingkungan, ekonomi, sosial || harga, warna, rasa || modal, utang, laba || petani, pembeli, kurir || Ketiganya dijaga bersama.
+quiz: Usaha ramah lingkungan yang selalu rugi disebut belum berkelanjutan karena … || tidak dapat bertahan || terlalu bersih || tidak memakai plastik || pembelinya senang || Sisi ekonominya tidak terpenuhi.
+task: Amati satu dapur atau warung selama satu jam. Catat sampah yang dihasilkan, lalu usulkan pengolahan untuk dua jenis sampahnya.
+disc: Kemasan daun terlihat ramah lingkungan, tetapi produk di dalamnya cepat basi dan banyak terbuang. Mana yang lebih baik bagi lingkungan, daun atau plastik yang membuat makanan awet?
+pem: Usaha Pak Hamid makin laris, tetapi bahannya makin sulit. Dapatkah usaha menjadi korban dari keberhasilannya sendiri? || Penjual sambal memeriksa ikan di tepi pantai || sky(#dff0ee,#ffffff) + sea(162,#7cc4dc,#3b93b8) + ground(186,#e8d5a5) + txt(90,176,"🐟",46) + txt(200,176,"♻️",40) + person(325,197,.85,#0f766e) + txt(190,40,"laris, tetapi sampai kapan?",20,#14306e) + txt(150,82,"limbah 40 kg → 10 kg",14,#b91c1c) + txt(200,219,"alam · untung · warga",12,#7c2d12)
+lead: Usaha yang baik menjaga sumber bahannya, seperti petani menjaga tanahnya.
+sec: Sumber daya yang dapat pulih || Ikan, tanaman, dan air dapat pulih jika diambil secukupnya. Musim memijah dan ukuran tangkap harus diperhatikan. || Ambil yang dewasa, sisakan induknya
+sec: Mengurangi limbah || Cegah dahulu, lalu pakai kembali, olah, dan terakhir buang dengan aman. || Takaran resep yang tepat mencegah sisa
+sec: Menghitung manfaat || Bandingkan biaya mengolah sisa dengan pendapatan tambahannya. || 30 kg tulang → 9 kg tepung kaldu
+sec: Manfaat bagi warga || Membeli dari petani setempat, membayar dengan adil, dan melibatkan warga membuat usaha didukung. || Harga adil menjaga pasokan
+sec: Menilai pilihan bahan || Periksa asal, musim, jarak angkut, dan kemasannya. || Bahan lokal mengurangi biaya dan emisi angkutan
+lkpd: Audit Limbah Dapur || 80 menit || Amati proses membuat satu produk pangan, misalnya keripik pisang. Timbang bahan masuk, produk, dan setiap jenis sisa. Tentukan sisa mana yang dapat dicegah, diolah, atau harus dibuang. ;; Tabel pengamatan: || Audit limbah satu kali produksi || Bahan atau sisa;Berat (g);Dapat dicegah;Dapat diolah menjadi / Bahan utama;…;–;– / Kulit;…;…;… / Potongan rusak;…;…;… / Minyak bekas;…;…;… / Kemasan;…;…;…
+proj: Dari Sisa Menjadi Produk || Kelompok (4 orang) || Sisa pangan apa di sekitar sekolah yang dapat menjadi produk aman dan dibutuhkan? || Satu produk dari sisa pangan, catatan limbah, dan hitungan manfaatnya. || Pilih sisa yang masih layak pangan atau untuk kompos. ;; Cari cara mengolahnya dari sumber tepercaya. ;; Buat contoh produk dengan bersih. ;; Hitung limbah yang berkurang. ;; Minta masukan pengguna. || “Tidak ada yang terbuang percuma.”
+game: Duel Lestari || ♻️ || duel || Adu cepat memilih tindakan yang menjaga bahan, laba, dan warga. || Bahan yang pulih ;; Limbah ;; Tiga sisi keberlanjutan
+g1: Ikan sebaiknya ditangkap setelah … || sempat berkembang biak || baru menetas || berwarna merah
+g1: Bahan yang dapat pulih adalah … || ikan dan tanaman || minyak bumi || batu bara
+g1: Membeli bahan lokal mengurangi … || biaya dan emisi angkutan || jumlah pembeli || rasa produk
+g1: Musim memijah adalah masa ikan … || berkembang biak || berpindah ke darat || berhenti hidup
+g1: Mengambil bahan lebih cepat daripada pulihnya menyebabkan … || bahan habis || harga selalu turun || laba abadi
+g2: Langkah pertama mengurangi limbah adalah … || mencegahnya || membakarnya || menyimpannya
+g2: Limbah 50 kg turun menjadi 20 kg. Penurunannya … || 60% || 30% || 40%
+g2: Sisa sayur paling mudah diolah menjadi … || kompos || kaca || besi
+g2: Minyak goreng bekas tidak boleh … || dibuang ke selokan || disaring || dikumpulkan
+g2: Sisa satu proses menjadi bahan proses lain disebut ekonomi … || sirkular || boros || tertutup
+g3: Membayar petani dengan adil termasuk sisi … || sosial || warna || kemasan
+g3: Sungai yang tercemar termasuk kerugian sisi … || lingkungan || promosi || resep
+g3: Usaha yang selalu rugi lemah pada sisi … || ekonomi || lingkungan || budaya
+g3: Generasi berikutnya disebut dalam pengertian … || keberlanjutan || harga pokok || rendemen
+g3: Kemasan yang baik bagi lingkungan sekaligus produk adalah yang … || melindungi isi dan mudah didaur ulang || paling mahal || paling tebal
+info: Usaha Berkelanjutan || 🐟:Bahan:ambil secukupnya ;; 🗑️:Limbah:cegah lalu olah ;; 💰:Ekonomi:tetap untung ;; 🤝:Sosial:adil bagi warga || Untung hari ini, ada untuk besok
+flow: Memperlakukan Sisa Produksi || io:Input: sisa dari proses produksi ;; d:Apakah sisa itu dapat dicegah?|Tentukan apakah dapat diolah ;; p:Perbaiki takaran atau cara kerjanya ;; p:Olah sisa yang tetap ada ;; p:Buang yang tidak dapat diolah dengan aman ;; io:Output: limbah berkurang dan nilai bertambah
+## 3
+meta: sem=1 | el=1 | emoji=🔍 | model=Inkuiri | mode=read | tp=F.1.3
+title: Riset Pasar dan Analisis SWOT
+desc: Mengeksplorasi kebutuhan pembeli melalui survei dan uji coba, lalu menimbang kekuatan, kelemahan, peluang, dan ancaman usaha.
+tt: Penyelidikan – sepuluh teman yang selalu berkata enak
+mt: Sepuluh Teman Tidak Sama dengan Pasar
+text: Kelompok Rahmi membuat keripik sagu pedas. Sepuluh teman mencicipinya dan semuanya berkata enak. Mereka membuat 200 bungkus. Yang terjual hanya 45. Apa yang salah?¶Teman cenderung ingin menyenangkan hati. Mereka juga bukan calon pembeli yang sebenarnya. Rahmi lalu melakukan [[riset pasar]], yaitu pengumpulan data tentang pembeli, pesaing, dan harga sebelum mengambil keputusan.¶Kelompok itu bertanya kepada 100 orang di tiga tempat. Pertanyaannya tidak mengarahkan, misalnya “Camilan apa yang terakhir Anda beli?” dan “Berapa harganya?”. Hasilnya mengejutkan. Pembeli dewasa menyukai rasa gurih dan kemasan kecil. Hanya 18 orang menyukai rasa sangat pedas.¶Mereka memilih [[segmen]], yaitu kelompok pembeli dengan ciri dan kebutuhan serupa. Pilihannya jatuh pada penumpang kapal feri yang mencari oleh-oleh ringan.¶Data itu ditimbang dengan analisis [[SWOT]]. Kekuatan dan kelemahan berasal dari dalam kelompok. Peluang dan ancaman datang dari luar. Dari situ lahir strategi: rasa gurih, kemasan 80 gram, dan penjualan di pelabuhan.
+focus: Riset pasar = pengumpulan data tentang pembeli, pesaing, dan harga untuk mengambil keputusan ;; Segmen pasar = kelompok pembeli dengan ciri dan kebutuhan yang serupa ;; SWOT = kekuatan dan kelemahan dari dalam, peluang dan ancaman dari luar
+fex: Kekuatan: resep keluarga; kelemahan: produksi sedikit; peluang: wisatawan bertambah; ancaman: harga bahan naik ;; Pertanyaan “Enak, bukan?” mengarahkan jawaban ;; 18 dari 100 responden berarti 18%
+quiz: Pendapat teman dekat kurang tepat dijadikan satu-satunya dasar karena … || cenderung menyenangkan hati dan belum tentu calon pembeli || teman tidak memiliki lidah || jumlahnya selalu terlalu banyak || mereka pasti pesaing || Data harus mewakili calon pembeli.
+quiz: Pertanyaan survei yang baik adalah … || Berapa kali Anda membeli camilan minggu lalu? || Keripik kami enak sekali, bukan? || Mengapa Anda tidak suka makanan mahal? || Anda pasti mau membeli, kan? || Pertanyaannya netral dan dapat diingat.
+quiz: Harga bahan baku naik termasuk … || ancaman || kekuatan || kelemahan || peluang || Datang dari luar dan merugikan.
+quiz: Alat produksi yang masih sedikit termasuk … || kelemahan || ancaman || peluang || kekuatan || Berasal dari dalam kelompok.
+quiz: Dari 200 bungkus terjual 45. Persentase terjual adalah … || 22,5% || 45% || 155% || 4,5% || 45 : 200.
+task: Susun lima pertanyaan survei tentang camilan. Tanyakan kepada sepuluh orang dari umur yang berbeda, lalu tulis tiga temuan beserta angkanya.
+disc: Survei menunjukkan pembeli menginginkan harga sangat murah, tetapi biaya produksimu tinggi. Apakah kamu mengikuti keinginan itu, mengubah produk, atau mencari pembeli lain?
+pem: Semua teman berkata enak, tetapi 155 bungkus tidak terjual. Siapa yang seharusnya ditanya? || Murid mewawancarai calon pembeli di pelabuhan || sky(#e4eefb,#ffffff) + sea(168,#8ccbe0,#4a9cc0) + ground(186,#dcd2b4) + person(60,197,.85,#1d4ed8) + txt(145,172,"📋",42) + txt(230,172,"🔍",42) + person(325,197,.85,#be185d) + txt(195,40,"siapa pembeli kita?",20,#14306e) + txt(190,82,"45 dari 200 terjual",14,#b91c1c) + txt(200,219,"tanya · hitung · pilih · siasati",12,#1e3a5f)
+lead: Lebih murah bertanya kepada seratus orang daripada membuang seratus bungkus.
+sec: Sumber data || Data primer dikumpulkan sendiri melalui survei, wawancara, dan uji coba. Data sekunder berasal dari laporan atau catatan pihak lain. || Survei di pelabuhan; data kunjungan wisatawan
+sec: Menyusun pertanyaan || Tanyakan kejadian nyata, satu hal setiap pertanyaan, dan jangan mengarahkan. || Kapan terakhir membeli? Berapa harganya?
+sec: Mengenal pesaing || Bandingkan harga, ukuran, rasa, kemasan, dan tempat jualnya. || Cari hal yang belum dilayani pesaing
+sec: Analisis SWOT || Tulis dua sampai empat butir pada setiap bagian, lalu hubungkan. || Kekuatan + peluang → strategi menyerang
+sec: Memilih segmen || Nilai besarnya, kemampuannya membeli, dan kemudahan menjangkaunya. || Penumpang feri: banyak dan berkumpul
+lkpd: Survei Camilan || 80 menit || Buat lembar survei berisi enam pertanyaan netral. Tanyai minimal 20 orang, hitung persentasenya, lalu susun SWOT dan pilih segmen usaha kelompok. ;; Tabel pengamatan: || Rangkuman survei 20 calon pembeli || Hal yang ditanyakan;Jawaban terbanyak;Banyak orang;Persentase / Rasa yang disukai;…;…;… / Harga terakhir dibayar;…;…;… / Tempat membeli;…;…;… / Ukuran kemasan;…;…;… / Alasan memilih;…;…;…
+proj: Peta Pesaing || Kelompok (4–5 orang) || Celah apa yang belum diisi oleh camilan lokal di sekitar kita? || Peta sepuluh produk pesaing, grafik harga dan ukuran, serta satu celah yang dipilih. || Kumpulkan contoh sepuluh produk. ;; Catat harga setiap 100 gram. ;; Bandingkan rasa dan kemasannya. ;; Gambar peta harga dan mutu. ;; Tentukan celahnya. || “Tanya dulu, buat kemudian.”
+game: Kabur dari Pasar Sepi || 🔍 || escape || Pecahkan teka-teki data pembeli agar pasar kembali ramai. || Data dan survei ;; Segmen dan pesaing ;; SWOT
+g1: Data yang dikumpulkan sendiri disebut data … || primer || sekunder || lama
+g1: Pertanyaan “Produk kami terbaik, bukan?” bersifat … || mengarahkan || netral || terbuka
+g1: 30 dari 50 orang memilih rasa gurih berarti … || 60% || 30% || 50%
+g1: Responden sebaiknya berasal dari … || calon pembeli || keluarga sendiri saja || pesaing saja
+g1: Tujuan riset pasar adalah … || mengambil keputusan berdasarkan data || memperlambat usaha || menambah biaya
+g2: Kelompok pembeli dengan ciri serupa disebut … || segmen || distributor || pemasok
+g2: Harga 80 g Rp12.000. Harga setiap 100 g adalah … || Rp15.000 || Rp12.000 || Rp9.600
+g2: Usaha yang menjual produk serupa disebut … || pesaing || pemasok || pelanggan
+g2: Kebutuhan yang belum dilayani disebut … || celah pasar || utang || limbah
+g2: Penumpang kapal menyukai oleh-oleh yang … || ringan dan awet || berat dan basah || mudah pecah
+g3: S pada SWOT berarti … || kekuatan || ancaman || peluang
+g3: Resep yang unik termasuk … || kekuatan || ancaman || kelemahan
+g3: Festival daerah yang ramai termasuk … || peluang || kelemahan || kekuatan
+g3: Pesaing baru dengan harga murah termasuk … || ancaman || kekuatan || peluang
+g3: Kekuatan dan kelemahan berasal dari … || dalam usaha || luar usaha || pemerintah saja
+info: Mengenal Pasar || 📋:Survei:pertanyaan netral ;; 👥:Segmen:pilih satu kelompok ;; 🏪:Pesaing:cari celahnya ;; 🧭:SWOT:dalam dan luar || Keputusan mengikuti data
+flow: Dari Survei ke Strategi || io:Input: pertanyaan tentang pembeli ;; p:Susun survei netral ;; p:Tanyai calon pembeli dan hitung persentasenya ;; d:Apakah datanya cukup jelas?|Tambah responden atau perbaiki pertanyaan ;; p:Susun SWOT dan pilih segmen ;; io:Output: strategi produk, harga, dan tempat jual
+## 4
+meta: sem=1 | el=1 | emoji=🧁 | model=PjBL | mode=read | tp=F.1.4
+title: Merancang Pengembangan Produk Pangan
+desc: Merancang produk olahan pangan yang memiliki nilai tambah melalui uji resep, uji kesukaan, dan standar bahan.
+tt: Pengembangan – bagea yang terlalu keras
+mt: Bagea yang Membuat Gigi Ngilu
+text: Bagea adalah kue sagu kenari yang disukai banyak orang, tetapi pembeli muda sering mengeluh terlalu keras. Kelompok Ikram ingin mengembangkan bagea yang tetap khas namun lebih renyah.¶Mereka tidak langsung mengubah semuanya. Setiap percobaan hanya mengubah satu hal, misalnya jumlah kenari. Resep lama menjadi pembanding. Cara ini disebut [[uji resep]]. Semua bahan ditimbang dalam gram, bukan ditakar dengan genggaman.¶Tiga resep diuji kepada 30 orang tanpa memberi tahu mana resep baru. Setiap orang menilai rasa, aroma, tekstur, dan warna dari 1 sampai 5. Penilaian dengan indra seperti ini disebut uji [[organoleptik]]. Resep B mendapat nilai tekstur 4,3, sedangkan resep lama 2,8.¶Produk baru memerlukan [[nilai tambah]], yaitu hal yang membuatnya lebih berharga daripada bahan atau produk lama. Nilai tambah dapat berupa rasa, bentuk, kepraktisan, gizi, atau cerita.¶Resep yang terpilih ditulis menjadi resep baku: berat setiap bahan, suhu, waktu, dan hasil. Dengan resep baku, bagea yang dibuat Ikram hari ini sama dengan yang dibuat temannya bulan depan.
+focus: Uji resep = percobaan dengan mengubah satu bahan atau langkah pada satu waktu ;; Uji organoleptik = penilaian produk dengan indra, misalnya rasa, aroma, tekstur, dan warna ;; Resep baku = resep dengan berat, suhu, waktu, dan hasil yang pasti
+fex: Jumlah kenari 20%, 30%, dan 40% dibandingkan pada adonan yang sama ;; Nilai rata-rata 4,3 dari 5 berarti sangat disukai ;; Bagea mini dalam kemasan 8 butir memudahkan penumpang kapal
+quiz: Saat menguji pengaruh jumlah kenari, yang harus dibuat sama adalah … || berat sagu, suhu, dan waktu panggang || jumlah kenari || nilai pencicip || nama resep || Hanya satu hal yang diubah.
+quiz: Pencicip tidak diberi tahu mana resep baru agar … || penilaiannya tidak memihak || mereka cepat kenyang || resepnya dirahasiakan selamanya || nilainya selalu tinggi || Harapan dapat memengaruhi penilaian.
+quiz: Resep baku harus memuat … || berat bahan, suhu, waktu, dan hasil || cerita keluarga saja || harga jual saja || foto pembuatnya || Produk dapat dibuat sama setiap kali.
+quiz: Nilai tekstur dari lima pencicip adalah 4, 5, 4, 3, 4. Rata-ratanya adalah … || 4 || 5 || 3 || 20 || 20 : 5.
+quiz: Contoh nilai tambah pada bagea adalah … || kemasan kecil yang praktis dan tekstur renyah || harga bahan yang naik || limbah yang bertambah || resep yang berubah-ubah || Pembeli memperoleh manfaat lebih.
+task: Ambil satu resep keluarga. Tulis ulang dalam gram, suhu, dan menit. Tentukan satu hal yang akan kamu ubah dan alasannya.
+disc: Jika resep tradisional diubah agar disukai pasar, apakah produknya masih boleh disebut makanan tradisional?
+pem: Bagea terlalu keras bagi anak muda. Bagaimana memperbaikinya tanpa menghilangkan ciri khasnya? || Murid menimbang bahan kue di dapur sekolah || sky(#fdeee0,#ffffff) + ground(180,#e3c9a0) + txt(90,167,"🧁",48) + txt(195,167,"⚖️",46) + person(325,197,.85,#c2410c) + txt(190,40,"renyah, tetapi tetap khas?",20,#14306e) + txt(150,82,"tekstur 2,8 → 4,3",15,#b91c1c) + txt(200,217,"ubah satu · uji · nilai · bakukan",12,#7c2d12)
+lead: Produk yang baik lahir dari percobaan yang tertib dan lidah banyak orang.
+sec: Cara mengembangkan produk || Ganti bahan, ubah bentuk, kurangi gula, gabungkan rasa, atau perbaiki kemasan. || Bagea mini, bagea rendah gula
+sec: Merancang uji resep || Tentukan pembanding, satu hal yang diubah, dan cara menilainya. || Resep A 20%, B 30%, C 40% kenari
+sec: Uji kesukaan || Beri kode acak, sajikan sama banyak, sediakan air putih, dan jangan memengaruhi pencicip. || Kode 317, 482, 905
+sec: Memilih dengan data || Bandingkan rata-rata nilai, biaya, dan kemudahan pembuatannya. || Nilai tinggi tetapi terlalu mahal belum tentu dipilih
+sec: Resep baku || Tulis bahan dalam gram, langkah berurutan, suhu, waktu, dan jumlah hasil. || 1 resep = 60 butir, 15 g per butir
+lkpd: Uji Tiga Resep || 80 menit || Buat satu produk dengan tiga takaran bahan yang berbeda. Beri kode, minta sepuluh orang menilai, hitung rata-ratanya, lalu pilih resep dengan alasan nilai dan biaya. Tanyakan alergi sebelum mencicipi. ;; Tabel pengamatan: || Rata-rata nilai uji kesukaan (1–5) || Kode;Rasa;Aroma;Tekstur;Warna;Rata-rata / 317;…;…;…;…;… / 482;…;…;…;…;… / 905;…;…;…;…;…
+proj: Produk Khas Versi Kita || Kelompok (4–5 orang) || Bagaimana mengembangkan satu makanan khas agar disukai pembeli baru tanpa kehilangan jati dirinya? || Contoh produk, resep baku, dan laporan uji kesukaan. || Pilih makanan khas dan masalahnya. ;; Tanyakan pendapat pembuat aslinya. ;; Uji tiga resep. ;; Nilai bersama 20 pencicip. ;; Tulis resep baku. || “Khasnya tetap, sukanya bertambah.”
+game: Roket Resep || 🧁 || rocket || Luncurkan roket dengan memilih resep berdasarkan data uji. || Uji resep ;; Uji kesukaan ;; Resep baku dan nilai tambah
+g1: Pada satu percobaan, yang diubah sebaiknya … || satu hal || semua bahan || nama produknya
+g1: Resep lama dalam percobaan berperan sebagai … || pembanding || hiasan || limbah
+g1: Bahan sebaiknya diukur dalam … || gram || genggam || kira-kira
+g1: Mengganti gula dengan kurma bertujuan mengubah … || jenis pemanis || berat jenis oven || ukuran piring
+g1: Catatan percobaan yang gagal … || tetap disimpan || dibuang || disembunyikan
+g2: Penilaian dengan indra disebut uji … || organoleptik || laboratorium darah || kelistrikan
+g2: Rata-rata 3, 4, dan 5 adalah … || 4 || 12 || 5
+g2: Kode acak pada contoh berguna agar … || pencicip tidak memihak || contohnya mahal || rasanya berubah
+g2: Air putih disediakan untuk … || menetralkan lidah || mengenyangkan || mewarnai contoh
+g2: Sebelum mencicipi perlu ditanyakan … || alergi || nilai rapor || gaji
+g3: Resep dengan berat dan waktu pasti disebut resep … || baku || rahasia || bebas
+g3: Satu resep 900 g dibagi 15 g per butir menghasilkan … || 60 butir || 15 butir || 90 butir
+g3: Hal yang membuat produk lebih berharga disebut nilai … || tambah || pajak || pinjam
+g3: Bagea mini untuk penumpang kapal unggul dalam … || kepraktisan || berat || limbah
+g3: Resep terpilih sebaiknya mempertimbangkan nilai dan … || biaya || warna rambut || cuaca kemarin
+info: Merancang Produk || 🧪:Uji:ubah satu hal ;; 👅:Nilai:kode acak dan skala ;; ⭐:Tambah:nilai bagi pembeli ;; 📖:Bakukan:gram, suhu, waktu || Data memilih resep
+flow: Mengembangkan Resep || io:Input: masalah pada produk lama ;; p:Pilih satu hal yang akan diubah ;; p:Buat beberapa versi dan pembandingnya ;; p:Uji kesukaan dengan kode acak ;; d:Apakah ada versi yang jelas lebih baik?|Ubah hal lain dan ulangi ;; io:Output: resep baku produk baru
+## 5
+meta: sem=1 | el=1 | emoji=🧮 | model=PBL | mode=read | tp=F.1.5
+title: Biaya, Harga Jual, dan Titik Impas
+desc: Menghitung biaya tetap, biaya variabel, harga pokok produksi, harga jual, laba, dan titik impas usaha pangan.
+tt: Masalah – laris tetapi uangnya habis
+mt: Laris, tetapi Dompet Tetap Kosong
+text: Bagea buatan kelompok Ikram terjual 450 bungkus sebulan dengan harga Rp8.000. Anehnya, uang kas mereka selalu habis. Bu Guru mengajak mereka menghitung biaya dengan benar.¶Ada dua jenis biaya. [[Biaya variabel]] berubah mengikuti jumlah produk. Bahan setiap bungkus Rp6.000 dan kemasan Rp1.000, jadi Rp7.000. [[Biaya tetap]] tidak bergantung pada jumlah produk. Sewa alat, listrik, dan upah tetap berjumlah Rp900.000 sebulan.¶Jika dibuat 450 bungkus, biaya tetap setiap bungkus adalah 900.000 : 450 = Rp2.000. Harga pokok produksi atau HPP menjadi 7.000 + 2.000 = Rp9.000. Ternyata mereka menjual lebih murah daripada biayanya. Setiap bungkus rugi Rp1.000.¶Kelompok itu menaikkan harga menjadi Rp12.000 setelah memperbaiki kemasan. Kini setiap bungkus menghasilkan laba Rp3.000. Dengan 450 bungkus, laba sebulan 450 × 3.000 = Rp1.350.000.¶Mereka juga menghitung [[titik impas]], yaitu jumlah penjualan ketika usaha tidak untung dan tidak rugi. Rumusnya biaya tetap dibagi selisih harga dan biaya variabel: 900.000 : (12.000 − 7.000) = 180 bungkus.
+focus: Harga pokok produksi (HPP) = seluruh biaya dibagi banyak produk yang dihasilkan ;; Biaya tetap = biaya yang jumlahnya tidak berubah walaupun produksi berubah ;; Titik impas = jumlah penjualan ketika pendapatan sama dengan biaya
+fex: HPP Rp9.000 dan harga jual Rp12.000 menghasilkan laba Rp3.000 setiap bungkus ;; Laba Rp3.000 dari HPP Rp9.000 berarti 33% ;; Titik impas = biaya tetap : (harga − biaya variabel per produk)
+quiz: Biaya kemasan termasuk biaya … || variabel || tetap || tak terduga || pajak || Bertambah ketika produk bertambah.
+quiz: Biaya tetap Rp600.000, harga Rp10.000, dan biaya variabel Rp6.000. Titik impasnya adalah … || 150 produk || 60 produk || 100 produk || 375 produk || 600.000 : 4.000.
+quiz: Seluruh biaya Rp1.800.000 untuk 200 bungkus. HPP-nya adalah … || Rp9.000 || Rp1.800 || Rp11.000 || Rp360.000 || 1.800.000 : 200.
+quiz: Menjual di bawah HPP menyebabkan … || makin banyak terjual, makin besar rugi || makin banyak terjual, makin untung || biaya tetap hilang || pajak bertambah || Setiap produk menambah kerugian.
+quiz: Jika produksi bertambah, biaya tetap setiap produk … || berkurang || bertambah || tetap || menjadi nol || Dibagi ke lebih banyak produk.
+task: Pilih satu makanan yang biasa dibuat di rumah. Catat semua biayanya, termasuk gas dan waktumu, lalu hitung HPP setiap porsi dan harga jual yang wajar.
+disc: Banyak penjual tidak menghitung upahnya sendiri. Apa akibatnya bagi usahanya, dan mengapa mereka tetap merasa untung?
+pem: Empat ratus lima puluh bungkus habis terjual setiap bulan, tetapi kasnya kosong. Ke mana uangnya pergi? || Murid menghitung uang di samping bungkusan kue || sky(#fbf3d4,#ffffff) + ground(180,#dccb96) + txt(90,167,"🛍️",48) + txt(195,167,"🧮",46) + person(325,197,.85,#a16207) + txt(190,40,"laris, tetapi rugi?",20,#14306e) + txt(150,82,"HPP 9.000 > harga 8.000",13,#b91c1c) + txt(200,217,"tetap · variabel · harga · impas",12,#5c4710)
+lead: Menghitung biaya adalah cara menjaga agar kerja keras tidak berakhir dengan rugi.
+sec: Biaya tetap dan variabel || Sewa, listrik minimum, dan penyusutan alat bersifat tetap. Bahan, kemasan, dan ongkos kirim bersifat variabel. || Total = tetap + variabel × jumlah
+sec: Menghitung HPP || Jumlahkan semua biaya lalu bagi dengan banyak produk yang layak jual, bukan yang dibuat. || Produk rusak ikut menaikkan HPP
+sec: Menentukan harga jual || Pertimbangkan HPP, laba yang diinginkan, harga pesaing, dan nilai bagi pembeli. || Harga = HPP + laba
+sec: Titik impas || Titik impas menunjukkan target penjualan paling sedikit. || 900.000 : 5.000 = 180 bungkus
+sec: Penyusutan alat || Alat akan rusak, jadi biayanya dibagi selama masa pakainya. || Oven Rp2.400.000 dipakai 24 bulan = Rp100.000 sebulan
+lkpd: Menghitung HPP Produk Kelompok || 80 menit || Tulis semua biaya produk kelompokmu, bedakan tetap dan variabel, lalu hitung HPP untuk 100 dan 300 bungkus. Tentukan harga jual dan titik impasnya. ;; Tabel pengamatan: || Perhitungan biaya satu bulan || Biaya;Jenis (tetap atau variabel);100 bungkus (Rp);300 bungkus (Rp) / Bahan;…;…;… / Kemasan;…;…;… / Gas dan listrik;…;…;… / Upah;…;…;… / Penyusutan alat;…;…;… / HPP setiap bungkus;–;…;…
+proj: Klinik Harga || Kelompok (4 orang) || Bagaimana membantu pedagang kecil mengetahui apakah harganya sudah menutup biaya? || Lembar hitung sederhana, contoh isian, dan pendampingan bagi satu pedagang. || Pilih pedagang yang bersedia. ;; Catat biayanya bersama-sama. ;; Hitung HPP dan titik impas. ;; Jelaskan hasilnya dengan sopan. ;; Rahasiakan data keuangannya. || “Hitung dulu, baru pasang harga.”
+game: Duel Harga || 🧮 || duel || Adu cepat menghitung HPP, laba, dan titik impas. || Jenis biaya ;; HPP dan laba ;; Titik impas
+g1: Sewa tempat termasuk biaya … || tetap || variabel || bahan
+g1: Tepung untuk adonan termasuk biaya … || variabel || tetap || penyusutan
+g1: Biaya yang bertambah mengikuti jumlah produk disebut … || variabel || tetap || pajak
+g1: Oven Rp1.200.000 dipakai 12 bulan. Penyusutannya … || Rp100.000 sebulan || Rp1.200.000 sebulan || Rp12.000 sebulan
+g1: Upah pembuat harus … || dihitung sebagai biaya || diabaikan || dirahasiakan dari catatan
+g2: Total biaya Rp500.000 untuk 50 produk. HPP-nya … || Rp10.000 || Rp5.000 || Rp450.000
+g2: HPP Rp10.000, harga Rp14.000. Labanya … || Rp4.000 || Rp24.000 || Rp14.000
+g2: Laba Rp2.000 dari HPP Rp8.000 berarti … || 25% || 20% || 80%
+g2: HPP Rp6.000 dan laba 50%. Harga jualnya … || Rp9.000 || Rp3.000 || Rp12.000
+g2: 10 dari 100 kue rusak. HPP dihitung dari … || 90 kue || 100 kue || 10 kue
+g3: Titik impas berarti … || tidak untung dan tidak rugi || untung terbesar || rugi terbesar
+g3: Biaya tetap Rp400.000, selisih harga dan biaya variabel Rp4.000. Titik impas … || 100 || 400 || 1.600
+g3: Jika harga dinaikkan, titik impas … || lebih sedikit || lebih banyak || tetap
+g3: Jika biaya tetap naik, titik impas … || lebih banyak || lebih sedikit || hilang
+g3: Terjual 200, titik impas 180. Usaha itu … || untung || rugi || impas
+info: Menghitung Usaha || 📌:Tetap:tidak ikut jumlah ;; 📦:Variabel:ikut jumlah produk ;; 🏷️:Harga:HPP tambah laba ;; ⚖️:Impas:target paling sedikit || Laris harus menutup biaya
+flow: Menentukan Harga Jual || io:Input: semua biaya dan jumlah produk layak jual ;; p:Bedakan biaya tetap dan variabel ;; p:Hitung HPP setiap produk ;; p:Tambahkan laba yang wajar ;; d:Apakah harganya masih diterima pembeli?|Kurangi biaya atau tambah nilai produk ;; io:Output: harga jual dan titik impas
+## 6
+meta: sem=1 | el=1 | emoji=📝 | model=PjBL | mode=project | tp=F.1.6
+title: Proyek Proposal Usaha Olahan Pangan
+desc: Merancang pengembangan produk pangan dalam bentuk proposal usaha yang memuat peluang, produksi, pemasaran, keuangan, dan risiko.
+tt: Proyek – abon cakalang mencari modal
+mt: Lima Menit di Depan Pemberi Modal
+text: Koperasi sekolah menyediakan modal bagi tiga usaha murid. Kelompok Nabila ingin membuat abon cakalang. Mereka memiliki waktu lima menit untuk meyakinkan pengurus koperasi dengan sebuah [[proposal]] usaha.¶Proposal mereka menjawab pertanyaan pokok. Apa masalah dan peluangnya? Siapa pembelinya? Bagaimana produknya dibuat? Berapa biayanya? Apa yang dapat gagal? Setiap jawaban disertai data dari semester ini.¶Perhitungannya jelas. Dua puluh kilogram ikan menghasilkan 8 kg abon atau 80 bungkus berisi 100 gram. Seluruh biaya Rp1.600.000, jadi HPP-nya Rp20.000. Dengan harga Rp30.000, pendapatannya Rp2.400.000 dan labanya [[Rp800.000]].¶Pengurus bertanya, “Bagaimana jika harga ikan naik?” Nabila sudah menyiapkannya. Bagian [[risiko]] memuat tiga kemungkinan buruk dan cara menghadapinya, misalnya memakai tongkol ketika cakalang mahal.¶Proposal yang baik tidak panjang, tetapi lengkap dan jujur. Ringkasannya satu halaman. Angkanya dapat ditelusuri. Kelompok itu memperoleh modal karena mereka mengetahui apa yang belum pasti dan sudah menyiapkan jalan keluarnya.
+focus: Proposal usaha = rencana tertulis yang menjelaskan peluang, cara kerja, biaya, dan risiko usaha ;; Risiko = kemungkinan buruk yang dapat mengganggu usaha ;; Pengembalian modal = perbandingan laba dengan modal yang dipakai
+fex: Laba Rp800.000 dari modal Rp1.600.000 berarti pengembalian 50% ;; Risiko: harga ikan naik; cara menghadapi: memakai dua jenis ikan ;; Ringkasan memuat produk, pembeli, modal, laba, dan permintaan
+quiz: Dua puluh kilogram ikan menjadi 8 kg abon. Rendemennya adalah … || 40% || 8% || 60% || 28% || 8 : 20.
+quiz: Modal Rp1.600.000 menghasilkan laba Rp800.000. Pengembaliannya adalah … || 50% || 200% || 20% || 80% || 800.000 : 1.600.000.
+quiz: Bagian proposal yang menjawab “apa yang dapat gagal” adalah … || analisis risiko || sampul || daftar anggota || ucapan terima kasih || Berisi kemungkinan buruk dan cara menghadapinya.
+quiz: Angka dalam proposal harus … || dapat ditelusuri asalnya || dibuat sebesar mungkin || ditulis tanpa satuan || dirahasiakan dari pembaca || Pembaca perlu memeriksanya.
+quiz: Ringkasan proposal sebaiknya … || satu halaman dan memuat hal pokok || sepanjang isi proposal || hanya berisi gambar || ditulis paling awal tanpa data || Pembaca segera memahami usahanya.
+task: Tulis ringkasan satu paragraf untuk usaha yang kamu bayangkan. Muat produk, pembeli, modal, perkiraan laba, dan satu risiko.
+disc: Sebuah proposal menjanjikan laba 300% dalam sebulan tanpa risiko. Pertanyaan apa yang akan kamu ajukan kepada penulisnya?
+pem: Pengurus koperasi hanya memiliki lima menit. Hal apa yang harus ia dengar lebih dahulu dari usahamu? || Murid memaparkan usaha di depan pengurus koperasi || sky(#e9eefb,#ffffff) + ground(180,#cbd5ea) + person(60,197,.85,#0f766e) + txt(145,167,"📝",46) + txt(230,167,"🐟",44) + person(325,197,.85,#475569) + txt(195,40,"yakinkan dalam lima menit",20,#14306e) + txt(190,82,"modal 1,6 juta → laba 800 ribu",13,#b91c1c) + txt(200,217,"peluang · cara · biaya · risiko",12,#1e3a5f)
+lead: Proposal menyatukan pengamatan, riset, resep, dan hitungan menjadi rencana yang dapat dijalankan.
+sec: Latar belakang dan peluang || Jelaskan potensi bahan, masalah pembeli, dan data yang mendukungnya. || Hasil survei 100 orang
+sec: Rencana produksi || Tulis resep baku, alat, urutan kerja, jadwal, dan pembagian tugas. || 80 bungkus dalam dua hari
+sec: Rencana pemasaran || Tentukan segmen, harga, tempat jual, dan cara mengenalkan produk. || Pelabuhan, koperasi, pesanan daring
+sec: Rencana keuangan || Cantumkan modal, HPP, harga, titik impas, dan perkiraan laba. || Sertakan perhitungan jika terjual hanya separuh
+sec: Risiko dan keberlanjutan || Tulis tiga risiko, cara menghadapinya, serta pengolahan limbahnya. || Kepala ikan menjadi kaldu
+lkpd: Kerangka Proposal Usaha || 80 menit, dilanjutkan dua minggu penyusunan || Isi kerangka proposal bersama kelompok memakai data unit 1 sampai 5. Tandai bagian yang datanya belum ada, bagi tugas, lalu tukar dengan kelompok lain untuk diperiksa. ;; Tabel pengamatan: || Kerangka proposal kelompok || Bagian;Isi pokok;Data yang dipakai;Penanggung jawab / Peluang;…;…;… / Produk;…;…;… / Produksi;…;…;… / Pemasaran;…;…;… / Keuangan;…;…;… / Risiko;…;…;…
+proj: Hari Proposal Usaha Muda || Kelompok (4–5 orang) || Usaha pangan apa yang layak dibiayai koperasi sekolah tahun ini? || Proposal lengkap paling banyak delapan halaman, ringkasan satu halaman, contoh produk, dan pemaparan lima menit. || Kumpulkan semua data semester ini. ;; Tulis setiap bagian proposal. ;; Periksa perhitungannya dua kali. ;; Latih pemaparan dan jawab pertanyaan. ;; Perbaiki berdasarkan masukan juri. || “Rencana jelas, langkah pasti.”
+game: Kabur dari Ruang Juri || 📝 || escape || Jawab pertanyaan juri tentang peluang, biaya, dan risiko agar pintu terbuka. || Isi proposal ;; Perhitungan ;; Risiko dan pemaparan
+g1: Rencana tertulis sebuah usaha disebut … || proposal || kuitansi || resep
+g1: Bagian yang menjelaskan calon pembeli adalah … || pemasaran || produksi || lampiran resep
+g1: Jadwal dan pembagian tugas terdapat pada rencana … || produksi || harga || promosi saja
+g1: Data survei paling berguna untuk mendukung bagian … || peluang usaha || sampul || daftar pustaka saja
+g1: Proposal yang baik bersifat … || lengkap dan jujur || panjang dan rumit || rahasia
+g2: 5 kg abon dikemas 100 g. Banyak bungkusnya … || 50 || 500 || 5
+g2: Pendapatan 80 × Rp30.000 = … || Rp2.400.000 || Rp240.000 || Rp3.800.000
+g2: Pendapatan Rp2.400.000, biaya Rp1.600.000. Labanya … || Rp800.000 || Rp4.000.000 || Rp600.000
+g2: Laba Rp300.000 dari modal Rp1.200.000 berarti … || 25% || 30% || 4%
+g2: Jika hanya terjual 40 dari 80 bungkus seharga Rp30.000, pendapatannya … || Rp1.200.000 || Rp2.400.000 || Rp800.000
+g3: Harga bahan naik termasuk … || risiko || laba || promosi
+g3: Cara menghadapi listrik padam saat produksi adalah … || menyiapkan jadwal cadangan || menyalahkan cuaca || menghapus produk
+g3: Sikap terhadap pertanyaan yang belum dapat dijawab adalah … || mengakuinya dan berjanji mencari data || mengarang angka || marah
+g3: Pemaparan lima menit harus mendahulukan … || inti usaha dan angkanya || sejarah sekolah || salam yang panjang
+g3: Pengolahan limbah dalam proposal menunjukkan … || kepedulian pada keberlanjutan || biaya yang sia-sia || kelemahan produk
+info: Proposal Usaha || 💡:Peluang:masalah dan data ;; 🍳:Produksi:resep dan jadwal ;; 💰:Keuangan:HPP, laba, impas ;; ⚠️:Risiko:dan jalan keluarnya || Jelas, lengkap, dan jujur
+flow: Menyusun Proposal || io:Input: data bahan, pasar, resep, dan biaya ;; p:Tulis peluang dan produk ;; p:Susun rencana produksi dan pemasaran ;; p:Hitung modal, laba, dan titik impas ;; d:Apakah usaha tetap selamat jika terjual separuh?|Kurangi biaya atau ubah rencana ;; io:Output: proposal dan pemaparan lima menit
