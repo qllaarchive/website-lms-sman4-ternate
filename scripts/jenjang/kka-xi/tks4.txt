@@ -1,0 +1,83 @@
+## uts-2
+C Basis Data Klinik Hewan | Klinik hewan contoh memecah catatannya menjadi dua tabel. Sebagian isinya ditulis berikut. Pemilik kucing Oyen berganti nomor telepon dan petugas harus memperbaruinya. | Tabel;Kolom / Pemilik;nomor pemilik, nama, telepon / Hewan;nomor hewan, nama hewan, jenis, nomor pemilik
+P Banyak tempat yang harus diubah ketika telepon berganti adalah … || satu baris pada tabel Pemilik || setiap baris hewan || kedua tabel || semua nomor hewan || Telepon hanya disimpan sekali.
+K Pernyataan yang benar adalah … || *nomor pemilik pada tabel Hewan adalah kunci tamu || *nomor hewan adalah kunci utama tabel Hewan || *satu pemilik dapat memiliki beberapa hewan || nama hewan paling tepat menjadi kunci utama || telepon harus ditulis pada tabel Hewan || Dua hewan dapat bernama sama.
+C Perintah yang Berbahaya | Petugas baru menulis tiga perintah SQL seperti pada tabel berikut. Tabel nasabah memuat 120 baris. Ia hanya ingin menghapus nasabah nomor N9 yang sudah pindah. | Perintah;Isi / 1;SELECT nama FROM nasabah / 2;DELETE FROM nasabah / 3;DELETE FROM nasabah WHERE nomor = 'N9'
+P Perintah yang tepat adalah nomor … || 3 || 1 || 2 || 2 dan 3 || Hanya N9 yang dihapus.
+G Tentukan Benar atau Salah. || Perintah 2 menghapus semua 120 baris =B ;; Cadangan tidak berguna jika perintah 2 terlanjur dijalankan =S || Cadangan dapat memulihkan data.
+C Penerjemah dan Mesin | Kantor penerjemah contoh memakai KA selama enam bulan. Perubahan pekerjaannya ditulis pada tabel berikut. Lima penerjemah tetap bekerja dengan tugas yang bergeser. | Hal;Sebelum;Sesudah / Halaman setiap hari;40;100 / Waktu menerjemahkan dari awal (%);80;20 / Waktu memeriksa dan memperbaiki (%);20;80
+P Hasil setiap hari menjadi … kali semula. || 2,5 || 60 || 4 || 1,5 || 100 : 40.
+K Pernyataan yang benar adalah … || *Tugas penerjemah bergeser menjadi memeriksa || *Contoh ini menunjukkan augmentasi || *Kemampuan bahasa tetap diperlukan || Semua penerjemah kehilangan pekerjaan || Hasil KA tidak perlu dibaca || Manusia memperbaiki keluaran mesin.
+C Pelatihan bagi Pekerja Gudang | Gudang contoh melatih 50 pekerja sebelum memasang robot. Hasilnya ditulis pada tabel berikut enam bulan kemudian. Serikat pekerja meminta laporan yang lengkap. | Keadaan;Banyak pekerja / Dipindahkan ke tugas baru;35 / Masih berlatih;9 / Kehilangan pekerjaan;6
+P Persentase pekerja yang kehilangan pekerjaan adalah … || 12% || 6% || 70% || 18% || 6/50.
+G Tentukan Benar atau Salah. || Laporan yang jujur juga menyebut enam pekerja itu =B ;; Keberhasilan 70% berarti perubahan sudah adil bagi semua =S || Enam orang masih memerlukan bantuan.
+C Penyaring Lamaran Kerja | Perusahaan contoh memakai KA untuk menyaring 200 lamaran. Hasilnya ditulis pada tabel berikut menurut asal pelamar. Kemampuan kedua kelompok sudah diuji dan hampir sama. | Asal pelamar;Banyak;Diloloskan KA / Kota besar;100;40 / Kota kecil;100;15
+P Selisih persentase kelolosan kedua kelompok adalah … poin. || 25 || 40 || 55 || 15 || 40 − 15.
+K Pernyataan yang benar adalah … || *Hasilnya patut diperiksa karena mungkin tidak adil || *Data latihnya mungkin meniru keputusan lama || *Pelamar berhak memperoleh penjelasan || KA pasti adil karena memakai angka || Pelamar kota kecil harus dilarang melamar || Kemampuannya hampir sama.
+C Asisten KA di Puskesmas | Puskesmas contoh mencoba KA yang menyarankan urutan pasien. Dua cara pemakaiannya ditulis pada tabel berikut. Kesalahan dapat membahayakan nyawa. Kepala puskesmas harus memilih satu. | Hal;Cara 1;Cara 2 / Yang memutuskan;KA;perawat dengan saran KA / Alasan ditampilkan;tidak;ya / Penanggung jawab;tidak disebut;perawat jaga
+P Cara yang berpusat pada manusia adalah … || cara 2 || cara 1 || keduanya || tidak ada || Manusia memutuskan dan bertanggung jawab.
+G Tentukan Benar atau Salah. || Perawat boleh mengabaikan saran KA jika keadaan pasien berbeda =B ;; KA dapat dimintai tanggung jawab jika pasien celaka =S || Tanggung jawab ada pada manusia dan lembaga.
+C Survei Pemakaian KA di Sekolah | Sebanyak 160 murid ditanya apakah mereka selalu memeriksa jawaban KA. Hasilnya ditampilkan pada grafik berikut. Sekolah akan menyusun piagam pemakaian KA. | G:bar|Kebiasaan memeriksa jawaban KA|Selalu,Kadang-kadang,Tidak pernah|40,72,48|murid
+P Persentase murid yang tidak pernah memeriksa adalah … || 30% || 48% || 25% || 45% || 48/160.
+K Isi piagam yang menjawab masalah itu adalah … || *murid memeriksa jawaban KA pada sumber lain || *bantuan KA dicantumkan || *guru mencontohkan cara memeriksa || semua jawaban KA dianggap benar || murid dilarang bertanya tentang KA || Kebiasaan memeriksa masih lemah.
+C Aplikasi yang Menyimpan Nilai | Tim membuat aplikasi nilai. Alur kerjanya ditulis pada tabel berikut. Pada uji coba, seseorang memasukkan nilai 850 dan aplikasi menyimpannya. Akibatnya rata-rata kelas menjadi keliru. | Langkah;Kegiatan / 1;guru memasukkan nilai / 2;aplikasi menyimpan ke basis data / 3;murid melihat nilainya
+P Langkah yang harus ditambahkan antara 1 dan 2 adalah … || memeriksa apakah nilai antara 0 dan 100 || mencetak rapor || menghapus nilai lama || mengganti warna || Masukan diperiksa sebelum disimpan.
+G Tentukan Benar atau Salah. || Murid sebaiknya hanya dapat melihat nilainya sendiri =B ;; Nilai 850 sebaiknya disimpan dan diperbaiki kemudian =S || Data keliru harus dicegah masuk.
+## uas-2
+C Tabel Peminjaman Alat | Tim membuat dua tabel untuk laboratorium. Isinya ditulis berikut dalam satu tampilan. Petugas ingin mengetahui siapa yang meminjam mikroskop. Setiap baris memuat nomor dan keterangannya. | Tabel Alat;Tabel Pinjam / A1 mikroskop;P1 A1 Rudi / A2 termometer;P2 A2 Sinta / A3 neraca;P3 A1 Tio
+P Peminjam mikroskop adalah … || Rudi dan Tio || Rudi saja || Sinta || Rudi, Sinta, dan Tio || Keduanya menunjuk A1.
+K Pernyataan yang benar adalah … || *A1 pada tabel Pinjam adalah kunci tamu || *P1 adalah kunci utama tabel Pinjam || *neraca belum pernah dipinjam || A1 harus muncul sekali saja pada tabel Pinjam || nama alat harus ditulis ulang pada setiap peminjaman || Kunci tamu boleh berulang.
+C Kasir dan Mesin Bayar Mandiri | Swalayan contoh memasang mesin bayar mandiri. Datanya sebelum dan sesudah ditulis pada tabel berikut. Sebagian lansia mengeluh kesulitan memakainya. Tidak ada kasir yang diberhentikan. | Hal;Sebelum;Sesudah / Kasir;8;5 / Petugas pembantu mesin;0;2 / Rata-rata antre (menit);6;3
+P Jumlah petugas setelah perubahan adalah … || 7 || 5 || 8 || 2 || 5 + 2.
+G Tentukan Benar atau Salah. || Antrean menjadi setengah dari semula =B ;; Loket dengan kasir tidak lagi diperlukan siapa pun =S || Lansia masih memerlukannya.
+C Menguji Keadilan Pengenal Suara | Pengenal suara diuji dengan empat logat, masing-masing 50 kalimat. Banyak kalimat yang dikenali benar ditulis pada tabel berikut. Aplikasi akan dipakai di layanan darurat. | Logat;Benar dari 50 / A;48 / B;46 / C;44 / D;27
+P Ketepatan untuk logat D adalah … || 54% || 27% || 96% || 46% || 27/50.
+K Pernyataan yang benar adalah … || *Penutur logat D dapat terlambat ditolong || *Data latih logat D perlu ditambah || *Petugas manusia harus tetap dapat dihubungi || Rata-rata yang tinggi sudah cukup || Penutur logat D harus mengubah cara bicaranya || Layanan darurat menyangkut nyawa.
+C Memilih Banyak Tetangga | Model tetangga terdekat diuji dengan beberapa nilai K pada 40 data uji. Banyak tebakan yang benar ditulis pada tabel berikut. Murid harus memilih K yang akan dipakai. | K;Benar dari 40 / 1;30 / 3;36 / 5;34 / 15;24
+P Akurasi terbaik adalah … || 90% || 75% || 85% || 36% || 36/40.
+G Tentukan Benar atau Salah. || K = 3 menghasilkan tebakan terbaik pada data ini =B ;; Makin besar K selalu makin baik =S || K = 15 justru paling buruk.
+C Fitur yang Menyesatkan | Model diminta menebak buah matang. Dua kumpulan fitur dan akurasinya ditulis pada tabel berikut. Semua buah matang pada data latih difoto pada hari Senin. | Fitur;Akurasi data latih (%);Akurasi data uji (%) / Hari pemotretan;100;50 / Warna dan kekerasan;90;87
+P Kumpulan fitur yang sebaiknya dipakai adalah … || warna dan kekerasan || hari pemotretan || keduanya sama || tidak ada || Tetap baik pada data uji.
+K Pernyataan yang benar adalah … || *Hari pemotretan tidak menyebabkan buah matang || *Akurasi latih 100% dapat menyesatkan || *Data uji mengungkap fitur yang keliru || Hari Senin membuat buah matang || Data uji tidak diperlukan || Model hanya hafal kebetulan pada data latih.
+C Nada Komentar tentang Taman | Program menilai 200 komentar warga tentang taman kota. Hasilnya dibandingkan dengan bacaan manusia pada tabel berikut. Pemerintah kota ingin memakai hasilnya untuk mengambil keputusan. | Bacaan manusia;Program positif;Program negatif / Positif (120);108;12 / Negatif (80);24;56
+P Akurasi program adalah … || 82% || 54% || 90% || 70% || (108 + 56)/200.
+G Tentukan Benar atau Salah. || Program lebih sering keliru pada komentar negatif =B ;; Keluhan warga sudah pasti terbaca semua =S || Sebanyak 24 keluhan dikira pujian.
+C Model Pendeteksi Hama | Kelas XI membuat model pengenal daun sakit untuk kebun sekolah. Perjalanannya ditulis pada tabel berikut. Model kedua dilatih setelah foto pada cuaca mendung ditambahkan. | Model;Foto latih;Akurasi cuaca cerah (%);Akurasi cuaca mendung (%) / 1;200;92;58 / 2;320;91;86
+P Akurasi pada cuaca mendung naik … poin persen. || 28 || 58 || 86 || 34 || 86 − 58.
+K Pernyataan yang benar adalah … || *Model 1 lemah karena data latihnya kurang beragam || *Tambahan 120 foto menolong model 2 || *Hasil setiap keadaan perlu dilaporkan || Model 1 lebih aman dipakai sepanjang tahun || Cuaca tidak berpengaruh || Laporkan cerah dan mendung terpisah.
+C Kartu Model Aplikasi Belajar | Aplikasi belajar memakai model yang menebak murid mana yang memerlukan bantuan. Kartu modelnya ditulis pada tabel berikut. Sekolah mempertimbangkan pemakaiannya. | Bagian;Isi / Tujuan;membantu guru menawarkan bimbingan / Data;nilai dan kehadiran 900 murid, dengan izin / Hasil;80% tepat / Batas;tidak boleh dipakai untuk menghukum atau menentukan kenaikan kelas
+P Pemakaian yang sesuai kartu model adalah … || guru menghubungi murid dan menawarkan bimbingan || murid langsung tidak naik kelas || nama murid ditempel di papan || murid dikenai hukuman || Sesuai tujuan dan batasnya.
+G Tentukan Benar atau Salah. || Satu dari lima tebakannya dapat keliru =B ;; Guru tidak perlu bertanya kepada murid karena model sudah menebak =S || Ketepatannya 80%.
+## rem-uts-2
+C Kartu Perpustakaan | Tabel anggota perpustakaan memuat data berikut. Petugas mencari anggota kelas XI yang masih meminjam buku. Anggota itu akan diingatkan sebelum libur sekolah. | Nomor;Nama;Kelas;Buku dipinjam / 1;Ana;X;2 / 2;Budi;XI;0 / 3;Cici;XI;1
+P Nama yang dicari petugas adalah … || Cici || Ana || Budi || Ana dan Cici || Kelas XI dan masih meminjam.
+K Pernyataan yang benar adalah … || *Nomor dapat menjadi kunci utama || *Budi tidak sedang meminjam || *Satu baris mewakili satu anggota || Semua anggota berada di kelas XI || Nama selalu berbeda untuk setiap orang || Nomor membedakan setiap baris.
+C Tugas yang Dibantu Mesin | Murid menggolongkan empat tugas di toko roti pada tabel berikut. Satu tugas belum digolongkan dengan benar. Guru meminta mereka menemukannya dengan alasan. | Tugas;Golongan menurut murid / Menghitung uang;mudah dibantu mesin / Menulis ulang daftar stok;mudah dibantu mesin / Menghibur pembeli yang kecewa;mudah dibantu mesin / Mencetak struk;mudah dibantu mesin
+P Golongan yang keliru adalah untuk tugas … || menghibur pembeli yang kecewa || menghitung uang || menulis ulang daftar stok || mencetak struk || Memerlukan perasaan manusia.
+G Tentukan Benar atau Salah. || Tugas berulang lebih mudah dikerjakan mesin =B ;; Belajar keterampilan baru tidak berguna =S || Pekerjaan terus berubah.
+C Saran dari Aplikasi | Aplikasi memberi saran kepada tiga murid. Tindakan mereka ditulis pada tabel berikut. Semua saran berasal dari KA dan belum tentu benar. Tugasnya dikumpulkan besok. | Murid;Tindakan / Eka;memeriksa pada buku / Feri;langsung menyalin / Gita;bertanya kepada guru
+P Murid yang belum bijak memakai KA adalah … || Feri || Eka || Gita || semuanya || Tidak memeriksa.
+K Hak pengguna KA adalah … || *mengetahui bahwa jawabannya dari KA || *meminta penjelasan || *melaporkan kesalahan || melihat data pengguna lain || memaksa KA selalu benar || Pengguna perlu keterbukaan.
+C Nilai dari Program | Program memberi nilai pada tiga gambar. Guru menilai gambar yang sama seperti pada tabel berikut. Keputusan akhir ada pada guru. Ketiga gambar dibuat oleh murid berbeda. | Gambar;Program;Guru / 1;80;82 / 2;50;88 / 3;75;74
+P Gambar yang harus diperiksa ulang adalah nomor … || 2 || 1 || 3 || tidak ada || Selisihnya 38.
+G Tentukan Benar atau Salah. || Manusia boleh mengubah nilai dari program =B ;; Program tidak dapat keliru =S || Perbedaan besar harus diperiksa.
+## rem-uas-2
+C Ciri Dua Jenis Daun | Murid mengukur panjang dan warna daun untuk melatih model sederhana. Contohnya ditulis pada tabel berikut. Daun baru panjangnya 11 cm dan berwarna hijau tua. | Jenis;Panjang (cm);Warna / Mangga;18;hijau tua / Mangga;20;hijau tua / Jambu;10;hijau tua / Jambu;12;hijau muda
+P Berdasarkan panjangnya, daun baru paling mirip dengan … || jambu || mangga || keduanya || tidak ada || 11 cm dekat dengan 10 dan 12.
+K Pernyataan yang benar adalah … || *Panjang dan warna adalah fitur || *Nama jenis adalah label || *Tebakan harus diperiksa || Panjang adalah label || Lebih sedikit contoh selalu lebih baik || Fitur adalah ciri yang diukur.
+C Kata dalam Ulasan | Program memberi nilai +1 untuk “enak” dan “murah”, serta −1 untuk “asin” dan “lama”. Tiga ulasan ditulis pada tabel berikut, dan satu belum dinilai. Kata lain bernilai nol. | Ulasan;Nilai / “Enak dan murah”;+2 / “Asin dan lama”;−2 / “Murah tetapi asin”;…
+P Nilai ulasan ketiga adalah … || 0 || +1 || −1 || +2 || +1 − 1.
+G Tentukan Benar atau Salah. || Ulasan pertama bernada positif =B ;; Program memahami rasa makanan =S || Program hanya menghitung kata.
+C Foto untuk Melatih Model | Dua kelompok mengumpulkan foto sandal dan sepatu. Cara memotretnya ditulis pada tabel berikut. Modelnya akan dipakai di masjid dan sekolah. Jumlah fotonya sama banyak. | Kelompok;Cara memotret / A;semua di lantai putih pada siang hari / B;di berbagai tempat dan waktu
+P Kelompok yang modelnya lebih tangguh kemungkinan adalah … || B || A || keduanya sama || tidak ada || Datanya lebih beragam.
+K Kebiasaan baik mengumpulkan data adalah … || *memberi label dengan benar || *menyeimbangkan jumlah || *meminta izin jika ada orang || memotret satu benda berkali-kali saja || menyembunyikan kesalahan || Mutu data menentukan mutu model.
+C Hasil Uji Model | Model pengenal sandal dan sepatu diuji dengan 20 foto. Hasilnya ditulis pada tabel berikut. Setiap jenis memiliki 10 foto uji. Murid mencari jenis yang masih lemah. | Jenis;Benar;Keliru / Sandal;9;1 / Sepatu;6;4
+P Banyak tebakan yang benar adalah … || 15 || 9 || 6 || 5 || 9 + 6.
+G Tentukan Benar atau Salah. || Akurasinya 75% =B ;; Sandal lebih sering keliru daripada sepatu =S || Sepatu keliru empat kali.
+## enr-2
+C Dua Ambang untuk Satu Model | Model puskesmas menebak pasien yang harus segera ditangani. Dua pengaturan diuji pada 100 pasien, dan 20 di antaranya benar-benar gawat. Hasilnya ditulis pada tabel berikut. | Hal;Pengaturan 1;Pengaturan 2 / Pasien gawat yang terdeteksi;14;19 / Pasien tidak gawat yang ikut ditandai;4;22
+P Dengan pengaturan 2, bagian pasien gawat yang terdeteksi adalah … || 95% || 19% || 70% || 41% || 19/20.
+K Pernyataan yang benar adalah … || *Pengaturan 1 melewatkan enam pasien gawat || *Pengaturan 2 menambah pemeriksaan yang tidak perlu || *Untuk keselamatan, melewatkan pasien gawat lebih berbahaya || Pengaturan 1 lebih aman karena sedikit menandai || Kedua pengaturan sama || Bandingkan akibat setiap jenis kesalahan.
+C Lingkaran Data yang Menguat | Aplikasi lowongan menampilkan iklan teknisi kepada pengguna yang sering menekannya. Data tiga putaran ditulis pada tabel berikut. Model dilatih ulang dengan data tekan dari putaran sebelumnya. | Putaran;Iklan ditampilkan kepada laki-laki (%);Iklan ditampilkan kepada perempuan (%) / 1;60;40 / 2;75;25 / 3;90;10
+P Kesempatan perempuan melihat iklan turun … poin persen dari putaran 1 ke 3. || 30 || 10 || 40 || 25 || 40 − 10.
+G Tentukan Benar atau Salah. || Model memperkuat ketimpangan karena belajar dari keluarannya sendiri =B ;; Penurunan itu membuktikan perempuan tidak berminat =S || Mereka makin jarang melihat iklannya.

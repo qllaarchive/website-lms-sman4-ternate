@@ -1,0 +1,84 @@
+## 1
+C Selokan di Depan Sekolah | Setiap hujan, halaman sekolah tergenang. Murid mengamati penyebabnya selama 10 hari hujan dan menuliskannya pada tabel berikut. Setiap genangan hanya dicatat dengan satu penyebab yang paling utama. | Penyebab;Banyak kejadian / Selokan tersumbat daun;6 / Lubang air tertutup sampah;3 / Hujan sangat lebat;1
+P Penyebab yang paling sering adalah … || selokan tersumbat daun || lubang air tertutup || hujan sangat lebat || halaman terlalu luas || Terjadi 6 dari 10 kali.
+G Tentukan Benar atau Salah. || Membersihkan selokan secara teratur mengurangi penyebab terbesar =B ;; Mengeringkan halaman dengan pel menghilangkan penyebabnya =S || Mengepel hanya mengurus akibatnya.
+C Antre Panjang di Kantin | Murid ingin memperpendek antrean kantin. Mereka memecah masalah dan mengukur lama setiap kegiatan untuk satu pembeli seperti pada tabel berikut. Setiap hari ada 100 pembeli dalam 30 menit istirahat. | Kegiatan;Lama (detik) / Memilih makanan;25 / Mengambil makanan;10 / Membayar;15
+P Kegiatan yang paling lama adalah … || memilih makanan || mengambil makanan || membayar || semuanya sama || Lamanya 25 detik.
+K Tindakan yang dapat mempercepat antrean adalah … || *memasang daftar menu di awal antrean || *menyiapkan uang pas || *menambah satu meja layanan || menghapus daftar harga || membiarkan semua berebut || Tindakan itu memotong waktu setiap kegiatan.
+## 2
+C Membuat Poster Bersama | Empat murid membuat poster lomba. Pembagian tugasnya ditulis pada tabel berikut. Tenggatnya hari Jumat, dan setiap orang hanya memiliki satu tugas utama yang harus selesai tepat waktu. | Murid;Tugas;Selesai / Ayu;menulis isi;Senin / Bimo;menggambar;Rabu / Cinta;menata poster;Kamis / Dodo;memeriksa ejaan;Kamis malam
+P Orang yang harus menunggu gambar Bimo adalah … || Cinta || Ayu || tidak ada || semua orang tua || Poster ditata setelah isi dan gambar siap.
+G Tentukan Benar atau Salah. || Jika Bimo terlambat sehari, waktu Cinta berkurang =B ;; Pembagian tugas membuat anggota tidak perlu berbicara =S || Tim tetap harus saling memberi kabar.
+C Nama Berkas yang Membingungkan | Folder kelompok berisi empat berkas dengan nama berikut. Besok karya harus dikumpulkan, tetapi tidak ada yang tahu berkas mana yang terbaru. Semua berkas berukuran hampir sama. | Nama berkas;Terakhir disimpan / poster final;Senin 10.00 / poster final 2;Rabu 09.00 / poster fix banget;Selasa 15.00 / poster baru;Rabu 14.00
+P Berkas yang terakhir disimpan adalah … || poster baru || poster final || poster final 2 || poster fix banget || Rabu pukul 14.00.
+K Kebiasaan yang mencegah kebingungan itu adalah … || *memberi nomor versi || *menulis nama penyunting || *memakai satu folder bersama || menambah kata “banget” || menyimpan di empat ponsel || Nama yang teratur menjelaskan isinya.
+## 3
+C Foto untuk Majalah Dinding | Sari memilih foto kegiatan untuk majalah dinding. Keadaan empat fotonya ditulis pada tabel berikut. Ia ingin foto yang jelas dan sudah memperoleh izin orang yang tampil. | Foto;Keadaan;Izin / 1;jelas;ada / 2;agak gelap;ada / 3;jelas;belum ada / 4;buram;ada
+P Foto yang siap dipakai tanpa perubahan adalah … || 1 || 2 || 3 || 4 || Jelas dan berizin.
+G Tentukan Benar atau Salah. || Foto 2 dapat dicerahkan sebelum dipakai =B ;; Foto 3 boleh langsung dipakai karena hasilnya jelas =S || Izinnya harus diminta dahulu.
+C Suara yang Tidak Terdengar | Video wawancara kelompok ditonton 20 teman. Keluhan mereka ditulis pada tabel berikut. Setiap teman hanya menyebutkan satu keluhan yang paling mengganggu selama menonton. | Keluhan;Banyak teman / Ucapan kalah oleh musik;12 / Terlalu panjang;5 / Warna pucat;3
+P Perbaikan yang harus didahulukan adalah … || menurunkan suara musik || memperbaiki warna || menambah durasi || mengganti judul || Dikeluhkan 12 dari 20 teman.
+K Cara membuat video dapat dipahami tanpa suara adalah … || *menambahkan takarir || *menampilkan kata kunci || *memakai gambar yang mendukung ucapan || memperbesar musik || menghapus gambar || Sebagian penonton tidak dapat mendengar.
+## 4
+C Kartu Data Hewan | Petugas kandang sekolah membuat kartu untuk setiap ayam. Isi dua kartunya ditulis pada tabel berikut. Semua kartu memiliki kolom yang sama, tetapi isinya berbeda untuk setiap ayam. | Kolom;Kartu 1;Kartu 2 / Nama;Belang;Putih / Umur (bulan);5;8 / Telur minggu ini;4;6
+P Bagian yang sama pada semua kartu adalah … || nama kolomnya || isi kolomnya || nama ayamnya || banyak telurnya || Kolom menjadi rancangan, isinya menjadi data.
+G Tentukan Benar atau Salah. || Kartu kosong dapat disamakan dengan cetakan =B ;; Mengubah umur Belang ikut mengubah umur Putih =S || Setiap kartu menyimpan datanya sendiri.
+C Kemampuan Setiap Benda | Murid menulis data dan kemampuan tiga benda pada tabel berikut. Guru meminta mereka membedakan mana yang berupa data dan mana yang berupa kemampuan atau tindakan. | Benda;Data;Kemampuan / Lampu;daya 10 watt;menyala, padam / Sepeda;warna merah;melaju, berhenti / Kipas;kecepatan 2;berputar, mati
+P Yang termasuk kemampuan adalah … || berputar || daya 10 watt || warna merah || kecepatan 2 || Berputar adalah tindakan.
+K Data yang cocok untuk benda “Ponsel” adalah … || *merek || *kapasitas baterai || *warna || menelepon || memotret || Menelepon dan memotret adalah tindakan.
+## 5
+C Pesan dengan Angka | Dua sahabat memakai kamus rahasia untuk berkirim pesan. Kamusnya ditulis pada tabel berikut. Hanya mereka berdua yang memiliki kamus itu, sehingga orang lain hanya melihat angka. | Angka;Huruf / 1;A / 2;I / 3;K / 4;N / 5;S
+P Pesan 2-3-1-4 berarti … || IKAN || KAIN || SAKI || NAIK || 2 = I, 3 = K, 1 = A, 4 = N.
+G Tentukan Benar atau Salah. || Pesan 3-1-2-4 berarti KAIN =B ;; Orang dengan kamus berbeda akan membaca pesan yang sama =S || Kamus berbeda menghasilkan huruf berbeda.
+C Lampu Nyala dan Padam | Tiga lampu dipakai untuk mengirim tanda. Nyala ditulis 1 dan padam ditulis 0. Sebagian tandanya ditulis pada tabel berikut, dan murid mencari semua kemungkinan yang dapat dibuat. | Lampu;Arti / 000;tenang / 001;hujan / 010;angin / 011;hujan dan angin
+P Banyak semua tanda yang dapat dibuat dengan tiga lampu adalah … || 8 || 3 || 4 || 6 || 2 × 2 × 2.
+K Tanda yang belum memiliki arti adalah … || *100 || *101 || *111 || 001 || 010 || Tanda berawalan 1 belum dipakai.
+## 6
+C Jembatan dari Kertas | Tiga kelompok membuat jembatan kertas. Syaratnya, jembatan harus menahan 500 gram dan memakai paling banyak 6 lembar. Hasilnya ditulis pada tabel berikut setelah diuji dengan beban yang sama. | Kelompok;Kertas (lembar);Beban yang ditahan (gram) / A;5;450 / B;6;620 / C;8;900
+P Kelompok yang memenuhi semua syarat adalah … || B || A || C || tidak ada || 6 lembar dan 620 gram.
+G Tentukan Benar atau Salah. || Kelompok C melanggar batas bahan =B ;; Kelompok A gagal karena memakai terlalu banyak kertas =S || Kelompok A kurang kuat.
+C Mencoba Lagi | Murid membuat perahu kertas berlapis lilin. Lama perahu mengapung pada tiga percobaan ditulis pada tabel berikut. Setiap percobaan hanya mengubah satu bagian agar penyebabnya jelas. | Percobaan;Perubahan;Lama mengapung (menit) / 1;bentuk biasa;4 / 2;alas diperlebar;9 / 3;lapisan lilin ditambah;20
+P Pertambahan lama dari percobaan 1 ke 3 adalah … menit. || 16 || 20 || 11 || 5 || 20 − 4.
+K Kebiasaan baik yang ditunjukkan murid itu adalah … || *mengubah satu hal setiap kali || *mencatat hasil || *memperbaiki setelah gagal || menghapus percobaan 1 || berhenti setelah percobaan pertama || Begitulah cara menemukan penyebab perbaikan.
+## 7
+C Daftar Peminjam Buku | Petugas menulis setiap peminjaman di satu tabel. Sebagian isinya ditulis berikut. Nomor telepon Rina pada dua baris berbeda, dan petugas tidak tahu mana yang benar. | Tanggal;Nama;Telepon;Buku / 2;Rina;0812;Laut / 5;Tomi;0857;Gunung / 9;Rina;0813;Hutan
+P Data yang ditulis berulang adalah … || nama dan telepon peminjam || judul buku || tanggal || nomor halaman || Rina ditulis dua kali.
+G Tentukan Benar atau Salah. || Telepon sebaiknya disimpan sekali untuk setiap peminjam =B ;; Data berulang selalu lebih mudah dirawat =S || Data berulang dapat saling bertentangan.
+C Mencari dengan Syarat | Tabel berikut memuat lima murid beserta ekstrakurikulernya. Guru meminta daftar nama yang memenuhi syarat tertentu tanpa membaca satu per satu dengan suara keras. | Nama;Kelas;Ekstrakurikuler / Ari;XI-1;Robotik / Bela;XI-2;Tari / Candra;XI-1;Robotik / Dina;XI-1;Tari / Eko;XI-2;Robotik
+P Murid XI-1 yang mengikuti Robotik adalah … || Ari dan Candra || Ari, Candra, dan Eko || Dina || Ari saja || Dua syarat harus terpenuhi.
+K Pernyataan yang benar adalah … || *Ada tiga anggota Robotik || *Dina memenuhi syarat “XI-1 dan Tari” || *Eko tidak berasal dari XI-1 || Bela mengikuti Robotik || Semua murid XI-1 mengikuti Tari || Cocokkan setiap syarat.
+## 8
+C Pekerjaan yang Berubah | Murid mewawancarai kakek tentang pekerjaan di pasar. Perbandingan dulu dan sekarang ditulis pada tabel berikut. Mereka ingin mengetahui tugas mana yang diambil alat dan mana yang tetap dilakukan manusia. | Tugas;Dulu;Sekarang / Menimbang;timbangan besi;timbangan digital / Menghitung;di kertas;kalkulator / Menyapa pembeli;penjual;penjual
+P Tugas yang tidak berubah adalah … || menyapa pembeli || menimbang || menghitung || semuanya || Tetap dilakukan penjual.
+G Tentukan Benar atau Salah. || Alat dapat mengubah cara bekerja tanpa menghapus pekerjaannya =B ;; Semua tugas penjual sudah digantikan alat =S || Menyapa tetap dilakukan manusia.
+C Belajar Hal Baru | Enam pegawai toko mengikuti pelatihan kasir digital. Banyak transaksi yang dapat mereka layani setiap jam ditampilkan pada grafik berikut sebelum dan sesudah pelatihan. | G:bar|Transaksi setiap jam|Sebelum,Sesudah|12,30|transaksi
+P Pertambahan transaksi setiap jam adalah … || 18 || 12 || 30 || 42 || 30 − 12.
+K Hal yang membantu pegawai menghadapi alat baru adalah … || *pelatihan yang cukup || *waktu untuk berlatih || *teman yang mendampingi || ejekan jika salah || pergantian mendadak tanpa pemberitahuan || Orang perlu waktu untuk belajar.
+## 9
+C Mesin Penentu Hadiah | Sebuah program memilih pemenang hadiah kebersihan kelas dari foto. Hasilnya ditulis pada tabel berikut bersama penilaian juri manusia. Program hanya melihat lantai, sedangkan juri melihat seluruh ruangan. | Kelas;Nilai program;Nilai juri / XI-1;90;70 / XI-2;60;88 / XI-3;80;82
+P Kelas dengan perbedaan nilai terbesar adalah … || XI-2 || XI-1 || XI-3 || semuanya sama || Selisihnya 28.
+G Tentukan Benar atau Salah. || Program dapat keliru karena hanya melihat sebagian keadaan =B ;; Nilai program selalu lebih adil daripada juri =S || Lemari dan jendela tidak dilihat program.
+C Bertanya kepada Siapa | Aplikasi sekolah menolak pendaftaran lomba milik tiga murid. Keterangan yang mereka terima ditulis pada tabel berikut. Ketiganya ingin mengetahui penyebabnya agar dapat memperbaiki. | Murid;Keterangan yang diterima / Fitri;“Ditolak.” / Galih;“Ditolak karena berkas kurang. Hubungi Bu Rini.” / Hana;“Sistem tidak dapat dijelaskan.”
+P Keterangan yang paling membantu diterima oleh … || Galih || Fitri || Hana || tidak ada || Memuat alasan dan orang yang dapat dihubungi.
+K Hal yang seharusnya diberikan aplikasi adalah … || *alasan penolakan || *cara memperbaiki || *orang yang dapat dihubungi || kata sandi petugas || data murid lain || Keputusan harus dapat ditanyakan.
+## 10
+C Menebak Buah dari Cirinya | Murid menebak buah dari dua ciri. Contoh yang sudah diketahui ditulis pada tabel berikut. Buah baru memiliki berat 150 gram dan kulit halus, tetapi namanya belum diketahui. | Buah;Berat (gram);Kulit / Apel;160;halus / Apel;145;halus / Rambutan;30;berambut / Rambutan;25;berambut
+P Tebakan yang paling masuk akal adalah … || apel || rambutan || keduanya || durian || Cirinya paling mirip dengan apel.
+G Tentukan Benar atau Salah. || Berat dan kulit dipakai sebagai ciri =B ;; Buah baru pasti apel tanpa perlu diperiksa =S || Tebakan tetap harus diperiksa.
+C Tebakan Cuaca Adik | Adik menebak hujan dengan melihat awan. Tebakan dan kenyataannya selama lima hari ditulis pada tabel berikut. Ia ingin tahu seberapa sering tebakannya benar. | Hari;Tebakan;Kenyataan / 1;hujan;hujan / 2;cerah;cerah / 3;hujan;cerah / 4;hujan;hujan / 5;cerah;cerah
+P Tebakan yang benar berjumlah … || 4 || 5 || 3 || 1 || Hanya hari ke-3 yang keliru.
+K Pernyataan yang benar adalah … || *Tebakannya benar 80% || *Hari ke-3 ditebak hujan, tetapi cerah || *Lebih banyak data membuat penilaian lebih yakin || Semua tebakannya benar || Awan tidak dapat dipakai sebagai petunjuk || 4 dari 5.
+## 11
+C Kata Baik dan Kata Buruk | Murid memberi nilai +1 untuk kata baik dan −1 untuk kata buruk pada komentar kantin. Hasilnya ditulis pada tabel berikut, dan satu komentar belum dinilai. | Komentar;Nilai / Enak dan murah;+2 / Kotor dan lama;−2 / Enak tetapi lama;…
+P Nilai komentar ketiga adalah … || 0 || +2 || −2 || +1 || (+1) + (−1).
+G Tentukan Benar atau Salah. || Kata “murah” dihitung sebagai kata baik =B ;; Komentar kedua bernada senang =S || Nilainya −2.
+C Kalimat yang Menipu | Tiga teman menulis pesan setelah bus datang terlambat dua jam. Pesannya ditulis pada tabel berikut. Satu pesan berisi kata baik, tetapi maksudnya berlawanan. | Teman;Pesan / Umar;“Busnya terlambat dua jam.” / Vina;“Hebat, cepat sekali busnya!” / Wawan;“Saya kesal menunggu.”
+P Pesan yang berupa sindiran ditulis oleh … || Vina || Umar || Wawan || semuanya || Busnya justru sangat terlambat.
+K Petunjuk untuk mengenali sindiran adalah … || *keadaan yang sebenarnya || *kata yang berlawanan dengan kejadian || *kebiasaan penulisnya || panjang kalimat saja || jenis ponsel penulis || Makna bergantung pada keadaan.
+## 12
+C Memilah Tutup Botol | Murid memilah tutup botol menurut warna. Dua orang teman mencoba memilah 20 tutup hanya dengan melihat foto. Hasilnya ditulis pada tabel berikut. Foto kedua diambil di tempat gelap. | Foto;Dipilah benar dari 20 / Ruang terang;19 / Ruang gelap;11
+P Selisih hasilnya adalah … tutup. || 8 || 19 || 11 || 30 || 19 − 11.
+G Tentukan Benar atau Salah. || Cahaya memengaruhi ketepatan memilah =B ;; Foto gelap memudahkan mengenali warna =S || Hasilnya turun dari 19 menjadi 11.
+C Contoh yang Terlalu Mirip | Paman mengajari Lulu mengenali kucing dengan lima foto. Semua fotonya menampilkan kucing putih di atas sofa merah. Tebakan Lulu kemudian ditulis pada tabel berikut. | Gambar baru;Tebakan Lulu / Kucing putih di sofa merah;kucing / Kucing hitam di rumput;bukan kucing / Bantal putih di sofa merah;kucing
+P Tebakan Lulu yang benar berjumlah … || 1 || 2 || 3 || 0 || Hanya kucing putih di sofa.
+K Cara mengajar Lulu dengan lebih baik adalah … || *menunjukkan kucing beragam warna || *menunjukkan kucing di berbagai tempat || *menunjukkan benda putih yang bukan kucing || menambah foto yang sama || melarang Lulu menebak || Contoh harus beragam.

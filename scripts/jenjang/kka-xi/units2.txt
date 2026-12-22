@@ -1,0 +1,258 @@
+## 7
+meta: sem=2 | el=1 | emoji=🗄️ | model=PBL | mode=read | tp=F.1.5
+title: Basis Data dalam Aplikasi
+desc: Merancang tabel yang berhubungan dan memakainya dalam aplikasi sederhana.
+tt: Kasus – buku catatan bank sampah
+mt: Tiga Alamat untuk Satu Orang
+text: Bank sampah kampung contoh mencatat setoran di lembar kerja. Setiap kali Bu Mina menyetor, nama dan alamatnya ditulis lagi. Setelah setahun ada tiga alamat berbeda untuk orang yang sama. Kepada siapa uangnya diantar?¶Data yang berulang mudah saling bertentangan. Sinta memisahkannya menjadi dua tabel. Tabel nasabah memuat nama dan alamat, satu baris untuk satu orang. Tabel setoran memuat tanggal dan berat. Kumpulan tabel yang teratur dan saling terhubung disebut [[basis data]].¶Setiap nasabah memiliki nomor yang tidak pernah sama, disebut [[kunci utama]]. Pada tabel setoran, nomor itu ditulis lagi untuk menunjuk pemiliknya. Di sana ia disebut [[kunci tamu]]. Alamat Bu Mina kini hanya tersimpan sekali.¶Untuk bertanya kepada basis data dipakai bahasa SQL. Perintah SELECT mengambil, INSERT menambah, UPDATE mengubah, dan DELETE menghapus. “SELECT nama FROM nasabah WHERE rt = 3” menampilkan nama semua nasabah di RT 3.¶Aplikasi berdiri di antara pengguna dan basis data. Ia memeriksa masukan, menyimpan, lalu menampilkan hasil. Jika masukan pengguna langsung ditempel ke perintah SQL, orang jahat dapat menyisipkan perintah sendiri.
+focus: Basis data = kumpulan data teratur yang saling terhubung dan mudah dicari ;; Kunci utama = data yang membedakan setiap baris dalam satu tabel ;; Kunci tamu = data yang menunjuk kunci utama pada tabel lain
+fex: Tabel nasabah dan tabel setoran ;; Nomor nasabah N07 ;; Nomor N07 pada tabel setoran
+quiz: Alamat nasabah sebaiknya disimpan … || sekali pada tabel nasabah || pada setiap baris setoran || di tiga tabel sekaligus || di luar basis data || Tidak ada alamat yang bertentangan.
+quiz: Data yang tepat menjadi kunci utama nasabah adalah … || nomor nasabah || nama depan || RT || jenis kelamin || Nomornya tidak pernah sama.
+quiz: Perintah untuk mengambil data adalah … || SELECT || INSERT || UPDATE || DELETE || SELECT menampilkan data.
+quiz: Setoran 3 kg dan 5 kg dengan harga Rp2.000 per kg bernilai … || Rp16.000 || Rp8.000 || Rp10.000 || Rp30.000 || 8 × 2.000.
+quiz: Masukan pengguna harus diperiksa sebelum dipakai agar … || perintah jahat tidak ikut dijalankan || tabelnya bertambah || warnanya seragam || namanya lebih pendek || Itulah pencegahan penyisipan SQL.
+task: Rancang dua tabel untuk koperasi kelas. Tentukan kunci utama dan kunci tamunya.
+disc: Siapa saja yang boleh melihat saldo nasabah? Bagaimana aplikasi menjaganya?
+pem: Satu orang memiliki tiga alamat di catatan. Mana yang benar? || Tabel data dan petugas bank sampah || sky(#eaf5ff,#ffffff) + ground(180,#d2dfe9) + txt(85,168,"🗄️",56) + txt(205,168,"♻️",48) + person(325,197,.85,#0f766e) + txt(200,40,"alamat yang mana?",20,#14306e) + txt(145,88,"nasabah ↔ setoran",15,#b91c1c) + txt(200,221,"tabel · kunci · hubungan · SQL",13,#14306e)
+lead: Data yang disimpan sekali di tempat yang tepat tidak akan saling bertentangan.
+sec: Memecah tabel || Satu tabel memuat satu jenis hal: orang, barang, atau kejadian. || nasabah + setoran
+sec: Menghubungkan tabel || Kunci tamu menunjuk kunci utama pada tabel lain. || setoran.nomor → nasabah.nomor
+sec: Bertanya dengan SQL || Tulis data yang diminta, tabelnya, dan syaratnya. || SELECT … FROM … WHERE …
+sec: Aplikasi dan basis data || Aplikasi memeriksa masukan, menyimpan, dan menampilkan hasil. || pengguna → aplikasi → basis data
+sec: Menjaga data || Batasi hak akses, periksa masukan, dan buat cadangan. || lihat ≠ ubah ≠ hapus
+lkpd: Basis Data Bank Sampah || 80 menit || Pecah satu tabel yang berantakan menjadi dua tabel. Tentukan kuncinya dan jawab pertanyaan dengan SQL atau kartu. ;; Tabel rancangan: || Rancangan tabel || Tabel;Kolom;Kunci utama;Kunci tamu / Nasabah;…;…;… / Setoran;…;…;… / Harga sampah;…;…;… / Pertanyaan yang dijawab;…;…;…
+proj: Aplikasi Catatan Kelas || Kelompok (3–4 orang) || Catatan apa di sekolah yang lebih baik disimpan dalam tabel yang berhubungan? || Rancangan basis data dan aplikasi atau purwarupa layarnya. || Kumpulkan contoh catatan yang dipakai sekarang. ;; Temukan data yang berulang. ;; Pecah menjadi dua atau tiga tabel. ;; Buat lima pertanyaan dan jawabannya. ;; Tentukan siapa yang boleh melihat dan mengubah. || “Simpan sekali, pakai berkali-kali.”
+game: Detektif Tabel || 🗄️ || duel || Adu cepat menemukan kunci, hubungan, dan perintah yang tepat. || Kunci dan tabel ;; Perintah SQL ;; Menjaga data
+g1: Kolom yang membedakan setiap baris disebut … || kunci utama || kunci tamu || kunci rumah
+g1: Kolom yang menunjuk tabel lain disebut … || kunci tamu || kunci utama || kunci layar
+g1: Satu baris pada tabel nasabah mewakili … || satu nasabah || semua nasabah || satu setoran
+g1: Data yang ditulis berulang mudah … || bertentangan || dihapus sekaligus || menjadi rahasia
+g1: Nomor yang cocok menjadi kunci utama murid adalah … || nomor induk || umur || tinggi badan
+g2: Menambah nasabah baru memakai … || INSERT || SELECT || DELETE
+g2: Mengubah alamat memakai … || UPDATE || INSERT || SELECT
+g2: Bagian yang memuat syarat adalah … || WHERE || FROM || SELECT
+g2: “SELECT nama FROM murid” menampilkan … || nama semua murid || nama guru || jumlah tabel
+g2: Setoran 4 kg dengan harga Rp2.000 per kg bernilai … || Rp8.000 || Rp6.000 || Rp2.004
+g3: Nasabah hanya boleh melihat … || saldonya sendiri || saldo semua orang || kata sandi petugas
+g3: Cadangan basis data dibuat … || secara berkala || setelah data hilang || sekali seumur hidup
+g3: DELETE tanpa WHERE dapat … || menghapus semua baris || menambah baris || menampilkan nama
+g3: Berat setoran −5 kg harus … || ditolak || disimpan || dikalikan dua
+g3: Kata sandi pengguna disimpan dalam bentuk … || teracak || tulisan biasa || gambar
+info: Basis Data || 📋:Tabel:satu jenis hal ;; 🔑:Kunci:pembeda baris ;; 🔗:Hubungan:antar tabel ;; 🛡️:Jaga:periksa masukan || Simpan sekali, hubungkan dengan kunci
+flow: Menyimpan Setoran || io:Input: nomor nasabah dan berat ;; p:Cari nomor pada tabel nasabah ;; d:Apakah nomornya ada dan beratnya lebih dari nol?|Tampilkan pesan dan minta perbaikan ;; p:Tambahkan baris pada tabel setoran ;; p:Hitung saldo baru ;; io:Output: saldo nasabah
+## 8
+meta: sem=2 | el=3 | emoji=💼 | model=Discovery | mode=read | tp=F.3.1
+title: Kecerdasan Artifisial dan Dunia Kerja
+desc: Menganalisis perubahan pekerjaan karena KA dan menyiapkan keterampilan yang dibutuhkan.
+tt: Kasus – meja Pak Idris yang berubah
+mt: Empat Ratus Formulir dalam Sepuluh Menit
+text: Selama dua belas tahun Pak Idris menyalin formulir ke komputer. Dalam delapan jam ia menyelesaikan 400 lembar. Suatu pagi kantornya memasang program KA yang membaca 400 formulir dalam sepuluh menit. Pak Idris pulang dengan satu pertanyaan: apakah ia masih diperlukan?¶Minggu berikutnya terlihat masalah. Program itu keliru membaca 5% formulir, yaitu 20 lembar. Tulisan tangan yang miring terbaca salah. Kantor memerlukan orang yang mengenal formulir itu. Pak Idris kini memeriksa, memperbaiki, dan melatih program.¶Ada dua hal berbeda. [[Otomatisasi]] berarti mesin mengerjakan tugas yang dahulu dikerjakan manusia. [[Augmentasi]] berarti mesin membantu manusia mengerjakan tugasnya dengan lebih baik. Satu pekerjaan biasanya terdiri atas banyak tugas, dan tidak semuanya dapat diganti.¶Laporan Forum Ekonomi Dunia tahun 2025 memperkirakan 170 juta pekerjaan baru muncul dan 92 juta tergeser di dunia sampai 2030. Selisihnya tampak baik, tetapi orang yang kehilangan pekerjaan belum tentu mendapat pekerjaan barunya.¶Karena itu belajar lagi menjadi penting. Mempelajari kemampuan baru untuk pekerjaan yang berubah disebut [[peningkatan keterampilan]]. Pak Idris mengikuti pelatihan dua bulan. Tidak semua orang seberuntung dia, dan di situlah tugas bersama dimulai.
+focus: Otomatisasi = mesin mengerjakan tugas yang sebelumnya dikerjakan manusia ;; Augmentasi = mesin membantu manusia mengerjakan tugasnya dengan lebih baik ;; Peningkatan keterampilan = belajar kemampuan baru karena pekerjaan berubah
+fex: Program menyalin formulir ;; Program menandai formulir yang meragukan untuk diperiksa ;; Pelatihan memeriksa keluaran KA
+quiz: Formulir yang keliru dari 400 lembar dengan kesalahan 5% adalah … || 20 || 5 || 40 || 380 || 5% × 400.
+quiz: Selisih pekerjaan baru dan tergeser pada perkiraan itu adalah … || 78 juta || 262 juta || 92 juta || 170 juta || 170 − 92.
+quiz: KA yang membantu dokter menandai foto yang perlu dilihat termasuk … || augmentasi || pengangguran || otomatisasi penuh || penipuan || Dokter tetap memutuskan.
+quiz: Tugas yang paling mudah diotomatisasi adalah … || tugas berulang dengan aturan tetap || menenangkan anak yang menangis || merundingkan perselisihan warga || merawat pasien dengan empati || Polanya jelas dan sama.
+quiz: Selisih yang positif belum berarti semua aman karena … || orang yang tergeser belum tentu memperoleh pekerjaan baru || angkanya terlalu besar || pekerjaan baru selalu buruk || laporan tidak boleh dibaca || Tempat dan keterampilannya dapat berbeda.
+task: Wawancarai satu pekerja. Daftar lima tugasnya, lalu tandai mana yang mungkin dibantu, diganti, atau tetap dikerjakan manusia.
+disc: Siapa yang seharusnya membayar pelatihan bagi pekerja yang tergeser: pekerja, perusahaan, atau negara?
+pem: Program membaca 400 formulir dalam sepuluh menit. Apa yang tersisa bagi Pak Idris? || Petugas kantor dan robot dengan formulir || sky(#fff4e8,#ffffff) + ground(180,#ead7bd) + person(80,197,.85,#a16207) + txt(195,168,"📄",52) + txt(315,168,"🤖",60) + txt(200,40,"masih perlukah aku?",20,#14306e) + txt(215,88,"8 jam → 10 menit",15,#b91c1c) + txt(200,221,"tugas · keterampilan · keadilan",13,#7c2d12)
+lead: KA mengubah tugas di dalam pekerjaan. Kita dapat menyiapkan diri dan menuntut perubahan yang adil.
+sec: Pekerjaan terdiri atas tugas || Uraikan pekerjaan menjadi tugas sebelum menyimpulkan apa yang akan berubah. || menyalin · memeriksa · melayani
+sec: Diganti, dibantu, atau tetap || Tugas berulang mudah diganti, tugas yang memerlukan empati dan pertimbangan sulit diganti. || otomatisasi ↔ augmentasi
+sec: Membaca perkiraan || Perkiraan memiliki asumsi. Tanyakan siapa yang diuntungkan dan dirugikan. || 170 juta − 92 juta = 78 juta
+sec: Menyiapkan diri || Perkuat berpikir kritis, komunikasi, kreativitas, dan kemampuan memakai KA. || belajar sepanjang hayat
+sec: Perubahan yang adil || Pelatihan, masa peralihan, dan jaminan melindungi pekerja yang terdampak. || pekerja + perusahaan + negara
+lkpd: Membedah Pekerjaan || 80 menit || Pilih satu pekerjaan di daerahmu dan uraikan tugasnya. Tentukan pengaruh KA pada setiap tugas dengan alasan. ;; Tabel analisis pekerjaan: || Analisis pekerjaan || Tugas;Diganti, dibantu, atau tetap;Alasan;Keterampilan baru / Tugas 1;…;…;… / Tugas 2;…;…;… / Tugas 3;…;…;… / Tugas 4;…;…;… / Tugas 5;…;…;…
+proj: Pekerjaan Kampungku 2035 || Kelompok (3–4 orang) || Bagaimana pekerjaan di sekitar kita akan berubah, dan apa yang harus dipelajari? || Profil tiga pekerjaan beserta saran keterampilan. || Pilih tiga pekerjaan di daerah. ;; Wawancarai pekerjanya. ;; Uraikan tugas dan pengaruh KA. ;; Susun saran pelatihan yang masuk akal. ;; Sajikan pada hari karier sekolah. || “Yang berubah tugasnya, yang tumbuh orangnya.”
+game: Menara Karier || 💼 || rocket || Pilih keterampilan dan keputusan yang membuat menara karier terus naik. || Jenis tugas ;; Membaca data kerja ;; Keputusan yang adil
+g1: Menyalin angka dari kertas termasuk tugas … || berulang || kreatif || merawat
+g1: Mesin menggantikan tugas disebut … || otomatisasi || augmentasi || imajinasi
+g1: Mesin membantu manusia disebut … || augmentasi || otomatisasi || isolasi
+g1: Tugas yang sulit diganti mesin adalah … || menghibur orang berduka || menyortir angka || menyalin alamat
+g1: Belajar kemampuan baru karena pekerjaan berubah disebut … || peningkatan keterampilan || pensiun || cuti
+g2: 5% dari 200 formulir adalah … || 10 || 5 || 40
+g2: 8 jam menjadi 2 jam berarti hemat … || 75% || 25% || 60%
+g2: Dari 50 pekerja, 40 dilatih. Bagiannya … || 80% || 40% || 90%
+g2: 30 pekerjaan baru dan 45 tergeser. Selisihnya … || berkurang 15 || bertambah 15 || bertambah 75
+g2: Perkiraan tahun 2030 bersifat … || belum pasti || pasti terjadi || rahasia
+g3: Pekerja diberi tahu setahun sebelum perubahan. Itu lebih … || adil || mahal saja || lambat saja
+g3: KA salah membaca data. Yang bertanggung jawab adalah … || orang dan lembaga yang memakainya || mesinnya || tidak ada
+g3: Lowongan disaring KA. Pelamar berhak atas … || penjelasan || kata sandi KA || gaji ganda
+g3: Keterampilan yang berguna di banyak pekerjaan adalah … || komunikasi || menghafal satu tombol || menunggu
+g3: Pelatihan yang baik dimulai dari … || kebutuhan pekerja || iklan alat || warna ruangan
+info: KA dan Pekerjaan || 🧾:Tugas:uraikan dahulu ;; 🤝:Bantu:manusia memutuskan ;; 📚:Belajar:keterampilan baru ;; ⚖️:Adil:lindungi pekerja || Tugas berubah, manusia bertumbuh
+flow: Menilai Pengaruh KA pada Tugas || io:Input: daftar tugas satu pekerjaan ;; p:Tentukan apakah tugasnya berulang ;; d:Apakah tugas memerlukan empati atau tanggung jawab besar?|Pertimbangkan otomatisasi dengan pemeriksaan ;; p:Pakai KA hanya sebagai pembantu ;; p:Tentukan pelatihan yang diperlukan ;; io:Output: rencana perubahan yang adil
+## 9
+meta: sem=2 | el=3 | emoji=🫶 | model=PBL | mode=read | tp=F.3.2
+title: Kecerdasan Artifisial Berpusat pada Manusia
+desc: Menilai dan merancang pemakaian KA yang membantu manusia, adil, dan dapat dipertanggungjawabkan.
+tt: Kasus – nilai esai dari mesin
+mt: Mengapa Esai Terbaik Mendapat 40
+text: Sekolah contoh mencoba program KA untuk menilai esai. Dalam satu menit, 120 esai selesai dinilai. Lalu Bu Ratna membaca esai Aisah tentang neneknya. Baginya nilainya 85. Program memberi 40. Aisah menulis percakapan dalam bahasa daerah, dan program menganggapnya salah tulis.¶Program itu tidak jahat. Ia belajar dari esai yang seluruhnya berbahasa Indonesia baku. Ketika bertemu hal yang belum dikenal, ia tetap memberi angka dengan yakin. Karena itu keputusan penting tidak boleh diserahkan seluruhnya kepada mesin.¶Pendekatan yang menempatkan kesejahteraan, hak, dan suara manusia sebagai tujuan disebut KA yang [[berpusat pada manusia]]. Sekolah menetapkan aturan baru. KA hanya memberi saran. Guru membaca dan memutuskan. Ini disebut [[pengawasan manusia]].¶Murid diberi tahu bahwa KA dipakai dan boleh meminta penilaian ulang. Nama penanggung jawabnya jelas. Kewajiban menjelaskan dan memperbaiki akibat keputusan disebut [[akuntabilitas]].¶Aisah dan beberapa teman diajak menguji program itu dengan esai dari berbagai daerah. Mereka menemukan 9 dari 30 esai dinilai terlalu rendah. Orang yang terkena dampak ternyata menemukan masalah yang tidak dilihat pembuatnya.
+focus: Berpusat pada manusia = merancang dan memakai KA demi kesejahteraan, hak, dan suara manusia ;; Pengawasan manusia = orang memeriksa dan dapat mengubah keputusan KA ;; Akuntabilitas = kewajiban menjelaskan dan memperbaiki akibat suatu keputusan
+fex: Murid ikut menguji program penilai esai ;; Guru membaca lalu menentukan nilai akhir ;; Nama penanggung jawab dan cara meminta penilaian ulang
+quiz: Persentase esai yang dinilai terlalu rendah dalam pengujian murid adalah … || 30% || 9% || 39% || 21% || 9/30.
+quiz: Program memberi Aisah 40 karena … || data latihnya tidak memuat bahasa daerah || esainya terlalu pendek || Bu Ratna salah menilai || Aisah menyalin || Mesin menganggap yang asing sebagai kesalahan.
+quiz: Pengawasan manusia berarti … || guru dapat memeriksa dan mengubah saran KA || KA mengawasi guru || murid tidak boleh bertanya || nilainya dirahasiakan || Keputusan akhir pada manusia.
+quiz: Murid perlu diberi tahu bahwa KA dipakai karena … || mereka berhak memahami cara dirinya dinilai || esainya menjadi lebih panjang || programnya lebih cepat || gurunya tidak membaca || Itu bagian dari keterbukaan.
+quiz: Melibatkan pengguna dari berbagai daerah berguna untuk … || menemukan masalah yang tidak dilihat pembuatnya || memperlambat proyek || mengurangi data || menambah iklan || Pengalaman mereka berbeda.
+task: Periksa satu layanan KA yang kamu pakai. Siapa pembuatnya, apa tujuannya, dan bagaimana cara mengadu jika keliru?
+disc: Bolehkah KA menentukan siapa yang menerima beasiswa jika hasilnya lebih cepat dan murah?
+pem: Guru memberi 85, mesin memberi 40. Siapa yang harus didengar? || Murid dengan esai di antara guru dan robot || sky(#f3ecff,#ffffff) + ground(180,#dfd3ee) + person(75,197,.85,#7c3aed) + person(200,199,.7,#e0405a) + txt(325,168,"🤖",60) + txt(200,40,"85 atau 40?",22,#14306e) + txt(200,76,"satu esai, dua nilai",15,#b91c1c) + txt(200,221,"manusia · adil · terbuka · bertanggung jawab",12,#4c1d95)
+lead: KA yang baik memperkuat manusia dan memberi ruang untuk membantah.
+sec: Tujuan bagi manusia || Mulai dari kebutuhan orang, bukan dari kecanggihan alat. || siapa yang terbantu?
+sec: Manusia tetap memutuskan || Makin besar akibat keputusan, makin kuat pengawasan manusia. || saran KA → keputusan guru
+sec: Adil dan inklusif || Uji pada kelompok yang berbeda dan libatkan mereka sejak awal. || 9 dari 30 terlalu rendah
+sec: Terbuka dan dapat dijelaskan || Beri tahu kapan KA dipakai dan apa yang memengaruhi hasilnya. || alasan + cara mengadu
+sec: Bertanggung jawab || Tentukan orang yang memperbaiki akibat kesalahan. || nama, bukan “kata mesin”
+lkpd: Uji Kelayakan KA || 80 menit || Nilai satu pemakaian KA dengan lima pertanyaan manusia. Tentukan: dipakai, dipakai dengan syarat, atau tidak dipakai. ;; Tabel uji kelayakan: || Uji kelayakan || Pertanyaan;Jawaban;Bukti / Siapa yang terbantu dan dirugikan?;…;… / Siapa yang memutuskan?;…;… / Apakah adil bagi semua kelompok?;…;… / Apakah alasannya dapat dijelaskan?;…;… / Ke mana mengadu?;…;… / Keputusan kelompok;…;…
+proj: Piagam KA Sekolah || Kelompok (4–5 orang) || Aturan apa yang membuat pemakaian KA di sekolah tetap manusiawi? || Piagam satu halaman beserta contoh penerapannya. || Data pemakaian KA di sekolah. ;; Dengarkan murid, guru, dan orang tua. ;; Tulis lima sampai tujuh aturan. ;; Uji aturan dengan tiga kasus. ;; Usulkan kepada sekolah. || “Alatnya cerdas, keputusannya manusiawi.”
+game: Sidang Mesin || 🫶 || duel || Adu cepat menimbang kasus KA dengan prinsip yang tepat. || Prinsip berpusat pada manusia ;; Menilai kasus ;; Memperbaiki sistem
+g1: Orang dapat mengubah keputusan KA. Prinsipnya … || pengawasan manusia || kecepatan || kerahasiaan
+g1: Penanggung jawab disebutkan dengan jelas. Prinsipnya … || akuntabilitas || kecepatan || keindahan
+g1: Pengguna diberi tahu bahwa KA dipakai. Prinsipnya … || keterbukaan || penghematan || persaingan
+g1: Program diuji pada banyak kelompok. Prinsipnya … || keadilan || kemewahan || kesunyian
+g1: Pengguna ikut merancang. Prinsipnya … || partisipasi || otomatisasi || pembatasan
+g2: 6 dari 20 hasil keliru berarti … || 30% || 6% || 14%
+g2: KA menolak pinjaman tanpa alasan. Yang dilanggar adalah … || keterbukaan || kecepatan || penghematan
+g2: Keputusan yang paling memerlukan manusia adalah … || diagnosis penyakit || saran lagu || warna latar
+g2: Kamera KA dipasang diam-diam di kelas. Yang dilanggar adalah … || privasi || resolusi || durasi
+g2: Program bagus bagi satu daerah saja berarti … || belum adil || sudah selesai || sudah sempurna
+g3: KA keliru menilai. Langkah pertama adalah … || memeriksa ulang oleh manusia || menyalahkan murid || menutup keluhan
+g3: Bahasa daerah dianggap salah. Perbaikannya … || menambah data yang beragam || melarang bahasa daerah || menghapus esai
+g3: Cara mengadu sebaiknya … || mudah ditemukan || dirahasiakan || berbayar
+g3: Jika KA merugikan kelompok kecil, tim harus … || memperbaikinya || mengabaikannya || menyembunyikan datanya
+g3: “Kata mesinnya begitu” bukan … || alasan yang cukup || kalimat || pertanyaan
+info: KA untuk Manusia || 🎯:Tujuan:kesejahteraan ;; 🧑‍⚖️:Putusan:tetap manusia ;; ⚖️:Adil:uji beragam ;; 📣:Terbuka:bisa dibantah || Manusia di pusat, mesin membantu
+flow: Memakai Saran KA || io:Input: saran atau nilai dari KA ;; p:Beri tahu orang yang terkena keputusan ;; d:Apakah manusia sudah memeriksa hasilnya?|Tunda keputusan dan periksa ;; p:Putuskan dengan alasan yang dapat dijelaskan ;; p:Buka jalan untuk meminta penilaian ulang ;; io:Output: keputusan yang dapat dipertanggungjawabkan
+## 10
+meta: sem=2 | el=3 | emoji=📈 | model=Discovery | mode=read | tp=F.3.3
+title: Dasar Pembelajaran Mesin
+desc: Membedakan cara mesin belajar dan menelusuri algoritma sederhana dengan tangan.
+tt: Kasus – ikan segar atau tidak
+mt: Mesin yang Bertanya kepada Tetangga
+text: Seorang pedagang mengenali ikan segar dalam sekejap: matanya jernih, insangnya merah. Bagaimana mengajarkannya kepada komputer? Menulis semua aturan terasa mustahil. Selalu ada pengecualian.¶Pembelajaran mesin mengambil jalan lain. Komputer diberi banyak contoh, lalu mencari polanya sendiri. Ciri yang diukur, misalnya kejernihan mata dan warna insang, disebut [[fitur]]. Jawaban pada setiap contoh, yaitu segar atau tidak, disebut [[label]].¶Ada tiga cara belajar. Pembelajaran terbimbing memakai data berlabel. Pembelajaran tanpa bimbingan mencari kelompok pada data tanpa label, dan kelompoknya disebut [[klaster]]. Pembelajaran penguatan belajar dari hadiah dan hukuman setelah mencoba.¶Salah satu algoritma terbimbing yang mudah adalah tetangga terdekat. Ikan baru dibandingkan dengan semua contoh. Jika K = 3, dicari tiga contoh yang paling mirip. Dua di antaranya segar, satu tidak. Ikan baru ditebak segar.¶Tebakan harus diperiksa pada contoh yang belum pernah dilihat. Dari 50 ikan uji, 44 ditebak benar. [[Akurasi]]-nya 88%. Angka itu belum cukup. Kita harus bertanya: enam yang keliru itu ikan apa, dan apa akibatnya bagi pembeli?
+focus: Fitur = ciri yang diukur dari setiap data ;; Label = jawaban benar yang menyertai data latih ;; Klaster = kelompok data yang mirip tanpa label sebelumnya
+fex: Kejernihan mata dan warna insang ;; Segar atau tidak segar ;; Kelompok pembeli dengan kebiasaan serupa
+quiz: Akurasi 44 benar dari 50 adalah … || 88% || 44% || 94% || 6% || 44/50.
+quiz: Data ikan yang sudah diberi tanda segar atau tidak dipakai untuk pembelajaran … || terbimbing || tanpa bimbingan || penguatan || acak || Datanya berlabel.
+quiz: Tiga tetangga terdekat: segar, tidak segar, segar. Tebakannya … || segar || tidak segar || ragu || rusak || Dua lawan satu.
+quiz: Mengelompokkan pembeli tanpa label termasuk … || pembelajaran tanpa bimbingan || pembelajaran terbimbing || pembelajaran penguatan || pengurutan || Polanya dicari sendiri.
+quiz: Akurasi tinggi belum cukup karena … || jenis kesalahannya dapat berakibat berbeda || angkanya selalu palsu || data uji tidak diperlukan || mesin tidak pernah keliru || Lihat pula apa yang keliru.
+task: Ukur dua fitur dari sepuluh benda, beri label, lalu tebak satu benda baru dengan tiga tetangga terdekat.
+disc: Lebih berbahaya mana: ikan busuk ditebak segar, atau ikan segar ditebak busuk?
+pem: Pedagang mengenali ikan segar dalam sekejap. Dapatkah komputer belajar dari contohnya? || Ikan di pasar dengan robot || sky(#e4f5ff,#ffffff) + ground(180,#d3e2ea) + txt(75,168,"🐟",50) + txt(150,168,"🐠",44) + txt(235,168,"🤖",54) + person(335,197,.85,#0f766e) + txt(200,40,"segar atau tidak?",21,#14306e) + txt(170,88,"44 dari 50 benar",15,#b91c1c) + txt(200,221,"fitur · label · pola · uji",13,#14306e)
+lead: Mesin belajar dari contoh. Mutu contohnya menentukan mutu tebakannya.
+sec: Fitur dan label || Pilih ciri yang benar-benar berhubungan dengan jawabannya. || mata + insang → segar?
+sec: Tiga cara belajar || Terbimbing memakai label, tanpa bimbingan mencari kelompok, penguatan memakai hadiah. || label · kelompok · hadiah
+sec: Tetangga terdekat || Hitung jarak ke semua contoh, ambil K terdekat, lalu pakai suara terbanyak. || K = 3: segar, segar, tidak → segar
+sec: Mengukur kesalahan || Hitung akurasi dan lihat jenis kesalahannya. || benar ÷ semua = 44/50
+sec: Garis kecenderungan || Untuk menebak angka, mesin mencari garis yang paling dekat dengan data. || berat naik → harga naik
+lkpd: Menjadi Mesin yang Belajar || 80 menit || Gunakan kartu data ikan untuk menebak label dengan tetangga terdekat. Bandingkan K = 1 dan K = 3. ;; Tabel penelusuran: || Tebakan tetangga terdekat || Ikan baru;Tetangga terdekat;Tebakan K = 1;Tebakan K = 3;Jawaban benar / A;…;…;…;… / B;…;…;…;… / C;…;…;…;… / D;…;…;…;… / Akurasi;…;…;…;…
+proj: Mesin Kartu || Kelompok (3–4 orang) || Dapatkah kita membuat “mesin belajar” dari kertas yang menebak dengan baik? || Kumpulan kartu data, aturan tebakan, dan laporan akurasi. || Pilih benda dan dua fiturnya. ;; Kumpulkan dan beri label 30 contoh. ;; Pisahkan 10 contoh untuk pengujian. ;; Tebak dengan tetangga terdekat. ;; Hitung akurasi dan jelaskan kesalahannya. || “Contoh yang baik, tebakan yang baik.”
+game: Roket Tetangga Terdekat || 📈 || rocket || Tebak label dengan pola yang tepat agar roketmu mencapai orbit. || Fitur dan label ;; Cara belajar ;; Menghitung akurasi
+g1: Warna insang sebagai data masukan disebut … || fitur || label || klaster
+g1: “Segar” sebagai jawaban disebut … || label || fitur || jarak
+g1: Kelompok tanpa label disebut … || klaster || kamus || kelas induk
+g1: Data untuk memeriksa model disebut data … || uji || latih || iklan
+g1: Fitur yang tidak berguna untuk kesegaran ikan adalah … || nama pembeli || warna insang || bau
+g2: Belajar dari hadiah dan hukuman disebut … || penguatan || terbimbing || tanpa bimbingan
+g2: Data berlabel dipakai pembelajaran … || terbimbing || tanpa bimbingan || bebas
+g2: Tetangga: busuk, busuk, segar. Tebakan K = 3 … || busuk || segar || ragu
+g2: Tetangga terdekat pertama segar. Tebakan K = 1 … || segar || busuk || ragu
+g2: Menebak harga dari berat memakai … || garis kecenderungan || klaster nama || sandi
+g3: 18 benar dari 20 berarti akurasi … || 90% || 18% || 80%
+g3: Akurasi 75% dari 40 data berarti benar … || 30 || 75 || 10
+g3: 100 data, 80 untuk latihan. Data ujinya … || 20 || 80 || 180
+g3: Model 99% pada latihan, 60% pada uji berarti … || hanya hafal || sangat baik || belum dilatih
+g3: Contoh yang seluruhnya ikan tuna membuat model … || lemah pada ikan lain || kuat pada semua ikan || tidak terpengaruh
+info: Mesin Belajar || 🔎:Fitur:ciri terukur ;; 🏷️:Label:jawaban contoh ;; 👥:Tetangga:suara terbanyak ;; 🧪:Uji:data baru || Belajar dari contoh, diuji dengan yang baru
+flow: Tetangga Terdekat || io:Input: fitur ikan baru dan data berlabel ;; p:Hitung jarak ke setiap contoh ;; p:Ambil tiga contoh terdekat ;; d:Apakah sebagian besar berlabel segar?|Tebak tidak segar ;; p:Tebak segar ;; io:Output: label tebakan yang harus diuji
+## 11
+meta: sem=2 | el=3 | emoji=💬 | model=Discovery | mode=read | tp=F.3.4
+title: Dasar Pemrosesan Bahasa Alami
+desc: Menjelaskan cara komputer mengolah teks dan mengenali batas pemahamannya.
+tt: Kasus – pujian yang ternyata sindiran
+mt: “Bagus Sekali, Baru Sehari Sudah Rusak”
+text: Toko daring contoh menerima 500 ulasan sebulan. Membacanya satu per satu terlalu lama. Mereka memakai program yang menandai ulasan sebagai positif atau negatif. Suatu hari muncul ulasan: “Bagus sekali, baru sehari sudah rusak.” Program menandainya positif.¶Bidang KA yang mengolah bahasa manusia disebut [[pemrosesan bahasa alami]]. Komputer tidak membaca seperti kita. Teks dipecah dahulu menjadi bagian kecil yang disebut [[token]], misalnya kata atau potongan kata.¶Kata yang sangat umum seperti “yang”, “di”, dan “dan” sering dibuang karena jarang membantu. Kata berimbuhan dikembalikan ke kata dasar: “membelikan” menjadi “beli”. Lalu program menghitung kata yang tersisa. Kata “bagus” menambah nilai positif, “rusak” menambah nilai negatif.¶Cara itu disebut [[analisis sentimen]]. Ia cepat, tetapi mudah tertipu. Sindiran, bahasa daerah, dan kata “tidak bagus” membingungkannya. Model bahasa yang lebih baru memperhatikan hubungan antarkata sehingga lebih baik, walaupun tetap dapat keliru.¶Toko itu memeriksa 100 ulasan dengan tangan. Program benar pada 82 ulasan. Yang keliru paling banyak adalah sindiran. Sejak itu ulasan yang meragukan dibaca oleh manusia.
+focus: Pemrosesan bahasa alami = bidang KA yang mengolah bahasa manusia ;; Token = potongan teks yang diolah komputer ;; Analisis sentimen = penentuan nada teks, misalnya positif atau negatif
+fex: Penerjemah, asisten suara, dan penyaring pesan ;; “toko”, “ini”, “bagus” ;; “Rusak setelah sehari” bernada negatif
+quiz: Program benar pada 82 dari 100 ulasan. Yang keliru adalah … || 18 || 82 || 28 || 8 || 100 − 82.
+quiz: Kalimat “Ikan ini sangat segar” jika dipecah menurut kata menghasilkan … token. || 4 || 3 || 5 || 1 || ikan, ini, sangat, segar.
+quiz: Kata dasar dari “membelikan” adalah … || beli || membeli || belikan || pembelian || Imbuhannya dibuang.
+quiz: “Tidak bagus” dapat ditandai positif karena program … || hanya menghitung kata “bagus” || tidak mengenal huruf || membaca dari kanan || menghapus semua kata || Hubungan antarkata diabaikan.
+quiz: Ulasan yang meragukan sebaiknya … || dibaca manusia || dihapus || selalu dianggap positif || disembunyikan || Program memiliki batas.
+task: Kumpulkan sepuluh ulasan toko. Tandai sendiri nadanya, lalu temukan kata yang dapat menipu program.
+disc: Program bahasa sering lemah pada bahasa daerah. Siapa yang dirugikan, dan apa yang dapat kita lakukan?
+pem: “Bagus sekali, baru sehari sudah rusak.” Itu pujian atau keluhan? || Gelembung percakapan dengan robot yang bingung || sky(#fdeef4,#ffffff) + ground(180,#ecd3dd) + txt(90,165,"💬",60) + txt(210,168,"🤖",54) + person(330,197,.85,#e0405a) + txt(200,40,"pujian atau sindiran?",20,#14306e) + txt(150,84,"“bagus … rusak”",15,#b91c1c) + txt(200,221,"token · kata dasar · nada · makna",13,#7c1d3f)
+lead: Komputer menghitung kata. Manusialah yang memahami maksudnya.
+sec: Memecah teks || Teks dipecah menjadi token agar dapat dihitung. || “toko ini bagus” → toko, ini, bagus
+sec: Membersihkan kata || Samakan huruf, buang kata umum jika tidak diperlukan, dan ambil kata dasar. || “Membelikan” → beli
+sec: Kantong kata || Hitung berapa kali setiap kata muncul tanpa memperhatikan urutan. || bagus 1, rusak 1
+sec: Menentukan nada || Jumlahkan nilai kata positif dan negatif. || 2 positif − 1 negatif = +1
+sec: Batas pemahaman || Sindiran, kata “tidak”, dan bahasa daerah sering menipu. || “tidak bagus” ≠ “bagus”
+lkpd: Membaca Seperti Mesin || 80 menit || Olah lima ulasan dengan langkah mesin: token, buang kata umum, kata dasar, lalu nilai. Bandingkan dengan bacaan manusia. ;; Tabel pengolahan ulasan: || Pengolahan ulasan || Ulasan;Kata yang tersisa;Nilai mesin;Bacaan manusia / Ulasan 1;…;…;… / Ulasan 2;…;…;… / Ulasan 3;…;…;… / Ulasan 4;…;…;… / Ulasan 5;…;…;…
+proj: Suara Kantin || Kelompok (3–4 orang) || Apa yang sebenarnya dikatakan murid tentang kantin sekolah? || Kamus kata positif dan negatif, hasil analisis 50 komentar, dan daftar kesalahannya. || Kumpulkan 50 komentar tanpa nama. ;; Buat kamus kata positif dan negatif. ;; Beri nilai setiap komentar. ;; Bandingkan dengan penilaian manusia. ;; Sampaikan temuan kepada kantin dengan sopan. || “Hitung katanya, pahami maksudnya.”
+game: Kabur dari Mesin Kata || 💬 || escape || Pecahkan teks dan kenali jebakan makna untuk keluar dari mesin. || Mengolah teks ;; Memberi nilai ;; Jebakan bahasa
+g1: Potongan teks yang diolah komputer disebut … || token || piksel || byte
+g1: “Saya suka gim ini” memiliki … kata. || 4 || 3 || 5
+g1: Kata umum seperti “dan” disebut kata … || henti || kerja || sandi
+g1: Kata dasar “berlarian” adalah … || lari || larian || berlari
+g1: Menyamakan “BAGUS” dan “bagus” dilakukan dengan … || mengubah ke huruf kecil || menghapus kata || menambah tanda seru
+g2: Tiap kata positif +1, negatif −1. “Enak dan murah” bernilai … || +2 || −2 || 0
+g2: “Enak tetapi mahal” bernilai … || 0 || +2 || −2
+g2: “Kotor, lambat, tetapi enak” bernilai … || −1 || +1 || −3
+g2: 45 benar dari 50 berarti akurasi … || 90% || 45% || 95%
+g2: Kata “bagus” muncul 3 kali pada kantong kata ditulis … || bagus: 3 || bagus: 1 || bagus³
+g3: “Cepat sekali, pesan Senin tiba Jumat” kemungkinan berupa … || sindiran || pujian tulus || iklan
+g3: “Tidak mengecewakan” bernada … || positif || negatif || kosong
+g3: Program terjemahan keliru pada bahasa daerah karena … || datanya sedikit || bahasanya salah || layarnya kecil
+g3: Komentar yang dikumpulkan sebaiknya … || tanpa nama penulis || disertai alamat || disertai kata sandi
+g3: Jawaban lancar dari model bahasa … || belum tentu benar || pasti benar || selalu salah
+info: Mengolah Bahasa || ✂️:Pecah:menjadi token ;; 🧹:Bersihkan:kata dasar ;; ➕:Hitung:nilai kata ;; 🧠:Periksa:maknanya || Mesin menghitung, manusia memahami
+flow: Analisis Sentimen Sederhana || io:Input: satu ulasan ;; p:Pecah menjadi token dan bersihkan ;; p:Jumlahkan nilai kata positif dan negatif ;; d:Apakah nilainya jelas dan tidak ada tanda sindiran?|Kirim kepada manusia untuk dibaca ;; p:Tandai positif atau negatif ;; io:Output: nada ulasan
+## 12
+meta: sem=2 | el=3 | emoji=🧠 | model=PjBL | mode=project | tp=F.3.5
+title: Proyek Mengembangkan Model KA
+desc: Mengembangkan model KA sederhana dari masalah, data, pelatihan, pengujian, sampai kartu model.
+tt: Proyek – pemilah sampah otomatis
+mt: Ketika Botol Dikira Kertas
+text: Petugas kebersihan sekolah contoh memilah sampah dengan tangan selama dua jam setiap hari. Kelas XI ingin membuat model yang mengenali foto botol plastik, kertas, dan daun. Mereka mulai bukan dari komputer, tetapi dari tempat sampah.¶Mereka memotret 300 benda, 100 untuk setiap jenis, dan memberi label. Sebanyak 240 foto dipakai untuk melatih dan 60 untuk menguji. Hasil pertama mengecewakan: akurasinya 70%. Botol sering dikira kertas.¶Tabel yang menunjukkan jawaban benar dan tebakan disebut [[matriks kebingungan]]. Dari 20 botol uji, 9 ditebak kertas. Penyebabnya terlihat ketika foto dibuka: semua botol difoto di atas kertas putih. Model belajar dari latarnya, bukan dari botolnya.¶Mereka mengambil foto baru dengan latar dan cahaya beragam. Akurasinya naik menjadi 90%. Lalu mereka menulis [[kartu model]]: tujuan, data, hasil pada setiap jenis, dan batasnya. “Belum mengenali kaca. Jangan dipakai untuk sampah tajam.”¶Petugas mencoba model itu seminggu. Waktu memilah turun menjadi 45 menit, dan benda yang meragukan tetap diperiksa tangan bersarung. Pada proyek ini kelompokmu memilih masalahmu sendiri. Boleh memakai alat tanpa kode, kode, atau kartu kertas.
+focus: Matriks kebingungan = tabel yang membandingkan jawaban benar dengan tebakan model ;; Kartu model = keterangan tentang tujuan, data, hasil, dan batas sebuah model ;; Data latih beragam = contoh dengan latar, cahaya, dan bentuk yang berbeda
+fex: 9 dari 20 botol ditebak kertas ;; “Belum mengenali kaca” ;; Botol difoto di lantai, tanah, dan meja
+quiz: Botol uji yang ditebak sebagai kertas berjumlah 9 dari 20, yaitu … || 45% || 9% || 55% || 20% || 9/20.
+quiz: Persentase data yang dipakai untuk melatih adalah … || 80% || 20% || 60% || 24% || 240/300.
+quiz: Botol dikira kertas karena … || semua botol difoto di atas kertas putih || botolnya terlalu besar || modelnya tidak suka plastik || foto ujinya terlalu banyak || Model belajar dari latarnya.
+quiz: Isi yang wajib ada pada kartu model adalah … || batas pemakaiannya || harga ponsel pembuatnya || daftar lagu kesukaan tim || nomor sepatu || Pengguna harus tahu kapan model tidak boleh dipakai.
+quiz: Akurasi 90% dari 60 foto uji berarti … foto benar. || 54 || 90 || 6 || 50 || 90% × 60.
+task: Tulis satu masalah sekolah yang dapat dibantu model pengenal gambar, suara, atau teks. Sebutkan data yang diperlukan.
+disc: Model benar 90%. Untuk pekerjaan apa angka itu cukup, dan untuk pekerjaan apa tidak cukup?
+pem: Modelmu mengira botol sebagai kertas. Apakah modelnya bodoh, atau contohnya yang keliru? || Botol, kertas, dan robot pemilah || sky(#e9f8ec,#ffffff) + ground(180,#cfe4d3) + txt(65,168,"🧴",46) + txt(130,168,"📄",44) + txt(195,168,"🍃",42) + txt(265,168,"🤖",50) + person(345,197,.8,#0f766e) + txt(200,40,"botol atau kertas?",20,#14306e) + txt(170,88,"70% → 90%",16,#b91c1c) + txt(200,221,"masalah · data · latih · uji · jelaskan",13,#14532d)
+lead: Model KA yang baik lahir dari masalah nyata, data yang beragam, dan laporan yang jujur.
+sec: Memilih masalah || Pastikan KA memang diperlukan dan kesalahannya tidak membahayakan. || siapa terbantu, apa risikonya
+sec: Menyiapkan data || Kumpulkan dengan izin, seimbangkan jumlah, dan ragamkan keadaan. || 100 + 100 + 100 foto
+sec: Melatih dan menguji || Pisahkan data uji sejak awal dan baca kesalahan setiap jenis. || 240 latih, 60 uji
+sec: Memperbaiki || Buka contoh yang keliru, cari penyebabnya, lalu perbaiki data. || 70% → 90%
+sec: Menjelaskan batas || Tulis kartu model agar pengguna tahu kapan model tidak boleh dipakai. || tujuan · data · hasil · batas
+lkpd: Lembar Proyek Model KA || 80 menit dan pengerjaan 4 minggu || Kembangkan satu model sederhana dari masalah sampai kartu model. Catat setiap perbaikan. ;; Tabel proyek model: || Proyek model || Tahap;Isi;Bukti / Masalah dan pengguna;…;… / Data dan izinnya;…;… / Pembagian latih dan uji;…;… / Hasil pertama;…;… / Kesalahan terbanyak dan penyebabnya;…;… / Hasil setelah diperbaiki;…;… / Kartu model;…;…
+proj: Model untuk Sekolahku || Kelompok (4–5 orang) || Model KA sederhana apa yang membantu satu pekerjaan di sekolah tanpa membahayakan? || Model atau simulasi kartu, matriks kebingungan, kartu model, dan peragaan. || Pilih masalah bersama calon pengguna. ;; Kumpulkan data yang beragam dengan izin. ;; Latih, uji, dan baca kesalahannya. ;; Perbaiki data dan latih lagi. ;; Tulis kartu model dan peragakan. || “Jujur tentang yang bisa, jujur tentang yang belum.”
+game: Laboratorium Model || 🧠 || escape || Lengkapi data, uji, dan kartu model untuk membuka pintu laboratorium. || Data latih ;; Membaca kesalahan ;; Memakai dengan bijak
+g1: Foto dengan latar beragam membuat model … || lebih tangguh || lebih malas || lebih gelap
+g1: 200 foto daun dan 10 foto kertas berarti data … || tidak seimbang || seimbang || lengkap
+g1: Memotret wajah orang untuk data memerlukan … || izin || kecepatan || lampu merah
+g1: Data uji dipisahkan … || sejak awal || setelah gagal || tidak perlu
+g1: Foto daun yang diberi label kertas harus … || dibetulkan || dibiarkan || digandakan
+g2: 48 benar dari 60 berarti … || 80% || 48% || 12%
+g2: Tabel jawaban benar dan tebakan disebut … || matriks kebingungan || tabel nasabah || papan tugas
+g2: Dari 20 daun, 18 benar. Yang keliru … || 2 || 18 || 38
+g2: Akurasi naik dari 70% menjadi 90%, yaitu naik … || 20 poin persen || 90 poin persen || 160 poin persen
+g2: Semua botol keliru, semua kertas benar. Yang diperbaiki adalah … || data botol || data kertas || warna layar
+g3: “Jangan dipakai untuk kaca” ditulis pada … || kartu model || sampul buku || kartu pelajar
+g3: Model ragu antara dua jenis. Sebaiknya … || manusia memeriksa || ditebak asal || dibuang
+g3: Model 90% untuk obat pasien berarti … || belum cukup aman || sudah pasti aman || tidak perlu dokter
+g3: Hasil yang buruk pada satu jenis harus … || dilaporkan || disembunyikan || dihapus
+g3: Setelah dipakai sebulan, model perlu … || diperiksa lagi || dilupakan || dirahasiakan
+info: Membuat Model KA || 🎯:Masalah:nyata dan aman ;; 📷:Data:beragam dan berizin ;; 🧪:Uji:baca kesalahan ;; 📇:Kartu:tulis batasnya || Data baik, model jujur
+flow: Mengembangkan Model || io:Input: masalah dan calon pengguna ;; p:Kumpulkan dan beri label data yang beragam ;; p:Latih model dan uji dengan data terpisah ;; d:Apakah hasil setiap jenis sudah cukup baik dan aman?|Cari penyebab kesalahan dan perbaiki data ;; p:Tulis kartu model dan uji bersama pengguna ;; io:Output: model yang berguna dan jujur

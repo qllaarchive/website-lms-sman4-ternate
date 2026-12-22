@@ -1,0 +1,83 @@
+## uts-1
+C Kemacetan di Depan Sekolah | Setiap pagi jalan di depan sekolah macet. Murid menghitung kendaraan yang berhenti selama 30 menit dan sebabnya. Hasil rata-rata lima hari ditampilkan pada grafik berikut. | G:bar|Sebab kendaraan berhenti setiap pagi|Menurunkan murid,Membeli sarapan,Parkir sembarangan,Lainnya|54,30,24,12|kendaraan
+P Persentase kendaraan yang berhenti untuk menurunkan murid adalah … || 45% || 54% || 25% || 30% || 54/120.
+K Pernyataan yang benar adalah … || *Dua sebab terbesar mencakup 84 kendaraan || *Tempat menurunkan murid yang teratur berpotensi menjadi titik ungkit || *Pedagang sarapan termasuk pemangku kepentingan || Melebarkan jalan adalah satu-satunya solusi || Data tidak diperlukan karena macetnya terlihat || 54 + 30 = 84.
+C Memilih Tindakan untuk Kemacetan | Tim menilai tiga tindakan mengatasi kemacetan. Perkiraan dampak dan biayanya ditulis pada tabel berikut. Dana komite Rp2 juta, dan hasilnya harus terlihat dalam sebulan. | Tindakan;Kendaraan berhenti berkurang;Biaya (juta Rp);Lama menyiapkan / Lajur antar jemput dan petugas;45;1,5;1 minggu / Memindahkan pagar;60;40;6 bulan / Poster imbauan;5;0,3;2 hari
+P Tindakan yang paling sesuai adalah … || lajur antar jemput dan petugas || memindahkan pagar || poster imbauan || tidak ada || Dampaknya besar, dananya cukup, dan cepat.
+G Tentukan Benar atau Salah. || Setelah dijalankan, kendaraan perlu dihitung lagi =B ;; Tindakan berdampak terbesar selalu harus dipilih =S || Biaya dan waktunya juga dibatasi.
+C Produksi Siniar Sekolah | Lima murid memproduksi siniar tentang kesehatan. Tugas dan tenggatnya ditulis pada tabel berikut. Pada hari Rabu, penulis naskah jatuh sakit dan naskah baru selesai setengah. | Tugas;Penanggung jawab;Tenggat / Naskah;Wulan;Rabu / Merekam;Yoga;Kamis / Menyunting;Zaki;Jumat / Sampul;Vera;Jumat / Memeriksa;Umi;Sabtu
+P Tugas yang langsung terhambat adalah … || merekam || sampul || memeriksa || tidak ada || Perekaman memerlukan naskah.
+K Tindakan tim yang tepat adalah … || *membagi sisa naskah kepada anggota lain || *memperbarui papan tugas || *memberi tahu perubahan jadwal || memarahi Wulan || merekam tanpa naskah dan pemeriksaan || Pekerjaan dilanjutkan bersama.
+C Berkas yang Saling Menimpa | Riwayat berkas poster ditulis pada tabel berikut. Dua anggota membuka versi 4 pada waktu yang hampir sama, dan perubahan salah satunya hilang. Tim harus segera mencari penyebabnya. | Waktu;Orang;Tindakan / 09.00;Vera;membuka versi 4 / 09.05;Zaki;membuka versi 4 / 09.40;Vera;menyimpan sebagai versi 5 / 09.45;Zaki;menyimpan sebagai versi 5
+P Pekerjaan yang hilang adalah milik … || Vera || Zaki || keduanya || tidak ada || Versi 5 miliknya tertimpa pada pukul 09.45.
+G Tentukan Benar atau Salah. || Aturan satu penyunting pada satu waktu dapat mencegahnya =B ;; Versi 4 tidak lagi berguna setelah kejadian itu =S || Versi 4 dapat dibuka untuk mengulang.
+C Video Promosi Kerajinan | Video promosi kerajinan memiliki dua versi. Hasil keduanya ditulis pada tabel berikut setelah ditonton oleh jumlah orang yang sama. Tim ingin memilih versi untuk pameran. | Hal;Versi 1;Versi 2 / Durasi (detik);180;60 / Rata-rata ditonton (detik);36;45 / Yang mengunjungi toko dari 200 penonton;8;30
+P Persentase durasi yang ditonton pada versi 2 adalah … || 75% || 45% || 20% || 60% || 45/60.
+K Pernyataan yang benar adalah … || *Versi 2 mendatangkan 15% penonton ke toko || *Versi 1 rata-rata ditonton 20% || *Versi 2 lebih sesuai untuk pameran || Durasi yang lebih panjang selalu lebih baik || Versi 1 lebih banyak mendatangkan pengunjung || Bandingkan 30 dan 8 dari 200.
+C Foto Berita Banjir | Tiga murid menyunting foto banjir untuk majalah dinding. Perubahannya ditulis pada tabel berikut. Redaksi hanya menerima foto yang tetap menggambarkan kejadian sebenarnya. | Murid;Perubahan / Aldi;mencerahkan foto yang gelap / Bunga;menambah perahu dari foto lain / Cakra;memotong tepi yang kosong
+P Foto yang harus ditolak redaksi adalah milik … || Bunga || Aldi || Cakra || tidak ada || Menambah benda yang tidak ada.
+G Tentukan Benar atau Salah. || Mencerahkan foto dapat memperjelas tanpa mengubah kejadian =B ;; Keterangan sumber foto tidak diperlukan =S || Pembaca berhak mengetahui asalnya.
+C Hitungan Ruang Penyimpanan | Tim dokumentasi menyimpan video lomba. Laju dan durasinya ditulis pada tabel berikut. Kartu penyimpanan yang tersisa hanya 1.000 megabyte. Delapan megabit sama dengan satu megabyte. | Video;Laju (megabit per detik);Durasi (detik) / Pembukaan;8;300 / Lomba;8;600 / Penutupan;4;200
+P Ukuran video lomba adalah … megabyte. || 600 || 4.800 || 300 || 75 || 8 × 600 : 8.
+K Pernyataan yang benar adalah … || *Pembukaan berukuran 300 megabyte || *Penutupan berukuran 100 megabyte || *Ketiga video tepat memenuhi 1.000 megabyte || Ketiganya memerlukan 2.000 megabyte || Durasi tidak memengaruhi ukuran || 300 + 600 + 100.
+C Takarir yang Keliru | Aplikasi membuat takarir otomatis untuk wawancara nelayan. Hasil pemeriksaan lima kalimat ditulis pada tabel berikut. Video akan diunggah malam ini. Penontonnya para nelayan muda. | Kalimat asli;Takarir otomatis / Kami melaut subuh;Kami melaut subuh / Ombaknya dua meter;Ombaknya tua meter / Jangan berangkat;Jangan berangkat / Pakai pelampung;Pakai pelampung / Tidak aman hari ini;Aman hari ini
+P Kesalahan yang paling berbahaya terdapat pada kalimat … || terakhir || pertama || kedua || keempat || Kata “tidak” hilang sehingga maknanya terbalik.
+G Tentukan Benar atau Salah. || Takarir otomatis harus diperiksa manusia =B ;; Dua kesalahan dari lima kalimat boleh diabaikan =S || Kesalahannya dapat membahayakan nelayan.
+## uas-1
+C Pohon Tumbang dan Listrik Padam | Kampung contoh sering padam listrik. Penyebab 40 kejadian dalam setahun ditulis pada tabel berikut. Warga mengusulkan membeli genset untuk setiap rumah. | Penyebab;Banyak kejadian / Dahan menyentuh kabel;22 / Kabel tua;10 / Pemakaian berlebih;6 / Lainnya;2
+P Persentase kejadian karena dahan menyentuh kabel adalah … || 55% || 22% || 40% || 45% || 22/40.
+K Pernyataan yang benar adalah … || *Pemangkasan dahan secara teratur menyentuh penyebab terbesar || *Genset hanya mengurangi akibat || *Pemangkasan dekat kabel harus dilakukan petugas terlatih || Genset menghilangkan penyebab padam || Kabel tua menyebabkan setengah kejadian || Titik ungkitnya berada pada dahan.
+C Tim Konten yang Tertib | Dua tim membuat konten yang sama. Cara kerja dan hasilnya ditulis pada tabel berikut. Guru ingin mengetahui kebiasaan yang paling berpengaruh terhadap hasil. | Hal;Tim 1;Tim 2 / Papan tugas;ada;tidak ada / Penamaan versi;teratur;bebas / Berkas hilang;0;3 / Lama pengerjaan (hari);9;15
+P Tim 1 selesai lebih cepat … hari. || 6 || 15 || 9 || 3 || 15 − 9.
+G Tentukan Benar atau Salah. || Data itu mendukung manfaat papan tugas dan penamaan versi =B ;; Satu perbandingan sudah membuktikan semua tim akan sama =S || Perbandingannya baru satu.
+C Menyunting Suara Wawancara | Penyunting mengukur keras suara pada tiga bagian video. Angkanya ditulis pada tabel berikut dalam skala 0 sampai 10. Ucapan seharusnya paling sedikit 3 angka lebih keras daripada musik. | Bagian;Ucapan;Musik / Pembuka;7;3 / Wawancara;5;5 / Penutup;8;4
+P Bagian yang harus diperbaiki adalah … || wawancara || pembuka || penutup || semuanya || Selisihnya nol.
+K Cara memperbaikinya adalah … || *menurunkan musik || *menaikkan ucapan || *menambahkan takarir || menaikkan musik || memotong semua ucapan || Ucapan harus terdengar jelas.
+C Kelas Tabungan Koperasi | Kelas Tabungan memiliki metode setor(jumlah) dan tarik(jumlah). Penarikan ditolak jika saldo tidak cukup. Pemanggilan pada satu objek dengan saldo awal Rp10.000 ditulis pada tabel berikut. | Urutan;Pemanggilan / 1;setor(15.000) / 2;tarik(20.000) / 3;tarik(10.000) / 4;setor(5.000)
+P Saldo akhirnya adalah … || Rp10.000 || Rp0 || Rp5.000 || Rp15.000 || 25.000, 5.000, ditolak, 10.000.
+G Tentukan Benar atau Salah. || Penarikan kedua, yaitu pemanggilan ke-3, ditolak =B ;; Objek Tabungan lain ikut berubah saldonya =S || Setiap objek menyimpan datanya sendiri.
+C Pewarisan di Program Kantin | Tim merancang kelas Makanan dengan atribut nama dan harga serta metode info(). Dua kelas anak ditulis pada tabel berikut. Mereka ingin menghindari penulisan ulang. | Kelas anak;Tambahan;Hasil info() / Minuman;ukuran gelas;nama, harga, ukuran / MakananPedas;tingkat pedas;nama, harga, tingkat pedas
+P Atribut objek MakananPedas berjumlah … || 3 || 1 || 2 || 4 || nama, harga, dan tingkat pedas.
+K Pernyataan yang benar adalah … || *Kedua kelas mewarisi nama dan harga || *info() menunjukkan polimorfisme || *Perubahan cara menyimpan harga cukup dilakukan pada kelas Makanan || Minuman memiliki tingkat pedas || Makanan mewarisi ukuran gelas || Pewarisan mengurangi penulisan ulang.
+C Penyandian Kartu Anggota | Kartu perpustakaan menyimpan data anggota sebagai bit. Banyak pilihan setiap data ditulis pada tabel berikut. Tim mencari jumlah bit paling sedikit yang diperlukan. | Data;Banyak pilihan;Bit / Kelas;6;3 / Hari berkunjung;7;3 / Jenis anggota;2;…
+P Bit untuk jenis anggota adalah … || 1 || 2 || 3 || 0 || 2¹ = 2.
+G Tentukan Benar atau Salah. || Tiga bit cukup untuk 8 pilihan =B ;; Enam kelas cukup disimpan dengan 2 bit =S || 2² hanya 4 pilihan.
+C Tiga Uji Alat Penyiram | Tim merancang alat penyiram kebun dengan kriteria memakai paling banyak 20 liter dan membasahi seluruh bedeng. Hasil ujinya ditulis pada tabel berikut. Setiap uji mengubah satu bagian. | Uji;Perubahan;Air (liter);Bedeng yang basah (%) / 1;pipa biasa;35;100 / 2;lubang diperkecil;18;70 / 3;jarak lubang dirapatkan;20;100
+P Uji yang memenuhi semua kriteria adalah … || 3 || 1 || 2 || tidak ada || 20 liter dan 100%.
+K Pernyataan yang benar adalah … || *Uji 2 hemat air, tetapi belum merata || *Penghematan dari uji 1 ke 3 adalah 15 liter || *Mengubah satu bagian membuat penyebabnya jelas || Uji 1 paling hemat || Uji 2 memenuhi kedua kriteria || 35 − 20 = 15.
+C Biaya dan Umur Alat | Tim membandingkan dua bahan untuk rak sepatu masjid. Biaya dan umur pakainya ditulis pada tabel berikut. Pengurus ingin rak yang paling hemat setiap tahunnya. | Bahan;Biaya (ribu Rp);Umur pakai (tahun) / Kayu tipis;200;2 / Besi;450;9
+P Biaya setiap tahun untuk rak besi adalah … || Rp50.000 || Rp450.000 || Rp100.000 || Rp200.000 || 450.000 : 9.
+G Tentukan Benar atau Salah. || Rak besi lebih hemat setiap tahunnya =B ;; Harga awal termurah selalu paling hemat =S || Kayu tipis Rp100.000 setiap tahun.
+## rem-uts-1
+C Sampah di Tiga Kelas | Petugas menimbang sampah tiga kelas selama seminggu. Hasilnya ditulis pada tabel berikut. Sekolah ingin memulai perbaikan dari kelas dengan sampah terbanyak. | Kelas;Sampah (kg) / XI-1;12 / XI-2;5 / XI-3;8
+P Jumlah sampah ketiga kelas adalah … kg. || 25 || 12 || 17 || 20 || 12 + 5 + 8.
+K Langkah yang tepat adalah … || *memulai dari kelas XI-1 || *mencari jenis sampah terbanyak || *menimbang lagi setelah tindakan || menyalahkan satu murid || berhenti menimbang || Data menunjukkan tempat memulai.
+C Siapa Mengerjakan Apa | Tiga murid membuat video satu menit. Pembagian perannya ditulis pada tabel berikut, dan satu peran belum memiliki penanggung jawab. Video harus dikumpulkan hari Jumat minggu ini. | Peran;Murid / Menulis naskah;Rani / Merekam;Seno / Menyunting;…
+P Peran yang belum terisi adalah … || menyunting || merekam || menulis naskah || memasak || Kolomnya masih kosong.
+G Tentukan Benar atau Salah. || Setiap tugas memerlukan penanggung jawab =B ;; Menyunting dilakukan sebelum merekam =S || Rekaman harus ada dahulu.
+C Memendekkan Video | Video perkenalan kelas berdurasi 120 detik. Bagian-bagiannya ditulis pada tabel berikut. Tim ingin durasinya menjadi 60 detik tanpa menghilangkan pesan utama. | Bagian;Durasi (detik) / Pembukaan panjang;40 / Pesan utama;45 / Gambar berulang;20 / Penutup;15
+P Bagian yang paling tepat dibuang adalah … || pembukaan panjang dan gambar berulang || pesan utama || penutup dan pesan utama || semuanya || 120 − 60 = 60 detik tersisa.
+K Pernyataan yang benar adalah … || *Durasi baru 60 detik || *Pesan utama tetap ada || *Takarir membantu penonton tanpa suara || Pesan utama harus dibuang || Video makin panjang || 45 + 15 = 60.
+C Izin sebelum Mengunggah | Empat foto kegiatan akan diunggah. Keadaan izinnya ditulis pada tabel berikut. Admin harus menentukan foto yang boleh diunggah hari ini. Semua fotonya jelas dan menarik. | Foto;Izin orang yang tampil / 1;sudah / 2;belum / 3;sudah / 4;menolak
+P Foto yang boleh diunggah adalah … || 1 dan 3 || 2 dan 4 || 1 dan 2 || semuanya || Izinnya sudah ada.
+G Tentukan Benar atau Salah. || Foto 2 menunggu izin dahulu =B ;; Foto 4 boleh diunggah jika bagus =S || Penolakan harus dihormati.
+## rem-uas-1
+C Kelas Lampu | Murid merancang kelas Lampu untuk program rumah pintar. Isinya ditulis pada tabel berikut. Satu objek dibuat dalam keadaan padam. Program akan menyalakannya pada malam hari. | Bagian;Isi / Atribut;warna, keadaan / Metode;nyalakan(), padamkan()
+P Setelah nyalakan() dipanggil, atribut keadaan menjadi … || menyala || padam || warna || kosong || Metode mengubah atribut.
+K Pernyataan yang benar adalah … || *warna adalah atribut || *padamkan() adalah metode || *satu kelas dapat membuat banyak objek || nyalakan() adalah atribut || keadaan adalah kelas || Data disebut atribut, perilaku disebut metode.
+C Membaca Tanda Biner | Dua lampu dipakai sebagai tanda di laboratorium. Artinya ditulis pada tabel berikut. Angka 1 berarti menyala, dan angka 0 berarti padam. Tandanya terlihat dari koridor. | Tanda;Arti / 00;kosong / 01;dipakai kelas X / 10;dipakai kelas XI / 11;dipakai kelas XII
+P Kedua lampu menyala berarti ruang dipakai kelas … || XII || X || XI || tidak ada || Tandanya 11.
+G Tentukan Benar atau Salah. || Dua lampu dapat membuat empat tanda =B ;; Tanda 10 berarti ruang kosong =S || Tanda 10 berarti dipakai kelas XI.
+C Perahu Kertas Terkuat | Tiga perahu kertas diuji dengan kelereng. Banyak kelereng yang dapat dibawa ditulis pada tabel berikut. Syaratnya, perahu harus membawa paling sedikit 15 kelereng. | Perahu;Kelereng / A;9 / B;14 / C;22
+P Perahu yang memenuhi syarat adalah … || C || A || B || A dan B || 22 lebih dari 15.
+K Langkah berikutnya untuk perahu B adalah … || *mengubah satu bagian || *menguji lagi || *mencatat hasilnya || mengubah syarat menjadi 14 || membuang semua catatan || Perbaikan dilakukan berulang.
+C Titik pada Gambar | Murid menggambar huruf pada kotak kecil. Setiap kotak hitam ditulis 1 dan kotak putih ditulis 0. Ukuran gambarnya ditulis pada tabel berikut, dan setiap kotak memerlukan satu bit. | Gambar;Lebar;Tinggi / Huruf I;5;5 / Lambang;10;10
+P Gambar huruf I memerlukan … bit. || 25 || 10 || 5 || 50 || 5 × 5.
+G Tentukan Benar atau Salah. || Lambang memerlukan 100 bit =B ;; Gambar berwarna memerlukan lebih sedikit bit daripada hitam putih =S || Warna memerlukan lebih banyak bit.
+## enr-1
+C Merancang Aplikasi untuk Nelayan | Tim merancang aplikasi catatan tangkapan. Mereka mengumpulkan kriteria, menguji tiga purwarupa, dan memberi nilai seperti pada tabel berikut. Nilai kemudahan dikalikan 3, tanpa internet dikalikan 2, dan tampilan dikalikan 1. | Purwarupa;Kemudahan;Tanpa internet;Tampilan / A;3;5;2 / B;5;4;3 / C;2;1;5
+P Purwarupa dengan jumlah nilai berbobot tertinggi adalah … || B || A || C || A dan C || 15 + 8 + 3 = 26.
+K Pernyataan yang benar adalah … || *Nilai berbobot A adalah 21 || *Nilai berbobot C adalah 13 || *Tampilan terbaik belum tentu paling sesuai || Bobot tidak mengubah keputusan apa pun || C paling cocok di laut tanpa sinyal || 9 + 10 + 2 = 21.
+C Objek yang Bekerja Sama | Program antrean puskesmas memakai tiga kelas. Tugasnya ditulis pada tabel berikut. Setiap pasien membuat objek baru, dan objek Antrean menyimpan objek Pasien. | Kelas;Atribut;Metode / Pasien;nama, nomor;info() / PasienDarurat (anak Pasien);tingkat gawat;info() / Antrean;daftar pasien;tambah(), panggil()
+P Metode yang mengambil pasien berikutnya adalah … || panggil() || tambah() || info() || nomor || Dimiliki kelas Antrean.
+G Tentukan Benar atau Salah. || PasienDarurat dapat disimpan dalam Antrean karena ia juga Pasien =B ;; Antrean mewarisi atribut nama dari Pasien =S || Antrean memiliki pasien, bukan sejenis pasien.

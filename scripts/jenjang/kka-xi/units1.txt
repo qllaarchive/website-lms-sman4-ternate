@@ -1,0 +1,257 @@
+## 1
+meta: sem=1 | el=1 | emoji=🧩 | model=PBL | mode=read | tp=F.1.1
+title: Memecahkan Masalah Kompleks
+desc: Memetakan masalah masyarakat yang rumit dan memilih titik tindakan yang paling berpengaruh.
+tt: Kasus – sampah yang selalu kembali
+mt: Pantai yang Kotor Lagi Setiap Senin
+text: Setiap Minggu warga satu pantai contoh membersihkan sampah. Setiap kali hujan besar, sekitar 300 kg sampah datang lagi. “Kita kurang rajin,” kata ketua RT. Nabila tidak yakin. Ia mulai menimbang sampah menurut asalnya.¶Hasilnya mengejutkan. Dari 300 kg itu, 60% datang lewat sungai, 25% dari pengunjung, dan 15% dari kapal. Membersihkan pantai hanya mengurus akibat. Masalah seperti ini memiliki banyak penyebab yang saling memengaruhi dan disebut [[masalah kompleks]].¶Nabila memecahnya menjadi bagian kecil. Siapa yang membuang ke sungai? Mengapa truk sampah tidak masuk ke gang? Ia juga mendaftar [[pemangku kepentingan]]: warga hulu, pedagang pantai, awak kapal, dan dinas kebersihan. Setiap pihak melihat masalah dari sisi berbeda.¶Setelah semua digambar, terlihat satu titik yang paling berpengaruh. Jaring di muara sungai dapat menahan 70% sampah sungai, yaitu 126 kg. Tindakan kecil yang dampaknya besar disebut [[titik ungkit]].¶Jaring itu bukan akhir cerita. Warga hulu tetap memerlukan tempat sampah. Tim mengukur lagi setiap bulan, karena masalah kompleks jarang selesai dengan satu tindakan.
+focus: Masalah kompleks = masalah dengan banyak penyebab yang saling memengaruhi ;; Pemangku kepentingan = pihak yang memengaruhi atau terkena masalah dan solusinya ;; Titik ungkit = tempat tindakan kecil menghasilkan dampak besar
+fex: Sampah pantai yang datang dari sungai, pengunjung, dan kapal ;; Warga hulu, pedagang, awak kapal, dan dinas ;; Jaring di muara sungai
+quiz: Sampah yang datang lewat sungai dari 300 kg adalah … || 180 kg || 60 kg || 75 kg || 45 kg || 60% × 300.
+quiz: Membersihkan pantai setiap Minggu belum menyelesaikan masalah karena … || hanya mengurus akibatnya || warga terlalu banyak || pantainya terlalu pendek || sampahnya terlalu ringan || Penyebabnya tetap ada.
+quiz: Jaring yang menahan 70% sampah sungai menghentikan … || 126 kg || 180 kg || 210 kg || 54 kg || 70% × 180.
+quiz: Pihak yang termasuk pemangku kepentingan adalah … || warga di hulu sungai || penonton film di kota lain || pembuat jam dinding || pemain catur || Mereka ikut memengaruhi masalah.
+quiz: Setelah solusi dijalankan, langkah berikutnya adalah … || mengukur lagi dan menyesuaikan || berhenti mencatat || menghapus data lama || menyalahkan satu pihak || Masalah kompleks dapat berubah.
+task: Pilih satu masalah di lingkunganmu. Gambar lima penyebabnya dan panah yang menghubungkannya, lalu tandai titik ungkitnya.
+disc: Jika solusi terbaik merugikan pekerjaan sebagian orang, bagaimana cara mengambil keputusan yang adil?
+pem: Pantai dibersihkan setiap Minggu, tetapi kotor lagi setelah hujan. Bagian mana yang harus diubah? || Pantai dengan sampah, sungai, dan warga || sky(#e6f6ff,#ffffff) + sea(150,#7cc6e6,#3b8fbd) + ground(180,#f1dfb8) + txt(95,172,"🗑️",44) + txt(180,175,"🥤🛍️",30) + person(320,197,.85,#2563c9) + txt(200,40,"mengapa sampahnya kembali?",19,#14306e) + txt(150,88,"sungai 60%",15,#b91c1c) + txt(200,221,"pecah · petakan · pilih · ukur",13,#7c2d12)
+lead: Masalah besar menjadi mungkin diselesaikan setelah penyebabnya terlihat.
+sec: Memecah masalah || Bagi masalah menjadi bagian yang dapat diselidiki satu per satu. || 300 kg = 180 + 75 + 45
+sec: Memetakan hubungan || Gambar penyebab, akibat, dan panah di antaranya. Tandai lingkaran yang berulang. || sebab → akibat → sebab baru
+sec: Mendengar semua pihak || Tanyakan kebutuhan dan kendala setiap pihak sebelum menentukan solusi. || warga hulu + pedagang + kapal + dinas
+sec: Memilih titik ungkit || Bandingkan dampak, biaya, dan kemudahan setiap tindakan. || 70% × 180 = 126 kg
+sec: Mengukur lagi || Tentukan ukuran keberhasilan sejak awal dan ukur secara berkala. || sebelum ↔ sesudah
+lkpd: Peta Masalah Kampung || 80 menit || Pilih satu masalah masyarakat, pecah menjadi bagian, dan tentukan titik ungkitnya dengan data. ;; Tabel peta masalah: || Peta masalah || Unsur;Temuan;Bukti / Masalah dan ukurannya;…;… / Penyebab 1;…;… / Penyebab 2;…;… / Penyebab 3;…;… / Pemangku kepentingan;…;… / Titik ungkit;…;… / Ukuran keberhasilan;…;…
+proj: Satu Titik yang Mengubah || Kelompok (3–4 orang) || Tindakan apa yang paling berpengaruh terhadap satu masalah di lingkungan sekolah? || Peta masalah, data awal, dan usulan titik ungkit yang dipresentasikan kepada sekolah. || Kumpulkan data masalah selama tiga hari. ;; Pecah menjadi bagian dan cari penyebabnya. ;; Wawancarai tiga pihak yang berbeda. ;; Bandingkan tiga tindakan. ;; Sajikan pilihan beserta cara mengukurnya. || “Cari penyebabnya, bukan kambing hitamnya.”
+game: Penyelamat Pantai || 🧩 || rocket || Pecahkan masalah pantai sebelum hujan berikutnya datang. || Menghitung bagian masalah ;; Mengenali pihak dan penyebab ;; Memilih tindakan
+g1: 25% dari 300 kg adalah … || 75 kg || 25 kg || 125 kg
+g1: 15% dari 300 kg adalah … || 45 kg || 15 kg || 150 kg
+g1: Setelah 126 kg tertahan, sisa dari 300 kg adalah … || 174 kg || 126 kg || 200 kg
+g1: Penyumbang terbesar dari 60%, 25%, dan 15% adalah … || 60% || 25% || 15%
+g1: Dari 80 kasus menjadi 60 kasus berarti turun … || 25% || 20% || 75%
+g2: Selokan tersumbat menyebabkan banjir. Selokan tersumbat adalah … || penyebab || akibat || solusi
+g2: Pedagang yang kehilangan pembeli karena pantai kotor termasuk … || pemangku kepentingan || penonton || pesaing
+g2: Memecah masalah menjadi bagian kecil disebut … || dekomposisi || dekorasi || deklarasi
+g2: Masalah dengan satu penyebab dan satu jawaban termasuk … || sederhana || kompleks || mustahil
+g2: Data asal sampah berguna untuk … || menemukan penyebab terbesar || menghias laporan || menyalahkan warga
+g3: Tindakan kecil berdampak besar disebut … || titik ungkit || titik koma || titik buta
+g3: Dua solusi berdampak sama. Pilih yang … || lebih murah dan mudah dirawat || lebih mahal || lebih rumit
+g3: Solusi yang membuat masalah baru harus … || ditinjau ulang || disembunyikan || diperbesar
+g3: Ukuran keberhasilan ditentukan … || sejak awal || setelah gagal || tidak pernah
+g3: Usulan yang belum diuji sebaiknya … || dicoba dalam skala kecil || langsung diterapkan di semua tempat || dirahasiakan
+info: Masalah Kompleks || 🔍:Pecah:bagian kecil ;; 🕸️:Petakan:sebab dan akibat ;; 🎯:Pilih:titik ungkit ;; 📏:Ukur:lalu sesuaikan || Lihat keseluruhan, mulai dari satu titik
+flow: Memilih Titik Ungkit || io:Input: masalah dan data awal ;; p:Pecah masalah dan petakan penyebabnya ;; d:Apakah penyebab terbesarnya sudah terbukti dengan data?|Kumpulkan data tambahan ;; p:Bandingkan dampak dan biaya setiap tindakan ;; p:Uji satu tindakan dan ukur hasilnya ;; io:Output: solusi yang terus diperbaiki
+## 2
+meta: sem=1 | el=2 | emoji=🎬 | model=Kooperatif | mode=read | tp=F.2.1
+title: Kolaborasi Produksi Konten Digital
+desc: Membagi peran, mengatur berkas, dan memproduksi konten digital bersama secara tertib.
+tt: Kasus – berkas yang tertimpa
+mt: Tiga Jam yang Hilang dalam Sekejap
+text: Lima murid membuat video profil ekstrakurikuler. Fahri menyunting berkas “video final”. Pada saat yang sama, Lina menyunting berkas yang sama di laptopnya. Ketika Lina menyimpan, tiga jam kerja Fahri lenyap.¶Mereka duduk bersama dan membagi peran: produser mengatur jadwal, penulis menyusun naskah, juru kamera merekam, penyunting merangkai, dan perancang membuat sampul. Urutan kerja dari gagasan sampai terbit disebut [[alur kerja]].¶Alur itu memiliki tiga babak. Praproduksi menyiapkan naskah dan daftar gambar. Produksi merekam. Pascaproduksi menyunting dan memeriksa. Mereka memberi waktu 3, 2, dan 4 hari, jadi seluruhnya 9 hari.¶Setiap pekerjaan ditulis pada [[papan tugas]] dengan tiga kolom: akan dikerjakan, sedang dikerjakan, dan selesai. Hanya satu orang boleh menyunting berkas utama. Yang lain memberi komentar. Izin melihat, mengomentari, dan menyunting disebut [[hak akses]].¶Nama berkas pun diatur: profil_v03_fahri. Tidak ada lagi “final banget”. Ketika satu versi rusak, mereka kembali ke versi sebelumnya dan hanya kehilangan sepuluh menit.
+focus: Alur kerja = urutan kegiatan dari gagasan sampai karya terbit ;; Papan tugas = daftar pekerjaan yang menunjukkan siapa mengerjakan apa dan sampai di mana ;; Hak akses = izin seseorang untuk melihat, mengomentari, atau menyunting berkas
+fex: Praproduksi, produksi, lalu pascaproduksi ;; Kolom akan, sedang, dan selesai ;; Hanya penyunting yang dapat mengubah berkas utama
+quiz: Lama seluruh alur kerja 3, 2, dan 4 hari adalah … || 9 hari || 7 hari || 6 hari || 5 hari || 3 + 2 + 4.
+quiz: Pekerjaan Fahri hilang karena … || dua orang menyunting berkas yang sama tanpa pengaturan || laptopnya terlalu baru || videonya terlalu pendek || naskahnya terlalu panjang || Berkasnya tertimpa.
+quiz: Menulis naskah termasuk tahap … || praproduksi || produksi || pascaproduksi || penerbitan || Dilakukan sebelum merekam.
+quiz: Teman yang hanya perlu memberi masukan sebaiknya memperoleh hak … || mengomentari || menghapus || menyunting penuh || memindahkan pemilik || Berkas utamanya tetap aman.
+quiz: Nama berkas yang paling membantu tim adalah … || profil_v03_fahri || final || final banget || video baru lagi || Menyebut isi, versi, dan penyunting.
+task: Susun daftar peran dan jadwal untuk video satu menit tentang ekstrakurikuler pilihanmu.
+disc: Apa yang harus dilakukan tim jika satu anggota tidak mengerjakan tugasnya? Bagaimana menyampaikannya dengan baik?
+pem: Dua orang menyunting satu berkas pada saat yang sama. Pekerjaan siapa yang akan hilang? || Tim murid di sekitar kamera || sky(#fff3ee,#ffffff) + ground(180,#ead7c6) + person(75,197,.85,#e0405a) + person(330,197,.85,#0f766e) + txt(200,165,"🎥",60) + txt(200,40,"“video final banget 2”?",20,#14306e) + txt(200,84,"3 jam kerja hilang",15,#b91c1c) + txt(200,221,"peran · jadwal · versi · izin",13,#7c2d12)
+lead: Karya bersama rapi jika peran, berkas, dan jadwalnya jelas.
+sec: Peran dalam tim || Satu orang bertanggung jawab atas satu bagian, tetapi semua saling memeriksa. || produser · penulis · kamera · penyunting
+sec: Tiga babak produksi || Praproduksi merencanakan, produksi merekam, pascaproduksi merangkai. || 3 + 2 + 4 = 9 hari
+sec: Papan tugas || Setiap kartu memuat pekerjaan, penanggung jawab, dan tenggat. || akan → sedang → selesai
+sec: Berkas dan izin || Pakai satu folder, nama yang teratur, versi bernomor, dan hak akses secukupnya. || profil_v03_fahri
+lkpd: Ruang Produksi Kelas || 80 menit || Rencanakan produksi konten satu menit bersama kelompokmu. Lengkapi peran, jadwal, dan aturan berkas. ;; Tabel rencana produksi: || Rencana produksi || Babak;Pekerjaan;Penanggung jawab;Tenggat / Praproduksi;…;…;… / Produksi;…;…;… / Pascaproduksi;…;…;… / Pemeriksaan;…;…;… / Penerbitan;…;…;…
+proj: Studio Mini Sekolah || Kelompok (4–5 orang) || Bagaimana tim kecil dapat membuat konten yang rapi tanpa saling menimpa pekerjaan? || Konten satu menit, papan tugas, dan catatan versi. || Bagi peran dan tentukan aturan berkas. ;; Tulis naskah dan daftar gambar. ;; Rekam dengan izin orang yang tampil. ;; Sunting dan minta komentar. ;; Terbitkan dan catat pelajaran tim. || “Satu berkas, satu penyunting, banyak masukan.”
+game: Duel Studio || 🎬 || duel || Adu cepat mengatur tim, tahap, dan berkas produksi. || Tahap produksi ;; Berkas dan izin ;; Kerja sama
+g1: Merekam wawancara termasuk … || produksi || praproduksi || pascaproduksi
+g1: Menyusun daftar gambar termasuk … || praproduksi || produksi || pascaproduksi
+g1: Menambah takarir termasuk … || pascaproduksi || praproduksi || produksi
+g1: Orang yang mengatur jadwal dan tim adalah … || produser || juru kamera || penonton
+g1: Jika produksi mundur 2 hari dari 9 hari, selesai dalam … || 11 hari || 7 hari || 18 hari
+g2: Izin yang hanya boleh membaca disebut … || melihat || menyunting || menghapus
+g2: Nama logo_v02 menunjukkan … || versi kedua || dua logo || ukuran dua
+g2: Cadangan berkas disimpan di … || tempat berbeda || folder yang sama saja || kertas buram
+g2: Orang yang keluar dari tim sebaiknya … || hak aksesnya dicabut || diberi hak penuh || dihapus namanya dari karya
+g2: Kembali ke versi lama mungkin jika … || setiap versi disimpan || berkas ditimpa || laptop mati
+g3: Komentar yang membantu adalah … || “Detik 20, suaranya terlalu pelan.” || “Jelek.” || “Terserah.”
+g3: Dua anggota berbeda pendapat tentang musik. Langkah baiknya … || kembali ke tujuan konten || berhenti bekerja sama || memilih yang paling keras
+g3: Wajah orang boleh direkam setelah … || meminta izin || videonya terbit || dia pergi
+g3: Kartu tugas tanpa nama biasanya … || tidak dikerjakan siapa pun || selesai lebih cepat || dikerjakan semua orang
+g3: Nama semua anggota dicantumkan sebagai … || penghargaan atas kerja || hiasan || hukuman
+info: Kerja Tim Konten || 👥:Peran:satu tanggung jawab ;; 🗂️:Berkas:nama dan versi ;; 📋:Papan:tugas terlihat ;; 🔑:Izin:secukupnya || Rapi bersama, selesai bersama
+flow: Mengelola Berkas Tim || io:Input: bahan dari semua anggota ;; p:Simpan di satu folder dengan nama teratur ;; d:Apakah berkas utama sedang disunting orang lain?|Beri komentar dan tunggu giliran ;; p:Sunting dan simpan sebagai versi baru ;; p:Perbarui papan tugas ;; io:Output: karya yang tidak saling menimpa
+## 3
+meta: sem=1 | el=2 | emoji=✂️ | model=Discovery | mode=read | tp=F.2.2
+title: Teknik Menyunting Konten Digital
+desc: Menyunting gambar, suara, dan video agar jelas, singkat, dan tetap jujur.
+tt: Kasus – video yang ditinggalkan penonton
+mt: Delapan Menit yang Tidak Ditonton
+text: Tim jurnalistik contoh mengunggah video 8 menit tentang bank sampah. Isinya bagus, tetapi rata-rata penonton pergi pada detik ke-40. Pesan utamanya baru muncul pada menit kelima.¶Mereka menyunting ulang. Bagian yang berulang dibuang. Peralihan dari satu gambar ke gambar lain disebut [[potongan]] atau cut. Pesan utama dipindahkan ke lima detik pertama. Gambar tangan memilah botol disisipkan ketika narator berbicara.¶Suara diperbaiki lebih dahulu daripada warna. Penonton memaafkan gambar yang agak gelap, tetapi segera pergi jika suaranya berisik. Mereka menurunkan musik, menghapus dengung, dan menambahkan [[takarir]] agar video dapat dipahami tanpa suara.¶Ukuran juga dipikirkan. [[Resolusi]] adalah banyaknya titik gambar, misalnya 1.920 × 1.080. Video 90 detik dengan laju 8 megabit per detik berukuran sekitar 90 megabyte. Untuk warga dengan kuota terbatas, tersedia versi yang lebih kecil.¶Versi baru berdurasi 90 detik dan rata-rata ditonton 63 detik. Satu aturan dijaga: menyunting boleh memperjelas, tetapi tidak boleh mengubah makna ucapan narasumber.
+focus: Potongan = peralihan dari satu gambar ke gambar berikutnya ;; Takarir = tulisan pada layar yang memuat ucapan atau suara penting ;; Resolusi = banyaknya titik gambar pada arah mendatar dan tegak
+fex: Memindahkan pesan utama ke lima detik pertama ;; Tulisan ucapan narator pada layar ;; 1.920 × 1.080 titik
+quiz: Rata-rata tontonan 63 detik dari 90 detik sama dengan … || 70% || 63% || 90% || 57% || 63/90.
+quiz: Bagian yang diperbaiki lebih dahulu adalah … || suara || warna latar || nama berkas || sampul || Suara buruk membuat penonton pergi.
+quiz: Video 90 detik dengan laju 8 megabit per detik berukuran sekitar … || 90 megabyte || 720 megabyte || 8 megabyte || 11 megabyte || 720 megabit : 8.
+quiz: Takarir berguna bagi … || penonton tuli dan penonton di tempat ramai || juru kamera saja || pembuat musik saja || penjual kuota || Isi dipahami tanpa suara.
+quiz: Penyuntingan yang melanggar kejujuran adalah … || memotong ucapan sehingga maknanya terbalik || menghapus dengung || memperbesar huruf || menambah takarir || Narasumber dirugikan.
+task: Sunting satu foto dengan tiga cara: memotong tepi, mengatur terang, dan menambah teks. Tulis alasan setiap perubahan.
+disc: Kapan menyunting foto berita berubah dari memperjelas menjadi menipu?
+pem: Penonton pergi pada detik ke-40, padahal isinya bagus. Bagian mana yang harus dipotong? || Gunting, pita film, dan penyunting || sky(#efeaff,#ffffff) + ground(180,#ddd4ee) + txt(95,165,"✂️",56) + txt(200,165,"🎞️",60) + person(325,197,.85,#7c3aed) + txt(200,40,"buang yang mana?",20,#14306e) + txt(150,88,"8 menit → 90 detik",15,#b91c1c) + txt(200,221,"suara · potongan · takarir · jujur",13,#4c1d95)
+lead: Penyuntingan yang baik membuat pesan sampai tanpa mengubah kebenarannya.
+sec: Menyusun cerita || Letakkan pesan utama di awal, buang pengulangan, dan akhiri dengan ajakan. || pesan → bukti → ajakan
+sec: Suara dan takarir || Naikkan ucapan, turunkan musik, hapus gangguan, lalu tulis takarir. || ucapan > musik
+sec: Gambar || Atur bingkai, terang, dan warna secukupnya. Sisipkan gambar yang mendukung ucapan. || potong · terang · kontras
+sec: Ukuran berkas || Hitung ukuran dari laju data dan durasi. || 8 Mb/detik × 90 detik : 8 = 90 MB
+sec: Batas etika || Jangan mengubah makna, menghapus fakta penting, atau menambah orang yang tidak hadir. || memperjelas ≠ memalsukan
+lkpd: Meja Sunting || 80 menit || Tentukan bagian yang dipotong, dipindah, dan ditambah dari naskah video yang tersedia. Jelaskan alasannya. ;; Tabel keputusan sunting: || Keputusan sunting || Bagian (detik);Masalah;Tindakan;Alasan / 0–20;…;…;… / 21–60;…;…;… / 61–120;…;…;… / Suara;…;…;… / Takarir;…;…;…
+proj: Sembilan Puluh Detik || Kelompok (3–4 orang) || Bagaimana membuat pesan penting bertahan sampai akhir tontonan? || Video atau rangkaian gambar 90 detik dengan takarir dan catatan penyuntingan. || Pilih satu pesan sekolah. ;; Kumpulkan bahan dengan izin. ;; Susun ulang agar pesan muncul di awal. ;; Perbaiki suara dan tambahkan takarir. ;; Uji kepada lima penonton, lalu perbaiki. || “Pendek, jelas, dan jujur.”
+game: Kabur dari Ruang Sunting || ✂️ || escape || Temukan potongan yang tepat untuk membuka pintu ruang sunting. || Istilah penyuntingan ;; Menghitung ukuran ;; Batas etika
+g1: Tulisan ucapan pada layar disebut … || takarir || resolusi || potongan
+g1: Membuang tepi foto disebut … || memotong bingkai || menambah laju || mengunggah
+g1: 1.920 × 1.080 menunjukkan … || resolusi || durasi || volume suara
+g1: Musik harus lebih … daripada ucapan. || pelan || keras || cepat
+g1: Pesan utama sebaiknya muncul di … || awal || akhir || luar video
+g2: 30 bingkai per detik selama 10 detik menghasilkan … || 300 bingkai || 40 bingkai || 3 bingkai
+g2: 4 megabit per detik selama 60 detik sama dengan … || 240 megabit || 64 megabit || 15 megabit
+g2: 240 megabit sama dengan … || 30 megabyte || 240 megabyte || 1.920 megabyte
+g2: Durasi 8 menit sama dengan … || 480 detik || 80 detik || 800 detik
+g2: Menurunkan laju data membuat berkas … || lebih kecil || lebih besar || tetap
+g3: Mencerahkan foto yang gelap termasuk … || memperjelas || memalsukan || menipu
+g3: Menghapus orang dari foto berita termasuk … || memalsukan || memperjelas || merapikan
+g3: Memakai lagu orang lain memerlukan … || izin atau lisensi || kecepatan || takarir
+g3: Memotong kata “tidak” dari ucapan narasumber … || mengubah makna || mempersingkat saja || memperjelas suara
+g3: Gambar buatan KA dalam video berita harus … || diberi keterangan || disembunyikan || disebut foto asli
+info: Menyunting Konten || 🎯:Awal:pesan utama ;; 🔊:Suara:jelas dahulu ;; 💬:Takarir:untuk semua ;; ⚖️:Jujur:makna tetap || Potong yang mengganggu, jaga yang benar
+flow: Menyunting Video || io:Input: rekaman dan naskah ;; p:Susun pesan utama di awal ;; d:Apakah makna ucapan narasumber tetap sama?|Kembalikan bagian yang dipotong ;; p:Perbaiki suara dan tambahkan takarir ;; p:Uji kepada penonton ;; io:Output: video yang jelas dan jujur
+## 4
+meta: sem=1 | el=1 | emoji=🧱 | model=Discovery | mode=read | tp=F.1.2
+title: Pemrograman Berorientasi Objek
+desc: Memodelkan benda dan kegiatan nyata sebagai objek yang memiliki data dan perilaku.
+tt: Kasus – daftar buku yang bergeser
+mt: Ketika Satu Buku Dihapus
+text: Program perpustakaan contoh menyimpan tiga daftar terpisah: judul, stok, dan rak. Buku ketiga dihapus dari daftar judul, tetapi petugas lupa menghapusnya dari daftar stok. Sejak itu semua stok bergeser. Buku “Laut” tercatat habis, padahal ada lima.¶Masalahnya, data yang seharusnya bersatu malah terpisah. Dewa menulis ulang programnya. Ia membuat rancangan bernama [[kelas]] Buku. Kelas menyebut data apa yang dimiliki setiap buku dan apa yang dapat dilakukannya.¶Dari satu kelas dapat dibuat banyak [[objek]]. Data di dalamnya disebut atribut, misalnya judul dan stok. Kemampuannya disebut metode, misalnya pinjam() yang mengurangi stok satu. Objek Buku(“Laut”, 5) setelah pinjam() memiliki stok 4.¶Stok tidak boleh diubah sembarangan. Metode pinjam() menolak jika stok nol. Menyembunyikan data dan hanya membuka jalan yang aman disebut [[enkapsulasi]].¶Kemudian sekolah membeli buku audio. Dewa tidak menulis dari awal. Kelas BukuAudio mengambil semua sifat Buku dan menambah durasi. Cara ini disebut [[pewarisan]]. Metode info() pada keduanya bernama sama, tetapi hasilnya berbeda. Itulah polimorfisme.
+focus: Kelas = rancangan yang menentukan data dan perilaku objek ;; Objek = benda nyata dalam program yang dibuat dari kelas ;; Pewarisan = kelas baru memakai sifat kelas lama lalu menambah yang khusus
+fex: Kelas Buku dengan judul, stok, dan pinjam() ;; Buku(“Laut”, 5) ;; BukuAudio yang menambah durasi
+quiz: Objek dengan stok 5 dipinjam dua kali lalu dikembalikan sekali. Stoknya menjadi … || 4 || 5 || 3 || 2 || 5 − 2 + 1.
+quiz: Judul dan stok pada kelas Buku disebut … || atribut || metode || kelas || pewarisan || Keduanya berupa data.
+quiz: pinjam() dan kembalikan() disebut … || metode || atribut || objek || variabel bebas || Keduanya berupa perilaku.
+quiz: Menolak peminjaman ketika stok nol merupakan manfaat … || enkapsulasi || pewarisan || pencetakan || pengurutan || Data hanya berubah lewat jalan yang aman.
+quiz: BukuAudio memiliki judul tanpa ditulis ulang karena … || pewarisan || kebetulan || enkripsi || penyalinan manual || Sifat Buku diwariskan.
+task: Rancang satu kelas dari benda di sekitarmu. Tulis tiga atribut dan tiga metodenya.
+disc: Apakah semua masalah harus ditulis dengan objek? Kapan program sederhana lebih baik?
+pem: Satu buku dihapus, lalu stok semua buku menjadi salah. Mengapa? || Rak buku dengan cetakan dan petugas || sky(#e9f6ff,#ffffff) + ground(180,#d7dfeb) + txt(90,168,"📚",60) + txt(205,168,"🧱",50) + person(325,197,.85,#2563c9) + txt(200,40,"satu cetakan, banyak buku",20,#14306e) + txt(150,88,"kelas → objek",15,#b91c1c) + txt(200,221,"atribut · metode · pewarisan",13,#14306e)
+lead: Objek menyatukan data dengan perilakunya sehingga program mudah dikembangkan.
+sec: Kelas dan objek || Kelas adalah cetakan, objek adalah hasil cetakannya. || Buku → Buku(“Laut”, 5)
+sec: Atribut dan metode || Atribut menyimpan data, metode mengubah atau membacanya. || stok = 5, pinjam() → stok = 4
+sec: Enkapsulasi || Data diubah hanya lewat metode yang memeriksa syaratnya. || stok 0 → pinjam() ditolak
+sec: Pewarisan || Kelas anak memakai sifat kelas induk dan menambah yang khusus. || BukuAudio = Buku + durasi
+sec: Polimorfisme || Metode bernama sama dapat bekerja berbeda pada setiap kelas. || info() pada Buku dan BukuAudio
+lkpd: Cetakan dan Benda || 80 menit || Rancang kelas untuk kantin, perpustakaan, atau koperasi. Buat dua objek dan telusuri isinya setelah metode dipanggil. ;; Tabel penelusuran objek: || Penelusuran objek || Pemanggilan;Stok sebelum;Stok sesudah;Keterangan / pinjam();…;…;… / pinjam();…;…;… / kembalikan();…;…;… / pinjam() ketika stok 0;…;…;…
+proj: Dunia dalam Objek || Kelompok (3–4 orang) || Bagaimana memodelkan layanan sekolah sebagai kumpulan objek? || Diagram kelas dan program atau simulasi kartu dengan sedikitnya tiga kelas. || Pilih satu layanan sekolah. ;; Tentukan kelas, atribut, dan metodenya. ;; Buat satu pewarisan yang masuk akal. ;; Uji dengan lima pemanggilan. ;; Jelaskan data yang dilindungi. || “Data dan perilaku tinggal serumah.”
+game: Pabrik Objek || 🧱 || rocket || Rancang kelas dan jalankan metodenya agar roket pabrik terbang. || Istilah objek ;; Menelusuri metode ;; Merancang kelas
+g1: Cetakan untuk membuat objek disebut … || kelas || metode || atribut
+g1: Data di dalam objek disebut … || atribut || metode || kelas
+g1: Perilaku objek disebut … || metode || atribut || induk
+g1: Kelas yang mewarisi disebut kelas … || anak || induk || asing
+g1: Metode bernama sama dengan hasil berbeda disebut … || polimorfisme || enkripsi || iterasi
+g2: Stok 3, lalu pinjam() dua kali. Stok menjadi … || 1 || 3 || 5
+g2: Saldo 10, lalu isi(5). Saldo menjadi … || 15 || 5 || 50
+g2: Saldo 15, lalu bayar(20) dengan pemeriksaan. Hasilnya … || ditolak || −5 || 35
+g2: Stok 0, lalu pinjam(). Hasilnya … || ditolak || stok −1 || stok 1
+g2: Dua objek dari kelas sama, satu dipinjam. Stok objek lain … || tetap || ikut berkurang || menjadi nol
+g3: Kelas Kucing dan Anjing dapat mewarisi kelas … || Hewan || Meja || Warna
+g3: Atribut yang cocok untuk kelas Murid adalah … || nomor induk || berlari() || cetak()
+g3: Metode yang cocok untuk kelas Lampu adalah … || nyalakan() || warna || daya
+g3: Saldo sebaiknya diubah lewat … || metode yang memeriksa || siapa saja langsung || nama kelas
+g3: “Mobil memiliki mesin” berarti mesin menjadi … Mobil. || bagian dari || kelas anak || kelas induk
+info: Berpikir Objek || 📐:Kelas:rancangan ;; 📦:Objek:hasilnya ;; 🔒:Lindungi:lewat metode ;; 🌱:Wariskan:lalu tambah || Satu rancangan, banyak benda
+flow: Metode pinjam() || io:Input: objek buku dan permintaan pinjam ;; p:Baca atribut stok ;; d:Apakah stok lebih dari nol?|Tolak dan tampilkan pesan habis ;; p:Kurangi stok satu ;; p:Catat peminjam ;; io:Output: stok baru yang benar
+## 5
+meta: sem=1 | el=1 | emoji=🔢 | model=Discovery | mode=read | tp=F.1.3
+title: Penyandian Data
+desc: Menjelaskan cara huruf, gambar, suara, dan kategori diubah menjadi angka.
+tt: Kasus – nama yang berubah menjadi simbol aneh
+mt: Mengapa “é” Menjadi “Ã©”
+text: Seorang tamu bernama José mengisi buku tamu digital. Pada layar petugas, namanya tampil sebagai JosÃ©. Tidak ada yang salah mengetik. Dua komputer memakai kamus yang berbeda untuk membaca angka yang sama.¶Komputer hanya menyimpan bilangan [[biner]], yaitu deretan 0 dan 1. Satu angka disebut bit, dan delapan bit disebut byte. Satu byte dapat membentuk 2⁸ = 256 kemungkinan. Huruf A disimpan sebagai 65, dalam biner 01000001.¶Kamus lama hanya cukup untuk 128 tanda. Dunia memiliki aksara jauh lebih banyak. Karena itu dibuat [[Unicode]], daftar yang memberi nomor kepada tanda dari berbagai bahasa. Cara penyimpanannya yang paling umum adalah UTF-8.¶Gambar juga angka. Setiap titik memiliki nilai merah, hijau, dan biru, masing-masing satu byte. Gambar 100 × 100 titik memerlukan 30.000 byte sebelum dimampatkan. Suara disimpan sebagai ribuan pengukuran setiap detik.¶KA pun hanya membaca angka. Warna merah, kuning, dan hijau tidak boleh ditulis 1, 2, 3 begitu saja, karena mesin mengira hijau lebih besar. Kita memakai [[penyandian satu-aktif]]: merah [1,0,0], kuning [0,1,0], hijau [0,0,1].
+focus: Biner = bilangan yang hanya memakai angka 0 dan 1 ;; Unicode = daftar nomor untuk tanda dan aksara dari berbagai bahasa ;; Penyandian satu-aktif = cara menulis kategori sebagai deretan nol dengan satu angka 1
+fex: Huruf A = 65 = 01000001 ;; Huruf é memiliki nomor sendiri ;; Kuning = [0,1,0]
+quiz: Banyak kemungkinan yang dapat dibentuk 8 bit adalah … || 256 || 8 || 16 || 128 || 2⁸.
+quiz: Gambar 100 × 100 titik berwarna tanpa pemampatan memerlukan … || 30.000 byte || 10.000 byte || 300 byte || 240.000 byte || 100 × 100 × 3.
+quiz: Nama José tampil keliru karena … || kamus penyandiannya berbeda || papan tuliknya rusak || namanya terlalu panjang || layarnya terlalu kecil || Angka yang sama dibaca dengan kamus lain.
+quiz: Biner 101 sama dengan … || 5 || 101 || 3 || 6 || 4 + 0 + 1.
+quiz: Kategori warna tidak ditulis 1, 2, 3 bagi KA karena … || mesin dapat mengira ada urutan besar kecil || angkanya terlalu kecil || warnanya akan hilang || hurufnya lebih murah || Warna tidak memiliki urutan.
+task: Tulis namamu dengan nomor huruf A = 65, B = 66, dan seterusnya. Ubah dua angka pertamanya menjadi biner.
+disc: Aksara daerah yang belum masuk Unicode sulit dipakai di ponsel. Mengapa hal itu penting bagi pelestarian budaya?
+pem: Namanya José, tetapi layar menulis JosÃ©. Siapa yang keliru? || Layar dengan angka biner dan murid || sky(#e6f7f2,#ffffff) + ground(180,#cfe3db) + txt(110,165,"💻",70) + person(320,197,.85,#0f766e) + txt(200,40,"José atau JosÃ©?",21,#14306e) + txt(150,88,"A = 65 = 01000001",15,#b91c1c) + txt(200,221,"huruf · gambar · suara · kategori",13,#14532d)
+lead: Semua data di komputer adalah angka. Artinya ditentukan oleh cara membacanya.
+sec: Bit dan byte || Setiap tambahan satu bit menggandakan banyak kemungkinan. || n bit → 2ⁿ kemungkinan
+sec: Dari biner ke desimal || Kalikan setiap angka dengan nilai tempatnya: 1, 2, 4, 8, dan seterusnya. || 1010 = 8 + 2 = 10
+sec: Huruf dan aksara || Pengirim dan penerima harus memakai kamus yang sama. || é tampil benar dengan UTF-8 di kedua sisi
+sec: Gambar dan suara || Ukuran mentah gambar = lebar × tinggi × 3 byte. || 200 × 100 × 3 = 60.000 byte
+sec: Kategori untuk KA || Kategori tanpa urutan memakai satu-aktif, sedangkan kategori berurutan boleh memakai angka berurut. || kecil 1, sedang 2, besar 3
+lkpd: Menyandi dan Membaca || 80 menit || Ubah huruf, gambar kecil, dan kategori menjadi angka, lalu minta kelompok lain membacanya kembali. ;; Tabel penyandian: || Penyandian || Data;Hasil penyandian;Cara membaca / Huruf B;…;… / Angka 13 dalam biner;…;… / Gambar 5 × 5 hitam putih;…;… / Warna hijau (satu-aktif);…;… / Ukuran baju S, M, L;…;…
+proj: Pesan Rahasia Kelas || Kelompok (3–4 orang) || Bagaimana merancang penyandian yang dapat dibaca kembali tanpa kesalahan? || Kamus penyandian, pesan contoh, dan hasil uji pembacaan. || Tentukan tanda yang akan disandikan. ;; Hitung bit yang diperlukan. ;; Buat kamus dan sandikan satu pesan. ;; Minta kelompok lain membacanya. ;; Perbaiki bagian yang rancu. || “Angka sama, kamus sama, makna sama.”
+game: Duel Biner || 🔢 || duel || Adu cepat mengubah huruf, gambar, dan kategori menjadi angka. || Biner dan byte ;; Ukuran data ;; Kategori untuk KA
+g1: Biner 11 sama dengan … || 3 || 11 || 2
+g1: Biner 1000 sama dengan … || 8 || 4 || 1.000
+g1: Angka 6 dalam biner adalah … || 110 || 101 || 011
+g1: Satu byte terdiri atas … || 8 bit || 2 bit || 100 bit
+g1: Jika A = 65, maka D = … || 68 || 67 || 69
+g2: 4 bit membentuk … kemungkinan. || 16 || 8 || 4
+g2: Gambar 10 × 10 titik berwarna memerlukan … || 300 byte || 100 byte || 30 byte
+g2: 26 huruf memerlukan sedikitnya … || 5 bit || 4 bit || 26 bit
+g2: 2.000 byte sama dengan … || 16.000 bit || 2.000 bit || 250 bit
+g2: Gambar hitam putih 8 × 8 titik memerlukan … || 64 bit || 16 bit || 8 bit
+g3: Satu-aktif untuk tiga warna memerlukan … angka. || 3 || 1 || 2
+g3: Kategori yang memiliki urutan adalah … || kecil, sedang, besar || merah, biru, hijau || apel, mangga, jeruk
+g3: Jika merah [1,0,0] dan kuning [0,1,0], hijau adalah … || [0,0,1] || [1,1,0] || [0,0,0]
+g3: Teks “ya” dan “tidak” dapat ditulis sebagai … || 1 dan 0 || 7 dan 9 || A dan A
+g3: Teks tampil aneh. Yang diperiksa dahulu adalah … || penyandian berkas || harga layar || warna meja
+info: Semua Menjadi Angka || 🔤:Huruf:nomor Unicode ;; 🖼️:Gambar:merah hijau biru ;; 🔊:Suara:pengukuran ;; 🏷️:Kategori:satu-aktif || Kamus yang sama, makna yang sama
+flow: Menyandikan Kategori || io:Input: daftar kategori ;; p:Hitung banyak kategori yang berbeda ;; d:Apakah kategorinya tidak memiliki urutan?|Pakai angka berurut ;; p:Buat deretan nol sebanyak kategori ;; p:Tulis satu angka 1 pada tempatnya ;; io:Output: data yang siap dibaca KA
+## 6
+meta: sem=1 | el=1 | emoji=🛠️ | model=PjBL | mode=project | tp=F.1.4
+title: Proyek Proses Rekayasa
+desc: Merancang, membuat purwarupa, menguji, dan memperbaiki solusi melalui proses rekayasa.
+tt: Proyek – ikan asin yang kehujanan
+mt: Tiga Purwarupa untuk Satu Atap
+text: Bu Ona menjemur ikan asin di halaman. Hujan di kampungnya datang tiba-tiba. Ketika ia berlari dari dapur, 40 dari 100 kg ikan sudah basah dan harus dijual murah. Kelas XI contoh ingin membantunya.¶Mereka tidak langsung merakit. Mereka bertanya dahulu: seberapa cepat atap harus menutup? Berapa biaya yang sanggup dibayar? Jawabannya menjadi [[kriteria]], yaitu ukuran keberhasilan: menutup paling lama 20 detik. Batas biaya Rp300.000 disebut [[kendala]].¶Purwarupa pertama memakai tali dan menutup dalam 45 detik. Purwarupa kedua memakai roda dan selesai dalam 25 detik, tetapi macet ketika basah. Purwarupa ketiga memakai rel miring sehingga atap meluncur sendiri dalam 14 detik.¶Setiap kegagalan ditulis. Mengubah satu hal, menguji, lalu memperbaiki lagi disebut [[iterasi]]. Sensor air pada purwarupa ketiga membuka kunci atap secara otomatis, dan tuas tangan tetap tersedia jika listrik mati.¶Setelah sebulan, ikan yang basah tinggal 4 kg dari 100 kg. Bu Ona meminta satu perubahan lagi: tuasnya terlalu tinggi. Proses rekayasa berakhir ketika pengguna terbantu, lalu dimulai lagi.
+focus: Kriteria = ukuran yang menentukan apakah rancangan berhasil ;; Kendala = batas yang harus dipatuhi, misalnya biaya, waktu, atau bahan ;; Iterasi = pengulangan merancang, menguji, dan memperbaiki
+fex: Atap menutup paling lama 20 detik ;; Biaya paling banyak Rp300.000 ;; Dari 45 detik menjadi 25, lalu 14 detik
+quiz: Purwarupa yang memenuhi kriteria waktu adalah … || ketiga || pertama || kedua || semuanya || 14 detik kurang dari 20 detik.
+quiz: Biaya paling banyak Rp300.000 termasuk … || kendala || kriteria kecepatan || iterasi || sensor || Batas yang harus dipatuhi.
+quiz: Ikan yang basah berkurang dari 40 kg menjadi 4 kg, yaitu turun … || 90% || 10% || 36% || 40% || 36/40.
+quiz: Tuas tangan tetap disediakan agar … || atap dapat ditutup ketika listrik mati || biayanya bertambah || sensornya tidak dipakai || ikannya cepat kering || Selalu ada jalan cadangan.
+quiz: Ketika menguji, sebaiknya mengubah … || satu hal setiap kali || semua hal sekaligus || kriteria agar tampak berhasil || catatan lama || Penyebab perubahan menjadi jelas.
+task: Tulis dua kriteria dan dua kendala untuk memperbaiki satu benda di rumahmu.
+disc: Purwarupa gagal di depan pengguna. Apakah kegagalan itu harus dilaporkan apa adanya?
+pem: Hujan datang tiba-tiba dan 40 kg ikan basah. Alat apa yang cukup cepat dan cukup murah? || Jemuran ikan di bawah awan hujan || sky(#dfeaf3,#ffffff) + ground(180,#e4d5b4) + txt(95,110,"🌧️",48) + txt(95,172,"🐟🐟",30) + txt(215,170,"🛠️",50) + person(325,197,.85,#e0405a) + txt(200,40,"bisakah atapnya lebih cepat?",19,#14306e) + txt(232,88,"45 → 25 → 14 detik",15,#b91c1c) + txt(200,221,"tanya · rancang · uji · perbaiki",13,#7c2d12)
+lead: Rekayasa adalah belajar dari kegagalan kecil sebelum membuat yang besar.
+sec: Menentukan kebutuhan || Tanyakan kepada pengguna, lalu tulis kriteria dan kendala yang terukur. || ≤ 20 detik, ≤ Rp300.000
+sec: Memilih gagasan || Kumpulkan beberapa gagasan dan beri nilai menurut kriteria. || tabel nilai
+sec: Membuat purwarupa || Mulai dari bahan murah untuk menguji bagian yang paling berisiko. || kardus → kayu → rel
+sec: Menguji dan memperbaiki || Ubah satu hal, ukur, catat, lalu ulangi. || 45 → 25 → 14 detik
+sec: Menyerahkan hasil || Jelaskan cara pakai, batas, dan perawatannya kepada pengguna. || panduan + jalan cadangan
+lkpd: Lembar Proyek Rekayasa || 80 menit dan pengerjaan 3 minggu || Rancang solusi untuk satu pengguna nyata. Lengkapi kriteria, kendala, gagasan, dan hasil setiap purwarupa. ;; Tabel purwarupa: || Catatan purwarupa || Purwarupa;Perubahan;Hasil uji;Keputusan / Kriteria dan kendala;…;…;… / Pertama;…;…;… / Kedua;…;…;… / Ketiga;…;…;… / Masukan pengguna;…;…;…
+proj: Bengkel Solusi || Kelompok (4–5 orang) || Solusi apa yang dapat kita rancang untuk satu warga sekolah atau tetangga? || Purwarupa, catatan uji, dan panduan singkat. || Wawancarai pengguna dan tulis kriteria. ;; Pilih satu dari tiga gagasan. ;; Buat purwarupa pertama. ;; Uji dan perbaiki sedikitnya dua kali. ;; Serahkan kepada pengguna dan minta masukan. || “Gagal kecil, belajar besar.”
+game: Kabur dari Hujan || 🛠️ || escape || Selesaikan tahap rekayasa sebelum hujan membasahi jemuran. || Tahap rekayasa ;; Membaca hasil uji ;; Keputusan rancangan
+g1: Mewawancarai pengguna dilakukan pada … || awal || akhir saja || tidak pernah
+g1: Batas biaya disebut … || kendala || iterasi || sensor
+g1: Ukuran keberhasilan disebut … || kriteria || kendala || dekorasi
+g1: Contoh awal untuk diuji disebut … || purwarupa || laporan || lisensi
+g1: Mengulang rancang dan uji disebut … || iterasi || ilustrasi || imitasi
+g2: Waktu 45 detik menjadi 25 detik berarti lebih cepat … || 20 detik || 25 detik || 70 detik
+g2: Kriteria ≤ 20 detik. Hasil 18 detik berarti … || memenuhi || gagal || tidak dapat dinilai
+g2: Kendala Rp300.000. Biaya Rp320.000 berarti … || melebihi batas || memenuhi || lebih hemat
+g2: Dari 5 uji, 4 berhasil. Keberhasilannya … || 80% || 45% || 20%
+g2: Uji 14, 16, dan 15 detik memiliki rata-rata … || 15 detik || 14 detik || 45 detik
+g3: Dua hal diubah sekaligus, hasil membaik. Penyebabnya … || belum jelas || pasti yang pertama || pasti yang kedua
+g3: Pengguna tidak dapat menjangkau tuas. Tim harus … || menurunkan tuasnya || mengganti pengguna || mengabaikannya
+g3: Bagian yang paling berisiko diuji … || lebih dahulu || paling akhir || tidak perlu
+g3: Sensor gagal ketika basah. Rancangan memerlukan … || jalan cadangan || cat baru || nama baru
+g3: Data uji yang buruk sebaiknya … || dicatat apa adanya || dihapus || diganti
+info: Proses Rekayasa || ❓:Tanya:kriteria dan kendala ;; ✏️:Rancang:banyak gagasan ;; 🧪:Uji:ukur dan catat ;; 🔁:Ulangi:perbaiki lagi || Rancang, uji, perbaiki
+flow: Siklus Rekayasa || io:Input: kebutuhan pengguna ;; p:Tulis kriteria dan kendala ;; p:Pilih gagasan dan buat purwarupa ;; d:Apakah hasil uji memenuhi semua kriteria?|Ubah satu bagian dan uji lagi ;; p:Serahkan kepada pengguna dengan panduan ;; io:Output: solusi yang membantu
