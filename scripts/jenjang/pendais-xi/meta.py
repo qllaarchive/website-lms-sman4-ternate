@@ -1,16 +1,5 @@
 NAMA = "PAI"
-# Berkas PAI Kelas X dipertahankan apa adanya; rangka jenjang diambil dari PJOK yang sudah memakai fitur terbaru (sama-sama 3 JP).
-BASE = "pjok"
-BASE_SUB = [
- ("Selamat datang di kelas PJOK. Dari lapangan futsal sampai pantai Ternate: pelajari teknik, coba Lab Maya, dan jadilah remaja yang bugar dan sportif!",
-  "Selamat datang di kelas Pendidikan Agama Islam dan Budi Pekerti. Pahami, amalkan, dan renungkan: jelajahi materi dan raih tujuan belajarmu!"),
- ('role:"Guru PJOK"', 'role:"Guru Pendidikan Agama Islam"'),
- ('font-family:"Nunito",system-ui', 'font-family:"Nunito","Scheherazade New",system-ui'),
- ("Kelompok memahami teknik, aturan, dan prinsip kebugaran yang terkait dengan kasus", "Kelompok memahami ajaran Islam yang terkait dengan kasus"),
- ("Panduan Mata Pelajaran Pendidikan Jasmani, Olahraga, dan Kesehatan (BSKAP, 2025)", "Capaian Pembelajaran PAI dan Budi Pekerti (BSKAP 046/2025)"),
- ("glosariumku-pjok", "glosariumku-pai"), ('"pjok"', '"pai"'), ('"pjk"', '"pai"'), ("_pjk_v1", "_pai_v1"), ("PJOK", "PAI"), ("pjok", "PAI"),
-]
-BASE_KEEP = ["CALENDAR", "DIAG", "FLOWC", "WHACK_STRONG", "WHACK_WEAK", "CAMP", "CHART_CATS"]
+from pai_base import BASE, BASE_SUB, BASE_KEEP  # noqa: F401
 
 ELEMENTS = {
  "1": {"name": "Al-Qur’an Hadis & Akidah", "id": "Ayat, Hadis, dan Cabang Iman", "key": "e1", "icon": "📖",
