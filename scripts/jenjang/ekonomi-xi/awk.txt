@@ -1,0 +1,84 @@
+## 1
+C Pelaku Ekonomi di Pelabuhan | Di Kelas X, murid mengenal rumah tangga, perusahaan, dan pemerintah sebagai pelaku ekonomi. Saat mengunjungi Pelabuhan Ahmad Yani, ia mencatat beberapa kegiatan pada tabel berikut. Guru meminta murid mengelompokkan pelakunya. | Kegiatan;Pelaku / Membeli tiket kapal;rumah tangga / Mengangkut barang dagangan;perusahaan / Memungut retribusi pelabuhan;…
+P Siapa pelaku yang memungut retribusi pelabuhan? || pemerintah || rumah tangga || perusahaan swasta || pedagang asing || Retribusi dipungut pemerintah.
+K Pernyataan yang benar adalah … || *Rumah tangga membeli jasa angkutan || *Perusahaan memperoleh pendapatan dari jasanya || *Pemerintah menyediakan pelabuhan || Rumah tangga memungut pajak || Perusahaan membuat undang-undang || Setiap pelaku memiliki peran berbeda.
+C Uang Jajan yang Berpindah | Seorang murid melacak uang Rp20.000 miliknya selama satu hari dan mencatat perpindahannya pada tabel berikut (data contoh). Ia ingin tahu berapa orang yang memperoleh pendapatan dari uang yang sama. | Urutan;Penerima;Kegiatan / 1;penjual nasi;murid membeli makan / 2;pedagang beras;penjual nasi membeli beras / 3;sopir angkot;pedagang beras membayar ongkos
+P Berapa kali uang itu menjadi pendapatan orang lain? || 3 kali || 1 kali || 2 kali || 20.000 kali || Tiga penerima berbeda.
+G Tentukan Benar atau Salah. || Uang yang dibelanjakan menjadi pendapatan bagi orang lain =B ;; Uang itu hilang setelah dibelanjakan murid =S || Uangnya berpindah ke penerima berikutnya.
+## 2
+C Dari Kelapa Menjadi Minyak | Murid mengunjungi usaha minyak kelapa. Nilai barang pada setiap tahap dicatat pada tabel berikut (data contoh). Ia ingin tahu berapa nilai yang ditambahkan oleh setiap usaha sebelum minyak sampai ke pembeli. | Tahap;Harga jual (Rp) / Petani menjual kelapa;10.000 / Pabrik menjual minyak;18.000 / Toko menjual minyak;25.000
+P Berapa nilai yang ditambahkan toko? || Rp7.000 || Rp25.000 || Rp15.000 || Rp18.000 || 25.000 − 18.000.
+K Pernyataan yang benar adalah … || *Pabrik menambah nilai Rp8.000 || *Harga jual toko sudah memuat nilai kelapa || *Setiap tahap menambah nilai barang || Nilai kelapa hilang di toko || Toko menambah nilai Rp25.000 || 18.000 − 10.000 = 8.000.
+C Menghitung Rata-Rata | Untuk memahami pendapatan per kapita, murid mengulang rata-rata. Tiga desa contoh memiliki pendapatan total dan jumlah penduduk seperti pada tabel berikut (data contoh). Murid menghitung rata-rata pendapatan setiap penduduk. | Desa;Pendapatan setahun (juta Rp);Penduduk / P;6.000;300 / Q;8.000;500 / R;3.000;100
+P Desa mana yang pendapatan rata-ratanya paling besar? || R || P || Q || P dan Q || 3.000/100 = 30 juta.
+G Tentukan Benar atau Salah. || Rata-rata pendapatan desa P adalah Rp20 juta =B ;; Desa dengan pendapatan total terbesar selalu memiliki rata-rata terbesar =S || Desa Q total terbesar, rata-ratanya hanya 16 juta.
+## 3
+C Perubahan Hasil Panen | Petani cengkih mencatat hasil panennya selama tiga tahun pada tabel berikut (data contoh). Murid mengulang cara menghitung persentase kenaikan karena keterampilan itu dipakai untuk menghitung pertumbuhan ekonomi. | Tahun;Hasil (kg) / 2023;400 / 2024;440 / 2025;462
+P Berapa persen kenaikan dari 2023 ke 2024? || 10% || 40% || 4% || 11% || 40/400 × 100%.
+K Pernyataan yang benar adalah … || *Hasil panen naik setiap tahun || *Kenaikan 2025 adalah 5% || *Kenaikan 2024 lebih besar daripada 2025 || Hasil 2025 turun || Kenaikan dihitung dari tahun akhir || 22/440 = 5%.
+C Desa yang Berubah | Murid membandingkan sebuah desa pada dua masa. Datanya ditulis pada tabel berikut (data contoh). Guru bertanya apakah desa itu hanya bertambah kaya atau juga membaik kehidupannya. | Ukuran;2015;2025 / Pendapatan rata-rata sebulan (Rp);1.500.000;2.400.000 / Anak yang tamat SMA (%);40;82 / Rumah dengan air bersih (%);35;90
+P Ukuran yang menunjukkan perbaikan pendidikan adalah … || anak yang tamat SMA || pendapatan rata-rata || rumah dengan air bersih || tidak ada || Naik dari 40% ke 82%.
+G Tentukan Benar atau Salah. || Kehidupan desa membaik lebih dari sekadar pendapatan =B ;; Akses air bersih berkurang =S || Naik dari 35% ke 90%.
+## 4
+C Pendapatan Lima Keluarga | Murid mencatat pendapatan bulanan lima keluarga contoh pada tabel berikut. Ia menghitung rata-ratanya, lalu bertanya apakah angka itu menggambarkan keadaan semua keluarga. | Keluarga;Pendapatan (juta Rp) / A;1 / B;1,5 / C;2 / D;2,5 / E;18
+P Berapa rata-rata pendapatan kelima keluarga? || Rp5 juta || Rp2 juta || Rp18 juta || Rp25 juta || 25/5 = 5.
+K Pernyataan yang benar adalah … || *Empat keluarga berpendapatan di bawah rata-rata || *Keluarga E menaikkan rata-rata || *Rata-rata tidak menggambarkan keluarga A || Semua keluarga berpendapatan sama || Keluarga A berpendapatan Rp5 juta || Pendapatannya tidak merata.
+C Kebutuhan Dasar Sebulan | Sebuah keluarga dengan empat anggota mendata kebutuhan dasarnya selama satu bulan pada tabel berikut (data contoh). Pendapatan keluarga Rp2.500.000. Murid diminta menilai apakah pendapatan itu mencukupi. | Kebutuhan;Biaya (Rp) / Makanan;1.600.000 / Rumah dan listrik;600.000 / Sekolah dan kesehatan;500.000
+P Berapa kekurangan keluarga itu? || Rp200.000 || Rp2.700.000 || Rp500.000 || tidak kurang || 2.700.000 − 2.500.000.
+G Tentukan Benar atau Salah. || Kebutuhan terbesar keluarga itu adalah makanan =B ;; Keluarga itu dapat menabung setiap bulan =S || Pendapatannya kurang dari kebutuhan.
+## 5
+C Pembayaran di Warung | Pemilik warung mencatat cara pembeli membayar selama satu minggu pada tabel berikut (data contoh). Ia mempertimbangkan memasang kode QRIS karena sering kehabisan uang kembalian. | Cara bayar;Jumlah pembeli / Tunai;140 / Transfer bank;20 / Dompet digital;40
+P Berapa persen pembeli yang membayar tanpa uang tunai? || 30% || 60% || 20% || 70% || 60/200 = 30%.
+K Pernyataan yang benar adalah … || *Sebagian besar pembeli masih memakai tunai || *QRIS dapat mengurangi masalah uang kembalian || *Transaksi digital tercatat otomatis || Semua pembeli memakai dompet digital || Pembayaran digital tidak memerlukan ponsel || 140 dari 200 pembeli membayar tunai.
+C Pesan Hadiah yang Mencurigakan | Murid menerima tiga pesan di ponselnya. Isinya ditulis pada tabel berikut. Ia diminta memilih pesan yang aman sebelum belajar tentang penipuan digital. | Pesan;Isi / 1;Nilai ulangan dari wali kelas / 2;Anda menang Rp50 juta, kirim kode OTP / 3;Paket tertahan, klik tautan ini dan isi PIN
+P Pesan mana yang kemungkinan aman? || pesan 1 || pesan 2 || pesan 3 || pesan 2 dan 3 || Tidak meminta data rahasia.
+G Tentukan Benar atau Salah. || PIN dan OTP tidak boleh dibagikan =B ;; Hadiah sah selalu meminta kode OTP =S || Permintaan OTP adalah tanda penipuan.
+## 6
+C Kegiatan Tetangga | Murid mendata kegiatan enam tetangganya yang berusia di atas 15 tahun. Hasilnya diringkas pada tabel berikut (data contoh). Ia ingin mengelompokkan siapa yang bekerja dan siapa yang mencari kerja. | Kegiatan;Jumlah orang / Bekerja;3 / Mencari pekerjaan;1 / Sekolah;1 / Mengurus rumah tangga;1
+P Berapa orang yang bekerja atau mencari pekerjaan? || 4 || 3 || 6 || 2 || 3 + 1.
+K Pernyataan yang benar adalah … || *Satu orang sedang mencari pekerjaan || *Pelajar belum tentu mencari kerja || *Mengurus rumah tangga adalah pekerjaan berharga walaupun tidak dibayar || Semua orang yang tidak bekerja disebut malas || Hanya dua orang yang bekerja || Status kerja dibedakan menurut kegiatannya.
+C Jumlah Roti yang Dibuat | Dua pekerja toko roti dibandingkan sebelum dan sesudah pelatihan. Jumlah roti per jam ditulis pada tabel berikut (data contoh). Pemilik toko ingin tahu apakah pelatihan itu bermanfaat. | Pekerja;Sebelum;Sesudah / Ani;12;20 / Beni;10;15
+P Siapa yang peningkatannya paling besar dalam jumlah roti? || Ani || Beni || sama besar || tidak ada || 8 roti dibanding 5 roti.
+G Tentukan Benar atau Salah. || Pelatihan menaikkan hasil kedua pekerja =B ;; Hasil Beni setelah pelatihan 20 roti per jam =S || Beni 15 roti per jam.
+## 7
+C Harga Kebutuhan Dua Bulan | Murid mencatat harga empat barang di warung dekat rumahnya pada dua bulan berbeda seperti pada tabel berikut (data contoh). Ia ingin tahu apakah harga secara umum naik. | Barang;Juli (Rp);Agustus (Rp) / Beras 1 kg;15.000;15.500 / Telur 1 butir;2.500;2.600 / Minyak 1 L;18.000;18.500 / Gula 1 kg;17.000;17.000
+P Barang mana yang harganya tetap? || gula || beras || telur || minyak || Tetap Rp17.000.
+K Pernyataan yang benar adalah … || *Tiga dari empat barang naik harganya || *Harga beras naik Rp500 || *Uang yang sama membeli lebih sedikit pada bulan Agustus || Semua harga turun || Harga telur turun || Kenaikan terjadi pada beberapa barang.
+C Daya Beli Uang Saku | Uang saku seorang murid tetap Rp60.000 seminggu. Harga satu porsi makan di kantin berubah seperti pada tabel berikut (data contoh). Ia menghitung berapa kali dapat makan dengan uang yang sama. | Tahun;Harga seporsi (Rp) / 2024;10.000 / 2025;12.000 / 2026;15.000
+P Berapa porsi yang dapat dibeli pada 2026? || 4 || 6 || 5 || 15 || 60.000/15.000.
+G Tentukan Benar atau Salah. || Daya beli uang saku menurun sejak 2024 =B ;; Pada 2025 ia dapat membeli 6 porsi =S || 60.000/12.000 = 5 porsi.
+## 8
+C Bentuk Uang yang Dipakai | Di Kelas X murid mempelajari fungsi dan jenis uang. Ia mendata bentuk uang yang dipakai keluarganya pada tabel berikut (data contoh). Guru meminta murid membedakan uang tunai dan simpanan di bank. | Bentuk;Jumlah (Rp) / Uang kertas dan logam;600.000 / Tabungan bank;4.000.000 / Saldo dompet digital;400.000
+P Berapa uang tunai keluarga itu? || Rp600.000 || Rp4.000.000 || Rp5.000.000 || Rp400.000 || Uang kertas dan logam.
+K Pernyataan yang benar adalah … || *Uang berfungsi sebagai alat tukar || *Tabungan dapat ditarik menjadi tunai || *Saldo digital dapat dipakai membayar || Hanya uang kertas yang disebut uang || Tabungan tidak bernilai || Jenis uang bermacam-macam.
+C Lelang Permen di Kelas | Guru melelang 10 permen dalam dua putaran. Uang mainan setiap murid berbeda pada kedua putaran, seperti pada tabel berikut (data contoh). Harga jadinya ternyata tidak sama walaupun jumlah permennya tetap. | Putaran;Uang mainan per murid;Harga satu permen / 1;10;5 / 2;20;10
+P Mengapa harga permen naik pada putaran kedua? || uang yang dipegang murid lebih banyak || permennya lebih enak || jumlah permen bertambah || murid berkurang || Uang bertambah, barang tetap.
+G Tentukan Benar atau Salah. || Jumlah permen pada kedua putaran sama =B ;; Murid menjadi lebih kaya karena mendapat lebih banyak permen =S || Permennya tetap 10.
+## 9
+C Tugas Bank Indonesia | Murid mengingat perbedaan bank umum dan Bank Indonesia. Beberapa tugas ditulis pada tabel berikut dan harus dipasangkan dengan lembaganya. Materi ini menjadi dasar untuk mempelajari kebijakan moneter. | Tugas;Lembaga / Mengedarkan rupiah;Bank Indonesia / Menerima tabungan masyarakat;bank umum / Menjaga kestabilan nilai rupiah;…
+P Lembaga yang menjaga kestabilan nilai rupiah adalah … || Bank Indonesia || bank umum || koperasi || pegadaian || Bank sentral Indonesia.
+K Pernyataan yang benar adalah … || *Bank Indonesia adalah bank sentral || *Bank umum memberi pinjaman kepada masyarakat || *Warga tidak menabung langsung di Bank Indonesia || Bank Indonesia meminjamkan uang untuk belanja harian warga || Setiap bank boleh mencetak rupiah || Hanya BI yang mengedarkan rupiah.
+C Bunga Tabungan dan Pinjaman | Sebuah bank mengubah bunganya. Data sebelum dan sesudah perubahan ditulis pada tabel berikut (data contoh). Murid menebak apa yang akan dilakukan nasabah. | Jenis;Sebelum (% setahun);Sesudah (% setahun) / Tabungan berjangka;4;6 / Pinjaman usaha;9;12
+P Jika bunga pinjaman naik, pengusaha cenderung … || menunda berutang || berutang lebih banyak || menutup tabungannya || tidak peduli || Biaya meminjam lebih mahal.
+G Tentukan Benar atau Salah. || Bunga simpanan yang naik membuat orang lebih tertarik menabung =B ;; Bunga pinjaman turun dari 12% menjadi 9% =S || Bunga pinjaman naik.
+## 10
+C Buku Kas Keluarga | Murid mengulang catatan keuangan keluarga dari Kelas X. Pemasukan dan pengeluaran satu bulan ditulis pada tabel berikut (data contoh). Ia membandingkannya dengan cara negara mencatat keuangannya. | Catatan;Jumlah (Rp) / Pemasukan;5.000.000 / Pengeluaran;5.600.000
+P Keadaan kas keluarga itu adalah … || kurang Rp600.000 || lebih Rp600.000 || seimbang || kurang Rp5.600.000 || Pengeluaran lebih besar.
+K Cara menutup kekurangan yang bijak adalah … || *Mengurangi pengeluaran yang tidak penting || *Menambah penghasilan || *Memakai tabungan secukupnya || Meminjam di pinjaman ilegal || Tidak membayar listrik || Kekurangan harus diatasi dengan rencana.
+C Siapa yang Membiayai | Murid mendata fasilitas umum di sekitar rumahnya dan sumber biayanya pada tabel berikut. Ia ingin tahu dari mana uang untuk membangun dan merawat fasilitas itu. | Fasilitas;Sumber biaya / Jalan nasional;APBN / Taman kota;APBD / Puskesmas;…
+P Puskesmas di kota terutama dibiayai oleh … || anggaran pemerintah || sumbangan satu orang || perusahaan asing || murid sekolah || APBD dan APBN.
+G Tentukan Benar atau Salah. || Fasilitas umum dibiayai dari uang masyarakat melalui pajak =B ;; Taman kota dibangun tanpa biaya =S || Biayanya dari APBD.
+## 11
+C Struk Belanja | Murid mengumpulkan dua struk belanja dan satu karcis. Isinya ditulis pada tabel berikut (data contoh). Ia ingin tahu mana yang termasuk pajak dan mana yang termasuk retribusi. | Bukti;Isi / Struk toko;PPN Rp11.000 dari belanja Rp100.000 / Struk restoran;pajak restoran Rp5.000 / Karcis;parkir pelabuhan Rp3.000
+P Bukti yang termasuk retribusi adalah … || karcis parkir || struk toko || struk restoran || semuanya || Pembayarnya langsung menerima jasa parkir.
+K Pernyataan yang benar adalah … || *Pajak toko itu 11% dari belanja || *Pajak dipakai untuk kepentingan umum || *Penjual menyetorkan pajak yang dipungutnya || Pajak menjadi milik pemilik toko || Karcis parkir termasuk pajak penghasilan || 11.000/100.000.
+C Menghitung Persentase | Sebelum menghitung pajak, murid mengulang persentase. Tiga perhitungan ditulis pada tabel berikut dan satu hasil belum diisi. Kemampuan ini dipakai pada seluruh unit perpajakan. | Persentase;Dari;Hasil / 5%;20.000.000;1.000.000 / 11%;500.000;55.000 / 15%;40.000.000;…
+P Berapa 15% dari 40.000.000? || 6.000.000 || 600.000 || 4.500.000 || 60.000.000 || 0,15 × 40.000.000.
+G Tentukan Benar atau Salah. || 5% dari 60.000.000 adalah 3.000.000 =B ;; 11% dari 200.000 adalah 2.200 =S || 11% × 200.000 = 22.000.
+## 12
+C Bantuan untuk Nelayan | Pemerintah kota memberi bantuan kepada nelayan saat harga bahan bakar naik. Bentuk bantuan dan penerimanya dicatat pada tabel berikut (data contoh). Murid menilai bantuan mana yang paling tepat. | Bantuan;Penerima;Termasuk nelayan kecil (%) / Voucher bahan bakar;200;95 / Pembagian kaus;500;20
+P Bantuan mana yang lebih tepat sasaran? || voucher bahan bakar || pembagian kaus || keduanya sama || tidak ada || 95% penerimanya nelayan kecil.
+K Pernyataan yang benar adalah … || *Bantuan perlu data penerima yang benar || *Voucher menjawab masalah bahan bakar || *Jumlah penerima yang banyak belum tentu tepat || Kaus menurunkan harga bahan bakar || Bantuan tidak perlu dievaluasi || Sasaran dan kegunaan sama pentingnya.
+C Uang yang Berputar Lagi | Seorang tukang menerima upah Rp100.000 dari proyek jalan. Uang itu dibelanjakan berturut-turut oleh beberapa orang, dan setiap orang membelanjakan 80% dari yang diterimanya, seperti pada tabel berikut. | Penerima;Pendapatan (Rp) / Tukang;100.000 / Pemilik warung;80.000 / Penjual sayur;…
+P Berapa pendapatan penjual sayur? || Rp64.000 || Rp80.000 || Rp60.000 || Rp20.000 || 80% × 80.000.
+G Tentukan Benar atau Salah. || Satu belanja pemerintah menjadi pendapatan beberapa orang =B ;; Pendapatan setiap penerima berikutnya makin besar =S || Setiap kali hanya 80% yang dibelanjakan.

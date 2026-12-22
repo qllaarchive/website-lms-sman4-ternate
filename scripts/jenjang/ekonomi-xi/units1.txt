@@ -1,0 +1,252 @@
+## 1
+meta: sem=1 | el=1 | emoji=🔁 | model=DL | mode=read | tp=F.1.1
+title: Aliran Pendapatan dan Interaksi Antarpasar
+desc: Menjelaskan siklus aliran pendapatan antara rumah tangga, perusahaan, pemerintah, dan luar negeri serta hubungan antarpasar dalam ekonomi makro.
+tt: Penemuan – perjalanan selembar uang
+mt: Perjalanan Uang Rp50.000 di Pasar Gamalama
+text: Pagi itu Bu Ida menerima upah Rp50.000 dari pabrik roti. Siangnya ia membeli ikan. Sorenya pedagang ikan membayar bensin perahu. Malamnya pemilik kios bensin membeli roti dari pabrik tempat Bu Ida bekerja.¶Uang itu berputar. Rumah tangga menyerahkan tenaga, tanah, modal, dan keahlian kepada perusahaan. Perusahaan membalasnya dengan [[pendapatan]] berupa upah, sewa, bunga, dan laba.¶Rumah tangga lalu membelanjakannya untuk membeli barang dan jasa. Putaran ini disebut siklus aliran pendapatan atau circular flow.¶Tidak semua uang langsung dibelanjakan. Sebagian ditabung, dibayarkan sebagai pajak, atau dipakai membeli barang impor. Bagian itu disebut [[kebocoran]]. Investasi, belanja pemerintah, dan ekspor memasukkan uang kembali. Bagian itu disebut suntikan.¶Putaran ini terjadi di empat pasar yang saling berhubungan: pasar barang, pasar tenaga kerja, pasar [[uang]], dan pasar luar negeri. Gangguan di satu pasar menjalar ke pasar lain.
+focus: Siklus aliran pendapatan = perputaran barang, jasa, faktor produksi, dan uang antarpelaku ekonomi ;; Kebocoran = bagian pendapatan yang keluar dari putaran, yaitu tabungan, pajak, dan impor ;; Suntikan = tambahan pengeluaran yang masuk ke putaran, yaitu investasi, belanja pemerintah, dan ekspor
+fex: Upah Bu Ida kembali ke pabrik roti saat orang membeli roti ;; Membayar pajak mengurangi uang yang dapat dibelanjakan ;; Ekspor ikan membawa uang masuk ke Ternate
+quiz: Balas jasa perusahaan kepada rumah tangga pemilik tenaga kerja adalah … || upah || sewa || bunga || laba || Tenaga kerja menerima upah.
+quiz: Yang termasuk kebocoran dalam siklus aliran pendapatan adalah … || tabungan, pajak, dan impor || investasi, belanja pemerintah, dan ekspor || upah dan sewa || laba dan bunga || Uangnya keluar dari putaran.
+quiz: Pelaku yang bertambah pada perekonomian tiga sektor adalah … || pemerintah || luar negeri || bank sentral || koperasi || Rumah tangga, perusahaan, dan pemerintah.
+quiz: Jika kebocoran lebih besar daripada suntikan, putaran pendapatan cenderung … || mengecil || membesar || tetap || berhenti seketika || Lebih banyak uang keluar.
+quiz: Kenaikan suku bunga di pasar uang dapat memengaruhi pasar tenaga kerja karena … || perusahaan menunda investasi dan mengurangi pekerja || pekerja menjadi lebih muda || harga ikan menjadi nol || pajak dihapus || Antarpasar saling berhubungan.
+task: Lacak perjalanan uang belanja keluargamu selama satu hari. Gambar bagannya, beri tanda bagian yang menjadi pendapatan orang lain, tabungan, pajak, atau pembelian barang impor.
+disc: Apa yang terjadi pada pedagang di sekitar tambang nikel jika tambang itu berhenti bekerja? Jelaskan dengan siklus aliran pendapatan.
+pem: Jika semua orang di Ternate tiba-tiba berhemat dan menyimpan seluruh uangnya, apakah kota akan menjadi lebih kaya? || Pasar dengan pedagang dan pembeli yang bertukar uang || sky(#fff4dc,#ffffff) + ground(180,#e2cda4) + stall(110,182,.8) + person(200,182,.8,#0f766e) + house(320,182,.8) + txt(258,110,"🔁",40) + txt(200,40,"uang selalu berputar",20,#14306e) + txt(200,215,"rumah tangga ↔ perusahaan",14,#c2410c)
+lead: Pengeluaran seseorang adalah pendapatan orang lain. Inilah dasar ekonomi makro.
+sec: Dua sampai empat sektor || Perekonomian dua sektor terdiri atas rumah tangga dan perusahaan. Tiga sektor menambah pemerintah, empat sektor menambah luar negeri. || Y = C + I + G + (X − M)
+sec: Aliran barang dan aliran uang || Barang, jasa, dan faktor produksi bergerak berlawanan arah dengan uang. || tenaga kerja → upah
+sec: Kebocoran dan suntikan || Tabungan, pajak, dan impor mengurangi putaran. Investasi, belanja pemerintah, dan ekspor menambahnya. || S + T + M dan I + G + X
+sec: Interaksi antarpasar || Pasar barang, tenaga kerja, uang, dan luar negeri saling memengaruhi. Suku bunga, upah, dan kurs menjadi penghubungnya. || bunga naik → investasi turun → lapangan kerja berkurang
+lkpd: Permainan Putaran Uang || 80 menit || Bagi kelas menjadi rumah tangga, perusahaan, pemerintah, bank, dan luar negeri. Jalankan lima putaran transaksi dengan uang mainan, lalu ubah satu keadaan setiap putaran dan catat akibatnya. ;; Tabel pengamatan: || Uang yang beredar setiap putaran || Putaran;Keadaan;Uang rumah tangga;Uang perusahaan;Kebocoran;Suntikan / 1;normal;…;…;…;… / 2;semua orang menabung;…;…;…;… / 3;ada pajak dan belanja pemerintah;…;…;…;… / 4;ekspor naik;…;…;…;…
+proj: Peta Uang Kampungku || Kelompok (3–4 orang) || Berapa banyak uang yang berputar di kampung kita dan ke mana perginya? || Peta aliran uang satu kampung, data wawancara, dan saran agar uang lebih lama berputar di kampung. || Pilih satu kampung atau pasar. ;; Wawancarai 10 pelaku ekonomi. ;; Catat sumber dan tujuan uangnya. ;; Gambar peta alirannya. ;; Usulkan cara mengurangi kebocoran. || “Belanja di sini, hidup di sini.”
+game: Roket Aliran Uang || 🔁 || rocket || Luncurkan roket dengan mengenali pelaku, aliran, kebocoran, dan suntikan. || Pelaku dan balas jasa ;; Kebocoran dan suntikan ;; Hubungan antarpasar
+g1: Balas jasa atas tanah adalah … || sewa || upah || laba
+g1: Balas jasa atas modal adalah … || bunga || sewa || pajak
+g1: Pemilik keahlian usaha menerima … || laba || upah || subsidi
+g1: Penyedia faktor produksi dalam ekonomi adalah … || rumah tangga || pemerintah || bank sentral
+g1: Perekonomian empat sektor menambahkan … || luar negeri || koperasi || sekolah
+g2: Pajak termasuk … || kebocoran || suntikan || balas jasa
+g2: Ekspor termasuk … || suntikan || kebocoran || tabungan
+g2: Investasi termasuk … || suntikan || kebocoran || konsumsi
+g2: Membeli ponsel impor termasuk … || kebocoran || suntikan || ekspor
+g2: Belanja pemerintah membangun jalan termasuk … || suntikan || kebocoran || tabungan
+g3: Tempat bertemunya pencari kerja dan perusahaan adalah pasar … || tenaga kerja || uang || barang
+g3: Harga pada pasar uang adalah … || suku bunga || upah || kurs
+g3: Harga mata uang asing disebut … || kurs || upah || sewa
+g3: Upah naik membuat permintaan di pasar barang cenderung … || naik || turun || hilang
+g3: Permintaan ekspor turun membuat lapangan kerja cenderung … || berkurang || bertambah || tetap
+info: Aliran Pendapatan || 🏠:Rumah tangga:menyediakan faktor produksi ;; 🏭:Perusahaan:membuat barang dan jasa ;; 💧:Kebocoran:tabungan, pajak, impor ;; 💉:Suntikan:investasi, G, ekspor || Pengeluaranmu, pendapatan orang lain
+flow: Melacak Dampak Gangguan Pasar || io:Input: satu peristiwa ekonomi ;; p:Tentukan pasar yang terkena lebih dulu ;; p:Lihat perubahan harga, bunga, upah, atau kurs ;; d:Apakah pelaku lain ikut berubah?|Dampaknya berhenti di satu pasar ;; p:Lacak perubahan pada pasar berikutnya ;; io:Output: rangkaian dampak
+## 2
+meta: sem=1 | el=1 | emoji=🧮 | model=PBL | mode=read | tp=F.1.2
+title: Pendapatan Nasional
+desc: Menghitung pendapatan nasional dengan pendekatan produksi, pendapatan, dan pengeluaran serta menafsirkan pendapatan per kapita.
+tt: Masalah kontekstual – angka PDB dalam berita
+mt: Berapa Nilai Satu Tahun Kerja Sebuah Pulau?
+text: Bayangkan pulau kecil yang hanya memiliki tiga usaha. Petani menjual kelapa kepada pabrik seharga Rp10 juta. Pabrik mengolahnya menjadi minyak dan menjualnya kepada toko Rp18 juta. Toko menjual minyak itu kepada warga Rp25 juta.¶Berapa nilai produksi pulau itu? Bukan 10 + 18 + 25, karena kelapa akan dihitung berulang. Yang dihitung adalah [[nilai tambah]] setiap usaha: 10 + 8 + 7 = Rp25 juta.¶Nilai semua barang dan jasa akhir yang dihasilkan di suatu wilayah selama satu tahun disebut Produk Domestik Bruto atau [[PDB]].¶PDB juga dapat dihitung dari pengeluaran dengan rumus Y = C + I + G + (X − M), atau dari pendapatan, yaitu jumlah upah, sewa, bunga, dan laba.¶PDB dibagi jumlah penduduk menghasilkan PDB [[per kapita]]. Angka ini membantu membandingkan daerah, tetapi tidak menunjukkan apakah pendapatannya terbagi merata.
+focus: Produk Domestik Bruto = nilai semua barang dan jasa akhir yang dihasilkan di suatu wilayah selama satu tahun ;; Nilai tambah = selisih nilai hasil produksi dan nilai bahan yang dibeli dari usaha lain ;; Pendapatan per kapita = pendapatan nasional dibagi jumlah penduduk
+fex: Hasil pabrik milik asing di Halmahera ikut dihitung dalam PDB Indonesia ;; Pabrik membeli kelapa Rp10 juta dan menjual minyak Rp18 juta, nilai tambahnya Rp8 juta ;; PDB Rp1.000 miliar dibagi 20.000 orang menjadi Rp50 juta per orang
+quiz: Menghitung PDB dengan menjumlahkan semua penjualan menyebabkan … || penghitungan berganda || PDB terlalu kecil || inflasi || pengangguran || Bahan yang sama dihitung lebih dari sekali.
+quiz: Rumus pendekatan pengeluaran adalah … || C + I + G + (X − M) || upah + sewa + bunga + laba || produksi × harga || pendapatan − pajak || C, I, G, dan ekspor neto.
+quiz: C = 600, I = 200, G = 150, X = 100, M = 80. PDB-nya … || 970 || 1.130 || 950 || 870 || 600 + 200 + 150 + 20.
+quiz: Pendapatan warga Indonesia yang bekerja di Malaysia dihitung dalam … || PNB Indonesia || PDB Indonesia || PDB Malaysia dan PDB Indonesia || tidak dihitung || PNB memakai kewarganegaraan.
+quiz: Pendapatan per kapita tinggi belum tentu menunjukkan semua warga sejahtera karena … || pendapatannya dapat tidak merata || penduduknya selalu sedikit || pajaknya selalu nol || harganya tidak pernah naik || Angka rata-rata menyembunyikan kesenjangan.
+task: Cari data PDRB dan jumlah penduduk Maluku Utara serta satu provinsi lain dari situs BPS. Hitung PDRB per kapitanya, bandingkan, dan jelaskan satu alasan perbedaannya.
+disc: Memasak di rumah tidak dihitung dalam PDB, tetapi membeli makanan matang dihitung. Apakah ini adil bagi pekerjaan rumah tangga? Bagaimana pendapatmu?
+pem: Jika tetanggamu mencuci baju sendiri, PDB tidak berubah. Jika ia membayar jasa cuci, PDB naik. Mengapa pekerjaan yang sama dihitung berbeda? || Pulau dengan kebun kelapa, pabrik, dan toko || sky(#e8f6ff,#ffffff) + sea(150,#7cc6e6,#3b8fbd) + ground(178,#e6d3a6) + palm(80,182,.5) + house(200,182,.8,#cfd8e3,#7c8aa0) + stall(320,182,.75) + txt(80,72,"10",20,#14306e) + txt(200,95,"+8",20,#14306e) + txt(320,95,"+7",20,#14306e) + txt(200,40,"nilai tambah = Rp25 juta",20,#c2410c)
+lead: Pendapatan nasional adalah rapor ekonomi sebuah negara. Kita perlu tahu cara menghitung dan cara membacanya.
+sec: Tiga pendekatan || Pendekatan produksi menjumlahkan nilai tambah, pendekatan pendapatan menjumlahkan balas jasa, pendekatan pengeluaran menjumlahkan belanja. Hasilnya seharusnya sama. || produksi = pendapatan = pengeluaran
+sec: PDB dan PNB || PDB memakai batas wilayah, PNB memakai batas kewarganegaraan. || PNB = PDB + pendapatan neto dari luar negeri
+sec: Harga berlaku dan harga konstan || PDB nominal memakai harga tahun berjalan. PDB riil memakai harga tahun dasar agar kenaikan harga tidak ikut dihitung. || PDB riil dipakai untuk menghitung pertumbuhan
+sec: Pendapatan per kapita || PDB dibagi jumlah penduduk memberi gambaran rata-rata, bukan pemerataan. || PDB per kapita = PDB/penduduk
+lkpd: Menghitung PDB Pulau Mini || 80 menit || Hitung PDB dari data pulau contoh dengan pendekatan produksi dan pengeluaran. Periksa apakah hasilnya sama, lalu hitung pendapatan per kapita untuk 500 penduduk. ;; Tabel data contoh: || Kegiatan ekonomi Pulau Mini (juta rupiah) || Usaha;Nilai penjualan;Nilai bahan yang dibeli;Nilai tambah / Petani kelapa;200;0;… / Pabrik minyak;360;200;… / Toko;500;360;… / Jumlah;;;…
+proj: Rapor Ekonomi Daerahku || Kelompok (3–4 orang) || Sektor apa yang paling banyak menyumbang ekonomi Ternate dan Maluku Utara? || Infografik PDRB menurut lapangan usaha selama lima tahun dan penjelasannya. || Unduh data PDRB dari BPS. ;; Pilih lima sektor terbesar. ;; Buat grafiknya. ;; Jelaskan perubahannya. ;; Presentasikan kepada kelas. || “Baca angkanya, kenali daerahnya.”
+game: Duel PDB || 🧮 || duel || Adu cepat menghitung nilai tambah, PDB, dan pendapatan per kapita. || Nilai tambah ;; Pendekatan pengeluaran ;; PNB dan per kapita
+g1: Membeli bahan Rp30 juta dan menjual hasil Rp50 juta. Nilai tambahnya … || Rp20 juta || Rp80 juta || Rp50 juta
+g1: Nilai tambah tiga usaha 5, 7, dan 8. PDB-nya … || 20 || 8 || 35
+g1: Barang yang dihitung dalam PDB adalah barang … || akhir || bekas || curian
+g1: Tepung yang dibeli pabrik roti termasuk barang … || antara || akhir || modal
+g1: PDB dihitung untuk jangka waktu … || satu tahun || satu hari || sepuluh tahun
+g2: C 500, I 100, G 100, X 50, M 50. PDB-nya … || 700 || 800 || 750
+g2: Ekspor 120 dan impor 150. Ekspor netonya … || −30 || 30 || 270
+g2: Belanja pemerintah membangun sekolah masuk komponen … || G || C || X
+g2: Membeli mesin pabrik masuk komponen … || I || C || M
+g2: Belanja makan keluarga masuk komponen … || C || I || G
+g3: PDB Rp200 miliar dan penduduk 4.000. Per kapitanya … || Rp50 juta || Rp5 juta || Rp800 juta
+g3: PDB 1.000 dan pendapatan neto dari luar negeri −50. PNB-nya … || 950 || 1.050 || 50
+g3: PDB yang memakai harga tahun dasar disebut PDB … || riil || nominal || neto
+g3: Batas yang dipakai PDB adalah … || wilayah || kewarganegaraan || usia
+g3: Pendapatan per kapita tidak menunjukkan … || pemerataan || rata-rata || jumlah penduduk
+info: Pendapatan Nasional || 🏭:Produksi:jumlah nilai tambah ;; 💵:Pendapatan:upah, sewa, bunga, laba ;; 🛒:Pengeluaran:C + I + G + (X − M) ;; 👥:Per kapita:dibagi penduduk || Tiga cara, satu hasil
+flow: Menghitung PDB Pendekatan Produksi || io:Input: daftar usaha dan penjualannya ;; p:Catat bahan yang dibeli dari usaha lain ;; p:Kurangkan untuk memperoleh nilai tambah ;; d:Apakah ada barang yang dihitung dua kali?|Jumlahkan semua nilai tambah ;; p:Keluarkan nilai bahan yang berulang ;; io:Output: PDB wilayah
+## 3
+meta: sem=1 | el=1 | emoji=📈 | model=PBL | mode=read | tp=F.1.3
+title: Pertumbuhan dan Pembangunan Ekonomi
+desc: Menghitung laju pertumbuhan ekonomi, membedakannya dari pembangunan ekonomi, dan menilai dampaknya bagi kesejahteraan masyarakat.
+tt: Masalah kontekstual – ekonomi tumbuh tinggi
+mt: Ekonomi Tumbuh, Apakah Hidup Membaik?
+text: Beberapa tahun terakhir Maluku Utara sering disebut dalam berita karena ekonominya tumbuh sangat cepat. Pabrik pengolahan nikel di Halmahera mendorong angka itu.¶Pertumbuhan ekonomi adalah kenaikan PDB [[riil]] dari satu tahun ke tahun berikutnya. Jika PDB riil naik dari Rp500 miliar menjadi Rp550 miliar, pertumbuhannya (550 − 500)/500 × 100% = [[10%]].¶Namun, warga desa di sekitar tambang mengajukan pertanyaan. Apakah jalan membaik? Apakah sekolah dan puskesmas bertambah? Apakah laut tetap bersih?¶Pertanyaan itu menyangkut pembangunan ekonomi. Pembangunan mencakup pertumbuhan yang disertai perbaikan pendidikan, kesehatan, pemerataan, dan lingkungan. Salah satu ukurannya adalah Indeks Pembangunan Manusia atau [[IPM]].¶Ekonomi dapat tumbuh tanpa membangun. Pembangunan yang baik memerlukan pertumbuhan yang hasilnya dirasakan banyak orang.
+focus: Pertumbuhan ekonomi = kenaikan PDB riil dari satu periode ke periode berikutnya ;; Pembangunan ekonomi = pertumbuhan yang disertai perbaikan kesejahteraan, pemerataan, dan struktur ekonomi ;; Indeks Pembangunan Manusia = ukuran gabungan umur panjang, pendidikan, dan standar hidup layak
+fex: PDB riil naik dari 500 menjadi 550 berarti tumbuh 10% ;; Jumlah puskesmas dan lama sekolah ikut naik ;; IPM memakai harapan hidup, lama sekolah, dan pengeluaran per kapita
+quiz: PDB riil naik dari Rp800 miliar menjadi Rp840 miliar. Pertumbuhannya … || 5% || 40% || 4,8% || 0,5% || 40/800 × 100%.
+quiz: Pertumbuhan dihitung dengan PDB riil agar … || kenaikan harga tidak ikut dihitung || jumlah penduduk bertambah || pajak hilang || ekspor tidak dihitung || Yang diukur kenaikan produksi.
+quiz: Yang membedakan pembangunan dari pertumbuhan adalah … || adanya perbaikan kesejahteraan dan pemerataan || adanya angka PDB || adanya perusahaan || adanya uang || Pembangunan lebih luas.
+quiz: Komponen IPM adalah … || umur panjang, pendidikan, dan standar hidup || ekspor, impor, dan kurs || pajak, subsidi, dan utang || inflasi, bunga, dan upah || Tiga dimensi dasar manusia.
+quiz: Pertumbuhan yang bergantung pada satu komoditas berisiko karena … || harga komoditas dapat turun tiba-tiba || jumlah penduduk pasti turun || uang tidak beredar || pajak dihapus || Ekonominya mudah terguncang.
+task: Unduh data pertumbuhan ekonomi Indonesia lima tahun terakhir dari BPS. Buat grafik garis, tandai tahun dengan perubahan terbesar, lalu cari penyebabnya dari dua sumber berita.
+disc: Mana yang lebih baik bagi sebuah daerah: tumbuh 20% dari satu tambang atau tumbuh 6% dari banyak usaha? Pertimbangkan pekerja, lingkungan, dan masa depan.
+pem: Seorang anak bertambah berat 10 kg dalam setahun, tetapi tidak bertambah tinggi dan sering sakit. Apakah ia berkembang dengan baik? Bagaimana dengan ekonomi? || Grafik naik dengan pabrik dan rumah warga || sky(#eaf5ff,#ffffff) + ground(180,#d9caa2) + house(90,182,.9,#cfd8e3,#7c8aa0) + txt(100,105,"💨",28) + house(300,182,.7) + person(240,182,.7,#0f766e) + txt(178,110,"📈",44) + txt(235,40,"tumbuh = membaik?",20,#14306e) + txt(200,215,"PDB riil dan IPM",14,#c2410c)
+lead: Pertumbuhan menjawab “seberapa besar kue ekonomi”. Pembangunan menjawab “siapa yang ikut merasakannya”.
+sec: Menghitung pertumbuhan || Bandingkan PDB riil tahun ini dengan tahun lalu, lalu nyatakan dalam persen. || g = (PDB₁ − PDB₀)/PDB₀ × 100%
+sec: Faktor pertumbuhan || Sumber daya alam, sumber daya manusia, modal, teknologi, dan kelembagaan yang baik mendorong produksi. || pendidikan menaikkan produktivitas
+sec: Teori singkat || Adam Smith menekankan pembagian kerja, Solow menekankan modal dan teknologi, Rostow membagi pembangunan dalam lima tahap. || masyarakat tradisional sampai konsumsi tinggi
+sec: Ukuran pembangunan || IPM, angka harapan hidup, lama sekolah, dan akses air bersih melengkapi angka PDB. || IPM 0–100
+lkpd: Membaca Data Pertumbuhan || 80 menit || Hitung laju pertumbuhan dua daerah dari data PDRB riil contoh, lalu bandingkan dengan IPM dan persentase penduduk miskinnya. Simpulkan daerah mana yang pembangunannya lebih baik. ;; Tabel data contoh: || PDRB riil dan IPM dua daerah || Daerah;PDRB 2024 (triliun);PDRB 2025 (triliun);Pertumbuhan (%);IPM;Penduduk miskin (%) / A;40;46;…;68;9 / B;60;63;…;76;5
+proj: Podcast Suara Pembangunan || Kelompok (3–4 orang) || Bagaimana warga merasakan pertumbuhan ekonomi di daerahnya? || Podcast 8–10 menit berisi data BPS, wawancara tiga warga, dan kesimpulan kelompok. || Kumpulkan data pertumbuhan dan IPM. ;; Susun pertanyaan wawancara. ;; Wawancarai warga dengan pekerjaan berbeda. ;; Bandingkan data dan cerita mereka. ;; Rekam dan siarkan di sekolah. || “Angka bicara, warga juga bicara.”
+game: Roket Pertumbuhan || 📈 || rocket || Luncurkan roket dengan menghitung pertumbuhan dan membedakan pembangunan. || Laju pertumbuhan ;; Faktor dan teori ;; Pembangunan dan IPM
+g1: PDB riil 200 menjadi 210. Pertumbuhannya … || 5% || 10% || 2%
+g1: PDB riil 1.000 menjadi 970. Pertumbuhannya … || −3% || 3% || −30%
+g1: PDB riil 400 tumbuh 5%. Tahun depan menjadi … || 420 || 405 || 440
+g1: Pertumbuhan negatif selama dua triwulan berturut-turut sering disebut … || resesi || inflasi || devaluasi
+g1: Data pertumbuhan resmi di Indonesia diterbitkan oleh … || BPS || KPU || BMKG
+g2: Pembagian kerja menaikkan produksi menurut … || Adam Smith || Rostow || Malthus
+g2: Tahap akhir menurut Rostow adalah … || konsumsi tinggi || masyarakat tradisional || lepas landas
+g2: Pelatihan kerja menaikkan mutu … || sumber daya manusia || sumber daya alam || kurs
+g2: Mesin dan jalan termasuk … || modal || tenaga kerja || tanah
+g2: Kepastian hukum yang baik termasuk faktor … || kelembagaan || alam || iklim
+g3: Harapan hidup adalah ukuran … || kesehatan dalam IPM || inflasi || ekspor
+g3: Lama sekolah adalah ukuran … || pendidikan dalam IPM || pajak || modal
+g3: IPM yang lebih tinggi berarti … || kualitas hidup lebih baik || harga lebih mahal || penduduk lebih banyak
+g3: Pertumbuhan tanpa pemerataan membuat … || kesenjangan melebar || semua orang kaya || pajak hilang
+g3: Pembangunan yang menjaga kebutuhan generasi mendatang disebut … || berkelanjutan || tradisional || konsumtif
+info: Tumbuh dan Membangun || 📈:Pertumbuhan:kenaikan PDB riil ;; 🏫:Pembangunan:pendidikan, kesehatan, pemerataan ;; 📏:IPM:umur, sekolah, hidup layak ;; 🌱:Berkelanjutan:menjaga lingkungan || Kue yang besar harus terbagi
+flow: Menilai Pertumbuhan Daerah || io:Input: PDRB riil dua tahun dan data sosial ;; p:Hitung laju pertumbuhan ;; p:Bandingkan dengan IPM dan angka kemiskinan ;; d:Apakah data sosial ikut membaik?|Pertumbuhan belum menjadi pembangunan ;; p:Periksa pemerataan dan lingkungannya ;; io:Output: penilaian pembangunan daerah
+## 4
+meta: sem=1 | el=1 | emoji=⚖️ | model=PBL | mode=read | tp=F.1.4
+title: Kemiskinan dan Kesenjangan Ekonomi
+desc: Menganalisis penyebab kemiskinan dan kesenjangan dengan garis kemiskinan, kurva Lorenz, dan indeks Gini serta merancang solusinya.
+tt: Masalah kontekstual – dua keluarga satu pulau
+mt: Dua Keluarga di Satu Pulau
+text: Keluarga Pak Rusli tinggal di pusat kota dan berpenghasilan Rp12 juta sebulan. Di pulau yang sama, keluarga Pak Hamid di desa nelayan berpenghasilan Rp1,8 juta. Rata-rata penghasilan keduanya Rp6,9 juta. Angka rata-rata itu tidak menggambarkan kehidupan Pak Hamid.¶Seseorang disebut miskin jika pengeluarannya di bawah [[garis kemiskinan]], yaitu nilai kebutuhan minimum makanan dan bukan makanan.¶Kemiskinan sering berputar. Penghasilan kecil membuat anak sulit bersekolah dan mudah sakit. Akibatnya mereka sulit memperoleh pekerjaan yang baik. Keadaan ini disebut lingkaran [[kemiskinan]].¶Kesenjangan diukur dengan indeks [[Gini]] yang nilainya 0 sampai 1. Nilai 0 berarti semua orang berpendapatan sama. Makin mendekati 1, makin timpang.¶Bantuan tunai menolong dalam jangka pendek. Pendidikan, kesehatan, jalan, dan pekerjaan memutus lingkarannya dalam jangka panjang.
+focus: Garis kemiskinan = nilai rupiah kebutuhan minimum makanan dan bukan makanan per orang per bulan ;; Indeks Gini = ukuran kesenjangan pendapatan dari 0 (merata) sampai 1 (sangat timpang) ;; Kemiskinan struktural = kemiskinan karena aturan, akses, atau susunan masyarakat yang tidak adil
+fex: Orang dengan pengeluaran di bawah garis itu dihitung sebagai penduduk miskin ;; Gini 0,25 lebih merata daripada 0,45 ;; Nelayan sulit menjual ikan karena jalan dan listrik belum sampai
+quiz: Indeks Gini 0 berarti … || pendapatan terbagi sama || semua orang miskin || kesenjangan sangat besar || tidak ada pendapatan || Tidak ada kesenjangan.
+quiz: Kemiskinan karena jalan dan sekolah tidak tersedia disebut kemiskinan … || struktural || sementara || mutlak alamiah || sukarela || Penyebabnya akses.
+quiz: Cara yang memutus lingkaran kemiskinan dalam jangka panjang adalah … || pendidikan dan kesehatan || bantuan satu kali || menaikkan harga beras || menutup pasar || Kemampuan memperoleh pekerjaan meningkat.
+quiz: Dari 5.000 penduduk, 400 berada di bawah garis kemiskinan. Persentasenya … || 8% || 12,5% || 4% || 80% || 400/5.000.
+quiz: Pada kurva Lorenz, makin jauh garis dari garis pemerataan berarti … || kesenjangan makin besar || pendapatan makin merata || penduduk makin sedikit || PDB makin kecil || Luas daerah di antaranya membesar.
+task: Cari garis kemiskinan dan persentase penduduk miskin Maluku Utara terbaru di situs BPS. Hitung kebutuhan minimum sebulan untuk keluarga dengan lima anggota, lalu tulis tanggapanmu.
+disc: Mana yang lebih baik: bantuan uang tunai, bantuan sembako, atau pelatihan kerja? Untuk keadaan seperti apa masing-masing cocok?
+pem: Satu desa berisi 9 keluarga berpenghasilan Rp1 juta dan 1 keluarga berpenghasilan Rp41 juta. Rata-ratanya Rp5 juta. Apakah desa itu sejahtera? || Dua rumah berbeda ukuran di satu pulau || sky(#eaf4ff,#ffffff) + sea(150,#7cc6e6,#3b8fbd) + ground(178,#e6d3a6) + house(110,182,1.1) + house(300,182,.5,#d8c3a0,#8a6a45) + txt(110,70,"Rp12 juta",18,#14306e) + txt(300,110,"Rp1,8 juta",16,#c2410c) + txt(200,40,"rata-rata Rp6,9 juta?",20,#14306e) + txt(200,215,"siapa yang tertinggal?",14,#14306e)
+lead: Angka rata-rata dapat menyembunyikan penderitaan. Kita perlu melihat siapa yang tertinggal dan mengapa.
+sec: Mengukur kemiskinan || Kemiskinan absolut memakai garis kemiskinan. Kemiskinan relatif membandingkan seseorang dengan masyarakat sekitarnya. || BPS memakai pengeluaran per orang per bulan
+sec: Penyebab kemiskinan || Kemiskinan dapat berasal dari alam, budaya, struktur masyarakat, atau peristiwa sementara seperti bencana. || lingkaran kemiskinan
+sec: Kurva Lorenz dan indeks Gini || Kurva Lorenz membandingkan persen penduduk dan persen pendapatan. Indeks Gini dihitung dari luas penyimpangannya. || < 0,3 rendah; 0,3–0,5 sedang; > 0,5 tinggi
+sec: Mengatasi kesenjangan || Pajak progresif, bantuan sosial tepat sasaran, pendidikan, layanan kesehatan, kredit usaha kecil, dan pembangunan daerah tertinggal. || membuka akses
+lkpd: Menggambar Kurva Lorenz || 80 menit || Gambar kurva Lorenz dua desa dari data contoh pada satu bidang. Bandingkan jaraknya dari garis pemerataan, tentukan desa yang lebih timpang, lalu usulkan dua kebijakan. ;; Tabel data contoh: || Bagian pendapatan menurut kelompok penduduk || Kelompok penduduk;Desa A (% pendapatan);Desa B (% pendapatan) / 20% termiskin;8;3 / 20% kedua;13;7 / 20% ketiga;18;12 / 20% keempat;24;20 / 20% terkaya;37;58
+proj: Aksi Pemberdayaan Mini || Kelompok (4–5 orang) || Keterampilan apa yang dapat kita bagikan agar satu keluarga atau kelompok warga menambah penghasilan? || Laporan kebutuhan warga, pelatihan singkat, dan catatan hasilnya. || Wawancarai kelompok warga dengan sopan dan izin. ;; Pilih satu keterampilan yang dibutuhkan. ;; Susun pelatihan 2 jam. ;; Laksanakan bersama guru. ;; Catat perubahan setelah dua minggu. || “Beri kail, temani memancing.”
+game: Duel Pemerataan || ⚖️ || duel || Adu cepat membaca indeks Gini, garis kemiskinan, dan solusi kesenjangan. || Mengukur kemiskinan ;; Kesenjangan ;; Solusi
+g1: 300 dari 6.000 penduduk miskin. Persentasenya … || 5% || 20% || 3%
+g1: Garis kemiskinan Rp600.000 per orang. Kebutuhan 4 orang … || Rp2,4 juta || Rp600.000 || Rp150.000
+g1: Kemiskinan akibat gempa disebut kemiskinan … || sementara || struktural || budaya
+g1: Kemiskinan yang diukur dengan garis kemiskinan disebut … || absolut || relatif || subjektif
+g1: Data kemiskinan resmi berasal dari survei … || Susenas BPS || KPU || BMKG
+g2: Indeks Gini 0,55 menunjukkan kesenjangan … || tinggi || rendah || tidak ada
+g2: Indeks Gini 0,28 menunjukkan kesenjangan … || rendah || tinggi || sangat tinggi
+g2: Desa dengan pendapatan paling merata memiliki Gini … || 0,20 || 0,40 || 0,60
+g2: Garis lurus diagonal pada kurva Lorenz menunjukkan … || pemerataan sempurna || kesenjangan penuh || inflasi
+g2: 20% terkaya menguasai 60% pendapatan. Sisanya untuk 80% penduduk … || 40% || 60% || 20%
+g3: Pajak yang tarifnya naik mengikuti pendapatan disebut … || progresif || regresif || proporsional
+g3: Kredit usaha rakyat membantu warga miskin dalam hal … || modal usaha || cuaca || jumlah anak
+g3: Beasiswa membantu memutus lingkaran kemiskinan melalui … || pendidikan || konsumsi || impor
+g3: Bantuan sosial sebaiknya diberikan kepada … || warga yang memenuhi syarat || semua orang kaya || perusahaan besar
+g3: Membangun jalan di desa terpencil mengurangi kemiskinan … || struktural || relatif saja || musiman saja
+info: Kemiskinan dan Kesenjangan || 📉:Garis kemiskinan:kebutuhan minimum ;; 🔄:Lingkaran kemiskinan:miskin, kurang sekolah, sulit kerja ;; 📐:Gini:0 merata, 1 timpang ;; 🎓:Solusi:akses, pendidikan, pekerjaan || Rata-rata bukan segalanya
+flow: Merancang Bantuan Tepat Sasaran || io:Input: data keluarga di satu desa ;; p:Bandingkan pengeluaran dengan garis kemiskinan ;; d:Apakah pengeluarannya di bawah garis?|Pantau agar tidak jatuh miskin ;; p:Cari penyebab utama kemiskinannya ;; p:Pilih bantuan jangka pendek dan panjang ;; io:Output: rencana bantuan
+## 5
+meta: sem=1 | el=2 | emoji=📱 | model=PBL | mode=read | tp=F.2.1
+title: Literasi Keuangan Digital
+desc: Menganalisis layanan keuangan digital, keuntungan dan risikonya, serta menyusun strategi mengelola keuangan digital dengan aman.
+tt: Masalah kontekstual – pinjaman tiga menit
+mt: Pinjaman Cair Tiga Menit
+text: Rudi melihat iklan di ponselnya: “Pinjaman Rp1 juta cair tiga menit, tanpa jaminan.” Ia menekan tombol setuju tanpa membaca syaratnya.¶Yang masuk ke rekeningnya hanya Rp800.000. Tujuh hari kemudian ia harus membayar Rp1,2 juta. Ketika terlambat, penagih menghubungi semua orang di daftar kontaknya.¶Rudi terjebak pinjaman daring [[ilegal]]. Pinjaman resmi terdaftar dan diawasi Otoritas Jasa Keuangan atau [[OJK]], membatasi biaya, dan tidak boleh menyebarkan data pribadi.¶Layanan keuangan digital sebenarnya banyak manfaatnya. Pedagang menerima pembayaran dengan QRIS, orang tua mengirim uang dalam hitungan detik, dan siapa pun dapat menabung tanpa datang ke bank.¶Kuncinya adalah literasi. Periksa izinnya, hitung [[biaya]] totalnya, jaga kode rahasia, dan ingat bahwa keuntungan besar tanpa risiko hampir pasti penipuan.
+focus: Literasi keuangan digital = kemampuan memahami, memakai, dan menilai layanan keuangan digital dengan aman ;; Teknologi finansial = layanan keuangan yang memakai teknologi digital, misalnya pembayaran dan pinjaman daring ;; OTP = kode rahasia sekali pakai yang tidak boleh diberikan kepada siapa pun
+fex: Memeriksa izin di situs OJK sebelum meminjam ;; QRIS, dompet digital, dan bank digital ;; Petugas bank yang asli tidak meminta kode OTP
+quiz: Uang yang diterima Rudi Rp800.000 dan yang dibayar Rp1,2 juta. Biaya pinjamannya … || Rp400.000 || Rp200.000 || Rp1,2 juta || Rp800.000 || 1.200.000 − 800.000.
+quiz: Ciri pinjaman daring ilegal adalah … || meminta akses ke seluruh kontak dan tidak terdaftar di OJK || mencantumkan alamat kantor dan izin || membatasi biaya sesuai aturan || menyediakan layanan pengaduan resmi || Data dipakai untuk mengancam.
+quiz: Jika seseorang mengaku petugas bank dan meminta kode OTP, sebaiknya … || menolak dan menghubungi nomor resmi bank || memberikannya segera || mengirimnya lewat pesan || menuliskannya di media sosial || OTP bersifat rahasia.
+quiz: Tawaran investasi dengan untung pasti 10% per hari sebaiknya … || dicurigai sebagai penipuan || segera diikuti || diikuti dengan uang pinjaman || disebarkan kepada keluarga || Tidak ada untung besar yang pasti.
+quiz: Manfaat QRIS bagi pedagang kecil adalah … || pembayaran tercatat dan tidak perlu uang kembalian || bebas dari semua biaya hidup || barang menjadi gratis || tidak perlu pembeli || Transaksi lebih praktis.
+task: Periksa lima aplikasi keuangan yang dipakai keluargamu. Cari pengawasnya, biaya yang dikenakan, dan data yang diminta. Tulis satu perbaikan keamanan untuk setiap aplikasi.
+disc: Bayar nanti (paylater) memudahkan belanja. Kapan layanan ini membantu dan kapan menjadi jebakan bagi pelajar yang belum berpenghasilan?
+pem: Mengapa orang lebih mudah menghabiskan uang di dompet digital daripada uang tunai di tangan? || Remaja memegang ponsel dengan iklan pinjaman || sky(#eef2ff,#ffffff) + ground(180,#d6cdb8) + person(110,182,.95,#2563c9) + txt(260,115,"📱",66) + txt(260,165,"Rp1 juta cair!",16,#b91c1c) + txt(200,40,"baca dulu syaratnya",20,#14306e) + txt(200,215,"cek izin · hitung biaya · jaga OTP",14,#0f766e)
+lead: Ponsel dapat menjadi bank, pasar, sekaligus jebakan. Literasi menentukan mana yang kita alami.
+sec: Jenis layanan digital || Pembayaran digital, bank digital, pinjaman daring, investasi daring, asuransi daring, dan donasi daring. || QRIS diterbitkan Bank Indonesia
+sec: Keuntungan dan risiko || Layanan digital cepat, murah, dan menjangkau pulau terpencil. Risikonya penipuan, kebocoran data, utang berlebih, dan belanja impulsif. || cepat tetapi perlu waspada
+sec: Strategi mengelola keuangan digital || Pisahkan dompet belanja dan tabungan, atur batas transaksi, catat pengeluaran, dan bandingkan biaya sebelum memakai layanan. || batas belanja mingguan
+sec: Melindungi diri || Pakai sandi kuat dan verifikasi dua langkah, jangan bagikan PIN dan OTP, periksa izin di OJK, dan laporkan penipuan. || Kontak OJK 157
+lkpd: Detektif Aplikasi Keuangan || 80 menit || Bandingkan empat tawaran pinjaman contoh. Hitung biaya totalnya, periksa cirinya, lalu tentukan mana yang aman, mana yang harus dihindari, dan apa alasanmu. ;; Tabel data contoh: || Tawaran pinjaman Rp1.000.000 || Tawaran;Uang diterima (Rp);Dibayar (Rp);Lama;Izin OJK;Biaya total (Rp) / A;1.000.000;1.060.000;90 hari;ada;… / B;800.000;1.200.000;7 hari;tidak ada;… / C;950.000;1.050.000;30 hari;ada;… / D;700.000;1.500.000;14 hari;tidak ada;…
+proj: Klinik Keuangan Digital || Kelompok (4–5 orang) || Bagaimana membantu orang tua dan pedagang di sekitar sekolah memakai layanan digital dengan aman? || Meja konsultasi, brosur, dan catatan pertanyaan warga beserta jawabannya. || Kumpulkan contoh penipuan yang sering terjadi. ;; Buat brosur satu halaman. ;; Latih diri menjawab pertanyaan. ;; Buka klinik di pasar atau sekolah. ;; Laporkan temuan. || “Cek dulu, klik kemudian.”
+game: Roket Dompet Digital || 📱 || rocket || Luncurkan roket dengan mengenali layanan, menghitung biaya, dan menghindari penipuan. || Layanan digital ;; Biaya dan utang ;; Keamanan
+g1: Kode bayar nasional yang diterbitkan Bank Indonesia adalah … || QRIS || OTP || PIN
+g1: Lembaga yang mengawasi pinjaman daring adalah … || OJK || BMKG || KPU
+g1: GoPay, OVO, dan DANA termasuk … || dompet digital || bank sentral || koperasi
+g1: Transfer antarbank yang cepat dan murah memakai … || BI-FAST || pos surat || cek kertas
+g1: Bank tanpa kantor cabang yang beroperasi lewat aplikasi disebut bank … || digital || gelap || sentral
+g2: Pinjam Rp500.000, bayar Rp550.000. Biayanya … || 10% || 5% || 50%
+g2: Diterima Rp900.000, dibayar Rp1.080.000. Biaya totalnya … || Rp180.000 || Rp100.000 || Rp80.000
+g2: Tiga cicilan Rp120.000 untuk barang Rp300.000. Selisihnya … || Rp60.000 || Rp360.000 || Rp20.000
+g2: Cicilan sebaiknya tidak melebihi … penghasilan || sekitar 30% || sekitar 90% || 100%
+g2: Terlambat membayar pinjaman menyebabkan … || denda bertambah || utang hilang || bunga nol
+g3: Kode OTP boleh diberikan kepada … || tidak siapa pun || petugas bank lewat telepon || teman dekat
+g3: Tautan hadiah dari nomor tak dikenal sebaiknya … || tidak dibuka || segera dibuka || disebarkan
+g3: Sandi yang paling kuat adalah … || Laut#Biru27Karang || 123456 || tanggal lahir
+g3: Skema yang membayar anggota lama dengan uang anggota baru disebut … || ponzi || deposito || obligasi
+g3: Setelah tertipu, langkah pertama adalah … || menghubungi bank untuk memblokir || diam saja || mengirim uang lagi
+info: Keuangan Digital Aman || 📱:Layanan:bayar, tabung, pinjam ;; 🔍:Cek izin:terdaftar di OJK ;; 🧮:Hitung biaya:bukan hanya cicilannya ;; 🔐:Rahasia:PIN dan OTP || Cepat boleh, ceroboh jangan
+flow: Menilai Tawaran Keuangan || io:Input: tawaran pinjaman atau investasi ;; p:Periksa izinnya di situs OJK ;; d:Apakah terdaftar resmi?|Tolak dan laporkan tawaran itu ;; p:Hitung biaya total dan kemampuan membayar ;; p:Baca syarat dan data yang diminta ;; io:Output: keputusan ambil atau tolak
+## 6
+meta: sem=1 | el=2 | emoji=👷 | model=PjBL | mode=project | tp=F.2.2
+title: Ketenagakerjaan dan Pengangguran
+desc: Menghitung tingkat pengangguran dan partisipasi kerja, mengumpulkan data ketenagakerjaan di sekitar, serta merancang solusi berdasarkan penyebabnya.
+tt: Proyek – data kerja di sekitar kita
+mt: Lulus Sekolah, Lalu ke Mana?
+text: Tiga lulusan SMA duduk di Pantai Falajawa. Ani sedang mengirim lamaran kerja. Budi membantu orang tuanya menjaga warung 10 jam seminggu. Cici kuliah dan tidak mencari kerja.¶Dalam data ketenagakerjaan, ketiganya berbeda. Penduduk berusia 15 tahun ke atas disebut penduduk usia kerja. Yang bekerja atau mencari kerja termasuk [[angkatan kerja]]. Cici yang kuliah termasuk bukan angkatan kerja.¶Ani adalah penganggur terbuka. Budi bekerja, tetapi jam kerjanya kurang dari 35 jam seminggu, sehingga disebut [[setengah penganggur]] jika masih mencari atau menerima pekerjaan lain.¶Tingkat pengangguran terbuka = penganggur/angkatan kerja × 100%. Jika ada 40 penganggur di antara 800 angkatan kerja, tingkatnya [[5%]].¶Penyebabnya beragam. Ada yang sedang pindah kerja, ada yang keterampilannya tidak cocok, dan ada yang terkena pengurangan karyawan saat ekonomi lesu.
+focus: Angkatan kerja = penduduk usia 15 tahun ke atas yang bekerja atau sedang mencari kerja ;; Tingkat pengangguran terbuka = persentase penganggur terhadap jumlah angkatan kerja ;; Produktivitas tenaga kerja = jumlah hasil yang dibuat seorang pekerja dalam waktu tertentu
+fex: Pelajar dan ibu rumah tangga yang tidak mencari kerja bukan angkatan kerja ;; 40 penganggur dari 800 angkatan kerja berarti 5% ;; Pekerja terlatih membuat 20 roti per jam, sebelumnya 12
+quiz: Mahasiswa yang tidak mencari kerja termasuk … || bukan angkatan kerja || penganggur || setengah penganggur || angkatan kerja || Ia tidak bekerja dan tidak mencari kerja.
+quiz: Angkatan kerja 2.000 orang dan yang bekerja 1.880. Tingkat penganggurannya … || 6% || 94% || 12% || 120% || 120/2.000.
+quiz: Pekerja pabrik yang digantikan mesin karena keterampilannya tidak cocok mengalami pengangguran … || struktural || friksional || musiman || sukarela || Susunan ekonomi dan keterampilan berubah.
+quiz: Pengangguran saat ekonomi lesu disebut pengangguran … || siklikal || friksional || musiman || terselubung || Mengikuti naik turunnya ekonomi.
+quiz: Produktivitas pekerja dapat dinaikkan dengan … || pelatihan dan alat yang lebih baik || menambah jam lembur tanpa batas || mengurangi waktu istirahat || menahan upah || Hasil per jam bertambah.
+task: Wawancarai lima orang berusia 15 tahun ke atas di sekitar rumahmu. Tentukan status kerjanya menurut ukuran BPS, lalu hitung tingkat pengangguran dan partisipasi kerja dari data kecilmu.
+disc: Tambang membuka ribuan lowongan, tetapi banyak pemuda setempat tidak diterima. Apa penyebabnya dan apa yang dapat dilakukan sekolah, perusahaan, dan pemerintah?
+pem: Di koran ada 500 lowongan, sedangkan pencari kerja 400 orang. Mengapa pengangguran tetap ada? || Pencari kerja membawa map di depan papan lowongan || sky(#eaf4ff,#ffffff) + ground(180,#d5cbb2) + person(80,182,.8,#2563c9) + person(140,182,.8,#0f766e) + person(200,182,.8,#e0425a) + txt(310,120,"📋",56) + txt(310,165,"LOWONGAN",15,#14306e) + txt(200,40,"siapa yang menganggur?",20,#c2410c) + txt(200,215,"bekerja · mencari · kuliah",14,#14306e)
+lead: Data ketenagakerjaan menunjukkan siapa yang bekerja, siapa yang mencari, dan siapa yang perlu dibantu.
+sec: Mengelompokkan penduduk || Penduduk usia kerja dibagi menjadi angkatan kerja (bekerja dan menganggur) dan bukan angkatan kerja (sekolah, mengurus rumah tangga, lainnya). || usia 15 tahun ke atas
+sec: Dua ukuran penting || TPAK menunjukkan bagian penduduk usia kerja yang aktif. TPT menunjukkan bagian angkatan kerja yang menganggur. || TPAK = angkatan kerja/usia kerja; TPT = penganggur/angkatan kerja
+sec: Jenis pengangguran || Friksional karena berpindah kerja, struktural karena keterampilan tidak cocok, siklikal karena ekonomi lesu, dan musiman karena pergantian musim. || nelayan saat gelombang tinggi
+sec: Produktivitas dan solusi || Pelatihan, informasi lowongan, magang, kewirausahaan, dan investasi padat karya mengurangi pengangguran. || produktivitas = hasil/pekerja
+lkpd: Survei Kerja Kampung || 80 menit dan pengumpulan data 3 hari || Gabungkan data wawancara seluruh kelas. Kelompokkan menurut status kerja, hitung TPAK dan TPT, lalu bandingkan dengan data BPS untuk kota atau provinsi. ;; Tabel pengamatan: || Status kerja hasil survei || Status;Laki-laki;Perempuan;Jumlah / Bekerja;…;…;… / Mencari kerja;…;…;… / Sekolah atau kuliah;…;…;… / Mengurus rumah tangga;…;…;… / Lainnya;…;…;…
+proj: Bursa Kerja dan Keterampilan Sekolah || Kelompok (4–5 orang) || Bagaimana sekolah membantu lulusan menemukan pekerjaan atau pelatihan yang sesuai? || Data ketenagakerjaan sekitar, daftar lowongan dan pelatihan yang sah, serta pameran satu hari. || Olah data survei kelas. ;; Hubungi balai latihan kerja dan perusahaan bersama guru. ;; Susun daftar lowongan dan pelatihan. ;; Selenggarakan bursa. ;; Evaluasi minat dan hasilnya. || “Siapkan keterampilan, jemput pekerjaan.”
+game: Duel Dunia Kerja || 👷 || duel || Adu cepat mengelompokkan penduduk, menghitung pengangguran, dan memilih solusi. || Status kerja ;; Hitungan ketenagakerjaan ;; Jenis dan solusi
+g1: Orang yang sedang mengirim lamaran termasuk … || penganggur || bukan angkatan kerja || pekerja penuh
+g1: Pelajar SMA yang tidak bekerja termasuk … || bukan angkatan kerja || penganggur || pekerja
+g1: Bekerja 20 jam seminggu dan masih mencari tambahan disebut … || setengah penganggur || pensiunan || pekerja penuh
+g1: Batas usia kerja menurut BPS adalah mulai … || 15 tahun || 17 tahun || 21 tahun
+g1: Dokter, montir, dan guru membutuhkan tenaga kerja … || terdidik atau terlatih || tidak terlatih || di bawah umur
+g2: Usia kerja 1.000 dan angkatan kerja 700. TPAK-nya … || 70% || 30% || 143%
+g2: Penganggur 30 dan angkatan kerja 600. TPT-nya … || 5% || 20% || 0,5%
+g2: TPT 8% dari 500 angkatan kerja. Penganggurnya … || 40 || 460 || 8
+g2: 10 pekerja membuat 200 roti sehari. Produktivitasnya … || 20 roti per orang || 200 roti per orang || 2 roti per orang
+g2: Yang bekerja 570 dari 600 angkatan kerja. Penganggurnya … || 30 || 570 || 1.170
+g3: Menganggur sebentar karena pindah kerja disebut … || friksional || struktural || siklikal
+g3: Nelayan yang tidak melaut saat musim ombak mengalami pengangguran … || musiman || siklikal || friksional
+g3: Pengurangan karyawan saat resesi termasuk … || siklikal || musiman || friksional
+g3: Solusi untuk pengangguran struktural adalah … || pelatihan keterampilan baru || menunggu musim berganti || menaikkan pajak
+g3: Solusi untuk pengangguran friksional adalah … || informasi lowongan yang cepat || menutup pabrik || mengurangi sekolah
+info: Dunia Kerja || 👥:Angkatan kerja:bekerja atau mencari kerja ;; 📊:TPT:penganggur/angkatan kerja ;; 🧭:Jenis:friksional, struktural, siklikal, musiman ;; 🎓:Solusi:latih, hubungkan, buka usaha || Kenali penyebabnya, pilih solusinya
+flow: Menentukan Status Kerja || io:Input: data seorang warga ;; d:Apakah usianya 15 tahun atau lebih?|Bukan penduduk usia kerja ;; p:Periksa apakah ia bekerja minimal satu jam dalam seminggu terakhir ;; p:Jika tidak, periksa apakah ia mencari kerja ;; p:Kelompokkan sebagai pekerja, penganggur, atau bukan angkatan kerja ;; io:Output: status kerja menurut ukuran BPS

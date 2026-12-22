@@ -1,0 +1,252 @@
+## 7
+meta: sem=2 | el=3 | emoji=🎈 | model=PBL | mode=read | tp=F.3.1
+title: Inflasi dan Penyebabnya
+desc: Menjelaskan inflasi, menghitung laju inflasi dari indeks harga, dan menganalisis penyebab serta dampaknya bagi berbagai kelompok.
+tt: Masalah kontekstual – harga cabai sebelum Lebaran
+mt: Cabai Rp120.000 Menjelang Lebaran
+text: Seminggu sebelum Lebaran, harga cabai di Pasar Barito naik dari Rp60.000 menjadi Rp120.000 per kilogram. Ibu-ibu mengeluh inflasi. Benarkah itu inflasi?¶Kenaikan harga satu barang belum tentu inflasi. Inflasi adalah kenaikan harga barang dan jasa secara [[umum]] dan terus-menerus. BPS mengukurnya dengan Indeks Harga Konsumen atau [[IHK]], yaitu harga sekeranjang barang yang dibeli rumah tangga.¶Jika IHK naik dari 105 menjadi 108,15, laju inflasinya (108,15 − 105)/105 × 100% = [[3%]].¶Harga dapat naik karena permintaan melonjak, seperti menjelang Lebaran. Harga juga dapat naik karena biaya produksi bertambah, misalnya ongkos kapal dari Surabaya. Terlalu banyak uang beredar pun mendorong harga.¶Inflasi merugikan penerima gaji tetap dan penabung. Orang yang berutang dengan cicilan tetap justru diuntungkan karena nilai uang yang dibayarnya menurun.
+focus: Inflasi = kenaikan harga barang dan jasa secara umum dan terus-menerus ;; Indeks Harga Konsumen = perbandingan harga sekeranjang barang dan jasa rumah tangga dengan harga pada tahun dasar ;; Daya beli = kemampuan sejumlah uang untuk membeli barang dan jasa
+fex: Harga beras, ongkos angkutan, dan sewa rumah naik bersama ;; IHK dari 105 ke 108,15 berarti inflasi 3% ;; Dengan Rp100.000 kini hanya terbeli 6 kg beras, dulu 8 kg
+quiz: IHK naik dari 110 menjadi 115,5. Laju inflasinya … || 5% || 5,5% || 15,5% || 4,8% || 5,5/110.
+quiz: Kenaikan harga cabai saja belum disebut inflasi karena … || harga barang lain belum tentu naik || cabai bukan makanan || cabai diimpor || pembelinya sedikit || Inflasi berlaku umum.
+quiz: Harga naik karena ongkos kapal dan bahan bakar naik disebut inflasi … || dorongan biaya || tarikan permintaan || karena uang beredar || ringan || Biaya produksi bertambah.
+quiz: Kelompok yang paling dirugikan oleh inflasi adalah … || pensiunan dengan uang pensiun tetap || peminjam dengan cicilan tetap || pemilik tanah || pedagang yang dapat menaikkan harga || Daya belinya turun.
+quiz: Inflasi 3% dan gaji naik 5%. Daya beli gaji … || naik sekitar 2% || turun 2% || naik 8% || tetap || Kenaikan gaji melebihi kenaikan harga.
+task: Catat harga sepuluh barang kebutuhan di warung selama tiga minggu. Hitung indeks harganya dengan minggu pertama sebagai dasar, lalu jelaskan perubahan dan dugaan penyebabnya.
+disc: Harga barang di Ternate sering lebih mahal daripada di Jawa. Apakah itu inflasi? Apa hubungannya dengan ongkos angkut dan pulau?
+pem: Dengan Rp10.000, kakekmu dulu dapat membeli makan untuk seminggu. Sekarang hanya cukup untuk sebungkus nasi. Uangnya sama, apa yang berubah? || Balon harga di atas lapak pasar || sky(#fff1e6,#ffffff) + ground(180,#e2cda4) + stall(130,182,.9) + person(230,182,.8,#e0425a) + txt(330,110,"🎈",60) + txt(130,95,"Rp120.000",18,#b91c1c) + txt(200,40,"inflasi atau bukan?",20,#14306e) + txt(330,165,"IHK",20,#14306e)
+lead: Inflasi ringan wajar terjadi. Inflasi yang tinggi menggerus daya beli dan membuat orang sulit merencanakan hidup.
+sec: Mengukur inflasi || BPS menghitung IHK setiap bulan dari harga ratusan barang dan jasa. Laju inflasi adalah persentase perubahannya. || inflasi = (IHK₁ − IHK₀)/IHK₀ × 100%
+sec: Penyebab inflasi || Tarikan permintaan, dorongan biaya, uang beredar yang terlalu banyak, dan harga barang impor yang naik. || demand pull dan cost push
+sec: Tingkat inflasi || Ringan di bawah 10% setahun, sedang 10–30%, berat 30–100%, dan hiperinflasi di atas 100%. || Indonesia 1966 mengalami hiperinflasi
+sec: Dampak inflasi || Penerima pendapatan tetap, penabung, dan pemberi pinjaman dirugikan. Peminjam dan pemilik barang diuntungkan. || daya beli turun
+lkpd: Menghitung Indeks Harga Warung || 80 menit || Hitung biaya sekeranjang belanja dari data harga contoh pada tiga bulan. Jadikan Januari sebagai dasar (indeks 100), hitung indeks dan laju inflasinya, lalu tentukan barang yang paling mendorong kenaikan. ;; Tabel data contoh: || Harga sekeranjang belanja (rupiah) || Barang;Banyaknya;Januari;Februari;Maret / Beras;10 kg;15.000;15.500;16.000 / Ikan;4 kg;40.000;42.000;50.000 / Minyak;2 L;18.000;18.000;19.000 / Biaya total;;…;…;…
+proj: Pemantau Harga Pasar || Kelompok (4–5 orang) || Barang apa yang paling sering mendorong kenaikan harga di Ternate, dan mengapa? || Buletin harga mingguan, grafik indeks, dan analisis penyebab selama satu bulan. || Tentukan sepuluh barang pantauan. ;; Bagi tugas mencatat di dua pasar. ;; Hitung indeks setiap minggu. ;; Cari penyebab lonjakan harga. ;; Terbitkan buletin di mading. || “Pantau harganya, pahami sebabnya.”
+game: Roket Inflasi || 🎈 || rocket || Luncurkan roket dengan menghitung laju inflasi, mengenali penyebab, dan menilai dampaknya. || Hitungan inflasi ;; Penyebab ;; Dampak
+g1: IHK 100 menjadi 104. Inflasinya … || 4% || 104% || 0,4%
+g1: IHK 120 menjadi 126. Inflasinya … || 5% || 6% || 4,8%
+g1: IHK 110 menjadi 108,9. Yang terjadi … || deflasi 1% || inflasi 1% || inflasi 1,1%
+g1: Harga keranjang belanja 500.000 menjadi 530.000. Indeksnya … || 106 || 130 || 94
+g1: Inflasi 4% per tahun termasuk … || ringan || sedang || berat
+g2: Permintaan melonjak menjelang hari raya menyebabkan inflasi … || tarikan permintaan || dorongan biaya || impor
+g2: Upah dan bahan bakar naik menyebabkan inflasi … || dorongan biaya || tarikan permintaan || ringan
+g2: Harga gandum dunia naik lalu harga roti naik disebut inflasi … || impor || permintaan || musiman saja
+g2: Mencetak uang terlalu banyak menyebabkan harga … || naik || turun || tetap
+g2: Panen raya biasanya membuat harga beras … || turun || naik || tidak berubah
+g3: Inflasi membuat nilai uang … || turun || naik || tetap
+g3: Yang diuntungkan oleh inflasi tak terduga adalah … || peminjam uang || penabung || pensiunan
+g3: Bunga tabungan 2% dan inflasi 5%. Nilai riil tabungan … || turun || naik || tetap
+g3: Gaji tetap saat harga naik membuat daya beli … || turun || naik || berlipat
+g3: Hiperinflasi adalah inflasi setahun di atas … || 100% || 10% || 3%
+info: Inflasi || 📊:IHK:harga sekeranjang belanja ;; 🔥:Permintaan:terlalu banyak pembeli ;; ⛽:Biaya:produksi makin mahal ;; 👛:Dampak:daya beli turun || Harga umum naik terus-menerus
+flow: Mengenali Inflasi || io:Input: berita kenaikan harga ;; d:Apakah kenaikannya terjadi pada banyak barang?|Itu kenaikan harga satu barang saja ;; p:Periksa data IHK dan hitung lajunya ;; p:Cari penyebabnya: permintaan, biaya, uang, atau impor ;; io:Output: tingkat dan penyebab inflasi
+## 8
+meta: sem=2 | el=3 | emoji=💵 | model=DL | mode=read | tp=F.3.2
+title: Uang Beredar dan Inflasi
+desc: Menjelaskan konsep uang beredar, permintaan uang, dan teori kuantitas uang serta kaitannya dengan inflasi.
+tt: Penemuan – jika semua orang mendapat uang
+mt: Andai Semua Warga Mendapat Rp10 Juta
+text: Dinda berkhayal, “Bagaimana kalau pemerintah mencetak uang dan membagikan Rp10 juta kepada semua orang? Kemiskinan pasti hilang.”¶Bayangkan pulau yang hanya memiliki 1.000 karung beras dan uang Rp100 juta. Harga beras sekitar Rp100.000 per karung. Jika uangnya menjadi Rp200 juta sedangkan berasnya tetap 1.000 karung, harga cenderung naik menjadi [[Rp200.000]]. Warga memegang lebih banyak uang, tetapi tidak lebih banyak beras.¶Irving Fisher menuliskannya dengan M × V = P × T. M adalah jumlah uang beredar, V kecepatan peredarannya, P tingkat [[harga]], dan T jumlah barang yang diperdagangkan.¶Uang beredar bukan hanya kertas dan logam. Uang kartal ditambah giro disebut M1 atau uang beredar dalam arti [[sempit]]. Jika ditambah tabungan berjangka dan surat berharga tertentu disebut M2.¶Uang yang bertambah seiring pertambahan barang tidak menimbulkan masalah. Yang berbahaya adalah uang bertambah jauh lebih cepat.
+focus: Uang beredar = seluruh uang yang ada di tangan masyarakat dan dapat dipakai untuk bertransaksi ;; Teori kuantitas uang = teori bahwa kenaikan jumlah uang mendorong kenaikan harga jika jumlah barang tetap, M × V = P × T ;; Kecepatan peredaran uang = berapa kali rata-rata selembar uang berpindah tangan dalam satu periode
+fex: Uang kartal Rp300 T dan giro Rp500 T berarti M1 Rp800 T ;; Uang dua kali dan barang tetap, harga cenderung dua kali ;; Uang Rp50.000 berpindah tangan 4 kali membiayai transaksi Rp200.000
+quiz: Jika M dua kali, V dan T tetap, maka P … || dua kali || setengahnya || tetap || empat kali || M × V = P × T.
+quiz: M = 200, V = 5, T = 100. Tingkat harga P adalah … || 10 || 4 || 100 || 1.000 || 200 × 5/100.
+quiz: Uang kartal terdiri atas … || uang kertas dan logam || giro dan cek || tabungan dan deposito || emas dan saham || Uang tunai di tangan masyarakat.
+quiz: Motif memegang uang untuk keadaan darurat disebut motif … || berjaga-jaga || transaksi || spekulasi || konsumsi || Menurut Keynes.
+quiz: Mencetak uang untuk dibagikan tidak menambah kemakmuran karena … || jumlah barang tidak ikut bertambah || uangnya mudah rusak || orang tidak suka uang || bank akan tutup || Harga naik mengikuti jumlah uang.
+task: Catat uang masuk dan keluar dari dompetmu selama satu minggu, tunai dan digital. Hitung berapa kali uangmu berpindah tangan, lalu kelompokkan alasan memegangnya menurut tiga motif Keynes.
+disc: Zimbabwe pernah menerbitkan uang kertas seratus triliun dolar. Apa yang terjadi pada harga dan mengapa negara akhirnya memakai mata uang asing?
+pem: Jika semua murid mendapat nilai 100 tanpa belajar, apakah nilai 100 masih berharga? Apa hubungannya dengan mencetak uang? || Tumpukan uang dan karung beras || sky(#effaf0,#ffffff) + ground(180,#dccfa6) + txt(100,125,"💵💵",44) + txt(300,125,"🌾🌾",44) + txt(100,170,"Rp200 juta",16,#14306e) + txt(300,170,"1.000 karung",16,#14306e) + txt(200,40,"M × V = P × T",24,#0f766e) + txt(200,215,"uang bertambah, barang tetap",14,#c2410c)
+lead: Uang adalah alat tukar. Nilainya bergantung pada barang yang dapat dibeli dengannya.
+sec: Jenis uang beredar || M1 terdiri atas uang kartal dan giro serta simpanan yang mudah dicairkan. M2 menambahkan simpanan berjangka dan surat berharga tertentu. || M2 lebih besar daripada M1
+sec: Permintaan uang || Menurut Keynes, orang memegang uang untuk transaksi, berjaga-jaga, dan spekulasi. || pendapatan dan suku bunga memengaruhinya
+sec: Teori kuantitas uang || Jika kecepatan dan jumlah barang tetap, harga berubah sebanding dengan jumlah uang. || M × V = P × T
+sec: Hubungan dengan inflasi || Jika uang tumbuh 12% dan barang tumbuh 5%, harga cenderung naik sekitar 7%. || pertumbuhan M − pertumbuhan T
+lkpd: Lelang Uang Mainan || 80 menit || Lakukan tiga putaran lelang barang yang sama dengan jumlah uang mainan berbeda. Catat harga jadinya, hitung rata-ratanya, lalu bandingkan dengan ramalan rumus Fisher. ;; Tabel pengamatan: || Harga lelang pada tiga putaran || Putaran;Uang seluruh kelas;Jumlah barang;Harga rata-rata / 1;100;10;… / 2;200;10;… / 3;200;20;…
+proj: Komik Sejarah Uang dan Inflasi || Kelompok (3–4 orang) || Pelajaran apa yang dapat diambil dari negara yang pernah mengalami hiperinflasi? || Komik 8 halaman tentang satu negara, disertai data harga dan solusinya. || Pilih Indonesia 1960-an, Zimbabwe, atau Jerman 1923. ;; Kumpulkan data uang dan harga. ;; Susun cerita dan tokoh rekaan. ;; Gambar komiknya. ;; Pamerkan dan bahas. || “Uang banyak, belum tentu kaya.”
+game: Duel Uang Beredar || 💵 || duel || Adu cepat mengenali jenis uang, motif Keynes, dan menghitung rumus Fisher. || Jenis uang beredar ;; Motif dan kecepatan ;; Rumus Fisher
+g1: Uang kertas dan logam disebut uang … || kartal || giral || kuasi
+g1: Saldo giro di bank disebut uang … || giral || kartal || logam
+g1: Uang beredar dalam arti luas dilambangkan … || M2 || M1 || V
+g1: Kartal 200 dan giral 350. M1-nya … || 550 || 150 || 350
+g1: Deposito berjangka termasuk … || M2 || uang kartal || M1 saja
+g2: Memegang uang untuk belanja harian termasuk motif … || transaksi || spekulasi || berjaga-jaga
+g2: Menyimpan uang menunggu harga saham turun termasuk motif … || spekulasi || transaksi || konsumsi
+g2: Dana darurat termasuk motif … || berjaga-jaga || spekulasi || investasi
+g2: Uang Rp20.000 berpindah 5 kali. Transaksi yang dibiayai … || Rp100.000 || Rp4.000 || Rp25.000
+g2: Suku bunga naik membuat orang memegang uang tunai … || lebih sedikit || lebih banyak || tidak berubah
+g3: M 100, V 4, T 50. P-nya … || 8 || 2 || 200
+g3: M 300, V 2, P 6. T-nya … || 100 || 36 || 900
+g3: M naik 10%, T naik 4%, V tetap. Harga naik sekitar … || 6% || 14% || 40%
+g3: Uang tetap dan barang bertambah membuat harga cenderung … || turun || naik || berlipat
+g3: Lembaga yang mengatur jumlah uang beredar di Indonesia adalah … || Bank Indonesia || OJK || BPS
+info: Uang dan Harga || 💵:M1:kartal dan giral ;; 🏦:M2:ditambah simpanan berjangka ;; 🔄:V:kecepatan berpindah ;; 🧮:Fisher:M × V = P × T || Uang mengikuti barang, bukan sebaliknya
+flow: Meramalkan Tekanan Harga || io:Input: pertumbuhan uang dan barang ;; p:Bandingkan keduanya dalam persen ;; d:Apakah uang tumbuh lebih cepat daripada barang?|Tekanan inflasi rendah ;; p:Hitung selisih pertumbuhannya ;; p:Periksa perubahan kecepatan uang ;; io:Output: perkiraan kenaikan harga
+## 9
+meta: sem=2 | el=3 | emoji=🏦 | model=PBL | mode=read | tp=F.3.3
+title: Kebijakan Moneter
+desc: Mengaitkan inflasi dengan kebijakan moneter Bank Indonesia dan menganalisis dampaknya bagi bank, usaha, dan rumah tangga.
+tt: Masalah kontekstual – cicilan rumah naik
+mt: Mengapa Cicilan Rumah Pak Yamin Naik?
+text: Pak Yamin membaca berita bahwa Bank Indonesia menaikkan suku bunga acuannya. Dua bulan kemudian cicilan rumahnya naik dari Rp2,4 juta menjadi Rp2,6 juta. Apa hubungan keduanya?¶Ketika harga-harga naik terlalu cepat, Bank Indonesia mengurangi uang beredar. Caranya antara lain menaikkan suku bunga acuan atau [[BI-Rate]]. Bank ikut menaikkan bunga simpanan dan pinjaman.¶Orang lebih suka menabung dan menunda berutang. Belanja menurun, sehingga tekanan harga berkurang. Kebijakan mengurangi uang beredar ini disebut kebijakan moneter [[kontraktif]] atau uang ketat.¶Sebaliknya, ketika ekonomi lesu dan banyak orang menganggur, Bank Indonesia menurunkan suku bunga agar usaha mudah meminjam. Kebijakan ini disebut ekspansif atau uang longgar.¶Alat lainnya adalah operasi pasar terbuka, yaitu membeli atau menjual [[surat berharga]], dan giro wajib minimum, yaitu bagian simpanan yang harus disimpan bank di Bank Indonesia.
+focus: Kebijakan moneter = kebijakan bank sentral untuk mengatur uang beredar dan suku bunga ;; Operasi pasar terbuka = jual beli surat berharga oleh bank sentral untuk mengatur uang beredar ;; Giro wajib minimum = persentase simpanan nasabah yang wajib disimpan bank di Bank Indonesia
+fex: BI menaikkan suku bunga saat inflasi tinggi ;; BI menjual surat berharga sehingga uang masyarakat berkurang ;; GWM 9% dari simpanan Rp100 miliar berarti Rp9 miliar disimpan di BI
+quiz: Saat inflasi tinggi, Bank Indonesia sebaiknya … || menaikkan suku bunga acuan || menurunkan suku bunga acuan || membeli surat berharga || menurunkan giro wajib minimum || Uang beredar perlu dikurangi.
+quiz: Menjual surat berharga kepada bank menyebabkan uang beredar … || berkurang || bertambah || tetap || hilang || Uang masyarakat berpindah ke BI.
+quiz: GWM naik dari 6% menjadi 9%. Bank … || memiliki lebih sedikit dana untuk dipinjamkan || memiliki lebih banyak dana untuk dipinjamkan || harus tutup || menurunkan simpanan nasabah || Lebih banyak dana disimpan di BI.
+quiz: Kebijakan moneter ekspansif cocok diterapkan saat … || ekonomi lesu dan pengangguran tinggi || inflasi sangat tinggi || harga sedang melonjak || uang beredar berlebih || Mendorong belanja dan investasi.
+quiz: Suku bunga acuan naik biasanya membuat bunga kredit … || naik || turun || nol || dihapus || Bank menyesuaikan bunganya.
+task: Cari suku bunga acuan BI dan inflasi bulanan selama setahun terakhir. Buat dua grafik garis, lalu jelaskan kapan BI mengubah suku bunga dan apa alasannya menurut siaran pers.
+disc: Menaikkan suku bunga menahan inflasi, tetapi membuat usaha kecil sulit meminjam. Jika kamu gubernur Bank Indonesia, bagaimana kamu menimbangnya?
+pem: Rem dan gas mobil dipakai bergantian. Kapan ekonomi memerlukan rem dan kapan memerlukan gas? || Gedung bank dengan panah suku bunga || sky(#e8f0fb,#ffffff) + ground(180,#cfc7b4) + palace(200,182,.8) + txt(80,120,"⬆️",40) + txt(320,120,"⬇️",40) + txt(80,165,"rem",18,#b91c1c) + txt(320,165,"gas",18,#0f766e) + txt(200,40,"BI-Rate",24,#14306e) + txt(200,215,"menjaga rupiah tetap stabil",14,#14306e)
+lead: Bank sentral memegang rem dan gas peredaran uang. Tujuannya menjaga nilai rupiah.
+sec: Tujuan dan pelaksana || Bank Indonesia menjaga kestabilan rupiah, sistem pembayaran, dan sistem keuangan serta mendukung pertumbuhan ekonomi. || sasaran inflasi ditetapkan pemerintah
+sec: Alat kebijakan || Suku bunga acuan, operasi pasar terbuka, giro wajib minimum, dan imbauan kepada bank. || empat alat utama
+sec: Kontraktif dan ekspansif || Kontraktif mengurangi uang beredar saat inflasi tinggi. Ekspansif menambah uang beredar saat ekonomi lesu. || rem dan gas
+sec: Alur pengaruhnya || Suku bunga acuan memengaruhi bunga bank, lalu belanja dan investasi, dan akhirnya harga. Pengaruhnya memerlukan waktu beberapa bulan. || BI-Rate → bunga bank → belanja → harga
+lkpd: Rapat Dewan Gubernur Mini || 80 menit || Setiap kelompok menjadi dewan gubernur Bank Indonesia. Baca keadaan ekonomi pada tiga skenario, pilih kebijakan, jelaskan alat yang dipakai, dan ramalkan akibatnya bagi peminjam, penabung, dan pengusaha. ;; Tabel data contoh: || Tiga keadaan ekonomi || Skenario;Inflasi (%);Pertumbuhan (%);Pengangguran (%);Kebijakan yang dipilih / 1;9;6;5;… / 2;1,5;1;9;… / 3;3;5;5;…
+proj: Siaran “Rupiah Hari Ini” || Kelompok (3–4 orang) || Bagaimana menjelaskan keputusan Bank Indonesia dengan bahasa yang dipahami pedagang pasar? || Video berita 3 menit dan lembar tanya jawab untuk pedagang. || Baca siaran pers Bank Indonesia terbaru. ;; Tulis ulang dengan bahasa sederhana. ;; Wawancarai pedagang tentang pinjamannya. ;; Rekam siaran. ;; Uji pemahaman tiga penonton. || “Berita besar, bahasa sederhana.”
+game: Roket Bank Sentral || 🏦 || rocket || Luncurkan roket dengan memilih kebijakan, alat, dan akibat yang tepat. || Kontraktif atau ekspansif ;; Alat kebijakan ;; Akibatnya
+g1: Inflasi 12% memerlukan kebijakan … || kontraktif || ekspansif || tanpa kebijakan
+g1: Ekonomi lesu memerlukan kebijakan … || ekspansif || kontraktif || uang ketat
+g1: Kebijakan uang ketat bertujuan uang beredar … || berkurang || bertambah || tetap
+g1: Pelaksana kebijakan moneter di Indonesia adalah … || Bank Indonesia || Kementerian Keuangan || DPR
+g1: Menurunkan suku bunga termasuk kebijakan … || ekspansif || kontraktif || fiskal
+g2: Jual beli surat berharga oleh bank sentral disebut … || operasi pasar terbuka || giro wajib || imbauan moral
+g2: GWM 10% dari simpanan Rp50 miliar adalah … || Rp5 miliar || Rp45 miliar || Rp500 juta
+g2: BI membeli surat berharga membuat uang beredar … || bertambah || berkurang || tetap
+g2: BI meminta bank berhati-hati memberi kredit disebut … || imbauan moral || operasi pasar || pajak
+g2: Menaikkan GWM membuat kredit bank … || berkurang || bertambah || gratis
+g3: Suku bunga naik membuat orang lebih suka … || menabung || berutang || belanja besar
+g3: Suku bunga turun membuat pengusaha lebih berani … || berinvestasi || menutup usaha || menimbun emas
+g3: Bunga kredit naik membuat cicilan berbunga mengambang … || naik || turun || tetap
+g3: Belanja berkurang membuat tekanan harga … || berkurang || bertambah || tetap
+g3: Pengaruh suku bunga terhadap harga biasanya terasa dalam … || beberapa bulan || satu menit || seratus tahun
+info: Kebijakan Moneter || 🛑:Kontraktif:kurangi uang saat inflasi ;; ⛽:Ekspansif:tambah uang saat lesu ;; 📜:Alat:bunga, surat berharga, GWM ;; 🎯:Tujuan:rupiah stabil || Rem dan gas peredaran uang
+flow: Memilih Kebijakan Moneter || io:Input: data inflasi dan pertumbuhan ;; d:Apakah inflasi di atas sasaran?|Pertimbangkan kebijakan ekspansif ;; p:Naikkan bunga acuan atau jual surat berharga ;; p:Pantau kredit, belanja, dan harga ;; p:Sesuaikan setelah beberapa bulan ;; io:Output: inflasi mendekati sasaran
+## 10
+meta: sem=2 | el=3 | emoji=📚 | model=DL | mode=read | tp=F.3.4
+title: APBN dan APBD
+desc: Menjelaskan struktur APBN dan APBD serta menganalisis fungsi alokasi, distribusi, dan stabilisasi dari data anggaran.
+tt: Penemuan – buku kas negara
+mt: Buku Kas Sebuah Negara
+text: Keluarga mencatat uang masuk dan keluar. Negara juga demikian, hanya angkanya sangat besar. Catatan itu disebut Anggaran Pendapatan dan Belanja Negara atau [[APBN]].¶Dalam APBN 2026, pendapatan negara direncanakan Rp3.153,6 triliun dan belanja Rp3.842,7 triliun. Selisihnya Rp689,1 triliun disebut [[defisit]] dan ditutup dengan pembiayaan, terutama utang. Undang-undang membatasi defisit paling besar 3% dari PDB.¶Pendapatan terbesar berasal dari pajak. Belanjanya dipakai untuk pendidikan, bantuan sosial, jalan, pertahanan, dan transfer ke daerah.¶Daerah memiliki catatan sendiri, yaitu APBD. Sumbernya Pendapatan Asli Daerah, dana [[transfer]] dari pusat, dan pendapatan lain yang sah.¶Anggaran memiliki tiga tugas ekonomi. Alokasi menyediakan barang yang diperlukan bersama. Distribusi membagi hasil pembangunan secara adil. Stabilisasi menjaga ekonomi agar tidak terlalu panas atau terlalu lesu.
+focus: APBN = rencana keuangan tahunan pemerintah pusat yang disetujui DPR ;; Defisit anggaran = keadaan ketika belanja lebih besar daripada pendapatan ;; Fungsi distribusi = fungsi anggaran untuk membagi pendapatan dan hasil pembangunan secara lebih adil
+fex: Presiden mengajukan RAPBN setiap Agustus ;; Pendapatan 3.153,6 dan belanja 3.842,7 berarti defisit 689,1 triliun ;; Bantuan sosial untuk keluarga miskin
+quiz: Pendapatan Rp900 miliar dan belanja Rp1.000 miliar menghasilkan … || defisit Rp100 miliar || surplus Rp100 miliar || defisit Rp1.900 miliar || anggaran berimbang || Belanja lebih besar.
+quiz: Membangun jalan dan sekolah termasuk fungsi … || alokasi || distribusi || stabilisasi || pengawasan || Menyediakan barang publik.
+quiz: Bantuan tunai bagi keluarga miskin terutama menjalankan fungsi … || distribusi || alokasi || otorisasi || perencanaan || Mengurangi kesenjangan.
+quiz: APBD Kota Ternate disetujui oleh wali kota bersama … || DPRD kota || DPR RI || Bank Indonesia || BPS || Wakil rakyat di daerah.
+quiz: Batas defisit APBN menurut undang-undang keuangan negara adalah … || 3% dari PDB || 30% dari PDB || 10% dari belanja || tidak ada || Untuk menjaga utang tetap aman.
+task: Unduh ringkasan APBD kota atau provinsimu. Buat diagram pendapatan dan belanjanya, hitung bagian untuk pendidikan dan kesehatan, lalu tulis satu pertanyaan untuk pemerintah daerah.
+disc: Daerah yang sangat bergantung pada dana transfer kesulitan ketika transfer dikurangi. Bagaimana kota kepulauan seperti Ternate menaikkan pendapatan aslinya tanpa membebani warga kecil?
+pem: Jika kamu memegang Rp100 miliar untuk kotamu, berapa yang kamu berikan untuk sekolah, jalan, puskesmas, dan pantai? || Buku besar dengan angka pendapatan dan belanja || sky(#f1f6ff,#ffffff) + ground(180,#d6cbb0) + book(200,140,.8) + txt(65,110,"masuk",18,#0f766e) + txt(335,110,"keluar",18,#b91c1c) + txt(65,135,"3.153,6 T",16,#14306e) + txt(335,135,"3.842,7 T",16,#14306e) + txt(200,40,"APBN 2026",24,#14306e) + txt(200,215,"dari rakyat, untuk rakyat",14,#c2410c)
+lead: Anggaran memperlihatkan apa yang dianggap penting oleh pemerintah. Warga berhak membaca dan mengawasinya.
+sec: Struktur APBN || Pendapatan terdiri atas perpajakan, PNBP, dan hibah. Belanja terdiri atas belanja pemerintah pusat dan transfer ke daerah. Selisihnya ditutup pembiayaan. || pendapatan − belanja = surplus atau defisit
+sec: Struktur APBD || Pendapatan daerah berasal dari PAD, transfer, dan lain-lain yang sah. Belanja daerah meliputi belanja operasi, modal, tak terduga, dan transfer. || PAD: pajak dan retribusi daerah
+sec: Fungsi anggaran || Selain alokasi, distribusi, dan stabilisasi, anggaran berfungsi sebagai otorisasi, perencanaan, dan pengawasan. || enam fungsi
+sec: Penyusunan || Pemerintah menyusun rancangan, DPR membahas dan menyetujui, pemerintah melaksanakan, BPK memeriksa. || RAPBN → APBN → pelaksanaan → pemeriksaan
+lkpd: Menyusun APBD Mini || 80 menit || Setiap kelompok menjadi pemerintah kota dengan pendapatan Rp1.000 miliar. Bagi belanja untuk lima bidang, tentukan fungsi setiap belanja, dan pertahankan pilihanmu di depan “DPRD” kelas. ;; Tabel isian: || Rancangan belanja kota || Bidang;Anggaran (miliar Rp);Persen;Fungsi utama;Alasan / Pendidikan;…;…;…;… / Kesehatan;…;…;…;… / Jalan dan pelabuhan;…;…;…;… / Bantuan sosial;…;…;…;… / Dana darurat;…;…;…;…
+proj: Warga Membaca Anggaran || Kelompok (4–5 orang) || Bagaimana membuat APBD mudah dipahami oleh warga dan adik kelas? || Poster besar atau situs sederhana berisi APBD dalam gambar dan 5 fakta penting. || Unduh dokumen APBD resmi. ;; Pilih angka yang paling berarti. ;; Ubah menjadi gambar per orang atau per Rp100.000. ;; Uji kepada tiga warga. ;; Pamerkan di sekolah. || “Uang kita, awasi bersama.”
+game: Duel Anggaran || 📚 || duel || Adu cepat mengenali pos anggaran, menghitung defisit, dan menentukan fungsinya. || Pos pendapatan dan belanja ;; Defisit dan surplus ;; Fungsi anggaran
+g1: Sumber terbesar pendapatan APBN adalah … || pajak || hibah || laba koperasi
+g1: PNBP adalah penerimaan negara … || bukan pajak || dari pajak rumah || dari utang
+g1: Pajak hotel dan restoran menjadi sumber … || PAD || PNBP || hibah
+g1: Dana dari pusat untuk daerah disebut … || transfer ke daerah || retribusi || dividen
+g1: Lembaga yang memeriksa keuangan negara adalah … || BPK || BMKG || KPU
+g2: Pendapatan 500, belanja 450. Anggarannya … || surplus 50 || defisit 50 || berimbang
+g2: Pendapatan 800, belanja 1.000. Defisitnya … || 200 || 1.800 || 20
+g2: Defisit 60 dan PDB 3.000. Persentasenya … || 2% || 20% || 5%
+g2: Defisit biasanya ditutup dengan … || pembiayaan atau utang || mencetak gelar || menutup sekolah
+g2: Belanja pendidikan 200 dari total 1.000. Bagiannya … || 20% || 5% || 2%
+g3: Subsidi listrik bagi keluarga miskin termasuk fungsi … || distribusi || alokasi || otorisasi
+g3: Menambah belanja saat ekonomi lesu termasuk fungsi … || stabilisasi || distribusi || pengawasan
+g3: Membangun puskesmas termasuk fungsi … || alokasi || stabilisasi || otorisasi
+g3: Anggaran menjadi dasar melaksanakan belanja disebut fungsi … || otorisasi || distribusi || alokasi
+g3: Anggaran dipakai menilai kerja pemerintah disebut fungsi … || pengawasan || distribusi || stabilisasi
+info: APBN dan APBD || 💰:Pendapatan:pajak, PNBP, hibah ;; 🏗️:Belanja:pusat dan transfer daerah ;; ⚖️:Defisit:belanja melebihi pendapatan ;; 🎯:Fungsi:alokasi, distribusi, stabilisasi || Anggaran adalah pilihan bersama
+flow: Membaca Dokumen Anggaran || io:Input: ringkasan APBN atau APBD ;; p:Jumlahkan pendapatan dan belanja ;; d:Apakah belanja lebih besar?|Catat surplus dan rencana pemakaiannya ;; p:Cari sumber pembiayaan defisit ;; p:Hitung bagian setiap bidang dan fungsinya ;; io:Output: kesimpulan tentang anggaran
+## 11
+meta: sem=2 | el=3 | emoji=🧾 | model=PBL | mode=read | tp=F.3.5
+title: Perpajakan
+desc: Menjelaskan fungsi dan jenis pajak serta menghitung PPh, PPN, dan PBB sederhana sebagai sumber penerimaan negara.
+tt: Masalah kontekstual – slip gaji pertama
+mt: Slip Gaji Pertama Fahri
+text: Fahri baru bekerja di perusahaan pelayaran. Gajinya Rp7 juta sebulan. Pada slip gajinya tertulis potongan PPh 21. “Untuk apa ini?” tanyanya.¶Pajak adalah iuran [[wajib]] kepada negara berdasarkan undang-undang. Pembayarnya tidak menerima balasan langsung, tetapi memakai jalan, sekolah, dan rumah sakit yang dibiayai pajak.¶Tidak semua penghasilan dikenai pajak. Negara menetapkan Penghasilan Tidak Kena Pajak atau [[PTKP]]. Untuk orang lajang tanpa tanggungan, PTKP-nya Rp54 juta setahun.¶Penghasilan neto Fahri setahun Rp80 juta. Penghasilan kena pajaknya 80 − 54 = Rp26 juta. Lapisan pertama sampai Rp60 juta dikenai tarif 5%. Jadi pajaknya 5% × Rp26 juta = [[Rp1.300.000]] setahun.¶Fahri juga membayar pajak lain tanpa sadar. Saat membeli sepatu, harganya sudah termasuk Pajak Pertambahan Nilai. Pajak itu dipungut penjual lalu disetorkan ke negara.
+focus: Pajak = iuran wajib kepada negara berdasarkan undang-undang tanpa balasan langsung ;; PTKP = batas penghasilan setahun yang tidak dikenai pajak penghasilan ;; Pajak langsung = pajak yang ditanggung sendiri oleh wajib pajak dan tidak dapat dialihkan
+fex: Pajak membiayai jalan, sekolah, dan rumah sakit ;; Penghasilan neto Rp50 juta setahun tidak dikenai PPh karena di bawah PTKP ;; PPh ditanggung sendiri, PPN dialihkan kepada pembeli
+quiz: Penghasilan neto Rp74 juta setahun, PTKP Rp54 juta, tarif 5%. Pajaknya … || Rp1.000.000 || Rp3.700.000 || Rp2.700.000 || Rp20.000.000 || 5% × 20 juta.
+quiz: Pajak yang bebannya dapat dialihkan kepada pembeli adalah … || PPN || PPh || PBB || pajak warisan || PPN adalah pajak tidak langsung.
+quiz: Perbedaan pajak dan retribusi adalah … || retribusi memberikan balasan langsung || pajak bersifat sukarela || retribusi dipungut semua negara asing || pajak hanya untuk daerah || Contohnya karcis parkir dan pasar.
+quiz: Cukai rokok yang tinggi bertujuan mengurangi perokok. Ini fungsi … || mengatur || anggaran || stabilitas harga beras || pemerataan daerah || Fungsi regulerend.
+quiz: Tarif PPh yang naik mengikuti penghasilan disebut tarif … || progresif || proporsional || degresif || tetap || Yang mampu membayar lebih besar.
+task: Kumpulkan lima struk belanja atau tagihan di rumah. Tandai pajak yang tercantum, hitung persentasenya, lalu tulis ke mana uang pajak itu disetorkan.
+disc: Usaha kecil dengan omzet sampai Rp500 juta setahun bagi orang pribadi tidak dikenai PPh final. Apakah kebijakan ini adil bagi karyawan yang dipotong pajak setiap bulan?
+pem: Jika besok semua pajak dihapus, uang di dompetmu bertambah. Apa yang akan hilang dari kotamu sebulan kemudian? || Karyawan membaca slip gaji di dekat jalan dan sekolah || sky(#eef7ff,#ffffff) + ground(180,#d3ccb8) + person(90,182,.9,#2563c9) + house(290,182,.9) + txt(150,120,"🧾",44) + txt(290,90,"sekolah",15,#14306e) + txt(200,40,"PKP = neto − PTKP",22,#14306e) + txt(200,215,"dari pajak menjadi layanan",14,#0f766e)
+lead: Pajak adalah cara warga membiayai kebutuhan bersama. Memahaminya membuat kita taat dan berani mengawasi.
+sec: Fungsi pajak || Pajak mengisi kas negara (anggaran), mengatur perilaku, meratakan pendapatan, dan menjaga stabilitas. || cukai rokok, PPnBM
+sec: Jenis pajak || Menurut pemungutnya ada pajak pusat dan daerah. Menurut bebannya ada pajak langsung dan tidak langsung. || pusat: PPh, PPN; daerah: kendaraan, hotel, PBB kota
+sec: Menghitung PPh orang pribadi || Kurangkan PTKP dari penghasilan neto, lalu kenakan tarif berlapis 5%, 15%, 25%, 30%, dan 35%. || lapisan 1 sampai Rp60 juta, lapisan 2 sampai Rp250 juta
+sec: PPN dan PBB || Beban PPN barang umum 11% dari harga jual pada 2026. PBB dihitung dari nilai jual tanah dan bangunan setelah dikurangi batas tidak kena pajak. || PPN sepatu Rp200.000 = Rp22.000
+lkpd: Menghitung Pajak Lima Warga || 80 menit || Hitung penghasilan kena pajak dan PPh setahun lima warga contoh. Pakai PTKP lajang Rp54 juta, tambahan Rp4,5 juta untuk kawin, dan Rp4,5 juta untuk setiap tanggungan (paling banyak tiga). ;; Tabel data contoh: || Penghasilan neto lima warga || Warga;Status;Penghasilan neto setahun (Rp);PTKP (Rp);PKP (Rp);PPh (Rp) / A;lajang;50.000.000;…;…;… / B;lajang;90.000.000;…;…;… / C;kawin, 1 anak;100.000.000;…;…;… / D;kawin, 2 anak;150.000.000;…;…;… / E;lajang;204.000.000;…;…;…
+proj: Relawan Pajak Remaja || Kelompok (3–4 orang) || Bagaimana mengajak pedagang dan keluarga memahami pajak yang mereka bayar? || Video pendek, kalkulator pajak sederhana di lembar kerja, dan catatan penyuluhan. || Pelajari aturan dari situs resmi DJP. ;; Buat kalkulator PPh dan PPN. ;; Susun video tanya jawab. ;; Lakukan penyuluhan kecil. ;; Catat pertanyaan yang belum terjawab. || “Taat bayar, berani mengawasi.”
+game: Roket Pajak || 🧾 || rocket || Luncurkan roket dengan mengenali jenis pajak, fungsinya, dan menghitungnya. || Jenis pajak ;; Fungsi pajak ;; Hitungan pajak
+g1: PPh dipungut oleh … || pemerintah pusat || kelurahan || sekolah
+g1: Pajak kendaraan bermotor dipungut oleh … || provinsi || PBB dunia || bank
+g1: PPN termasuk pajak … || tidak langsung || langsung || daerah
+g1: Karcis masuk pasar termasuk … || retribusi || pajak langsung || cukai
+g1: Nomor identitas wajib pajak disebut … || NPWP || QRIS || OTP
+g2: Pajak membiayai APBN disebut fungsi … || anggaran || mengatur || pengawasan
+g2: Pajak barang mewah yang tinggi menjalankan fungsi … || mengatur dan pemerataan || retribusi || transfer
+g2: Tarif progresif membantu … || pemerataan || inflasi || impor
+g2: Pengurangan pajak saat ekonomi lesu menjalankan fungsi … || stabilitas || retribusi || otorisasi
+g2: Asas “yang mampu membayar lebih besar” disebut asas … || keadilan || kecepatan || kerahasiaan
+g3: PKP Rp40 juta, tarif 5%. Pajaknya … || Rp2 juta || Rp200 ribu || Rp20 juta
+g3: PKP Rp100 juta: 5% × 60 juta + 15% × 40 juta = … || Rp9 juta || Rp15 juta || Rp5 juta
+g3: Neto Rp54 juta, lajang. PPh-nya … || nol || Rp2,7 juta || Rp5,4 juta
+g3: Harga Rp300.000 dengan PPN 11%. PPN-nya … || Rp33.000 || Rp3.300 || Rp30.000
+g3: PTKP kawin dengan 2 anak adalah … || Rp67,5 juta || Rp54 juta || Rp63 juta
+info: Pajak || 🏛️:Pusat:PPh dan PPN ;; 🏙️:Daerah:kendaraan, hotel, PBB kota ;; 🧮:PPh:5% dari lapisan pertama ;; 🛣️:Manfaat:jalan, sekolah, kesehatan || Wajib, adil, dan diawasi
+flow: Menghitung PPh Orang Pribadi || io:Input: penghasilan neto dan status keluarga ;; p:Tentukan PTKP ;; d:Apakah neto lebih besar daripada PTKP?|Tidak ada PPh yang terutang ;; p:Hitung PKP = neto − PTKP ;; p:Kenakan tarif berlapis ;; io:Output: PPh setahun
+## 12
+meta: sem=2 | el=3 | emoji=🛠️ | model=PjBL | mode=project | tp=F.3.6
+title: Kebijakan Fiskal
+desc: Mengevaluasi efektivitas kebijakan fiskal dalam mengatasi inflasi, pengangguran, dan kesenjangan dengan data dan kasus.
+tt: Proyek – merancang paket kebijakan
+mt: Diskon Tiket Kapal untuk Menolong Ekonomi
+text: Menjelang libur panjang, pemerintah memberi diskon tiket kapal dan kereta. Uangnya berasal dari APBN. Mengapa pemerintah mau membayar sebagian tiket kita?¶Jawabannya kebijakan [[fiskal]], yaitu cara pemerintah memakai pajak dan belanja negara untuk memengaruhi ekonomi.¶Saat ekonomi lesu, pemerintah menambah belanja atau menurunkan pajak. Orang memiliki lebih banyak uang untuk dibelanjakan. Pabrik dan hotel kembali memerlukan pekerja. Ini disebut kebijakan fiskal [[ekspansif]].¶Belanja Rp1 miliar dapat menambah pendapatan lebih dari Rp1 miliar karena uangnya berputar. Efek ini disebut efek pengganda. Jika orang membelanjakan 80% dari setiap tambahan pendapatan, penggandanya 1/(1 − 0,8) = [[5]].¶Kebijakan tidak selalu berhasil. Bantuan dapat salah sasaran, proyek dapat terlambat, dan utang bertambah. Karena itu setiap kebijakan perlu dievaluasi dengan data.
+focus: Kebijakan fiskal = kebijakan pemerintah mengatur pendapatan dan belanja negara untuk memengaruhi ekonomi ;; Efek pengganda = tambahan pendapatan yang lebih besar daripada tambahan belanja karena uang berputar ;; Subsidi = bantuan pemerintah agar harga barang atau jasa lebih murah bagi masyarakat
+fex: Menurunkan pajak saat ekonomi lesu ;; Belanja 100 dengan pengganda 5 menambah pendapatan 500 ;; Diskon tiket kapal saat libur panjang
+quiz: Kebijakan fiskal saat ekonomi lesu adalah … || menambah belanja atau menurunkan pajak || mengurangi belanja dan menaikkan pajak || menaikkan BI-Rate || menjual surat berharga BI || Itulah kebijakan ekspansif.
+quiz: MPC 0,75. Angka penggandanya … || 4 || 0,75 || 25 || 1,33 || 1/(1 − 0,75).
+quiz: Belanja pemerintah naik Rp20 miliar dengan pengganda 4. Pendapatan bertambah sampai … || Rp80 miliar || Rp5 miliar || Rp24 miliar || Rp20 miliar || 20 × 4.
+quiz: Pelaksana kebijakan fiskal adalah … || pemerintah melalui Kementerian Keuangan || Bank Indonesia || BPS || OJK || Kebijakan moneter dilakukan BI.
+quiz: Risiko kebijakan fiskal ekspansif yang berlebihan adalah … || utang dan inflasi bertambah || pajak hilang selamanya || uang tidak beredar || ekspor dilarang || Defisit membesar.
+task: Pilih satu program pemerintah, misalnya bantuan sosial atau subsidi. Cari tujuan, anggaran, dan jumlah penerimanya dari sumber resmi, lalu nilai keberhasilannya dengan dua ukuran.
+disc: Subsidi bahan bakar dinikmati juga oleh pemilik mobil. Apakah sebaiknya diganti bantuan langsung untuk keluarga miskin? Susun argumen untuk kedua pilihan.
+pem: Pemerintah memiliki uang tambahan Rp10 triliun. Lebih baik dibagikan tunai atau dipakai membangun pelabuhan? Siapa yang merasakan manfaatnya lebih dulu? || Pelabuhan dengan kapal dan poster diskon tiket || sky(#e4f3ff,#ffffff) + sea(165,#3a9ac9,#12608f) + ground(195,#cdbf9d) + boat(280,172,1) + person(90,196,.8,#0f766e) + txt(190,110,"🎫",46) + txt(190,148,"diskon tiket",15,#b91c1c) + txt(200,40,"1/(1 − MPC)",22,#14306e) + txt(200,218,"belanja negara menggerakkan ekonomi",13,#14306e)
+lead: Pemerintah dapat menginjak gas atau rem ekonomi dengan pajak dan belanja. Hasilnya harus diperiksa dengan data.
+sec: Ekspansif dan kontraktif || Ekspansif menambah belanja atau menurunkan pajak saat lesu. Kontraktif mengurangi belanja atau menaikkan pajak saat inflasi tinggi. || G naik atau T turun
+sec: Efek pengganda || Tambahan belanja menjadi pendapatan orang lain yang kemudian dibelanjakan lagi. || k = 1/(1 − MPC)
+sec: Bauran dengan kebijakan moneter || Kebijakan fiskal dan moneter sebaiknya searah. Jika satu menginjak gas dan yang lain rem, hasilnya lemah. || Kementerian Keuangan dan BI berkoordinasi
+sec: Menilai efektivitas || Periksa ketepatan sasaran, ketepatan waktu, biaya, dan dampak pada pengangguran, inflasi, serta kesenjangan. || tepat sasaran, tepat waktu, terukur
+lkpd: Menilai Tiga Kebijakan || 80 menit || Bandingkan tiga kebijakan contoh untuk mengatasi ekonomi lesu. Hitung dampak dengan angka pengganda, nilai ketepatan sasarannya, lalu pilih satu dan jelaskan alasannya. ;; Tabel data contoh: || Pilihan kebijakan dengan biaya Rp100 miliar || Kebijakan;Bagian yang sampai ke sasaran (%);Angka pengganda;Mulai terasa;Tambahan pendapatan (miliar Rp) / Bantuan tunai;90;2,0;1 bulan;… / Diskon tiket;60;2,5;1 bulan;… / Pembangunan pelabuhan;95;3,0;18 bulan;…
+proj: Paket Kebijakan untuk Kotaku || Kelompok (4–5 orang) || Kebijakan fiskal apa yang paling tepat untuk satu masalah ekonomi di kota kita? || Naskah kebijakan 4 halaman, hitungan biaya dan dampak, serta simulasi rapat dengan “DPRD”. || Pilih satu masalah dan kumpulkan datanya. ;; Rancang dua pilihan kebijakan. ;; Hitung biaya, sasaran, dan dampaknya. ;; Pilih satu dan susun naskahnya. ;; Pertahankan dalam simulasi rapat. || “Berbasis data, berpihak pada warga.”
+game: Duel Fiskal || 🛠️ || duel || Adu cepat memilih kebijakan, menghitung pengganda, dan menilai efektivitasnya. || Ekspansif atau kontraktif ;; Efek pengganda ;; Evaluasi kebijakan
+g1: Menaikkan pajak saat inflasi tinggi termasuk kebijakan … || kontraktif || ekspansif || moneter
+g1: Menambah bantuan sosial saat lesu termasuk kebijakan … || ekspansif || kontraktif || moneter
+g1: Mengurangi belanja negara membuat permintaan … || turun || naik || tetap
+g1: Kebijakan fiskal memakai alat … || pajak dan belanja || suku bunga || giro wajib minimum
+g1: Diskon pajak pembelian rumah bertujuan … || mendorong pembangunan rumah || mengurangi rumah || menaikkan bunga
+g2: MPC 0,8. Penggandanya … || 5 || 0,8 || 8
+g2: MPC 0,5. Penggandanya … || 2 || 5 || 0,5
+g2: Pengganda 3, belanja Rp10 miliar. Dampaknya … || Rp30 miliar || Rp13 miliar || Rp3 miliar
+g2: Makin besar MPC, pengganda makin … || besar || kecil || tetap
+g2: Belanja barang impor membuat efek pengganda di dalam negeri … || mengecil || membesar || tetap
+g3: Bantuan diterima 80 dari 100 orang yang berhak. Ketepatannya … || 80% || 20% || 125%
+g3: Proyek yang selesai terlambat dua tahun gagal dalam hal … || ketepatan waktu || ketepatan nama || bentuk
+g3: Subsidi yang dinikmati orang kaya disebut … || salah sasaran || tepat guna || efisien
+g3: Ukuran keberhasilan program padat karya adalah … || jumlah pekerja yang terserap || jumlah spanduk || panjang pidato
+g3: Data evaluasi yang baik berasal dari … || sumber resmi yang dapat diperiksa || kabar berantai || tebakan
+info: Kebijakan Fiskal || ⛽:Ekspansif:belanja naik, pajak turun ;; 🛑:Kontraktif:belanja turun, pajak naik ;; 🔁:Pengganda:1/(1 − MPC) ;; 🔍:Evaluasi:sasaran, waktu, dampak || Belanja negara harus terukur hasilnya
+flow: Merancang Kebijakan Fiskal || io:Input: masalah ekonomi dan datanya ;; d:Apakah ekonomi sedang lesu?|Rancang kebijakan kontraktif jika inflasi tinggi ;; p:Pilih alat: belanja, pajak, atau subsidi ;; p:Hitung biaya dan efek penggandanya ;; p:Tentukan ukuran keberhasilan ;; io:Output: naskah kebijakan yang dapat dievaluasi
