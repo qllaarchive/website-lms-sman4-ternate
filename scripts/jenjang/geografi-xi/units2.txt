@@ -1,0 +1,252 @@
+## 7
+meta: sem=2 | el=3 | emoji=🌡️ | model=PBL | mode=read | tp=F.3.1
+title: Perubahan Iklim: Penyebab dan Dampak
+desc: Mendeskripsikan penyebab perubahan iklim dan dampaknya bagi alam serta kehidupan manusia.
+tt: Kasus – kalender nelayan yang meleset
+mt: Musim yang Tidak Lagi Tepat Janji
+text: Kakek Idris hafal kapan ombak tenang dan cakalang datang. Sepuluh tahun terakhir hafalannya sering meleset. Angin barat datang terlambat, hujan turun pada bulan kering, dan air pasang masuk ke dapurnya.¶Cuaca berubah setiap hari. [[Iklim]] adalah rata-rata cuaca dalam waktu panjang, umumnya 30 tahun, pada wilayah yang luas. Perubahan iklim berarti pola jangka panjang itu bergeser.¶Matahari menghangatkan bumi. Sebagian panasnya ditahan [[gas rumah kaca]] seperti karbon dioksida, metana, dan dinitrogen oksida. Tanpa gas itu bumi membeku. Akan tetapi, jumlahnya kini terlalu banyak.¶Organisasi Meteorologi Dunia mencatat kadar karbon dioksida mencapai 426,8 ppm pada tahun 2025, atau 153 persen dari masa sebelum industri. Suhu bumi tahun itu sekitar 1,43 °C lebih hangat daripada rata-rata 1850–1900.¶Penyebab utamanya pembakaran batu bara, minyak, dan gas, penebangan hutan, serta sampah dan peternakan. Dampaknya terasa di sini: laut naik, karang memutih, dan musim tanam bergeser. [[Pemutihan karang]] membuat ikan kehilangan rumahnya.
+focus: Perubahan iklim = pergeseran pola cuaca jangka panjang pada wilayah yang luas ;; Gas rumah kaca = gas di atmosfer yang menahan panas bumi ;; Emisi = pelepasan gas atau zat ke udara
+fex: Awal musim hujan bergeser selama puluhan tahun ;; Karbon dioksida, metana, dan dinitrogen oksida ;; Asap pembangkit listrik batu bara
+quiz: Perbedaan cuaca dan iklim terletak pada … || lama waktu dan luas wilayahnya || warna awannya || jumlah penduduknya || nama anginnya || Iklim dihitung dalam jangka panjang.
+quiz: Kadar karbon dioksida dunia pada tahun 2025 menurut WMO adalah … || 426,8 ppm || 153 ppm || 1,43 ppm || 1.850 ppm || Setara 153% dari masa sebelum industri.
+quiz: Penyebab utama kenaikan gas rumah kaca sejak masa industri adalah … || pembakaran bahan bakar fosil || letusan kapal || pasang surut || perputaran bumi || Batu bara, minyak, dan gas.
+quiz: Karang memutih terutama karena … || suhu laut terlalu hangat || ikan terlalu banyak || pasir terlalu putih || bulan purnama || Karang kehilangan alga yang memberinya makanan.
+quiz: Gas metana banyak dihasilkan oleh … || sampah busuk dan ternak || pohon bakau || panel surya || garam laut || Penguraian tanpa oksigen menghasilkan metana.
+task: Tanyakan kepada nelayan atau petani tua: apa yang berubah dari musim dibanding 20 tahun lalu? Tulis tiga perubahan.
+disc: Satu hari yang sangat dingin apakah membuktikan bahwa pemanasan global tidak terjadi? Jelaskan dengan beda cuaca dan iklim.
+pem: Kalender musim kakekmu dahulu selalu tepat. Mengapa sekarang ombak dan hujan sering datang salah waktu? || Rumah pesisir saat air pasang masuk || sky(#ffe9d6,#fff8ef) + sun(60,75,18) + sea(158,#6fb9dc,#2f7fb0) + house(95,168,.9,#fdf3dc,#c0392b) + boat(240,180,1) + person(330,190,.85,#7c3aed) + txt(200,40,"musim yang meleset",20,#14306e) + txt(195,95,"426,8 ppm",18,#b91c1c) + txt(200,217,"udara · laut · musim",14,#ffffff)
+lead: Iklim berubah perlahan, tetapi dampaknya sudah sampai di dapur dan jaring kita.
+sec: Cuaca dan iklim || Cuaca adalah keadaan sesaat. Iklim adalah pola jangka panjang yang dihitung dari data puluhan tahun. || hari ini ≠ 30 tahun
+sec: Efek rumah kaca || Gas rumah kaca menahan panas. Tambahan gas dari kegiatan manusia memperkuat pemanasan. || CO₂, CH₄, N₂O
+sec: Penyebab || Bahan bakar fosil, penebangan hutan, industri, peternakan, dan sampah. Letusan gunung dan matahari berpengaruh lebih kecil. || 2025: 426,8 ppm (WMO)
+sec: Dampak || Laut naik, cuaca ekstrem, karang memutih, gagal panen, dan penyakit. Pulau kecil paling rentan. || siapa yang paling terdampak?
+lkpd: Membaca Jejak Pemanasan || 80 menit || Gunakan data suhu dan kadar karbon dioksida. Gambar grafiknya, jelaskan hubungannya, lalu telusuri dampaknya bagi satu kelompok warga. ;; Tabel jejak: || Data dan dampak || Tahun;CO₂ (ppm);Kenaikan suhu (°C);Dampak yang kamu temukan / 1960;317;0,3;… / 1990;354;0,7;… / 2010;390;1,0;… / 2025;427;1,4;…
+proj: Suara Musim || Kelompok (3–4 orang) || Bagaimana perubahan musim dirasakan warga pesisir dan petani di sekitar kita? || Rekaman atau buku cerita berisi lima kesaksian yang dicocokkan dengan data curah hujan. || Wawancarai lima warga dengan izin. ;; Catat perubahan yang mereka rasakan. ;; Cari data hujan dari BMKG. ;; Cocokkan cerita dengan data. ;; Sajikan persamaan dan perbedaannya. || “Dengar musim lewat orang yang hidup bersamanya.”
+game: Roket Iklim || 🌡️ || rocket || Luncurkan roket pengamat iklim dengan memahami sebab dan dampaknya. || Cuaca dan iklim ;; Gas rumah kaca ;; Dampak
+g1: “Besok hujan di Ternate” adalah keterangan tentang … || cuaca || iklim || litosfer
+g1: Data iklim umumnya dihitung selama … || 30 tahun || 3 hari || 1 minggu
+g1: Badan yang mengamati cuaca di Indonesia adalah … || BMKG || BPS || BNN
+g1: Iklim Indonesia termasuk iklim … || tropis || kutub || sedang
+g1: Musim di Indonesia dipengaruhi angin … || muson || kutub || gunung
+g2: Gas yang keluar dari knalpot dan memanaskan bumi adalah … || karbon dioksida || helium || argon
+g2: Gas dari sampah busuk adalah … || metana || oksigen || neon
+g2: Menebang hutan menambah CO₂ karena … || penyerapnya berkurang || hujan bertambah || tanah dingin
+g2: Fungsi alami efek rumah kaca adalah … || menjaga bumi tetap hangat || membekukan laut || membuat gempa
+g2: Bahan bakar fosil adalah … || batu bara dan minyak || angin dan air || matahari
+g3: Air laut naik karena es mencair dan air laut … || memuai || membeku || menguap habis
+g3: Kelompok yang paling terdampak kenaikan laut adalah warga … || pulau kecil || puncak gunung || gurun
+g3: Karang yang memutih membuat ikan … || kehilangan rumah || makin banyak || berubah warna
+g3: Musim tanam yang bergeser dapat menyebabkan … || gagal panen || panen dua kali lipat || gempa
+g3: Hujan yang sangat lebat dalam waktu singkat dapat menyebabkan … || banjir dan longsor || gerhana || kekeringan
+info: Perubahan Iklim || 🏭:Emisi:gas dari kegiatan manusia ;; 🌍:Menahan panas:bumi menghangat ;; 🌊:Dampak:laut, karang, musim ;; 🏝️:Rentan:pulau kecil lebih dulu || Polanya yang berubah
+flow: Menelusuri Dampak Iklim || io:Input: satu perubahan yang dirasakan ;; p:Cocokkan dengan data jangka panjang ;; p:Hubungkan dengan suhu, laut, atau hujan ;; d:Apakah polanya terjadi puluhan tahun?|Catat sebagai cuaca, bukan iklim ;; p:Tentukan siapa yang terdampak ;; io:Output: penjelasan dampak iklim
+## 8
+meta: sem=2 | el=3 | emoji=🌱 | model=PBL | mode=read | tp=F.3.2
+title: Mitigasi Dampak Perubahan Iklim
+desc: Merancang solusi sederhana untuk mengurangi penyebab dan menyesuaikan diri dengan dampak perubahan iklim.
+tt: Kasus – sekolah yang menghitung emisinya
+mt: Jejak Karbon Kelas XI
+text: Kelas XI menghitung pemakaian listrik sekolah: 2.000 kWh sebulan. Dengan faktor 0,8 kilogram karbon dioksida untuk setiap kWh, emisinya 1.600 kilogram. Angka itu membuat mereka diam sejenak.¶Ada dua jenis tindakan. [[Mitigasi]] mengurangi penyebabnya: menghemat listrik, memakai energi bersih, menanam bakau, dan mengurangi sampah. [[Adaptasi]] menyesuaikan diri dengan dampaknya: rumah panggung, kalender tanam baru, dan penampungan air hujan.¶Lewat Persetujuan Paris tahun 2015, negara-negara berjanji menahan kenaikan suhu jauh di bawah 2 °C dan berusaha membatasinya 1,5 °C. Setiap negara menyusun target sendiri.¶Kelas itu memilih tiga tindakan: mematikan pendingin ruangan satu jam lebih awal, mengompos sampah kantin, dan mengganti 40 lampu. Dalam tiga bulan listriknya turun menjadi 1.500 kWh.¶Mereka juga menanam 200 bibit bakau bersama warga. Hutan bakau menyimpan banyak karbon, disebut [[karbon biru]], sekaligus menahan ombak. Satu tindakan dapat menjadi mitigasi dan adaptasi.
+focus: Mitigasi perubahan iklim = tindakan mengurangi sumber gas rumah kaca atau menambah penyerapnya ;; Adaptasi perubahan iklim = tindakan menyesuaikan diri dengan dampak perubahan iklim ;; Jejak karbon = jumlah emisi gas rumah kaca dari kegiatan seseorang atau kelompok
+fex: Mengganti lampu boros dengan lampu hemat energi ;; Membangun penampungan air hujan di pulau kecil ;; 2.000 kWh × 0,8 = 1.600 kg CO₂ sebulan
+quiz: Listrik sekolah turun dari 2.000 menjadi 1.500 kWh. Emisi yang berkurang dengan faktor 0,8 adalah … || 400 kg || 500 kg || 1.200 kg || 1.600 kg || 500 × 0,8.
+quiz: Memindahkan jadwal tanam sesuai musim baru termasuk … || adaptasi || mitigasi || emisi || pencemaran || Menyesuaikan diri dengan dampak.
+quiz: Memasang panel surya termasuk … || mitigasi || adaptasi || eksploitasi || erosi || Mengurangi pembakaran bahan bakar fosil.
+quiz: Karbon biru disimpan oleh … || bakau dan padang lamun || awan || pasir gurun || es batu || Ekosistem pesisir menyimpan karbon.
+quiz: Persetujuan Paris berusaha membatasi kenaikan suhu sampai … || 1,5 °C || 15 °C || 5 °C || 0 °C || Target utamanya jauh di bawah 2 °C.
+task: Catat lama pemakaian lampu, kipas, dan televisi di rumahmu sehari. Hitung listriknya, lalu kalikan 0,8.
+disc: Negara kaya mengeluarkan emisi jauh lebih banyak daripada pulau kecil. Siapa yang seharusnya membayar perlindungan pulau kecil?
+pem: Sekolahmu mungkin melepas lebih dari satu ton karbon dioksida sebulan. Dari mana saja asalnya? || Sekolah dengan panel surya dan bibit bakau || sky(#e6faee,#ffffff) + sun(60,85,18) + ground(172,#9fc98a) + txt(205,140,"🏫",74) + person(90,194,.85,#0f766e) + person(330,194,.85,#2563c9) + txt(130,175,"🌱",30) + txt(200,40,"2.000 → 1.500 kWh",20,#14306e) + txt(200,218,"kurangi · serap · sesuaikan",14,#14532d)
+lead: Kurangi penyebabnya dan siapkan diri menghadapi dampaknya. Keduanya harus berjalan bersama.
+sec: Mitigasi dan adaptasi || Mitigasi menyasar penyebab. Adaptasi menyasar dampak. Beberapa tindakan melakukan keduanya. || bakau: menyerap dan melindungi
+sec: Menghitung jejak karbon || Pemakaian energi dikalikan faktor emisi. Angkanya membantu memilih tindakan. || 2.000 × 0,8 = 1.600 kg
+sec: Solusi menurut tempat || Rumah, sekolah, kampung pesisir, dan kota memerlukan solusi berbeda. || mulai dari emisi terbesar
+sec: Kebijakan dan keadilan || Persetujuan Paris, energi terbarukan, dan bantuan bagi daerah rentan memerlukan kerja sama. || yang rentan didahulukan
+lkpd: Audit Karbon Sekolah || 80 menit || Hitung emisi dari listrik, kendaraan, dan sampah. Pilih tiga tindakan yang paling besar pengaruhnya dan paling mungkin dilakukan. ;; Tabel audit: || Jejak karbon sekolah || Sumber;Pemakaian sebulan;Faktor emisi;Emisi (kg CO₂);Tindakan / Listrik (kWh);…;0,8;…;… / Bensin (liter);…;2,3;…;… / Sampah sisa makanan (kg);…;0,5;…;… / Jumlah;…;–;…;…
+proj: Sekolah Rendah Karbon || Kelompok (4–5 orang) || Tindakan apa yang paling menurunkan emisi sekolah kita dalam sebulan? || Papan data mingguan dan laporan penurunan emisi dari satu tindakan yang diuji. || Hitung emisi awal. ;; Pilih satu tindakan. ;; Ajak warga sekolah menjalankannya. ;; Catat datanya setiap minggu. ;; Hitung penurunannya dan usulkan aturan tetap. || “Ukur, kurangi, ulangi.”
+game: Duel Aksi Iklim || 🌱 || duel || Menangkan duel dengan membedakan mitigasi, adaptasi, dan menghitung emisi. || Mitigasi atau adaptasi ;; Hitung emisi ;; Solusi yang tepat
+g1: Naik sepeda ke sekolah termasuk … || mitigasi || adaptasi || pencemaran
+g1: Membuat rumah panggung di pesisir termasuk … || adaptasi || mitigasi || emisi
+g1: Menampung air hujan termasuk … || adaptasi || mitigasi || deforestasi
+g1: Menghentikan pembakaran hutan termasuk … || mitigasi || adaptasi || abrasi
+g1: Menanam bakau termasuk … || mitigasi dan adaptasi || pencemaran || eksploitasi
+g2: 100 kWh × 0,8 kg = … || 80 kg CO₂ || 125 kg CO₂ || 8 kg CO₂
+g2: Emisi turun dari 1.600 menjadi 1.200 kg. Persentasenya … || 25% || 40% || 75%
+g2: 10 liter bensin × 2,3 kg = … || 23 kg CO₂ || 12,3 kg CO₂ || 230 kg CO₂
+g2: Lampu 10 watt menyala 100 jam memakai … || 1 kWh || 10 kWh || 1.000 kWh
+g2: Jumlah emisi dari kegiatan seseorang disebut … || jejak karbon || jejak digital || sidik jari
+g3: Solusi untuk sisa makanan kantin adalah … || kompos || dibakar || dibuang ke laut
+g3: Energi bersih yang cocok untuk pulau terpencil adalah … || surya || batu bara || solar impor
+g3: Solusi bagi petani saat musim bergeser adalah … || kalender tanam baru || berhenti menanam || menebang hutan
+g3: Lembaga yang memberi peringatan dini cuaca adalah … || BMKG || BPS || OJK
+g3: Ukuran keberhasilan aksi iklim sekolah adalah … || emisi yang berkurang || jumlah poster || panjang pidato
+info: Aksi Iklim || ✂️:Mitigasi:kurangi penyebab ;; 🏠:Adaptasi:siapkan diri ;; 🧮:Hitung:energi × faktor ;; 🌊:Karbon biru:bakau dan lamun || Ukur, kurangi, ulangi
+flow: Memilih Aksi Iklim || io:Input: sumber emisi atau dampak ;; p:Hitung emisi atau kerugiannya ;; p:Daftar pilihan tindakan ;; d:Apakah tindakannya mungkin dilakukan sekarang?|Pilih langkah yang lebih kecil ;; p:Jalankan dan catat datanya ;; io:Output: aksi iklim terukur
+## 9
+meta: sem=2 | el=3 | emoji=🌋 | model=Discovery | mode=read | tp=F.3.3
+title: Jenis Bencana dan Proses Terjadinya
+desc: Mengidentifikasi jenis-jenis bencana dan menjelaskan proses terjadinya di Indonesia.
+tt: Kasus – hidup di kaki Gamalama
+mt: Gunung, Laut, dan Kota di Antaranya
+text: Kota Ternate berada di antara gunung api dan laut. Warganya mengenal abu Gamalama, getaran gempa, dan banjir yang membawa batu saat hujan lebat. Mengapa satu pulau menghadapi begitu banyak ancaman?¶Peristiwa alam belum tentu bencana. Letusan di pulau kosong adalah peristiwa alam. Ia menjadi [[bencana]] ketika mengganggu kehidupan, menimbulkan korban, atau merusak harta benda.¶Bencana geologi berasal dari dalam bumi: gempa, tsunami, dan letusan. Lempeng yang saling menekan menyimpan tenaga. Saat patah, tenaga itu dilepas sebagai [[gempa tektonik]]. Jika dasar laut terangkat tiba-tiba, air terdorong menjadi tsunami.¶Bencana [[hidrometeorologi]] dipengaruhi air dan cuaca: banjir, longsor, angin kencang, gelombang tinggi, dan kekeringan. Hujan yang membawa bahan letusan dari lereng gunung disebut banjir lahar.¶Risiko tidak hanya ditentukan oleh bahaya. Rumah di bantaran kali, bangunan rapuh, dan warga yang tidak tahu jalur evakuasi memperbesar risiko. Sebaliknya, kesiapan memperkecilnya.
+focus: Bencana = peristiwa yang mengganggu kehidupan serta menimbulkan korban atau kerugian ;; Bencana hidrometeorologi = bencana yang dipengaruhi cuaca dan air ;; Risiko bencana = kemungkinan kerugian akibat bahaya, kerentanan, dan kurangnya kesiapan
+fex: Longsor yang menutup jalan dan merusak rumah ;; Banjir, angin kencang, dan kekeringan ;; Rumah di bantaran kali saat hujan lebat
+quiz: Letusan di pulau tanpa penghuni disebut … || peristiwa alam || bencana sosial || banjir lahar || kelalaian || Tidak mengganggu kehidupan manusia.
+quiz: Tsunami paling sering dipicu oleh … || gempa kuat di dasar laut || angin sepoi || pasang purnama || hujan ringan || Dasar laut bergerak tiba-tiba.
+quiz: Banjir lahar terjadi ketika … || hujan membawa bahan letusan dari lereng || laut surut || awan menutupi puncak || angin muson berganti || Bahan lepas bercampur air.
+quiz: Yang termasuk bencana hidrometeorologi adalah … || banjir dan kekeringan || gempa dan tsunami || letusan gunung || patahan lempeng || Dipengaruhi air dan cuaca.
+quiz: Risiko bencana dapat dikurangi dengan … || menambah kesiapan dan mengurangi kerentanan || menghilangkan gunung || menutup laut || melarang hujan || Bahaya sulit dihilangkan, risikonya dapat dikurangi.
+task: Lihat sekitar rumahmu. Tulis dua bahaya yang mungkin terjadi dan satu hal yang membuat rumahmu rentan.
+disc: Mengapa orang tetap memilih tinggal di lereng gunung api walaupun mengetahui bahayanya?
+pem: Gempa yang sama kuatnya dapat merobohkan satu kampung, tetapi hanya menggoyang kampung lain. Apa bedanya? || Kota kecil di antara gunung api dan laut || sky(#ffe7da,#fff8f2) + mount(200,170,190,85) + sea(170,#6fb9dc,#2f7fb0) + txt(200,82,"💨",26) + house(75,172,.65,#fdf3dc,#c0392b) + house(325,172,.65,#e9f7ff,#0f766e) + txt(200,40,"hidup di antara dua ancaman",19,#14306e) + txt(200,215,"bahaya + rentan − siap = risiko",14,#ffffff)
+lead: Kita tidak dapat menghentikan gempa, tetapi kita dapat memahami prosesnya dan memperkecil korbannya.
+sec: Peristiwa alam dan bencana || Bahaya menjadi bencana ketika bertemu kerentanan dan ketidaksiapan. || UU Nomor 24 Tahun 2007
+sec: Bencana geologi || Gempa tektonik dan vulkanik, tsunami, serta letusan gunung api. || lempeng → patah → getaran
+sec: Bencana hidrometeorologi || Banjir, longsor, angin kencang, gelombang tinggi, abrasi, dan kekeringan. || hujan + lereng gundul = longsor
+sec: Membaca risiko || Risiko besar jika bahaya dan kerentanan tinggi, sedangkan kapasitas rendah. || R = bahaya × kerentanan / kapasitas
+lkpd: Peta Bahaya Pulau || 80 menit || Gunakan peta kontur Ternate. Tandai daerah rawan letusan, longsor, banjir lahar, dan tsunami, lalu jelaskan proses setiap bahaya. ;; Tabel bahaya: || Bahaya di pulau gunung api || Bahaya;Daerah rawan;Proses terjadinya;Yang memperbesar risiko / Letusan;…;…;… / Banjir lahar;…;…;… / Longsor;…;…;… / Tsunami;…;…;… / Gempa;…;…;…
+proj: Model Bencana Mini || Kelompok (4–5 orang) || Bagaimana menunjukkan proses satu bencana dengan alat sederhana dan aman? || Model kerja longsor, tsunami, atau gempa beserta penjelasan prosesnya. || Pilih satu bencana. ;; Rancang modelnya dengan bahan bekas. ;; Uji dua keadaan, misalnya lereng berpohon dan gundul. ;; Catat perbedaannya. ;; Jelaskan kepada kelas X. || “Paham prosesnya, kecil korbannya.”
+game: Kabur dari Pulau Gunung Api || 🌋 || escape || Selamatkan diri dengan mengenali jenis, proses, dan risiko bencana. || Jenis bencana ;; Proses terjadinya ;; Risiko
+g1: Gempa termasuk bencana … || geologi || hidrometeorologi || sosial
+g1: Kekeringan termasuk bencana … || hidrometeorologi || geologi || teknologi
+g1: Kebocoran pabrik kimia termasuk bencana … || kegagalan teknologi || geologi || hidrometeorologi
+g1: Letusan gunung api termasuk bencana … || geologi || biologi || sosial
+g1: Banjir lahar membawa … || bahan letusan dan air || pasir pantai || es
+g2: Titik pusat gempa di dalam bumi disebut … || hiposentrum || episentrum || kawah
+g2: Titik di permukaan tepat di atas pusat gempa disebut … || episentrum || hiposentrum || kaldera
+g2: Alat pencatat gempa adalah … || seismograf || termometer || anemometer
+g2: Tanda alam sebelum tsunami yang kadang terjadi adalah air laut … || surut tiba-tiba || berwarna hijau || membeku
+g2: Longsor mudah terjadi di lereng yang … || curam dan gundul || landai dan berhutan || datar
+g3: Bangunan rapuh memperbesar … || kerentanan || kapasitas || curah hujan
+g3: Jalur evakuasi yang jelas menambah … || kapasitas || bahaya || kerentanan
+g3: Rumah di bantaran kali rawan … || banjir || salju longsor || letusan
+g3: Risiko paling besar terjadi jika kapasitas … || rendah || tinggi || cukup
+g3: Undang-undang penanggulangan bencana adalah UU Nomor 24 Tahun … || 2007 || 1945 || 2022
+info: Mengenal Bencana || 🌋:Geologi:gempa, letusan, tsunami ;; 🌧️:Hidrometeorologi:banjir dan longsor ;; 🏚️:Rentan:memperbesar korban ;; 🧯:Siap:memperkecil risiko || Pahami prosesnya
+flow: Mengenali Risiko || io:Input: satu bahaya di sekitar ;; p:Tentukan jenis dan prosesnya ;; p:Catat siapa dan apa yang rentan ;; d:Apakah warga sudah siap?|Susun langkah kesiapan ;; p:Uji kesiapan secara berkala ;; io:Output: gambaran risiko
+## 10
+meta: sem=2 | el=3 | emoji=🧯 | model=PBL | mode=read | tp=F.3.4
+title: Mitigasi Bencana
+desc: Merancang langkah sederhana dalam mitigasi bencana di sekolah, rumah, dan kampung.
+tt: Kasus – latihan yang menyelamatkan
+mt: Dua Puluh Detik Pertama
+text: Sirene latihan berbunyi. Kelas XI-1 merunduk, melindungi kepala, dan berpegangan pada meja. Setelah getaran berhenti, mereka menuju lapangan. Waktunya 6 menit 40 detik. Minggu berikutnya menjadi 3 menit 10 detik.¶[[Mitigasi]] bencana adalah upaya mengurangi risiko, baik dengan pembangunan maupun dengan meningkatkan kemampuan warga. Tanggul, bangunan tahan gempa, dan hutan bakau termasuk mitigasi struktural. Latihan, peta evakuasi, dan aturan tata ruang termasuk mitigasi nonstruktural.¶Penanggulangan bencana memiliki tiga tahap: prabencana, saat [[tanggap darurat]], dan pascabencana. Banyak orang hanya sibuk pada tahap kedua, padahal nyawa paling banyak diselamatkan pada tahap pertama.¶Untuk tsunami, ingat pola 20-20-20. Jika gempa terasa 20 detik atau lebih, segera mengungsi dalam 20 menit ke tempat setinggi minimal 20 meter. Jangan menunggu sirene.¶Status gunung api terdiri atas Normal, Waspada, Siaga, dan [[Awas]]. Informasi resminya berasal dari PVMBG, sedangkan gempa dan tsunami dari BMKG. Tas siaga berisi air, makanan, obat, senter, dan salinan dokumen menunggu di dekat pintu.
+focus: Mitigasi struktural = pengurangan risiko melalui bangunan atau rekayasa fisik ;; Mitigasi nonstruktural = pengurangan risiko melalui aturan, pengetahuan, dan latihan ;; Tas siaga = tas berisi kebutuhan pokok untuk bertahan hidup saat mengungsi
+fex: Tanggul dan bangunan tahan gempa ;; Peta evakuasi dan latihan rutin ;; Air, makanan, obat, senter, dan salinan dokumen
+quiz: Arti pola 20-20-20 yang benar adalah … || gempa 20 detik, mengungsi dalam 20 menit, naik ke ketinggian 20 meter || 20 orang, 20 tas, 20 kapal || menunggu 20 jam || berlari 20 langkah || Bertindak tanpa menunggu sirene.
+quiz: Status tertinggi gunung api di Indonesia adalah … || Awas || Siaga || Waspada || Normal || Urutannya Normal, Waspada, Siaga, Awas.
+quiz: Waktu evakuasi turun dari 400 detik menjadi 190 detik, yaitu berkurang … || 210 detik || 190 detik || 590 detik || 110 detik || 400 − 190.
+quiz: Peta evakuasi termasuk mitigasi … || nonstruktural || struktural || pascabencana || darurat || Menambah pengetahuan warga.
+quiz: Saat gempa terjadi di dalam kelas, tindakan pertama adalah … || merunduk, lindungi kepala, dan berpegangan || berlari ke tangga || memotret || naik lift || Keluar setelah getaran berhenti.
+task: Tentukan jalur keluar rumahmu dan tempat berkumpul keluarga. Ukur waktunya dengan berjalan cepat.
+disc: Warga tidak mau mengungsi karena takut barangnya dicuri. Bagaimana rancangan evakuasi yang menjawab ketakutan itu?
+pem: Jika gempa kuat terjadi sekarang, apa yang kamu lakukan pada 20 detik pertama? || Murid menuju bukit mengikuti tanda evakuasi || sky(#e8f4ff,#ffffff) + mount(325,176,170,75) + ground(174,#a9cf8f) + person(70,196,.85,#2563c9) + person(120,196,.85,#e0405a) + person(170,196,.85,#0f766e) + txt(245,150,"➡️",32) + txt(325,92,"🚩",28) + txt(200,40,"20 detik · 20 menit · 20 meter",18,#14306e) + txt(120,70,"3 menit 10 detik",15,#b91c1c) + txt(200,219,"latih sebelum terjadi",14,#14532d)
+lead: Kesiapan dibuat pada hari biasa, bukan pada hari bencana.
+sec: Tahap penanggulangan || Prabencana, tanggap darurat, dan pascabencana saling menyambung. || mencegah → menolong → memulihkan
+sec: Mitigasi struktural dan nonstruktural || Bangunan melindungi, pengetahuan menggerakkan. Keduanya diperlukan. || tanggul + latihan
+sec: Tindakan menurut bencana || Gempa: lindungi kepala. Tsunami: naik ke tempat tinggi. Letusan: ikuti radius aman dan pakai masker. || sumber resmi: BMKG dan PVMBG
+sec: Menyusun rencana sekolah || Peta, tim siaga, jalur, titik kumpul, bantuan bagi teman disabilitas, dan jadwal latihan. || ukur waktu, lalu perbaiki
+lkpd: Rencana Evakuasi Kelas || 80 menit || Gambar denah, tentukan jalur dan titik kumpul, bagi peran, lalu uji. Catat waktunya dan perbaiki satu hambatan. ;; Tabel rencana: || Rencana evakuasi kelas || Bagian;Rencana;Hasil uji;Perbaikan / Jalur utama;…;…;… / Jalur cadangan;…;…;… / Pembantu teman disabilitas;…;…;… / Titik kumpul;…;…;… / Waktu evakuasi;…;…;…
+proj: Sekolah Siaga || Kelompok (4–6 orang) || Bagaimana membuat evakuasi sekolah lebih cepat dan aman bagi semua orang? || Peta evakuasi, kartu tindakan, dan catatan waktu dari dua kali latihan. || Petakan bahaya dan jalur. ;; Susun kartu tindakan bergambar. ;; Latih satu kelas dan ukur waktunya. ;; Perbaiki hambatannya. ;; Latih ulang dan bandingkan. || “Latihan hari ini, selamat nanti.”
+game: Roket Siaga || 🧯 || rocket || Terbangkan roket siaga dengan memilih langkah mitigasi yang benar. || Tahap dan jenis mitigasi ;; Tindakan yang tepat ;; Informasi dan perlengkapan
+g1: Menanam bakau sebelum bencana termasuk tahap … || prabencana || tanggap darurat || pascabencana
+g1: Membangun kembali rumah termasuk tahap … || pascabencana || prabencana || tanggap darurat
+g1: Mendirikan dapur umum termasuk tahap … || tanggap darurat || prabencana || pascabencana
+g1: Dinding penahan longsor termasuk mitigasi … || struktural || nonstruktural || sosial
+g1: Aturan larangan membangun di zona merah termasuk mitigasi … || nonstruktural || struktural || darurat
+g2: Saat gempa di luar ruangan, menjauhlah dari … || tiang dan bangunan || lapangan || rumput
+g2: Setelah gempa kuat di pantai, segera … || naik ke tempat tinggi || melihat laut || menunggu kabar
+g2: Saat hujan abu, pakailah … || masker dan kacamata || payung kertas || sandal
+g2: Jika air bah datang saat berkendara, sebaiknya … || berputar dan mencari tempat tinggi || menerobos || memotret
+g2: Saat tanah lereng mulai retak, warga harus … || mengungsi || menanam bunga || menutup retakan dengan kain
+g3: Informasi gempa resmi berasal dari … || BMKG || akun tanpa nama || grup gosip
+g3: Status gunung api resmi berasal dari … || PVMBG || BPS || KPU
+g3: Isi tas siaga yang paling penting adalah … || air dan obat || hiasan dinding || buku komik
+g3: Dokumen penting sebaiknya disimpan … || dalam plastik kedap air || di lantai || di atap
+g3: Badan penanggulangan bencana di daerah adalah … || BPBD || BKKBN || BUMN
+info: Mitigasi Bencana || 🗺️:Sebelum:peta dan latihan ;; 🙇:Saat:lindungi kepala ;; ⛰️:Tsunami:naik 20 meter ;; 🎒:Tas siaga:dekat pintu || Latih hari ini
+flow: Bertindak Saat Gempa || io:Input: getaran gempa ;; p:Merunduk, lindungi kepala, berpegangan ;; p:Keluar lewat jalur evakuasi setelah berhenti ;; d:Apakah berada di pantai dan gempanya 20 detik atau lebih?|Tetap di titik kumpul dan tunggu informasi resmi ;; p:Segera naik ke tempat tinggi ;; io:Output: selamat dan berkumpul
+## 11
+meta: sem=2 | el=3 | emoji=🏞️ | model=PBL | mode=read | tp=F.3.5
+title: Permasalahan Lingkungan Hidup
+desc: Menganalisis penyebab, pelaku, dan dampak permasalahan lingkungan hidup di Indonesia.
+tt: Kasus – teluk yang berubah warna
+mt: Teluk Berwarna Cokelat
+text: Dahulu warga dapat melihat ikan dari atas dermaga. Setelah bukit di hulu dibuka, setiap hujan air teluk berubah cokelat. Karang tertutup lumpur. Nelayan melaut lebih jauh dan pulang dengan jaring ringan.¶[[Lingkungan hidup]] adalah kesatuan ruang dengan semua benda, daya, keadaan, dan makhluk hidup, termasuk manusia dan perilakunya. Karena menyatu, kerusakan di bukit sampai ke laut.¶Masalahnya bermacam-macam: penggundulan hutan, pencemaran air dan udara, sampah plastik, abrasi, serta tambang tanpa pemulihan. Zat yang masuk melebihi batas disebut [[pencemaran]]. Berkurangnya mutu tanah sampai sulit dipakai disebut degradasi lahan.¶Untuk menganalisisnya, tanyakan empat hal: apa sumbernya, siapa pelakunya, siapa yang menanggung akibatnya, dan mengapa terus terjadi. Sering kali yang mendapat untung bukan yang menanggung kerusakan.¶Undang-Undang Nomor 32 Tahun 2009 mewajibkan perlindungan lingkungan. Setiap usaha yang berdampak penting harus memiliki [[AMDAL]]. Warga berhak memperoleh informasi, menyampaikan pendapat, dan mengadukan kerusakan.
+focus: Pencemaran = masuknya zat atau energi sehingga lingkungan melampaui baku mutunya ;; Degradasi lahan = turunnya mutu dan kemampuan tanah ;; AMDAL = kajian dampak penting suatu rencana usaha terhadap lingkungan
+fex: Air sumur berubah warna karena limbah ;; Lereng gundul kehilangan tanah subur ;; Kajian sebelum tambang atau pelabuhan dibangun
+quiz: Air teluk menjadi cokelat setelah hujan karena … || tanah dari bukit gundul terbawa air || ikan berwarna cokelat || matahari terlalu panas || laut pasang || Terjadi erosi dan sedimentasi.
+quiz: Undang-undang tentang perlindungan dan pengelolaan lingkungan hidup adalah … || UU Nomor 32 Tahun 2009 || UU Nomor 24 Tahun 2007 || UU Nomor 27 Tahun 2022 || UU Nomor 20 Tahun 2003 || Mengatur kewajiban menjaga lingkungan.
+quiz: Dokumen yang mengkaji dampak penting sebelum usaha dimulai adalah … || AMDAL || KTP || rapor || paspor || Kajian dilakukan pada tahap perencanaan.
+quiz: Sampah plastik di laut berbahaya karena … || sulit terurai dan dapat tertelan hewan || cepat menjadi pupuk || menambah oksigen || menahan gempa || Pecahannya menjadi mikroplastik.
+quiz: Pertanyaan untuk menilai keadilan lingkungan adalah … || siapa yang untung dan siapa yang menanggung kerusakan || berapa tinggi pohonnya || kapan pabrik dicat || siapa yang paling terkenal || Pembagian manfaat dan akibat diperiksa.
+task: Ikuti satu selokan dari rumah sampai laut atau sungai. Catat sampah dan perubahan airnya di tiga titik.
+disc: Warga memerlukan pekerjaan tambang, nelayan memerlukan laut bersih. Bagaimana keputusan yang adil dibuat?
+pem: Pohon ditebang di bukit. Mengapa yang pertama mengeluh justru nelayan di laut? || Bukit gundul mengalirkan lumpur ke teluk || sky(#f4efe6,#ffffff) + mount(85,166,190,90) + sea(165,#b98f63,#6b4a2c) + boat(275,185,1) + txt(150,150,"🪵",30) + txt(330,120,"🐟❓",26) + txt(200,40,"dari bukit sampai ke laut",20,#14306e) + txt(280,90,"jaring ringan",15,#b91c1c) + txt(200,217,"sumber · pelaku · akibat · sebab",13,#ffffff)
+lead: Kerusakan lingkungan bergerak. Telusuri dari hulu sampai ke hilir.
+sec: Ragam masalah || Penggundulan hutan, pencemaran, sampah, abrasi, degradasi lahan, dan hilangnya jenis makhluk hidup. || darat, air, laut, udara
+sec: Menelusuri sebab || Sebab langsung, misalnya limbah, dan sebab mendasar, misalnya aturan lemah atau permintaan pasar. || mengapa terus terjadi?
+sec: Dampak dan keadilan || Dampak mengenai kesehatan, ekonomi, dan budaya. Kelompok kecil sering menanggung paling berat. || untung vs menanggung
+sec: Hukum dan hak warga || UU 32/2009, AMDAL, baku mutu, pengawasan, dan hak mengadu. || warga boleh bertanya dan melapor
+lkpd: Menyelidiki Teluk Cokelat || 80 menit || Baca data kekeruhan, luas bukit gundul, dan tangkapan nelayan. Susun rantai sebab akibat dan tentukan pihak yang bertanggung jawab. ;; Tabel penyelidikan: || Rantai sebab akibat || Tahun;Hutan hulu (ha);Kekeruhan air;Tangkapan (kg per hari);Kesimpulan / 2020;500;8;42;… / 2022;380;21;33;… / 2024;210;55;19;… / 2026;150;78;11;…
+proj: Detektif Hulu-Hilir || Kelompok (4–5 orang) || Dari mana asal masalah lingkungan di sekitar kita dan ke mana akibatnya mengalir? || Peta hulu-hilir satu masalah lingkungan dengan foto, data, dan pihak yang terlibat. || Pilih satu aliran air atau tempat sampah. ;; Amati tiga titik. ;; Wawancarai pelaku dan penerima akibat. ;; Gambar rantai sebabnya. ;; Tulis pertanyaan kepada pihak berwenang. || “Ikuti alirannya, temukan sebabnya.”
+game: Duel Detektif Lingkungan || 🏞️ || duel || Menangkan duel dengan menelusuri masalah, sebab, dan hak warga. || Ragam masalah ;; Sebab dan dampak ;; Hukum dan hak
+g1: Pantai terkikis ombak disebut … || abrasi || erosi angin || reboisasi
+g1: Hutan yang terus berkurang disebut … || deforestasi || reboisasi || irigasi
+g1: Asap pabrik mencemari … || udara || batuan || waktu
+g1: Lumpur yang mengendap di teluk disebut … || sedimentasi || evaporasi || kondensasi
+g1: Pecahan plastik sangat kecil disebut … || mikroplastik || kompos || plankton
+g2: Sebab mendasar sampah menumpuk dapat berupa … || tidak ada sistem pengangkutan || angin laut || warna kantong
+g2: Pupuk berlebihan yang masuk ke danau menyebabkan … || ledakan ganggang || air membeku || ikan bertambah sehat
+g2: Limbah merkuri berasal dari … || pengolahan emas liar || panel surya || kebun raya
+g2: Bukit gundul saat hujan menyebabkan … || longsor dan banjir || gempa || gerhana
+g2: Yang paling dirugikan oleh teluk keruh adalah … || nelayan kecil || pembeli di luar negeri || pemilik gudang
+g3: Batas kadar pencemar yang diperbolehkan disebut … || baku mutu || harga pasar || nilai rapor
+g3: Warga yang melihat pencemaran berhak … || mengadukannya || disuruh diam || memindahkan pabrik sendiri
+g3: Prinsip pencemar membayar berarti … || perusak menanggung pemulihan || korban membayar || semua dibebaskan
+g3: AMDAL dibuat … || sebelum usaha berjalan || setelah rusak || saat perayaan
+g3: Wahana untuk mendengar pendapat warga adalah … || konsultasi publik || iklan || lelang
+info: Masalah Lingkungan || 🌳:Hulu:hutan dan tambang ;; 🏭:Sumber:limbah dan sampah ;; 🐟:Hilir:laut dan nelayan ;; ⚖️:Hak:bertanya dan mengadu || Ikuti alirannya
+flow: Menyelidiki Masalah Lingkungan || io:Input: satu kerusakan yang terlihat ;; p:Telusuri ke arah hulu ;; p:Catat sumber, pelaku, dan penerima akibat ;; d:Apakah sebab mendasarnya sudah ditemukan?|Tanyakan “mengapa” sekali lagi ;; p:Susun bukti dan pihak yang berwenang ;; io:Output: analisis masalah
+## 12
+meta: sem=2 | el=3 | emoji=🌊 | model=PjBL | mode=project | tp=F.3.6
+title: Proyek Pulihkan Lingkungan
+desc: Merancang dan menjalankan langkah sederhana untuk mengatasi permasalahan lingkungan hidup dengan bukti yang terukur.
+tt: Proyek – kali yang kembali jernih
+mt: Tiga Titik, Empat Minggu
+text: Kali di belakang sekolah penuh plastik. Tim murid tidak langsung memungut sampah. Mereka mengukur dahulu di tiga titik. Di titik pertama 6 kilogram, titik kedua 31 kilogram, dan titik ketiga 40 kilogram.¶Angka itu menunjukkan sampah melonjak di antara titik pertama dan kedua. Di sana ada pasar tanpa tempat sampah. Peta sederhana dari ponsel membantu mereka menandai lokasi. Teknologi seperti ini disebut teknologi [[geospasial]].¶Mereka memasang jaring penahan, menyediakan enam tempat sampah bersama pedagang, dan menyepakati jadwal angkut dengan kelurahan. Prinsipnya [[3R]]: mengurangi, memakai kembali, dan mendaur ulang. Mengurangi selalu didahulukan.¶Empat minggu kemudian, sampah di titik ketiga turun dari 40 menjadi 12 kilogram. Mereka juga mencatat kegagalan: jaring pertama hanyut karena banjir.¶Pada proyek ini kelompokmu memilih satu masalah lingkungan, mengukur keadaan awal, bekerja bersama pihak yang berwenang, lalu membuktikan perubahannya. Upaya mengembalikan fungsi lingkungan disebut [[restorasi]].
+focus: Data awal = hasil pengukuran sebelum tindakan dilakukan ;; Teknologi geospasial = teknologi untuk merekam, mengolah, dan menyajikan data lokasi ;; Restorasi = upaya mengembalikan fungsi lingkungan yang rusak
+fex: Sampah 40 kilogram di titik ketiga ;; Peta digital berisi titik sampah ;; Menanam kembali bakau di pantai yang terkikis
+quiz: Sampah titik ketiga turun dari 40 menjadi 12 kg, yaitu berkurang … || 70% || 28% || 30% || 12% || 28/40.
+quiz: Sampah melonjak di antara titik pertama dan kedua. Tim sebaiknya … || memeriksa daerah di antara kedua titik || membersihkan titik pertama saja || berhenti mengukur || menyalahkan warga hilir || Sumbernya berada di sana.
+quiz: Urutan 3R yang tepat adalah … || mengurangi, memakai kembali, mendaur ulang || mendaur ulang, membakar, membuang || membeli, membuang, mengganti || memakai, membakar, mengurangi || Mengurangi paling utama.
+quiz: Kerja sama dengan kelurahan diperlukan karena … || sampah harus diangkut secara rutin || murid tidak boleh bergerak || pasar harus ditutup || kali harus dipindah || Tindakan berlanjut setelah proyek.
+quiz: Menulis kegagalan jaring pertama dalam laporan menunjukkan … || kejujuran dan bahan perbaikan || kecerobohan || proyek sia-sia || data palsu || Kegagalan membantu rancangan berikutnya.
+task: Pilih satu titik kotor atau rusak di sekitar sekolah. Foto, tandai lokasinya di peta, dan timbang sampahnya selama tiga hari.
+disc: Kegiatan bersih pantai sehari ramai diikuti, tetapi seminggu kemudian kotor lagi. Apa yang kurang dari rancangannya?
+pem: Kali itu dibersihkan setiap tahun, tetapi selalu kotor lagi. Apa yang belum pernah dikerjakan orang? || Tim murid memasang jaring sampah di kali || sky(#e6f7ff,#ffffff) + ground(150,#a9cf8f) + sea(172,#7cc6e6,#3b8fbd) + person(75,175,.85,#0f766e) + person(125,175,.85,#e0405a) + person(320,175,.85,#2563c9) + txt(215,150,"🗑️",38) + txt(200,40,"ukur dulu, baru bersihkan",19,#14306e) + txt(230,90,"40 → 12 kg",18,#0f766e) + txt(200,215,"tiga titik · empat minggu",14,#ffffff)
+lead: Bersih sehari itu mudah. Yang sulit dan penting adalah membuatnya tetap bersih.
+sec: Mengukur keadaan awal || Tentukan titik, alat ukur, dan waktu yang sama agar datanya dapat dibandingkan. || 6 → 31 → 40 kg
+sec: Menemukan sumber || Bandingkan titik dan telusuri kenaikan terbesar. Pakai peta digital. || lonjakan menunjukkan sumber
+sec: Merancang tindakan bersama || Libatkan pelaku, warga, dan pemerintah. Pilih tindakan yang menyentuh sebabnya. || kurangi lebih dahulu
+sec: Membuktikan dan melanjutkan || Ukur ulang, tulis kegagalan, lalu serahkan tugas dan jadwalnya. || (40 − 12)/40 = 70%
+lkpd: Lembar Restorasi || 80 menit dan pelaksanaan 4 minggu || Tentukan satu masalah, ukur tiga titik, rancang tindakan bersama pihak terkait, lalu ukur setiap minggu. ;; Tabel restorasi: || Rancangan pemulihan || Bagian;Isi;Bukti / Masalah dan lokasi;…;… / Data awal di tiga titik;…;… / Sumber utama;…;… / Tindakan dan mitra;…;… / Kegagalan dan perbaikan;…;… / Data minggu ke-4;…;… / Penanggung jawab lanjutan;…;…
+proj: Pulihkan Satu Tempat || Kelompok (4–6 orang) || Tindakan sederhana apa yang dapat memulihkan satu tempat di sekitar kita dan tetap berjalan setelah proyek selesai? || Peta digital, data empat minggu, foto sebelum dan sesudah, serta perjanjian perawatan. || Pilih tempat dan ukur keadaan awal. ;; Temukan sumbernya dengan peta. ;; Rancang tindakan bersama mitra. ;; Jalankan dan ukur setiap minggu. ;; Serahkan perawatan dan presentasikan. || “Ukur, pulihkan, rawat.”
+game: Kabur dari Kali Plastik || 🌊 || escape || Bebaskan kali dengan membaca data, menemukan sumber, dan menjaga hasilnya. || Mengukur dan memetakan ;; Tindakan yang tepat ;; Bukti dan kelanjutan
+g1: Pengukuran sebelum tindakan menghasilkan data … || awal || akhir || rahasia
+g1: Sampah 5, 6, dan 28 kg di tiga titik berurutan. Sumber terbesar di antara titik … || 2 dan 3 || 1 dan 2 || 1 dan 0
+g1: Aplikasi peta di ponsel memakai teknologi … || geospasial || genetika || nuklir
+g1: Agar adil dibandingkan, pengukuran dilakukan pada waktu yang … || sama || acak || berbeda-beda
+g1: GPS berguna untuk mengetahui … || lokasi || berat || suhu tubuh
+g2: Tindakan yang paling utama dalam 3R adalah … || mengurangi || mendaur ulang || membakar
+g2: Botol minum isi ulang termasuk … || mengurangi sampah || menambah sampah || membakar sampah
+g2: Pantai terkikis dapat dipulihkan dengan … || menanam bakau || mengambil pasir || menebang pohon
+g2: Lereng gundul dipulihkan dengan … || penghijauan dan terasering || pengerukan || pembakaran
+g2: Pelaku yang membuang sampah sebaiknya … || diajak mencari jalan keluar || diusir || dipermalukan
+g3: Dari 50 kg menjadi 20 kg berarti turun … || 60% || 30% || 40%
+g3: Kegagalan dalam proyek sebaiknya … || dicatat dan diperbaiki || disembunyikan || dilupakan
+g3: Agar tetap bersih, diperlukan … || jadwal dan penanggung jawab || satu hari besar || spanduk saja
+g3: Bukti perubahan yang kuat adalah … || data dan foto pada titik yang sama || cerita saja || foto tempat lain
+g3: Mengembalikan fungsi lingkungan disebut … || restorasi || eksploitasi || urbanisasi
+info: Pulihkan Lingkungan || 📍:Ukur:tiga titik yang sama ;; 🔎:Telusuri:cari lonjakannya ;; 🤝:Bertindak:bersama mitra ;; 🔁:Rawat:jadwal dan penerus || Ukur, pulihkan, rawat
+flow: Memulihkan Tempat || io:Input: satu masalah lingkungan ;; p:Ukur keadaan awal di beberapa titik ;; p:Temukan sumbernya dengan peta ;; d:Apakah tindakannya menyentuh sumber?|Rancang ulang bersama mitra ;; p:Jalankan dan ukur setiap minggu ;; io:Output: tempat yang pulih dan dirawat

@@ -1,0 +1,252 @@
+## 1
+meta: sem=1 | el=1 | emoji=🧭 | model=Discovery | mode=read | tp=F.1.1
+title: Posisi Strategis Indonesia
+desc: Mendeskripsikan keuntungan posisi Indonesia dari sisi astronomis, geografis, dan geologis.
+tt: Kasus – panggilan video dari Ternate
+mt: Jam Delapan yang Berbeda
+text: Pukul 08.00 WIT Hawa di Ternate menelepon kakaknya di Medan. Kakaknya masih sarapan karena di sana baru pukul 06.00 WIB. Keduanya berada di negara yang sama, tetapi mataharinya terbit pada waktu berbeda.¶Indonesia terletak pada 6° LU–11° LS dan 95° BT–141° BT. Inilah [[letak astronomis]]. Garis lintangnya membuat Indonesia beriklim tropis. Bujurnya yang membentang 46° membagi Indonesia menjadi tiga zona waktu.¶[[Letak geografis]] berarti letak suatu wilayah terhadap wilayah lain di permukaan bumi. Indonesia berada di antara Benua Asia dan Australia serta Samudra Hindia dan Pasifik. Kapal dagang dunia melintasi selat dan laut kita, termasuk jalur ALKI III yang melewati Laut Maluku.¶Secara [[geologis]], Indonesia berada di pertemuan tiga lempeng besar: Eurasia, Indo-Australia, dan Pasifik. Pertemuan itu mendatangkan gempa dan letusan. Ia juga memberi tanah subur, nikel, emas, dan panas bumi.¶Gunung Gamalama memperlihatkan keduanya sekaligus. Ia pernah meletus, tetapi lerengnya menyuburkan cengkih dan pala yang membuat Ternate dikenal dunia.
+focus: Letak astronomis = letak suatu tempat berdasarkan garis lintang dan garis bujur ;; Letak geografis = letak suatu wilayah terhadap wilayah lain di sekitarnya ;; Letak geologis = letak suatu wilayah berdasarkan susunan batuan dan lempeng bumi
+fex: 6° LU–11° LS dan 95° BT–141° BT ;; Indonesia berada di antara dua benua dan dua samudra ;; Indonesia berada di pertemuan tiga lempeng besar
+quiz: Saat di Ternate pukul 08.00 WIT, di Medan pukul … || 06.00 WIB || 07.00 WIB || 10.00 WIB || 08.00 WIB || Selisih WIT dan WIB dua jam.
+quiz: Letak lintang Indonesia menyebabkan … || iklim tropis || tiga zona waktu || banyak bahasa || jalur kapal || Indonesia berada di sekitar khatulistiwa.
+quiz: Selisih bujur 95° BT dan 141° BT adalah … || 46° || 17° || 236° || 15° || 141 − 95.
+quiz: Alur Laut Kepulauan Indonesia yang melewati Laut Maluku adalah … || ALKI III || ALKI I || ALKI II || ALKI IV || ALKI III berada di Indonesia bagian timur.
+quiz: Keuntungan letak geologis bagi Maluku Utara adalah … || tanah vulkanik subur dan cadangan mineral || bebas gempa || tidak memiliki gunung api || dua musim salju || Kegiatan lempeng membawa bahaya dan manfaat.
+task: Cari koordinat rumah atau sekolahmu di aplikasi peta. Tulis lintang, bujur, dan zona waktunya.
+disc: Apakah berada di jalur pelayaran dunia otomatis membuat Maluku Utara sejahtera? Apa lagi yang diperlukan?
+pem: Kakakmu di Medan belum bangun, padahal kamu sudah di sekolah. Siapa yang mengatur jamnya? || Dua rumah dengan waktu berbeda di atas laut yang sama || sky(#e5f3ff,#ffffff) + sea(165,#7cc6e6,#3b8fbd) + house(80,165,.8,#fdf3dc,#c0392b) + house(320,165,.8,#e9f7ff,#0f766e) + boat(200,192,.9) + sun(320,85,13) + txt(80,95,"06.00 WIB",15,#1d4ed8) + txt(250,95,"08.00 WIT",15,#b91c1c) + txt(200,40,"satu negara, tiga waktu",20,#14306e) + txt(200,219,"lintang · bujur · lempeng",14,#ffffff)
+lead: Letak tidak dapat dipilih, tetapi keuntungannya dapat dikelola.
+sec: Letak astronomis || Ditentukan garis lintang dan bujur. Lintang memengaruhi iklim, bujur memengaruhi waktu. || setiap 15° bujur = 1 jam
+sec: Letak geografis || Berada di antara dua benua dan dua samudra. Indonesia menjadi persilangan angin muson, pelayaran, dan budaya. || ALKI I, II, dan III
+sec: Letak geologis || Pertemuan lempeng Eurasia, Indo-Australia, dan Pasifik membentuk gunung api, palung, serta mineral. || bahaya dan berkah
+sec: Mengelola posisi strategis || Pelabuhan, pengawasan laut, kesiapsiagaan bencana, dan pengolahan hasil membuat letak menjadi keuntungan. || letak + pengelolaan = manfaat
+lkpd: Membaca Letak Ternate || 80 menit || Gunakan peta dan data. Tentukan letak Ternate secara astronomis, geografis, dan geologis, lalu tulis keuntungan dan tantangannya. ;; Tabel analisis: || Tiga letak Ternate || Jenis letak;Data;Keuntungan;Tantangan;Cara mengelola / Astronomis;…;…;…;… / Geografis;…;…;…;… / Geologis;…;…;…;… / Kesimpulan;…;…;…;…
+proj: Peta Cerita Jalur Rempah || Kelompok (3–4 orang) || Mengapa kapal dari berbagai penjuru dunia datang ke Ternate dan Tidore? || Peta digital berisi lima titik jalur rempah dengan letak, jarak, dan ceritanya. || Tentukan lima pelabuhan pada jalur rempah. ;; Catat koordinatnya. ;; Ukur jaraknya dengan aplikasi peta. ;; Jelaskan peran angin muson. ;; Sajikan peta ceritanya. || “Dunia datang lewat laut kita.”
+game: Roket Koordinat || 🧭 || rocket || Terbangkan roket dengan membaca lintang, bujur, dan letak Indonesia. || Lintang dan bujur ;; Letak geografis ;; Letak geologis
+g1: Garis lintang 0° disebut … || khatulistiwa || meridian utama || garis Wallace
+g1: Setiap 15° bujur berbeda waktu … || 1 jam || 15 menit || 2 jam
+g1: Pukul 12.00 WIT sama dengan … || 10.00 WIB || 11.00 WIB || 13.00 WIB
+g1: Zona waktu Kota Ternate adalah … || WIT || WITA || WIB
+g1: Indonesia beriklim tropis karena berada di lintang … || rendah || tinggi || sedang
+g2: Benua di sebelah utara dan selatan Indonesia adalah … || Asia dan Australia || Eropa dan Afrika || Amerika dan Asia
+g2: Samudra yang mengapit Indonesia adalah … || Hindia dan Pasifik || Atlantik dan Arktik || Hindia dan Atlantik
+g2: Angin yang berganti arah setiap setengah tahun disebut angin … || muson || fohn || siklon
+g2: ALKI II melewati Selat Lombok dan Selat … || Makassar || Sunda || Malaka
+g2: Keuntungan jalur pelayaran adalah … || perdagangan dan jasa pelabuhan || salju abadi || tanah gambut
+g3: Lempeng yang bertemu di Indonesia berjumlah … besar || tiga || satu || sepuluh
+g3: Tanah subur di sekitar Gamalama berasal dari … || bahan vulkanik || pasir gurun || endapan salju
+g3: Daerah pertemuan lempeng rawan … || gempa || badai salju || pasang gurun
+g3: Uap panas dari dalam bumi dapat menjadi energi … || panas bumi || surya || ombak
+g3: Mineral utama yang ditambang di Halmahera adalah … || nikel || garam || batu kapur
+info: Tiga Letak Indonesia || 🌐:Astronomis:lintang dan bujur ;; 🗺️:Geografis:antara dua benua ;; 🌋:Geologis:tiga lempeng ;; ⚓:Kelola:letak menjadi manfaat || Letak yang harus dikelola
+flow: Menganalisis Letak || io:Input: satu wilayah pada peta ;; p:Catat lintang, bujur, dan zona waktunya ;; p:Lihat wilayah, laut, dan lempeng di sekitarnya ;; d:Apakah letaknya memberi keuntungan?|Tulis tantangan dan cara mengatasinya ;; p:Tentukan cara mengelolanya ;; io:Output: analisis letak
+## 2
+meta: sem=1 | el=1 | emoji=⛏️ | model=PBL | mode=read | tp=F.1.2
+title: Pemanfaatan Sumber Daya Alam
+desc: Menganalisis potensi, persebaran, dan pemanfaatan sumber daya alam Indonesia secara berkelanjutan.
+tt: Kasus – nikel di bawah hutan
+mt: Yang Ada di Atas dan di Bawah
+text: Di sebuah bukit di Halmahera, tanahnya merah dan mengandung nikel. Di atasnya tumbuh hutan tempat warga mengambil damar dan air. Bukit yang sama menyimpan dua kekayaan, tetapi keduanya sulit diambil bersamaan.¶[[Sumber daya alam]] adalah semua yang disediakan alam dan dapat dimanfaatkan manusia. Hutan, ikan, dan air dapat pulih jika dipakai dengan bijak. Nikel, emas, dan minyak bumi habis setelah diambil.¶Indonesia menghasilkan sekitar dua pertiga nikel tambang dunia pada tahun 2025 menurut Survei Geologi Amerika Serikat. Sebagian bijihnya diolah di dalam negeri. Upaya menambah nilai seperti ini disebut [[hilirisasi]].¶Kekayaan tidak otomatis menjadi kesejahteraan. Pertanyaannya: siapa yang mendapat manfaat, siapa yang menanggung kerusakannya, dan apa yang tersisa bagi anak cucu?¶Pemanfaatan [[berkelanjutan]] memenuhi kebutuhan sekarang tanpa merugikan generasi mendatang. Caranya antara lain menangkap ikan sesuai batas lestari, menanam kembali, mereklamasi bekas tambang, serta memakai energi matahari dan panas bumi.
+focus: Sumber daya alam terbarukan = sumber daya yang dapat pulih jika dimanfaatkan dengan bijak ;; Hilirisasi = pengolahan bahan mentah menjadi barang yang nilainya lebih tinggi ;; Pemanfaatan berkelanjutan = pemakaian yang memenuhi kebutuhan sekarang tanpa merugikan generasi mendatang
+fex: Ikan cakalang ditangkap sesuai batas lestari ;; Bijih nikel diolah menjadi bahan baterai ;; Bekas tambang direklamasi dan ditanami kembali
+quiz: Sumber daya yang tidak dapat diperbarui adalah … || nikel || ikan || hutan || angin || Pembentukannya memerlukan waktu geologis yang sangat lama.
+quiz: Mengolah pala mentah menjadi sirop dan minyak pala termasuk … || hilirisasi || reklamasi || konservasi || urbanisasi || Nilainya bertambah.
+quiz: Pada tahun 2025 dunia menambang 3,9 juta ton nikel dan Indonesia 2,6 juta ton. Bagian Indonesia sekitar … || 67% || 26% || 39% || 50% || 2,6/3,9.
+quiz: Menangkap ikan sesuai batas lestari berarti … || memberi kesempatan ikan berkembang biak || menangkap sebanyak-banyaknya || memakai bom || berhenti makan ikan || Jumlah tangkapan tidak melebihi kemampuan pulih.
+quiz: Penataan kembali lahan bekas tambang disebut … || reklamasi || eksplorasi || irigasi || sedimentasi || Lahan dipulihkan agar aman dan berguna.
+task: Tulis lima barang di sekitarmu dan asal sumber daya alamnya. Tandai yang dapat dan tidak dapat diperbarui.
+disc: Jika cadangan nikel habis dalam 25 tahun, apa yang harus disiapkan daerah penghasil sejak sekarang?
+pem: Mobil listrik mengurangi asap di kota. Dari mana nikel baterainya, dan apa yang terjadi di tempat asalnya? || Bukit dengan hutan di satu sisi dan tambang di sisi lain || sky(#eef7ea,#ffffff) + mount(110,172,230,95) + ground(172,#c9774a) + tree(45,178,.45) + tree(95,178,.5) + tree(140,178,.45) + txt(265,155,"🚜",46) + txt(345,155,"🔋",34) + person(200,198,.85,#2563c9) + txt(200,40,"hutan di atas, nikel di bawah",19,#14306e) + txt(200,219,"untung sekarang · sisa untuk nanti",13,#ffffff)
+lead: Sumber daya alam adalah titipan. Cara mengambilnya menentukan apa yang tersisa.
+sec: Jenis dan persebarannya || Sumber daya ada yang dapat diperbarui dan tidak. Persebarannya mengikuti kondisi geologi, iklim, dan laut. || nikel: Halmahera dan Sulawesi
+sec: Potensi Maluku Utara || Perikanan tuna dan cakalang, rempah, hutan, nikel, emas, serta panas bumi. || laut lebih luas daripada daratnya
+sec: Nilai tambah || Hilirisasi menambah nilai, pekerjaan, dan pajak, tetapi juga membutuhkan energi serta pengawasan lingkungan. || mentah → olahan → produk
+sec: Pemanfaatan berkelanjutan || Batas lestari, AMDAL, reklamasi, energi terbarukan, dan pembagian manfaat yang adil. || lingkungan + ekonomi + sosial
+lkpd: Neraca Satu Bukit || 80 menit || Bandingkan tiga pilihan pemakaian bukit di Halmahera selama 30 tahun. Hitung manfaatnya, tulis kerusakannya, dan tentukan syarat pemanfaatannya. ;; Tabel neraca: || Pilihan pemakaian bukit || Pilihan;Manfaat;Kerusakan;Yang tersisa setelah 30 tahun;Syarat / Tambang nikel;…;…;…;… / Hutan damar dan wisata;…;…;…;… / Kebun pala campuran;…;…;…;… / Gabungan;…;…;…;…
+proj: Dari Mentah Menjadi Bernilai || Kelompok (3–4 orang) || Bagaimana menambah nilai satu hasil alam di daerah kita tanpa merusak sumbernya? || Bagan rantai nilai satu hasil alam dan satu contoh produk olahan sederhana. || Pilih satu hasil alam. ;; Telusuri harga di setiap tahap. ;; Buat satu olahan sederhana. ;; Hitung nilai tambahnya. ;; Tulis batas pengambilan yang aman. || “Ambil secukupnya, olah sebaiknya.”
+game: Duel Sumber Daya || ⛏️ || duel || Menangkan duel dengan mengenali jenis, potensi, dan cara memanfaatkan sumber daya alam. || Jenis sumber daya ;; Potensi dan nilai tambah ;; Berkelanjutan
+g1: Angin termasuk sumber daya … || terbarukan || tidak terbarukan || buatan
+g1: Batu bara termasuk sumber daya … || tidak terbarukan || terbarukan || hayati
+g1: Cengkih termasuk sumber daya … || hayati || mineral || tambang
+g1: Air tanah dapat habis jika … || diambil melebihi pengisiannya || turun hujan || ditanami pohon
+g1: Emas terbentuk melalui proses … || geologi || pertanian || pasang surut
+g2: Perairan Maluku Utara kaya ikan … || cakalang dan tuna || salmon dan kod || lele dan mas
+g2: Mengolah ikan menjadi abon termasuk … || hilirisasi || eksploitasi berlebih || reklamasi
+g2: Mesin pengolah bijih nikel disebut … || smelter || sonar || seismograf
+g2: Uap panas bumi dapat diubah menjadi … || listrik || nikel || pupuk urea
+g2: Negara penghasil nikel tambang terbesar pada 2025 adalah … || Indonesia || Jepang || Mesir
+g3: Dokumen kajian dampak lingkungan disebut … || AMDAL || KTP || SIUP
+g3: Bom ikan merusak … || terumbu karang || lapisan ozon || inti bumi
+g3: Menebang satu pohon lalu menanam beberapa pohon termasuk … || tebang pilih tanam || tebang habis || pembakaran lahan
+g3: Pemakaian yang memikirkan generasi mendatang disebut … || berkelanjutan || konsumtif || darurat
+g3: Bekas tambang yang dibiarkan berlubang dapat menyebabkan … || genangan berbahaya || tanah subur || udara sejuk
+info: Sumber Daya Alam || 🌿:Terbarukan:pulih jika dijaga ;; 🪨:Tidak terbarukan:habis setelah diambil ;; 🏭:Hilirisasi:nilai bertambah ;; ♻️:Lestari:ada batas dan pemulihan || Ambil secukupnya
+flow: Menilai Pemanfaatan || io:Input: satu sumber daya alam ;; p:Tentukan jenis dan cadangannya ;; p:Hitung manfaat dan kerusakannya ;; d:Apakah pengambilannya di bawah batas lestari?|Kurangi atau ganti cara pengambilannya ;; p:Olah, pulihkan, dan bagikan manfaatnya ;; io:Output: pemanfaatan berkelanjutan
+## 3
+meta: sem=1 | el=1 | emoji=🦜 | model=Discovery | mode=read | tp=F.1.3
+title: Pola Keanekaragaman Hayati
+desc: Menjelaskan pola keanekaragaman hayati di Indonesia dan dunia melalui bioma serta wilayah persebaran flora dan fauna.
+tt: Kasus – burung yang menari di Halmahera
+mt: Bidadari di Hutan Halmahera
+text: Sebelum matahari terbit, burung bidadari Halmahera menari di dahan. Alfred Russel Wallace mencatat burung ini pada tahun 1858. Di seluruh dunia, ia hanya hidup di Maluku Utara. Makhluk yang hanya terdapat di satu wilayah disebut [[endemik]].¶Keanekaragaman hayati mencakup gen, jenis, dan ekosistem. Di permukaan bumi, ia membentuk pola. Dekat khatulistiwa jenisnya sangat banyak. Makin ke kutub, jenisnya makin sedikit.¶Pola tumbuhan dan hewan yang luas dengan iklim serupa disebut [[bioma]], misalnya hutan hujan tropis, sabana, gurun, hutan gugur, taiga, dan tundra.¶Di Indonesia polanya terbagi tiga. Di barat hidup gajah dan harimau yang mirip hewan Asia. Di timur hidup kanguru pohon dan cendrawasih yang mirip hewan Australia. Di antaranya terdapat wilayah peralihan yang disebut [[Wallacea]].¶Garis Wallace memisahkan Kalimantan dari Sulawesi dan Bali dari Lombok. Garis Weber berada di sebelah timurnya. Maluku Utara termasuk wilayah Wallacea sehingga kaya jenis endemik.
+focus: Endemik = jenis makhluk hidup yang hanya terdapat di satu wilayah tertentu ;; Bioma = wilayah luas dengan iklim, tumbuhan, dan hewan yang khas ;; Wallacea = wilayah peralihan antara fauna Asia dan Australia
+fex: Burung bidadari Halmahera hanya hidup di Maluku Utara ;; Hutan hujan tropis di sekitar khatulistiwa ;; Sulawesi, Nusa Tenggara, dan Maluku
+quiz: Burung bidadari Halmahera disebut endemik karena … || hanya hidup di Maluku Utara || jumlahnya paling banyak || pandai menari || hidup di seluruh dunia || Wilayah persebarannya terbatas.
+quiz: Bioma dengan suhu sangat dingin, lumut, dan tanah beku adalah … || tundra || sabana || gurun || hutan hujan tropis || Terdapat di dekat kutub.
+quiz: Garis Wallace melewati Selat Makassar dan Selat … || Lombok || Sunda || Malaka || Karimata || Memisahkan Bali dan Lombok.
+quiz: Harimau dan gajah Sumatra termasuk fauna bertipe … || Asiatis || Australis || peralihan || kutub || Mirip dengan hewan di daratan Asia.
+quiz: Makin dekat ke khatulistiwa, jumlah jenis makhluk hidup umumnya … || makin banyak || makin sedikit || tetap || menjadi nol || Suhu hangat dan hujan cukup sepanjang tahun.
+task: Catat sepuluh tumbuhan atau hewan di sekitar rumah. Cari mana yang asli daerahmu dan mana yang didatangkan.
+disc: Apa yang hilang dari dunia jika burung bidadari Halmahera punah, padahal banyak orang belum pernah melihatnya?
+pem: Mengapa ada burung yang hanya mau tinggal di Halmahera dan tidak ditemukan di negara lain? || Hutan pagi dengan burung di dahan || sky(#e6f8ec,#ffffff) + ground(174,#7fae5e) + tree(70,178,.75) + tree(330,178,.75) + txt(255,125,"🦜",52) + person(180,198,.85,#c2410c) + txt(200,40,"hanya ada di Maluku Utara",20,#14306e) + txt(200,219,"gen · jenis · ekosistem",14,#ffffff)
+lead: Setiap wilayah memiliki daftar penghuninya sendiri. Membaca polanya membantu kita menjaganya.
+sec: Tingkat keanekaragaman || Gen, jenis, dan ekosistem saling berkaitan. Hilangnya satu tingkat memengaruhi yang lain. || gen → jenis → ekosistem
+sec: Bioma dunia || Iklim membentuk pola hutan hujan tropis, sabana, gurun, hutan gugur, taiga, dan tundra. || suhu + curah hujan = bioma
+sec: Tiga wilayah fauna Indonesia || Asiatis di barat, peralihan di tengah, dan Australis di timur. || garis Wallace dan garis Weber
+sec: Kekayaan Maluku Utara || Burung bidadari, kakatua putih, dan lebah raksasa Wallace adalah contoh kekayaan khasnya. || Wallacea: kaya endemik
+lkpd: Peta Penghuni Nusantara || 80 menit || Tempatkan 12 kartu hewan pada peta Indonesia. Tarik garis Wallace dan Weber, lalu jelaskan pola yang terlihat. ;; Tabel pemetaan: || Pola persebaran fauna || Wilayah;Contoh hewan;Ciri khas;Iklim atau bentang alam / Barat;…;…;… / Peralihan;…;…;… / Timur;…;…;… / Maluku Utara;…;…;…
+proj: Paspor Satwa Halmahera || Kelompok (3–4 orang) || Bagaimana memperkenalkan satwa endemik daerah kita kepada anak SD? || Buku paspor bergambar berisi lima satwa, wilayah hidup, ancaman, dan cara menjaganya. || Pilih lima satwa Maluku Utara. ;; Cari datanya dari sumber tepercaya. ;; Buat peta wilayah hidupnya. ;; Tulis ancaman dan cara menjaganya. ;; Bacakan di satu SD. || “Kenal, lalu sayang.”
+game: Kabur dari Hutan Bioma || 🦜 || escape || Temukan jalan keluar dengan mengenali bioma, garis fauna, dan satwa endemik. || Bioma dunia ;; Fauna Indonesia ;; Endemik dan tingkatnya
+g1: Padang rumput dengan pohon jarang disebut … || sabana || taiga || tundra
+g1: Hutan pohon jarum di daerah dingin disebut … || taiga || sabana || gurun
+g1: Kaktus dan unta merupakan ciri bioma … || gurun || taiga || hutan hujan
+g1: Pohon menggugurkan daun pada musim gugur terdapat di bioma … || hutan gugur || tundra || sabana
+g1: Pohon tinggi, lembap, dan hujan sepanjang tahun merupakan ciri … || hutan hujan tropis || gurun || tundra
+g2: Orang utan termasuk fauna … || Asiatis || Australis || peralihan
+g2: Cendrawasih termasuk fauna … || Australis || Asiatis || kutub
+g2: Komodo dan anoa hidup di wilayah … || peralihan || Asiatis || Australis
+g2: Garis yang memisahkan Kalimantan dan Sulawesi adalah garis … || Wallace || khatulistiwa || pantai
+g2: Maluku Utara termasuk wilayah … || Wallacea || Sunda || Sahul
+g3: Perbedaan warna bunga pada satu jenis termasuk keanekaragaman … || gen || ekosistem || bioma
+g3: Hutan bakau dan terumbu karang menunjukkan keanekaragaman … || ekosistem || gen || warna
+g3: Jenis yang hanya hidup di satu wilayah disebut … || endemik || invasif || kosmopolit
+g3: Tokoh yang mencatat burung bidadari pada 1858 adalah … || Wallace || Newton || Wegener
+g3: Keadaan ketika satu jenis hilang selamanya disebut … || punah || migrasi || adaptasi
+info: Pola Hayati || 🌳:Bioma:iklim membentuk hidup ;; 🐘:Barat:mirip Asia ;; 🦎:Tengah:Wallacea ;; 🦘:Timur:mirip Australia || Kaya jenis, mudah hilang
+flow: Membaca Persebaran || io:Input: satu jenis hewan atau tumbuhan ;; p:Tandai tempat hidupnya pada peta ;; p:Bandingkan dengan iklim dan garis fauna ;; d:Apakah hanya terdapat di satu wilayah?|Cari wilayah hidup lainnya ;; p:Catat sebagai endemik dan cari ancamannya ;; io:Output: pola persebaran
+## 4
+meta: sem=1 | el=1 | emoji=🧬 | model=PBL | mode=read | tp=F.1.4
+title: Penyebab Persebaran Keanekaragaman Hayati
+desc: Menganalisis faktor yang menyebabkan persebaran flora dan fauna serta upaya pelestariannya.
+tt: Kasus – dua pulau berdekatan, hewan berbeda
+mt: Selat Sempit yang Memisahkan
+text: Jarak Bali dan Lombok hanya sekitar 35 kilometer. Akan tetapi, Wallace menemukan burung yang sangat berbeda di kedua pulau. Mengapa selat yang sempit dapat memisahkan dunia?¶Jawabannya berada di dasar laut dan di masa lalu. Pada [[zaman es]], permukaan laut turun lebih dari 100 meter. Sumatra, Jawa, dan Kalimantan menyatu dengan Asia. Papua menyatu dengan Australia. Selat Lombok terlalu dalam sehingga tetap berair. Hewan darat tidak dapat menyeberang.¶Persebaran dipengaruhi empat faktor: [[iklim]], tanah, bentuk muka bumi, dan makhluk hidup lain termasuk manusia. Di gunung, makin tinggi tempatnya makin dingin sehingga tumbuhannya berbeda.¶Laut dan pegunungan menjadi penghalang alami. Setelah terpisah lama, makhluk hidup menyesuaikan diri sampai muncul jenis baru.¶Kini manusia mempercepat perubahan. Pembukaan hutan memecah tempat hidup, perdagangan membawa jenis asing. Pelestarian dilakukan di tempat aslinya, disebut [[in situ]], misalnya Taman Nasional Aketajawe Lolobata, atau di luar tempat aslinya, disebut ex situ, misalnya kebun raya.
+focus: Faktor klimatik = pengaruh suhu, hujan, angin, dan cahaya terhadap persebaran makhluk hidup ;; Penghalang alami = bentang alam yang membatasi perpindahan makhluk hidup ;; Pelestarian in situ = perlindungan makhluk hidup di tempat hidup aslinya
+fex: Lumut melimpah di puncak gunung yang dingin dan lembap ;; Selat Lombok yang dalam memisahkan hewan Bali dan Lombok ;; Taman Nasional Aketajawe Lolobata di Halmahera
+quiz: Hewan darat Bali dan Lombok berbeda terutama karena … || Selat Lombok yang dalam tidak pernah menjadi daratan || jarak keduanya ribuan kilometer || Lombok tidak memiliki hutan || Bali baru terbentuk kemarin || Saat zaman es selat itu tetap berair.
+quiz: Pada zaman es, Jawa, Sumatra, dan Kalimantan menyatu dengan … || Asia || Australia || Afrika || Amerika || Terhubung melalui Paparan Sunda.
+quiz: Perubahan tumbuhan dari kaki sampai puncak gunung terutama dipengaruhi oleh … || suhu dan ketinggian || jumlah penduduk || bahasa || arah kiblat || Suhu turun sekitar 0,6 °C setiap naik 100 meter.
+quiz: Kebun raya termasuk pelestarian … || ex situ || in situ || alami tanpa manusia || laut dalam || Tumbuhan dirawat di luar tempat aslinya.
+quiz: Taman nasional di Halmahera yang melindungi burung bidadari adalah … || Aketajawe Lolobata || Ujung Kulon || Way Kambas || Lorentz || Terletak di Maluku Utara.
+task: Ukur suhu di dua tempat berbeda, misalnya tepi pantai dan bawah pohon. Tulis tumbuhan yang ada di masing-masing tempat.
+disc: Bolehkah kucing dan tikus yang dibawa manusia dimusnahkan dari pulau kecil demi melindungi burung endemik?
+pem: Dari Bali kamu dapat melihat Lombok. Mengapa harimau dan pelatuk tidak pernah menyeberang? || Dua pulau yang dipisahkan selat dalam || sky(#e4f2ff,#ffffff) + sea(150,#4a9cc9,#123f63) + mount(75,152,150,50) + mount(325,152,150,50) + txt(75,88,"🐅",32) + txt(325,88,"🦜",32) + txt(200,120,"35 km",16,#b91c1c) + txt(200,40,"dekat, tetapi terpisah",20,#14306e) + txt(200,200,"selat yang dalam",16,#ffffff)
+lead: Untuk memahami peta hewan hari ini, kita perlu melihat laut dan es jutaan tahun lalu.
+sec: Sejarah geologi || Turun naiknya permukaan laut menyatukan dan memisahkan pulau. Paparan Sunda terhubung Asia, Paparan Sahul terhubung Australia. || laut turun → jembatan darat
+sec: Empat faktor persebaran || Klimatik, edafik atau tanah, fisiografik atau bentuk muka bumi, dan biotik atau makhluk hidup. || iklim, tanah, relief, makhluk hidup
+sec: Penghalang dan penyesuaian || Laut, gunung, dan gurun membatasi perpindahan. Kelompok yang terpisah lama berkembang menjadi berbeda. || terpisah → berubah → jenis baru
+sec: Ancaman dan pelestarian || Hilangnya hutan, perburuan, jenis asing, dan perubahan iklim mengancam. Pelestarian dilakukan in situ dan ex situ. || lindungi rumahnya, bukan hanya hewannya
+lkpd: Percobaan Zaman Es || 80 menit || Gunakan peta kedalaman laut. Bayangkan laut turun 120 meter. Tentukan pulau yang menyatu dan yang tetap terpisah, lalu jelaskan akibatnya bagi hewan. ;; Tabel percobaan: || Laut turun 120 meter || Selat;Kedalaman (m);Menjadi daratan;Akibat bagi hewan / Selat Sunda;sekitar 50;…;… / Laut Jawa;sekitar 50;…;… / Selat Lombok;lebih dari 250;…;… / Laut Maluku;ribuan;…;…
+proj: Penjaga Rumah Satwa || Kelompok (4–5 orang) || Ancaman apa yang paling dekat dengan satwa di sekitar kita, dan apa yang dapat kita lakukan? || Peta ancaman satu tempat hidup dan satu tindakan kecil yang dijalankan selama dua minggu. || Pilih satu tempat, misalnya bakau atau hutan kampung. ;; Catat penghuninya. ;; Petakan ancamannya. ;; Jalankan satu tindakan. ;; Laporkan perubahan yang terlihat. || “Jaga rumahnya, penghuninya selamat.”
+game: Roket Zaman Es || 🧬 || rocket || Luncurkan roket melintasi waktu dengan memahami faktor dan pelestarian. || Sejarah geologi ;; Faktor persebaran ;; Pelestarian
+g1: Paparan yang menghubungkan Kalimantan dengan Asia adalah … || Sunda || Sahul || Arafura
+g1: Paparan yang menghubungkan Papua dengan Australia adalah … || Sahul || Sunda || Natuna
+g1: Pada zaman es, permukaan laut … || turun || naik || tetap
+g1: Halmahera tetap terpisah karena dikelilingi laut … || dalam || dangkal || beku
+g1: Kelompok hewan yang lama terpisah dapat menjadi … || jenis baru || batu || tumbuhan
+g2: Curah hujan termasuk faktor … || klimatik || edafik || biotik
+g2: Kesuburan tanah termasuk faktor … || edafik || klimatik || biotik
+g2: Ketinggian gunung termasuk faktor … || fisiografik || edafik || biotik
+g2: Burung yang menyebarkan biji termasuk faktor … || biotik || klimatik || edafik
+g2: Setiap naik 100 meter, suhu turun sekitar … || 0,6 °C || 6 °C || 60 °C
+g3: Cagar alam termasuk pelestarian … || in situ || ex situ || industri
+g3: Bank benih termasuk pelestarian … || ex situ || in situ || liar
+g3: Jenis asing yang merugikan penghuni asli disebut … || invasif || endemik || langka
+g3: Membeli kakatua hasil tangkapan liar berarti … || mendukung perburuan || melestarikan || memulihkan hutan
+g3: Hutan yang terpotong-potong membuat satwa … || sulit bertemu pasangan || makin sehat || bertambah cepat
+info: Penyebab Persebaran || 🧊:Zaman es:laut turun ;; 🌡️:Iklim dan tanah:tempat cocok ;; 🌊:Penghalang:laut dan gunung ;; 🛡️:Lestari:in situ dan ex situ || Terpisah lama, menjadi khas
+flow: Mencari Penyebab || io:Input: persebaran satu jenis ;; p:Periksa iklim, tanah, dan ketinggiannya ;; p:Periksa laut atau gunung yang membatasi ;; d:Apakah wilayah itu pernah menyatu?|Jelaskan sebagai keterpisahan lama ;; p:Hubungkan dengan sejarah permukaan laut ;; io:Output: penyebab persebaran
+## 5
+meta: sem=1 | el=2 | emoji=👨‍👩‍👧 | model=Discovery | mode=read | tp=F.2.1
+title: Dinamika Penduduk Indonesia
+desc: Mendeskripsikan jumlah, pertumbuhan, susunan, dan persebaran penduduk Indonesia dengan data.
+tt: Kasus – posyandu yang makin sepi
+mt: Bayi Berkurang, Lansia Bertambah
+text: Bidan Ani sudah 25 tahun bekerja di sebuah pulau. Dahulu ia menimbang 80 bayi setiap bulan. Sekarang hanya 34. Sebaliknya, lansia yang memeriksakan tekanan darah makin banyak.¶Perubahan jumlah, susunan, dan persebaran penduduk disebut [[dinamika penduduk]]. Penyebabnya kelahiran, kematian, dan perpindahan.¶Menurut Survei Penduduk Antar Sensus 2025, penduduk Indonesia berjumlah 284,67 juta jiwa. Lajunya melambat menjadi 1,08 persen setahun. Setiap perempuan rata-rata melahirkan 2,13 anak. Penduduk lansia mencapai 11,97 persen.¶Untuk membandingkan wilayah, kita memakai ukuran. [[Kepadatan penduduk]] adalah jumlah penduduk dibagi luas wilayah. Rasio ketergantungan membandingkan usia 0–14 dan 65 tahun ke atas dengan usia 15–64 tahun. Pada tahun 2025 nilainya 45,05. Artinya, setiap 100 orang usia produktif menanggung sekitar 45 orang.¶Persebarannya tidak merata: 55,65 persen penduduk tinggal di Pulau Jawa. Susunan umur digambarkan dengan [[piramida penduduk]], yang membantu pemerintah merencanakan sekolah, pekerjaan, dan layanan lansia.
+focus: Pertumbuhan alami = selisih kelahiran dan kematian ;; Kepadatan penduduk = jumlah penduduk setiap satuan luas wilayah ;; Rasio ketergantungan = perbandingan usia nonproduktif dengan usia produktif dikali 100
+fex: Lahir 900 orang dan meninggal 300 orang, bertambah 600 orang ;; 12.000 jiwa di wilayah 40 km² berarti 300 jiwa/km² ;; 45 orang ditanggung setiap 100 orang usia produktif
+quiz: Kampung dengan 6.000 jiwa dan luas 20 km² memiliki kepadatan … || 300 jiwa/km² || 120 jiwa/km² || 120.000 jiwa/km² || 30 jiwa/km² || 6.000/20.
+quiz: Dalam setahun lahir 500 orang dan meninggal 180 orang. Pertumbuhan alaminya … || 320 orang || 680 orang || 180 orang || 500 orang || 500 − 180.
+quiz: Rasio ketergantungan 45 berarti … || 100 orang usia produktif menanggung sekitar 45 orang || 45 orang bekerja || 45 persen penduduk lansia || setiap keluarga memiliki 45 anak || Pembandingnya adalah usia produktif.
+quiz: Laju pertumbuhan penduduk Indonesia hasil SUPAS 2025 adalah … || 1,08% per tahun || 2,13% per tahun || 11,97% per tahun || 45,05% per tahun || 2,13 adalah angka kelahiran total.
+quiz: Piramida penduduk yang alasnya lebar menunjukkan … || banyak anak-anak || banyak lansia || tidak ada bayi || semua orang bekerja || Alas menggambarkan kelompok umur termuda.
+task: Data umur semua anggota keluargamu dan tiga tetangga. Kelompokkan 0–14, 15–64, dan 65 tahun ke atas, lalu hitung rasio ketergantungannya.
+disc: Apakah pertumbuhan penduduk yang melambat selalu kabar baik? Jelaskan dari sisi sekolah, pekerjaan, dan lansia.
+pem: Kelas TK makin kosong, sedangkan antrean lansia di puskesmas makin panjang. Apa yang sedang terjadi? || Keluarga tiga generasi di depan rumah || sky(#fff3e0,#ffffff) + ground(174,#d9c79f) + house(200,174,1.1,#fdf3dc,#c0392b) + person(70,196,.65,#e0405a) + person(115,196,.95,#2563c9) + person(290,196,.95,#0f766e) + person(335,196,.95,#7c3aed) + txt(45,85,"34 bayi",14,#b91c1c) + txt(335,66,"lansia ↑",14,#6d28d9) + txt(200,40,"siapa yang bertambah?",20,#14306e) + txt(200,219,"lahir · mati · pindah",14,#7c2d12)
+lead: Angka penduduk adalah cerita tentang siapa yang lahir, pergi, bekerja, dan menua.
+sec: Tiga penyebab perubahan || Fertilitas, mortalitas, dan migrasi mengubah jumlah serta susunan penduduk. || alami = lahir − mati
+sec: Ukuran penting || Kepadatan, rasio jenis kelamin, rasio ketergantungan, dan laju pertumbuhan. || RK = (0–14 + 65+)/(15–64) × 100
+sec: Piramida penduduk || Alas lebar disebut ekspansif, hampir lurus disebut stasioner, dan alas menyempit disebut konstriktif. || bentuk → rencana
+sec: Persebaran dan mobilitas || Penduduk terkumpul di Jawa. Migrasi dipengaruhi pekerjaan, pendidikan, dan bencana. || 55,65% di Jawa (SUPAS 2025)
+lkpd: Membaca Dua Pulau || 80 menit || Hitung kepadatan, pertumbuhan alami, rasio jenis kelamin, dan rasio ketergantungan dua pulau contoh. Tentukan layanan yang harus didahulukan. ;; Tabel hitungan: || Data dua pulau || Ukuran;Pulau Kenari;Pulau Damar;Artinya / Penduduk;8.000;5.000;… / Luas (km²);40;50;… / Usia 0–14;2.600;900;… / Usia 15–64;5.000;3.200;… / Usia 65+;400;900;… / Rasio ketergantungan;…;…;…
+proj: Sensus Mini Kampung || Kelompok (4–5 orang) || Layanan apa yang paling diperlukan kampung kita menurut susunan umurnya? || Piramida penduduk satu RT dan satu saran layanan yang didukung data. || Minta izin ketua RT. ;; Data umur dan jenis kelamin tanpa nama. ;; Buat piramidanya. ;; Hitung tiga ukuran. ;; Serahkan saran kepada RT. || “Angka kecil, keputusan besar.”
+game: Duel Angka Penduduk || 👨‍👩‍👧 || duel || Menangkan duel dengan menghitung dan membaca ukuran penduduk. || Pertumbuhan ;; Kepadatan dan rasio ;; Piramida dan persebaran
+g1: Istilah untuk kelahiran adalah … || fertilitas || mortalitas || migrasi
+g1: Istilah untuk kematian adalah … || mortalitas || fertilitas || urbanisasi
+g1: Lahir 80, meninggal 30. Pertambahan alaminya … || 50 || 110 || 30
+g1: Penduduk masuk 40 dan keluar 65. Migrasi bersihnya … || −25 || 25 || 105
+g1: Perpindahan dari desa ke kota disebut … || urbanisasi || transmigrasi || emigrasi
+g2: 9.000 jiwa di 30 km². Kepadatannya … || 300 jiwa/km² || 270 jiwa/km² || 3.000 jiwa/km²
+g2: Laki-laki 510 dan perempuan 500. Rasio jenis kelaminnya … || 102 || 98 || 1.010
+g2: Usia nonproduktif 400 dan produktif 800. Rasio ketergantungannya … || 50 || 200 || 32
+g2: Usia produktif menurut demografi adalah … tahun || 15–64 || 0–14 || 65 ke atas
+g2: Rasio ketergantungan yang rendah berarti beban usia produktif … || ringan || berat || tidak ada hubungan
+g3: Piramida dengan alas lebar disebut … || ekspansif || konstriktif || stasioner
+g3: Piramida dengan alas menyempit disebut … || konstriktif || ekspansif || agraris
+g3: Pulau dengan penduduk terbanyak di Indonesia adalah … || Jawa || Halmahera || Papua
+g3: Banyak bayi berarti pemerintah perlu menambah … || imunisasi dan PAUD || panti lansia saja || pelabuhan
+g3: Banyak lansia berarti pemerintah perlu menambah … || layanan kesehatan lansia || boks bayi || taman kanak-kanak saja
+info: Dinamika Penduduk || 👶:Lahir:fertilitas ;; ⚰️:Mati:mortalitas ;; 🚢:Pindah:migrasi ;; 📊:Ukur:kepadatan dan rasio || Angka untuk merencanakan
+flow: Mengolah Data Penduduk || io:Input: data umur dan luas wilayah ;; p:Kelompokkan 0–14, 15–64, dan 65+ ;; p:Hitung kepadatan dan rasionya ;; d:Apakah beban usia produktif tinggi?|Rencanakan pekerjaan bagi usia produktif ;; p:Dahulukan pendidikan dan kesehatan ;; io:Output: saran layanan
+## 6
+meta: sem=1 | el=2 | emoji=🏙️ | model=PjBL | mode=project | tp=F.2.2
+title: Proyek Solusi Demografi
+desc: Merancang solusi untuk dampak fenomena demografi, misalnya bonus demografi, urbanisasi, dan penuaan penduduk.
+tt: Proyek – pemuda yang pergi
+mt: Pulau yang Kehilangan Pemuda
+text: Setiap Juli, kapal membawa lulusan SMA meninggalkan Pulau Kenari. Dari 60 lulusan tahun lalu, 48 orang pergi dan hanya 6 yang kembali. Kebun terbengkalai. Lansia tinggal sendiri.¶Indonesia sedang menikmati [[bonus demografi]], yaitu masa ketika penduduk usia produktif jauh lebih banyak daripada usia nonproduktif. Bonus itu hanya menguntungkan jika pemudanya sehat, terampil, dan memiliki pekerjaan. Jika tidak, ia menjadi beban.¶Pada saat yang sama, penduduk menua. BPS menyatakan Indonesia sudah memasuki masa [[penuaan penduduk]] karena lansia mencapai 11,97 persen pada tahun 2025.¶Tim murid Pulau Kenari tidak menyuruh pemuda tinggal. Mereka bertanya apa yang membuat orang mau kembali. Jawabannya: pekerjaan, internet, dan pengakuan. Tim lalu merancang rumah olah pala dengan tempat kerja bersama.¶Setahun kemudian 14 pemuda kembali. Jumlahnya kecil, tetapi lebih dari dua kali tahun sebelumnya. Pada proyek ini kelompokmu memilih satu fenomena demografi, mencari datanya, dan merancang [[solusi]] yang dapat diuji.
+focus: Bonus demografi = masa ketika penduduk usia produktif jauh lebih banyak daripada usia nonproduktif ;; Penuaan penduduk = bertambahnya bagian penduduk lanjut usia ;; Faktor penarik = keadaan yang membuat orang mau datang atau kembali ke suatu tempat
+fex: Rasio ketergantungan di bawah 50 ;; Lansia Indonesia mencapai 11,97 persen pada 2025 ;; Pekerjaan dan internet membuat pemuda kembali
+quiz: Dari 60 lulusan, 48 orang pergi. Persentasenya … || 80% || 48% || 60% || 20% || 48/60.
+quiz: Bonus demografi menguntungkan jika … || usia produktif terampil dan bekerja || semua pemuda merantau || kelahiran nol || lansia tidak dirawat || Jumlah harus disertai mutu.
+quiz: Pemuda yang kembali naik dari 6 menjadi 14 orang, yaitu menjadi sekitar … || 2,3 kali || 8 kali || 1,4 kali || 20 kali || 14/6.
+quiz: Internet dan pekerjaan di pulau termasuk faktor … || penarik || pendorong || alam || penghambat kelahiran || Membuat orang mau datang.
+quiz: Langkah tim yang membuat solusinya tepat adalah … || bertanya kepada pemuda yang pergi || melarang kapal berangkat || memarahi lulusan || menutup SMA || Kebutuhan sebenarnya diketahui.
+task: Tanyakan kepada lima lulusan atau kakak kelas: mengapa pergi, dan apa yang membuat mereka mau kembali?
+disc: Apakah merantau merugikan daerah asal? Pertimbangkan kiriman uang, keterampilan, dan kesepian orang tua.
+pem: Jika semua temanmu merantau setelah lulus, siapa yang akan merawat kampung dan orang tua? || Kapal pergi meninggalkan pulau dan seorang lansia || sky(#fff0e0,#ffffff) + sea(165,#7cc6e6,#3b8fbd) + ground(196,#d9c79f) + boat(290,178,1.1) + house(70,192,.75,#fdf3dc,#c0392b) + person(145,198,.9,#7c3aed) + txt(290,100,"48 pergi",17,#b91c1c) + txt(290,124,"6 kembali",15,#0f766e) + txt(200,40,"siapa yang tinggal?",20,#14306e) + txt(200,220,"data · tanya · rancang · uji",13,#7c2d12)
+lead: Penduduk bukan masalah yang harus dikurangi, melainkan orang yang perlu diberi kesempatan.
+sec: Mengenali fenomena || Bonus demografi, pengangguran muda, urbanisasi, penuaan, dan pernikahan dini memerlukan jawaban berbeda. || pilih satu, cari datanya
+sec: Pendorong dan penarik || Faktor pendorong membuat orang pergi. Faktor penarik membuat orang datang. || kurangi pendorong, tambah penarik
+sec: Merancang solusi || Tentukan sasaran, kegiatan, biaya, mitra, dan ukuran keberhasilan. || kecil, terukur, dapat diuji
+sec: Mengukur dampak || Bandingkan data sebelum dan sesudah serta dengarkan pengalaman warga. || 6 → 14 orang kembali
+lkpd: Lembar Rancangan Solusi Demografi || 80 menit dan pelaksanaan 2–3 minggu || Pilih satu fenomena demografi. Kumpulkan data, temukan faktor pendorong dan penariknya, lalu rancang solusi yang dapat diuji. ;; Tabel rancangan: || Rancangan solusi || Bagian;Isi;Sumber data / Fenomena yang dipilih;…;… / Data awal;…;… / Faktor pendorong;…;… / Faktor penarik;…;… / Solusi dan sasaran;…;… / Mitra dan biaya;…;… / Ukuran keberhasilan;…;…
+proj: Solusi untuk Kampung || Kelompok (4–6 orang) || Bagaimana menjawab satu fenomena demografi di kampung kita dengan cara yang dapat diuji? || Peta data, rancangan solusi, hasil uji kecil, dan saran bagi pemerintah desa atau kelurahan. || Pilih fenomena dan kumpulkan data. ;; Wawancarai pihak yang mengalaminya. ;; Rancang solusi bersama mitra. ;; Uji selama dua minggu. ;; Ukur dan presentasikan hasilnya. || “Beri alasan untuk kembali.”
+game: Kabur dari Pulau Sepi || 🏙️ || escape || Hidupkan kembali pulau dengan membaca data dan memilih solusi yang tepat. || Fenomena demografi ;; Pendorong dan penarik ;; Solusi dan ukuran
+g1: Usia produktif jauh lebih banyak daripada nonproduktif disebut … || bonus demografi || krisis pangan || transmigrasi
+g1: Lansia makin banyak disebut … || penuaan penduduk || ledakan bayi || urbanisasi
+g1: Kota makin padat karena pendatang dari desa disebut … || urbanisasi || emigrasi || mortalitas
+g1: Pemuda terdidik meninggalkan daerah asal disebut … || brain drain || baby boom || sensus
+g1: Bonus demografi menjadi beban jika banyak … || pengangguran || pekerja terampil || wirausaha
+g2: Sulit mencari pekerjaan di desa termasuk faktor … || pendorong || penarik || netral
+g2: Kampus di kota termasuk faktor … || penarik || pendorong || bencana
+g2: Bencana alam di daerah asal termasuk faktor … || pendorong || penarik || budaya
+g2: Usaha olahan pala di pulau dapat menjadi faktor … || penarik || pendorong || penghambat
+g2: Upah tinggi di kawasan industri termasuk faktor … || penarik || pendorong || alam
+g3: Solusi bagi lansia yang tinggal sendiri adalah … || kunjungan dan layanan kesehatan rutin || memindahkan pelabuhan || menutup posyandu
+g3: Solusi pengangguran muda adalah … || pelatihan sesuai kebutuhan kerja || menambah hari libur || melarang kuliah
+g3: Pemuda kembali naik dari 5 menjadi 15, yaitu menjadi … || 3 kali || 10 kali || 2 kali
+g3: Data awal diperlukan untuk … || membandingkan hasil || menghias laporan || mengganti nama tim
+g3: Solusi yang baik disusun bersama … || pihak yang mengalaminya || orang yang tidak terdampak saja || penonton
+info: Solusi Demografi || 📊:Data:siapa yang berubah ;; ↔️:Sebab:pendorong dan penarik ;; 🛠️:Rancang:kecil dan terukur ;; 📈:Ukur:sebelum dan sesudah || Beri alasan untuk kembali
+flow: Merancang Solusi || io:Input: satu fenomena demografi ;; p:Kumpulkan data dan wawancara ;; p:Temukan pendorong dan penariknya ;; d:Apakah solusinya menjawab penyebab utama?|Ubah rancangan bersama warga ;; p:Uji kecil dan ukur hasilnya ;; io:Output: solusi yang terbukti

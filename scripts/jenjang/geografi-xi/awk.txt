@@ -1,0 +1,84 @@
+## 1
+C Matahari di Tiga Kota | Di Kelas X murid belajar membaca peta. Ia menelepon teman di tiga kota pada waktu yang sama dan mencatat jam di setiap kota pada tabel berikut. Ia heran karena jamnya berbeda-beda. | Kota;Jam / Ternate;08.00 / Makassar;07.00 / Medan;06.00
+P Kota yang mataharinya terbit paling dahulu adalah … || Ternate || Makassar || Medan || semuanya bersamaan || Letaknya paling timur.
+K Pernyataan yang benar adalah … || *Indonesia memiliki lebih dari satu zona waktu || *Makin ke timur, jamnya lebih dahulu || *Selisih Ternate dan Medan dua jam || Semua kota memiliki jam yang sama || Medan terletak di sebelah timur Ternate || 08.00 dikurangi 06.00.
+C Mencari Letak di Peta | Seorang murid memperhatikan empat tempat pada peta Maluku Utara. Arah tempat itu dari Pulau Ternate ditulis pada tabel berikut. Ia berlatih menyebut letak suatu tempat terhadap tempat lain. | Tempat;Arah dari Ternate / Pulau Tidore;selatan / Pulau Halmahera;timur / Pulau Hiri;utara / Laut Maluku;barat
+P Pulau yang terletak di sebelah timur Ternate adalah … || Halmahera || Tidore || Hiri || tidak ada || Lihat kolom arah.
+G Tentukan Benar atau Salah. || Letak suatu tempat dapat dijelaskan dengan arah =B ;; Pulau Hiri berada di selatan Ternate =S || Hiri berada di sebelah utara.
+## 2
+C Habis atau Pulih | Kelompok murid mendata lima kekayaan alam di sekitar pulaunya dan menulis apakah dapat pulih, seperti pada tabel berikut. Mereka ingin tahu mana yang harus dihemat. | Kekayaan alam;Dapat pulih / Ikan;ya / Kelapa;ya / Nikel;tidak / Angin;ya / Pasir pantai;sangat lambat
+P Kekayaan alam yang akan habis setelah ditambang adalah … || nikel || ikan || kelapa || angin || Tidak dapat pulih dalam waktu manusia.
+K Tindakan yang bijak adalah … || *menangkap ikan dengan ukuran cukup besar || *menanam kembali kelapa || *tidak mengeruk pasir pantai sembarangan || menangkap semua anak ikan || membakar hutan || Memberi waktu untuk pulih.
+C Dari Kelapa Menjadi Uang | Ibu Nur membandingkan hasil penjualan sepuluh butir kelapa dalam tiga bentuk pada tabel berikut (data contoh). Ia sedang memutuskan apakah akan membeli alat pemeras santan. | Bentuk;Hasil penjualan (Rp) / Kelapa utuh;50.000 / Santan kemasan;90.000 / Minyak kelapa;140.000
+P Bentuk yang memberi hasil terbesar adalah … || minyak kelapa || kelapa utuh || santan kemasan || semuanya sama || Rp140.000.
+G Tentukan Benar atau Salah. || Mengolah bahan dapat menambah nilainya =B ;; Kelapa utuh selalu paling menguntungkan =S || Hasilnya justru paling kecil.
+## 3
+C Penghuni Tiga Tempat | Murid mengamati hewan di tiga tempat dekat rumahnya. Hasilnya ditulis pada tabel berikut (data contoh). Ia ingin tahu mengapa penghuni setiap tempat berbeda. | Tempat;Hewan yang terlihat / Hutan bakau;kepiting dan burung raja udang / Kebun pala;kupu-kupu dan kakatua / Terumbu karang;ikan badut dan bintang laut
+P Hewan yang hidup di terumbu karang adalah … || ikan badut || kakatua || kupu-kupu || burung raja udang || Lihat baris ketiga.
+K Pernyataan yang benar adalah … || *Setiap tempat memiliki penghuni yang khas || *Bakau menjadi tempat hidup kepiting || *Merusak tempat hidup membahayakan penghuninya || Semua hewan dapat hidup di karang || Kakatua hidup di laut || Tempat hidup menentukan penghuninya.
+C Banyak Jenis atau Banyak Jumlah | Dua kebun diamati selama satu jam. Banyaknya pohon dan jenisnya ditulis pada tabel berikut (data contoh). Murid diminta menentukan kebun yang lebih beragam. | Kebun;Jumlah pohon;Jumlah jenis / Kebun A;200;1 / Kebun B;80;14
+P Kebun yang lebih beragam adalah … || B || A || keduanya sama || tidak dapat diketahui || Memiliki 14 jenis.
+G Tentukan Benar atau Salah. || Keberagaman dilihat dari jumlah jenisnya =B ;; Kebun dengan pohon terbanyak pasti paling beragam =S || Kebun A hanya memiliki satu jenis.
+## 4
+C Naik ke Puncak | Pendaki mencatat suhu dan tumbuhan yang dilihatnya di tiga ketinggian pada tabel berikut (data contoh). Ia berangkat dari pantai pada pagi hari dan tiba di atas pada siang hari. | Ketinggian (m);Suhu (°C);Tumbuhan / 0;30;kelapa / 700;26;cengkih dan pala / 1.500;21;lumut dan paku
+P Makin tinggi tempatnya, suhunya … || makin rendah || makin tinggi || tetap || tidak dapat diukur || Dari 30 °C menjadi 21 °C.
+K Pernyataan yang benar adalah … || *Tumbuhan berbeda pada setiap ketinggian || *Kelapa tumbuh di dekat pantai || *Suhu memengaruhi tumbuhan || Lumut paling banyak di pantai yang panas || Cengkih tumbuh di puncak bersalju || Iklim ikut menentukan tumbuhan.
+C Menyeberang atau Tidak | Murid membahas kemampuan empat makhluk hidup menyeberangi selat selebar 30 kilometer. Dugaannya ditulis pada tabel berikut. Ia menghubungkannya dengan perbedaan hewan antarpulau. | Makhluk;Dapat menyeberang sendiri / Burung laut;ya / Rusa;sulit / Buah kelapa;ya, mengapung / Katak;sulit
+P Yang dapat menyeberang karena mengapung adalah … || buah kelapa || rusa || katak || burung laut || Dibawa arus laut.
+G Tentukan Benar atau Salah. || Laut dapat menjadi penghalang bagi sebagian hewan =B ;; Semua makhluk hidup dapat menyeberang dengan mudah =S || Rusa dan katak sulit menyeberang.
+## 5
+C Kelas yang Makin Kecil | Kepala SD mencatat jumlah murid baru selama empat tahun pada grafik berikut (data contoh). Kampungnya tetap berpenduduk, tetapi banyak keluarga muda pindah ke kota. | G:bar|Murid baru setiap tahun|2023,2024,2025,2026|36,30,25,18|murid
+P Berapa penurunan murid baru dari 2023 sampai 2026? || 18 murid || 36 murid || 54 murid || 11 murid || 36 − 18.
+K Penyebab yang mungkin adalah … || *keluarga muda pindah || *kelahiran berkurang || *anak bersekolah di tempat lain || jumlah bangku bertambah || cat sekolah diganti || Jumlah penduduk dipengaruhi kelahiran dan perpindahan.
+C Padat atau Lengang | Dua pulau dibandingkan jumlah penduduk dan luasnya pada tabel berikut (data contoh). Murid harus menentukan pulau yang lebih padat, bukan yang penduduknya lebih banyak. | Pulau;Penduduk;Luas (km²) / Kenari;8.000;40 / Damar;6.000;15
+P Pulau yang lebih padat adalah … || Damar || Kenari || keduanya sama || tidak dapat dihitung || Damar 400 jiwa/km², Kenari 200 jiwa/km².
+G Tentukan Benar atau Salah. || Kepadatan dihitung dengan membagi penduduk dengan luas =B ;; Pulau berpenduduk terbanyak pasti paling padat =S || Kenari lebih banyak penduduknya, tetapi lebih lengang.
+## 6
+C Mengapa Mereka Pergi | Murid menanyai 30 lulusan yang merantau dari pulaunya. Alasannya ditulis pada tabel berikut (data contoh). Ia ingin mencari hal yang dapat diperbaiki di kampungnya. | Alasan;Jumlah / Mencari pekerjaan;16 / Kuliah;11 / Ikut keluarga;3
+P Alasan terbanyak adalah … || mencari pekerjaan || kuliah || ikut keluarga || bosan || Ada 16 orang.
+K Hal yang dapat membuat mereka mau kembali adalah … || *pekerjaan di pulau || *pelatihan usaha || *internet yang baik || pelabuhan ditutup || larangan bertemu keluarga || Menjawab alasan mereka pergi.
+C Siapa yang Merawat Kakek | Petugas posyandu mencatat keadaan lansia di sebuah kampung pada tabel berikut (data contoh). Ia mengajak murid memikirkan bantuan yang sederhana dan dapat dilakukan setiap minggu. | Keadaan;Jumlah lansia / Tinggal bersama anak;22 / Tinggal berdua;9 / Tinggal sendiri;14
+P Kelompok yang paling memerlukan kunjungan adalah lansia yang tinggal … || sendiri || bersama anak || di kota || berdua dengan cucu || Tidak ada yang membantu di rumah.
+G Tentukan Benar atau Salah. || Kunjungan mingguan adalah contoh bantuan sederhana =B ;; Lansia tidak memerlukan teman bicara =S || Perhatian juga diperlukan.
+## 7
+C Cuaca Minggu Ini | Murid mencatat cuaca di sekolahnya selama empat hari pada tabel berikut. Temannya langsung menyimpulkan bahwa iklim telah berubah. Guru meminta mereka memeriksa kesimpulan itu. | Hari;Cuaca / Senin;hujan / Selasa;cerah / Rabu;hujan lebat / Kamis;berawan
+P Catatan itu menunjukkan … || cuaca || iklim || musim di seluruh dunia || gempa || Keadaan harian yang singkat.
+K Pernyataan yang benar adalah … || *Cuaca dapat berubah setiap hari || *Iklim memerlukan catatan yang sangat panjang || *Empat hari belum cukup untuk menilai iklim || Iklim berubah setiap jam || Cuaca selalu sama || Iklim dihitung dari puluhan tahun.
+C Air di Halaman Rumah | Warga pesisir mencatat berapa kali air pasang masuk ke halaman setiap tahun pada tabel berikut (data contoh). Mereka bertanya apakah hal itu berkaitan dengan laut yang makin tinggi. | Tahun;Kali air masuk / 2010;1 / 2018;4 / 2026;11
+P Kejadian itu dari tahun ke tahun … || makin sering || makin jarang || tetap || tidak pernah terjadi || Dari 1 kali menjadi 11 kali.
+G Tentukan Benar atau Salah. || Warga pesisir merasakan dampak kenaikan permukaan laut =B ;; Kejadian itu hanya memengaruhi ikan =S || Air masuk ke halaman rumah warga.
+## 8
+C Listrik di Rumah Fikri | Fikri mencatat lama pemakaian empat alat listrik di rumahnya sehari pada tabel berikut (data contoh). Ia ingin menghemat tanpa mengganggu belajar adiknya. | Alat;Lama dipakai (jam);Diperlukan / Lampu belajar;3;ya / Televisi tanpa penonton;5;tidak / Kipas di kamar kosong;4;tidak / Kulkas;24;ya
+P Alat yang dapat dimatikan lebih dahulu adalah … || televisi tanpa penonton || lampu belajar || kulkas || tidak ada || Tidak ada yang memakainya.
+K Tindakan yang tepat adalah … || *mematikan kipas di kamar kosong || *memakai lampu hemat energi || *memanfaatkan cahaya siang || mematikan lampu saat adik belajar || membiarkan televisi menyala || Hemat tanpa mengurangi kebutuhan.
+C Pohon di Halaman | Suhu dua halaman sekolah diukur pada pukul 12.00. Hasilnya ditulis pada tabel berikut (data contoh). Kedua halaman berjarak hanya seratus meter dan ukurannya sama. | Halaman;Jumlah pohon;Suhu (°C) / Depan;0;36 / Belakang;12;30
+P Berapa selisih suhunya? || 6 °C || 12 °C || 66 °C || 30 °C || 36 − 30.
+G Tentukan Benar atau Salah. || Pohon membantu membuat halaman lebih sejuk =B ;; Halaman tanpa pohon paling sejuk =S || Suhunya justru 36 °C.
+## 9
+C Kejadian Alam di Berita | Murid mengumpulkan empat berita dan mencatat akibatnya pada tabel berikut. Ia ingin membedakan peristiwa alam biasa dan bencana yang merugikan manusia. | Peristiwa;Akibat / Gunung meletus di pulau kosong;tidak ada korban / Banjir di kampung;60 rumah terendam / Hujan ringan;tanaman segar / Longsor di jalan;jalan tertutup
+P Peristiwa yang termasuk bencana adalah … || banjir dan longsor || hujan ringan || letusan di pulau kosong || semuanya || Menimbulkan kerugian bagi manusia.
+K Pernyataan yang benar adalah … || *Peristiwa alam belum tentu bencana || *Banjir merugikan warga || *Longsor dapat menutup jalan || Hujan selalu menjadi bencana || Letusan di pulau kosong memakan korban || Lihat akibatnya bagi manusia.
+C Lereng Berpohon dan Gundul | Dua lereng disiram air yang sama banyaknya dalam percobaan. Tanah yang hanyut ditimbang dan ditulis pada tabel berikut (data contoh). Murid menduga peran akar pohon. | Lereng;Tanah hanyut (gram) / Berpohon;40 / Gundul;360
+P Lereng yang lebih rawan longsor adalah … || gundul || berpohon || keduanya sama || tidak dapat diketahui || Tanah yang hanyut jauh lebih banyak.
+G Tentukan Benar atau Salah. || Akar membantu menahan tanah =B ;; Menebang pohon membuat lereng lebih kuat =S || Lereng gundul kehilangan lebih banyak tanah.
+## 10
+C Siap atau Belum | Murid memeriksa kesiapan empat rumah menghadapi gempa seperti pada tabel berikut (data contoh). Ia ingin membantu rumah yang paling belum siap lebih dahulu. | Rumah;Tahu jalur keluar;Memiliki tas siaga / A;ya;ya / B;ya;tidak / C;tidak;tidak / D;tidak;ya
+P Rumah yang paling belum siap adalah … || C || A || B || D || Kedua kolomnya tidak.
+K Isi tas siaga yang tepat adalah … || *air minum || *obat pribadi || *senter || televisi || hiasan dinding || Kebutuhan untuk bertahan hidup.
+C Tiga Pilihan Saat Gempa | Guru bertanya kepada 30 murid tentang tindakan pertama saat gempa di dalam kelas. Jawabannya ditulis pada tabel berikut (data contoh). Hanya satu jawaban yang aman. | Tindakan;Murid / Langsung berlari lewat tangga;12 / Merunduk dan melindungi kepala;15 / Diam di dekat jendela;3
+P Tindakan yang aman adalah … || merunduk dan melindungi kepala || berlari lewat tangga || diam di dekat jendela || semuanya || Mengurangi risiko tertimpa benda.
+G Tentukan Benar atau Salah. || Setengah murid sudah menjawab dengan benar =B ;; Dekat jendela adalah tempat paling aman =S || Kaca dapat pecah.
+## 11
+C Asal Sampah di Pantai | Murid menimbang sampah di pantai setelah hujan dan mengelompokkannya pada tabel berikut (data contoh). Ia menduga sebagian besar datang dari kota melalui selokan. | Jenis;Berat (kg) / Plastik;18 / Kayu dan daun;9 / Kaca dan kaleng;3
+P Jenis sampah terbanyak adalah … || plastik || kayu dan daun || kaca dan kaleng || semuanya sama || Ada 18 kg.
+K Pernyataan yang benar adalah … || *Sampah kota dapat sampai ke laut || *Plastik sulit terurai || *Mengurangi plastik membantu pantai || Semua sampah berasal dari ikan || Daun lebih berbahaya daripada kaca || Aliran air membawa sampah ke laut.
+C Air Sumur yang Berubah | Warga membandingkan air sumur sebelum dan sesudah bengkel berdiri di dekatnya pada tabel berikut (data contoh). Mereka belum tahu harus melapor kepada siapa. | Keadaan;Sebelum;Sesudah / Warna;jernih;berminyak / Bau;tidak ada;bau oli
+P Dugaan sumber pencemarnya adalah … || limbah bengkel || air hujan || angin laut || daun kering || Air berminyak dan berbau oli.
+G Tentukan Benar atau Salah. || Warga berhak melaporkan pencemaran =B ;; Air berminyak aman diminum jika disaring dengan kain =S || Kain tidak menghilangkan zat berbahaya.
+## 12
+C Tiga Titik di Selokan | Tim murid menimbang sampah di tiga titik selokan yang mengalir ke laut. Hasilnya ditulis pada tabel berikut (data contoh). Mereka mencari tempat masuknya sampah paling banyak. | Titik;Sampah (kg) / 1 (dekat bukit);2 / 2 (setelah pasar);17 / 3 (dekat laut);19
+P Sampah paling banyak masuk di antara titik … || 1 dan 2 || 2 dan 3 || 3 dan laut || semuanya sama || Bertambah 15 kg.
+K Langkah yang tepat adalah … || *mengajak pedagang pasar berbicara || *menyediakan tempat sampah di pasar || *mengukur lagi setelah sebulan || menyalahkan warga di dekat laut || berhenti mengukur || Menyentuh sumbernya.
+C Bersih Sehari | Hasil bersih pantai dipantau selama tiga minggu pada tabel berikut (data contoh). Panitia kecewa karena sampahnya kembali banyak, lalu mencari cara yang lebih baik. | Waktu;Sampah (kg) / Sebelum;50 / Hari kegiatan;4 / Tiga minggu kemudian;43
+P Yang terjadi setelah tiga minggu adalah … || sampah kembali banyak || pantai tetap bersih || sampah hilang || tidak ada data || Dari 4 kg menjadi 43 kg.
+G Tentukan Benar atau Salah. || Kegiatan sekali saja belum cukup =B ;; Masalahnya sudah selesai =S || Sampah perlu dikurangi dari sumbernya.
