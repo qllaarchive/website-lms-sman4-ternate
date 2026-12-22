@@ -1,0 +1,252 @@
+## 7
+meta: sem=2 | el=3 | emoji=⏱️ | model=PBL | mode=read | tp=F.3.1
+title: Laju Reaksi dan Teori Tumbukan
+desc: Menganalisis pengaruh konsentrasi, luas permukaan, suhu, dan katalis terhadap laju reaksi berdasarkan teori tumbukan.
+tt: Masalah kontekstual – ikan yang cepat busuk
+mt: Mengapa Ikan Cepat Busuk di Siang Hari?
+text: Ikan cakalang yang diletakkan di meja pasar pada siang hari berubah bau dalam beberapa jam. Ikan yang sama di dalam es masih segar sampai keesokan harinya.¶Pembusukan melibatkan banyak reaksi kimia. Pada suhu tinggi, partikel bergerak lebih cepat dan lebih sering bertumbukan.¶Tidak semua tumbukan menghasilkan reaksi. Tumbukan harus memiliki arah yang tepat dan energi yang cukup. Energi minimum agar tumbukan menghasilkan reaksi disebut energi [[aktivasi]].¶Es menurunkan suhu sehingga lebih sedikit partikel yang memiliki energi itu. Reaksinya melambat. Banyak reaksi menjadi kira-kira dua kali lebih cepat setiap suhu naik 10 °C.¶Laju reaksi juga dipengaruhi konsentrasi, luas permukaan, dan [[katalis]]. Enzim di dalam bakteri adalah katalis alami. Garam pada ikan asin menghambat bakteri sehingga pembusukan jauh lebih lambat.
+focus: Laju reaksi = perubahan konsentrasi pereaksi atau hasil reaksi setiap satuan waktu ;; Energi aktivasi = energi minimum yang diperlukan agar tumbukan menghasilkan reaksi ;; Katalis = zat yang mempercepat reaksi dengan menurunkan energi aktivasi dan terbentuk kembali di akhir reaksi
+fex: Konsentrasi turun 0,2 M dalam 10 s berarti lajunya 0,02 M/s ;; Tumbukan yang energinya kurang tidak menghasilkan reaksi ;; Enzim papain dari getah pepaya mempercepat pelunakan daging
+quiz: Ikan di dalam es lebih awet karena … || suhu rendah memperlambat reaksi pembusukan || es menghilangkan semua bakteri || es menambah konsentrasi || es adalah katalis || Lebih sedikit tumbukan yang berhasil.
+quiz: Tumbukan yang menghasilkan reaksi harus memiliki … || energi cukup dan arah tepat || energi kecil dan arah bebas || massa yang sama || suhu nol || Itulah tumbukan efektif.
+quiz: Laju reaksi menjadi dua kali setiap naik 10 °C. Dari 30 °C ke 50 °C lajunya menjadi … || 4 kali || 2 kali || 20 kali || 8 kali || 2 × 2.
+quiz: Katalis mempercepat reaksi dengan cara … || menurunkan energi aktivasi || menaikkan suhu || menambah pereaksi || mengubah hasil reaksi || Jalan reaksinya lebih mudah.
+quiz: Tablet vitamin yang dihancurkan larut lebih cepat karena … || luas permukaannya bertambah || massanya bertambah || suhunya naik || energi aktivasinya bertambah || Lebih banyak bagian yang bersentuhan dengan air.
+task: Amati tablet effervescent utuh dan yang dihancurkan di dalam air dingin dan air hangat. Catat waktu sampai habis, buat tabel, lalu jelaskan hasilnya dengan teori tumbukan.
+disc: Tukang masak melunakkan daging dengan daun pepaya atau panci presto. Cara mana yang memakai katalis dan cara mana yang memakai suhu?
+pem: Kayu gelondongan sulit dinyalakan, tetapi serutan kayunya langsung terbakar. Bahannya sama, mengapa kecepatannya berbeda? || Meja penjual ikan di pasar || sky(#fff3d9,#ffffff) + ground(180,#d2b48c) + person(80,182,.8,#e0425a) + fish(210,165,1.2) + fish(290,165,1.2) + txt(250,110,"☀️ 🧊",32) + txt(200,40,"cepat atau lambat?",20,#14306e) + txt(200,215,"suhu, konsentrasi, luas, katalis",14,#c2410c)
+lead: Dengan memahami laju reaksi, kita dapat mempercepat reaksi yang bermanfaat dan memperlambat reaksi yang merugikan.
+sec: Arti laju reaksi || Laju dihitung dari perubahan konsentrasi dibagi waktu. Pada awal reaksi laju paling besar karena pereaksi masih banyak. || v = −Δ[pereaksi]/Δt
+sec: Teori tumbukan || Reaksi terjadi jika partikel bertumbukan dengan energi yang cukup dan arah yang tepat. Makin banyak tumbukan efektif, makin cepat reaksinya. || energi ≥ energi aktivasi
+sec: Empat faktor || Konsentrasi dan luas permukaan menambah jumlah tumbukan. Suhu menambah jumlah dan energi tumbukan. Katalis menurunkan energi aktivasi. || konsentrasi, luas permukaan, suhu, katalis
+sec: Katalis dalam kehidupan || Enzim bekerja di tubuh, sedangkan logam platina di knalpot mengubah gas beracun menjadi gas yang lebih aman. || H₂O₂ terurai cepat dengan enzim katalase
+lkpd: Menguji Faktor Laju Reaksi || 80 menit || Reaksikan cangkang telur dengan cuka pada tiga keadaan: utuh dan dihancurkan, cuka encer dan pekat, serta suhu kamar dan hangat. Ukur waktu sampai gelembung berkurang. Ubah satu variabel setiap kali. ;; Tabel pengamatan: || Pengaruh faktor terhadap waktu reaksi || Percobaan;Bentuk cangkang;Cuka;Suhu;Waktu (menit) / 1;utuh;pekat;kamar;… / 2;hancur;pekat;kamar;… / 3;hancur;encer;kamar;… / 4;hancur;pekat;hangat;…
+proj: Panduan Menyimpan Ikan || Kelompok (3–4 orang) || Bagaimana cara menyimpan ikan paling lama dengan alat yang dimiliki pedagang kecil? || Buku saku bergambar berisi hasil uji dan penjelasan laju reaksi. || Wawancarai pedagang ikan. ;; Rancang uji pada tiga suhu. ;; Catat bau, warna, dan waktu. ;; Jelaskan dengan teori tumbukan. ;; Bagikan panduan. || “Pelankan reaksinya, segarkan ikannya.”
+game: Roket Tumbukan || ⏱️ || rocket || Luncurkan roket dengan menentukan faktor laju reaksi dan menghitung laju. || Teori tumbukan ;; Faktor laju ;; Hitungan laju
+g1: Tumbukan yang menghasilkan reaksi disebut tumbukan … || efektif || lenting || sentral
+g1: Energi minimum untuk bereaksi disebut energi … || aktivasi || ikatan || kinetik rata-rata
+g1: Suhu naik membuat partikel bergerak … || lebih cepat || lebih lambat || tetap
+g1: Katalis di akhir reaksi … || terbentuk kembali || habis || menjadi hasil reaksi
+g1: Konsentrasi bertambah membuat jumlah tumbukan … || bertambah || berkurang || tetap
+g2: Serbuk bereaksi lebih cepat daripada bongkahan karena faktor … || luas permukaan || suhu || katalis
+g2: Menyimpan makanan di kulkas memanfaatkan faktor … || suhu || luas permukaan || konsentrasi
+g2: Enzim papain pada daging memanfaatkan faktor … || katalis || suhu || luas permukaan
+g2: Oksigen murni membuat bara menyala terang karena faktor … || konsentrasi || katalis || luas permukaan
+g2: Magnesium pita lebih lambat bereaksi daripada serbuknya karena luas permukaannya … || lebih kecil || lebih besar || sama
+g3: Konsentrasi turun dari 1,0 M ke 0,6 M dalam 20 s. Lajunya … || 0,02 M/s || 0,4 M/s || 0,05 M/s
+g3: Laju 0,05 M/s selama 10 s. Konsentrasi berubah … || 0,5 M || 0,005 M || 5 M
+g3: Reaksi 40 menit pada 30 °C, dua kali lebih cepat tiap 10 °C. Pada 50 °C selesai dalam … || 10 menit || 20 menit || 80 menit
+g3: Gas 60 mL terbentuk dalam 30 s. Laju rata-ratanya … || 2 mL/s || 0,5 mL/s || 90 mL/s
+g3: Waktu reaksi 25 s dan 50 s. Laju reaksi pertama … kali reaksi kedua || 2 || 0,5 || 25
+info: Laju Reaksi || 💥:Tumbukan efektif:energi cukup, arah tepat ;; 🌡️:Suhu:partikel lebih cepat ;; 🧪:Konsentrasi dan luas:tumbukan lebih banyak ;; 🚪:Katalis:energi aktivasi turun || Cepatkan yang berguna, lambatkan yang merugikan
+flow: Menyelidiki Faktor Laju || io:Input: reaksi yang diamati ;; p:Pilih satu variabel yang diubah ;; p:Jaga variabel lain tetap sama ;; d:Apakah waktu reaksinya berubah?|Variabel itu tidak berpengaruh besar ;; p:Jelaskan dengan teori tumbukan ;; io:Output: faktor yang memengaruhi laju
+## 8
+meta: sem=2 | el=3 | emoji=📈 | model=DL | mode=read | tp=F.3.2
+title: Persamaan Laju dan Orde Reaksi
+desc: Menentukan orde reaksi, tetapan laju, dan persamaan laju dari data percobaan, lalu menafsirkan grafiknya.
+tt: Penemuan – data percobaan laju
+mt: Mencari Pola dari Tabel Percobaan
+text: Kelompok Fitri mereaksikan zat A dan zat B. Mereka mengubah konsentrasi awalnya, lalu mengukur laju awal reaksi.¶Pada percobaan pertama, konsentrasi A dan B masing-masing 0,1 M dan lajunya 0,002 M/s. Ketika konsentrasi A dijadikan 0,2 M dan B tetap, laju menjadi 0,008 M/s. Ketika B dijadikan 0,2 M dan A tetap, laju menjadi 0,004 M/s.¶Konsentrasi A menjadi 2 kali membuat laju menjadi 4 kali. Karena 2² = 4, reaksi itu berorde [[2]] terhadap A. Konsentrasi B menjadi 2 kali membuat laju menjadi 2 kali, jadi berorde [[1]] terhadap B.¶Persamaan lajunya adalah v = k[A]²[B].¶Tetapan laju k = 0,002/(0,1² × 0,1) = 2. Orde reaksi harus dicari dari percobaan, tidak selalu sama dengan koefisien persamaan reaksi.
+focus: Persamaan laju = rumus yang menyatakan hubungan laju reaksi dan konsentrasi pereaksi, v = k[A]ᵐ[B]ⁿ ;; Orde reaksi = pangkat konsentrasi pereaksi dalam persamaan laju ;; Tetapan laju = bilangan pembanding pada persamaan laju yang nilainya bergantung pada suhu
+fex: v = k[A]²[B] berarti orde totalnya 3 ;; Konsentrasi 2 kali dan laju 4 kali menunjukkan orde 2 ;; Nilai k membesar jika suhu dinaikkan
+quiz: Konsentrasi A menjadi 2 kali dan laju menjadi 4 kali. Orde terhadap A adalah … || 2 || 1 || 4 || 0 || 2² = 4.
+quiz: Orde total dari v = k[A]²[B] adalah … || 3 || 2 || 1 || 4 || 2 + 1.
+quiz: Konsentrasi B menjadi 3 kali tetapi laju tetap. Orde terhadap B adalah … || 0 || 1 || 3 || 2 || 3⁰ = 1.
+quiz: Orde reaksi ditentukan dari … || data percobaan || koefisien reaksi saja || massa molar || warna zat || Orde tidak selalu sama dengan koefisien.
+quiz: Tetapan laju k membesar jika … || suhu dinaikkan || konsentrasi ditambah || volume wadah diubah || waktu bertambah || k bergantung pada suhu.
+task: Gunakan data laju pada bacaan untuk meramalkan laju saat [A] = 0,3 M dan [B] = 0,2 M. Tulis langkahnya, lalu buat grafik laju terhadap konsentrasi A.
+disc: Mengapa pada reaksi orde nol, seperti penguraian zat di permukaan katalis yang penuh, menambah pereaksi tidak mempercepat reaksi?
+pem: Menambah pembeli dua kali lipat di kantin membuat antrean lebih panjang. Apakah menambah pereaksi dua kali lipat selalu membuat reaksi dua kali lebih cepat? || Papan tulis berisi tabel percobaan || sky(#eef6ff,#ffffff) + ground(180,#d8cdb6) + person(90,182,.85,#2563c9) + txt(250,80,"[A] × 2",24,#14306e) + txt(250,115,"laju × 4",24,#c2410c) + txt(200,40,"v = k[A]²[B]",20,#0f766e) + txt(200,215,"orde dicari dari data",14,#14306e)
+lead: Data percobaan yang rapi dapat diubah menjadi persamaan, dan persamaan dapat dipakai untuk meramalkan laju.
+sec: Persamaan laju || Laju sebanding dengan konsentrasi pereaksi yang dipangkatkan ordenya. || v = k[A]ᵐ[B]ⁿ
+sec: Menentukan orde || Pilih dua percobaan dengan salah satu konsentrasi tetap, lalu bandingkan lajunya. || (perbandingan konsentrasi)ᵐ = perbandingan laju
+sec: Grafik orde || Pada orde nol grafik laju mendatar, orde satu berupa garis lurus miring, dan orde dua melengkung ke atas. || orde 0, 1, dan 2
+sec: Tetapan laju || Setelah orde diketahui, k dihitung dari salah satu data. Nilainya sama untuk semua percobaan pada suhu yang sama. || k = v/([A]ᵐ[B]ⁿ)
+lkpd: Menentukan Orde Reaksi || 80 menit || Gunakan data percobaan contoh untuk menentukan orde terhadap setiap pereaksi, orde total, dan nilai k. Periksa hasilnya dengan data yang belum dipakai, lalu ramalkan laju percobaan kelima. ;; Tabel data contoh: || Laju awal reaksi P + Q → hasil || Percobaan;[P] (M);[Q] (M);Laju (M/s) / 1;0,1;0,1;0,003 / 2;0,2;0,1;0,006 / 3;0,1;0,2;0,012 / 4;0,2;0,2;0,024 / 5;0,3;0,1;…
+proj: Laboratorium Jam Reaksi || Kelompok (3–4 orang) || Bagaimana merekam perubahan warna reaksi sehingga lajunya dapat diukur dengan ponsel? || Video percobaan, tabel waktu, grafik, dan persamaan laju sederhana. || Pilih reaksi yang aman dan berubah warna. ;; Rancang variasi konsentrasi. ;; Rekam dan ukur waktunya. ;; Buat grafik dan tentukan ordenya. ;; Presentasikan. || “Rekam datanya, temukan persamaannya.”
+game: Duel Orde Reaksi || 📈 || duel || Adu cepat menentukan orde, tetapan laju, dan meramalkan laju reaksi. || Menentukan orde ;; Persamaan dan tetapan laju ;; Meramalkan laju
+g1: Konsentrasi 2 kali, laju 2 kali. Ordenya … || 1 || 2 || 0
+g1: Konsentrasi 3 kali, laju 9 kali. Ordenya … || 2 || 3 || 9
+g1: Konsentrasi 2 kali, laju 8 kali. Ordenya … || 3 || 2 || 4
+g1: Konsentrasi 5 kali, laju tetap. Ordenya … || 0 || 1 || 5
+g1: Orde total v = k[A][B] adalah … || 2 || 1 || 0
+g2: v = 0,04 M/s, [A] = 0,2 M, orde 2. Nilai k … || 1 || 0,2 || 0,008
+g2: v = 0,06 M/s, [A] = 0,3 M, orde 1. Nilai k … || 0,2 || 0,018 || 2
+g2: Nilai k berubah jika yang diubah adalah … || suhu || konsentrasi || volume larutan
+g2: Satuan k untuk orde 1 adalah … || per sekon || M per sekon || M
+g2: Grafik laju terhadap konsentrasi yang mendatar menunjukkan orde … || 0 || 1 || 2
+g3: v = 2[A]². Laju saat [A] = 0,1 M adalah … || 0,02 M/s || 0,2 M/s || 0,01 M/s
+g3: v = 0,5[A][B]. Laju saat [A] = 0,2 dan [B] = 0,1 adalah … || 0,01 M/s || 0,15 M/s || 0,1 M/s
+g3: Reaksi orde 1. Konsentrasi dijadikan setengah, lajunya … || setengahnya || seperempatnya || tetap
+g3: Reaksi orde 2. Konsentrasi dijadikan setengah, lajunya … || seperempatnya || setengahnya || dua kali
+g3: v = k[A]²[B]. Jika [A] dan [B] sama-sama 2 kali, laju menjadi … || 8 kali || 4 kali || 6 kali
+info: Persamaan Laju || 🧮:v = k[A]ᵐ[B]ⁿ:rumus laju ;; 🔢:Orde:pangkat dari data ;; 🌡️:Tetapan k:berubah dengan suhu ;; 📉:Grafik:mendatar, lurus, melengkung || Pola data menghasilkan persamaan
+flow: Menentukan Persamaan Laju || io:Input: tabel konsentrasi dan laju awal ;; p:Pilih dua data dengan [B] tetap ;; p:Bandingkan konsentrasi dan lajunya untuk orde A ;; d:Apakah orde B sudah diketahui?|Ulangi dengan dua data yang [A]-nya tetap ;; p:Hitung nilai k dari satu data ;; io:Output: persamaan laju lengkap
+## 9
+meta: sem=2 | el=4 | emoji=⚖️ | model=PBL | mode=read | tp=F.4.1
+title: Kesetimbangan Kimia Gas
+desc: Menganalisis keadaan setimbang, tetapan kesetimbangan, dan asas Le Chatelier serta penerapannya pada industri amonia dan darah.
+tt: Masalah kontekstual – pabrik pupuk
+mt: Dilema Pabrik Amonia
+text: Pupuk urea dibuat dari amonia. Amonia dihasilkan dari gas nitrogen dan hidrogen: N₂ + 3H₂ ⇌ 2NH₃, ΔH = −92 kJ.¶Reaksi ini dapat berlangsung dua arah. Setelah beberapa lama, laju ke kanan sama dengan laju ke kiri. Konsentrasi semua zat tidak berubah lagi. Keadaan ini disebut kesetimbangan [[dinamis]] karena kedua reaksi tetap berjalan.¶Jika kesetimbangan diganggu, sistem bergeser untuk mengurangi gangguan itu. Pernyataan ini dikenal sebagai asas [[Le Chatelier]].¶Tekanan tinggi menggeser reaksi ke kanan karena jumlah mol gas berkurang dari 4 menjadi 2. Suhu rendah juga menguntungkan karena reaksinya eksoterm.¶Namun, pada suhu rendah reaksinya terlalu lambat. Pabrik memilih suhu sekitar 450 °C, tekanan sekitar 200 atm, dan katalis besi. Amonia yang terbentuk terus diambil agar reaksi bergeser ke kanan.
+focus: Kesetimbangan dinamis = keadaan saat laju reaksi maju sama dengan laju reaksi balik dan konsentrasi zat tetap ;; Tetapan kesetimbangan = perbandingan hasil kali konsentrasi hasil dan pereaksi yang dipangkatkan koefisiennya ;; Asas Le Chatelier = sistem setimbang yang diganggu akan bergeser ke arah yang mengurangi gangguan itu
+fex: Pada minuman bersoda tertutup, CO₂ keluar dan larut dengan laju sama ;; Untuk N₂ + 3H₂ ⇌ 2NH₃, Kc = [NH₃]²/([N₂][H₂]³) ;; Menambah N₂ menggeser kesetimbangan ke arah NH₃
+quiz: Pada keadaan setimbang … || laju reaksi maju sama dengan laju balik || kedua reaksi berhenti || pereaksi habis || konsentrasi semua zat harus sama || Reaksinya tetap berjalan dua arah.
+quiz: Tekanan diperbesar pada N₂ + 3H₂ ⇌ 2NH₃ menggeser kesetimbangan ke arah … || NH₃ || N₂ dan H₂ || tidak bergeser || katalis || Jumlah mol gasnya lebih sedikit.
+quiz: Suhu dinaikkan pada reaksi eksoterm menggeser kesetimbangan ke arah … || pereaksi || hasil reaksi || tidak bergeser || zat padat || Bergeser ke arah yang menyerap panas.
+quiz: Katalis pada kesetimbangan … || mempercepat tercapainya kesetimbangan || memperbesar nilai Kc || menggeser ke kanan || menghentikan reaksi balik || Katalis mempercepat kedua arah.
+quiz: Pabrik amonia memakai 450 °C karena … || reaksi harus cukup cepat walaupun hasilnya berkurang || suhu tinggi menambah hasil || katalis hanya cair pada suhu itu || tekanan harus rendah || Kompromi antara laju dan hasil.
+task: Selidiki botol minuman bersoda. Bandingkan gelembungnya saat dibuka dalam keadaan dingin dan hangat, lalu jelaskan dengan asas Le Chatelier.
+disc: Pendaki di pegunungan tinggi kekurangan oksigen pada hari pertama, lalu tubuhnya menyesuaikan diri. Bagaimana kesetimbangan hemoglobin dan oksigen menjelaskannya?
+pem: Orang berjalan naik di eskalator yang turun dengan kecepatan sama. Dari luar ia tampak diam. Apakah ia benar-benar berhenti? || Pabrik dengan tangki dan pipa || sky(#e8f1fa,#ffffff) + ground(180,#c9c3b2) + house(90,182,1,#cfd8e3,#7c8aa0) + house(320,182,.9,#cfd8e3,#7c8aa0) + txt(200,95,"N₂ + 3H₂ ⇌ 2NH₃",22,#14306e) + txt(200,40,"bergerak, tetapi seimbang",18,#0f766e) + txt(200,215,"apa yang terjadi jika diganggu?",14,#c2410c)
+lead: Banyak reaksi tidak berlangsung sampai habis. Memahami kesetimbangan membantu kita mengatur hasilnya.
+sec: Keadaan setimbang || Kesetimbangan tercapai dalam sistem tertutup ketika laju maju dan laju balik sama. Konsentrasi tetap, tetapi tidak harus sama besar. || v maju = v balik
+sec: Tetapan kesetimbangan || Kc dihitung dari konsentrasi zat gas atau larutan. Zat padat dan cairan murni tidak ditulis. Nilai K hanya berubah jika suhu berubah. || Kc = [hasil]/[pereaksi]
+sec: Pergeseran kesetimbangan || Menambah zat menggeser menjauhi zat itu. Memperbesar tekanan menggeser ke mol gas yang lebih sedikit. Menaikkan suhu menggeser ke arah endoterm. || konsentrasi, tekanan, suhu
+sec: Penerapan || Asas Le Chatelier dipakai pada pembuatan amonia dan asam sulfat, minuman bersoda, serta pengangkutan oksigen oleh darah. || Hb + O₂ ⇌ HbO₂
+lkpd: Membaca Pergeseran Kesetimbangan || 80 menit || Gunakan simulasi atau kartu partikel untuk melihat perubahan jumlah zat ketika sistem setimbang diganggu. Tentukan arah pergeserannya dan jelaskan alasannya. ;; Tabel pengamatan: || Gangguan pada 2SO₂ + O₂ ⇌ 2SO₃, ΔH = −198 kJ || Gangguan;Arah pergeseran;Alasan / Tekanan diperbesar;…;… / Suhu dinaikkan;…;… / O₂ ditambah;…;… / Katalis ditambahkan;…;…
+proj: Pabrik Mini di Atas Kertas || Kelompok (4–5 orang) || Pada suhu dan tekanan berapa pabrik amonia sebaiknya bekerja agar hasil, biaya, dan keselamatannya seimbang? || Rancangan kondisi pabrik, grafik hasil, dan presentasi keputusan. || Baca data hasil amonia pada beberapa keadaan. ;; Bandingkan laju dan hasilnya. ;; Hitung biaya secara sederhana. ;; Tentukan kondisi terpilih. ;; Pertahankan keputusan di depan kelas. || “Seimbang hasilnya, aman kerjanya.”
+game: Roket Kesetimbangan || ⚖️ || rocket || Luncurkan roket dengan menentukan arah pergeseran dan menghitung Kc. || Keadaan setimbang ;; Arah pergeseran ;; Tetapan kesetimbangan
+g1: Kesetimbangan kimia bersifat … || dinamis || statis || sesaat
+g1: Kesetimbangan hanya tercapai dalam sistem … || tertutup || terbuka || bersuhu nol
+g1: Pada keadaan setimbang, konsentrasi zat … || tetap || nol || selalu sama besar
+g1: Tanda panah reaksi dua arah adalah … || ⇌ || → || =
+g1: Laju maju dan laju balik pada kesetimbangan … || sama || berbeda || nol
+g2: Pereaksi ditambah, kesetimbangan bergeser ke arah … || hasil reaksi || pereaksi || tidak bergeser
+g2: Suhu dinaikkan, kesetimbangan bergeser ke arah … || endoterm || eksoterm || mol gas kecil
+g2: Volume diperkecil, kesetimbangan bergeser ke arah mol gas … || lebih sedikit || lebih banyak || sama
+g2: H₂ + I₂ ⇌ 2HI. Tekanan diperbesar, kesetimbangan … || tidak bergeser || ke kanan || ke kiri
+g2: Hasil reaksi diambil terus, kesetimbangan bergeser ke … || kanan || kiri || tidak bergeser
+g3: A ⇌ B, [A] = 0,2 M, [B] = 0,8 M. Kc … || 4 || 0,25 || 0,16
+g3: A ⇌ 2B, [A] = 0,1 M, [B] = 0,2 M. Kc … || 0,4 || 2 || 4
+g3: H₂ + I₂ ⇌ 2HI, [H₂] = [I₂] = 0,1 M, [HI] = 0,7 M. Kc … || 49 || 7 || 70
+g3: Nilai Kc berubah jika yang diubah adalah … || suhu || tekanan || konsentrasi
+g3: Kc sangat besar berarti pada kesetimbangan lebih banyak … || hasil reaksi || pereaksi || katalis
+info: Kesetimbangan Kimia || 🔄:Dinamis:laju maju = laju balik ;; 🧮:Kc:hasil dibagi pereaksi ;; ↔️:Le Chatelier:melawan gangguan ;; 🏭:Amonia:suhu, tekanan, katalis || Diganggu, sistem menyesuaikan diri
+flow: Meramalkan Arah Pergeseran || io:Input: reaksi setimbang dan gangguannya ;; p:Tentukan jenis gangguannya ;; p:Hitung jumlah mol gas kiri dan kanan serta lihat tanda ΔH ;; d:Apakah gangguannya katalis?|Tentukan arah yang mengurangi gangguan ;; p:Tidak ada pergeseran, hanya lebih cepat setimbang ;; io:Output: arah pergeseran dan alasannya
+## 10
+meta: sem=2 | el=4 | emoji=🍋 | model=DL | mode=read | tp=F.4.2
+title: Asam, Basa, dan pH
+desc: Menjelaskan teori asam basa, menghitung pH larutan asam dan basa, serta memakai indikator alami.
+tt: Penemuan – indikator dari bunga
+mt: Bunga Telang Pengukur Keasaman
+text: Ibu Salma menuang air perasan lemon cui ke dalam teh bunga telang. Warnanya berubah dari biru menjadi ungu. Ketika ditetesi air soda kue, warnanya menjadi hijau kebiruan.¶Lemon bersifat asam dan soda kue bersifat basa. Zat yang warnanya berubah menurut keasaman disebut [[indikator]].¶Menurut Arrhenius, asam menghasilkan ion H⁺ dalam air dan basa menghasilkan ion OH⁻. Menurut Brønsted-Lowry, asam memberi proton dan basa menerima proton.¶Keasaman diukur dengan pH = −log [H⁺]. Larutan asam kuat HCl 0,01 M menghasilkan [H⁺] = 10⁻² M sehingga pH-nya [[2]].¶Air murni pada 25 °C memiliki pH 7. Setiap turun satu satuan pH, larutan menjadi 10 kali lebih asam. Lemon cui dengan pH 2 sepuluh kali lebih asam daripada larutan dengan pH 3.
+focus: Asam Brønsted-Lowry = zat yang memberikan proton (H⁺) kepada zat lain ;; pH = ukuran keasaman, yaitu negatif logaritma konsentrasi ion H⁺ ;; Indikator asam basa = zat yang warnanya berubah menurut pH larutan
+fex: HCl memberi proton kepada H₂O membentuk H₃O⁺ ;; [H⁺] = 10⁻³ M berarti pH = 3 ;; Bunga telang berwarna ungu dalam asam dan biru dalam larutan netral
+quiz: pH larutan HCl 0,01 M adalah … || 2 || 1 || 0,01 || 12 || [H⁺] = 10⁻² M.
+quiz: Larutan dengan pH 3 dibandingkan pH 5 … || 100 kali lebih asam || 2 kali lebih asam || 10 kali lebih asam || lebih basa || 10² = 100.
+quiz: pH larutan NaOH 0,001 M adalah … || 11 || 3 || 10 || 14 || pOH = 3, pH = 14 − 3.
+quiz: Menurut Brønsted-Lowry, basa adalah zat yang … || menerima proton || memberikan proton || menghasilkan garam || berasa asam || Asam memberi, basa menerima.
+quiz: Asam cuka 0,1 M pH-nya lebih besar daripada HCl 0,1 M karena … || cuka asam lemah yang terionisasi sebagian || cuka adalah basa || HCl tidak terionisasi || volumenya berbeda || [H⁺] cuka lebih kecil.
+task: Buat ekstrak bunga telang atau kubis ungu, lalu uji lima bahan rumah tangga. Potret warnanya, urutkan dari yang paling asam sampai paling basa, dan bandingkan dengan nilai pH dari sumber tepercaya. Jangan mencampur pembersih.
+disc: Hujan di dekat gunung api yang aktif dapat bersifat asam. Gas apa penyebabnya dan apa akibatnya bagi tanaman?
+pem: Sengatan lebah bersifat asam, sedangkan sengatan sebagian tawon bersifat basa. Mengapa penting mengetahui sifat suatu zat sebelum menanganinya? || Meja dengan teh bunga telang tiga warna || sky(#f6f0ff,#ffffff) + ground(180,#d9c7a8) + cup(100,175,.9,#9fb6cc,#a78bfa) + cup(200,175,.9,#9fb6cc,#60a5fa) + cup(300,175,.9,#9fb6cc,#34d399) + txt(100,120,"🍋",28) + txt(200,120,"💧",28) + txt(300,120,"🧂",28) + txt(200,40,"pH = −log [H⁺]",22,#14306e) + txt(200,215,"ungu · biru · hijau",14,#6d28d9)
+lead: Asam dan basa ada di dapur, tubuh, dan tanah. Skala pH membuat keasamannya dapat dibandingkan.
+sec: Teori asam basa || Arrhenius melihat ion yang dihasilkan dalam air, Brønsted-Lowry melihat perpindahan proton, dan Lewis melihat perpindahan pasangan elektron. || NH₃ + H₂O ⇌ NH₄⁺ + OH⁻
+sec: Asam kuat dan basa kuat || Terionisasi hampir sempurna, sehingga [H⁺] atau [OH⁻] langsung dihitung dari konsentrasinya. || HCl 0,1 M → pH 1; NaOH 0,1 M → pH 13
+sec: Asam lemah dan basa lemah || Terionisasi sebagian. Kekuatannya dinyatakan dengan tetapan Ka atau Kb. || [H⁺] = √(Ka × M)
+sec: Hubungan pH dan pOH || Pada 25 °C, hasil kali [H⁺] dan [OH⁻] sama dengan 10⁻¹⁴ sehingga jumlah pH dan pOH sama dengan 14. || pH + pOH = 14
+lkpd: Indikator Alami dari Kebun || 80 menit || Buat ekstrak dari tiga bahan berwarna, misalnya bunga telang, kunyit, dan kembang sepatu. Tetesi larutan asam, netral, dan basa, lalu tentukan bahan yang paling baik sebagai indikator. ;; Tabel pengamatan: || Warna indikator alami || Ekstrak;Dalam cuka;Dalam air;Dalam air soda kue;Layak sebagai indikator? / Bunga telang;…;…;…;… / Kunyit;…;…;…;… / Kembang sepatu;…;…;…;…
+proj: Peta pH Tanah Kebun || Kelompok (3–4 orang) || Apakah pH tanah di sekitar sekolah cocok untuk cabai dan tomat? || Peta pH tanah, tabel hasil uji, dan saran pengapuran. || Ambil contoh tanah di lima titik. ;; Larutkan dalam air dan saring. ;; Ukur dengan kertas indikator. ;; Bandingkan dengan kebutuhan tanaman. ;; Susun saran. || “Kenali tanahnya, suburkan tanamannya.”
+game: Duel pH || 🍋 || duel || Adu cepat menentukan asam basa, menghitung pH, dan membaca indikator. || Teori asam basa ;; Hitungan pH ;; Indikator dan kekuatan asam
+g1: HCl + H₂O → H₃O⁺ + Cl⁻. Yang bertindak sebagai asam adalah … || HCl || H₂O || Cl⁻
+g1: NH₃ + H₂O ⇌ NH₄⁺ + OH⁻. Yang bertindak sebagai basa adalah … || NH₃ || H₂O || NH₄⁺
+g1: Basa konjugasi dari HCl adalah … || Cl⁻ || H₃O⁺ || H₂
+g1: Menurut Arrhenius, basa menghasilkan ion … || OH⁻ || H⁺ || Na⁺
+g1: Menurut Lewis, asam adalah penerima … || pasangan elektron || proton || neutron
+g2: [H⁺] = 10⁻⁴ M. pH-nya … || 4 || 10 || −4
+g2: HCl 0,1 M. pH-nya … || 1 || 0,1 || 13
+g2: NaOH 0,01 M. pH-nya … || 12 || 2 || 14
+g2: pH 9 pada 25 °C. pOH-nya … || 5 || 9 || 23
+g2: H₂SO₄ 0,005 M terionisasi sempurna. pH-nya … || 2 || 3 || 5
+g3: Asam lemah 0,1 M dengan Ka = 10⁻⁵. pH-nya … || 3 || 1 || 5
+g3: Larutan yang membuat lakmus merah menjadi biru bersifat … || basa || asam || netral
+g3: Asam yang lebih kuat memiliki Ka … || lebih besar || lebih kecil || nol
+g3: Larutan pH 2 dibandingkan pH 4 … || 100 kali lebih asam || 2 kali lebih asam || 20 kali lebih asam
+g3: Zat rumah tangga yang bersifat basa adalah … || sabun || cuka || jeruk
+info: Asam, Basa, pH || 🍋:Asam:memberi proton ;; 🧼:Basa:menerima proton ;; 📏:pH:−log [H⁺] ;; 🌺:Indikator:berubah warna || Turun satu pH, sepuluh kali lebih asam
+flow: Menghitung pH Larutan || io:Input: jenis dan konsentrasi larutan ;; p:Tentukan asam atau basa ;; d:Apakah terionisasi sempurna?|Pakai [H⁺] = √(Ka × M) atau rumus basa lemah ;; p:Hitung [H⁺] atau [OH⁻] dari konsentrasi ;; p:Hitung pH, untuk basa pakai pH = 14 − pOH ;; io:Output: pH dan sifat larutan
+## 11
+meta: sem=2 | el=4 | emoji=🩸 | model=PBL | mode=read | tp=F.4.3
+title: Titrasi, Hidrolisis, dan Larutan Penyangga
+desc: Menentukan kadar asam dengan titrasi, menjelaskan sifat larutan garam, dan menghitung pH larutan penyangga serta perannya dalam darah.
+tt: Masalah kontekstual – darah dan kadar cuka
+mt: Darah yang Menjaga pH-nya
+text: Saat berlari, otot menghasilkan asam laktat. Namun, pH darah tetap sekitar 7,4. Perubahan sebesar 0,4 saja sudah membahayakan.¶Darah mengandung asam karbonat dan ion bikarbonat. Pasangan asam lemah dan basa konjugasinya membentuk larutan [[penyangga]]. Jika asam masuk, ion bikarbonat menangkap H⁺. Jika basa masuk, asam karbonat menetralkannya.¶Di laboratorium, kadar asam ditentukan dengan [[titrasi]]. Larutan basa yang konsentrasinya diketahui diteteskan sampai indikator berubah warna.¶Kelompok Iwan memerlukan 20 mL NaOH 0,1 M untuk menetralkan 10 mL cuka encer. Konsentrasi cuka itu M = (20 × 0,1)/10 = 0,2 M.¶Sebagian garam juga mengubah pH air. Soda kue bersifat basa karena ion bikarbonatnya bereaksi dengan air. Peristiwa ini disebut hidrolisis.
+focus: Larutan penyangga = larutan yang mempertahankan pH ketika ditambah sedikit asam, basa, atau air ;; Titrasi = cara menentukan konsentrasi larutan dengan larutan lain yang konsentrasinya diketahui ;; Hidrolisis garam = reaksi ion garam dengan air yang mengubah pH larutan
+fex: Pasangan asam karbonat dan bikarbonat menjaga pH darah 7,4 ;; Kadar cuka ditentukan dengan meneteskan NaOH sampai fenolftalein merah muda ;; Larutan natrium asetat bersifat basa
+quiz: pH darah tetap sekitar 7,4 karena adanya … || larutan penyangga || indikator || katalis || garam dapur || Pasangan asam karbonat dan bikarbonat.
+quiz: 25 mL NaOH 0,1 M menetralkan 10 mL HCl. Konsentrasi HCl adalah … || 0,25 M || 0,1 M || 0,04 M || 2,5 M || (25 × 0,1)/10.
+quiz: Larutan penyangga dapat dibuat dari … || asam lemah dan garamnya || asam kuat dan basa kuat || air dan gula || dua asam kuat || Asam lemah dan basa konjugasinya.
+quiz: Larutan NH₄Cl bersifat … || asam || basa || netral || logam || Berasal dari basa lemah dan asam kuat.
+quiz: Titik akhir titrasi ditandai oleh … || perubahan warna indikator || habisnya air || terbentuknya logam || naiknya massa || Indikator berubah warna secara tetap.
+task: Rancang cara membandingkan kadar asam dua merek cuka dengan titrasi sederhana memakai soda kue atau NaOH encer milik laboratorium. Tulis alat, langkah, rumus, dan hal yang membuat hasilnya kurang tepat.
+disc: Laut menyerap karbon dioksida dari udara. Mengapa pH laut turun perlahan walaupun air laut mengandung sistem penyangga?
+pem: Satu tetes asam ke dalam air murni langsung mengubah pH. Satu tetes asam ke dalam darah hampir tidak mengubahnya. Mengapa? || Murid berlari di lapangan dan gambar tetes darah || sky(#e6f5ff,#ffffff) + ground(180,#9ccc9c) + person(100,182,.9,#e0425a) + txt(260,110,"🩸",56) + txt(260,155,"pH 7,4",22,#b91c1c) + txt(200,40,"siapa penjaganya?",20,#14306e) + txt(200,215,"H₂CO₃ dan HCO₃⁻",14,#14306e)
+lead: Penetralan, hidrolisis, dan penyangga menjelaskan bagaimana pH diukur, diubah, dan dijaga.
+sec: Titrasi asam basa || Pada titik ekuivalen, jumlah mol H⁺ sama dengan jumlah mol OH⁻. Indikator dipilih agar berubah warna di sekitar titik itu. || a × M₁ × V₁ = b × M₂ × V₂
+sec: Hidrolisis garam || Garam dari asam kuat dan basa lemah bersifat asam. Garam dari asam lemah dan basa kuat bersifat basa. Garam dari asam kuat dan basa kuat netral. || CH₃COONa basa, NH₄Cl asam, NaCl netral
+sec: Larutan penyangga || Terdiri atas asam lemah dan basa konjugasinya atau basa lemah dan asam konjugasinya. || [H⁺] = Ka × mol asam/mol garam
+sec: Penyangga dalam kehidupan || Selain darah, penyangga dipakai pada obat tetes mata, sampo, makanan kaleng, dan kolam budidaya. || pH darah 7,35–7,45
+lkpd: Menentukan Kadar Cuka || 80 menit || Encerkan cuka dapur 10 kali, ambil 10 mL, tetesi fenolftalein, lalu titrasi dengan NaOH 0,1 M sampai merah muda tetap. Ulangi tiga kali, hitung rata-ratanya, dan bandingkan dengan label. Pakai kacamata pelindung. ;; Tabel pengamatan: || Hasil titrasi cuka || Percobaan;Volume cuka encer (mL);Volume NaOH 0,1 M (mL);Konsentrasi cuka encer (M) / 1;10;…;… / 2;10;…;… / 3;10;…;…
+proj: Penjaga pH Kolam || Kelompok (4–5 orang) || Bagaimana menjaga pH air kolam ikan tetap aman saat hujan deras? || Laporan uji air, model larutan penyangga sederhana, dan panduan bagi pembudidaya. || Ukur pH air kolam dan air hujan. ;; Uji pengaruh asam pada air kolam dan air murni. ;; Uji bahan penyangga seperti kapur. ;; Olah datanya. ;; Susun panduan. || “pH terjaga, ikan sejahtera.”
+game: Roket Penyangga || 🩸 || rocket || Luncurkan roket dengan menghitung titrasi, sifat garam, dan pH penyangga. || Titrasi ;; Hidrolisis garam ;; Larutan penyangga
+g1: 20 mL HCl 0,1 M tepat dinetralkan NaOH 0,2 M sebanyak … || 10 mL || 40 mL || 20 mL
+g1: 10 mL cuka dinetralkan 30 mL NaOH 0,1 M. Konsentrasi cuka … || 0,3 M || 0,03 M || 3 M
+g1: 25 mL H₂SO₄ 0,1 M dinetralkan NaOH 0,1 M sebanyak … || 50 mL || 25 mL || 12,5 mL
+g1: Indikator yang umum dipakai pada titrasi cuka dengan NaOH adalah … || fenolftalein || air || garam
+g1: Alat untuk meneteskan larutan pada titrasi adalah … || buret || neraca || cawan
+g2: Larutan NaCl bersifat … || netral || asam || basa
+g2: Larutan CH₃COONa bersifat … || basa || asam || netral
+g2: Larutan NH₄Cl bersifat … || asam || basa || netral
+g2: Garam yang tidak terhidrolisis berasal dari … || asam kuat dan basa kuat || asam lemah dan basa kuat || asam kuat dan basa lemah
+g2: Soda kue dapat mengurangi rasa asam karena larutannya … || basa || asam || netral
+g3: Mol asam = mol garam dan Ka = 10⁻⁵. pH penyangga … || 5 || 7 || 9
+g3: Mol asam 0,1, mol garam 0,01, Ka = 10⁻⁵. pH penyangga … || 4 || 5 || 6
+g3: Mol asam 0,01, mol garam 0,1, Ka = 10⁻⁵. pH penyangga … || 6 || 5 || 4
+g3: Penyangga utama dalam darah adalah … || H₂CO₃/HCO₃⁻ || HCl/NaCl || NaOH/Na₂SO₄
+g3: Penyangga diencerkan 2 kali. pH-nya … || hampir tetap || menjadi setengah || menjadi dua kali
+info: Mengukur dan Menjaga pH || 💧:Titrasi:mol H⁺ = mol OH⁻ ;; 🧂:Hidrolisis:garam mengubah pH ;; 🛡️:Penyangga:menahan perubahan pH ;; 🩸:Darah:pH 7,35–7,45 || Asam lemah dan pasangannya menjaga pH
+flow: Menghitung pH Campuran || io:Input: mol asam dan mol basa ;; p:Tulis reaksi penetralannya ;; p:Hitung sisa mol setelah reaksi ;; d:Apakah tersisa asam lemah dan garamnya?|Hitung dari sisa asam kuat, basa kuat, atau hidrolisis garam ;; p:Pakai [H⁺] = Ka × mol asam/mol garam ;; io:Output: pH campuran
+## 12
+meta: sem=2 | el=4 | emoji=🪸 | model=PjBL | mode=project | tp=F.4.4
+title: Kesetimbangan Kelarutan
+desc: Menghitung kelarutan dan Ksp, meramalkan pengendapan, serta menerapkannya pada kerak, karang, dan pengolahan air.
+tt: Proyek – air sadah dan karang
+mt: Kerak di Ketel, Karang di Laut
+text: Ketel di rumah Bu Rahma berkerak putih. Air sumurnya melewati batu kapur sehingga membawa ion kalsium. Ketika air dididihkan, kalsium karbonat mengendap.¶Kalsium karbonat sukar larut. Dalam larutan jenuh, padatan yang larut dan yang mengendap berlangsung dengan laju sama. Hasil kali konsentrasi ion-ionnya disebut hasil kali kelarutan atau [[Ksp]].¶Untuk CaCO₃, Ksp = [Ca²⁺][CO₃²⁻] = 4 × 10⁻⁹ (nilai contoh). Kelarutannya s = √(4 × 10⁻⁹) = 6,3 × 10⁻⁵ M.¶Pengendapan terjadi jika hasil kali konsentrasi ion, Q, lebih [[besar]] daripada Ksp.¶Prinsip yang sama bekerja di laut. Hewan karang mengendapkan CaCO₃ menjadi terumbu. Jika laut makin asam, ion karbonat berkurang, dan karang lebih sulit membangun kerangkanya.
+focus: Kelarutan = jumlah maksimum zat yang dapat larut dalam sejumlah pelarut pada suhu tertentu ;; Ksp = hasil kali konsentrasi ion-ion dalam larutan jenuh, dipangkatkan koefisiennya ;; Pengaruh ion senama = turunnya kelarutan karena larutan sudah mengandung salah satu ion garam itu
+fex: Garam dapur larut 36 g dalam 100 g air pada 25 °C ;; Ksp AgCl = [Ag⁺][Cl⁻] = 1,8 × 10⁻¹⁰ ;; AgCl lebih sukar larut dalam larutan NaCl daripada dalam air murni
+quiz: Pengendapan terjadi jika … || Q lebih besar daripada Ksp || Q lebih kecil daripada Ksp || Q sama dengan nol || suhu 0 °C || Larutannya lewat jenuh.
+quiz: Kelarutan garam AB dengan Ksp 1 × 10⁻¹⁰ adalah … || 1 × 10⁻⁵ M || 1 × 10⁻¹⁰ M || 5 × 10⁻¹¹ M || 1 × 10⁻²⁰ M || s = √Ksp.
+quiz: AgCl lebih sukar larut dalam larutan NaCl karena … || ada ion senama Cl⁻ || NaCl adalah asam || suhunya turun || Ksp-nya membesar || Kesetimbangan bergeser ke arah padatan.
+quiz: Ksp untuk Mg(OH)₂ ditulis … || [Mg²⁺][OH⁻]² || [Mg²⁺][OH⁻] || [Mg²⁺]²[OH⁻] || [Mg(OH)₂] || Koefisien OH⁻ adalah 2.
+quiz: Laut yang makin asam menyulitkan karang karena … || ion karbonat berkurang || ion kalsium habis || air laut membeku || Ksp menjadi nol || H⁺ mengikat ion karbonat.
+task: Didihkan 500 mL air sumur dan 500 mL air kemasan secara terpisah sampai hampir habis dengan pendampingan orang tua. Bandingkan kerak yang tersisa, lalu jelaskan dengan Ksp.
+disc: Pemutih karang dan pengasaman laut adalah dua hal berbeda. Bagaimana pengasaman laut mengganggu kesetimbangan CaCO₃, dan apa yang dapat dilakukan warga pesisir?
+pem: Dua larutan bening dicampur, lalu muncul endapan putih seperti susu. Dari mana datangnya zat padat itu? || Terumbu karang di dasar laut || sky(#d8f0ff,#eafaff) + sea(70,#2a9fd0,#0c4f7a) + coral(70,200,#ff8a6b) + coral(200,200,#ffc36b) + coral(330,200,#ff7aa8) + fish(150,130,.8) + fish(270,115,.8) + txt(200,40,"Ca²⁺ + CO₃²⁻ ⇌ CaCO₃",20,#14306e) + txt(200,220,"larut atau mengendap?",14,#ffffff)
+lead: Zat yang disebut tidak larut sebenarnya larut sedikit sekali. Ksp memberi tahu kapan zat itu mulai mengendap.
+sec: Larutan jenuh dan Ksp || Pada larutan jenuh terjadi kesetimbangan antara padatan dan ionnya. Padatan tidak ditulis dalam Ksp. || AgCl(s) ⇌ Ag⁺ + Cl⁻
+sec: Hubungan kelarutan dan Ksp || Untuk garam dua ion seperti AgCl, Ksp = s². Untuk garam tiga ion seperti Mg(OH)₂, Ksp = 4s³. || s = √Ksp, s = ∛(Ksp/4)
+sec: Meramalkan pengendapan || Hitung Q dari konsentrasi ion setelah dicampur, lalu bandingkan dengan Ksp. || Q > Ksp mengendap, Q = Ksp jenuh, Q < Ksp larut
+sec: Penerapan || Pelunakan air sadah, pengolahan limbah logam, pembentukan batu ginjal, dan terumbu karang memakai prinsip yang sama. || Ca²⁺ + CO₃²⁻ → CaCO₃
+lkpd: Menyelidiki Air Sadah || 80 menit || Uji contoh air dengan larutan sabun: kocok dengan jumlah kocokan sama, lalu ukur tinggi busa. Tambahkan soda abu, saring endapannya, dan uji lagi. Jelaskan perubahan busanya dengan Ksp. ;; Tabel pengamatan: || Tinggi busa sebelum dan sesudah soda abu || Contoh air;Busa awal (cm);Endapan setelah soda abu;Busa akhir (cm) / Air sumur;…;…;… / Air hujan;…;…;… / Air kemasan;…;…;…
+proj: Penjernih Air Sadah || Kelompok (4–5 orang) || Bagaimana mengurangi kesadahan air sumur dengan biaya murah dan aman? || Purwarupa penjernih, data uji busa, hitungan Ksp, dan poster cara pakai. || Uji kesadahan air di tiga rumah. ;; Pelajari cara mengendapkan ion kalsium. ;; Rancang dan buat purwarupa. ;; Uji sebelum dan sesudah. ;; Presentasikan kepada warga. || “Air lunak, ketel awet, sabun hemat.”
+game: Duel Kelarutan || 🪸 || duel || Adu cepat menghitung kelarutan, Ksp, dan meramalkan endapan. || Kelarutan dan Ksp ;; Pengendapan ;; Ion senama dan penerapan
+g1: Kelarutan AB 1 × 10⁻⁴ M. Ksp-nya … || 1 × 10⁻⁸ || 1 × 10⁻⁴ || 2 × 10⁻⁴
+g1: Ksp AB = 4 × 10⁻¹⁰. Kelarutannya … || 2 × 10⁻⁵ M || 4 × 10⁻⁵ M || 2 × 10⁻¹⁰ M
+g1: Garam AB₂ dengan kelarutan s memiliki Ksp … || 4s³ || s² || 2s²
+g1: Garam AB₂ dengan s = 1 × 10⁻³ M memiliki Ksp … || 4 × 10⁻⁹ || 1 × 10⁻⁶ || 1 × 10⁻⁹
+g1: Zat yang tidak ditulis dalam rumus Ksp adalah … || padatan || kation || anion
+g2: Q = 2 × 10⁻⁸ dan Ksp = 1 × 10⁻¹⁰. Yang terjadi … || mengendap || larut semua || tepat jenuh
+g2: Q = 1 × 10⁻¹² dan Ksp = 1 × 10⁻¹⁰. Yang terjadi … || belum mengendap || mengendap || tepat jenuh
+g2: Q sama dengan Ksp berarti larutan … || tepat jenuh || lewat jenuh || belum jenuh
+g2: Dua larutan bervolume sama dicampur. Konsentrasi masing-masing menjadi … || setengahnya || dua kali || tetap
+g2: Ksp lebih kecil pada garam sejenis berarti garam itu … || lebih sukar larut || lebih mudah larut || berwarna
+g3: AgCl paling sukar larut dalam … || NaCl 0,1 M || air murni || larutan gula
+g3: Kerak ketel dapat dilarutkan dengan … || cuka || soda kue || garam dapur
+g3: Kesadahan air disebabkan ion … || Ca²⁺ dan Mg²⁺ || Na⁺ dan K⁺ || Cl⁻ dan NO₃⁻
+g3: Soda abu melunakkan air dengan mengendapkan … || CaCO₃ || NaCl || gula
+g3: Kerangka karang tersusun terutama atas … || CaCO₃ || NaCl || AgCl
+info: Kelarutan dan Ksp || 🧂:Kelarutan:jumlah maksimum yang larut ;; 🧮:Ksp:hasil kali ion larutan jenuh ;; ⚪:Endapan:Q lebih besar dari Ksp ;; 🪸:Penerapan:kerak, karang, air sadah || Sukar larut bukan berarti tidak larut
+flow: Meramalkan Endapan || io:Input: dua larutan yang dicampur ;; p:Hitung konsentrasi ion setelah pencampuran ;; p:Hitung Q dari kedua ion ;; d:Apakah Q lebih besar daripada Ksp?|Larutan tetap bening ;; p:Tentukan rumus endapannya ;; io:Output: ada atau tidaknya endapan

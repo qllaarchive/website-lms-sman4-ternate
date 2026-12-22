@@ -1,0 +1,252 @@
+## 1
+meta: sem=1 | el=1 | emoji=🎆 | model=PBL | mode=read | tp=F.1.1
+title: Struktur Atom dan Konfigurasi Elektron
+desc: Menerapkan model atom mekanika kuantum, bilangan kuantum, dan konfigurasi elektron untuk menjelaskan warna nyala serta letak unsur dalam sistem periodik.
+tt: Fenomena – warna kembang api
+mt: Warna Kembang Api di Pantai Falajawa
+text: Pada malam pergantian tahun, langit di atas Pantai Falajawa penuh warna. Warna merah berasal dari senyawa stronsium, kuning dari natrium, dan hijau dari barium.¶Ketika dipanaskan, elektron dalam atom menyerap energi dan berpindah ke tingkat yang lebih tinggi. Keadaan ini disebut keadaan [[tereksitasi]]. Saat elektron kembali, energinya dilepaskan sebagai cahaya dengan warna tertentu.¶Menurut model mekanika kuantum, elektron tidak beredar pada lintasan yang pasti. Daerah dengan kemungkinan terbesar menemukan elektron disebut [[orbital]]. Orbital s memuat 2 elektron, p memuat 6, d memuat 10, dan f memuat 14.¶Elektron mengisi orbital dari energi terendah. Natrium dengan nomor atom 11 memiliki konfigurasi 1s² 2s² 2p⁶ 3s¹.¶Elektron terluarnya hanya satu pada kulit ketiga. Karena itu natrium terletak pada golongan IA dan periode [[3]]. Satu elektron inilah yang mudah tereksitasi dan memberi warna kuning.
+focus: Orbital = daerah di sekitar inti dengan kemungkinan terbesar menemukan elektron ;; Konfigurasi elektron = susunan elektron pada orbital mulai dari tingkat energi terendah ;; Elektron valensi = elektron pada kulit terluar yang menentukan sifat kimia unsur golongan utama
+fex: Orbital 2p dapat memuat 6 elektron ;; Natrium: 1s² 2s² 2p⁶ 3s¹ ;; Klorin memiliki 7 elektron valensi sehingga termasuk golongan VIIA
+quiz: Warna nyala natrium muncul ketika elektronnya … || kembali ke tingkat energi yang lebih rendah || keluar dari inti || berubah menjadi proton || diam di tempat || Energi dilepaskan sebagai cahaya.
+quiz: Konfigurasi elektron natrium adalah … || 1s² 2s² 2p⁶ 3s¹ || 1s² 2s² 2p⁷ || 1s² 2s² 2p⁵ 3s² || 1s² 2s² 3s² 3p⁵ || Jumlah elektronnya 11.
+quiz: Jumlah elektron maksimum pada subkulit p adalah … || 6 || 2 || 10 || 3 || Tiga orbital, masing-masing dua elektron.
+quiz: Natrium terletak pada periode 3 karena … || elektronnya menempati tiga kulit || memiliki tiga elektron valensi || massanya tiga kali hidrogen || memiliki tiga proton || Kulit terluarnya n = 3.
+quiz: Setiap unsur menghasilkan warna nyala yang khas karena … || selisih tingkat energinya berbeda || jumlah neutronnya selalu sama || massanya sama || semua elektronnya hilang || Energi cahaya sama dengan selisih tingkat energi.
+task: Tulis konfigurasi elektron lima unsur yang ada di dapurmu, misalnya natrium dan klorin pada garam atau kalsium pada susu. Tentukan golongan dan periodenya, lalu jelaskan hubungan elektron valensi dengan letaknya.
+disc: Mengapa lampu natrium di jalan berwarna kuning, sedangkan lampu neon merah? Jelaskan dengan tingkat energi elektron.
+pem: Garam dapur yang ditaburkan pada nyala kompor membuat api berubah kuning. Mengapa bukan merah atau hijau? || Kembang api di atas laut pada malam hari || sky(#101a3f,#2a3a75) + stars(20,110) + sea(175,#173d6d,#0a2650) + boat(200,165,.7) + txt(110,90,"🎆",44) + txt(300,80,"🎇",40) + txt(200,40,"1s² 2s² 2p⁶ 3s¹",20,#ffe9a8) + txt(200,215,"mengapa warnanya berbeda?",14,#ffffff)
+lead: Susunan elektron menentukan warna nyala, letak unsur, dan cara unsur bereaksi.
+sec: Model mekanika kuantum || Elektron digambarkan dengan orbital, bukan lintasan. Keadaan elektron dinyatakan dengan empat bilangan kuantum: utama (n), azimut (l), magnetik (m), dan spin (s). || n, l, m, s
+sec: Aturan pengisian elektron || Aufbau: mulai dari energi terendah. Hund: orbital setingkat diisi satu per satu dahulu. Pauli: satu orbital paling banyak dua elektron dengan spin berlawanan. || 1s 2s 2p 3s 3p 4s 3d 4p
+sec: Letak unsur || Nomor kulit terbesar menunjukkan periode. Jumlah elektron valensi menunjukkan golongan untuk unsur golongan utama. || Cl: [Ne] 3s² 3p⁵ → periode 3, golongan VIIA
+sec: Menulis singkat dengan gas mulia || Konfigurasi panjang dapat disingkat dengan lambang gas mulia sebelumnya. || K: [Ar] 4s¹; Fe: [Ar] 3d⁶ 4s²
+lkpd: Uji Nyala Garam Logam || 80 menit || Celupkan lidi bersih ke larutan garam logam, lalu dekatkan ke nyala biru dengan pengawasan guru. Catat warna nyala, bandingkan dengan data, lalu tulis konfigurasi elektron ion logamnya. Pakai kacamata pelindung dan ikat rambut. ;; Tabel pengamatan: || Warna nyala beberapa garam logam || Larutan;Warna nyala;Nomor atom logam;Konfigurasi elektron atomnya / Natrium klorida;…;11;… / Kalium klorida;…;19;… / Kalsium klorida;…;20;… / Tembaga(II) klorida;…;29;[Ar] 3d¹⁰ 4s¹
+proj: Poster Alamat Unsur || Kelompok (3–4 orang) || Bagaimana membantu adik kelas menemukan letak unsur hanya dari nomor atomnya? || Poster “alamat unsur” berisi konfigurasi elektron, golongan, periode, dan kegunaan enam unsur. || Pilih enam unsur yang dekat dengan kehidupan. ;; Tulis konfigurasinya. ;; Tentukan golongan dan periodenya. ;; Rancang poster yang mudah dibaca. ;; Uji kepada adik kelas. || “Nomor atomnya, alamatnya.”
+game: Roket Orbital || 🎆 || rocket || Luncurkan roket dengan mengisi orbital dan menentukan letak unsur. || Orbital dan elektron ;; Konfigurasi elektron ;; Letak unsur
+g1: Orbital s paling banyak memuat … || 2 elektron || 6 elektron || 8 elektron
+g1: Subkulit d paling banyak memuat … || 10 elektron || 6 elektron || 14 elektron
+g1: Satu orbital paling banyak memuat … || 2 elektron || 1 elektron || 8 elektron
+g1: Bilangan kuantum utama menunjukkan … || tingkat energi kulit || arah putaran || jumlah neutron
+g1: Daerah kemungkinan terbesar menemukan elektron disebut … || orbital || inti || isotop
+g2: Konfigurasi elektron karbon (6) adalah … || 1s² 2s² 2p² || 1s² 2s⁴ || 1s² 2p⁴
+g2: Setelah subkulit 3p terisi penuh, elektron mengisi … || 4s || 3d || 4p
+g2: Konfigurasi [Ne] 3s² dimiliki oleh unsur dengan nomor atom … || 12 || 10 || 14
+g2: Jumlah elektron tidak berpasangan pada nitrogen (7) adalah … || 3 || 1 || 5
+g2: Aturan orbital setingkat diisi satu per satu dahulu adalah aturan … || Hund || Pauli || Aufbau
+g3: Unsur dengan konfigurasi [Ne] 3s² 3p⁵ terletak pada golongan … || VIIA || VA || IIA
+g3: Unsur dengan konfigurasi [Ar] 4s¹ terletak pada periode … || 4 || 1 || 3
+g3: Jumlah elektron valensi oksigen (8) adalah … || 6 || 2 || 8
+g3: Unsur segolongan memiliki kesamaan pada … || elektron valensi || jumlah kulit || massa atom
+g3: Konfigurasi ion Na⁺ sama dengan konfigurasi atom … || neon || natrium || argon
+info: Struktur Atom || ☁️:Orbital:daerah kemungkinan elektron ;; 🔢:Bilangan kuantum:n, l, m, s ;; 📝:Konfigurasi:isi dari energi terendah ;; 📍:Letak unsur:golongan dan periode || Elektron terluar menentukan sifat
+flow: Menentukan Letak Unsur || io:Input: nomor atom unsur ;; p:Tulis konfigurasi elektronnya ;; p:Cari kulit terbesar untuk menentukan periode ;; d:Apakah elektron terakhir di subkulit s atau p?|Unsur transisi, lihat subkulit d dan s ;; p:Jumlahkan elektron valensinya ;; io:Output: golongan dan periode
+## 2
+meta: sem=1 | el=1 | emoji=📊 | model=DL | mode=read | tp=F.1.2
+title: Sifat Keperiodikan Unsur
+desc: Menganalisis kecenderungan jari-jari atom, energi ionisasi, afinitas elektron, dan keelektronegatifan untuk memprediksi kereaktifan unsur.
+tt: Penemuan – pola dalam tabel periodik
+mt: Mengapa Kalium Lebih Ganas daripada Natrium?
+text: Dalam sebuah video percobaan, sepotong kecil litium di air hanya berdesis. Natrium bergerak cepat di permukaan, sedangkan kalium langsung menyala. Ketiganya berada pada golongan yang sama, golongan IA.¶Dari atas ke bawah, jumlah kulit bertambah sehingga [[jari-jari atom]] makin besar. Elektron terluar makin jauh dari inti dan makin mudah lepas.¶Energi untuk melepaskan satu elektron dari atom berwujud gas disebut [[energi ionisasi]]. Nilainya 520 kJ/mol untuk litium, 496 kJ/mol untuk natrium, dan 419 kJ/mol untuk kalium. Makin kecil energinya, makin reaktif logam itu.¶Dalam satu periode dari kiri ke kanan, muatan inti bertambah sehingga elektron ditarik lebih kuat. Jari-jari mengecil dan energi ionisasi cenderung naik.¶Kemampuan atom menarik elektron dalam ikatan disebut [[keelektronegatifan]]. Fluorin memiliki nilai terbesar, yaitu sekitar 4,0.
+focus: Jari-jari atom = jarak dari inti sampai elektron pada kulit terluar ;; Energi ionisasi = energi minimum untuk melepaskan satu elektron dari atom berwujud gas ;; Keelektronegatifan = kemampuan atom menarik elektron ikatan ke arah dirinya
+fex: Jari-jari kalium lebih besar daripada natrium ;; Energi ionisasi natrium 496 kJ/mol dan kalium 419 kJ/mol ;; Fluorin menarik elektron ikatan paling kuat
+quiz: Kalium lebih reaktif daripada natrium karena … || elektron valensinya lebih mudah lepas || jumlah protonnya lebih sedikit || berwujud gas || jari-jarinya lebih kecil || Energi ionisasinya lebih kecil.
+quiz: Dalam satu golongan dari atas ke bawah, jari-jari atom … || bertambah || berkurang || tetap || menjadi nol || Jumlah kulitnya bertambah.
+quiz: Dalam satu periode dari kiri ke kanan, energi ionisasi cenderung … || naik || turun || tetap || menjadi negatif || Tarikan inti makin kuat.
+quiz: Unsur dengan keelektronegatifan terbesar adalah … || fluorin || kalium || natrium || litium || Nilainya sekitar 4,0.
+quiz: Mengapa jari-jari atom mengecil dari kiri ke kanan dalam satu periode? || Muatan inti bertambah pada kulit yang sama. || Jumlah kulitnya berkurang. || Elektronnya habis. || Massanya mengecil. || Elektron ditarik lebih kuat.
+task: Ambil data jari-jari atom dan energi ionisasi unsur periode 3 dari buku atau situs tepercaya. Buat dua grafik, tandai data yang menyimpang dari pola, lalu jelaskan penyebabnya.
+disc: Aluminium dan sulfur memiliki energi ionisasi sedikit lebih rendah daripada unsur sebelumnya. Apa hubungannya dengan susunan orbitalnya?
+pem: Litium, natrium, dan kalium segolongan, tetapi reaksinya dengan air makin hebat dari atas ke bawah. Pola apa yang tersembunyi di dalam atomnya? || Tiga murid mengamati percobaan logam dan air || sky(#eaf4ff,#ffffff) + ground(180,#d9ccb0) + person(80,182,.75,#2563c9) + person(320,182,.75,#e0425a) + bowl(200,170,.9) + txt(200,120,"Li · Na · K",26,#14306e) + txt(200,40,"makin ke bawah …",20,#c2410c) + txt(200,215,"mana yang paling reaktif?",14,#14306e)
+lead: Tabel periodik menyimpan pola. Dengan memahami polanya, sifat unsur dapat diramalkan tanpa menghafal satu per satu.
+sec: Jari-jari atom || Jari-jari bertambah dari atas ke bawah karena kulit bertambah, dan mengecil dari kiri ke kanan karena tarikan inti makin kuat. || Na 186 pm, Cl 99 pm
+sec: Energi ionisasi || Atom kecil dengan tarikan inti kuat sulit melepaskan elektron. Gas mulia memiliki energi ionisasi terbesar pada setiap periode. || Na 496, Mg 738, Ar 1.521 kJ/mol
+sec: Afinitas elektron || Afinitas elektron adalah perubahan energi saat atom gas menerima satu elektron. Halogen melepaskan banyak energi sehingga mudah membentuk ion negatif. || Cl + e⁻ → Cl⁻, −349 kJ/mol
+sec: Keelektronegatifan || Selisih keelektronegatifan dua atom membantu meramalkan jenis ikatannya. || F 4,0; O 3,4; H 2,2; Na 0,9
+lkpd: Memetakan Pola Periode 3 || 80 menit || Gunakan data unsur periode 3 untuk membuat grafik jari-jari atom dan energi ionisasi pada satu bidang. Tentukan pola umumnya dan cari unsur yang menyimpang, lalu jelaskan dengan konfigurasi elektron. ;; Tabel pengamatan: || Data dan pola unsur periode 3 || Unsur;Jari-jari (pm);Energi ionisasi (kJ/mol);Konfigurasi elektron terluar / Na;186;496;… / Mg;160;738;… / Al;143;578;… / P;110;1.012;… / Cl;99;1.251;…
+proj: Kartu Duel Unsur || Kelompok (3–4 orang) || Bagaimana membuat permainan kartu yang membantu teman memahami sifat keperiodikan? || Satu set kartu 20 unsur berisi data sifat dan aturan permainan. || Kumpulkan data dari sumber tepercaya. ;; Rancang kartu dan aturannya. ;; Cetak dan uji coba. ;; Perbaiki aturan. ;; Mainkan di kelas. || “Kenali polanya, menangkan duelnya.”
+game: Duel Keperiodikan || 📊 || duel || Adu cepat membandingkan jari-jari, energi ionisasi, dan keelektronegatifan unsur. || Jari-jari atom ;; Energi ionisasi ;; Keelektronegatifan dan kereaktifan
+g1: Jari-jari atom terbesar di antara Li, Na, dan K adalah … || K || Li || Na
+g1: Jari-jari atom terkecil di antara Na, Mg, dan Cl adalah … || Cl || Na || Mg
+g1: Jari-jari bertambah dari atas ke bawah karena … || jumlah kulit bertambah || jumlah proton berkurang || elektron hilang
+g1: Ion Na⁺ dibandingkan atom Na berjari-jari … || lebih kecil || lebih besar || sama
+g1: Ion Cl⁻ dibandingkan atom Cl berjari-jari … || lebih besar || lebih kecil || sama
+g2: Energi ionisasi terkecil di antara Li, Na, dan K adalah … || K || Li || Na
+g2: Energi ionisasi terbesar pada periode 3 dimiliki … || Ar || Na || Al
+g2: Atom yang mudah melepaskan elektron memiliki energi ionisasi … || kecil || besar || nol
+g2: Energi ionisasi kedua dibandingkan yang pertama … || lebih besar || lebih kecil || selalu sama
+g2: Lonjakan besar setelah elektron kedua lepas menunjukkan golongan … || IIA || IA || VIIA
+g3: Keelektronegatifan terbesar dimiliki … || F || O || Na
+g3: Halogen paling reaktif adalah … || F₂ || Br₂ || I₂
+g3: Logam alkali paling reaktif di antara pilihan ini adalah … || K || Li || Na
+g3: Unsur yang mudah membentuk ion negatif adalah … || Cl || Na || Mg
+g3: Dari kiri ke kanan dalam satu periode, sifat logam … || berkurang || bertambah || tetap
+info: Sifat Keperiodikan || 📏:Jari-jari:ke bawah besar, ke kanan kecil ;; ⚡:Energi ionisasi:melepas elektron ;; 🧲:Afinitas:menerima elektron ;; 🎯:Keelektronegatifan:menarik elektron ikatan || Tarikan inti dan jumlah kulit menjelaskan semuanya
+flow: Meramalkan Kereaktifan || io:Input: dua unsur yang dibandingkan ;; p:Tentukan golongan dan periodenya ;; p:Bandingkan jari-jari dan tarikan intinya ;; d:Apakah unsurnya logam?|Nonlogam makin reaktif jika mudah menerima elektron ;; p:Logam makin reaktif jika energi ionisasinya kecil ;; io:Output: urutan kereaktifan
+## 3
+meta: sem=1 | el=1 | emoji=🧂 | model=PBL | mode=read | tp=F.1.3
+title: Ikatan Ion, Kovalen, dan Logam
+desc: Membandingkan ikatan ion, kovalen, dan logam serta menghubungkannya dengan sifat garam, gula, air, dan kabel tembaga.
+tt: Masalah kontekstual – garam, gula, dan kabel
+mt: Garam, Gula, dan Kabel Tembaga
+text: Di dapur ada garam dan gula. Keduanya putih dan larut dalam air. Namun, larutan garam dapat menyalakan lampu uji, sedangkan larutan gula tidak.¶Garam dapur tersusun atas ion Na⁺ dan Cl⁻. Natrium melepaskan satu elektron dan klorin menerimanya. Gaya tarik antara ion positif dan negatif disebut ikatan [[ion]].¶Dalam air, ion-ion itu bergerak bebas dan menghantarkan arus listrik. Gula tersusun atas molekul. Atom-atomnya berikatan dengan memakai pasangan elektron bersama, yaitu ikatan [[kovalen]]. Dalam air, molekul gula tetap netral.¶Kabel tembaga menghantarkan listrik walaupun padat. Elektron valensi atom tembaga bergerak bebas di antara ion-ion positif. Keadaan ini disebut [[lautan elektron]] dan menjadi ciri ikatan logam.¶Jenis ikatan ternyata menentukan sifat bahan, mulai dari titik leleh sampai daya hantarnya.
+focus: Ikatan ion = gaya tarik antara ion positif dan ion negatif akibat serah terima elektron ;; Ikatan kovalen = ikatan yang terbentuk karena pemakaian bersama pasangan elektron ;; Ikatan logam = gaya tarik antara ion positif logam dan elektron valensi yang bergerak bebas
+fex: Na melepaskan elektron kepada Cl membentuk NaCl ;; Dua atom hidrogen dan satu oksigen memakai pasangan elektron bersama pada H₂O ;; Tembaga dapat ditempa menjadi kabel dan menghantarkan listrik
+quiz: Larutan garam menghantarkan listrik karena … || mengandung ion yang bergerak bebas || mengandung molekul netral || berwarna bening || mengandung atom tembaga || Ion membawa muatan listrik.
+quiz: Ikatan pada molekul gula terbentuk karena … || pemakaian bersama pasangan elektron || serah terima elektron || lautan elektron || gaya gravitasi || Itulah ikatan kovalen.
+quiz: Tembaga menghantarkan listrik dalam keadaan padat karena … || elektron valensinya bergerak bebas || ion-ionnya mencair || molekulnya netral || tidak memiliki elektron || Elektron bebas membawa muatan.
+quiz: Rumus senyawa ion dari Mg²⁺ dan Cl⁻ adalah … || MgCl₂ || MgCl || Mg₂Cl || MgCl₃ || Muatan totalnya harus nol.
+quiz: Garam padat tidak menghantarkan listrik karena … || ion-ionnya terikat pada tempatnya || tidak memiliki ion || tersusun atas molekul || memiliki elektron bebas || Ion baru bebas saat meleleh atau larut.
+task: Kumpulkan lima bahan di rumah, misalnya garam, gula, sendok, plastik, dan soda kue. Kelompokkan jenis ikatannya, ramalkan daya hantarnya, lalu jelaskan alasanmu dengan partikel penyusunnya.
+disc: Mengapa garam batu mudah pecah saat dipukul, sedangkan sendok logam hanya penyok? Jelaskan dengan susunan partikelnya.
+pem: Garam dan gula sama-sama putih dan larut dalam air, tetapi hanya larutan garam yang membuat lampu menyala. Apa yang berbeda di dalamnya? || Dua gelas larutan dan lampu uji di meja || sky(#f3f8ff,#ffffff) + ground(180,#dcc9a6) + cup(120,175,1,#9fb6cc,#dff0fb) + cup(280,175,1,#9fb6cc,#dff0fb) + txt(120,110,"💡",34) + txt(280,110,"❌",28) + txt(120,205,"garam",14,#14306e) + txt(280,205,"gula",14,#14306e) + txt(200,40,"ion atau molekul?",20,#c2410c)
+lead: Atom berikatan untuk mencapai keadaan yang lebih stabil. Cara berikatan menentukan sifat bahan.
+sec: Ikatan ion || Terbentuk antara logam dan nonlogam. Senyawanya keras, rapuh, bertitik leleh tinggi, dan menghantarkan listrik jika meleleh atau larut. || Na⁺ + Cl⁻ → NaCl
+sec: Ikatan kovalen || Terbentuk antarnonlogam. Pasangan elektron bersama bisa satu, dua, atau tiga. Jika kedua elektron berasal dari satu atom, ikatannya disebut kovalen koordinasi. || H–H, O=O, N≡N
+sec: Ikatan logam || Elektron bebas membuat logam menghantarkan listrik dan panas, mengilap, dan mudah ditempa. || lautan elektron
+sec: Struktur Lewis || Struktur Lewis menggambarkan elektron valensi sebagai titik. Banyak atom mengikuti aturan oktet, yaitu memiliki delapan elektron valensi. || H₂O: dua pasangan ikatan, dua pasangan bebas
+lkpd: Menguji Daya Hantar || 80 menit || Uji daya hantar beberapa zat dalam bentuk padat dan larutan dengan rangkaian baterai dan LED. Tentukan jenis ikatannya dari hasil pengamatan, lalu bandingkan dengan jenis unsur penyusunnya. ;; Tabel pengamatan: || Daya hantar dan jenis ikatan || Zat;Padat menghantarkan?;Larutan menghantarkan?;Dugaan jenis ikatan / Garam dapur;…;…;… / Gula pasir;…;…;… / Tembaga;…;tidak larut;… / Soda kue;…;…;…
+proj: Pameran Bahan dan Ikatannya || Kelompok (3–4 orang) || Bagaimana menunjukkan kepada pengunjung bahwa jenis ikatan menentukan kegunaan bahan? || Meja pameran berisi enam bahan, model partikelnya, dan data uji sederhana. || Pilih bahan sehari-hari. ;; Uji sifatnya dengan aman. ;; Buat model partikel dari barang bekas. ;; Tulis penjelasan singkat. ;; Pamerkan. || “Ikatannya beda, gunanya beda.”
+game: Roket Ikatan || 🧂 || rocket || Luncurkan roket dengan menentukan jenis ikatan, rumus senyawa, dan sifat bahan. || Ikatan ion ;; Ikatan kovalen ;; Ikatan logam dan sifat bahan
+g1: Ikatan antara logam dan nonlogam biasanya … || ion || kovalen || logam
+g1: Rumus senyawa dari Ca²⁺ dan Cl⁻ adalah … || CaCl₂ || CaCl || Ca₂Cl
+g1: Rumus senyawa dari Al³⁺ dan O²⁻ adalah … || Al₂O₃ || AlO || Al₃O₂
+g1: Atom Na membentuk ion Na⁺ dengan … || melepaskan satu elektron || menerima satu elektron || melepaskan satu proton
+g1: Garam dapur meleleh pada suhu sekitar … || 801 °C || 80 °C || 0 °C
+g2: Ikatan pada O₂ adalah ikatan kovalen … || rangkap dua || tunggal || rangkap tiga
+g2: Ikatan pada N₂ adalah ikatan kovalen … || rangkap tiga || rangkap dua || tunggal
+g2: Jumlah pasangan elektron bebas pada atom O di H₂O adalah … || 2 || 1 || 4
+g2: Jumlah pasangan elektron ikatan pada CH₄ adalah … || 4 || 2 || 8
+g2: Aturan oktet berarti atom cenderung memiliki … || 8 elektron valensi || 8 proton || 8 kulit
+g3: Logam mudah ditempa karena … || lapisan ionnya dapat bergeser tanpa ikatan putus || ion-ionnya tolak-menolak || tidak memiliki ikatan
+g3: Zat yang menghantarkan listrik dalam bentuk padat adalah … || tembaga || garam dapur || gula
+g3: Zat yang menghantarkan listrik saat dilarutkan adalah … || garam dapur || gula || pasir
+g3: Intan sangat keras karena … || atom karbonnya berikatan kovalen ke segala arah || tersusun atas ion || memiliki lautan elektron
+g3: Senyawa ion rapuh karena saat bergeser … || ion sejenis berdekatan dan tolak-menolak || elektronnya hilang || molekulnya menguap
+info: Tiga Jenis Ikatan || 🧂:Ion:serah terima elektron ;; 💧:Kovalen:elektron dipakai bersama ;; 🔩:Logam:elektron bebas ;; 🔬:Lewis:titik elektron valensi || Ikatan menentukan sifat bahan
+flow: Menentukan Jenis Ikatan || io:Input: unsur-unsur penyusun zat ;; p:Tentukan logam atau nonlogam ;; p:Hitung selisih keelektronegatifannya ;; d:Apakah terdiri atas logam dan nonlogam?|Dua nonlogam: kovalen; sesama logam: ikatan logam ;; p:Ramalkan sifat dan daya hantarnya ;; io:Output: jenis ikatan dan sifat zat
+## 4
+meta: sem=1 | el=1 | emoji=🔺 | model=DL | mode=read | tp=F.1.4
+title: Bentuk Molekul dan Kepolaran
+desc: Meramalkan bentuk molekul dengan teori VSEPR dan menentukan kepolarannya untuk menjelaskan kelarutan minyak, sabun, dan air.
+tt: Penemuan – minyak dan air yang tidak menyatu
+mt: Minyak dan Air yang Tidak Menyatu
+text: Sehabis menggoreng ikan, Ibu Nur mencuci wajan dengan air. Minyaknya tetap menempel. Setelah diberi sabun, minyak larut dan terbawa air.¶Jawabannya ada pada bentuk molekul. Pada molekul air, atom oksigen memiliki dua pasangan elektron ikatan dan dua pasangan elektron [[bebas]]. Pasangan-pasangan elektron tolak-menolak sejauh mungkin sehingga air berbentuk bengkok dengan sudut 104,5°.¶Cara meramalkan bentuk seperti ini disebut teori [[VSEPR]].¶Oksigen menarik elektron lebih kuat daripada hidrogen. Karena bentuknya bengkok, tarikan itu tidak saling meniadakan. Air menjadi molekul [[polar]] dengan sisi negatif dan sisi positif.¶Minyak tersusun atas molekul nonpolar. Zat polar larut dalam zat polar, dan zat nonpolar larut dalam zat nonpolar. Molekul sabun memiliki dua ujung: satu ujung menyukai air, ujung lain menyukai minyak.
+focus: Teori VSEPR = teori bahwa pasangan elektron di sekitar atom pusat menempatkan diri sejauh mungkin sehingga tolakannya paling kecil ;; Molekul polar = molekul yang memiliki kutub positif dan negatif karena sebaran elektronnya tidak merata ;; Pasangan elektron bebas = pasangan elektron valensi yang tidak dipakai untuk berikatan
+fex: CH₄ memiliki empat pasangan ikatan sehingga berbentuk tetrahedral 109,5° ;; Air polar karena bentuknya bengkok ;; Oksigen pada air memiliki dua pasangan elektron bebas
+quiz: Molekul air berbentuk bengkok karena … || ada dua pasangan elektron bebas pada oksigen || hidrogennya hanya satu || oksigen tidak memiliki elektron || atomnya berada pada satu garis || Pasangan bebas menolak pasangan ikatan.
+quiz: Minyak tidak larut dalam air karena … || minyak nonpolar sedangkan air polar || minyak lebih berat daripada air || air tidak memiliki molekul || minyak tersusun atas ion || Zat sejenis saling melarutkan.
+quiz: Sudut ikatan pada metana adalah … || 109,5° || 104,5° || 120° || 180° || Bentuknya tetrahedral.
+quiz: CO₂ bersifat nonpolar walaupun ikatannya polar karena … || bentuknya linear dan tarikannya saling meniadakan || tidak memiliki elektron || bentuknya bengkok || karbon menarik elektron paling kuat || Kedua dipolnya berlawanan arah.
+quiz: Sabun dapat mengangkat minyak karena … || memiliki ujung polar dan ujung nonpolar || bereaksi membentuk logam || membuat air mendidih || mengubah minyak menjadi gula || Satu ujung menarik air, ujung lain menarik minyak.
+task: Uji kelarutan garam, gula, minyak kelapa, dan pewarna makanan dalam air dan dalam minyak. Buat tabel hasilnya, lalu jelaskan dengan kepolaran molekul.
+disc: Minyak atsiri cengkih dan pala diambil dengan penyulingan uap, bukan direbus lalu disaring. Apa hubungannya dengan kepolaran molekulnya?
+pem: Air dan minyak dikocok kuat, lalu didiamkan. Setelah beberapa menit keduanya terpisah lagi. Apa yang membuat molekulnya “tidak mau” bercampur? || Dapur dengan mangkuk air dan minyak || sky(#fff6e8,#ffffff) + ground(180,#d9b98a) + person(90,182,.8,#e0425a) + bowl(250,160,1) + txt(250,115,"💧 🛢️",30) + txt(200,40,"polar atau nonpolar?",20,#14306e) + txt(200,215,"yang sejenis saling melarutkan",14,#14306e)
+lead: Rumus kimia hanya menunjukkan jumlah atom. Bentuk molekul menunjukkan bagaimana zat itu bersikap.
+sec: Meramalkan bentuk || Hitung pasangan elektron di sekitar atom pusat, lalu susun sejauh mungkin. Pasangan bebas menolak lebih kuat daripada pasangan ikatan. || AX₄, AX₃E, AX₂E₂
+sec: Bentuk-bentuk dasar || Dua pasangan ikatan tanpa pasangan bebas menghasilkan bentuk linear, tiga menghasilkan segitiga datar, dan empat menghasilkan tetrahedral. || CO₂ 180°, BF₃ 120°, CH₄ 109,5°
+sec: Pengaruh pasangan bebas || Satu pasangan bebas mengubah tetrahedral menjadi trigonal piramida, dua pasangan bebas menghasilkan bentuk bengkok. || NH₃ 107°, H₂O 104,5°
+sec: Kepolaran molekul || Molekul polar memiliki ikatan polar dan bentuk yang tidak simetris. Molekul simetris bersifat nonpolar. || H₂O dan NH₃ polar; CO₂ dan CH₄ nonpolar
+lkpd: Model Molekul dari Balon || 80 menit || Ikat balon sebagai pasangan elektron, lalu amati susunan alaminya untuk dua sampai empat balon. Buat model molekul, ukur sudutnya, dan tentukan kepolarannya. Tandai pasangan bebas dengan warna berbeda. ;; Tabel pengamatan: || Bentuk dan kepolaran molekul || Molekul;Pasangan ikatan;Pasangan bebas;Bentuk;Polar atau nonpolar / CO₂;2;0;…;… / BF₃;3;0;…;… / CH₄;4;0;…;… / NH₃;3;1;…;… / H₂O;2;2;…;…
+proj: Sabun Ramah Laut || Kelompok (3–4 orang) || Sabun cuci seperti apa yang membersihkan lemak dengan baik tetapi tidak merusak laut? || Laporan perbandingan tiga produk, uji daya bersih, dan saran pemakaian. || Pelajari cara kerja sabun. ;; Bandingkan bahan pada label produk. ;; Uji daya bersih dengan minyak yang sama. ;; Cari dampaknya bagi laut. ;; Sampaikan saran kepada warga. || “Bersih di dapur, bersih di laut.”
+game: Duel Bentuk Molekul || 🔺 || duel || Adu cepat meramalkan bentuk, sudut, dan kepolaran molekul. || Pasangan elektron ;; Bentuk dan sudut ;; Kepolaran dan kelarutan
+g1: Jumlah pasangan bebas pada NH₃ adalah … || 1 || 2 || 0
+g1: Jumlah pasangan ikatan pada CO₂ menurut VSEPR dihitung sebagai … || 2 daerah || 4 daerah || 3 daerah
+g1: Tolakan paling kuat terjadi antara … || dua pasangan bebas || dua pasangan ikatan || pasangan bebas dan pasangan ikatan
+g1: Atom pusat pada CH₄ adalah … || karbon || hidrogen || tidak ada
+g1: Pasangan elektron menempatkan diri … || sejauh mungkin || sedekat mungkin || di dalam inti
+g2: Bentuk molekul CH₄ adalah … || tetrahedral || linear || bengkok
+g2: Bentuk molekul BF₃ adalah … || segitiga datar || trigonal piramida || bengkok
+g2: Bentuk molekul NH₃ adalah … || trigonal piramida || segitiga datar || linear
+g2: Sudut ikatan pada CO₂ adalah … || 180° || 120° || 104,5°
+g2: Sudut ikatan pada air lebih kecil daripada metana karena … || tolakan pasangan bebas || massa oksigen || jumlah neutron
+g3: Molekul yang polar di antara pilihan ini adalah … || H₂O || CO₂ || CH₄
+g3: Molekul yang nonpolar di antara pilihan ini adalah … || CCl₄ || NH₃ || HCl
+g3: Garam lebih mudah larut dalam … || air || minyak || bensin
+g3: Noda minyak lebih mudah larut dalam … || bensin || air || larutan garam
+g3: Ujung sabun yang menyukai air bersifat … || polar || nonpolar || logam
+info: Bentuk Molekul || 🎈:VSEPR:pasangan saling menjauh ;; 📐:Bentuk:linear, segitiga, tetrahedral ;; 👻:Pasangan bebas:memperkecil sudut ;; 🧭:Kepolaran:simetris atau tidak || Bentuk menentukan sikap molekul
+flow: Menentukan Kepolaran Molekul || io:Input: rumus molekul ;; p:Gambar struktur Lewisnya ;; p:Tentukan bentuk dengan VSEPR ;; d:Apakah ikatannya polar dan bentuknya tidak simetris?|Molekulnya nonpolar ;; p:Tandai kutub positif dan negatif ;; io:Output: kepolaran dan perkiraan kelarutan
+## 5
+meta: sem=1 | el=1 | emoji=🧊 | model=PBL | mode=read | tp=F.1.5
+title: Interaksi Antarpartikel dan Sifat Zat
+desc: Membandingkan gaya London, gaya dipol-dipol, dan ikatan hidrogen untuk memprediksi titik didih, kelarutan, dan sifat fisik zat.
+tt: Masalah kontekstual – es untuk ikan dan es yang mengapung
+mt: Es yang Mengapung di Kotak Ikan
+text: Di Pelabuhan Dufa-Dufa, ikan disimpan dalam kotak berisi es dan air laut. Es selalu mengapung. Padahal kebanyakan zat padat tenggelam dalam cairannya sendiri.¶Molekul air saling menarik dengan gaya yang kuat. Atom hidrogen pada satu molekul tertarik ke atom oksigen molekul lain. Gaya ini disebut ikatan [[hidrogen]].¶Saat membeku, ikatan hidrogen menyusun molekul air dalam pola berongga. Volumenya bertambah sehingga massa jenis es lebih [[kecil]] daripada air.¶Ikatan hidrogen juga membuat titik didih air 100 °C. Hidrogen sulfida, H₂S, yang molekulnya lebih berat, mendidih pada −60 °C karena gaya tariknya lemah.¶Pada molekul nonpolar hanya bekerja gaya [[London]], yaitu tarikan sesaat akibat elektron yang bergerak. Makin besar molekulnya, makin kuat gayanya. Karena itu metana berwujud gas, sedangkan lilin berwujud padat.
+focus: Ikatan hidrogen = gaya tarik kuat antara atom H yang terikat pada N, O, atau F dan pasangan bebas atom N, O, atau F molekul lain ;; Gaya London = gaya tarik lemah antarmolekul akibat dipol sesaat, makin kuat jika molekulnya besar ;; Gaya dipol-dipol = gaya tarik antara ujung positif dan ujung negatif molekul polar
+fex: Air mendidih pada 100 °C karena ikatan hidrogen ;; Butana berwujud gas, sedangkan lilin yang molekulnya besar berwujud padat ;; HCl mendidih pada suhu lebih tinggi daripada argon karena molekulnya polar
+quiz: Es mengapung karena … || massa jenisnya lebih kecil daripada air || es tidak memiliki massa || es lebih dingin || air laut menolak es || Susunan molekulnya berongga.
+quiz: Titik didih air lebih tinggi daripada H₂S karena … || air memiliki ikatan hidrogen || molekul air lebih berat || H₂S berbentuk ion || air tidak berwarna || Gaya tarik antarmolekulnya lebih kuat.
+quiz: Gaya antarmolekul pada metana adalah … || gaya London || ikatan hidrogen || ikatan ion || ikatan logam || Metana nonpolar.
+quiz: Dari metana, propana, dan butana, titik didih tertinggi dimiliki … || butana || metana || propana || ketiganya sama || Molekulnya paling besar.
+quiz: Yang putus saat air mendidih adalah … || ikatan hidrogen antarmolekul || ikatan kovalen O–H || inti atom oksigen || ikatan ion || Molekulnya tetap H₂O.
+task: Bandingkan kecepatan menguap air, alkohol, dan minyak kelapa dengan meneteskan masing-masing satu tetes di piring. Catat waktunya, lalu jelaskan urutannya dengan gaya antarmolekul. Jauhkan alkohol dari api.
+disc: Tokek dapat menempel di dinding tanpa lem. Ilmuwan menjelaskannya dengan gaya London. Mengapa gaya yang lemah dapat menahan tubuh tokek?
+pem: Botol kaca berisi penuh air pecah setelah dibekukan, padahal minyak yang membeku justru menyusut. Apa yang istimewa dari air? || Kotak ikan dengan es di pelabuhan || sky(#dff1ff,#ffffff) + sea(165,#2f8fc4,#125c8c) + boat(300,178,.7) + ground(188,#cdbf9d) + person(90,188,.75,#2563c9) + fish(180,175,.9) + txt(220,120,"🧊🧊",34) + txt(200,40,"mengapa es mengapung?",20,#14306e) + txt(200,215,"gaya antarmolekul",14,#c2410c)
+lead: Atom di dalam molekul terikat kuat, tetapi gaya antarmolekul yang jauh lebih lemah menentukan titik didih dan wujud zat.
+sec: Gaya London || Bekerja pada semua molekul. Makin banyak elektron dan makin panjang molekulnya, makin kuat gayanya. || CH₄ −162 °C, C₄H₁₀ −1 °C
+sec: Gaya dipol-dipol || Bekerja pada molekul polar. Pada massa yang hampir sama, zat polar mendidih pada suhu lebih tinggi. || HCl, SO₂
+sec: Ikatan hidrogen || Paling kuat di antara gaya antarmolekul. Terjadi pada molekul yang memiliki ikatan O–H, N–H, atau F–H. || H₂O, NH₃, HF, alkohol
+sec: Akibat pada sifat zat || Gaya antarmolekul yang kuat menaikkan titik didih, kekentalan, dan tegangan permukaan. Kelarutan juga bergantung pada kecocokan gayanya. || alkohol larut dalam air
+lkpd: Laju Penguapan Tiga Cairan || 80 menit || Teteskan air, alkohol 70%, dan minyak kelapa dengan volume sama pada kaca arloji di ruang berventilasi. Catat waktu sampai kering, urutkan kekuatan gaya antarmolekulnya, lalu bandingkan dengan titik didihnya. ;; Tabel pengamatan: || Waktu penguapan dan gaya antarmolekul || Cairan;Waktu kering (menit);Gaya antarmolekul utama;Titik didih dari sumber (°C) / Air;…;…;… / Alkohol;…;…;… / Minyak kelapa;…;…;…
+proj: Kemasan Dingin untuk Ikan || Kelompok (4–5 orang) || Bagaimana menjaga ikan tetap dingin lebih lama dengan bahan yang mudah didapat di Ternate? || Purwarupa kotak pendingin, data suhu, dan penjelasan perubahan wujud es. || Pelajari cara es menyerap panas. ;; Pilih bahan penyekat. ;; Rancang dan buat kotak. ;; Ukur suhu setiap 30 menit. ;; Perbaiki dan presentasikan. || “Dingin lebih lama, ikan tetap segar.”
+game: Roket Es || 🧊 || rocket || Luncurkan roket dengan menentukan gaya antarmolekul dan urutan titik didih. || Jenis gaya ;; Titik didih ;; Sifat zat
+g1: Gaya antarmolekul pada CO₂ adalah … || gaya London || ikatan hidrogen || ikatan ion
+g1: Gaya antarmolekul paling kuat pada HF adalah … || ikatan hidrogen || gaya London || ikatan logam
+g1: Gaya yang bekerja pada semua molekul adalah … || gaya London || ikatan hidrogen || gaya dipol-dipol
+g1: Ikatan hidrogen terbentuk jika H terikat pada … || N, O, atau F || C, S, atau P || Na, K, atau Mg
+g1: Gaya tarik antara molekul polar disebut … || dipol-dipol || kovalen || nuklir
+g2: Titik didih tertinggi di antara H₂O, H₂S, dan CH₄ adalah … || H₂O || H₂S || CH₄
+g2: Titik didih terendah di antara butana, propana, dan metana adalah … || metana || butana || propana
+g2: Alkohol C₂H₅OH mendidih lebih tinggi daripada propana karena … || memiliki ikatan hidrogen || molekulnya jauh lebih besar || berbentuk ion
+g2: Titik didih halogen naik dari F₂ ke I₂ karena … || gaya Londonnya makin kuat || molekulnya makin kecil || ikatannya makin polar
+g2: Zat dengan gaya antarmolekul lemah biasanya berwujud … || gas || padat || logam
+g3: Es mengapung karena susunan molekulnya … || berongga || sangat rapat || tidak beraturan
+g3: Zat yang mudah menguap memiliki gaya antarmolekul … || lemah || kuat || berbentuk ion
+g3: Serangga dapat berdiri di atas air karena … || tegangan permukaan || gaya magnet || listrik statis
+g3: Alkohol larut dalam air karena … || dapat membentuk ikatan hidrogen dengan air || nonpolar || lebih berat
+g3: Saat air mendidih, molekul airnya … || tetap H₂O || terurai menjadi H₂ dan O₂ || menjadi ion logam
+info: Gaya Antarmolekul || 🌫️:London:semua molekul ;; 🧭:Dipol-dipol:molekul polar ;; 💧:Ikatan hidrogen:N, O, F dengan H ;; 🌡️:Titik didih:gaya kuat, titik didih tinggi || Gaya kecil, pengaruh besar
+flow: Mengurutkan Titik Didih || io:Input: beberapa zat molekul ;; p:Periksa adanya ikatan O–H, N–H, atau F–H ;; p:Tentukan kepolaran molekulnya ;; d:Apakah gaya utamanya sama?|Zat dengan ikatan hidrogen lebih tinggi titik didihnya ;; p:Bandingkan ukuran molekulnya ;; io:Output: urutan titik didih
+## 6
+meta: sem=1 | el=2 | emoji=🔥 | model=PjBL | mode=project | tp=F.2.1
+title: Perubahan Entalpi Reaksi
+desc: Menentukan perubahan entalpi standar dari kalorimeter, hukum Hess, entalpi pembentukan, dan energi ikatan, serta menilai bahan bakar.
+tt: Proyek – memilih bahan bakar
+mt: Memilih Bahan Bakar untuk Dapur Umum
+text: Setelah gempa, relawan mendirikan dapur umum. Mereka harus memilih bahan bakar yang panasnya besar dan asapnya sedikit.¶Reaksi pembakaran melepaskan panas ke lingkungan. Reaksi seperti ini disebut [[eksoterm]] dan perubahan entalpinya bernilai negatif. Reaksi yang menyerap panas disebut endoterm.¶Untuk mengukur panas, kelompok Wulan membakar 0,5 g alkohol dan memanaskan 100 g air. Suhu air naik 20 °C. Panas yang diserap air q = m × c × ΔT = 100 × 4,2 × 20 = [[8.400 J]].¶Jika panas tidak dapat diukur langsung, dipakai hukum [[Hess]]: perubahan entalpi hanya bergantung pada keadaan awal dan akhir, bukan pada jalannya reaksi.¶Pembakaran 1 mol metana melepaskan 890 kJ dan 1 mol propana 2.220 kJ. Untuk setiap gram, metana (16 g/mol) menghasilkan 890/16 = 55,6 kJ dan propana (44 g/mol) 2.220/44 = 50,5 kJ.
+focus: Reaksi eksoterm = reaksi yang melepaskan panas ke lingkungan, ΔH bernilai negatif ;; Hukum Hess = perubahan entalpi reaksi hanya bergantung pada keadaan awal dan akhir, tidak pada jalannya reaksi ;; Kalorimeter = alat untuk mengukur panas reaksi dari perubahan suhu, q = m × c × ΔT
+fex: Pembakaran metana: ΔH = −890 kJ/mol ;; ΔH tahap 1 + ΔH tahap 2 = ΔH reaksi keseluruhan ;; 100 g air naik 20 °C menyerap 8.400 J
+quiz: Reaksi pembakaran termasuk eksoterm karena … || melepaskan panas ke lingkungan || menyerap panas dari lingkungan || tidak mengubah energi || menghasilkan es || ΔH bernilai negatif.
+quiz: Panas yang diserap 100 g air saat suhunya naik 20 °C adalah … || 8.400 J || 420 J || 2.000 J || 84 J || 100 × 4,2 × 20.
+quiz: Panas per gram dari metana dibandingkan propana adalah … || lebih besar || lebih kecil || sama || nol || 55,6 kJ dan 50,5 kJ.
+quiz: Hukum Hess berguna untuk … || menghitung ΔH reaksi yang sulit diukur langsung || mengukur massa atom || mempercepat reaksi || menentukan warna nyala || Tahap-tahapnya dijumlahkan.
+quiz: Jika reaksi dibalik, nilai ΔH-nya … || berubah tanda || menjadi nol || menjadi dua kali || tetap || Eksoterm menjadi endoterm.
+task: Bandingkan tiga bahan bakar yang dipakai di sekitarmu, misalnya elpiji, minyak tanah, dan kayu. Cari nilai panas per gram dan harganya dari sumber tepercaya, hitung biaya setiap 10.000 kJ, lalu tulis saranmu.
+disc: Hidrogen menghasilkan panas per gram paling besar dan hanya menghasilkan air. Mengapa hidrogen belum banyak dipakai sebagai bahan bakar kendaraan?
+pem: Kantong kompres instan menjadi dingin ketika isinya dicampur, sedangkan kapur tohor menjadi sangat panas ketika terkena air. Ke mana dan dari mana panas itu berpindah? || Dapur umum dengan panci di atas api || sky(#ffeedd,#fff9f2) + ground(180,#c9a97a) + house(320,182,.8) + person(90,182,.8,#2563c9) + pot(200,150,.55) + txt(200,190,"🔥",26) + txt(200,40,"q = m × c × ΔT",22,#14306e) + txt(200,215,"panas dari reaksi",14,#c2410c)
+lead: Setiap reaksi melibatkan energi. Dengan entalpi, kita dapat memilih bahan bakar dan merancang reaksi yang hemat.
+sec: Sistem dan lingkungan || Pada reaksi eksoterm energi berpindah dari sistem ke lingkungan sehingga lingkungan menjadi panas. Pada reaksi endoterm terjadi sebaliknya. || ΔH < 0 eksoterm, ΔH > 0 endoterm
+sec: Kalorimetri || Panas reaksi dihitung dari kenaikan suhu air di sekitarnya. Hasilnya dibagi jumlah mol zat untuk memperoleh ΔH. || q = m × c × ΔT, c air = 4,2 J/g °C
+sec: Hukum Hess dan entalpi pembentukan || ΔH reaksi sama dengan jumlah entalpi pembentukan hasil reaksi dikurangi jumlah entalpi pembentukan pereaksi. || ΔH = ΣΔHf hasil − ΣΔHf pereaksi
+sec: Energi ikatan || Memutus ikatan memerlukan energi, membentuk ikatan melepaskan energi. || ΔH = Σ energi ikatan putus − Σ energi ikatan terbentuk
+lkpd: Panas Pembakaran Alkohol || 80 menit || Timbang lampu alkohol, panaskan 100 g air sampai suhunya naik sekitar 20 °C, lalu timbang lampu lagi. Hitung panas yang diserap air dan panas per gram alkohol. Kerjakan dengan pengawasan guru dan siapkan kain basah. ;; Tabel pengamatan: || Panas pembakaran alkohol || Percobaan;Massa alkohol terbakar (g);Suhu awal (°C);Suhu akhir (°C);Panas diserap air (J) / 1;…;…;…;… / 2;…;…;…;… / 3;…;…;…;…
+proj: Uji Bahan Bakar Ramah Dapur || Kelompok (4–5 orang) || Bahan bakar apa yang paling tepat untuk dapur umum di Ternate dari segi panas, biaya, dan asap? || Laporan uji, grafik panas per gram, dan rekomendasi untuk relawan. || Pilih tiga bahan bakar yang aman diuji. ;; Rancang kalorimeter sederhana. ;; Ukur panas dan amati asapnya. ;; Hitung biaya per 1.000 kJ. ;; Susun rekomendasi. || “Panas cukup, asap sedikit.”
+game: Duel Entalpi || 🔥 || duel || Adu cepat menghitung panas, perubahan entalpi, dan memilih bahan bakar. || Eksoterm dan endoterm ;; Kalorimetri ;; Hukum Hess dan energi ikatan
+g1: Reaksi yang ΔH-nya negatif disebut … || eksoterm || endoterm || isotermal
+g1: Fotosintesis termasuk reaksi … || endoterm || eksoterm || tanpa energi
+g1: Kapur tohor dan air menghasilkan panas. Reaksinya … || eksoterm || endoterm || tidak terjadi
+g1: Pada reaksi endoterm, suhu lingkungan … || turun || naik || tetap pasti
+g1: ΔH pembakaran 1 mol metana −890 kJ. Untuk 2 mol … || −1.780 kJ || −445 kJ || +890 kJ
+g2: 200 g air naik 10 °C. Panas yang diserap … || 8.400 J || 2.000 J || 840 J
+g2: 50 g air menyerap 4.200 J. Suhunya naik … || 20 °C || 84 °C || 2 °C
+g2: 0,1 mol zat melepaskan 5 kJ. ΔH-nya … || −50 kJ/mol || −0,5 kJ/mol || −5 kJ/mol
+g2: Kalorimeter dibungkus styrofoam agar … || panas tidak banyak hilang || reaksi lebih cepat || air mendidih
+g2: Kalor jenis air adalah … || 4,2 J/g °C || 1 J/g °C || 100 J/g °C
+g3: A → B ΔH = −20 kJ dan B → C ΔH = −30 kJ. A → C … || −50 kJ || −10 kJ || +50 kJ
+g3: Jika ΔH A → B = +15 kJ, maka B → A … || −15 kJ || +15 kJ || 0 kJ
+g3: Entalpi pembentukan standar unsur bebas seperti O₂ adalah … || 0 || −286 kJ/mol || 100 kJ/mol
+g3: Memutus ikatan kimia … || memerlukan energi || melepaskan energi || tidak melibatkan energi
+g3: Ikatan putus 700 kJ dan terbentuk 900 kJ. ΔH-nya … || −200 kJ || +200 kJ || −1.600 kJ
+info: Entalpi Reaksi || 🔥:Eksoterm:melepas panas, ΔH negatif ;; 🧊:Endoterm:menyerap panas, ΔH positif ;; 🌡️:Kalorimeter:q = m × c × ΔT ;; ➕:Hukum Hess:jumlahkan tahapnya || Energi berpindah, tidak hilang
+flow: Menghitung ΔH dari Percobaan || io:Input: massa air, kenaikan suhu, dan massa bahan bakar ;; p:Hitung q = m × c × ΔT ;; p:Ubah massa bahan bakar ke mol ;; d:Apakah suhu lingkungan naik?|Reaksinya endoterm, ΔH bertanda positif ;; p:Bagi q dengan jumlah mol dan beri tanda negatif ;; io:Output: ΔH dalam kJ/mol

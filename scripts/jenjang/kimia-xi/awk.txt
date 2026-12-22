@@ -1,0 +1,84 @@
+## 1
+C Data Tiga Partikel Atom | Di Kelas X, murid mempelajari partikel penyusun atom. Untuk mengingatnya, guru memberikan data tiga atom netral pada tabel berikut (data contoh). Murid diminta menentukan jumlah elektron setiap atom dan menebak unsurnya sebelum mempelajari susunan elektron dalam orbital. | Atom;Jumlah proton;Jumlah neutron / A;6;6 / B;11;12 / C;17;18
+P Berapa jumlah elektron atom netral B? || 11 || 12 || 23 || 1 || Pada atom netral, jumlah elektron sama dengan proton.
+K Pernyataan mana yang sesuai dengan data? || *Nomor massa atom A adalah 12 || *Atom C memiliki 17 elektron || *Nomor atom B adalah 11 || Nomor massa atom C adalah 17 || Atom A bermuatan positif || Nomor massa = proton + neutron.
+C Susunan Elektron per Kulit | Seorang murid menyusun elektron beberapa atom ke dalam kulit K, L, dan M menurut model Bohr yang dipelajari di Kelas X. Hasilnya dicatat pada tabel berikut. Ia ingin menghubungkan jumlah elektron terluar dengan golongan unsur pada tabel periodik. | Unsur;Kulit K;Kulit L;Kulit M / Karbon;2;4;0 / Natrium;2;8;1 / Klorin;2;8;7
+P Berapa elektron valensi klorin? || 7 || 17 || 8 || 2 || Elektron valensi ada pada kulit terluar.
+G Tentukan Benar atau Salah. || Natrium memiliki tiga kulit elektron =B ;; Karbon memiliki enam elektron valensi =S || Elektron valensi karbon 4.
+## 2
+C Unsur dalam Satu Golongan | Murid membandingkan tiga unsur golongan IA yang sudah dikenalnya dari Kelas X. Data nomor atom dan jumlah kulitnya dituliskan pada tabel berikut. Guru bertanya mengapa ketiga unsur itu ditempatkan dalam satu kolom walaupun nomor atomnya jauh berbeda. | Unsur;Nomor atom;Jumlah kulit;Elektron valensi / Litium;3;2;1 / Natrium;11;3;1 / Kalium;19;4;1
+P Mengapa ketiga unsur itu berada dalam satu golongan? || Elektron valensinya sama || Jumlah kulitnya sama || Nomor atomnya sama || Massanya sama || Ketiganya memiliki satu elektron valensi.
+K Pernyataan mana yang benar menurut tabel? || *Kalium terletak pada periode 4 || *Jumlah kulit bertambah dari litium ke kalium || *Natrium terletak pada periode 3 || Litium memiliki tiga kulit || Nomor atom tidak berhubungan dengan jumlah elektron || Periode sama dengan jumlah kulit.
+C Logam dan Nonlogam di Rumah | Pada pelajaran awal, murid mengelompokkan benda di rumah berdasarkan unsur penyusunnya. Ia menguji daya hantar listrik dan kilapnya, lalu mencatat hasilnya pada tabel berikut (data contoh). Hasil ini dipakai untuk menebak letak unsur pada tabel periodik. | Benda;Unsur;Menghantarkan listrik;Mengilap / Kabel;tembaga;ya;ya / Arang;karbon;tidak;tidak / Kaleng;aluminium;ya;ya
+P Unsur mana yang termasuk nonlogam? || karbon || tembaga || aluminium || tembaga dan aluminium || Arang tidak mengilap dan pada uji ini tidak menghantarkan.
+G Tentukan Benar atau Salah. || Aluminium menunjukkan sifat logam =B ;; Tembaga tidak menghantarkan listrik =S || Kabel tembaga menghantarkan listrik.
+## 3
+C Rumus Kimia yang Sudah Dikenal | Di Kelas X murid belajar menulis rumus kimia dari ion penyusunnya. Sebelum mempelajari jenis ikatan, guru memberikan daftar ion berikut dan meminta murid menyusun rumus senyawa yang muatannya netral. Setiap murid mencoba tiga pasangan ion. | Ion positif;Ion negatif / Na⁺;Cl⁻ / Mg²⁺;Cl⁻ / Al³⁺;O²⁻
+P Rumus senyawa dari Mg²⁺ dan Cl⁻ adalah … || MgCl₂ || MgCl || Mg₂Cl || Mg₂Cl₂ || Dua Cl⁻ diperlukan agar netral.
+K Rumus mana yang sudah benar? || *NaCl || *Al₂O₃ || *MgCl₂ || AlO || Al₃O₂ || Muatan positif dan negatif harus seimbang.
+C Garam dan Gula Dipanaskan | Seorang murid memanaskan sedikit garam dapur dan gula pasir dalam sendok logam dengan pengawasan guru. Perubahannya dicatat pada tabel berikut (data contoh). Ia ingin tahu mengapa dua zat putih itu bersikap sangat berbeda ketika dipanaskan. | Zat;Setelah 1 menit;Setelah 3 menit / Garam;tetap padat;tetap padat / Gula;meleleh;menjadi cokelat
+P Zat mana yang titik lelehnya lebih rendah? || gula || garam || keduanya sama || tidak dapat diketahui || Gula meleleh dalam satu menit.
+G Tentukan Benar atau Salah. || Garam memerlukan suhu lebih tinggi untuk meleleh =B ;; Gula tidak berubah selama dipanaskan =S || Gula meleleh lalu menjadi cokelat.
+## 4
+C Mencampur Zat di Dapur | Murid mencampur beberapa zat dapur dengan air, lalu mengaduknya selama satu menit. Hasilnya dicatat pada tabel berikut (data contoh). Percobaan ini dilakukan sebelum mempelajari bentuk molekul untuk melihat zat mana yang dapat bercampur dengan air. | Zat;Setelah diaduk dengan air / Gula;larut / Minyak goreng;terpisah / Cuka;bercampur / Mentega cair;terpisah
+P Zat mana yang tidak bercampur dengan air? || minyak goreng || gula || cuka || gula dan cuka || Minyak terpisah dari air.
+K Dugaan yang masuk akal dari data itu adalah … || *Minyak dan mentega memiliki sifat yang mirip || *Minyak kemungkinan bercampur dengan mentega cair || *Cuka dan gula mudah bercampur dengan air || Semua cairan bercampur dengan air || Zat padat tidak dapat larut || Zat yang mirip cenderung saling bercampur.
+C Model Molekul dari Lidi | Guru meminta murid membuat model molekul dari plastisin dan lidi seperti di Kelas X. Satu bola mewakili satu atom dan satu lidi mewakili satu ikatan. Jumlah bola dan lidi yang dipakai dituliskan pada tabel berikut. Murid lalu mencocokkannya dengan rumus molekul. | Model;Bola oksigen;Bola hidrogen;Bola karbon;Lidi / X;1;2;0;2 / Y;0;4;1;4
+P Model X mewakili molekul … || H₂O || CO₂ || CH₄ || O₂ || Satu oksigen dan dua hidrogen.
+G Tentukan Benar atau Salah. || Model Y mewakili CH₄ =B ;; Pada model X, setiap hidrogen terikat pada hidrogen lain =S || Kedua lidi menghubungkan H dengan O.
+## 5
+C Wujud Zat pada Suhu Kamar | Dari pelajaran IPA, murid mengingat bahwa partikel zat padat, cair, dan gas memiliki susunan berbeda. Guru memberikan titik leleh dan titik didih tiga zat pada tabel berikut. Murid diminta menentukan wujudnya pada suhu kamar 28 °C. | Zat;Titik leleh (°C);Titik didih (°C) / Metana;−182;−162 / Air;0;100 / Garam;801;1.465
+P Zat mana yang berwujud gas pada 28 °C? || metana || air || garam || air dan metana || 28 °C di atas titik didih metana.
+K Pernyataan yang sesuai dengan tabel adalah … || *Garam berwujud padat pada 28 °C || *Air berwujud cair pada 28 °C || *Partikel garam lebih sulit dipisahkan daripada partikel metana || Metana mencair pada 28 °C || Garam mendidih pada 100 °C || Titik didih tinggi menunjukkan gaya tarik kuat.
+C Tetes Cairan di Telapak Tangan | Murid meneteskan air dan alkohol pembersih di punggung tangannya, lalu mengukur waktu sampai kering dan mencatat rasa dinginnya. Hasil pengamatan ditulis pada tabel berikut (data contoh). Ia ingin tahu mengapa alkohol terasa lebih dingin. | Cairan;Waktu kering (detik);Rasa di kulit / Air;180;sejuk / Alkohol;40;dingin
+P Cairan mana yang lebih cepat menguap? || alkohol || air || keduanya sama || tidak ada yang menguap || 40 detik lebih singkat daripada 180 detik.
+G Tentukan Benar atau Salah. || Penguapan mengambil panas dari kulit =B ;; Air menguap lebih cepat daripada alkohol =S || Penguapan menyerap panas sehingga kulit terasa dingin.
+## 6
+C Panas dan Perubahan Suhu | Murid memanaskan air dengan lampu spiritus dan mencatat suhunya setiap dua menit pada tabel berikut (data contoh). Di Kelas X dan pelajaran Fisika, ia sudah mengenal bahwa panas yang masuk menaikkan suhu zat. Data ini dipakai untuk mengawali pelajaran energi reaksi. | Waktu (menit);Suhu air (°C) / 0;28 / 2;40 / 4;52 / 6;64
+P Berapa kenaikan suhu air selama 6 menit? || 36 °C || 64 °C || 12 °C || 28 °C || 64 − 28 = 36.
+K Pernyataan mana yang sesuai dengan data? || *Suhu naik 12 °C setiap dua menit || *Panas berpindah dari nyala api ke air || *Pada menit ke-8 suhu diperkirakan 76 °C || Suhu air tetap selama dipanaskan || Air memberikan panas kepada api || 64 + 12 = 76.
+C Reaksi yang Terasa Panas dan Dingin | Murid memegang gelas plastik saat dua campuran bereaksi, lalu mencatat suhunya pada tabel berikut (data contoh). Campuran pertama adalah kapur tohor dan air, campuran kedua adalah soda kue dan asam sitrat. Ia heran karena salah satu gelas terasa dingin. | Campuran;Suhu awal (°C);Suhu akhir (°C) / Kapur tohor + air;28;52 / Soda kue + asam sitrat;28;21
+P Campuran mana yang melepaskan panas ke lingkungan? || kapur tohor + air || soda kue + asam sitrat || keduanya || tidak ada || Suhunya naik dari 28 °C ke 52 °C.
+G Tentukan Benar atau Salah. || Reaksi soda kue dan asam sitrat menyerap panas =B ;; Suhu campuran kapur tohor turun =S || Suhu soda kue turun 7 °C.
+## 7
+C Cepat dan Lambatnya Perubahan | Murid mencatat lama berbagai perubahan kimia yang sering dilihatnya pada tabel berikut (data contoh). Perubahan itu ada yang berlangsung sekejap dan ada yang bertahun-tahun. Guru meminta murid mengurutkannya sebelum mempelajari laju reaksi. | Perubahan;Perkiraan waktu / Petasan meledak;kurang dari 1 detik / Nasi menjadi basi;1 hari / Paku berkarat;beberapa minggu
+P Perubahan mana yang paling cepat? || petasan meledak || nasi menjadi basi || paku berkarat || semuanya sama || Waktunya kurang dari satu detik.
+K Pernyataan yang masuk akal adalah … || *Reaksi kimia memiliki kecepatan yang berbeda-beda || *Menyimpan nasi di kulkas memperlambat basi || *Paku yang dicat lebih lambat berkarat || Semua reaksi berlangsung sekejap || Suhu tidak memengaruhi nasi basi || Suhu dan kontak dengan udara berpengaruh.
+C Gula Batu dan Gula Pasir | Dua gelas air dengan suhu dan volume sama masing-masing diberi 10 g gula. Gelas pertama berisi gula batu dan gelas kedua gula pasir. Waktu sampai larut dicatat pada tabel berikut (data contoh). Murid menduga ukuran butirannya berpengaruh. | Bentuk gula;Waktu larut (detik) / Gula batu;150 / Gula pasir;50
+P Berapa kali lebih cepat gula pasir larut? || 3 kali || 2 kali || 100 kali || 5 kali || 150/50 = 3.
+G Tentukan Benar atau Salah. || Butiran kecil memiliki permukaan sentuh yang lebih luas =B ;; Massa gula pada kedua gelas berbeda =S || Keduanya 10 g.
+## 8
+C Mengulang Konsep Molaritas | Sebelum mempelajari persamaan laju, murid mengulang konsentrasi larutan dari Kelas X. Tiga larutan garam dibuat dengan jumlah mol dan volume seperti pada tabel berikut (data contoh). Murid diminta menghitung molaritasnya dengan rumus M = n/V. | Larutan;Mol garam;Volume (L) / A;0,1;1 / B;0,2;1 / C;0,2;0,5
+P Berapa molaritas larutan C? || 0,4 M || 0,1 M || 0,2 M || 2,5 M || 0,2/0,5 = 0,4.
+K Pernyataan mana yang benar? || *Larutan B dua kali lebih pekat daripada A || *Larutan C paling pekat || *Larutan A memiliki 0,1 M || Larutan B dan C sama pekat || Molaritas tidak bergantung pada volume || Bandingkan mol dibagi volume.
+C Pola Perbandingan pada Tabel | Guru Matematika dan Kimia bekerja sama melatih murid membaca pola. Nilai x dijadikan dua dan tiga kali, lalu perubahan y diamati pada tabel berikut. Kemampuan ini diperlukan untuk menentukan orde reaksi dari data percobaan. | x;y / 1;5 / 2;20 / 3;45
+P Jika x menjadi 2 kali, nilai y menjadi … || 4 kali || 2 kali || 15 kali || 8 kali || 20/5 = 4 = 2².
+G Tentukan Benar atau Salah. || Pola datanya y = 5x² =B ;; Jika x = 4, nilai y adalah 60 =S || 5 × 4² = 80.
+## 9
+C Reaksi Satu Arah dan Bolak-Balik | Murid membandingkan dua peristiwa di rumah. Kertas dibakar menjadi abu, sedangkan air di panci bertutup menguap lalu mengembun kembali. Pengamatannya ditulis pada tabel berikut. Guru bertanya mana yang dapat berlangsung dua arah pada keadaan itu. | Peristiwa;Perubahan;Dapat kembali? / Kertas terbakar;kertas menjadi abu;tidak / Air di panci tertutup;air menjadi uap dan kembali;ya
+P Peristiwa mana yang dapat berlangsung dua arah? || air di panci tertutup || kertas terbakar || keduanya || tidak ada || Uap mengembun kembali menjadi air.
+K Pernyataan yang sesuai adalah … || *Abu tidak dapat menjadi kertas lagi dengan mudah || *Penguapan dan pengembunan berlawanan arah || *Tutup panci mencegah uap keluar || Air dalam panci tertutup habis dalam satu menit || Kertas terbakar termasuk perubahan dua arah || Sistem tertutup menahan uap.
+C Mengulang Persamaan Reaksi Gas | Sebelum mempelajari kesetimbangan, murid mengulang penyetaraan dan perbandingan mol gas. Untuk reaksi N₂ + 3H₂ → 2NH₃, guru memberikan jumlah mol gas yang bereaksi sempurna pada tabel berikut. Murid diminta melengkapi perbandingannya. | N₂ (mol);H₂ (mol);NH₃ (mol) / 1;3;2 / 2;6;4 / 0,5;1,5;1
+P Berapa mol H₂ yang diperlukan untuk menghasilkan 4 mol NH₃? || 6 mol || 3 mol || 4 mol || 2 mol || 3/2 × 4 = 6.
+G Tentukan Benar atau Salah. || Jumlah mol gas berkurang setelah reaksi =B ;; Perbandingan mol N₂ dan NH₃ adalah 2 : 1 =S || Dari 4 mol menjadi 2 mol.
+## 10
+C Rasa dan Sifat Bahan Dapur | Murid mengingat pelajaran IPA tentang asam dan basa. Ia menguji beberapa bahan dengan kertas lakmus merah dan biru, lalu mencatat warnanya pada tabel berikut (data contoh). Bahan pembersih tidak dicicipi dan tidak dicampur. | Bahan;Lakmus merah;Lakmus biru / Cuka;merah;merah / Air sabun;biru;biru / Air garam;merah;biru
+P Bahan mana yang bersifat basa? || air sabun || cuka || air garam || cuka dan air garam || Lakmus merah menjadi biru.
+K Pernyataan mana yang benar? || *Cuka bersifat asam || *Air garam bersifat netral || *Lakmus biru menjadi merah dalam asam || Air sabun bersifat asam || Air garam mengubah lakmus merah menjadi biru || Netral tidak mengubah warna lakmus.
+C Mengulang Bilangan Berpangkat | Untuk menghitung pH, murid perlu lancar memakai pangkat sepuluh. Guru memberikan beberapa bilangan dan bentuk pangkatnya pada tabel berikut. Salah satu isian masih kosong dan harus dilengkapi oleh murid sebelum masuk ke materi pH. | Bilangan;Bentuk pangkat / 0,1;10⁻¹ / 0,01;10⁻² / 0,0001;…
+P Bentuk pangkat dari 0,0001 adalah … || 10⁻⁴ || 10⁻³ || 10⁴ || 10⁻⁵ || Empat angka di belakang koma.
+G Tentukan Benar atau Salah. || 10⁻² sepuluh kali lebih besar daripada 10⁻³ =B ;; 10⁻³ sama dengan 0,01 =S || 10⁻³ = 0,001.
+## 11
+C Menetralkan Sisa Asam | Seorang murid meneteskan air soda kue ke dalam cuka sambil mengukur pH dengan kertas indikator. Hasilnya dicatat pada tabel berikut (data contoh). Pada pelajaran sebelumnya ia sudah mengenal reaksi penetralan asam dan basa. | Air soda kue (mL);pH campuran / 0;3 / 10;4 / 20;5 / 30;7
+P Berapa mL air soda kue yang membuat campuran netral? || 30 mL || 0 mL || 10 mL || 20 mL || pH 7 tercapai pada 30 mL.
+K Pernyataan yang sesuai dengan data adalah … || *pH naik ketika basa ditambahkan || *Cuka awal bersifat asam || *Pada 20 mL campuran masih asam || Penambahan basa menurunkan pH || Campuran netral sejak awal || pH di bawah 7 berarti asam.
+C Mengulang Hitungan Mol Larutan | Titrasi memerlukan hitungan mol dari molaritas dan volume. Guru memberikan tiga larutan pada tabel berikut dan meminta murid menghitung milimolnya dengan rumus mmol = M × mL. Hitungan ini sudah dikenalkan pada stoikiometri Kelas X. | Larutan;Molaritas (M);Volume (mL) / HCl;0,1;20 / NaOH;0,2;10 / Cuka;0,5;10
+P Berapa mmol HCl di dalam tabel? || 2 mmol || 200 mmol || 0,2 mmol || 20 mmol || 0,1 × 20 = 2.
+G Tentukan Benar atau Salah. || HCl dan NaOH pada tabel memiliki jumlah mmol yang sama =B ;; Jumlah mmol cuka adalah 50 =S || 0,5 × 10 = 5.
+## 12
+C Kelarutan Gula dan Garam | Murid melarutkan gula dan garam sedikit demi sedikit dalam 100 g air pada suhu 25 °C sampai ada yang tersisa. Jumlah yang larut dicatat pada tabel berikut. Data ini dipakai untuk mengingat arti larutan jenuh dari pelajaran sebelumnya. | Zat;Jumlah maksimum yang larut (g) / Gula pasir;200 / Garam dapur;36
+P Apa yang terjadi jika 50 g garam dimasukkan ke 100 g air itu? || 14 g tidak larut || Semua larut || 36 g tidak larut || Air membeku || 50 − 36 = 14.
+K Pernyataan yang benar adalah … || *Gula lebih mudah larut daripada garam || *Larutan dengan 36 g garam sudah jenuh || *Larutan dengan 20 g garam belum jenuh || Semua zat larut dalam jumlah sama || Larutan jenuh masih dapat melarutkan zat yang sama || Larutan jenuh memuat jumlah maksimum.
+C Endapan pada Campuran Dua Larutan | Guru mencampur beberapa pasang larutan bening di depan kelas. Hasilnya dituliskan pada tabel berikut. Murid mengingat bahwa terbentuknya endapan adalah salah satu ciri reaksi kimia, lalu diminta menebak zat yang mengendap. | Campuran;Hasil / AgNO₃ + NaCl;endapan putih / KNO₃ + NaCl;tetap bening / CaCl₂ + Na₂CO₃;endapan putih
+P Campuran mana yang tidak menghasilkan endapan? || KNO₃ + NaCl || AgNO₃ + NaCl || CaCl₂ + Na₂CO₃ || semuanya mengendap || Larutannya tetap bening.
+G Tentukan Benar atau Salah. || Endapan CaCl₂ + Na₂CO₃ adalah CaCO₃ =B ;; Endapan AgNO₃ + NaCl adalah NaNO₃ =S || Endapan perak itu AgCl.
