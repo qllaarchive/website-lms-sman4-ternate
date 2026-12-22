@@ -1,0 +1,78 @@
+## fo-1
+C Aplikasi yang Ditinggalkan | Tiga tim meluncurkan aplikasi sekolah pada minggu yang sama. Kegiatan sebelum peluncuran dan jumlah pemakainya setelah sebulan ditulis pada tabel berikut. Setiap sekolah memiliki 400 murid. | Tim;Wawancara pengguna;Uji purwarupa;Pemakai setelah sebulan / Pala;0 orang;tidak;20 / Cengkih;30 orang;1 kali;180 / Kelapa;45 orang;3 kali;312
+P Persentase murid yang masih memakai aplikasi tim Kelapa adalah … || 78% || 31% || 45% || 312% || 312/400.
+K Kesimpulan yang sesuai dengan data adalah … || *mendengar pengguna berhubungan dengan jumlah pemakai || *tim Pala melewatkan analisis kebutuhan || *pengujian berulang membantu perbaikan || aplikasi tanpa uji paling diminati || jumlah wawancara tidak perlu dicatat || Bandingkan ketiga tim.
+C Kapan Bug Ditemukan | Biaya memperbaiki satu bug pada empat tahap pengembangan dicatat pada tabel berikut (data contoh). Ketua tim sedang mempertimbangkan apakah waktu pengujian boleh dipotong. | Tahap;Biaya per bug (Rp) / Perancangan;50.000 / Penulisan program;150.000 / Pengujian;400.000 / Setelah peluncuran;2.500.000
+P Biaya setelah peluncuran berapa kali biaya pada tahap perancangan? || 50 kali || 5 kali || 25 kali || 6 kali || 2.500.000/50.000.
+G Tentukan Benar atau Salah. || Makin cepat ditemukan, makin murah perbaikannya =B ;; Memotong waktu pengujian selalu menghemat biaya =S || Bug yang lolos jauh lebih mahal.
+C Memilih Tiga Fitur | Tim kantin memperoleh lima usul fitur. Dampak dan usahanya dinilai 1 sampai 5 seperti pada tabel berikut. Waktu tim hanya cukup untuk jumlah usaha 7. Ketua tim meminta alasan yang terukur. | Fitur;Dampak;Usaha / Nomor antrean;5;2 / Bayar digital;4;4 / Animasi pembuka;1;3 / Daftar menu;3;1 / Permainan;2;5
+P Gabungan fitur dengan dampak terbesar dan usaha paling banyak 7 adalah … || nomor antrean, bayar digital, dan daftar menu || animasi dan bayar digital || permainan dan nomor antrean || semua fitur || Usahanya 2 + 4 + 1 dan dampaknya 12.
+K Pernyataan yang benar adalah … || *Animasi berdampak kecil bagi pengguna || *Fitur dipilih berdasarkan dampak dan usaha || *Permainan dapat ditunda || Semua fitur harus dibuat sekaligus || Fitur tersulit selalu didahulukan || Waktu tim terbatas.
+C Peluncuran Bertahap | Aplikasi antrean diluncurkan pada tiga kelompok secara bertahap. Jumlah masalah yang dilaporkan ditulis pada tabel berikut. Setelah setiap tahap, tim memperbaiki programnya. | Tahap;Pengguna;Masalah dilaporkan / 1;30;12 / 2;120;6 / 3;400;4
+P Masalah per 100 pengguna pada tahap 1 adalah … || 40 || 12 || 30 || 4 || 12/30 × 100.
+G Tentukan Benar atau Salah. || Perbaikan setiap tahap menurunkan masalah =B ;; Lebih baik langsung meluncurkan kepada 400 pengguna =S || Masalahnya akan dialami lebih banyak orang.
+## fo-2
+C Koin Negeri Dongeng | Di sebuah permainan tersedia koin bernilai 1, 5, dan 8. Dua murid mencari jumlah keping paling sedikit untuk tiga nilai seperti pada tabel berikut. Satu hasil greedy belum diisi. | Nilai;Greedy;Terbaik / 9;2 keping;2 keping / 10;… keping;2 keping / 13;2 keping;2 keping
+P Hasil greedy untuk nilai 10 adalah … || 3 keping || 2 keping || 10 keping || 4 keping || 8 + 1 + 1.
+K Pernyataan yang benar adalah … || *Hasil terbaik untuk 10 adalah 5 + 5 || *Greedy tidak selalu menghasilkan jawaban terbaik || *Satu contoh gagal sudah membuktikannya || Greedy gagal untuk semua nilai || Brute force hanya memeriksa satu kemungkinan || Untuk 9 dan 13 hasilnya sama.
+C Menghitung Rute | Kurir koperasi harus mengunjungi beberapa kelas dari ruang koperasi. Banyak urutan kunjungan untuk jumlah kelas yang berbeda ditulis pada tabel berikut dan satu nilai masih kosong. | Jumlah kelas;Banyak urutan / 3;6 / 4;24 / 5;120 / 6;…
+P Banyak urutan untuk 6 kelas adalah … || 720 || 144 || 600 || 36 || 6 × 120.
+G Tentukan Benar atau Salah. || Menambah satu kelas melipatgandakan banyak urutan =B ;; Untuk 6 kelas cukup memeriksa 6 urutan =S || Banyak urutannya mengikuti faktorial.
+C Dua Cara Menjadwalkan | Aula dipakai untuk kegiatan yang tidak boleh bertabrakan. Panitia ingin sebanyak mungkin kegiatan terlaksana. Waktunya ditulis pada tabel berikut dan cara yang dipakai adalah memilih kegiatan yang paling cepat selesai. | Kegiatan;Mulai;Selesai / A;07.00;10.00 / B;07.30;08.30 / C;08.30;09.30 / D;09.30;11.00
+P Kegiatan yang terpilih adalah … || B, C, dan D || A dan D || A saja || B dan D saja || Setiap kegiatan mulai setelah yang sebelumnya selesai.
+K Pernyataan yang benar adalah … || *Memilih yang paling cepat selesai termasuk greedy || *Kegiatan A bertabrakan dengan B dan C || *Tiga kegiatan dapat terlaksana || Kegiatan terlama harus didahulukan || Semua kegiatan dapat terlaksana || Untuk masalah ini strategi greedy menghasilkan jawaban terbaik.
+C Membuka Gembok | Gembok koper memakai angka 0 sampai 9. Waktu mencoba satu kombinasi adalah 2 detik. Banyak kombinasi untuk tiga jenis gembok ditulis pada tabel berikut. | Jumlah angka;Banyak kombinasi / 2;100 / 3;1.000 / 4;10.000
+P Waktu terlama membuka gembok 3 angka adalah … || 2.000 detik || 1.000 detik || 6 detik || 200 detik || 1.000 × 2 detik.
+G Tentukan Benar atau Salah. || Mencoba semua kombinasi termasuk brute force =B ;; Menambah satu angka hanya menambah 2 detik =S || Banyak kombinasinya menjadi sepuluh kali.
+## fo-3
+C Menelusuri Faktorial | Program menghitung faktorial(4) secara rekursif. Urutan pemanggilannya ditulis pada tabel berikut. Satu hasil belum terisi dan harus dihitung dari hasil di bawahnya. | Pemanggilan;Menunggu;Hasil / faktorial(4);4 × faktorial(3);… / faktorial(3);3 × faktorial(2);6 / faktorial(2);2 × faktorial(1);2 / faktorial(1);kasus dasar;1
+P Hasil faktorial(4) adalah … || 24 || 10 || 12 || 64 || 4 × 6.
+K Pernyataan yang benar adalah … || *faktorial(1) adalah kasus dasar || *Hasil dihitung mulai dari pemanggilan terkecil || *Program memanggil dirinya tiga kali setelah pemanggilan pertama || Rekursi berhenti di faktorial(4) || Tidak ada yang disimpan dalam memori || Pemanggilan (3), (2), dan (1).
+C Pola Menara | Banyak langkah memindahkan menara cakram dicatat pada tabel berikut. Murid menemukan bahwa setiap nilai dua kali nilai sebelumnya ditambah satu. Ia belum memainkan enam cakram. | Cakram;Langkah / 1;1 / 2;3 / 3;7 / 4;15 / 5;31 / 6;…
+P Banyak langkah untuk 6 cakram adalah … || 63 || 62 || 64 || 46 || 2 × 31 + 1.
+G Tentukan Benar atau Salah. || Rumusnya 2ⁿ − 1 =B ;; Menambah satu cakram hanya menambah satu langkah =S || Langkahnya lebih dari dua kali semula.
+C Rekursi yang Tidak Berhenti | Murid menulis tiga versi program hitung mundur. Bagian penting dan hasilnya ditulis pada tabel berikut. Versi kedua membuat komputer kehabisan memori sampai harus dimatikan. | Versi;Kasus dasar;Langkah berikutnya;Hasil / 1;n = 0;n − 1;berhenti / 2;tidak ada;n − 1;memori habis / 3;n = 0;n + 1;…
+P Jika dimulai dari n = 5, versi 3 akan … || tidak pernah mencapai kasus dasar || berhenti setelah 5 langkah || langsung berhenti || menghasilkan 0 || Nilai n makin menjauh dari 0.
+K Syarat rekursi yang baik adalah … || *memiliki kasus dasar || *setiap langkah mendekati kasus dasar || *masalahnya makin kecil || selalu memakai bilangan besar || tidak pernah berhenti || Versi 1 memenuhi semuanya.
+C Rekursi atau Perulangan | Dua program menghitung jumlah 1 sampai 1.000. Hasil pengukurannya ditulis pada tabel berikut (data contoh). Guru meminta murid memilih yang sesuai untuk komputer lama. | Program;Hasil;Pemanggilan yang disimpan / Rekursi;500.500;1.000 / Perulangan;500.500;1
+P Program yang lebih hemat memori adalah … || perulangan || rekursi || keduanya sama || tidak dapat diketahui || Hanya menyimpan satu pemanggilan.
+G Tentukan Benar atau Salah. || Dua cara berbeda dapat menghasilkan jawaban yang sama =B ;; Rekursi selalu lebih hemat memori =S || Rekursi menyimpan 1.000 pemanggilan.
+## fo-4
+C Ransel Pendaki | Pendaki memiliki ransel dengan batas 9 kg. Berat dan nilai guna barangnya ditulis pada tabel berikut. Setiap barang hanya satu dan tidak dapat dibagi. Pendakian dimulai besok pagi. | Barang;Berat (kg);Nilai / Tenda;5;50 / Kompor;4;36 / Kantong tidur;4;40 / Kamera;3;24 / Jaket;2;22
+P Isi ransel dengan nilai terbaik adalah … || tenda dan kantong tidur || tenda dan kompor || kantong tidur, kamera, dan jaket || tenda, jaket, dan kamera || Beratnya 9 kg dan nilainya 90.
+K Pernyataan yang benar adalah … || *Tenda dan kompor bernilai 86 || *Kantong tidur, kamera, dan jaket bernilai 86 || *Semua barang beratnya 18 kg || Tenda, jaket, dan kamera masih muat || Semua barang dapat dibawa || Tenda, jaket, dan kamera beratnya 10 kg.
+C Membaca Tabel Nilai Terbaik | Tabel berikut menunjukkan nilai terbaik untuk barang A (2 kg, nilai 30) dan barang B (3 kg, nilai 50) pada setiap batas berat. Satu kotak belum terisi. | Barang yang boleh dipakai;2 kg;3 kg;4 kg;5 kg / A;30;30;30;30 / A dan B;30;50;50;…
+P Isi kotak yang kosong adalah … || 80 || 50 || 30 || 60 || Keduanya muat pada batas 5 kg.
+G Tentukan Benar atau Salah. || Pada batas 3 kg barang B lebih baik daripada A =B ;; Pada batas 4 kg kedua barang dapat dibawa =S || Berat keduanya 5 kg.
+C Tabel atau Semua Gabungan | Banyak pekerjaan untuk masalah ransel dengan batas 50 kg dihitung dengan dua cara seperti pada tabel berikut. Satu nilai belum diisi. Guru meminta murid menentukan kapan cara tabel lebih menguntungkan. | Banyak barang;Semua gabungan;Kotak tabel / 5;32;250 / 10;1.024;500 / 20;1.048.576;…
+P Banyak kotak tabel untuk 20 barang adalah … || 1.000 || 70 || 2.500 || 400 || 20 × 50.
+K Pernyataan yang benar adalah … || *Untuk 5 barang, memeriksa semua gabungan lebih sedikit || *Untuk 20 barang, tabel jauh lebih sedikit || *Cara terbaik bergantung pada ukuran masalah || Tabel tidak memerlukan memori || Banyak gabungan bertambah satu setiap barang || Setiap barang menggandakan gabungan.
+C Dana Kegiatan OSIS | OSIS memiliki dana Rp10 juta. Empat usul kegiatan memiliki biaya dan jumlah murid yang terlibat seperti pada tabel berikut. OSIS ingin melibatkan murid sebanyak mungkin. | Kegiatan;Biaya (juta Rp);Murid terlibat / Konser;8;300 / Lomba kelas;4;220 / Bakti pantai;3;160 / Pelatihan;3;120
+P Gabungan terbaik adalah … || lomba kelas, bakti pantai, dan pelatihan || konser saja || konser dan pelatihan || lomba kelas dan konser || Biayanya 10 juta dan melibatkan 500 murid.
+G Tentukan Benar atau Salah. || Masalah ini mirip masalah ransel =B ;; Memilih kegiatan terbesar lebih dahulu memberi hasil terbaik =S || Konser hanya melibatkan 300 murid.
+## fo-5
+C Satu Kabel Putus | Teknisi memutus satu kabel pada empat jaringan contoh yang masing-masing memiliki 8 komputer. Jumlah komputer yang terputus ditulis pada tabel berikut. | Topologi;Komputer yang terputus / Bus (kabel utama);8 / Bintang;1 / Mesh;0 / Cincin satu arah;8
+P Topologi yang paling tahan terhadap satu kabel putus adalah … || mesh || bus || bintang || cincin || Tidak ada komputer yang terputus.
+K Pernyataan yang benar adalah … || *Bintang sesuai untuk laboratorium sekolah || *Bus lemah karena bergantung pada satu kabel || *Mesh memerlukan lebih banyak kabel || Cincin satu arah tidak terpengaruh || Semua topologi sama kuat || Mesh penuh 8 komputer memerlukan 28 sambungan.
+C Menghitung Waktu Unduh | Guru mengunduh tiga berkas dengan kecepatan 40 megabit per detik. Ukurannya ditulis pada tabel berikut dalam megabyte. Murid membantu menghitung waktunya. | Berkas;Ukuran (megabyte) / Modul;10 / Video;250 / Aplikasi;1.000
+P Waktu mengunduh video adalah … || 50 detik || 6,25 detik || 10.000 detik || 290 detik || 250 × 8/40.
+G Tentukan Benar atau Salah. || Modul selesai dalam 2 detik =B ;; Satu megabyte sama dengan satu megabit =S || Satu megabyte sama dengan delapan megabit.
+C Menelusuri Internet Mati | Operator mencatat hasil pemeriksaan ketika laboratorium tidak dapat membuka situs. Pemeriksaan dilakukan dari yang terdekat seperti pada tabel berikut. | Pemeriksaan;Hasil / Kabel dan lampu switch;menyala / Alamat IP komputer;ada / Ping ke router;menjawab / Ping ke alamat 8.8.8.8;menjawab / Membuka nama situs;gagal
+P Bagian yang paling mungkin bermasalah adalah … || DNS || kabel komputer || switch || layar || Alamat IP terjangkau, tetapi nama situs tidak dapat diterjemahkan.
+K Alasan memeriksa dari yang terdekat adalah … || *penyebab sederhana cepat ditemukan || *menghemat waktu dan biaya || *setiap langkah mempersempit dugaan || agar terlihat sibuk || karena router selalu rusak || Penelusuran dilakukan bertahap.
+C Paket yang Hilang | Sebuah foto dikirim dalam 200 paket melalui dua jaringan. Jumlah paket yang tiba ditulis pada tabel berikut. Protokolnya meminta paket yang hilang dikirim ulang. | Jaringan;Paket tiba;Paket hilang / Kabel;199;1 / Wi-Fi lemah;170;30
+P Persentase paket hilang pada Wi-Fi lemah adalah … || 15% || 30% || 17% || 85% || 30/200.
+G Tentukan Benar atau Salah. || Foto tetap dapat utuh karena paket yang hilang dikirim ulang =B ;; Semua 200 paket harus dikirim ulang =S || Hanya 30 paket yang diulang.
+## fo-6
+C Cerita Pengguna Perpustakaan | Tim menulis empat catatan kebutuhan pada tabel berikut. Hanya satu yang sudah lengkap sebagai cerita pengguna, yaitu memuat siapa, keinginan, dan alasannya. | Kode;Catatan / A;Buat tombol merah / B;Sebagai petugas, saya ingin melihat buku yang terlambat agar dapat mengingatkan peminjamnya / C;Aplikasi harus canggih / D;Murid ingin mencari buku
+P Catatan yang lengkap adalah … || B || A || C || D || Memuat siapa, keinginan, dan alasan.
+K Perbaikan yang tepat untuk catatan D adalah … || *menambahkan alasan mencari buku || *menulisnya dari sudut pandang murid || *menjelaskan cara pencarian yang diinginkan || mengganti dengan warna tombol || menghapus kata murid || Contohnya agar tidak perlu mencari di rak satu per satu.
+C Menguji Hitung Denda | Program menghitung denda Rp1.000 untuk setiap hari terlambat setelah 7 hari. Hasil pengujiannya ditulis pada tabel berikut. Satu hasil tidak sesuai harapan. | Lama pinjam (hari);Harapan (Rp);Hasil program (Rp) / 5;0;0 / 7;0;1.000 / 9;2.000;2.000 / 12;5.000;5.000
+P Kasus yang gagal adalah lama pinjam … || 7 hari || 5 hari || 9 hari || 12 hari || Seharusnya belum didenda.
+G Tentukan Benar atau Salah. || Kesalahan itu muncul pada kasus batas =B ;; Tiga kasus berhasil berarti program sudah benar =S || Syarat pembandingnya harus diperbaiki.
+C Membagi Modul | Empat anggota membagi pekerjaan aplikasi seperti pada tabel berikut. Setelah dua minggu, satu modul menghambat semua yang lain karena terlalu besar. Tenggatnya tinggal seminggu. | Modul;Tugas;Selesai (%) / Data buku;menyimpan judul;100 / Hitung terlambat;membandingkan tanggal;100 / Tampilan;layar utama, laporan, cetak, dan surel;30 / Pencarian;menemukan judul;90
+P Modul yang sebaiknya dipecah adalah … || tampilan || data buku || hitung terlambat || pencarian || Memuat empat tugas sekaligus.
+K Keuntungan modul kecil adalah … || *mudah diuji sendiri || *dapat dikerjakan bersamaan || *kesalahan cepat ditemukan || tidak perlu digabung || tidak memerlukan nama || Satu modul, satu tugas.
+C Masukan dari Tiga Pengguna | Tiga pengguna mencoba aplikasi peminjaman. Waktu menyelesaikan satu pinjaman pada versi 1 dan versi 2 ditulis pada tabel berikut dalam detik. Tim ingin memastikan perubahannya benar-benar membantu. | Pengguna;Versi 1;Versi 2 / Petugas;60;25 / Guru;85;30 / Murid;50;23
+P Rata-rata waktu pada versi 2 adalah … || 26 detik || 65 detik || 78 detik || 30 detik || 78/3.
+G Tentukan Benar atau Salah. || Versi 2 lebih cepat bagi semua pengguna =B ;; Penyempurnaan tidak perlu diukur =S || Pengukuran menunjukkan manfaat perubahan.

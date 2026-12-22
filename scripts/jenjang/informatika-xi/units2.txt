@@ -1,0 +1,255 @@
+## 7
+meta: sem=2 | el=2 | emoji=🔎 | model=Inquiry | mode=read | tp=F.2.1
+title: Riset dengan Mesin Pencari dan KA
+desc: Merancang pencarian, memilih sumber, dan memakai kecerdasan artifisial secara jujur untuk riset.
+tt: Kasus – sumber yang tidak pernah ada
+mt: Kutipan dari Buku Hantu
+text: Nisa menulis laporan tentang burung bidadari. Ia meminta alat kecerdasan artifisial memberi lima sumber. Judulnya meyakinkan, lengkap dengan nama penulis dan tahun. Ketika dicari di perpustakaan, dua buku itu tidak pernah ada.¶Alat KA menyusun kalimat dari pola data latihannya. Ia dapat mengarang dengan nada yakin. Keluaran yang terdengar benar tetapi keliru ini disebut [[halusinasi]]. Karena itu, jawaban KA adalah petunjuk awal, bukan bukti.¶Nisa memulai lagi dengan [[kata kunci]] yang tepat. “burung” memberi jutaan hasil. “bidadari Halmahera habitat jurnal” jauh lebih sempit. Tanda kutip mencari kalimat persis, perintah site: membatasi situs, dan filetype: membatasi jenis berkas.¶Ia lalu menilai sumbernya: siapa penulisnya, kapan ditulis, apa datanya, dan untuk apa dibuat. Dari 20 hasil, 5 layak dibaca penuh dan 3 dipakai dalam laporan.¶Semua sumber ditulis dalam daftar pustaka. Bagian yang dibantu KA juga disebutkan. Kejujuran seperti ini disebut [[atribusi]], dan membuat orang lain dapat memeriksa pekerjaan kita.
+focus: Halusinasi = keluaran KA yang terdengar meyakinkan tetapi keliru atau tidak ada ;; Kata kunci = kata terpilih yang mewakili hal yang dicari ;; Atribusi = penyebutan sumber atau bantuan yang dipakai dalam sebuah karya
+fex: Judul buku yang tidak pernah terbit ;; “bidadari Halmahera habitat jurnal” ;; “Ringkasan awal dibantu alat KA, lalu diperiksa penulis”
+quiz: Dua dari lima sumber ternyata tidak ada. Persentasenya … || 40% || 20% || 25% || 60% || 2/5.
+quiz: Jawaban alat KA sebaiknya diperlakukan sebagai … || petunjuk awal yang harus diperiksa || bukti akhir || daftar pustaka || rahasia || KA dapat berhalusinasi.
+quiz: Mencari kalimat yang persis sama dilakukan dengan … || tanda kutip || tanda tanya || huruf besar || spasi ganda || Mesin mencari susunan kata yang sama.
+quiz: Perintah untuk membatasi pencarian pada satu situs adalah … || site: || filetype: || ping || print || Contohnya site:bps.go.id.
+quiz: Hal yang tidak boleh dimasukkan ke alat KA umum adalah … || data pribadi teman || topik laporan || pertanyaan umum || kalimat sendiri || Data dapat tersimpan di luar kendali kita.
+task: Pilih satu topik. Tulis tiga versi kata kunci dari yang paling umum sampai paling tepat, lalu bandingkan hasilnya.
+disc: Sebagian bagian tugas dibantu KA. Bantuan mana yang masih jujur dan mana yang membuatmu tidak belajar?
+pem: Alat KA memberimu lima buku yang terdengar meyakinkan. Bagaimana memastikan buku itu benar-benar ada? || Murid memeriksa buku dengan kaca pembesar || sky(#eef4ff,#ffffff) + ground(176,#d6cfe0) + person(95,197,.9,#7c3aed) + book(225,165,.8) + txt(300,165,"🔎",50) + txt(320,110,"❓",34) + txt(200,40,"bukunya ada atau dikarang?",19,#14306e) + txt(215,95,"2 dari 5 tidak ada",16,#b91c1c) + txt(200,220,"cari · nilai · periksa · sebutkan",13,#4c1d95)
+lead: Mencari itu mudah. Menemukan yang benar memerlukan cara.
+sec: Merancang pencarian || Ubah pertanyaan menjadi kata kunci, tambahkan tempat, waktu, dan jenis sumber. || pertanyaan → kata kunci → saring
+sec: Menilai sumber || Periksa penulis, tanggal, data, dan tujuan. Utamakan sumber asli. || siapa, kapan, apa buktinya, untuk apa
+sec: Memakai KA dengan bijak || Mintalah gagasan atau ringkasan, lalu periksa setiap fakta ke sumber asli. || bertanya → periksa → tulis sendiri
+sec: Menyebutkan sumber || Tulis penulis, tahun, judul, dan alamatnya, termasuk bantuan KA. || atribusi = jujur
+lkpd: Jejak Pencarian || 80 menit || Cari jawaban satu pertanyaan riset. Catat kata kunci, jumlah hasil yang dibaca, dan alasan memilih tiga sumber. ;; Tabel pencarian: || Jejak pencarian || Kata kunci;Sumber yang ditemukan;Penulis dan tahun;Layak atau tidak dan alasannya / …;…;…;… / …;…;…;… / …;…;…;…
+proj: Ensiklopedia Mini Maluku Utara || Kelompok (3–4 orang) || Bagaimana membuat halaman pengetahuan yang dapat dipercaya? || Lima halaman tentang alam atau budaya setempat dengan sumber yang lengkap. || Bagi topik antaranggota. ;; Cari minimal tiga sumber per topik. ;; Tanyakan kepada seorang narasumber setempat. ;; Tulis dengan kata sendiri. ;; Cantumkan sumber dan bantuan KA. || “Yang dapat diperiksa, dapat dipercaya.”
+game: Roket Riset || 🔎 || rocket || Luncurkan roket dengan kata kunci, sumber, dan atribusi yang tepat. || Kata kunci ;; Menilai sumber ;; KA dan kejujuran
+g1: Kata kunci terbaik untuk mencari penduduk Ternate 2025 adalah … || jumlah penduduk Kota Ternate 2025 || orang banyak || kota
+g1: Perintah untuk mencari berkas PDF adalah … || filetype:pdf || site:pdf || find pdf now
+g1: Tanda kutip dipakai untuk mencari … || susunan kata yang persis || gambar || harga
+g1: Jika hasil terlalu banyak, kata kunci harus … || dipersempit || dihapus || diperluas
+g1: Mencari data resmi BPS paling tepat dengan … || site:bps.go.id || site:iklan.com || kata “angka”
+g2: Sumber paling kuat untuk data penduduk adalah … || BPS || pesan berantai || komentar video
+g2: Artikel tanpa penulis dan tanggal sebaiknya … || diragukan || langsung dikutip || disebarkan
+g2: Hasil teratas berlabel iklan berarti … || dibayar untuk tampil || paling benar || paling baru
+g2: Tujuan tulisan perlu diperiksa karena … || dapat memengaruhi isinya || menentukan hurufnya || menentukan jaringannya
+g2: Sumber asli hasil penelitian adalah … || laporan atau jurnalnya || ringkasan di media sosial || poster
+g3: KA yang mengarang judul buku mengalami … || halusinasi || kompilasi || kompresi
+g3: Setelah menerima ringkasan KA, murid harus … || memeriksa faktanya || langsung mengumpulkan || menghapus sumber
+g3: Menyalin hasil KA tanpa menyebutkannya adalah … || tidak jujur || atribusi || riset
+g3: Data yang aman ditanyakan kepada KA adalah … || konsep umum || nomor KTP || kata sandi
+g3: Menyebutkan bantuan KA termasuk … || atribusi || plagiasi || enkripsi
+info: Riset Jujur || 🔤:Kata kunci:tepat dan sempit ;; 🧪:Nilai:penulis, tanggal, data ;; 🤖:KA:petunjuk, bukan bukti ;; ✍️:Atribusi:sebutkan sumber || Cari, periksa, sebutkan
+flow: Melakukan Riset || io:Input: satu pertanyaan ;; p:Susun kata kunci dan cari ;; p:Baca lalu nilai sumbernya ;; d:Apakah ada tiga sumber tepercaya?|Ubah kata kunci dan cari lagi ;; p:Tulis dengan kata sendiri dan sebutkan sumber ;; io:Output: jawaban yang dapat diperiksa
+## 8
+meta: sem=2 | el=2 | emoji=🧿 | model=Inquiry | mode=read | tp=F.2.2
+title: Verifikasi Konten dan Membaca Lateral
+desc: Memeriksa kebenaran teks, gambar, dan video serta membaca lateral untuk menilai informasi yang rumit.
+tt: Kasus – foto banjir yang salah tahun
+mt: Banjir dari Tahun yang Lain
+text: Pagi itu grup kelas ramai. Sebuah foto memperlihatkan jembatan putus dengan tulisan “Baru saja terjadi di kota kita!” Dalam 20 menit foto itu diteruskan 85 kali. Rian tidak meneruskannya. Ia bertanya: foto ini dari mana?¶Ia memakai [[pencarian gambar terbalik]], yaitu mencari dengan gambar sebagai kuncinya. Foto yang sama ternyata sudah tayang tujuh tahun lalu di kota lain. Fotonya asli, keterangannya yang palsu.¶Rian juga [[membaca lateral]]. Ia tidak berlama-lama di halaman pertama. Ia membuka beberapa tab baru untuk mencari tahu siapa pembuatnya, apa kata media lain, dan adakah pengumuman resmi. Pemeriksa fakta bekerja dengan cara ini karena halaman palsu dapat dibuat sangat rapi.¶Video lebih rumit. Kecerdasan artifisial dapat membuat wajah dan suara tiruan yang disebut [[deepfake]]. Tandanya kadang terlihat pada kedipan, bayangan, atau gerak bibir, tetapi makin sulit dikenali. Karena itu periksalah asal-usulnya, bukan hanya gambarnya.¶Rian mengirim hasil temuannya dengan sopan: tautan foto asli dan pengumuman BPBD. Kebiasaannya sederhana: berhenti, periksa sumber, cari liputan lain, dan telusuri asalnya.
+focus: Pencarian gambar terbalik = pencarian yang memakai gambar untuk menemukan asal dan tanggalnya ;; Membaca lateral = memeriksa informasi dengan membuka sumber lain tentang pembuat dan isinya ;; Deepfake = gambar, suara, atau video tiruan yang dibuat dengan KA
+fex: Foto jembatan ditemukan pada berita tujuh tahun lalu ;; Membuka tab baru untuk mencari siapa pemilik situs ;; Video pejabat dengan suara tiruan
+quiz: Foto pada cerita itu termasuk … || foto asli dengan keterangan palsu || foto buatan KA || foto resmi BPBD || foto milik Rian || Kejadiannya nyata, tetapi waktu dan tempatnya berbeda.
+quiz: Membaca lateral dilakukan dengan … || membuka sumber lain tentang halaman itu || membaca halaman itu sampai habis berulang kali || memperbesar huruf || menghitung jumlah gambar || Penilaian dari luar lebih dapat dipercaya.
+quiz: Pencarian gambar terbalik berguna untuk … || menemukan asal dan tanggal gambar || memutar gambar || memperkecil berkas || mengganti warna || Gambarnya menjadi kunci pencarian.
+quiz: Rata-rata foto itu diteruskan setiap menit sebanyak … || 4,25 kali || 85 kali || 20 kali || 65 kali || 85/20.
+quiz: Cara terbaik menilai video yang mencurigakan adalah … || menelusuri sumber asli dan liputan lain || melihat jumlah suka || menilai musiknya || meneruskannya untuk bertanya || Tanda visual makin sulit dikenali.
+task: Pilih satu unggahan yang ramai. Periksa dengan empat langkah: berhenti, periksa sumber, cari liputan lain, telusuri asalnya. Tulis hasilnya.
+disc: Keluargamu meneruskan kabar yang keliru. Bagaimana memberi tahu tanpa mempermalukannya?
+pem: Foto jembatan putus diteruskan 85 kali dalam 20 menit. Apa yang kamu lakukan sebelum ikut meneruskan? || Ponsel dengan foto jembatan dan tanda tanya || sky(#ffeef0,#ffffff) + ground(180,#e6cfd2) + txt(200,165,"📱",80) + person(75,197,.8,#2563c9) + person(325,197,.8,#e0405a) + txt(270,110,"🌉",36) + txt(130,110,"❗",30) + txt(200,40,"kapan dan di mana foto ini?",19,#14306e) + txt(200,75,"85 kali dalam 20 menit",15,#b91c1c) + txt(200,221,"berhenti · periksa · bandingkan · telusuri",12,#7c2d12)
+lead: Kabar palsu menyebar karena orang terburu-buru. Satu menit pemeriksaan dapat menghentikannya.
+sec: Memeriksa teks || Cari kalimat kuncinya, bandingkan dengan sumber resmi, dan perhatikan judul yang memancing emosi. || klaim → sumber asli
+sec: Memeriksa gambar || Cari asal gambar, tanggal, dan tempatnya. Bandingkan bangunan, cuaca, dan tulisan pada gambar. || gambar → pencarian terbalik
+sec: Memeriksa video || Cari rekaman utuhnya. Potongan pendek dapat mengubah makna. || potongan ≠ keseluruhan
+sec: Membaca lateral || Tinggalkan halaman itu sejenak. Cari tahu siapa pembuatnya dan apa kata pihak lain. || satu halaman → beberapa tab
+lkpd: Meja Pemeriksa Fakta || 80 menit || Periksa empat unggahan contoh dari guru. Tulis klaim, cara memeriksa, bukti, dan kesimpulannya. ;; Tabel pemeriksaan: || Hasil pemeriksaan || Klaim;Cara memeriksa;Bukti yang ditemukan;Kesimpulan / …;…;…;… / …;…;…;… / …;…;…;…
+proj: Pos Cek Fakta Sekolah || Kelompok (3–4 orang) || Bagaimana warga sekolah dapat memeriksa kabar dengan cepat? || Pos cek fakta berupa formulir laporan, panduan, dan tiga hasil pemeriksaan. || Kumpulkan kabar yang sering beredar. ;; Pilih tiga untuk diperiksa. ;; Catat buktinya. ;; Tulis hasil dengan bahasa sopan. ;; Tempelkan panduan di mading dan grup sekolah. || “Berhenti sebentar, periksa dahulu.”
+game: Duel Cek Fakta || 🧿 || duel || Adu cepat memilih cara memeriksa teks, gambar, dan video. || Memeriksa teks dan gambar ;; Membaca lateral ;; Video dan sikap
+g1: Untuk mengetahui asal foto, gunakan … || pencarian gambar terbalik || pengubah warna || kalkulator
+g1: Tanggal foto berbeda dengan keterangannya berarti … || keterangannya menyesatkan || fotonya hilang || kameranya rusak
+g1: Judul “Sebarkan sebelum dihapus!” biasanya … || memancing emosi || menunjukkan bukti || ditulis BPS
+g1: Klaim tentang gempa sebaiknya diperiksa di … || BMKG || toko daring || gim
+g1: Tulisan pada papan nama di foto dapat membantu menentukan … || tempatnya || harganya || beratnya
+g2: Membaca lateral berarti membuka … || sumber lain || halaman yang sama terus || berkas lama
+g2: Situs yang tampilannya rapi … || belum tentu tepercaya || pasti benar || pasti palsu
+g2: Hal pertama yang dicari tentang situs asing adalah … || siapa pengelolanya || warna latarnya || jumlah menunya
+g2: Dua media tepercaya melaporkan hal sama secara terpisah berarti kabar itu … || lebih kuat || pasti palsu || tidak penting
+g2: Situs yang meniru alamat media terkenal harus … || dicurigai || diikuti || diunduh
+g3: Video tiruan buatan KA disebut … || deepfake || firewall || podcast
+g3: Potongan video sepuluh detik sebaiknya dibandingkan dengan … || rekaman utuhnya || fotonya || musiknya
+g3: Jika belum yakin, sebaiknya … || tidak meneruskan || meneruskan dengan tanda tanya || menambah judul seram
+g3: Memberi tahu kabar keliru sebaiknya dengan … || bukti dan bahasa sopan || ejekan || ancaman
+g3: Suara keluarga meminta uang lewat nomor asing perlu … || diperiksa lewat nomor yang dikenal || langsung ditransfer || disebarkan
+info: Cek Fakta || ✋:Berhenti:jangan terburu ;; 🔍:Periksa:siapa sumbernya ;; 🗂️:Bandingkan:buka tab lain ;; 🧭:Telusuri:asal pertama || Satu menit yang berharga
+flow: Memeriksa Kabar || io:Input: unggahan yang mencurigakan ;; p:Berhenti dan temukan klaim utamanya ;; p:Buka sumber lain dan cari asalnya ;; d:Apakah buktinya cukup?|Jangan teruskan, tandai belum terbukti ;; p:Tulis kesimpulan dengan tautan ;; io:Output: kabar yang sudah diperiksa
+## 9
+meta: sem=2 | el=2 | emoji=🔐 | model=PBL | mode=read | tp=F.2.3
+title: Manajer Kata Sandi dan Autentikasi Dua Langkah
+desc: Mengelola kata sandi dengan manajer kata sandi dan memilih moda autentikasi dua langkah yang aman.
+tt: Kasus – satu kata sandi untuk semua akun
+mt: Satu Kunci untuk Semua Pintu
+text: Kata sandi Dion sama untuk gim, surel, dan dompet digital. Suatu hari data situs gim itu bocor. Pencuri mencoba kata sandi yang sama di surelnya, lalu di dompetnya. Dalam satu malam tiga akun hilang.¶Mencoba kata sandi bocor pada layanan lain disebut [[credential stuffing]]. Cara mencegahnya sederhana: setiap akun memiliki kata sandi berbeda. Tetapi siapa yang sanggup mengingat 30 kata sandi?¶Di sinilah [[manajer kata sandi]] membantu. Aplikasi ini membuat kata sandi acak, menyimpannya dalam bentuk terenkripsi, dan mengisinya untuk kita. Kita cukup mengingat satu kata sandi utama yang panjang, misalnya rangkaian empat kata acak.¶Panjang sangat berpengaruh. PIN 4 angka hanya memiliki 10.000 kemungkinan. Kata sandi 8 huruf kecil memiliki sekitar 209 miliar kemungkinan, dan 12 huruf kecil sekitar 95 kuadriliun.¶Tambahkan [[autentikasi dua langkah]]. Setelah kata sandi, layanan meminta bukti lain: kode dari aplikasi autentikator, kunci keamanan, atau sidik jari. Kode lewat SMS lebih baik daripada tidak ada, tetapi lebih mudah dicuri. Kode itu tidak boleh diberikan kepada siapa pun, termasuk orang yang mengaku petugas.
+focus: Credential stuffing = percobaan masuk dengan kata sandi bocor dari layanan lain ;; Manajer kata sandi = aplikasi yang membuat, menyimpan, dan mengisi kata sandi secara terenkripsi ;; Autentikasi dua langkah = pembuktian identitas dengan dua bukti berbeda
+fex: Kata sandi gim dicoba pada akun surel ;; Satu kata sandi utama membuka 30 kata sandi ;; Kata sandi ditambah kode dari aplikasi
+quiz: Penyebab tiga akun Dion hilang adalah … || kata sandi yang sama dipakai di banyak layanan || surelnya terlalu tua || ponselnya mati || dompetnya kosong || Satu kebocoran membuka semuanya.
+quiz: Banyak kemungkinan PIN 6 angka adalah … || 1.000.000 || 60 || 10.000 || 600.000 || 10⁶.
+quiz: Kata sandi utama yang paling baik adalah … || rangkaian empat kata acak yang panjang || tanggal lahir || nama sekolah || 12345678 || Panjang dan tidak mudah ditebak.
+quiz: Moda langkah kedua yang paling tahan terhadap halaman palsu adalah … || kunci keamanan fisik || kode SMS || pertanyaan nama ibu || PIN yang sama || Kunci memeriksa alamat situs yang asli.
+quiz: Petugas bank menelepon dan meminta kode OTP. Tindakan yang tepat adalah … || menolak dan menghubungi nomor resmi || memberikan kode || memberikan separuh kode || mengirim foto KTP || Petugas asli tidak meminta kode itu.
+task: Periksa lima akunmu. Tandai akun yang memakai kata sandi sama dan yang belum memakai autentikasi dua langkah. Jangan menulis kata sandinya.
+disc: Jika manajer kata sandi menyimpan semuanya, apakah itu lebih aman atau lebih berisiko? Apa syaratnya?
+pem: Data satu situs gim bocor, lalu surel dan dompet digitalmu ikut hilang. Bagaimana mungkin? || Tiga pintu dibuka dengan satu kunci || sky(#eef0ff,#ffffff) + ground(180,#cfd3ea) + txt(90,165,"🚪",56) + txt(200,165,"🚪",56) + txt(310,165,"🚪",56) + txt(200,95,"🔑",40) + txt(90,200,"gim",13,#14306e) + txt(200,200,"surel",13,#14306e) + txt(310,200,"dompet",13,#14306e) + txt(200,40,"satu kunci, tiga pintu",20,#14306e) + txt(200,223,"panjang · berbeda · dua langkah",13,#3730a3)
+lead: Kata sandi adalah pintu pertama. Pastikan setiap pintu memiliki kunci sendiri.
+sec: Kekuatan kata sandi || Setiap tambahan karakter melipatgandakan jumlah kemungkinan. Panjang lebih penting daripada rumit. || 26⁸ ≈ 209 miliar
+sec: Manajer kata sandi || Pilih penyedia tepercaya, buat kata sandi utama yang kuat, dan simpan kode pemulihan di tempat aman. || ingat satu, simpan banyak
+sec: Dua langkah || Bukti dapat berupa sesuatu yang diketahui, dimiliki, atau melekat pada diri. || tahu + punya + diri
+sec: Beragam moda || SMS, aplikasi autentikator, pemberitahuan persetujuan, kunci keamanan, dan passkey memiliki tingkat keamanan berbeda. || SMS < autentikator < kunci keamanan
+sec: Jika akun diretas || Ganti kata sandi, keluarkan semua perangkat, hubungi layanan resmi, lalu beri tahu teman. || cepat, tenang, catat bukti
+lkpd: Audit Keamanan Akun || 80 menit || Lakukan audit tanpa menuliskan kata sandi. Tentukan akun yang paling penting dan rencana perbaikannya. ;; Tabel audit: || Audit akun || Jenis akun;Kata sandi berbeda atau sama;Dua langkah aktif atau belum;Rencana perbaikan / Surel;…;…;… / Media sosial;…;…;… / Dompet digital;…;…;… / Akun belajar;…;…;…
+proj: Klinik Akun Aman || Kelompok (3–4 orang) || Bagaimana membantu guru dan orang tua mengamankan akunnya? || Panduan bergambar dan layanan pendampingan satu hari di sekolah. || Buat panduan tiga langkah. ;; Uji panduan bersama dua orang tua. ;; Buka meja bantuan. ;; Dampingi tanpa melihat kata sandi orang lain. ;; Catat jumlah akun yang diamankan. || “Bantu amankan, jangan pernah meminta kodenya.”
+game: Kabur dari Brankas || 🔐 || escape || Buka brankas dengan memilih kata sandi, moda, dan sikap yang aman. || Kata sandi kuat ;; Dua langkah ;; Menghadapi penipuan
+g1: PIN 4 angka memiliki … kemungkinan. || 10.000 || 40 || 1.000
+g1: Kata sandi yang paling kuat adalah … || perahu-cengkih-jendela-biru || rahasia1 || ternate2009
+g1: Setiap akun sebaiknya memiliki kata sandi … || berbeda || sama || kosong
+g1: Yang harus diingat pengguna manajer kata sandi adalah … || kata sandi utama || semua kata sandi || nomor seri ponsel
+g1: Menambah satu huruf kecil membuat kemungkinan menjadi … kali. || 26 || 2 || 1
+g2: Kode dari aplikasi di ponsel termasuk sesuatu yang … || dimiliki || diketahui || melekat pada diri
+g2: Sidik jari termasuk sesuatu yang … || melekat pada diri || diketahui || dipinjam
+g2: Kata sandi termasuk sesuatu yang … || diketahui || dimiliki || melekat pada diri
+g2: Moda yang paling mudah dicuri di antara pilihan ini adalah … || kode SMS || kunci keamanan || passkey
+g2: Kode pemulihan sebaiknya disimpan … || di tempat aman terpisah || di status media sosial || di papan tulis
+g3: Orang yang meminta kode OTP kemungkinan besar … || penipu || petugas asli || teman lama
+g3: Ada permintaan persetujuan masuk yang tidak kamu lakukan. Tindakanmu … || menolak lalu mengganti kata sandi || menyetujui || mengabaikan selamanya
+g3: Akun surel harus paling aman karena … || dipakai memulihkan akun lain || hurufnya kecil || gratis
+g3: Setelah akun diretas, langkah pertama adalah … || mengganti kata sandi || membeli ponsel || menghapus foto
+g3: Membantu teman mengamankan akun dilakukan … || tanpa melihat kata sandinya || dengan mencatat kata sandinya || dengan memakai akunnya
+info: Akun Aman || 📏:Panjang:empat kata acak ;; 🗝️:Berbeda:tiap akun ;; 📲:Dua langkah:bukti kedua ;; 🤐:Rahasia:kode tidak dibagikan || Satu pintu, satu kunci
+flow: Mengamankan Akun || io:Input: satu akun penting ;; p:Buat kata sandi panjang dan berbeda ;; p:Simpan di manajer kata sandi ;; d:Apakah autentikasi dua langkah sudah aktif?|Aktifkan dan simpan kode pemulihan ;; p:Periksa perangkat yang sedang masuk ;; io:Output: akun yang lebih aman
+## 10
+meta: sem=2 | el=2 | emoji=🖥️ | model=PBL | mode=read | tp=F.2.4
+title: Merancang Kebutuhan Sistem Komputer
+desc: Menentukan perangkat keras, perangkat lunak, jaringan, dan keamanan sesuai kebutuhan pengguna.
+tt: Kasus – komputer mahal yang salah alamat
+mt: Lima Komputer dan Satu Mesin Cetak
+text: Koperasi sekolah membeli satu komputer gim seharga Rp18.000.000 untuk mencatat penjualan. Kasir hanya memakainya untuk aplikasi kasir. Ketika listrik padam, datanya hilang karena tidak ada cadangan. Uangnya besar, kebutuhannya tidak terjawab.¶Merancang sistem dimulai dari pertanyaan: siapa pemakainya, untuk apa, berapa banyak datanya, dan apa akibatnya jika mati? Jawaban ini melahirkan [[spesifikasi]], yaitu daftar kemampuan yang harus dipenuhi.¶Kasir memerlukan komputer sederhana, pembaca kode batang, pencetak struk, dan [[UPS]] agar sempat menyimpan data ketika listrik padam. Tim pembuat video memerlukan prosesor cepat, memori 16 gigabyte, kartu grafis, dan ruang simpan besar.¶Ruang simpan dapat dihitung. Satu menit video berukuran 120 megabyte. Seratus menit berarti 12.000 megabyte atau 12 gigabyte. Tambahkan cadangan, maka kebutuhannya berlipat.¶Keamanan ikut dirancang. Peladen data nilai disimpan di ruang terkunci, akses dibatasi menurut tugas, dan salinan data dibuat dengan aturan 3-2-1: tiga salinan, dua jenis media, satu di tempat lain. Aturan membuat [[cadangan]] ini murah dibanding kehilangan data.
+focus: Spesifikasi = daftar kemampuan yang harus dimiliki sistem sesuai kebutuhan ;; UPS = alat penyimpan daya yang menjaga komputer menyala sebentar ketika listrik padam ;; Cadangan = salinan data yang disimpan terpisah untuk pemulihan
+fex: Memori 16 GB untuk penyunting video ;; Komputer kasir tetap menyala 10 menit ;; Tiga salinan, dua media, satu di tempat lain
+quiz: Kesalahan koperasi adalah … || membeli tanpa menghubungkan dengan kebutuhan || membeli terlalu murah || memiliki kasir || memakai listrik || Komputer gim tidak menjawab masalahnya.
+quiz: Video 50 menit dengan 120 megabyte per menit memerlukan … || 6 gigabyte || 60 gigabyte || 170 megabyte || 600 megabyte || 50 × 120 = 6.000 MB.
+quiz: Alat yang memberi waktu menyimpan data ketika listrik padam adalah … || UPS || kartu grafis || pemindai || router || Menyimpan daya cadangan.
+quiz: Aturan 3-2-1 berarti … || tiga salinan, dua jenis media, satu di tempat lain || tiga komputer, dua meja, satu kabel || tiga kata sandi, dua akun, satu orang || tiga hari, dua malam, satu data || Melindungi data dari kerusakan dan kebakaran.
+quiz: Peladen berisi data nilai sebaiknya diletakkan … || di ruang terkunci dengan akses terbatas || di kantin || di samping kolam || di teras || Keamanan fisik termasuk rancangan.
+task: Wawancarai satu orang yang memakai komputer untuk bekerja. Tulis kebutuhannya dan rancang spesifikasi yang sesuai.
+disc: Dana terbatas: membeli satu komputer sangat kuat atau empat komputer biasa? Kapan masing-masing lebih tepat?
+pem: Komputer termahal belum tentu paling sesuai. Apa yang harus ditanyakan sebelum membeli? || Kasir dan penyunting video dengan komputer berbeda || sky(#eaf8f8,#ffffff) + ground(180,#cadedc) + person(70,197,.85,#0f766e) + txt(145,165,"🖨️",40) + txt(265,165,"🎬",40) + person(335,197,.85,#7c3aed) + txt(200,40,"siapa memakai, untuk apa?",20,#14306e) + txt(70,74,"kasir",16,#0f766e) + txt(335,74,"video",16,#7c3aed) + txt(200,221,"kebutuhan → spesifikasi → biaya",13,#14306e)
+lead: Sistem yang tepat bukan yang paling mahal, melainkan yang menjawab pekerjaan pemakainya.
+sec: Mengenali pemakai || Tanyakan pekerjaan utama, jumlah data, jumlah pemakai, dan akibat jika sistem berhenti. || siapa, apa, berapa, bagaimana jika mati
+sec: Memilih perangkat || Sesuaikan prosesor, memori, ruang simpan, dan alat tambahan dengan pekerjaannya. || pekerjaan → komponen
+sec: Menghitung kapasitas || Kalikan ukuran data dengan jumlah dan lamanya, lalu tambahkan cadangan. || data × waktu × salinan
+sec: Merancang keamanan || Batasi akses, kunci ruangan, enkripsi data penting, dan jadwalkan pencadangan. || 3-2-1
+sec: Menyusun anggaran || Hitung harga beli, perawatan, listrik, dan lisensi perangkat lunak. || biaya beli + biaya pakai
+lkpd: Tiga Pemakai, Tiga Sistem || 80 menit || Rancang sistem untuk kasir koperasi, tim video, dan perpustakaan dengan dana Rp30.000.000. ;; Tabel rancangan: || Rancangan sistem || Pemakai;Kebutuhan utama;Perangkat;Perkiraan biaya;Cara mencadangkan / Kasir koperasi;…;…;…;… / Tim video;…;…;…;… / Perpustakaan;…;…;…;…
+proj: Konsultan Komputer Sekolah || Kelompok (3–4 orang) || Bagaimana memberi saran pembelian yang jujur dan sesuai? || Laporan saran sistem untuk satu unit di sekolah dengan dua pilihan biaya. || Pilih unit sekolah. ;; Wawancarai pemakainya. ;; Hitung kebutuhan data dan daya. ;; Bandingkan dua pilihan. ;; Serahkan laporan kepada unit itu. || “Tanyakan dahulu, beli kemudian.”
+game: Roket Rancang Sistem || 🖥️ || rocket || Rakit roket dengan memilih komponen dan hitungan yang sesuai. || Komponen ;; Menghitung kapasitas ;; Keamanan sistem
+g1: Komponen yang menyimpan data sementara saat bekerja adalah … || RAM || monitor || kabel
+g1: Penyunting video tiga dimensi paling memerlukan … || kartu grafis || pencetak struk || pembaca kode batang
+g1: Kasir memerlukan alat tambahan berupa … || pembaca kode batang || kacamata VR || mikrofon studio
+g1: Penyimpanan tanpa bagian bergerak dan cepat adalah … || SSD || kaset || proyektor
+g1: Perangkat lunak yang mengatur seluruh komputer adalah … || sistem operasi || lembar kerja || peramban
+g2: 1 gigabyte kira-kira … megabyte. || 1.000 || 10 || 100
+g2: 200 foto berukuran 5 megabyte memerlukan … || 1 gigabyte || 205 megabyte || 40 gigabyte
+g2: Data 4 gigabyte dengan tiga salinan memerlukan … || 12 gigabyte || 7 gigabyte || 4 gigabyte
+g2: 6 komputer berdaya 150 watt memerlukan … || 900 watt || 156 watt || 25 watt
+g2: Dana Rp30 juta untuk 4 komputer berarti paling banyak … per komputer. || Rp7,5 juta || Rp12 juta || Rp3 juta
+g3: Salinan data di tempat lain melindungi dari … || kebakaran || salah ketik nama || layar redup
+g3: Hak akses sebaiknya diberikan … || sesuai tugas || kepada semua orang || secara acak
+g3: Peladen harus berada di ruang yang … || terkunci dan sejuk || terbuka || lembap
+g3: Cadangan yang tidak pernah dicoba dipulihkan … || belum tentu berguna || pasti aman || tidak memakan tempat
+g3: Perangkat lunak bajakan berisiko … || membawa program jahat || lebih aman || mendapat pembaruan resmi
+info: Rancang Sistem || 👤:Pemakai:siapa dan untuk apa ;; 🧩:Spesifikasi:kemampuan ;; 🧮:Kapasitas:hitung data ;; 💾:Cadangan:3-2-1 || Sesuai kebutuhan
+flow: Merancang Sistem Komputer || io:Input: pekerjaan pemakai ;; p:Tentukan kebutuhan dan jumlah data ;; p:Pilih perangkat dan hitung biayanya ;; d:Apakah sesuai dengan dana?|Utamakan kebutuhan pokok lalu hitung lagi ;; p:Tambahkan rancangan keamanan dan cadangan ;; io:Output: spesifikasi sistem
+## 11
+meta: sem=2 | el=3 | emoji=📊 | model=Inquiry | mode=read | tp=F.3.1
+title: Data Terbuka untuk Keputusan dan Prediksi
+desc: Memanfaatkan data terbuka yang tepercaya dan legal untuk mengambil keputusan dan membuat prediksi sederhana.
+tt: Kasus – berapa porsi yang harus dimasak
+mt: Nasi yang Selalu Tersisa
+text: Setiap Jumat, kantin contoh memasak 300 porsi, padahal hanya sekitar 240 yang terjual. Enam puluh porsi terbuang. “Perasaan saya ramai,” kata pengelolanya. Data berkata lain.¶Tim murid mengumpulkan data penjualan empat minggu: 246, 238, 242, dan 234. Rata-ratanya 240 dan cenderung turun. Mereka menyarankan memasak 245 porsi sehingga ada cadangan kecil.¶Data tidak selalu harus dikumpulkan sendiri. Pemerintah menyediakan [[data terbuka]], misalnya di situs Badan Pusat Statistik, BMKG, dan portal Satu Data Indonesia. Data terbuka boleh dipakai siapa pun dengan menyebutkan sumbernya sesuai lisensinya.¶Memperkirakan keadaan yang belum terjadi dari pola data disebut [[prediksi]]. Prediksi memerlukan syarat: datanya cukup, bersih, dan keadaannya tidak banyak berubah. Pada minggu ujian, penjualan bisa turun tajam dan prediksi lama tidak berlaku.¶Hati-hati juga dengan [[korelasi]]. Penjualan es dan jumlah orang tenggelam sama-sama naik pada bulan panas. Es tidak menyebabkan orang tenggelam. Keduanya dipengaruhi cuaca. Dua hal yang bergerak bersama belum tentu saling menyebabkan.
+focus: Data terbuka = data yang boleh diakses dan dipakai siapa pun sesuai lisensinya ;; Prediksi = perkiraan keadaan yang belum terjadi berdasarkan pola data ;; Korelasi = hubungan dua hal yang berubah bersama tetapi belum tentu sebab-akibat
+fex: Jumlah penduduk di situs BPS ;; Perkiraan 245 porsi untuk Jumat depan ;; Penjualan es dan jumlah orang tenggelam
+quiz: Rata-rata 246, 238, 242, dan 234 adalah … || 240 || 242 || 960 || 238 || 960/4.
+quiz: Dari 300 porsi, porsi yang terbuang jika terjual 240 adalah … || 20% || 60% || 25% || 80% || 60/300.
+quiz: Data yang boleh dipakai siapa pun sesuai lisensinya disebut … || data terbuka || data rahasia || data kosong || data pribadi || Contohnya data BPS.
+quiz: Prediksi kantin tidak berlaku pada minggu ujian karena … || keadaannya berubah || datanya terlalu rapi || kantin pindah || rata-ratanya genap || Pola lama tidak lagi sama.
+quiz: Dua hal yang bergerak bersama … || belum tentu saling menyebabkan || pasti saling menyebabkan || pasti salah hitung || tidak dapat digambar || Korelasi bukan sebab-akibat.
+task: Unduh satu tabel dari situs BPS atau BMKG. Tulis tiga hal yang dapat diputuskan dengan data itu dan sebutkan sumbernya.
+disc: Data menunjukkan satu kelas paling sering terlambat. Bagaimana memakai data itu tanpa memberi cap buruk?
+pem: Kantin membuang 60 porsi setiap Jumat. Data apa yang kamu perlukan untuk menghentikannya? || Piring nasi berderet dengan grafik || sky(#fff6e6,#ffffff) + ground(178,#ead9b5) + stall(75,180,.85) + txt(200,165,"🍛🍛🍛",38) + txt(325,150,"📉",54) + txt(200,40,"berapa porsi yang tepat?",20,#14306e) + txt(200,95,"300 dimasak, 240 terjual",15,#b91c1c) + txt(200,221,"kumpulkan · olah · putuskan · periksa",13,#7c2d12)
+lead: Perasaan dapat menipu. Data membantu kita memutuskan dengan tenang.
+sec: Menemukan data || Gunakan sumber resmi, periksa tahun, satuan, dan cara pengumpulannya. || bps.go.id, bmkg.go.id, data.go.id
+sec: Membersihkan data || Tangani data kosong, ganda, dan satuan yang tercampur sebelum menghitung. || periksa → rapikan → hitung
+sec: Mengolah || Hitung rata-rata, median, persentase, dan perubahan. Tampilkan dengan grafik yang jujur. || sumbu grafik dimulai dari nilai yang wajar
+sec: Memprediksi || Lihat polanya, buat perkiraan dengan rentang, lalu bandingkan dengan kenyataan. || perkiraan ± selisih
+sec: Memutuskan || Timbang data bersama akibatnya bagi orang yang terkena keputusan. || data + akibat + nilai
+lkpd: Keputusan Kantin || 80 menit || Catat penjualan satu makanan selama lima hari. Hitung rata-rata, kecenderungan, dan saranmu untuk hari keenam. ;; Tabel data: || Catatan penjualan || Hari;Dimasak;Terjual;Tersisa;Persentase tersisa / 1;…;…;…;… / 2;…;…;…;… / 3;…;…;…;… / 4;…;…;…;… / 5;…;…;…;…
+proj: Data untuk Kampungku || Kelompok (3–4 orang) || Keputusan apa di kampung kita yang dapat dibantu data terbuka? || Infografik dengan data resmi, prediksi sederhana, dan satu saran. || Pilih satu masalah. ;; Cari dua kumpulan data resmi. ;; Bersihkan dan olah datanya. ;; Buat prediksi dengan rentang. ;; Sampaikan saran dan batas datanya. || “Data membuka mata, manusia memutuskan.”
+game: Duel Data || 📊 || duel || Adu cepat menghitung, membaca pola, dan menilai kesimpulan. || Mengolah angka ;; Sumber dan lisensi ;; Prediksi dan kesimpulan
+g1: Rata-rata 10, 20, dan 30 adalah … || 20 || 30 || 60
+g1: Median dari 4, 7, 9, 12, dan 30 adalah … || 9 || 12,4 || 30
+g1: Dari 80 menjadi 100 berarti naik … || 25% || 20% || 80%
+g1: Data ganda sebelum dihitung harus … || dihapus kelebihannya || dikalikan dua || dibiarkan
+g1: Nilai kosong sebaiknya … || diperiksa penyebabnya || diisi angka acak || diganti nol tanpa alasan
+g2: Data gempa resmi tersedia di … || BMKG || toko daring || forum gim
+g2: Data penduduk resmi tersedia di … || BPS || iklan || pesan berantai
+g2: Memakai data terbuka harus disertai … || penyebutan sumber || izin presiden || kata sandi
+g2: Data nilai rapor teman termasuk … || data pribadi || data terbuka || data cuaca
+g2: Lisensi data menjelaskan … || cara data boleh dipakai || warna grafik || nama komputer
+g3: Penjualan 100, 110, 120, maka perkiraan berikutnya … || 130 || 100 || 240
+g3: Prediksi sebaiknya disertai … || rentang kesalahan || janji pasti || sumpah
+g3: Penjualan es dan orang tenggelam naik bersama karena … || cuaca panas || es berbahaya || kolam penuh es
+g3: Prediksi harus diperiksa dengan … || kenyataan || perasaan || undian
+g3: Grafik yang memotong sumbu dapat … || membesar-besarkan perbedaan || menambah data || memperbaiki data
+info: Keputusan Berbasis Data || 🏛️:Sumber:resmi dan legal ;; 🧹:Bersihkan:kosong dan ganda ;; 📈:Prediksi:pola dan rentang ;; ⚖️:Putuskan:timbang akibat || Data + kebijaksanaan
+flow: Memakai Data || io:Input: satu keputusan yang harus diambil ;; p:Cari data resmi dan bersihkan ;; p:Olah lalu temukan polanya ;; d:Apakah datanya cukup dan keadaannya sama?|Kumpulkan data tambahan ;; p:Buat prediksi dengan rentang ;; io:Output: keputusan dan alasannya
+## 12
+meta: sem=2 | el=3 | emoji=🎬 | model=PjBL | mode=project | tp=F.3.2
+title: Proyek Cerita Data
+desc: Mengolah data satu masalah sekolah dan mengubahnya menjadi konten digital yang mendorong tindakan.
+tt: Proyek – mengapa murid terlambat
+mt: Angkot Pukul 06.45
+text: Dalam sebulan tercatat 120 keterlambatan di sebuah sekolah contoh. Hukuman ditambah, angkanya tidak turun. Kelas XI meminta izin melihat datanya tanpa nama murid.¶Mereka mengelompokkan data menurut asal kelurahan dan jam datang. Ternyata 72 dari 120 kejadian berasal dari dua kelurahan yang sama, dan hampir semuanya tiba pukul 07.20. Penyebabnya bukan malas. Angkot pertama ke daerah itu baru berangkat pukul 06.45.¶Data disajikan sebagai [[cerita data]]: satu pertanyaan, satu temuan, satu ajakan. Bukan dua puluh grafik sekaligus. Tim membuat infografik, video satu menit, dan halaman web sederhana. Setiap media dipilih sesuai penontonnya.¶Sebelum dipublikasikan, mereka melakukan [[anonimisasi]]. Nama dihapus, dan kelurahan dengan kurang dari lima murid digabung agar tidak ada yang dapat ditebak.¶Kepala sekolah dan sopir angkot menonton videonya. Angkot sepakat berangkat pukul 06.15. Bulan berikutnya keterlambatan turun menjadi 48. Pada proyek ini kelompokmu mencari cerita di balik angka, lalu mengukur [[dampak]] dari kontennya.
+focus: Cerita data = penyajian data dengan satu pertanyaan, temuan utama, dan ajakan ;; Anonimisasi = penghilangan keterangan yang dapat menunjukkan identitas seseorang ;; Dampak = perubahan nyata yang terjadi setelah suatu tindakan
+fex: “Mengapa 72 murid tiba pukul 07.20?” ;; Nama dihapus dan kelompok kecil digabung ;; Keterlambatan turun dari 120 menjadi 48
+quiz: Persentase keterlambatan dari dua kelurahan itu adalah … || 60% || 72% || 48% || 40% || 72/120.
+quiz: Keterlambatan turun dari 120 menjadi 48, yaitu berkurang … || 60% || 48% || 72% || 40% || 72/120.
+quiz: Kelurahan dengan kurang dari lima murid digabung agar … || identitasnya tidak dapat ditebak || grafiknya lebih indah || datanya hilang || angkanya naik || Kelompok kecil mudah dikenali.
+quiz: Cerita data yang baik memuat … || satu pertanyaan, satu temuan, dan satu ajakan || dua puluh grafik || semua angka mentah || nama pelanggar || Penonton menangkap pesan utamanya.
+quiz: Menambah hukuman tidak berhasil karena … || tidak menjawab penyebabnya || hukumannya ditulis || datanya anonim || sekolah terlalu dekat || Penyebabnya jadwal angkot.
+task: Temukan satu angka yang mengejutkan di sekolahmu. Tulis satu pertanyaan “mengapa” dan data yang diperlukan untuk menjawabnya.
+disc: Datamu menunjukkan hal yang memalukan bagi sekolah. Apakah tetap disampaikan? Kepada siapa dan dengan cara apa?
+pem: Hukuman ditambah, tetapi murid tetap terlambat. Data apa yang akan kamu periksa? || Angkot dan murid di gerbang sekolah || sky(#e9f6ff,#fff7ea) + ground(178,#d9d2c0) + txt(95,185,"🚐",60) + person(230,197,.85,#2563c9) + person(285,197,.85,#e0405a) + person(340,197,.85,#0f766e) + txt(95,105,"06.45 → 06.15",16,#1d4ed8) + txt(285,70,"120 → 48",18,#b91c1c) + txt(200,40,"apa cerita di balik angka?",20,#14306e) + txt(200,221,"tanya · olah · ceritakan · ukur",13,#7c2d12)
+lead: Angka menjadi berguna ketika orang memahaminya dan bertindak.
+sec: Memilih pertanyaan || Mulai dari masalah nyata dan minta izin memakai datanya. || mengapa … terjadi?
+sec: Mengolah dengan aman || Hapus identitas, kelompokkan, dan cari pola yang paling menonjol. || anonim → kelompok → pola
+sec: Memilih media || Infografik untuk dibaca cepat, video untuk perasaan, halaman web untuk rincian. || pesan + penonton → media
+sec: Mengukur dampak || Catat keadaan sebelum dan sesudah, lalu sampaikan juga yang belum berhasil. || 120 → 48
+lkpd: Papan Cerita Data || 80 menit dan pengerjaan 3 minggu || Susun cerita data kelompokmu. Lengkapi pertanyaan, temuan, ajakan, media, dan cara menjaga identitas. ;; Tabel papan cerita: || Papan cerita data || Bagian;Isi;Penanggung jawab / Pertanyaan;…;… / Sumber data dan izin;…;… / Cara anonimisasi;…;… / Temuan utama;…;… / Ajakan;…;… / Media dan penonton;…;… / Ukuran dampak;…;…
+proj: Cerita Data Sekolahku || Kelompok (4–5 orang) || Perubahan apa yang dapat dimulai dari satu cerita data? || Infografik, video satu menit, dan laporan dampak sebelum serta sesudah. || Pilih masalah dan minta izin. ;; Kumpulkan, anonimkan, dan olah data. ;; Tentukan satu temuan dan satu ajakan. ;; Buat dua media berbeda. ;; Sampaikan kepada pengambil keputusan dan ukur dampaknya. || “Satu angka, satu cerita, satu tindakan.”
+game: Kabur dari Lautan Angka || 🎬 || escape || Temukan pola, lindungi identitas, dan pilih media untuk keluar dari lautan angka. || Menemukan pola ;; Melindungi identitas ;; Media dan dampak
+g1: 45 dari 90 kejadian terjadi pada hari Senin, yaitu … || 50% || 45% || 90%
+g1: Pola paling menonjol sebaiknya dijadikan … || temuan utama || catatan kecil yang disembunyikan || hiasan
+g1: Data dikelompokkan menurut jam datang untuk menemukan … || waktu yang paling sering || warna seragam || nama murid
+g1: Pertanyaan cerita data yang baik adalah … || mengapa keterlambatan terpusat di dua kelurahan || berapa huruf nama sekolah || siapa murid terburuk
+g1: Temuan 72 dari 120 lebih mudah dipahami sebagai … || 6 dari 10 || 72.000 || 0,06
+g2: Menghapus nama dan alamat disebut … || anonimisasi || animasi || atribusi
+g2: Kelompok berisi dua murid sebaiknya … || digabung dengan kelompok lain || disebut namanya || difoto
+g2: Memakai data sekolah memerlukan … || izin sekolah || keberanian saja || jaringan cepat
+g2: Foto murid pada video dipakai … || dengan persetujuan || tanpa bertanya || diam-diam
+g2: Data mentah setelah proyek selesai sebaiknya … || disimpan aman atau dihapus sesuai izin || diunggah bebas || dicetak dan ditempel
+g3: Media untuk pesan singkat di mading adalah … || infografik || basis data || buku tebal
+g3: Media yang menampilkan rincian dan tautan sumber adalah … || halaman web || stiker || gantungan kunci
+g3: Video satu menit sebaiknya memuat … || satu pesan utama || sepuluh pesan || semua angka
+g3: Dampak diukur dengan membandingkan … || sebelum dan sesudah || warna dan huruf || dua lagu
+g3: Hasil yang belum berhasil sebaiknya … || dilaporkan dengan jujur || disembunyikan || diganti angkanya
+info: Cerita Data || ❓:Pertanyaan:satu yang penting ;; 🕵️:Anonim:lindungi orang ;; 🎬:Media:sesuai penonton ;; 📏:Dampak:sebelum dan sesudah || Dari angka ke tindakan
+flow: Membuat Cerita Data || io:Input: masalah sekolah dan izin data ;; p:Anonimkan dan kelompokkan data ;; p:Tentukan temuan utama dan ajakan ;; d:Apakah identitas orang sudah terlindungi?|Gabungkan atau hapus keterangannya ;; p:Buat media dan sampaikan ;; io:Output: konten dan laporan dampak

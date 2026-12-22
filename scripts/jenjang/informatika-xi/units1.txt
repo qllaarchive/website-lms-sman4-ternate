@@ -1,0 +1,253 @@
+## 1
+meta: sem=1 | el=1 | emoji=🧭 | model=PBL | mode=read | tp=F.1.1
+title: Proses Rekayasa Produk Digital
+desc: Menjelaskan tahap pengembangan produk digital dari kebutuhan pengguna sampai penyempurnaan.
+tt: Kasus – antrean kantin yang tidak bergerak
+mt: Aplikasi yang Tidak Dipakai
+text: Tim Bima membuat aplikasi pesan makanan untuk kantin. Tampilannya penuh animasi. Seminggu kemudian hanya 6 dari 240 murid yang memakainya. Apa yang salah?¶Tim itu langsung menulis kode tanpa bertanya. Setelah mewawancarai 40 murid, mereka tahu bahwa yang ditunggu bukan pilihan menu, melainkan giliran membayar. Mencari tahu keperluan orang yang akan memakai produk disebut [[analisis kebutuhan]].¶Mereka mulai lagi dengan urutan yang benar: merencanakan dan merancang, menulis program, menguji, meluncurkan, lalu menyempurnakan. Rangkaian langkah ini disebut proses rekayasa. Sebelum menulis kode, mereka membuat [[purwarupa]] dari kertas dan mencobanya bersama ibu kantin.¶Saat diuji, tombol bayar ternyata dapat ditekan dua kali sehingga pesanan tercatat ganda. Kesalahan seperti itu disebut [[bug]]. Lebih murah menemukannya saat pengujian daripada setelah dipakai 240 orang.¶Versi kedua diluncurkan pada satu kelas dahulu. Waktu menunggu turun dari 14 menjadi 5 menit. Masukan pengguna dicatat untuk versi ketiga, karena produk digital tidak pernah selesai sekali jadi.
+focus: Analisis kebutuhan = kegiatan mencari tahu masalah dan keperluan pengguna sebelum merancang ;; Purwarupa = contoh awal produk untuk diuji dengan cepat dan murah ;; Bug = kesalahan pada program yang membuat hasilnya tidak sesuai
+fex: Mewawancarai 40 murid tentang antrean kantin ;; Tampilan aplikasi dari kertas yang ditempel ;; Pesanan tercatat dua kali
+quiz: Kesalahan utama tim pada versi pertama adalah … || tidak menanyakan kebutuhan pengguna || memakai terlalu sedikit warna || menguji terlalu lama || meluncurkan pada satu kelas || Mereka langsung menulis kode.
+quiz: Persentase murid yang memakai versi pertama adalah … || 2,5% || 6% || 24% || 40% || 6/240.
+quiz: Purwarupa kertas dibuat agar … || rancangan dapat dicoba sebelum menulis kode || aplikasi menjadi mahal || pengujian dapat dihapus || kantin ditutup || Perubahan pada kertas cepat dan murah.
+quiz: Pesanan yang tercatat dua kali ditemukan pada tahap … || pengujian || perencanaan || peluncuran akhir || wawancara || Program dicoba sebelum dipakai banyak orang.
+quiz: Setelah diluncurkan, produk digital sebaiknya … || disempurnakan berdasarkan masukan || dibiarkan selamanya || dihapus || dirahasiakan dari pengguna || Prosesnya berulang membentuk siklus.
+task: Pilih satu aplikasi yang sering kamu pakai. Tulis tiga kebutuhan yang dijawabnya dan satu kekurangan yang akan kamu sempurnakan.
+disc: Pengguna meminta sepuluh fitur, sedangkan waktu tim hanya cukup untuk tiga. Bagaimana cara memilihnya?
+pem: Aplikasi yang indah tidak dipakai siapa pun. Menurutmu, langkah apa yang terlewat? || Antrean murid di depan stan kantin || sky(#fff4e3,#ffffff) + ground(176,#e2d3b0) + stall(320,178,.9) + person(60,197,.8,#2563c9) + person(115,197,.8,#e0405a) + person(170,197,.8,#0f766e) + txt(225,140,"📱",40) + txt(200,40,"cantik, tetapi tidak dipakai",19,#14306e) + txt(115,72,"6 dari 240",16,#b91c1c) + txt(200,220,"tanya · rancang · uji · sempurnakan",13,#7c2d12)
+lead: Program yang baik dimulai dari pertanyaan, bukan dari kode.
+sec: Merencanakan dan merancang || Kenali pengguna, tulis kebutuhan, tentukan prioritas, lalu buat rancangan tampilan dan alur data. || masalah → kebutuhan → rancangan
+sec: Mengembangkan || Tim membagi tugas dan menulis program sedikit demi sedikit agar mudah diperiksa. || bagian kecil, sering digabung
+sec: Menguji || Program dicoba dengan masukan biasa, masukan kosong, dan masukan yang keliru. || harapan = hasil?
+sec: Meluncurkan dan menyempurnakan || Mulai dari kelompok kecil, kumpulkan masukan, perbaiki, lalu perluas. || versi 1 → versi 2 → versi 3
+lkpd: Dari Keluhan Menjadi Rancangan || 80 menit || Wawancarai lima teman tentang satu masalah di sekolah. Ubah jawabannya menjadi kebutuhan, pilih tiga yang utama, lalu buat purwarupa kertas. ;; Tabel rancangan: || Dari keluhan ke fitur || Keluhan pengguna;Kebutuhan;Fitur;Cara mengujinya / …;…;…;… / …;…;…;… / …;…;…;…
+proj: Purwarupa Kertas || Kelompok (3–4 orang) || Bagaimana rancangan kertas membantu kita menemukan kesalahan lebih awal? || Purwarupa kertas lima layar dan catatan uji dari tiga pengguna. || Pilih masalah sekolah. ;; Wawancarai lima pengguna. ;; Gambar lima layar. ;; Minta tiga orang mencobanya tanpa petunjuk. ;; Perbaiki dan tulis perubahannya. || “Salah di kertas lebih murah daripada salah di layar.”
+game: Roket Rekayasa || 🧭 || rocket || Luncurkan roket dengan mengurutkan dan mengenali tahap pengembangan produk. || Urutan tahap ;; Tujuan setiap tahap ;; Istilah
+g1: Tahap pertama dalam proses rekayasa adalah … || analisis kebutuhan || peluncuran || pengujian
+g1: Setelah rancangan disetujui, tim mulai … || menulis program || menghapus rancangan || membagi keuntungan
+g1: Sebelum diluncurkan, program harus … || diuji || dicetak || dirahasiakan
+g1: Sesudah diluncurkan, tim melakukan … || penyempurnaan || perencanaan ulang dari nol setiap hari || penghapusan data
+g1: Purwarupa dibuat pada tahap … || perancangan || penyempurnaan akhir || pemeliharaan
+g2: Tujuan wawancara pengguna adalah … || memahami masalahnya || menjual aplikasi || memamerkan kode
+g2: Tujuan pengujian adalah … || menemukan kesalahan || menambah iklan || mempercepat baterai
+g2: Peluncuran pada satu kelas dahulu bertujuan … || membatasi akibat kesalahan || menghemat warna || membuat pengguna bingung
+g2: Catatan masukan pengguna dipakai untuk … || versi berikutnya || hiasan laporan || menilai kepandaian pengguna
+g2: Prioritas fitur ditentukan oleh … || kebutuhan dan dampaknya || selera pembuat || panjang namanya
+g3: Kesalahan pada program disebut … || bug || cache || server
+g3: Contoh awal produk disebut … || purwarupa || paket || algoritma
+g3: Mencari dan memperbaiki kesalahan disebut … || debugging || browsing || streaming
+g3: Orang yang memakai produk disebut … || pengguna || peladen || peramban
+g3: Rangkaian lahir, dipakai, dan disempurnakan disebut … || siklus hidup produk || daur air || siklus baterai
+info: Proses Rekayasa || 🔍:Rencanakan:tanya dan rancang ;; ⌨️:Kembangkan:tulis bertahap ;; 🧪:Uji:temukan bug ;; 🔁:Sempurnakan:dengar masukan || Berputar, bukan sekali jadi
+flow: Membuat Produk Digital || io:Input: masalah pengguna ;; p:Tentukan kebutuhan dan rancangannya ;; p:Tulis program bagian demi bagian ;; d:Apakah semua pengujian berhasil?|Perbaiki bug lalu uji lagi ;; p:Luncurkan pada kelompok kecil ;; io:Output: produk dan catatan perbaikan
+## 2
+meta: sem=1 | el=1 | emoji=🪙 | model=Discovery | mode=read | tp=F.1.2
+title: Strategi Brute Force dan Greedy
+desc: Membandingkan strategi mencoba semua kemungkinan dengan strategi memilih yang terbaik saat ini.
+tt: Teka-teki – kembalian dengan koin permainan
+mt: Tiga Keping atau Dua Keping
+text: Di stan permainan, koin yang tersedia bernilai 1, 3, dan 4. Rani harus memberi kembalian 6 dengan jumlah keping sesedikit mungkin. Ia mengambil koin 4, lalu 1, lalu 1. Tiga keping. Adiknya tersenyum dan meletakkan dua koin 3.¶Rani memakai strategi [[greedy]]: pada setiap langkah ia mengambil pilihan yang tampak terbaik saat itu. Cara ini cepat, tetapi tidak selalu menghasilkan jawaban terbaik.¶Adiknya memeriksa semua gabungan yang mungkin. Strategi ini disebut [[brute force]]. Hasilnya pasti benar, tetapi jumlah kemungkinannya dapat meledak.¶Lihat perjalanan keliling pulau. Untuk mengunjungi 4 pulau dari Ternate ada 4 × 3 × 2 × 1 = 24 urutan. Untuk 9 pulau ada 362.880 urutan. Memeriksa semuanya satu per satu mulai melelahkan, bahkan bagi komputer jika pulaunya puluhan.¶Dengan uang rupiah 1.000, 500, 200, dan 100, strategi greedy selalu memberi jumlah keping paling sedikit. Dengan koin permainan 1, 3, 4, tidak. Karena itu sebuah strategi harus diuji, lalu dinilai dari kebenaran dan [[efisiensi]]-nya.
+focus: Brute force = strategi memeriksa semua kemungkinan sampai jawaban ditemukan ;; Greedy = strategi mengambil pilihan terbaik pada setiap langkah tanpa menengok kembali ;; Efisiensi = ukuran waktu dan memori yang dipakai suatu algoritma
+fex: Mencoba 24 urutan kunjungan pulau ;; Mengambil koin terbesar lebih dahulu ;; Sepuluh langkah dibanding seribu langkah
+quiz: Kembalian 6 dengan koin 1, 3, 4 memakai strategi greedy menghasilkan … || 3 keping || 2 keping || 6 keping || 4 keping || 4 + 1 + 1.
+quiz: Jawaban terbaik untuk soal itu adalah … || 3 + 3 || 4 + 1 + 1 || 1 × 6 || 4 + 3 || Hanya dua keping.
+quiz: Banyak urutan mengunjungi 5 pulau adalah … || 120 || 25 || 24 || 60 || 5 × 4 × 3 × 2 × 1.
+quiz: Kelebihan brute force adalah … || pasti menemukan jawaban terbaik jika semua kemungkinan diperiksa || selalu paling cepat || tidak memerlukan syarat || memakai satu langkah || Kelemahannya waktu.
+quiz: Strategi greedy cocok dipakai ketika … || pilihan terbaik setiap langkah terbukti menghasilkan jawaban terbaik || jumlah data kosong || tidak ada tujuan || semua pilihan sama buruk || Contohnya kembalian rupiah.
+task: Tulis langkah greedy untuk kembalian Rp3.700 dengan pecahan 1.000, 500, 200, dan 100. Hitung jumlah kepingnya.
+disc: Kapan jawaban yang cukup baik dan cepat lebih berguna daripada jawaban terbaik yang lama ditemukan?
+pem: Kembalian 6 dengan koin 1, 3, dan 4. Berapa keping paling sedikit yang kamu perlukan? || Tangan penjual memegang tiga jenis koin || sky(#fff8e1,#ffffff) + ground(178,#e8d9a8) + person(70,197,.9,#e0405a) + person(330,197,.8,#2563c9) + txt(200,150,"🪙 🪙 🪙",34) + txt(200,95,"1 · 3 · 4",24,#b45309) + txt(200,40,"kembalian 6, berapa keping?",19,#14306e) + txt(200,220,"cepat atau terbaik?",14,#7c2d12)
+lead: Satu masalah dapat diselesaikan dengan beberapa strategi. Tugas kita memilih yang tepat.
+sec: Brute force || Daftar semua kemungkinan, periksa satu per satu, simpan yang terbaik. || untuk setiap kemungkinan: periksa
+sec: Greedy || Urutkan pilihan, ambil yang terbaik selama masih memenuhi syarat, lalu lanjutkan. || ambil terbesar ≤ sisa
+sec: Menguji strategi || Cari satu contoh yang membuat strategi gagal. Satu contoh cukup untuk membuktikan bahwa strategi itu tidak selalu terbaik. || koin 1, 3, 4 dan jumlah 6
+sec: Menimbang efisiensi || Hitung banyak langkah ketika data bertambah. Tambahan satu pulau dapat melipatgandakan pekerjaan. || 4! = 24, 5! = 120, 9! = 362.880
+lkpd: Adu Dua Strategi || 80 menit || Selesaikan tiga soal kembalian dengan greedy dan brute force. Catat jumlah keping dan jumlah gabungan yang diperiksa. ;; Tabel hasil: || Greedy melawan brute force || Koin;Jumlah;Hasil greedy;Hasil terbaik;Apakah sama / 1, 3, 4;6;…;…;… / 1, 5, 10;18;…;…;… / 1, 7, 10;14;…;…;…
+proj: Rute Antar Pesanan || Kelompok (3–4 orang) || Strategi apa yang paling masuk akal untuk mengantar pesanan ke enam kelas? || Perbandingan dua strategi rute dengan jarak dan waktu menghitungnya. || Gambar denah dan jarak antarkelas. ;; Cari rute dengan memilih kelas terdekat. ;; Cari rute lain dengan mencoba beberapa urutan. ;; Bandingkan jaraknya. ;; Jelaskan strategi yang dipilih. || “Terdekat sekarang belum tentu terpendek akhirnya.”
+game: Duel Strategi || 🪙 || duel || Adu cepat memilih strategi dan menghitung langkahnya. || Mengenal strategi ;; Menghitung kemungkinan ;; Memilih strategi
+g1: Mencoba semua kombinasi gembok termasuk … || brute force || greedy || rekursi
+g1: Mengambil koin terbesar dahulu termasuk … || greedy || brute force || pengurutan
+g1: Memilih kelas terdekat berikutnya termasuk … || greedy || brute force || enkripsi
+g1: Strategi yang tidak menengok kembali pilihannya adalah … || greedy || brute force || pencarian menyeluruh
+g1: Strategi yang pasti benar tetapi dapat sangat lama adalah … || brute force || greedy || tebakan
+g2: 4 × 3 × 2 × 1 = … || 24 || 10 || 12
+g2: Gembok tiga angka memiliki … kemungkinan. || 1.000 || 30 || 100
+g2: Greedy untuk 8 dengan koin 1, 5, 10 memakai … keping. || 4 || 8 || 2
+g2: Greedy untuk 14 dengan koin 1, 7, 10 memakai … keping. || 5 || 2 || 4
+g2: Jawaban terbaik untuk 14 dengan koin 1, 7, 10 adalah … keping. || 2 || 5 || 3
+g3: Data sangat sedikit dan jawaban harus terbaik, pilih … || brute force || tebakan || tidak menghitung
+g3: Kembalian rupiah di kasir cukup memakai … || greedy || brute force || undian
+g3: Untuk membuktikan greedy tidak selalu terbaik, cukup cari … || satu contoh yang gagal || seribu contoh yang berhasil || warna koin
+g3: Ukuran efisiensi algoritma adalah … || waktu dan memori || warna dan huruf || harga komputer
+g3: Jika waktu terbatas dan puluhan pulau harus dikunjungi, pilih … || strategi pendekatan yang cukup baik || semua urutan || berhenti menghitung
+info: Dua Strategi || 🔎:Brute force:periksa semua ;; 🪙:Greedy:ambil terbaik kini ;; ⚖️:Uji:cari contoh gagal ;; ⏱️:Efisiensi:waktu dan memori || Pilih sesuai masalah
+flow: Memilih Strategi || io:Input: masalah dan data ;; p:Hitung banyak kemungkinan ;; p:Coba strategi greedy pada beberapa contoh ;; d:Apakah hasilnya selalu terbaik?|Pakai strategi lain untuk contoh yang gagal ;; p:Bandingkan jumlah langkahnya ;; io:Output: strategi dan alasannya
+## 3
+meta: sem=1 | el=1 | emoji=🪆 | model=Discovery | mode=read | tp=F.1.3
+title: Rekursi dan Iterasi
+desc: Menjelaskan rekursi, kasus dasar, dan mengubahnya menjadi perulangan.
+tt: Permainan – menara tiga cakram
+mt: Masalah di Dalam Masalah
+text: Di meja ada tiga tiang dan tiga cakram. Semua cakram harus dipindahkan ke tiang lain. Hanya satu cakram boleh bergerak setiap kali, dan cakram besar tidak boleh berada di atas cakram kecil. Berapa langkah paling sedikit?¶Rahasianya begini. Untuk memindahkan tiga cakram, pindahkan dahulu dua cakram teratas, lalu cakram terbesar, lalu dua cakram tadi. Masalah besar diselesaikan dengan masalah yang sama tetapi lebih kecil. Cara ini disebut [[rekursi]].¶Setiap rekursi memerlukan [[kasus dasar]], yaitu keadaan yang langsung dapat dijawab. Pada menara ini kasus dasarnya satu cakram dengan satu langkah. Tanpa kasus dasar, program akan memanggil dirinya terus sampai memorinya habis.¶Banyak langkahnya 1, 3, 7, 15, dan seterusnya, yaitu 2ⁿ − 1. Untuk tiga cakram diperlukan 7 langkah, sedangkan untuk sepuluh cakram 1.023 langkah.¶Faktorial juga rekursif: 5! = 5 × 4!. Namun, faktorial dapat dihitung dengan perulangan biasa atau [[iterasi]]: mulai dari 1, kalikan 2, 3, 4, dan 5. Hasilnya sama, yaitu 120, dengan memori yang lebih hemat.
+focus: Rekursi = cara menyelesaikan masalah dengan memanggil penyelesaian yang sama untuk ukuran lebih kecil ;; Kasus dasar = keadaan terkecil yang langsung dapat dijawab dan menghentikan rekursi ;; Iterasi = pengulangan langkah dengan perulangan sampai syaratnya terpenuhi
+fex: 5! dihitung dari 5 × 4! ;; 1! = 1 ;; Mengalikan 1 × 2 × 3 × 4 × 5 dalam perulangan
+quiz: Banyak langkah paling sedikit untuk empat cakram adalah … || 15 || 7 || 16 || 8 || 2⁴ − 1.
+quiz: Bagian yang menghentikan rekursi disebut … || kasus dasar || variabel || keluaran || indeks || Keadaan yang langsung dapat dijawab.
+quiz: Nilai 5! adalah … || 120 || 25 || 15 || 60 || 5 × 4 × 3 × 2 × 1.
+quiz: Akibat rekursi tanpa kasus dasar adalah … || program memanggil dirinya terus sampai memori habis || program selesai lebih cepat || hasilnya selalu nol || komputer mati selamanya || Sering disebut stack overflow.
+quiz: Faktorial dengan perulangan lebih hemat memori karena … || tidak menyimpan banyak pemanggilan fungsi || tidak menghitung perkalian || hasilnya lebih kecil || tidak memerlukan masukan || Cukup menyimpan hasil sementara.
+task: Tulis langkah menghitung 6! dengan dua cara: rekursi dan iterasi. Tunjukkan nilai pada setiap langkah.
+disc: Cari contoh pola di alam yang bagian kecilnya mirip dengan bentuk keseluruhannya. Mengapa pola itu mirip rekursi?
+pem: Untuk memindahkan tiga cakram, bagian mana yang harus dipindahkan lebih dahulu? || Tiga tiang dengan cakram bertumpuk || sky(#efeaff,#ffffff) + ground(176,#d9d0ee) + txt(90,168,"┃",70,#8b7355) + txt(200,168,"┃",70,#8b7355) + txt(310,168,"┃",70,#8b7355) + txt(90,146,"▬",26,#e0405a) + txt(90,160,"▬▬",26,#f2b134) + txt(90,174,"▬▬▬",26,#6d28d9) + txt(200,40,"besar diselesaikan dari yang kecil",18,#14306e) + txt(200,85,"1 · 3 · 7 · 15 · …",20,#6d28d9) + txt(200,222,"berapa langkah untuk 4 cakram?",13,#4c1d95)
+lead: Boneka di dalam boneka, cabang di dalam cabang: rekursi ada di sekitar kita.
+sec: Dua bagian rekursi || Kasus dasar menjawab langsung. Langkah rekursif memperkecil masalah sampai mencapai kasus dasar. || dasar + langkah
+sec: Faktorial rekursif || Jika n bernilai 1, hasilnya 1. Jika tidak, hasilnya n dikali faktorial dari n − 1. || n! = n × (n − 1)!
+sec: Mengubah menjadi iterasi || Simpan hasil sementara, lalu ulangi perkalian dari 2 sampai n. || hasil ← hasil × i
+sec: Memilih cara || Rekursi mudah dibaca untuk masalah berlapis. Iterasi biasanya lebih hemat memori. || jelas ↔ hemat
+lkpd: Menara dan Faktorial || 80 menit || Mainkan menara dengan 1 sampai 4 cakram dari kertas. Catat jumlah langkah, temukan polanya, lalu tulis langkah rekursifnya. ;; Tabel pola: || Langkah menara || Cakram;Langkah hasil percobaan;2ⁿ − 1;Sama atau tidak / 1;…;…;… / 2;…;…;… / 3;…;…;… / 4;…;…;…
+proj: Pola yang Berulang || Kelompok (3–4 orang) || Bagaimana rekursi dapat menghasilkan gambar yang indah dari aturan sederhana? || Gambar atau animasi pohon bercabang yang dibuat dengan aturan rekursif beserta penjelasannya. || Amati pola pakis, pala, atau karang. ;; Tulis aturan cabangnya. ;; Tentukan kasus dasarnya. ;; Gambar sampai empat tingkat dengan kertas atau program. ;; Jelaskan akibat jika kasus dasarnya dihapus. || “Aturan kecil, bentuk besar.”
+game: Kabur dari Menara || 🪆 || escape || Buka pintu menara dengan menghitung langkah dan mengenali kasus dasar. || Pola rekursi ;; Menghitung hasil ;; Rekursi atau iterasi
+g1: Kasus dasar pada faktorial adalah … || 1! = 1 || 5! = 120 || n + 1
+g1: Rekursi memecah masalah menjadi … || masalah sama yang lebih kecil || masalah berbeda || gambar
+g1: Boneka di dalam boneka menggambarkan … || rekursi || pengurutan || jaringan
+g1: Tanpa kasus dasar, rekursi akan … || tidak berhenti || lebih cepat || lebih benar
+g1: Langkah rekursif harus membuat masalah menjadi … || lebih kecil || lebih besar || tetap
+g2: 4! = … || 24 || 16 || 10
+g2: Menara 5 cakram memerlukan … langkah. || 31 || 32 || 25
+g2: Jika 6! = 720, maka 7! = … || 5.040 || 727 || 4.320
+g2: Barisan 1, 1, 2, 3, 5, … suku berikutnya adalah … || 8 || 7 || 6
+g2: Jumlah 1 sampai 5 secara rekursif adalah 5 + jumlah 1 sampai … || 4 || 5 || 6
+g3: Perulangan dari 1 sampai n termasuk … || iterasi || rekursi || enkripsi
+g3: Fungsi yang memanggil dirinya termasuk … || rekursi || iterasi || kompresi
+g3: Cara yang biasanya lebih hemat memori adalah … || iterasi || rekursi tanpa batas || keduanya selalu sama
+g3: Rekursi sesuai untuk masalah yang … || berlapis dan serupa || hanya memiliki satu langkah || tidak memiliki akhir
+g3: Hasil faktorial rekursif dan iteratif seharusnya … || sama || selalu berbeda || acak
+info: Rekursi || 🪆:Pecah:lebih kecil ;; 🛑:Kasus dasar:berhenti ;; 🔁:Iterasi:ulang dengan putaran ;; 🧠:Memori:perlu dihemat || Kecil menyelesaikan yang besar
+flow: Menghitung Faktorial Rekursif || io:Input: bilangan n ;; p:Periksa nilai n ;; d:Apakah n sama dengan 1?|Hitung n dikali faktorial n − 1 ;; p:Kembalikan nilai 1 ;; p:Kalikan hasil dari yang terkecil ;; io:Output: nilai n!
+## 4
+meta: sem=1 | el=1 | emoji=🎒 | model=PBL | mode=read | tp=F.1.4
+title: Knapsack dan Pemrograman Dinamis
+desc: Memilih isi terbaik dengan batas tertentu dan menyimpan hasil agar tidak menghitung ulang.
+tt: Kasus – ransel tim tanggap bencana
+mt: Ransel Sepuluh Kilogram
+text: Tim tanggap bencana sekolah memiliki satu ransel dengan batas 10 kilogram. Ada tenda 6 kg bernilai guna 60, beras 5 kg bernilai 45, dan air 5 kg bernilai 45. Barang tidak boleh dipotong. Apa yang dibawa?¶Dengan greedy, tenda dipilih lebih dahulu karena nilainya tertinggi. Sisa ransel 4 kg, tidak cukup untuk beras atau air. Nilainya 60. Padahal beras dan air bersama-sama tepat 10 kg dan bernilai 90.¶Masalah memilih barang dengan batas berat ini disebut masalah [[knapsack]] atau ransel. Untuk 3 barang ada 2 × 2 × 2 = 8 gabungan. Untuk 20 barang ada 1.048.576 gabungan. Memeriksa semuanya mulai berat.¶[[Pemrograman dinamis]] memecah masalah menjadi bagian kecil dan mencatat jawabannya dalam tabel. Untuk setiap barang dan setiap batas berat, kita bertanya: lebih baik dibawa atau ditinggalkan? Dengan 20 barang dan batas 10 kg, cukup 200 kotak tabel.¶Mencatat jawaban agar tidak menghitung hal yang sama dua kali disebut [[memoisasi]]. Harganya adalah memori untuk tabel, hadiahnya adalah waktu yang jauh lebih singkat.
+focus: Knapsack = masalah memilih barang bernilai terbaik tanpa melewati batas yang tersedia ;; Pemrograman dinamis = strategi memecah masalah menjadi bagian kecil dan memakai kembali hasilnya ;; Memoisasi = penyimpanan hasil hitungan agar tidak dihitung ulang
+fex: Memilih isi ransel 10 kg ;; Tabel nilai terbaik untuk setiap batas berat ;; Hasil langkah ke-4 dipakai lagi pada langkah ke-5
+quiz: Nilai terbaik isi ransel pada cerita itu adalah … || 90 || 60 || 150 || 105 || Beras 45 dan air 45.
+quiz: Strategi greedy gagal karena … || pilihan pertama menghabiskan ruang bagi gabungan yang lebih baik || tenda tidak bernilai || ranselnya bocor || beras terlalu ringan || Sisa 4 kg tidak terpakai.
+quiz: Banyak gabungan dari 5 barang adalah … || 32 || 10 || 25 || 120 || 2⁵.
+quiz: Banyak kotak tabel untuk 6 barang dan batas 10 kg tanpa menghitung batas nol adalah … || 60 || 16 || 64 || 600 || 6 × 10.
+quiz: Tujuan memoisasi adalah … || tidak menghitung hal yang sama dua kali || menghapus data || memperbesar ransel || membuat program lebih panjang || Hasilnya disimpan dan dipakai lagi.
+task: Kamu memiliki tas 7 kg. Pilih dari buku 3 kg nilai 30, laptop 4 kg nilai 50, bekal 2 kg nilai 25, dan jaket 5 kg nilai 40. Cari gabungan terbaik.
+disc: Pada keadaan darurat, siapa yang seharusnya menentukan nilai guna setiap barang, dan dengan dasar apa?
+pem: Ranselmu hanya muat 10 kg. Tenda, beras, atau air: mana yang kamu bawa? || Ransel besar dengan tiga barang || sky(#eaf7ee,#ffffff) + ground(176,#cfe0b8) + txt(200,165,"🎒",72) + txt(75,150,"⛺",46) + txt(325,150,"🍚",42) + txt(325,195,"💧",32) + txt(200,40,"apa yang masuk ransel?",20,#14306e) + txt(200,85,"batas 10 kg",17,#b91c1c) + txt(200,222,"nilai terbaik, bukan barang terbesar",13,#14532d)
+lead: Ruang, uang, dan waktu selalu terbatas. Knapsack mengajarkan cara memilih.
+sec: Masalah ransel || Setiap barang memiliki berat dan nilai. Tujuannya nilai terbesar tanpa melewati batas. || berat ≤ batas, nilai maksimum
+sec: Dibawa atau ditinggalkan || Untuk setiap barang, bandingkan nilai tanpa barang itu dengan nilai jika barang itu dibawa. || maks(tinggal, bawa)
+sec: Mengisi tabel || Mulai dari batas terkecil. Setiap kotak memakai jawaban kotak sebelumnya. || T[i, w]
+sec: Waktu dan memori || Tabel memerlukan memori, tetapi menghemat waktu karena hitungan tidak diulang. || 200 kotak ↔ 1.048.576 gabungan
+lkpd: Tabel Ransel || 80 menit || Isi tabel nilai terbaik untuk tiga barang dan batas 1 sampai 6 kg. Barang A 1 kg nilai 10, B 2 kg nilai 15, C 3 kg nilai 40. ;; Tabel nilai: || Nilai terbaik untuk setiap batas || Barang yang boleh dipakai;1 kg;2 kg;3 kg;4 kg;5 kg;6 kg / A;…;…;…;…;…;… / A dan B;…;…;…;…;…;… / A, B, dan C;…;…;…;…;…;…
+proj: Tas Siaga Bencana || Kelompok (3–4 orang) || Isi tas apa yang paling berguna untuk satu keluarga dengan batas 8 kg? || Daftar barang, berat, nilai guna, dan perhitungan gabungan terbaik. || Timbang sepuluh barang. ;; Sepakati nilai gunanya dengan keluarga. ;; Bandingkan pilihan greedy dan tabel. ;; Tentukan isi terbaik. ;; Presentasikan alasannya. || “Tas penuh belum tentu tas terbaik.”
+game: Roket Ransel || 🎒 || rocket || Isi roket dengan muatan terbaik tanpa melewati batas. || Menghitung muatan ;; Mengenal strategi ;; Waktu dan memori
+g1: Batas 5 kg: barang 2 kg nilai 20 dan 3 kg nilai 30 bernilai … || 50 || 30 || 20
+g1: Batas 4 kg: pilih 4 kg nilai 35 atau dua barang 2 kg nilai 20. Nilai terbaiknya … || 40 || 35 || 20
+g1: Berat 3 kg, 4 kg, dan 5 kg tidak muat bersama pada batas … || 10 kg || 12 kg || 15 kg
+g1: Banyak gabungan dari 3 barang adalah … || 8 || 6 || 9
+g1: Banyak gabungan dari 10 barang adalah … || 1.024 || 100 || 20
+g2: Strategi yang mencatat hasil bagian kecil disebut … || pemrograman dinamis || brute force || enkripsi
+g2: Menyimpan hasil hitungan disebut … || memoisasi || kompilasi || instalasi
+g2: Pertanyaan pada setiap kotak tabel adalah barang itu … || dibawa atau ditinggalkan || dijual atau dibeli || dicat atau dihapus
+g2: Greedy pada knapsack dapat gagal karena … || sisa ruang tidak terpakai || barangnya bernilai || batasnya jelas
+g2: Kotak tabel yang baru memakai … || hasil kotak sebelumnya || angka acak || warna tabel
+g3: Pemrograman dinamis menghemat … || waktu || layar || papan ketik
+g3: Sebagai gantinya, cara itu memerlukan … || memori || kabel || kertas foto
+g3: Tabel 8 barang dan batas 5 kg memiliki … kotak. || 40 || 13 || 85
+g3: Memilih kegiatan OSIS dengan dana terbatas mirip masalah … || ransel || pengurutan || topologi
+g3: Memilih konten untuk kartu memori yang hampir penuh mirip masalah … || ransel || rekursi tanpa akhir || jaringan
+info: Ransel Terbaik || 🎒:Batas:berat atau dana ;; ⭐:Nilai:kegunaan ;; 📋:Tabel:catat hasil ;; 🔁:Pakai lagi:tanpa hitung ulang || Bawa atau tinggalkan?
+flow: Mengisi Ransel || io:Input: berat, nilai, dan batas ;; p:Siapkan tabel untuk setiap batas ;; p:Bandingkan nilai dibawa dan ditinggalkan ;; d:Apakah semua barang sudah diperiksa?|Lanjut ke barang berikutnya ;; p:Baca kotak terakhir tabel ;; io:Output: nilai dan isi terbaik
+## 5
+meta: sem=1 | el=1 | emoji=🌐 | model=Discovery | mode=read | tp=F.1.5
+title: Jaringan Komputer dan Pengiriman Data
+desc: Mengenali model jaringan, perjalanan paket data, serta cara menelusuri gangguan sederhana.
+tt: Kasus – internet laboratorium yang mati
+mt: Satu Kabel, Satu Kelas
+text: Pukul 08.10 seluruh komputer di laboratorium lama kehilangan sambungan. Penyebabnya satu kabel utama yang terinjak meja. Di laboratorium baru, ketika satu kabel dicabut, hanya satu komputer yang terputus. Mengapa berbeda?¶Laboratorium lama memakai topologi [[bus]], yaitu semua komputer menempel pada satu kabel utama. Laboratorium baru memakai topologi [[bintang]]: setiap komputer terhubung ke satu alat pembagi yang disebut switch.¶Data tidak dikirim utuh. Sebuah foto dipecah menjadi banyak [[paket]]. Setiap paket membawa alamat pengirim dan penerima, dapat melewati jalan berbeda, lalu disusun kembali di tujuan. Alamat itu disebut alamat IP, dan aturan yang disepakati bersama disebut protokol.¶Foto berukuran 5 megabyte sama dengan 40 megabit. Dengan kecepatan 20 megabit per detik, foto itu memerlukan sekitar 2 detik. Satu byte terdiri atas 8 bit, dan inilah yang sering membuat orang keliru menghitung.¶Ketika sambungan bermasalah, telusuri dari yang paling dekat: kabel atau Wi-Fi, alamat IP, router, lalu penyedia internet. Perintah ping membantu memeriksa apakah sebuah alamat menjawab.
+focus: Topologi = susunan hubungan antarperangkat dalam jaringan ;; Paket = potongan data yang dikirim lengkap dengan alamatnya ;; Alamat IP = nomor pengenal perangkat pada jaringan
+fex: Komputer terhubung ke satu switch ;; Foto dipecah menjadi ribuan bagian ;; 192.168.1.10 pada komputer laboratorium
+quiz: Pada topologi bintang, jika satu kabel komputer putus, maka … || hanya komputer itu yang terputus || semua komputer terputus || switch meledak || data semua murid hilang || Setiap komputer memiliki kabel sendiri ke switch.
+quiz: Berkas 10 megabyte sama dengan … || 80 megabit || 10 megabit || 18 megabit || 100 megabit || 1 byte = 8 bit.
+quiz: Waktu mengirim 80 megabit dengan kecepatan 20 megabit per detik adalah … || 4 detik || 1.600 detik || 60 detik || 100 detik || 80/20.
+quiz: Data dipecah menjadi paket agar … || dapat melewati jalan berbeda dan mudah dikirim ulang jika hilang || ukurannya bertambah besar || tidak memerlukan alamat || dapat dibaca semua orang || Hanya paket yang hilang dikirim lagi.
+quiz: Langkah pertama ketika satu komputer tidak tersambung adalah … || memeriksa kabel atau Wi-Fi-nya || mengganti penyedia internet || membeli komputer baru || menghapus semua berkas || Mulai dari yang paling dekat dan murah.
+task: Gambar jaringan di rumahmu dari ponsel sampai penyedia internet. Beri nama setiap alat dan tugasnya.
+disc: Topologi mesh paling tahan gangguan, tetapi mahal. Tempat apa yang layak memakainya?
+pem: Satu kabel putus membuat satu kelas kehilangan internet. Bagaimana susunan jaringan agar hal itu tidak terulang? || Beberapa komputer terhubung ke satu pusat || sky(#e6f3ff,#ffffff) + ground(182,#cbd9ea) + txt(200,125,"📡",44) + txt(70,165,"💻",44) + txt(330,165,"💻",44) + txt(135,195,"🖥️",40) + txt(265,195,"🖥️",40) + txt(200,40,"satu putus, siapa ikut putus?",19,#14306e) + txt(200,72,"bus · bintang · mesh",15,#1d4ed8) + txt(200,224,"paket · alamat · protokol",13,#14306e)
+lead: Setiap pesan yang kamu kirim adalah ribuan potongan kecil yang menempuh perjalanan sendiri.
+sec: Model jaringan || Bus memakai satu kabel utama, bintang memakai satu pusat, cincin melingkar, dan mesh saling menghubungkan perangkat. || mesh penuh: n(n − 1)/2 sambungan
+sec: Perjalanan paket || Data dipecah, diberi alamat, diteruskan router, lalu disusun kembali. || pecah → alamat → kirim → susun
+sec: Alamat dan nama || DHCP membagikan alamat IP secara otomatis. DNS menerjemahkan nama situs menjadi alamat IP. || nama situs → alamat IP
+sec: Menelusuri gangguan || Periksa dari perangkat, sambungan, alamat IP, router, sampai penyedia. || dekat dahulu, jauh kemudian
+sec: Komputasi awan || Berkas dan aplikasi disimpan di pusat data milik penyedia, lalu dibuka lewat internet. || simpan jauh, buka di mana saja
+lkpd: Detektif Jaringan || 80 menit || Selidiki lima gangguan jaringan di laboratorium. Tulis gejala, dugaan, cara memeriksa, dan hasilnya. ;; Tabel penelusuran: || Menelusuri gangguan || Gejala;Dugaan penyebab;Cara memeriksa;Tindakan / Satu komputer tidak tersambung;…;…;… / Semua komputer tidak tersambung;…;…;… / Wi-Fi tersambung, situs tidak terbuka;…;…;… / Internet sangat lambat;…;…;…
+proj: Denah Jaringan Sekolah || Kelompok (3–4 orang) || Bagaimana susunan jaringan yang sesuai untuk sekolah kita? || Denah jaringan sekolah dengan usul perbaikan dan perkiraan jumlah alat. || Amati letak router, switch, dan titik Wi-Fi. ;; Ukur kekuatan sinyal di sepuluh tempat. ;; Gambar denahnya. ;; Tandai tempat yang lemah. ;; Usulkan perbaikan kepada operator sekolah. || “Sinyal yang adil, belajar yang lancar.”
+game: Duel Paket Data || 🌐 || duel || Adu cepat mengenali topologi, alat, dan hitungan kecepatan. || Topologi ;; Alat dan alamat ;; Menghitung kecepatan
+g1: Semua komputer menempel pada satu kabel utama disebut topologi … || bus || bintang || mesh
+g1: Semua komputer terhubung ke switch disebut topologi … || bintang || bus || cincin
+g1: Setiap perangkat saling terhubung disebut topologi … || mesh || bus || bintang
+g1: Data berputar melewati setiap komputer secara bergiliran pada topologi … || cincin || bintang || mesh
+g1: Mesh penuh dengan 5 perangkat memerlukan … sambungan. || 10 || 5 || 25
+g2: Alat yang menghubungkan jaringan sekolah dengan internet adalah … || router || papan ketik || proyektor
+g2: Layanan yang menerjemahkan nama situs adalah … || DNS || DHCP || USB
+g2: Layanan yang membagikan alamat IP adalah … || DHCP || DNS || HDMI
+g2: Perintah untuk memeriksa apakah alamat menjawab adalah … || ping || print || paste
+g2: Aturan bersama dalam pengiriman data disebut … || protokol || topologi || folder
+g3: 1 byte = … bit || 8 || 10 || 2
+g3: 25 megabyte = … megabit || 200 || 25 || 33
+g3: 100 megabit dengan 50 megabit per detik selesai dalam … || 2 detik || 50 detik || 150 detik
+g3: Berkas 30 megabyte pada 24 megabit per detik selesai dalam … || 10 detik || 1,25 detik || 54 detik
+g3: Kecepatan internet biasanya ditulis dalam … per detik. || megabit || megameter || megapiksel
+info: Jaringan || 🔗:Topologi:susunan ;; 📦:Paket:potongan data ;; 🏷️:Alamat IP:tujuan ;; 🔧:Telusuri:dari yang dekat || Pecah, kirim, susun
+flow: Menelusuri Gangguan || io:Input: komputer tidak tersambung ;; p:Periksa kabel atau Wi-Fi ;; p:Periksa alamat IP dan ping router ;; d:Apakah router menjawab?|Perbaiki sambungan di dalam sekolah ;; p:Periksa sambungan ke penyedia internet ;; io:Output: penyebab dan tindakan
+## 6
+meta: sem=1 | el=1 | emoji=🛠️ | model=PjBL | mode=project | tp=F.1.6
+title: Proyek Aplikasi Sekolahku
+desc: Mengembangkan program sederhana yang menyelesaikan satu masalah sekolah dan mengujinya bersama pengguna.
+tt: Proyek – buku perpustakaan yang tidak kembali
+mt: Delapan Belas Buku yang Hilang
+text: Setiap semester perpustakaan contoh kehilangan sekitar 18 buku. Catatannya ada di buku besar, tetapi tidak ada yang mengingatkan peminjam. Kelas XI menawarkan diri membuat aplikasinya.¶Mereka menulis kebutuhan sebagai [[cerita pengguna]]: “Sebagai petugas, saya ingin melihat daftar buku yang terlambat agar dapat mengingatkan peminjamnya.” Kalimat ini memuat siapa, apa, dan mengapa.¶Program dibagi menjadi bagian kecil yang disebut [[modul]]: mencatat pinjaman, menghitung keterlambatan, dan menampilkan daftar. Setiap modul diuji sendiri sebelum digabung. Aturannya jelas: lama pinjam 7 hari, dan keterlambatan dihitung dari selisih tanggal.¶Tim menyiapkan [[kasus uji]]. Pinjam tanggal 1 dan kembali tanggal 8 berarti tidak terlambat. Kembali tanggal 11 berarti terlambat 3 hari. Tanggal kembali sebelum tanggal pinjam harus ditolak. Pada percobaan pertama, kasus ketiga lolos dan harus diperbaiki.¶Setelah satu semester, buku yang tidak kembali turun dari 18 menjadi 4. Pada proyek ini kelompokmu memilih masalah lain di sekolah, lalu membuat, menguji, dan menyempurnakan programnya.
+focus: Cerita pengguna = kalimat singkat yang memuat siapa penggunanya, keinginannya, dan alasannya ;; Modul = bagian program yang mengerjakan satu tugas dan dapat diuji sendiri ;; Kasus uji = masukan dan hasil yang diharapkan untuk memeriksa program
+fex: “Sebagai petugas, saya ingin melihat buku yang terlambat” ;; Modul hitung keterlambatan ;; Kembali tanggal 11 menghasilkan 3 hari
+quiz: Buku yang hilang berkurang dari 18 menjadi 4, yaitu turun sekitar … || 78% || 22% || 14% || 4% || 14/18.
+quiz: Buku dipinjam tanggal 3 dengan lama pinjam 7 hari dan kembali tanggal 15. Keterlambatannya … || 5 hari || 12 hari || 7 hari || 2 hari || Batasnya tanggal 10.
+quiz: Program dibagi menjadi modul agar … || setiap bagian mudah dibuat dan diuji || ukurannya selalu besar || tidak perlu diuji || hanya satu orang yang bekerja || Kesalahan lebih mudah ditemukan.
+quiz: Kasus uji tanggal kembali sebelum tanggal pinjam bertujuan … || memastikan masukan yang keliru ditolak || menambah denda || menghapus buku || mempercepat internet || Program harus menghadapi masukan salah.
+quiz: Bagian yang tidak ada pada contoh cerita pengguna adalah … || harga komputer || siapa || keinginannya || alasannya || Cerita memuat siapa, apa, dan mengapa.
+task: Tulis tiga cerita pengguna untuk masalah di kelasmu dari sudut pandang yang berbeda.
+disc: Aplikasi menampilkan nama peminjam yang terlambat di layar umum. Apakah itu adil? Bagaimana jalan tengahnya?
+pem: Delapan belas buku hilang setiap semester. Program sederhana apa yang dapat membantu petugas? || Rak buku dengan petugas dan layar || sky(#eef6ff,#ffffff) + ground(176,#d7cdb8) + book(60,172,.5) + book(125,172,.5) + person(200,197,.9,#0f766e) + txt(310,165,"🖥️",60) + txt(200,40,"ke mana 18 buku itu?",20,#14306e) + txt(92,110,"18 → 4 buku",17,#b91c1c) + txt(200,221,"cerita · modul · uji · perbaiki",13,#7c2d12)
+lead: Program terbaik di kelas ini adalah program yang benar-benar dipakai.
+sec: Menentukan kebutuhan || Pilih satu masalah, tulis cerita pengguna, dan tentukan batas pekerjaan. || siapa + apa + mengapa
+sec: Membagi modul || Setiap anggota mengerjakan satu modul dengan masukan dan keluaran yang jelas. || masukan → proses → keluaran
+sec: Menguji || Siapkan kasus biasa, kasus batas, dan kasus keliru. || hari ke-7, hari ke-8, tanggal terbalik
+sec: Meluncurkan || Minta tiga pengguna mencoba, catat kesulitannya, lalu sempurnakan. || versi 1 → masukan → versi 2
+lkpd: Lembar Proyek Aplikasi || 80 menit dan pengerjaan 3 minggu || Susun rencana aplikasi kelompokmu. Lengkapi cerita pengguna, modul, dan kasus uji sebelum menulis program. ;; Tabel rencana: || Rencana aplikasi || Bagian;Isi;Penanggung jawab / Masalah dan pengguna;…;… / Tiga cerita pengguna;…;… / Daftar modul;…;… / Kasus uji biasa;…;… / Kasus uji batas;…;… / Kasus uji keliru;…;… / Ukuran keberhasilan;…;…
+proj: Aplikasi Sekolahku || Kelompok (4–5 orang) || Program apa yang dapat menyelesaikan satu masalah nyata di sekolah kita? || Program atau aplikasi tanpa kode, laporan pengujian, dan peragaan bersama pengguna. || Pilih masalah dan wawancarai pengguna. ;; Tulis cerita pengguna dan bagi modulnya. ;; Buat dan uji setiap modul. ;; Gabungkan lalu coba bersama tiga pengguna. ;; Sempurnakan dan presentasikan. || “Dipakai lebih penting daripada dipuji.”
+game: Kabur dari Bug || 🛠️ || escape || Perbaiki program dengan kasus uji yang tepat untuk membuka pintu. || Cerita pengguna ;; Modul dan hitungan ;; Pengujian
+g1: “Sebagai murid, saya ingin …” adalah awal dari … || cerita pengguna || kasus uji || laporan keuangan
+g1: Bagian “agar dapat …” pada cerita pengguna menjelaskan … || alasannya || warnanya || harganya
+g1: Cerita pengguna sebaiknya ditulis dari sudut pandang … || orang yang memakai || pembuat kode || pemilik toko komputer
+g1: Fitur yang tidak menjawab cerita pengguna sebaiknya … || ditunda || didahulukan || disembunyikan
+g1: Kebutuhan pengguna ditemukan lewat … || wawancara dan pengamatan || tebakan || lomba
+g2: Lama pinjam 7 hari, kembali hari ke-9, terlambat … || 2 hari || 9 hari || 7 hari
+g2: Modul yang baik mengerjakan … || satu tugas yang jelas || semua tugas || tidak ada tugas
+g2: Denda Rp500 per hari untuk 4 hari terlambat adalah … || Rp2.000 || Rp504 || Rp4.500
+g2: Keluaran modul daftar terlambat adalah … || nama buku dan lama terlambat || warna rak || suhu ruangan
+g2: Masukan modul hitung terlambat adalah … || dua tanggal || dua foto || dua suara
+g3: Kembali tepat pada hari ke-7 termasuk kasus … || batas || keliru || kosong
+g3: Tanggal diisi huruf termasuk kasus … || keliru || biasa || batas
+g3: Hasil uji berbeda dari harapan berarti ada … || bug || hadiah || jaringan
+g3: Setelah bug diperbaiki, tim harus … || menguji lagi || langsung berhenti || menghapus catatan
+g3: Penguji yang paling berguna adalah … || calon pengguna || orang yang tidak peduli || patung
+info: Aplikasi Sekolahku || 🗣️:Cerita:siapa, apa, mengapa ;; 🧩:Modul:satu tugas ;; 🧪:Uji:biasa, batas, keliru ;; 🔁:Perbaiki:versi baru || Dipakai, bukan dipajang
+flow: Mengembangkan Aplikasi || io:Input: masalah sekolah ;; p:Tulis cerita pengguna dan bagi modul ;; p:Buat lalu uji setiap modul ;; d:Apakah semua kasus uji berhasil?|Perbaiki modul yang gagal ;; p:Coba bersama tiga pengguna ;; io:Output: aplikasi dan laporan uji

@@ -1,0 +1,84 @@
+## 1
+C Membuat Poster Kelas | Empat langkah membuat poster ditulis oleh murid dalam urutan yang tertukar seperti pada tabel berikut. Guru meminta urutannya dibetulkan agar pekerjaan tidak diulang dari awal. | Kode;Langkah / A;mencetak poster / B;bertanya siapa yang akan membacanya / C;memeriksa ejaan / D;membuat rancangan
+P Langkah pertama yang tepat adalah … || B || A || C || D || Kenali pembacanya lebih dahulu.
+K Pernyataan yang benar adalah … || *Memeriksa ejaan dilakukan sebelum mencetak || *Rancangan dibuat sebelum mencetak || *Bertanya membantu menentukan isinya || Poster dicetak paling awal || Pemeriksaan tidak diperlukan || Urutannya B, D, C, A.
+C Permainan yang Membingungkan | Lima teman mencoba permainan buatan Lia. Catatan percobaannya ditulis pada tabel berikut. Lia ingin memperbaikinya sebelum dimainkan saat acara kelas minggu depan. | Hal yang dicatat;Jumlah teman / Tidak menemukan tombol mulai;4 / Menyukai gambarnya;5 / Permainan berhenti sendiri;2
+P Masalah yang dialami paling banyak teman adalah … || tombol mulai tidak ditemukan || gambarnya || permainan berhenti || tidak ada || Dialami 4 teman.
+G Tentukan Benar atau Salah. || Catatan percobaan membantu memperbaiki permainan =B ;; Karena gambarnya disukai, permainan tidak perlu diperbaiki =S || Masih ada dua masalah.
+## 2
+C Memilih Jalan Pulang | Dimas memiliki tiga jalan pulang dengan waktu tempuh seperti pada tabel berikut (data contoh). Ia belum pernah membandingkannya dan selalu memilih jalan yang pertama kali diajarkan. | Jalan;Waktu (menit) / Pantai;18 / Pasar;25 / Kampung;14
+P Jalan tercepat adalah … || Kampung || Pantai || Pasar || semuanya sama || 14 menit.
+K Pernyataan yang benar adalah … || *Dimas harus membandingkan semuanya untuk mengetahui yang tercepat || *Selisih jalan terlama dan tercepat 11 menit || *Jalan pertama belum tentu terbaik || Jalan Pasar tercepat || Semua jalan sama lamanya || 25 − 14 = 11.
+C Uang Kembalian | Kasir memiliki pecahan 1.000, 500, dan 100 rupiah. Ia memberi kembalian Rp1.700 dengan mengambil pecahan terbesar lebih dahulu. Langkahnya ditulis pada tabel berikut. | Langkah;Diambil;Sisa / 1;1.000;700 / 2;500;200 / 3;100;100 / 4;100;0
+P Jumlah keping yang diberikan adalah … || 4 || 3 || 17 || 2 || Satu, satu, dan dua keping.
+G Tentukan Benar atau Salah. || Kasir mengambil pecahan terbesar yang masih cukup =B ;; Kasir harus memberi 17 keping seratus rupiah =S || Dengan pecahan besar cukup 4 keping.
+## 3
+C Boneka di Dalam Boneka | Nenek memiliki boneka kayu bersusun. Membuka satu boneka memperlihatkan boneka yang lebih kecil, sampai boneka terkecil tidak dapat dibuka lagi. Ukurannya ditulis pada tabel berikut. | Boneka;Tinggi (cm);Dapat dibuka / Pertama;16;ya / Kedua;8;ya / Ketiga;4;ya / Keempat;2;tidak
+P Boneka yang menghentikan kegiatan membuka adalah … || keempat || pertama || kedua || ketiga || Tidak dapat dibuka lagi.
+K Pernyataan yang benar adalah … || *Setiap boneka setengah tinggi boneka sebelumnya || *Cara membukanya selalu sama || *Ada akhir yang jelas || Boneka makin besar || Kegiatannya tidak pernah selesai || Mirip cara kerja rekursi.
+C Mengulang dengan Hitungan | Pelatih meminta murid melompat 5 kali sambil menghitung. Catatan hitungan dan sisa lompatannya ditulis pada tabel berikut. Murid memikirkan kapan ia harus berhenti. | Lompatan ke-;Sisa / 1;4 / 2;3 / 3;2 / 4;1 / 5;0
+P Murid berhenti ketika sisanya … || 0 || 1 || 4 || 5 || Sudah melompat 5 kali.
+G Tentukan Benar atau Salah. || Perulangan memerlukan syarat berhenti =B ;; Pada lompatan ke-2 sisanya 2 =S || Sisanya 3.
+## 4
+C Belanja dengan Batas | Sari memiliki uang Rp20.000. Ia ingin membeli beberapa barang pada tabel berikut dan mendapat manfaat sebanyak mungkin. Uangnya tidak boleh kurang. Ia tidak boleh berutang. | Barang;Harga (Rp);Manfaat (skor) / Buku catatan;8.000;6 / Pulpen;5.000;5 / Kue;7.000;3 / Stabilo;12.000;7
+P Gabungan yang tepat menghabiskan Rp20.000 dengan skor 14 adalah … || buku catatan, pulpen, dan kue || stabilo dan buku catatan || stabilo dan kue || pulpen dan kue || 8 + 5 + 7 ribu, skor 6 + 5 + 3.
+K Pernyataan yang benar adalah … || *Uang membatasi pilihan || *Stabilo dan buku catatan berskor 13 || *Barang termahal belum tentu menghasilkan skor terbaik || Semua barang dapat dibeli || Pulpen paling mahal || Jumlah semua harga Rp32.000.
+C Mencatat agar Tidak Mengulang | Tono menghitung 25 × 16 tiga kali karena tidak mencatat hasilnya, sedangkan Tini mencatatnya. Waktu mereka ditulis pada tabel berikut. Guru bertanya tentang kebiasaan yang lebih baik. | Murid;Berapa kali menghitung;Waktu (detik) / Tono;3;90 / Tini;1;32
+P Hasil 25 × 16 adalah … || 400 || 41 || 300 || 4.000 || 25 × 16.
+G Tentukan Benar atau Salah. || Mencatat hasil menghemat waktu =B ;; Tono lebih cepat daripada Tini =S || Tono memerlukan 90 detik.
+## 5
+C Surat dalam Beberapa Amplop | Kakak mengirim gambar besar yang dipotong menjadi empat bagian dalam empat amplop. Nomor dan kedatangannya ditulis pada tabel berikut. Adik harus menyusunnya kembali. | Amplop;Tiba / 1;Senin / 3;Senin / 4;Selasa / 2;belum tiba
+P Amplop yang harus dikirim ulang adalah … || 2 || 1 || 3 || 4 || Belum tiba.
+K Pernyataan yang benar adalah … || *Nomor membantu menyusun gambar || *Amplop dapat tiba tidak berurutan || *Hanya bagian yang hilang dikirim ulang || Semua amplop harus dikirim ulang || Alamat tidak diperlukan || Mirip cara data dikirim lewat internet.
+C Wi-Fi di Tiga Tempat | Murid mengukur kecepatan internet di tiga tempat dan menulisnya pada tabel berikut (data contoh). Ia ingin mengikuti rapat daring yang memerlukan paling sedikit 5 megabit per detik. | Tempat;Kecepatan (megabit per detik) / Kelas;3 / Perpustakaan;18 / Kantin;6
+P Tempat yang paling sesuai adalah … || perpustakaan || kelas || kantin || tidak ada || Kecepatannya tertinggi.
+G Tentukan Benar atau Salah. || Kantin masih memenuhi syarat rapat =B ;; Kelas memenuhi syarat rapat =S || Kelas hanya 3 megabit per detik.
+## 6
+C Buku yang Terlambat | Lama pinjam di perpustakaan contoh adalah 7 hari. Petugas menulis lama pinjam empat buku pada tabel berikut dan menandai yang terlambat. Hari kembali tepat pada batas belum dianggap terlambat. | Buku;Lama dipinjam (hari) / A;5 / B;7 / C;10 / D;8
+P Berapa buku yang terlambat? || 2 || 1 || 3 || 4 || C dan D melebihi 7 hari.
+K Pernyataan yang benar adalah … || *Buku C terlambat 3 hari || *Buku B tidak terlambat || *Aturan yang jelas memudahkan pemeriksaan || Buku A terlambat || Semua buku terlambat || Batasnya 7 hari.
+C Mencoba Mesin Hitung | Murid menguji program penjumlahan buatannya dengan empat percobaan. Hasilnya ditulis pada tabel berikut. Satu hasil berbeda dari yang seharusnya sehingga program harus diperiksa. | Masukan;Hasil program / 2 dan 3;5 / 10 dan 5;15 / 7 dan 0;0 / 20 dan 30;50
+P Percobaan yang hasilnya keliru adalah … || 7 dan 0 || 2 dan 3 || 10 dan 5 || 20 dan 30 || Seharusnya 7.
+G Tentukan Benar atau Salah. || Menguji dengan angka nol berguna untuk menemukan kesalahan =B ;; Satu percobaan sudah cukup untuk memastikan program benar =S || Kesalahannya baru terlihat pada percobaan ketiga.
+## 7
+C Mencari di Internet | Murid mencari informasi tentang benteng di Ternate dengan tiga cara. Jumlah hasil yang muncul ditulis pada tabel berikut (data contoh). Ia ingin hasil yang paling sesuai. | Kata yang diketik;Jumlah hasil / benteng;8.000.000 / benteng Ternate;240.000 / sejarah Benteng Tolukko Ternate;12.000
+P Kata kunci yang paling tepat adalah … || sejarah Benteng Tolukko Ternate || benteng || benteng Ternate || semuanya sama || Paling rinci.
+K Pernyataan yang benar adalah … || *Kata yang rinci mempersempit hasil || *Hasil terbanyak belum tentu paling berguna || *Hasil pencarian tetap harus dipilih || Satu kata selalu paling baik || Semua hasil pasti benar || Hasilnya turun ketika kata kunci dirinci.
+C Dua Tulisan tentang Obat | Ibu membaca dua tulisan tentang obat batuk. Keterangan keduanya ditulis pada tabel berikut. Murid diminta membantu memilih yang lebih dapat dipercaya. Kesehatan keluarga dipertaruhkan. | Keterangan;Tulisan 1;Tulisan 2 / Penulis;dokter, nama jelas;tidak ada / Tanggal;2026;tidak ada / Tujuan;informasi;menjual produk
+P Tulisan yang lebih dapat dipercaya adalah … || tulisan 1 || tulisan 2 || keduanya sama || tidak ada bedanya || Penulis, tanggal, dan tujuannya jelas.
+G Tentukan Benar atau Salah. || Penulis dan tanggal perlu diperiksa =B ;; Tulisan yang menjual produk selalu benar =S || Ada kepentingan di baliknya.
+## 8
+C Pesan di Grup | Tiga pesan masuk ke grup keluarga pada pagi hari. Cirinya ditulis pada tabel berikut. Murid diminta menandai pesan yang paling perlu diperiksa sebelum diteruskan. | Pesan;Ciri / Jadwal posyandu;ada nama kader dan nomor telepon / Obat ajaib;“sebarkan ke 10 orang!”, tanpa sumber / Foto kue ulang tahun;dikirim bibi
+P Pesan yang paling mencurigakan adalah … || obat ajaib || jadwal posyandu || foto kue || semuanya || Tanpa sumber dan memaksa menyebarkan.
+K Tindakan yang tepat adalah … || *mencari sumbernya || *tidak langsung meneruskan || *bertanya kepada tenaga kesehatan || mengirim ke 10 orang || membeli obatnya segera || Periksa sebelum membagikan.
+C Foto dan Tanggalnya | Murid menemukan foto yang sama di tiga tempat dengan tanggal berbeda seperti pada tabel berikut. Pesan yang diterimanya menyebut foto itu diambil hari ini. | Tempat;Tanggal muncul / Berita kota lain;2019 / Blog;2022 / Pesan grup;hari ini
+P Foto itu paling awal muncul pada tahun … || 2019 || 2022 || hari ini || tidak diketahui || Lihat berita kota lain.
+G Tentukan Benar atau Salah. || Keterangan “hari ini” keliru =B ;; Foto itu pasti diambil di kota kita =S || Foto sudah ada sejak 2019 di kota lain.
+## 9
+C Empat Kata Sandi | Murid menilai empat contoh kata sandi menurut panjang dan mudah tidaknya ditebak pada tabel berikut. Contoh ini tidak boleh dipakai untuk akun sungguhan. | Contoh;Panjang;Mudah ditebak / 123456;6;ya / ternate;7;ya / Budi2009;8;ya / kapal-hujan-pala-tujuh;22;tidak
+P Contoh yang paling kuat adalah … || kapal-hujan-pala-tujuh || 123456 || ternate || Budi2009 || Panjang dan sulit ditebak.
+K Kebiasaan yang aman adalah … || *memakai kata sandi berbeda di setiap akun || *tidak memberitahukan kode kepada orang lain || *memilih kata sandi panjang || memakai nama sendiri || menulisnya di papan tulis || Kata sandi melindungi akun.
+C Permintaan Lewat Telepon | Seseorang menelepon dan mengaku petugas. Ucapannya dicatat pada tabel berikut. Murid diminta menemukan tanda bahaya dan menentukan jawaban yang tepat. Telepon itu masih tersambung. | Ucapan;Tanda / “Akun Anda akan ditutup sekarang”;menakut-nakuti / “Sebutkan kode yang masuk”;meminta rahasia / “Jangan beri tahu siapa pun”;melarang bertanya
+P Ucapan yang meminta rahasia adalah … || “Sebutkan kode yang masuk” || “Akun Anda akan ditutup sekarang” || “Jangan beri tahu siapa pun” || tidak ada || Kode tidak boleh diberikan.
+G Tentukan Benar atau Salah. || Telepon sebaiknya ditutup lalu nomor resminya dihubungi =B ;; Kode boleh diberikan jika penelepon sopan =S || Petugas asli tidak meminta kode.
+## 10
+C Komputer untuk Siapa | Tiga orang memerlukan komputer untuk pekerjaan yang berbeda seperti pada tabel berikut. Murid mencocokkan kebutuhan dengan kemampuan komputernya. Uang keluarga terbatas. | Orang;Pekerjaan / Paman;mengetik surat / Kakak;menyunting video / Ibu;mencatat penjualan
+P Orang yang paling memerlukan komputer berkemampuan tinggi adalah … || kakak || paman || ibu || semuanya sama || Menyunting video memerlukan banyak kemampuan.
+K Pernyataan yang benar adalah … || *Kebutuhan setiap orang berbeda || *Paman cukup memakai komputer sederhana || *Harga termahal belum tentu paling sesuai || Semua orang memerlukan komputer gim || Ibu tidak memerlukan catatan || Tentukan pekerjaannya dahulu.
+C Data yang Hilang | Listrik padam ketika tiga murid sedang mengetik laporan. Keadaan pekerjaan mereka ditulis pada tabel berikut. Guru mengajak mereka membahas kebiasaan menyimpan. | Murid;Terakhir menyimpan;Halaman yang hilang / Ana;2 menit lalu;0 / Beni;1 jam lalu;4 / Cici;belum pernah;7
+P Murid yang paling banyak kehilangan pekerjaan adalah … || Cici || Ana || Beni || semuanya sama || Belum pernah menyimpan.
+G Tentukan Benar atau Salah. || Menyimpan secara berkala melindungi pekerjaan =B ;; Listrik padam tidak pernah memengaruhi komputer =S || Pekerjaan yang belum disimpan hilang.
+## 11
+C Rata-Rata Pengunjung | Perpustakaan mencatat jumlah pengunjung selama empat hari pada tabel berikut. Petugas ingin menyiapkan kursi yang cukup untuk hari kelima. Kursi yang tersedia sekarang hanya 25. | Hari;Pengunjung / Senin;30 / Selasa;34 / Rabu;28 / Kamis;36
+P Rata-rata pengunjung setiap hari adalah … || 32 || 128 || 30 || 36 || 128/4.
+K Pernyataan yang benar adalah … || *Jumlah kursi 40 cukup untuk hari tersibuk || *Hari tersibuk adalah Kamis || *Data lama membantu membuat perkiraan || Pengunjung selalu sama || Hari Rabu paling ramai || Hari Rabu paling sepi.
+C Hujan dan Payung | Toko mencatat penjualan payung dan hari hujan setiap bulan pada tabel berikut (data contoh). Pemilik toko ingin menambah persediaan pada waktu yang tepat. | Bulan;Hari hujan;Payung terjual / Maret;8;12 / April;15;25 / Mei;21;38
+P Ketika hari hujan bertambah, penjualan payung … || naik || turun || tetap || tidak tercatat || Dari 12 menjadi 38.
+G Tentukan Benar atau Salah. || Persediaan payung perlu ditambah menjelang musim hujan =B ;; Menjual payung menyebabkan hujan =S || Hujan yang memengaruhi penjualan.
+## 12
+C Mengapa Mereka Terlambat | Ketua kelas mencatat alasan keterlambatan selama sebulan pada tabel berikut tanpa menulis nama. Ia ingin mengusulkan jalan keluar yang menjawab alasan terbanyak. | Alasan;Jumlah / Angkot jarang;14 / Bangun kesiangan;5 / Menjaga adik;3
+P Usul yang menjawab alasan terbanyak adalah … || membicarakan jadwal angkot || membagikan jam weker || menambah hukuman || melarang membawa adik || Angkot jarang disebut 14 kali.
+K Pernyataan yang benar adalah … || *Nama tidak ditulis untuk melindungi teman || *Jumlah catatannya 22 || *Data membantu memilih usul || Semua murid malas || Alasan tidak penting || 14 + 5 + 3.
+C Memilih Cara Menyampaikan | Tim memiliki satu pesan tentang menghemat air dan tiga kelompok pembaca seperti pada tabel berikut. Setiap kelompok memerlukan media yang berbeda. Waktunya satu minggu. | Kelompok;Kebiasaan / Murid kelas X;membuka video pendek / Orang tua;membaca pesan grup / Tamu sekolah;melihat dinding lobi
+P Media yang sesuai untuk tamu sekolah adalah … || poster di lobi || video pendek || pesan grup || surel || Mereka melihat dinding lobi.
+G Tentukan Benar atau Salah. || Media dipilih sesuai pembacanya =B ;; Satu media cocok untuk semua orang =S || Kebiasaan setiap kelompok berbeda.
