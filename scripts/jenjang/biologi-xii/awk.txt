@@ -1,0 +1,84 @@
+## 1
+C Kancing dalam Kantong | Sebuah kantong berisi kancing hitam dan putih dengan jumlah sama. Murid mengambil satu kancing, mencatat warnanya, lalu mengembalikannya. Hasil empat kelompok ditulis pada tabel berikut. Kegiatan ini mengingatkan kembali konsep peluang. | Kelompok;Pengambilan;Hitam / A;20;9 / B;20;12 / C;20;10 / D;20;9
+P Peluang mengambil kancing hitam adalah … || 1/2 || 1/4 || 9/20 pasti || 1 || Jumlah kedua warna sama.
+K Pernyataan mana yang sesuai dengan data? || *Jumlah hitam seluruhnya 40 dari 80 || *Hasil setiap kelompok dapat berbeda || *Makin banyak pengambilan, hasil makin mendekati peluang || Kelompok B pasti curang || Hasil harus selalu 10 || 9 + 12 + 10 + 9 = 40.
+C Rambut Keluarga Nanda | Nanda mencatat bentuk rambut dalam keluarganya pada tabel berikut. Di Kelas XI ia sudah belajar bahwa sifat dibawa oleh gen. Ia ingin tahu mengapa rambutnya berbeda dari ayah dan ibunya. | Anggota;Rambut / Ayah;ikal / Ibu;ikal / Nanda;lurus / Adik;ikal
+P Nanda berambut lurus karena … || menerima gen rambut lurus dari ayah dan ibunya || sering menyisir rambut || kekurangan vitamin || bukan makhluk hidup || Gen itu tersembunyi pada kedua orang tuanya.
+G Tentukan Benar atau Salah. || Setiap anak menerima setengah gen dari ayah =B ;; Semua saudara kandung memiliki gen yang sama persis =S || Pembagian gen pada setiap gamet berbeda.
+## 2
+C Mencampur Cat dan Menyusun Kartu | Guru memberi dua permainan. Pada permainan pertama cat merah dicampur putih. Pada permainan kedua kartu merah dan putih dikocok lalu dipisahkan lagi. Hasilnya ditulis pada tabel berikut. | Permainan;Setelah digabung;Dapat dipisah lagi / Cat;merah muda;tidak / Kartu;campuran dua warna;ya
+P Gen diwariskan seperti kartu karena … || tetap utuh dan dapat muncul kembali || melebur selamanya || berwarna merah || terbuat dari kertas || Sifat yang tersembunyi dapat muncul pada cucu.
+K Pernyataan mana yang tepat? || *Bunga merah muda dapat memiliki keturunan merah || *Gen merah dan putih tidak melebur || *Kartu yang tertutup masih ada || Cat dapat dipisah lagi dengan mudah || Gen hilang setelah bercampur || Alel berpisah saat gamet dibentuk.
+C Menjumlahkan Pecahan Enam Belas | Untuk bersiap mempelajari dua sifat, murid menjumlahkan bagian dari 16 kotak. Pembagiannya ditulis pada tabel berikut. Setiap kotak mewakili satu kemungkinan keturunan. | Kelompok;Banyak kotak / P;9 / Q;3 / R;3 / S;1
+P Jika kelompok Q, R, dan S tampak sama, perbandingannya menjadi … || 9 : 7 || 12 : 4 || 9 : 3 || 15 : 1 || 3 + 3 + 1 = 7.
+G Tentukan Benar atau Salah. || Jumlah semua kotak adalah 16 =B ;; Kelompok S adalah kelompok terbesar =S || Kelompok S hanya satu kotak.
+## 3
+C Kartu Donor Darah | Empat warga menunjukkan kartu donor darahnya. Datanya ditulis pada tabel berikut. Murid mengingat kembali golongan darah yang dipelajari pada sistem peredaran darah di Kelas XI. | Warga;Golongan;Antigen pada sel darah / Ali;A;A / Beti;B;B / Candra;AB;A dan B / Dewi;O;tidak ada
+P Warga yang sel darahnya tidak memiliki antigen A maupun B adalah … || Dewi || Ali || Beti || Candra || Golongan darahnya O.
+K Pernyataan mana yang benar? || *Golongan darah diwariskan || *Candra memiliki dua antigen || *Golongan darah tidak berubah karena makanan || Golongan darah menentukan kecerdasan || Dewi memiliki dua antigen || Golongan darah ditentukan gen.
+C Kromosom Laki-Laki dan Perempuan | Jumlah kromosom sel tubuh manusia ditulis pada tabel berikut. Murid mengingat kembali bahan ini dari materi pembelahan sel sebelum mempelajari sifat yang terpaut kromosom kelamin. | Jenis;Autosom;Kromosom kelamin / Perempuan;44;XX / Laki-laki;44;XY
+P Jumlah seluruh kromosom sel tubuh laki-laki adalah … || 46 || 44 || 23 || 48 || 44 + 2.
+G Tentukan Benar atau Salah. || Sel telur selalu membawa kromosom X =B ;; Perempuan memiliki kromosom Y =S || Perempuan memiliki XX.
+## 4
+C Bagan Keluarga | Murid membuat bagan keluarga dan menuliskan hubungan anggotanya pada tabel berikut. Bagan seperti ini akan dipakai untuk menelusuri sifat yang diwariskan dari kakek dan nenek. | Nama;Hubungan / Hasan dan Minah;kakek dan nenek / Yusuf;anak Hasan dan Minah / Laila;istri Yusuf / Rafi;anak Yusuf dan Laila
+P Rafi menerima gen Hasan melalui … || Yusuf || Laila || udara || makanan || Yusuf adalah anak Hasan.
+K Pernyataan mana yang benar? || *Rafi adalah generasi ketiga || *Laila tidak menerima gen dari Minah || *Setengah gen Rafi berasal dari Laila || Rafi tidak memiliki gen kakeknya || Yusuf adalah kakek Rafi || Laila adalah menantu.
+C Penyakit Menular dan Keturunan | Petugas puskesmas mengelompokkan empat keadaan pada tabel berikut. Murid diminta membedakan penyakit yang ditularkan kuman dan yang diwariskan gen agar tidak salah bersikap. | Keadaan;Penyebab / Flu;virus / Talasemia;gen / Tuberkulosis;bakteri / Buta warna;gen
+P Keadaan yang tidak dapat menular melalui percakapan adalah … || talasemia || flu || tuberkulosis || flu dan tuberkulosis || Talasemia disebabkan gen.
+G Tentukan Benar atau Salah. || Berteman dengan penderita talasemia aman =B ;; Buta warna disebabkan bakteri =S || Buta warna diwariskan.
+## 5
+C Burung di Dua Pulau | Murid membandingkan paruh burung di dua pulau contoh. Makanan dan bentuk paruhnya ditulis pada tabel berikut. Mereka mengingat kembali adaptasi yang dipelajari di SMP dan Kelas X. | Pulau;Makanan utama;Bentuk paruh / 1;biji keras;tebal dan pendek / 2;madu bunga;panjang dan ramping
+P Paruh tebal sesuai untuk … || memecah biji || mengisap madu || menangkap plankton || menggali pasir || Paruh pendek dan tebal lebih kuat.
+K Pernyataan mana yang tepat? || *Bentuk tubuh berhubungan dengan makanan || *Lingkungan kedua pulau berbeda || *Paruh ramping cocok untuk bunga || Semua burung berparuh sama || Paruh tidak berguna || Struktur mendukung fungsi.
+C Hewan Barat dan Timur | Hewan asli tiga pulau besar di Indonesia ditulis pada tabel berikut. Murid memperhatikan perbedaan hewan di bagian barat dan timur sebelum mempelajari garis Wallace. | Pulau;Hewan khas / Sumatra;harimau, gajah / Sulawesi;anoa, tarsius / Halmahera;kuskus, bidadari halmahera
+P Hewan berkantong pada tabel adalah … || kuskus || harimau || anoa || gajah || Kuskus membawa anaknya dalam kantong.
+G Tentukan Benar atau Salah. || Kuskus ditemukan di Indonesia bagian timur =B ;; Gajah adalah hewan asli Halmahera =S || Gajah terdapat di Sumatra.
+## 6
+C Kupu-Kupu di Batang Pohon | Murid menempelkan 20 kertas kupu-kupu cokelat dan 20 putih pada batang pohon berwarna cokelat. Temannya mencari selama 30 detik. Yang ditemukan ditulis pada tabel berikut. | Warna;Ditempel;Ditemukan / Cokelat;20;6 / Putih;20;17
+P Kupu-kupu cokelat lebih sedikit ditemukan karena … || warnanya mirip batang || ukurannya lebih besar || dapat terbang || kertasnya lebih tebal || Warna itu menyamarkan.
+K Pernyataan mana yang sesuai dengan data? || *Tersisa 14 cokelat || *Tersisa 3 putih || *Warna memengaruhi peluang ditemukan || Semua putih selamat || Kedua warna ditemukan sama banyak || 20 − 6 = 14 dan 20 − 17 = 3.
+C Menghitung Persentase dan Akar | Untuk bersiap menghitung frekuensi gen, murid mengulang akar kuadrat dari bilangan desimal. Beberapa hasilnya ditulis pada tabel berikut dengan satu kotak yang belum diisi. | Bilangan;Akar kuadrat / 0,25;0,5 / 0,09;0,3 / 0,04;…
+P Akar kuadrat dari 0,04 adalah … || 0,2 || 0,02 || 0,4 || 0,16 || 0,2 × 0,2 = 0,04.
+G Tentukan Benar atau Salah. || Jika q = 0,3 dan p + q = 1 maka p = 0,7 =B ;; Akar dari 0,25 adalah 0,05 =S || Akarnya 0,5.
+## 7
+C Suhu Pasir Pantai | Relawan mengukur suhu pasir pada kedalaman 20 cm di tiga tempat. Hasilnya ditulis pada tabel berikut dalam derajat Celsius. Murid pernah mempelajari perubahan lingkungan di Kelas X. | Tempat;Suhu (°C) / Terbuka;34 / Di bawah pohon kelapa;29 / Diberi atap daun;30
+P Naungan pohon menurunkan suhu pasir sebesar … || 5 °C || 29 °C || 4 °C || 34 °C || 34 − 29.
+K Pernyataan mana yang benar? || *Pasir terbuka paling panas || *Atap daun menurunkan suhu 4 °C || *Pohon pantai berguna bagi hewan || Naungan menaikkan suhu || Ketiga tempat bersuhu sama || 34 − 30 = 4.
+C Gas di Udara | Kadar karbon dioksida udara pada beberapa tahun ditulis pada tabel berikut dalam bagian per sejuta (dibulatkan). Murid mengingat kembali penyebab perubahan iklim. | Tahun;CO₂ (ppm) / 1960;317 / 1990;354 / 2020;414
+P Kadar CO₂ dari tahun 1960 sampai 2020 naik sebesar … ppm. || 97 || 37 || 60 || 414 || 414 − 317.
+G Tentukan Benar atau Salah. || Pembakaran bahan bakar fosil menambah CO₂ =B ;; Kadar CO₂ menurun sejak 1960 =S || Kadarnya terus naik.
+## 8
+C Kacang Hijau di Gelas | Rani menanam kacang hijau dan mengukur tingginya setiap dua hari. Hasilnya ditulis pada tabel berikut dalam sentimeter. Ia menyiramnya setiap pagi dengan air yang sama banyak. | Hari;Tinggi (cm) / 2;1 / 4;5 / 6;12 / 8;20
+P Pertambahan tinggi dari hari ke-4 sampai hari ke-6 adalah … || 7 cm || 12 cm || 5 cm || 17 cm || 12 − 5.
+K Pernyataan mana yang benar? || *Kecambah makin tinggi setiap pengukuran || *Air membantu biji berkecambah || *Tinggi pada hari ke-8 adalah 20 cm || Tinggi tidak berubah || Kecambah tumbuh tanpa sel || Sel membelah dan memanjang.
+C Buah yang Diperam | Ibu menyimpan pisang mentah dengan dua cara. Waktu sampai matang ditulis pada tabel berikut. Murid diminta menebak apa yang mempercepat pematangan pada cara kedua. | Cara;Matang (hari) / Di atas meja;7 / Dalam karung bersama pisang matang;3
+P Pisang dalam karung lebih cepat matang karena … || gas dari buah matang terkumpul || karungnya dingin || kekurangan air || kehilangan biji || Buah matang mengeluarkan gas etilen.
+G Tentukan Benar atau Salah. || Buah matang dapat mempercepat buah lain =B ;; Karung memperlambat pematangan =S || Waktunya menjadi tiga hari.
+## 9
+C Berat Badan Dua Bayi | Berat badan dua bayi dicatat setiap tiga bulan di posyandu. Datanya ditulis pada tabel berikut dalam kilogram. Kader meminta murid membandingkan kenaikannya. | Umur (bulan);Bayi 1;Bayi 2 / 3;6,0;5,8 / 6;7,6;6,2 / 9;8,8;6,3
+P Kenaikan berat bayi 1 dari umur 3 sampai 9 bulan adalah … || 2,8 kg || 0,5 kg || 8,8 kg || 1,6 kg || 8,8 − 6,0.
+K Pernyataan mana yang benar? || *Kenaikan bayi 2 hanya 0,5 kg || *Bayi 2 perlu diperiksa petugas || *Menimbang teratur berguna || Bayi 2 tumbuh lebih cepat || Berat bayi tidak perlu dicatat || 6,3 − 5,8 = 0,5.
+C Daur Hidup Nyamuk | Murid memelihara jentik dalam wadah tertutup kain kasa dan mencatat perubahannya pada tabel berikut. Kegiatan ini diawasi guru dan jentik dibuang setelah pengamatan selesai. | Hari;Bentuk / 1;telur / 2;jentik / 7;kepompong / 9;nyamuk dewasa
+P Tahap yang hidup di air tetapi tidak makan adalah … || kepompong || nyamuk dewasa || telur di udara || jentik || Kepompong tidak makan sebelum menjadi dewasa.
+G Tentukan Benar atau Salah. || Bak air sebaiknya dikuras sebelum hari ke-9 =B ;; Nyamuk dewasa menetas langsung dari telur =S || Ada tahap jentik dan kepompong.
+## 10
+C Tape dan Insulin | Dua produk yang memakai makhluk hidup kecil dibandingkan pada tabel berikut. Murid mengingat kembali fermentasi dari Kelas XI dan menebak perbedaan kedua cara pembuatannya. | Produk;Makhluk hidup;Gen diubah / Tape;ragi;tidak / Insulin;bakteri;ya
+P Produk yang memakai bioteknologi modern adalah … || insulin || tape || keduanya tidak || ragi || Gen bakterinya diubah.
+K Pernyataan mana yang benar? || *Keduanya memakai mikroorganisme || *Tape dibuat dengan cara lama || *Bakteri dapat membawa gen manusia || Ragi adalah tumbuhan berbunga || Insulin dibuat dari singkong || Cara modern memindahkan gen.
+C Menggandakan Fotokopi | Sebuah mesin menggandakan semua lembar yang ada pada setiap putaran. Banyak lembarnya ditulis pada tabel berikut. Permainan ini mengantar cara menggandakan DNA. | Putaran;Banyak lembar / 0;1 / 1;2 / 2;4 / 3;…
+P Banyak lembar setelah putaran ke-3 adalah … || 8 || 6 || 5 || 16 || 4 × 2.
+G Tentukan Benar atau Salah. || Setelah 5 putaran terdapat 32 lembar =B ;; Setiap putaran menambah dua lembar =S || Setiap putaran melipatgandakan, bukan menambah dua.
+## 11
+C Dua Pendapat tentang Benih | Dua warga berpendapat tentang benih baru yang tahan hama. Pernyataan mereka ditulis pada tabel berikut. Murid diminta membedakan fakta dan pendapat sebelum berdiskusi. | Warga;Pernyataan / Pak Idris;Hasil panen uji naik dari 4 menjadi 5 ton per hektare / Bu Salma;Benih baru itu tidak bagus untuk desa kita
+P Pernyataan yang dapat diperiksa dengan data adalah pernyataan … || Pak Idris || Bu Salma || keduanya tidak || kepala desa || Memuat angka hasil panen.
+K Sikap yang baik dalam diskusi adalah … || *menanyakan alasan Bu Salma || *memeriksa sumber data Pak Idris || *mendengarkan sampai selesai || menertawakan pendapat orang || memotong pembicaraan || Pendapat dihargai, fakta diperiksa.
+C Membaca Label Tempe | Kemasan dua tempe dibandingkan pada tabel berikut. Murid mencari keterangan apa saja yang membantu pembeli memilih produk yang sesuai dengan keinginannya. | Keterangan;Tempe 1;Tempe 2 / Tanggal kedaluwarsa;ada;ada / Asal kedelai;ada;tidak ada / Keterangan rekayasa genetik;ada;tidak ada
+P Keterangan pada tempe 1 lebih baik karena … || pembeli dapat memilih dengan sadar || harganya pasti lebih murah || rasanya pasti lebih enak || tidak perlu dicuci || Informasinya lebih lengkap.
+G Tentukan Benar atau Salah. || Label membantu melindungi hak pembeli =B ;; Tempe 2 mencantumkan asal kedelainya =S || Asalnya tidak dicantumkan.
+## 12
+C Bibit Pisang Desa | Petani membandingkan dua cara memperoleh bibit pisang selama setahun. Hasilnya ditulis pada tabel berikut. Murid diminta menghitung sebelum mempelajari kultur jaringan. | Cara;Bibit setahun;Bibit sehat (%) / Anakan;5;60 / Dari botol;200;90
+P Banyak bibit sehat dari botol adalah … || 180 || 200 || 90 || 110 || 200 × 90%.
+K Pernyataan mana yang benar? || *Bibit sehat dari anakan 3 || *Cara botol menghasilkan lebih banyak || *Persentase sehat perlu dihitung || Kedua cara sama hasilnya || Anakan selalu lebih banyak || 5 × 60% = 3.
+C Menyusun Rencana Kegiatan | Kelompok murid menyusun rencana proyek dengan empat bagian seperti pada tabel berikut. Guru bertanya bagian mana yang belum jelas dan harus diperbaiki sebelum dimulai. | Bagian;Isi / Masalah;bibit pisang banyak yang sakit / Tujuan;membuat desa lebih baik / Waktu;12 minggu / Biaya;Rp600.000
+P Bagian yang terlalu umum adalah … || tujuan || masalah || waktu || biaya || Tujuan harus dapat diukur.
+G Tentukan Benar atau Salah. || Tujuan “menghasilkan 100 bibit sehat” lebih jelas =B ;; Rencana yang baik tidak memerlukan biaya =S || Biaya harus diperkirakan.

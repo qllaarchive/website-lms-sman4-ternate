@@ -1,0 +1,78 @@
+## fo-1
+C Panen Pak Anwar | Pak Anwar menyilangkan jagung kuning Kk dengan sesamanya. Biji dari empat tongkol dihitung dan ditulis pada tabel berikut. Ia ingin memastikan apakah hasilnya sesuai dengan ramalan Mendel. | Tongkol;Kuning;Putih / 1;152;48 / 2;147;53 / 3;149;51 / 4;152;48
+P Perbandingan kuning dan putih dari semua tongkol adalah … || 3 : 1 || 1 : 1 || 2 : 1 || 9 : 7 || 600 kuning dan 200 putih.
+K Pernyataan mana yang tepat? || *Jumlah seluruh biji 800 || *Biji putih bergenotipe kk || *Sebagian biji kuning masih membawa alel putih || Semua biji kuning bergenotipe KK || Biji putih pasti karena penyakit || Dua pertiga biji kuning bergenotipe Kk.
+C Uji Silang Kambing | Peternak ingin mengetahui genotipe tiga kambing jantan hitam. Setiap jantan dikawinkan dengan betina cokelat yang resesif. Anaknya ditulis pada tabel berikut. Hitam dominan terhadap cokelat. | Jantan;Anak hitam;Anak cokelat / P;12;0 / Q;5;6 / R;7;5
+P Jantan yang kemungkinan besar homozigot dominan adalah … || P || Q || R || Q dan R || Semua anaknya hitam.
+G Tentukan Benar atau Salah. || Jantan Q bergenotipe Hh =B ;; Anak cokelat dari jantan R memiliki alel dominan =S || Anak cokelat bergenotipe hh.
+C Kacang Kapri Dua Sifat | Kapri berbiji bulat kuning (BbKk) disilangkan sesamanya. Hasil 320 biji ditulis pada tabel berikut (data contoh). Bulat dominan terhadap keriput, kuning dominan terhadap hijau. | Fenotipe;Banyak / Bulat kuning;181 / Bulat hijau;59 / Keriput kuning;61 / Keriput hijau;19
+P Ramalan banyak biji keriput hijau adalah … || 20 || 60 || 180 || 80 || 1/16 × 320.
+K Pernyataan mana yang benar? || *Hasilnya mendekati 9 : 3 : 3 : 1 || *Peluang bulat adalah 3/4 || *Ramalan bulat kuning 180 biji || Peluang keriput hijau 1/4 || Kedua sifat selalu diwariskan bersama || 9/16 × 320 = 180.
+C Gamet Tiga Tanaman | Murid diminta menuliskan macam gamet dari tiga genotipe pada tabel berikut. Sebagian jawabannya belum diisi. Guru mengingatkan bahwa setiap gamet membawa satu alel dari setiap pasangan. | Genotipe;Macam gamet;Banyak macam / KKBb;KB, Kb;2 / KkBb;KB, Kb, kB, kb;4 / KkBbCc;…;…
+P Banyak macam gamet KkBbCc adalah … || 8 || 6 || 4 || 3 || 2 × 2 × 2.
+G Tentukan Benar atau Salah. || Gamet KBc dapat berasal dari KkBbCc =B ;; Gamet KK dapat berasal dari KKBb =S || Gamet hanya membawa satu alel K.
+## fo-2
+C Empat Bentuk Pial | Pak La Ode menyilangkan ayam sumpel RrPp dengan sesamanya. Bentuk pial 160 anak ayam ditulis pada tabel berikut (data contoh). Ia mengelompokkan bentuk pial menurut dua gen yang bekerja sama. | Bentuk;Genotipe;Banyak / Sumpel;R_P_;92 / Ros;R_pp;29 / Biji;rrP_;28 / Tunggal;rrpp;11
+P Ramalan banyak ayam berpial tunggal adalah … || 10 || 30 || 90 || 40 || 1/16 × 160.
+K Pernyataan mana yang tepat? || *Pial tunggal muncul jika kedua gen resesif || *Ros disilangkan biji dapat menghasilkan sumpel || *Hasilnya mendekati 9 : 3 : 3 : 1 || Pial sumpel hanya memerlukan satu gen dominan || Pial tunggal bergenotipe RRPP || Rrpp × rrPp dapat menghasilkan RrPp.
+C Bunga Pukul Empat | Bunga merah disilangkan dengan bunga putih dan semua anaknya merah muda. Anak-anak itu disilangkan lagi. Hasilnya ditulis pada tabel berikut (data contoh). | Warna;Banyak / Merah;24 / Merah muda;52 / Putih;24
+P Persilangan merah muda dengan putih menghasilkan … || separuh merah muda, separuh putih || semua merah muda || semua putih || separuh merah, separuh putih || Mm × mm.
+G Tentukan Benar atau Salah. || Perbandingan pada tabel mendekati 1 : 2 : 1 =B ;; Bunga merah muda bergenotipe homozigot =S || Merah muda bergenotipe Mm.
+C Warna Kulit Biji Gandum | Persilangan gandum berkulit hitam menghasilkan tiga warna. Datanya ditulis pada tabel berikut. Peneliti menduga satu gen menutupi pengaruh gen yang lain. | Warna;Banyak / Hitam;240 / Kuning;60 / Putih;20
+P Perbandingan warnanya adalah … || 12 : 3 : 1 || 9 : 3 : 4 || 9 : 6 : 1 || 15 : 1 || 320 dibagi 16 adalah 20.
+K Pernyataan yang tepat adalah … || *Peristiwa ini disebut epistasis dominan || *Biji putih homozigot resesif untuk kedua gen || *12 berasal dari 9 + 3 || Warna kuning paling banyak || Alelnya tidak berpisah || Gen hitam menutupi gen kuning.
+C Dua Gen yang Saling Melengkapi | Bunga ungu hanya muncul jika terdapat gen C dan P bersama. Persilangan CcPp dengan sesamanya menghasilkan data pada tabel berikut (data contoh). Dua bunga putih kadang-kadang menghasilkan anak ungu. | Warna;Banyak / Ungu;91 / Putih;69
+P Pola perbandingan data itu adalah … || 9 : 7 || 3 : 1 || 1 : 1 || 13 : 3 || 160 : 16 = 10, jadi 90 dan 70.
+G Tentukan Benar atau Salah. || CCpp × ccPP menghasilkan semua anak ungu =B ;; Bunga ccPP berwarna ungu =S || Gen C dominan tidak ada.
+## fo-3
+C Bayi yang Tertukar | Dua bayi di rumah bersalin diduga tertukar. Golongan darah bayi dan orang tuanya ditulis pada tabel berikut. Pemeriksaan golongan darah menjadi langkah pertama sebelum tes DNA. | Orang;Golongan darah / Orang tua 1;O dan AB / Orang tua 2;A dan O / Bayi X;O / Bayi Y;B
+P Bayi X adalah anak dari orang tua … || 2 || 1 || keduanya mungkin || tidak keduanya || AB × O tidak dapat menghasilkan O.
+K Alasan yang tepat adalah … || *AB × O hanya menghasilkan A atau B || *Bayi Y memerlukan alel Iᴮ || *Orang tua 2 tidak memiliki alel Iᴮ || Bayi O memerlukan alel Iᴬ || Golongan darah berubah setelah lahir || Tes DNA tetap diperlukan untuk memastikan.
+C Tes Huruf Berwarna | Petugas memeriksa buta warna pada murid SMA. Hasilnya ditulis pada tabel berikut (data contoh). Sekolah memakai data ini agar media belajar mudah dibaca semua murid. | Jenis kelamin;Diperiksa;Buta warna / Laki-laki;200;14 / Perempuan;200;1
+P Persentase buta warna pada murid laki-laki adalah … || 7% || 14% || 0,5% || 3,75% || 14 dari 200.
+G Tentukan Benar atau Salah. || Perbedaan itu terjadi karena gennya terpaut kromosom X =B ;; Murid buta warna tidak dapat belajar dengan baik =S || Media dengan pola dan tulisan membantu mereka.
+C Keluarga dengan Anak Albino | Dalam satu keluarga, kedua orang tua berkulit biasa memiliki empat anak. Keadaannya ditulis pada tabel berikut. Keluarga itu bertanya kepada bidan tentang peluang anak berikutnya. | Anggota;Kulit / Ayah;biasa / Ibu;biasa / Anak 1 dan 2;biasa / Anak 3;albino / Anak 4;biasa
+P Peluang anak kelima albino adalah … || 1/4 || 0 || 1/5 || 1/2 || Kedua orang tuanya Aa.
+K Pernyataan mana yang benar? || *Ayah dan ibu membawa alel a || *Anak 1 mungkin pembawa || *Peluang setiap kelahiran sama || Ibu pasti pernah berbuat salah || Albino menular kepada saudaranya || Albino adalah sifat autosom resesif.
+C Hemofilia Bangsawan | Hemofilia membuat darah sulit membeku. Gennya terletak pada kromosom X dan bersifat resesif. Persilangan ibu pembawa dan ayah sehat ditulis pada tabel berikut. | Anak;Genotipe;Keadaan / Perempuan;XᴴXᴴ;sehat / Perempuan;XᴴXʰ;pembawa / Laki-laki;XᴴY;sehat / Laki-laki;XʰY;hemofilia
+P Dari anak laki-laki saja, peluang hemofilia adalah … || 1/2 || 1/4 || 1 || 0 || Satu dari dua kemungkinan.
+G Tentukan Benar atau Salah. || Alel hemofilia anak laki-laki berasal dari ibu =B ;; Ayah menurunkan kromosom X kepada anak laki-laki =S || Ayah memberi kromosom Y.
+## fo-4
+C Silsilah Keluarga Wulan | Keadaan anggota keluarga Wulan ditulis pada tabel berikut. Talasemia adalah sifat autosom resesif. Petugas menyusun genotipe yang mungkin sebelum menghitung peluang. | Anggota;Keadaan / Ayah;sehat / Ibu;sehat / Wulan;sehat / Adik;talasemia
+P Genotipe ayah dan ibu Wulan adalah … || Tt dan Tt || TT dan Tt || TT dan TT || tt dan Tt || Adiknya bergenotipe tt.
+K Pernyataan mana yang tepat? || *Adik Wulan bergenotipe tt || *Peluang Wulan sebagai pembawa 2/3 || *Wulan perlu diperiksa sebelum menikah || Wulan pasti TT || Talasemia menular dari adiknya || Karena Wulan sehat, tersisa TT, Tt, dan Tt.
+C Jari Tambahan | Keluarga Pak Darman memiliki sifat jari berlebih pada tiga generasi. Datanya ditulis pada tabel berikut. Sifat ini tidak berbahaya dan bersifat autosom dominan. | Generasi;Anggota;Jari berlebih / I;kakek;ya / I;nenek;tidak / II;Pak Darman;ya / II;istri;tidak / III;dua dari empat anak;ya
+P Genotipe Pak Darman adalah … || Dd || DD || dd || tidak dapat ditentukan || Ibunya dd, jadi ia menerima d dari ibunya.
+G Tentukan Benar atau Salah. || Peluang setiap anak Pak Darman berjari lebih adalah 1/2 =B ;; Sifat ini melompati generasi II =S || Pak Darman memilikinya.
+C Pemeriksaan Calon Pengantin | Hasil pemeriksaan talasemia empat pasangan ditulis pada tabel berikut. Petugas menyusun penjelasan yang berbeda untuk setiap pasangan dan menjaga kerahasiaannya. | Pasangan;Laki-laki;Perempuan / 1;TT;TT / 2;Tt;TT / 3;Tt;Tt / 4;TT;Tt
+P Pasangan yang memiliki peluang mendapat anak sakit adalah … || 3 || 1 || 2 || 4 || Keduanya pembawa.
+K Penjelasan yang tepat adalah … || *Anak pasangan 2 tidak ada yang sakit || *Peluang anak pasangan 3 sakit adalah 1/4 || *Pasangan 3 berhak memutuskan sendiri setelah memahami risikonya || Pasangan 3 dilarang menikah || Hasilnya harus diumumkan di papan desa || Konseling memberi penjelasan, bukan larangan.
+C Perkawinan Antarkerabat | Penelitian contoh membandingkan bayi dengan kelainan resesif dari dua kelompok pasangan. Datanya ditulis pada tabel berikut. Peneliti menghitung setiap 1.000 kelahiran. | Pasangan;Kelahiran;Bayi dengan kelainan resesif / Bukan kerabat;1.000;20 / Sepupu;1.000;45
+P Risiko pada pasangan sepupu dibandingkan bukan kerabat adalah … kali. || 2,25 || 25 || 45 || 1,2 || 45 : 20.
+G Tentukan Benar atau Salah. || Kerabat lebih mungkin membawa alel resesif yang sama =B ;; Semua anak pasangan sepupu pasti sakit =S || Sebagian besar tetap sehat, tetapi risikonya naik.
+## fo-5
+C Kekerabatan dari DNA | Peneliti membandingkan urutan DNA satu gen dari empat hewan dengan DNA kuskus. Banyak basa yang berbeda dari 1.000 basa ditulis pada tabel berikut (data contoh). | Hewan;Basa berbeda / Koala;42 / Kanguru;55 / Kucing;180 / Ayam;310
+P Kerabat terdekat kuskus pada tabel adalah … || koala || kanguru || kucing || ayam || Perbedaannya paling sedikit.
+K Pernyataan mana yang tepat? || *Koala dan kuskus sama-sama berkantong || *Makin banyak perbedaan, makin jauh kekerabatannya || *Perbedaan dengan kucing 18% || Ayam paling dekat dengan kuskus || DNA tidak dapat dibandingkan || 180 dari 1.000.
+C Bakteri dan Antibiotik | Bakteri contoh diberi antibiotik setiap hari. Persentase bakteri kebal ditulis pada tabel berikut. Pada awalnya bakteri kebal sudah ada walaupun sangat sedikit. | Hari;Bakteri kebal (%) / 0;1 / 3;20 / 6;75 / 9;98
+P Persentase bakteri kebal naik karena … || bakteri yang tidak kebal mati dan yang kebal berkembang biak || bakteri belajar dari obat || obatnya menjadi makanan || bakterinya bertambah besar || Seleksi alam memilih yang kebal.
+G Tentukan Benar atau Salah. || Antibiotik harus diminum sesuai petunjuk dokter =B ;; Bakteri kebal baru muncul setelah hari ke-3 =S || Sejak hari ke-0 sudah ada 1%.
+C Tulang Lengan Empat Hewan | Murid membandingkan susunan tulang lengan depan empat hewan pada tabel berikut. Semua memiliki satu tulang lengan atas dan dua tulang lengan bawah. Tugasnya sangat berbeda. | Hewan;Tugas lengan depan / Manusia;memegang / Kelelawar;terbang / Paus;berenang / Kucing;berjalan
+P Persamaan tulangnya menunjukkan bahwa keempatnya … || memiliki leluhur yang sama || memiliki tugas yang sama || hidup di tempat yang sama || makan makanan yang sama || Struktur homolog menandakan asal yang sama.
+K Pasangan yang termasuk homolog adalah … || *lengan manusia dan sayap kelelawar || *sirip paus dan kaki kucing || *sayap kelelawar dan sirip paus || sayap kelelawar dan sayap kupu-kupu || sirip hiu dan sirip paus || Sayap kupu-kupu tidak bertulang.
+C Garis Wallace | Jumlah spesies hewan berkantong yang ditemukan pada empat pulau ditulis pada tabel berikut (data contoh). Laut dalam memisahkan Kalimantan dan Sulawesi sejak zaman es. | Pulau;Spesies berkantong / Kalimantan;0 / Sulawesi;2 / Halmahera;3 / Papua;50
+P Hewan berkantong tidak ditemukan di Kalimantan karena … || laut dalam menghalangi perpindahannya || Kalimantan terlalu kecil || tidak ada tumbuhan || semuanya burung || Laut itu tidak pernah kering.
+G Tentukan Benar atau Salah. || Jumlah hewan berkantong bertambah ke arah Papua =B ;; Halmahera terletak di sebelah barat garis Wallace =S || Halmahera di sebelah timurnya.
+## fo-6
+C Tiga Putaran Biji | Kelompok Iksan mencatat sisa biji pada permainan pemangsa. Setiap putaran dimulai dengan 200 biji sesuai perbandingan sisa sebelumnya. Hasilnya ditulis pada tabel berikut. | Putaran;Hijau tersisa;Kuning tersisa / 1;70;30 / 2;84;16 / 3;93;7
+P Persentase biji hijau setelah putaran ke-3 adalah … || 93% || 70% || 84% || 7% || 93 dari 100.
+K Kesimpulan yang tepat adalah … || *Warna hijau menguntungkan di rumput || *Populasi berubah dari generasi ke generasi || *Biji kuning makin sedikit || Biji kuning berubah menjadi hijau || Pemangsa tidak berpengaruh || Yang berubah adalah susunan populasinya.
+C Frekuensi Alel Albino | Dalam satu daerah contoh, 1 dari 10.000 orang albino. Murid memakai hukum Hardy-Weinberg dan menuliskan langkahnya pada tabel berikut dengan satu kotak kosong. | Langkah;Nilai / q²;0,0001 / q;0,01 / p;0,99 / 2pq;…
+P Bagian pembawa di daerah itu sekitar … || 2% || 1% || 0,01% || 99% || 2 × 0,99 × 0,01 = 0,0198.
+G Tentukan Benar atau Salah. || Pembawa jauh lebih banyak daripada penderita =B ;; Frekuensi alel albino 0,0001 =S || Frekuensinya q = 0,01.
+C Berat Lahir Bayi | Persentase bayi yang bertahan hidup menurut berat lahir ditulis pada tabel berikut (data contoh dari masa sebelum perawatan modern). Murid menentukan arah seleksinya. | Berat lahir (kg);Bertahan (%) / 1,5;40 / 3,2;98 / 5,0;75
+P Seleksi pada berat lahir termasuk seleksi … || penstabil || terarah || pemecah || buatan || Berat tengah paling menguntungkan.
+K Pernyataan mana yang benar? || *Bayi yang sangat kecil lebih berisiko || *Berat 3,2 kg paling menguntungkan || *Perawatan modern mengurangi tekanan seleksi || Makin berat selalu makin baik || Seleksi menguntungkan kedua ujung || Kedua ujung kurang menguntungkan.
+C Populasi Burung di Dua Hutan | Dua populasi burung dibandingkan setelah penyakit menyerang. Datanya ditulis pada tabel berikut (data contoh). Hutan kedua terpotong-potong oleh jalan dan kebun. | Hal;Hutan luas;Hutan terpotong / Banyak burung awal;2.000;80 / Macam alel kekebalan;12;2 / Bertahan;1.700;9
+P Persentase burung yang bertahan di hutan terpotong sekitar … || 11% || 85% || 9% || 80% || 9 dari 80.
+G Tentukan Benar atau Salah. || Keragaman alel membantu populasi bertahan =B ;; Hutan yang terpotong menambah keragaman gen =S || Alelnya hanya dua macam.

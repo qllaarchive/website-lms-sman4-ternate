@@ -1,0 +1,258 @@
+## 7
+meta: sem=2 | el=2 | emoji=🐢 | model=PBL | mode=read | tp=F.2.3
+title: Perubahan Iklim, Evolusi, dan Penyebaran Makhluk Hidup
+desc: Mengaitkan dampak perubahan iklim terhadap penyebaran, perkembangbiakan, dan kemampuan adaptasi makhluk hidup.
+tt: Masalah – penyu yang hampir semuanya betina
+mt: Tukik Betina di Pantai yang Makin Panas
+text: Relawan di sebuah pantai peneluran mencatat hal yang aneh. Dari 100 tukik yang diperiksa, 88 betina. Sepuluh tahun lalu jumlah jantan dan betina hampir seimbang. Pasir pantai itu kini lebih panas.¶Jenis kelamin penyu tidak ditentukan kromosom, tetapi suhu sarang. Pada suhu sekitar 29 °C, jantan dan betina hampir sama banyak. Pasir yang lebih panas menghasilkan lebih banyak betina. Jika jantan terlalu sedikit, telur berikutnya tidak dibuahi.¶Perubahan iklim terjadi karena [[gas rumah kaca]] seperti karbon dioksida bertambah dan menahan panas. Laut ikut menghangat. Karang yang terlalu panas melepaskan alga yang hidup di jaringannya, lalu memutih. Ikan kehilangan tempat tinggal.¶Makhluk hidup memiliki tiga kemungkinan. Mereka dapat [[berpindah]] ke tempat yang lebih sesuai, beradaptasi selama banyak generasi, atau punah. Nyamuk berpindah ke dataran yang lebih tinggi, sedangkan burung pegunungan makin terdesak ke puncak.¶Evolusi memerlukan waktu. Serangga yang berumur pendek dapat berubah lebih cepat daripada penyu yang baru bertelur setelah berumur 20 tahun lebih. Karena itu kecepatan perubahan iklim menjadi [[ancaman]] bagi hewan yang lambat berkembang biak.
+focus: Perubahan iklim = perubahan pola suhu dan cuaca dalam jangka panjang yang kini terutama dipicu kegiatan manusia ;; Pemutihan karang = lepasnya alga dari jaringan karang karena suhu laut terlalu tinggi ;; Daerah sebaran = wilayah tempat suatu spesies dapat hidup dan berkembang biak
+fex: Sarang penyu yang diberi naungan lebih sejuk sehingga menghasilkan lebih banyak jantan ;; Burung yang hidup di puncak gunung tidak memiliki tempat lebih tinggi untuk berpindah ;; Karang dapat pulih jika suhu kembali normal dalam beberapa minggu
+quiz: Tukik betina bertambah banyak karena … || pasir sarang makin panas || induknya memilih anak betina || kromosom X bertambah || pantainya makin luas || Suhu sarang menentukan jenis kelamin.
+quiz: Karang memutih karena … || alga pada jaringannya lepas || tertutup salju || kelebihan makanan || berubah menjadi pasir || Suhu laut terlalu tinggi.
+quiz: Burung gunung lebih terancam daripada burung dataran rendah karena … || tidak memiliki tempat lebih tinggi untuk pindah || tidak dapat terbang || tidak memiliki gen || hidup di laut || Daerah sebarannya menyempit ke puncak.
+quiz: Serangga dapat beradaptasi lebih cepat daripada penyu karena … || pergantian generasinya singkat || tubuhnya lebih besar || hidup lebih lama || tidak bertelur || Seleksi bekerja melalui generasi.
+quiz: Dari 100 tukik, 88 betina. Perbandingan betina dan jantan sekitar … || 7 banding 1 || 1 banding 1 || 88 banding 1 || 3 banding 1 || 88 : 12 = 7,3.
+task: Tanyakan kepada nelayan atau petani tentang satu perubahan yang mereka rasakan dibandingkan 20 tahun lalu, misalnya musim ikan atau musim hujan. Catat, lalu hubungkan dengan perubahan iklim secara hati-hati.
+disc: Sebagian orang mengusulkan memindahkan hewan ke daerah baru agar selamat dari perubahan iklim. Apa manfaat dan bahayanya bagi makhluk hidup di tempat baru?
+pem: Induk penyu tidak memilih jenis kelamin anaknya, tetapi hampir semua tukik di pantai ini betina. Siapa yang menentukannya? || Relawan memeriksa tukik di pantai || sky(#ffe9cf,#ffffff) + sun(50,70,18) + sea(162,#7cc4dc,#3b93b8) + ground(186,#ead2a0) + txt(95,176,"🐢",44) + txt(200,176,"🌡️",40) + person(325,197,.85,#0e7490) + txt(200,40,"mengapa hampir semua betina?",19,#14306e) + txt(180,82,"50% → 88% betina",15,#b91c1c) + txt(200,219,"pindah · beradaptasi · atau punah",12,#7c2d12)
+lead: Iklim berubah lebih cepat daripada kemampuan banyak makhluk hidup untuk menyesuaikan diri.
+sec: Penyebab perubahan iklim || Pembakaran bahan bakar fosil, penebangan hutan, dan peternakan menambah gas rumah kaca. || CO₂, metana, dinitrogen oksida
+sec: Pengaruh pada sebaran || Daerah sebaran bergeser ke tempat lebih tinggi, lebih jauh dari khatulistiwa, atau ke laut lebih dalam. || Nyamuk Aedes ditemukan di dataran lebih tinggi
+sec: Pengaruh pada perkembangbiakan || Waktu berbunga, bertelur, dan bermigrasi berubah. Hubungan yang saling memerlukan dapat terputus. || Bunga mekar sebelum penyerbuknya datang
+sec: Seleksi karena iklim || Individu yang tahan panas lebih mungkin bertahan. Perubahan alel memerlukan keragaman dan waktu. || Karang tahan panas menjadi induk pemulihan
+sec: Tindakan manusia || Mengurangi emisi, menjaga hutan dan mangrove, menghubungkan habitat, dan melindungi tempat berkembang biak. || Naungan daun kelapa pada sarang penyu
+lkpd: Suhu Sarang Tiruan || 80 menit || Isi tiga ember dengan pasir: tanpa naungan, naungan daun kelapa, dan naungan kain. Tanam termometer sedalam 20 cm, jemur, lalu catat suhunya setiap 20 menit. Hubungkan hasilnya dengan jenis kelamin tukik. ;; Tabel pengamatan: || Suhu pasir sarang tiruan || Waktu (menit);Tanpa naungan (°C);Daun kelapa (°C);Kain (°C) / 0;…;…;… / 20;…;…;… / 40;…;…;… / 60;…;…;…
+proj: Penjaga Pantai Peneluran || Kelompok (4–5 orang) || Bagaimana menurunkan suhu sarang penyu dengan bahan setempat tanpa mengganggu telurnya? || Rancangan naungan, data suhu, dan panduan bagi relawan pantai. || Pelajari aturan perlindungan penyu. ;; Wawancarai relawan atau petugas. ;; Rancang tiga naungan untuk sarang tiruan. ;; Uji dan catat suhunya. ;; Serahkan hasilnya kepada pengelola pantai. || “Pasir sejuk, laut tetap bernyawa.”
+game: Roket Iklim || 🐢 || rocket || Luncurkan roket dengan mencocokkan perubahan iklim dan tanggapan makhluk hidup. || Penyebab dan suhu ;; Sebaran makhluk hidup ;; Adaptasi dan tindakan
+g1: Gas rumah kaca yang banyak dihasilkan pembakaran adalah … || karbon dioksida || oksigen || helium
+g1: Gas rumah kaca bekerja dengan … || menahan panas || menyerap air laut || menutup cahaya bulan
+g1: Penebangan hutan menambah CO₂ karena … || penyerapnya berkurang || oksigen bertambah || tanahnya membeku
+g1: Jenis kelamin penyu ditentukan oleh … || suhu sarang || makanan induk || warna pasir saja
+g1: Suhu sarang lebih panas menghasilkan lebih banyak … || betina || jantan || telur
+g2: Hewan gunung berpindah ke tempat yang lebih … || tinggi || rendah || panas
+g2: Karang memperoleh sebagian besar makanan dari … || alga di jaringannya || pasir || ikan hiu
+g2: Wilayah hidup suatu spesies disebut daerah … || sebaran || gravitasi || ekskresi
+g2: Nyamuk ditemukan di dataran lebih tinggi karena … || suhunya kini lebih hangat || anginnya berhenti || airnya asin
+g2: Bunga mekar sebelum serangga datang menyebabkan … || penyerbukan gagal || buah bertambah || akar memanjang
+g3: Tanggapan yang memerlukan banyak generasi adalah … || adaptasi evolusi || berteduh || berpindah sehari
+g3: Hewan yang paling sulit menyesuaikan diri adalah yang … || lambat berkembang biak || beranak banyak || berumur pendek
+g3: Cara menurunkan suhu sarang penyu adalah … || memberi naungan || menyiram minyak || membuka semua pohon
+g3: Tindakan mengurangi emisi adalah … || berjalan kaki atau bersepeda || membakar sampah || menebang mangrove
+g3: Jalur yang menghubungkan dua hutan disebut … || koridor satwa || garis Wallace || rantai makanan
+info: Iklim dan Kehidupan || 🌡️:Panas:gas rumah kaca bertambah ;; 🧭:Pindah:sebaran bergeser ;; 🧬:Beradaptasi:perlu banyak generasi ;; ⚠️:Punah:jika terlalu cepat || Lindungi tempat berkembang biak
+flow: Menilai Ancaman Iklim pada Spesies || io:Input: spesies dan perubahan suhu habitatnya ;; p:Cari batas suhu hidupnya ;; d:Apakah spesies itu dapat berpindah?|Lindungi habitat dan tempat berkembang biaknya ;; p:Periksa tempat baru dan makanannya ;; p:Bandingkan kecepatan berkembang biak dengan perubahan iklim ;; io:Output: tingkat ancaman dan tindakan
+## 8
+meta: sem=2 | el=3 | emoji=🌱 | model=Inkuiri | mode=read | tp=F.3.1
+title: Pertumbuhan dan Perkembangan Tumbuhan
+desc: Menerapkan prinsip pertumbuhan dan perkembangan tumbuhan serta pengaruh hormon, cahaya, air, suhu, dan zat hara.
+tt: Penyelidikan – bibit cengkih yang membungkuk
+mt: Bibit Cengkih yang Mengejar Cahaya
+text: Bibit cengkih Pak Rustam diletakkan di dekat jendela. Dua minggu kemudian semuanya membungkuk ke arah cahaya. Bibit lain yang disimpan di gudang gelap menjulang tinggi, tetapi batangnya pucat dan lemah.¶Pertumbuhan adalah bertambahnya ukuran dan banyak sel yang tidak dapat kembali. Perkembangan adalah perubahan menuju kedewasaan, misalnya munculnya bunga. Keduanya dimulai ketika biji menyerap air. Penyerapan ini disebut [[imbibisi]] dan mengaktifkan enzim yang menguraikan cadangan makanan.¶Batang membungkuk karena hormon [[auksin]]. Auksin berkumpul di sisi yang gelap dan membuat sel di sana memanjang lebih cepat. Di tempat gelap, auksin tersebar di semua sisi sehingga batang memanjang luar biasa. Gejala ini disebut etiolasi.¶Tumbuhan memiliki hormon lain. Giberelin memecah masa istirahat biji, sitokinin mendorong pembelahan sel, etilen mematangkan buah, dan asam absisat membantu tumbuhan bertahan saat kering.¶Ujung akar dan batang terus memanjang karena adanya jaringan [[meristem]]. Dengan memahami hormon dan lingkungannya, Pak Rustam memutar pot setiap dua hari dan memangkas pucuk agar cabangnya banyak.
+focus: Pertumbuhan = bertambahnya ukuran dan banyak sel secara permanen dan dapat diukur ;; Perkembangan = perubahan menuju kedewasaan, misalnya terbentuknya bunga ;; Auksin = hormon yang memanjangkan sel dan mengatur arah tumbuh
+fex: Buah pisang diperam bersama buah matang karena etilen mempercepat pematangan ;; Memangkas pucuk mengurangi auksin sehingga tunas samping tumbuh ;; Tinggi 4 cm menjadi 10 cm dalam 3 hari berarti laju 2 cm per hari
+quiz: Batang membungkuk ke arah cahaya karena auksin … || berkumpul di sisi gelap || berkumpul di sisi terang || hilang dari batang || berubah menjadi klorofil || Sel di sisi gelap lebih cepat memanjang.
+quiz: Kecambah di tempat gelap tumbuh tinggi, pucat, dan lemah. Gejala ini disebut … || etiolasi || imbibisi || fotoperiodisme || dormansi || Auksin tidak terurai oleh cahaya.
+quiz: Pucuk tanaman dipangkas agar … || tunas samping tumbuh || akarnya berhenti || daunnya gugur semua || buahnya cepat busuk || Pengaruh auksin dari pucuk berkurang.
+quiz: Hormon yang mematangkan buah adalah … || etilen || auksin || sitokinin || giberelin || Etilen berupa gas.
+quiz: Tinggi kecambah 3 cm pada hari ke-2 dan 15 cm pada hari ke-6. Laju tumbuhnya adalah … || 3 cm per hari || 12 cm per hari || 2,5 cm per hari || 4 cm per hari || (15 − 3) : 4.
+task: Tanam tiga biji kacang hijau di tempat terang, redup, dan gelap. Ukur tingginya setiap hari selama tujuh hari, foto warnanya, lalu buat grafik pertumbuhannya.
+disc: Lampu kebun buah naga dinyalakan pada malam hari agar berbunga di luar musim. Bagaimana lama penyinaran dapat mengatur pembungaan?
+pem: Bibit ini tidak memiliki mata atau otot, tetapi dapat membungkuk ke arah jendela. Bagaimana ia tahu letak cahaya? || Petani memperhatikan bibit di dekat jendela || sky(#eaf6da,#ffffff) + sun(48,70,18) + ground(180,#b9d597) + txt(95,167,"🌱",50) + txt(200,167,"🪴",48) + person(325,197,.85,#4d7c0f) + txt(200,40,"bagaimana ia tahu arah cahaya?",18,#14306e) + txt(180,82,"auksin di sisi gelap",14,#b91c1c) + txt(200,217,"air · cahaya · hormon · hara",12,#365314)
+lead: Tumbuhan menanggapi lingkungannya melalui hormon. Memahaminya membantu kita menanam lebih baik.
+sec: Perkecambahan || Air masuk, enzim aktif, cadangan makanan diuraikan, lalu akar dan batang keluar. || Epigeal: kotiledon terangkat; hipogeal: kotiledon di dalam tanah
+sec: Pertumbuhan primer dan sekunder || Meristem ujung memanjangkan tubuh. Kambium membesarkan batang tumbuhan dikotil. || Lingkaran tahun terbentuk dari kerja kambium
+sec: Hormon tumbuhan || Auksin, giberelin, sitokinin, etilen, dan asam absisat bekerja sama dengan kadar berbeda. || Air kelapa mengandung sitokinin
+sec: Faktor luar || Cahaya, air, suhu, kelembapan, oksigen, dan zat hara. Yang paling kurang menjadi pembatas. || Kekurangan nitrogen membuat daun tua menguning
+sec: Mengukur pertumbuhan || Grafiknya sering berbentuk huruf S: lambat, cepat, lalu mendatar. || Laju = pertambahan tinggi dibagi waktu
+lkpd: Cahaya dan Kecambah || 80 menit, dilanjutkan pengamatan 7 hari || Tanam lima biji kacang hijau di setiap gelas dan letakkan di tempat terang, redup, dan gelap. Beri air sama banyak. Ukur tinggi dan catat warna setiap hari, lalu hitung laju tumbuhnya. ;; Tabel pengamatan: || Tinggi rata-rata kecambah (cm) || Hari;Terang;Redup;Gelap / 1;…;…;… / 3;…;…;… / 5;…;…;… / 7;…;…;… / Warna daun hari ke-7;…;…;…
+proj: Bibit Rempah Siap Tanam || Kelompok (4–5 orang) || Perlakuan apa yang menghasilkan bibit cengkih atau pala paling sehat dalam empat minggu? || Bibit sehat, grafik pertumbuhan, dan kartu perawatan untuk petani. || Pilih satu tanaman rempah. ;; Tentukan perlakuan dan kontrol. ;; Ukur tinggi dan banyak daun setiap minggu. ;; Bandingkan hasil dan biayanya. ;; Serahkan bibit dan kartunya. || “Dirawat dengan data, tumbuh dengan kuat.”
+game: Duel Tumbuh || 🌱 || duel || Adu cepat memilih hormon dan faktor yang tepat untuk setiap tanaman. || Perkecambahan ;; Hormon ;; Faktor luar dan laju
+g1: Penyerapan air oleh biji disebut … || imbibisi || respirasi || transpirasi
+g1: Jaringan yang selalu membelah disebut … || meristem || xilem || epidermis
+g1: Perkecambahan dengan kotiledon terangkat disebut … || epigeal || hipogeal || horizontal
+g1: Batang dikotil membesar karena … || kambium || kloroplas || stomata
+g1: Munculnya bunga termasuk … || perkembangan || pertumbuhan saja || pembusukan
+g2: Hormon pemanjang sel adalah … || auksin || etilen || asam absisat
+g2: Hormon yang mendorong pembelahan sel adalah … || sitokinin || etilen || asam absisat
+g2: Hormon yang memecah masa istirahat biji adalah … || giberelin || asam absisat || etilen
+g2: Hormon yang bekerja saat kekeringan adalah … || asam absisat || auksin || sitokinin
+g2: Buah matang mempercepat pematangan buah lain dengan … || etilen || giberelin || auksin
+g3: Gejala tumbuh tinggi pucat dalam gelap adalah … || etiolasi || dormansi || imbibisi
+g3: Tinggi naik 14 cm dalam 7 hari. Lajunya … || 2 cm per hari || 7 cm per hari || 21 cm per hari
+g3: Daun tua menguning lebih dahulu karena kekurangan … || nitrogen || cahaya bulan || karbon
+g3: Pengaruh lama siang terhadap pembungaan disebut … || fotoperiodisme || fototropisme || etiolasi
+g3: Grafik pertumbuhan biasanya berbentuk … || huruf S || lingkaran || garis menurun
+info: Tumbuh dan Berkembang || 💧:Air:membangunkan enzim biji ;; ☀️:Cahaya:mengatur arah dan warna ;; 🧪:Hormon:auksin sampai etilen ;; 📏:Laju:pertambahan dibagi waktu || Yang paling kurang menjadi pembatas
+flow: Mencari Penyebab Tanaman Tidak Sehat || io:Input: gejala pada daun, batang, dan akar ;; p:Periksa air, cahaya, dan zat hara ;; p:Bandingkan dengan tanaman sehat ;; d:Apakah satu faktor jelas berbeda?|Lakukan percobaan dengan kontrol ;; p:Perbaiki faktor itu dan ukur lagi ;; io:Output: penyebab dan cara merawatnya
+## 9
+meta: sem=2 | el=3 | emoji=📏 | model=PBL | mode=read | tp=F.3.2
+title: Tumbuh Kembang Hewan dan Manusia serta Gangguannya
+desc: Menerapkan prinsip pertumbuhan dan perkembangan pada hewan dan manusia serta menganalisis gangguan seperti tengkes.
+tt: Masalah – garis pada Kartu Menuju Sehat
+mt: Garis yang Mendatar di Buku KIA
+text: Kader posyandu di Kelurahan Kalumata menunjukkan grafik berat badan dua balita. Garis milik Naya naik mengikuti pita hijau. Garis milik Rifki mendatar selama tiga bulan, padahal ia tidak terlihat sakit.¶Garis mendatar adalah tanda awal. Jika kekurangan gizi berlangsung lama, anak dapat mengalami [[tengkes]] atau stunting, yaitu tinggi badan jauh di bawah anak seumurnya. Perkembangan otaknya juga dapat terganggu.¶Masa paling menentukan adalah seribu hari pertama, yaitu 270 hari di dalam kandungan ditambah 730 hari sampai anak berumur dua tahun. Pada masa itu sel otak dan tulang bertambah sangat cepat. Bayi dianjurkan hanya menerima [[ASI]] selama enam bulan pertama.¶Pertumbuhan dipengaruhi gen, hormon, makanan, penyakit, dan kasih sayang. Hormon pertumbuhan dan tiroksin mengatur kecepatannya. Diare berulang membuat makanan tidak sempat diserap, sehingga air bersih sama pentingnya dengan makanan.¶Hewan juga tumbuh dengan cara berbeda. Nyamuk melewati telur, jentik, kepompong, dan dewasa. Perubahan bentuk ini disebut [[metamorfosis]]. Mengetahui tahapnya membantu kita memutus daur hidupnya.
+focus: Tengkes = gangguan pertumbuhan karena kekurangan gizi dan infeksi berulang dalam waktu lama ;; Seribu hari pertama = masa sejak kehamilan sampai anak berumur dua tahun ;; Metamorfosis = perubahan bentuk tubuh hewan selama perkembangannya
+fex: Telur → jentik → kepompong → nyamuk memerlukan sekitar 8–10 hari ;; Telur, ikan, dan daging menyediakan protein hewani untuk pertumbuhan ;; Zigot membelah menjadi morula, blastula, lalu gastrula
+quiz: Garis berat badan balita mendatar selama tiga bulan. Tindakan yang tepat adalah … || membawanya ke posyandu atau puskesmas untuk diperiksa || menunggu setahun || memberi minuman manis setiap jam || menghapus grafiknya || Gangguan yang ditemukan lebih awal lebih mudah diatasi.
+quiz: Seribu hari pertama terdiri atas … || 270 hari kehamilan dan 730 hari setelah lahir || 1.000 hari setelah lahir || 365 hari kehamilan dan 635 hari setelah lahir || 100 hari kehamilan dan 900 hari setelah lahir || 730 hari sama dengan dua tahun.
+quiz: Diare berulang dapat menyebabkan tengkes karena … || zat gizi tidak sempat diserap || anak bertambah tinggi || tulangnya mencair || gennya berubah || Usus terganggu dan nafsu makan turun.
+quiz: Menguras bak setiap minggu memutus daur nyamuk karena … || jentik terbuang sebelum menjadi dewasa || nyamuk dewasa tenggelam semua || telurnya menjadi ikan || airnya bertambah asin || Dari telur sampai dewasa perlu 8–10 hari.
+quiz: Urutan perkembangan embrio yang benar adalah … || zigot, morula, blastula, gastrula || morula, zigot, gastrula, blastula || gastrula, blastula, zigot, morula || blastula, zigot, morula, gastrula || Pembelahan, rongga, lalu lapisan.
+task: Dengan izin orang tuamu, lihat Kartu Menuju Sehat atau buku KIA milikmu atau adikmu. Salin lima titik berat badan ke grafik baru, lalu jelaskan arah garisnya tanpa menyebut nama.
+disc: Anak yang pendek sering diberi julukan oleh temannya. Apa akibat julukan itu terhadap perkembangan anak, dan apa yang sebaiknya dilakukan teman-temannya?
+pem: Rifki tidak demam dan tetap bermain, tetapi garis berat badannya mendatar. Mengapa kader posyandu khawatir? || Kader menimbang balita di posyandu || sky(#fdeef6,#ffffff) + ground(180,#efcfe0) + txt(90,167,"📏",46) + txt(195,167,"👶",48) + person(325,197,.85,#be185d) + txt(190,40,"mengapa garisnya mendatar?",20,#14306e) + txt(150,82,"270 + 730 = 1.000 hari",14,#b91c1c) + txt(200,217,"gizi · hormon · sehat · kasih sayang",12,#831843)
+lead: Pertumbuhan dapat diukur, dan ukuran yang dibaca lebih awal dapat menyelamatkan masa depan anak.
+sec: Dari zigot menjadi bayi || Zigot membelah menjadi morula dan blastula. Pada gastrula terbentuk tiga lapisan yang menjadi organ. || Ektoderm: saraf dan kulit; mesoderm: otot dan tulang; endoderm: usus
+sec: Tahap tumbuh kembang manusia || Bayi, balita, anak, remaja, dewasa, dan lansia. Pada masa puber hormon memunculkan ciri kelamin sekunder. || Puncak tumbuh remaja putri biasanya lebih awal
+sec: Metamorfosis || Sempurna: telur, larva, kepompong, dewasa. Tidak sempurna: telur, nimfa, dewasa. || Kupu-kupu dan nyamuk; belalang dan kecoak
+sec: Faktor yang memengaruhi || Gen menentukan batas, lingkungan menentukan apakah batas itu tercapai. || Protein hewani, zat besi, yodium, tidur, air bersih
+sec: Gangguan pertumbuhan || Tengkes, gizi buruk, kerdil karena kurang hormon, gigantisme, dan obesitas. || Pencegahan dimulai sejak ibu hamil
+lkpd: Membaca Grafik Tumbuh Kembang || 80 menit || Setiap kelompok menerima data rekaan tiga balita. Gambar grafiknya, bandingkan dengan pita rujukan, tentukan siapa yang perlu diperiksa, lalu susun menu sehari dari pangan lokal. ;; Tabel pengamatan: || Berat badan tiga balita rekaan (kg) || Umur (bulan);Balita 1;Balita 2;Balita 3 / 6;7,5;7,2;7,4 / 9;8,8;7,6;8,6 / 12;9,8;7,7;9,7 / 15;10,5;7,8;11,9 / Kesimpulan;…;…;…
+proj: Menu Seribu Hari || Kelompok (4–5 orang) || Bagaimana menyusun makanan bergizi dari pangan lokal dengan biaya terjangkau untuk anak di bawah dua tahun? || Buku menu tujuh hari dengan biaya, gizi utama, dan pesan kebersihan. || Wawancarai kader posyandu. ;; Data pangan lokal dan harganya. ;; Susun menu sesuai umur anak. ;; Minta petugas gizi memeriksanya. ;; Bagikan kepada orang tua balita. || “Piring kecil, masa depan besar.”
+game: Kabur dari Garis Merah || 📏 || escape || Pecahkan teka-teki tumbuh kembang agar grafiknya kembali naik. || Embrio dan tahap hidup ;; Metamorfosis ;; Gizi dan gangguan
+g1: Hasil penyatuan sel telur dan sperma disebut … || zigot || morula || gamet
+g1: Lapisan yang menjadi saraf dan kulit adalah … || ektoderm || endoderm || mesoderm
+g1: Masa munculnya ciri kelamin sekunder disebut … || puber || balita || lansia
+g1: ASI saja dianjurkan selama … || 6 bulan || 1 bulan || 24 bulan
+g1: Hormon pertumbuhan dihasilkan oleh … || hipofisis || pankreas || lambung
+g2: Metamorfosis nyamuk termasuk … || sempurna || tidak sempurna || tanpa perubahan
+g2: Hewan dengan metamorfosis tidak sempurna adalah … || belalang || kupu-kupu || nyamuk
+g2: Tahap nyamuk yang hidup di air adalah … || jentik dan kepompong || nyamuk dewasa || semua dewasa
+g2: Tahap ulat pada kupu-kupu disebut … || larva || nimfa || pupa
+g2: Katak muda yang hidup di air disebut … || berudu || nimfa || pupa
+g3: Tinggi badan jauh di bawah anak seumurnya karena kurang gizi lama disebut … || tengkes || obesitas || gigantisme
+g3: Sumber protein hewani lokal adalah … || ikan cakalang || sagu || kangkung
+g3: Kekurangan yodium dapat menyebabkan … || gondok dan hambatan perkembangan || rabun senja || sariawan
+g3: Pencegahan tengkes dimulai sejak … || ibu hamil || anak masuk SD || remaja
+g3: Kelebihan hormon pertumbuhan pada anak menyebabkan … || gigantisme || tengkes || anemia
+info: Tumbuh Kembang || 🥚:Awal:zigot sampai tiga lapisan ;; 📈:Grafik:garis harus naik ;; 🍳:Gizi:protein hewani setiap hari ;; 🧼:Sehat:air bersih, imunisasi || Seribu hari yang menentukan
+flow: Membaca Kartu Menuju Sehat || io:Input: berat dan umur balita ;; p:Gambar titik pada grafik ;; p:Hubungkan dengan titik bulan sebelumnya ;; d:Apakah garisnya naik mengikuti pita?|Rujuk ke puskesmas dan periksa makan serta penyakitnya ;; p:Lanjutkan makanan bergizi dan imunisasi ;; io:Output: tindakan untuk bulan berikutnya
+## 10
+meta: sem=2 | el=3 | emoji=🧫 | model=PBL | mode=read | tp=F.3.3
+title: Prinsip Bioteknologi Modern
+desc: Menganalisis alat dan tahapan rekayasa genetika, PCR, dan penyuntingan gen dalam bioteknologi modern.
+tt: Fenomena – insulin buatan bakteri
+mt: Pabrik Insulin yang Tidak Terlihat
+text: Kakek Fahri menyuntikkan insulin setiap hari. Dahulu insulin diambil dari pankreas sapi dan babi. Kini insulin manusia dibuat oleh bakteri di dalam tangki besar.¶Para ilmuwan memotong gen insulin manusia dengan [[enzim restriksi]], yaitu gunting yang mengenali urutan basa tertentu. Cincin DNA kecil milik bakteri, yang disebut [[plasmid]], dipotong dengan enzim yang sama agar ujungnya cocok.¶Kedua potongan disambung dengan enzim ligase, lalu plasmid gabungan dimasukkan ke bakteri. Tidak semua bakteri menerimanya. Yang berhasil dipilih dengan penanda, misalnya ketahanan terhadap antibiotik. Bakteri itu kemudian diperbanyak dan membuat insulin.¶Teknik lain adalah [[PCR]], yaitu penggandaan DNA di dalam tabung. Setiap putaran melipatgandakan DNA menjadi dua. Setelah 10 putaran, satu potong menjadi 2¹⁰ = 1.024 potong. PCR dipakai untuk mendeteksi virus dan memeriksa barang bukti.¶Teknik yang lebih baru, CRISPR-Cas9, bekerja seperti penyunting naskah. RNA pemandu mencari urutan yang dituju, lalu protein Cas9 memotongnya. Gen dapat dimatikan atau diperbaiki dengan tepat.
+focus: Enzim restriksi = enzim yang memotong DNA pada urutan basa tertentu ;; Plasmid = DNA berbentuk cincin pada bakteri yang dipakai membawa gen ;; PCR = teknik menggandakan potongan DNA dengan mengubah suhu berulang-ulang
+fex: Tahap PCR: 95 °C memisahkan rantai, sekitar 55 °C menempelkan primer, 72 °C memperpanjang rantai ;; Setelah 5 putaran PCR, 1 DNA menjadi 32 ;; Ligase menyambung gen dan plasmid seperti lem
+quiz: Gen dan plasmid dipotong dengan enzim restriksi yang sama agar … || ujungnya saling cocok || plasmidnya hilang || gennya menjadi protein || bakterinya mati || Ujung lengket dapat berpasangan.
+quiz: Enzim yang menyambung DNA adalah … || ligase || restriksi || amilase || lipase || Ligase bekerja seperti lem.
+quiz: Mulai dari satu DNA, setelah 6 putaran PCR diperoleh … || 64 || 12 || 36 || 6 || 2⁶.
+quiz: Bakteri yang membawa plasmid dapat dipilih karena … || memiliki gen penanda || berwarna hitam || tidak memiliki membran || lebih berat || Misalnya hanya bakteri itu yang tumbuh pada antibiotik.
+quiz: Bagian CRISPR yang mencari urutan tujuan adalah … || RNA pemandu || ligase || plasmid || ribosom || Cas9 memotong di tempat yang ditunjukkan.
+task: Buat model pemotongan DNA dari kertas. Tulis urutan basa pada dua pita, gunting pada GAATTC, lalu sambungkan gen “insulin” ke plasmid kertas. Foto setiap tahap.
+disc: Bakteri dapat membuat protein manusia. Apa yang harus dilakukan agar bakteri hasil rekayasa tidak terlepas ke lingkungan?
+pem: Bakteri tidak memiliki pankreas dan tidak pernah sakit diabetes. Mengapa ia dapat membuat insulin manusia? || Peneliti memeriksa cawan bakteri || sky(#e2f0fb,#ffffff) + ground(180,#bfd8ee) + txt(90,167,"🧫",50) + txt(195,167,"💉",46) + person(325,197,.85,#1d4ed8) + txt(190,40,"bakteri membuat insulin?",20,#14306e) + txt(150,82,"potong → sambung → salin",14,#b91c1c) + txt(200,217,"gen · plasmid · bakteri · protein",12,#1e3a8a)
+lead: Bioteknologi modern memakai alat yang sudah ada di alam untuk memindahkan, menggandakan, dan menyunting gen.
+sec: Bioteknologi lama dan modern || Cara lama memakai mikroorganisme utuh, misalnya membuat tape. Cara modern mengubah atau memindahkan gen. || Tape dan yoghurt; insulin rekombinan
+sec: Teknik DNA rekombinan || Pilih gen, potong, sambung ke plasmid, masukkan ke bakteri, pilih, lalu perbanyak. || Enzim restriksi dan ligase
+sec: PCR dan elektroforesis || PCR menggandakan DNA. Elektroforesis memisahkan potongan DNA menurut ukurannya dengan arus listrik. || Potongan pendek bergerak lebih jauh
+sec: Penyuntingan gen || CRISPR-Cas9 memotong urutan yang dituju sehingga gen dapat dimatikan atau diperbaiki. || Penelitian anemia sel sabit
+sec: Kultur jaringan || Sepotong jaringan ditumbuhkan menjadi tanaman utuh di media steril. Setiap sel tumbuhan membawa gen lengkap. || Disebut totipotensi
+lkpd: Memotong dan Menyambung DNA Kertas || 80 menit || Terima pita DNA gen dan cincin plasmid dari kertas. Cari urutan GAATTC, potong dengan pola ujung lengket, sambungkan, lalu periksa pasangan basanya. Setelah itu hitung hasil PCR setiap putaran. ;; Tabel pengamatan: || Penggandaan DNA dengan PCR || Putaran;Banyak DNA jika mulai dari 1;Banyak DNA jika mulai dari 5 / 1;2;10 / 3;…;… / 5;…;… / 8;…;… / 10;…;…
+proj: Museum Alat Gen || Kelompok (4 orang) || Bagaimana menjelaskan alat bioteknologi kepada pengunjung dengan benda sehari-hari? || Lima peraga: gunting, lem, cincin, mesin fotokopi, dan penyunting, lengkap dengan kartunya. || Cocokkan alat gen dengan benda. ;; Buat peraga dari barang bekas. ;; Tulis cara kerja dan contohnya. ;; Periksa kebenarannya bersama guru. ;; Layani pengunjung dan catat pertanyaannya. || “Gunting, lem, salin, sunting.”
+game: Roket Rekayasa || 🧫 || rocket || Luncurkan roket dengan menyusun tahapan dan alat bioteknologi. || Alat rekombinan ;; PCR ;; Penyuntingan dan kultur
+g1: Gunting DNA adalah enzim … || restriksi || ligase || amilase
+g1: Lem DNA adalah enzim … || ligase || restriksi || pepsin
+g1: DNA cincin pembawa gen disebut … || plasmid || ribosom || antibodi
+g1: DNA gabungan dari dua sumber disebut DNA … || rekombinan || rusak || tunggal
+g1: Pembuat insulin rekombinan adalah … || bakteri || kucing || virus flu
+g2: PCR dipakai untuk … DNA. || menggandakan || menghapus || memakan
+g2: Setelah 4 putaran PCR, 1 DNA menjadi … || 16 || 8 || 4
+g2: Pemisahan dua rantai DNA dilakukan pada suhu sekitar … || 95 °C || 55 °C || 4 °C
+g2: Pada elektroforesis, potongan yang bergerak paling jauh adalah yang … || pendek || panjang || berwarna
+g2: DNA bergerak ke kutub positif karena bermuatan … || negatif || positif || netral
+g3: Protein pemotong pada CRISPR adalah … || Cas9 || insulin || hemoglobin
+g3: Kemampuan satu sel tumbuhan menjadi tanaman utuh disebut … || totipotensi || transkripsi || etiolasi
+g3: Media kultur jaringan harus … || steril || berkuman || kering
+g3: Pembuatan tape termasuk bioteknologi … || konvensional || modern || rekombinan
+g3: Uji keberadaan virus dari usap hidung sering memakai … || PCR || kambium || USG
+info: Alat Bioteknologi || ✂️:Restriksi:memotong DNA ;; 🧴:Ligase:menyambung DNA ;; 🖨️:PCR:menggandakan DNA ;; 📝:CRISPR:menyunting gen || Alatnya berasal dari alam
+flow: Membuat Insulin dengan Bakteri || io:Input: gen insulin manusia dan plasmid ;; p:Potong keduanya dengan enzim restriksi yang sama ;; p:Sambung dengan ligase ;; p:Masukkan ke bakteri ;; d:Apakah bakteri membawa plasmid?|Buang, pilih yang tumbuh pada media penanda ;; io:Output: bakteri diperbanyak dan insulin dimurnikan
+## 11
+meta: sem=2 | el=3 | emoji=⚖️ | model=Debat | mode=read | tp=F.3.4
+title: Penerapan Bioteknologi dan Bioetika
+desc: Menganalisis manfaat, risiko, dan pertimbangan etis tanaman transgenik, kloning, terapi gen, dan sel punca.
+tt: Masalah – jagung yang tidak dimakan ulat
+mt: Rapat Desa tentang Jagung Tahan Ulat
+text: Petani di sebuah desa ditawari benih jagung yang tahan ulat. Benih itu membawa gen dari bakteri tanah Bacillus thuringiensis, sehingga disebut jagung Bt. Ulat yang memakan daunnya mati, sedangkan petani lebih jarang menyemprot.¶Tanaman yang menerima gen dari makhluk hidup lain disebut tanaman [[transgenik]]. Dalam rapat, petani muda setuju karena panennya lebih banyak. Petani lain bertanya tentang harga benih, serangga yang berguna, dan ulat yang mungkin menjadi kebal.¶Pertanyaan itu termasuk [[bioetika]], yaitu pertimbangan benar dan salah dalam penerapan ilmu hayati. Empat hal yang sering ditimbang adalah manfaat, bahaya, keadilan, dan hak orang untuk memilih.¶Di Indonesia, produk rekayasa genetik harus lulus pengkajian keamanan lingkungan dan pangan sebelum diedarkan. Produk pangannya perlu diberi [[label]] agar pembeli dapat memilih.¶Pertimbangan serupa berlaku untuk kloning hewan, sel punca, dan terapi gen. Mengobati anak yang sakit berbeda dengan memilih warna mata. Karena itu keputusan tidak cukup dibuat oleh ilmuwan. Masyarakat, dokter, pemuka agama, dan pemerintah ikut berbicara.
+focus: Transgenik = makhluk hidup yang membawa gen dari makhluk hidup lain ;; Bioetika = pertimbangan moral dalam penerapan ilmu hayati ;; Sel punca = sel yang belum memiliki tugas khusus dan dapat berubah menjadi berbagai sel
+fex: Padi emas membawa gen pembentuk provitamin A ;; Domba Dolly lahir pada 1996 sebagai hasil kloning dari sel ambing ;; Transplantasi sumsum tulang memakai sel punca darah untuk mengobati leukemia
+quiz: Jagung Bt tahan ulat karena … || membawa gen bakteri yang menghasilkan protein beracun bagi ulat || batangnya dicat || disiram racun setiap hari || tidak memiliki daun || Protein Bt merusak usus ulat tertentu.
+quiz: Label pada produk rekayasa genetik penting agar … || pembeli dapat memilih || harganya selalu naik || produknya tidak perlu diuji || rasanya berubah || Hak memilih termasuk bioetika.
+quiz: Menanam sebagian lahan dengan jagung biasa di sekitar jagung Bt bertujuan … || memperlambat munculnya ulat kebal || memberi makan bakteri || menambah pestisida || menghapus gen || Ulat yang tidak kebal tetap berkembang biak dan kawin dengan yang kebal.
+quiz: Domba hasil kloning memiliki gen inti yang sama dengan … || domba pemberi inti sel || domba yang mengandungnya || domba pejantan || semua domba || Inti sel menentukan sebagian besar gennya.
+quiz: Contoh pertanyaan keadilan dalam bioetika adalah … || apakah petani kecil mampu membeli benihnya || berapa panjang gennya || apa nama enzimnya || berapa suhu PCR-nya || Manfaat harus dapat dijangkau banyak orang.
+task: Baca label tiga produk olahan kedelai atau jagung di rumah. Catat apakah ada keterangan produk rekayasa genetik, lalu tulis pendapatmu tentang kejelasan label itu.
+disc: Terapi gen dapat menyembuhkan penyakit berat, tetapi biayanya miliaran rupiah. Siapa yang sebaiknya didahulukan, dan siapa yang membayar?
+pem: Jagung ini mengandung gen bakteri. Apakah kamu mau memakannya, dan informasi apa yang kamu perlukan sebelum menjawab? || Petani bermusyawarah tentang benih jagung || sky(#f3f0df,#ffffff) + ground(180,#d6cda4) + person(60,197,.85,#4d7c0f) + txt(140,167,"🌽",46) + txt(225,167,"⚖️",46) + person(325,197,.85,#7c3aed) + txt(195,40,"boleh ditanam atau tidak?",20,#14306e) + txt(190,82,"manfaat ↔ risiko",15,#b91c1c) + txt(200,217,"manfaat · bahaya · adil · memilih",12,#4a4015)
+lead: Kemampuan mengubah gen datang bersama tanggung jawab untuk menimbang akibatnya.
+sec: Bidang pertanian || Tanaman tahan hama, tahan kering, atau bergizi lebih. Perlu pengkajian terhadap serangga berguna dan tanaman liar. || Jagung Bt, tebu tahan kekeringan, padi emas
+sec: Bidang kesehatan || Insulin, vaksin, tes PCR, terapi gen, dan sel punca. Uji klinis dilakukan bertahap. || Persetujuan pasien setelah memperoleh penjelasan
+sec: Kloning || Inti sel tubuh dimasukkan ke sel telur tanpa inti. Tingkat keberhasilannya rendah dan kloning manusia ditolak secara luas. || Dolly: satu berhasil dari 277 percobaan
+sec: Empat pertimbangan bioetika || Manfaat, tidak merugikan, keadilan, dan penghormatan terhadap pilihan. || Setiap keputusan ditimbang dari keempatnya
+sec: Menyampaikan pendapat || Pendapat yang kuat memisahkan fakta, risiko yang belum pasti, dan nilai yang diyakini. || Saya setuju dengan syarat …
+lkpd: Rapat Desa tentang Benih || 80 menit || Bagi peran: petani, penjual benih, peneliti, peternak lebah, pembeli, dan kepala desa. Baca kartu data, sampaikan pertimbangan, lalu susun keputusan bersama yang memuat syarat. Hormati pendapat yang berbeda. ;; Tabel pengamatan: || Pertimbangan setiap peran || Peran;Manfaat;Risiko;Syarat yang diminta / Petani;…;…;… / Penjual benih;…;…;… / Peneliti;…;…;… / Peternak lebah;…;…;… / Pembeli;…;…;…
+proj: Panduan Memilih dengan Label || Kelompok (4 orang) || Bagaimana membantu keluarga memahami label produk rekayasa genetik tanpa membuat takut? || Panduan satu halaman, kuis singkat, dan hasil uji kepada sepuluh keluarga. || Kumpulkan contoh label. ;; Cari aturan yang berlaku dari sumber resmi. ;; Tulis penjelasan yang seimbang. ;; Uji pemahaman sepuluh keluarga. ;; Perbaiki dan bagikan. || “Baca, pahami, baru memilih.”
+game: Duel Bioetika || ⚖️ || duel || Adu cepat membedakan fakta, manfaat, risiko, dan pertimbangan etis. || Produk bioteknologi ;; Kloning dan kesehatan ;; Bioetika
+g1: Makhluk hidup yang membawa gen dari makhluk lain disebut … || transgenik || homozigot || epifit
+g1: Gen Bt berasal dari … || bakteri || ulat || manusia
+g1: Padi emas dirancang untuk menambah … || provitamin A || lemak || garam
+g1: Manfaat jagung Bt adalah … || penyemprotan berkurang || ulat bertambah || tanah mengeras
+g1: Risiko yang harus dipantau pada jagung Bt adalah … || ulat menjadi kebal || jagung menjadi hewan || air menjadi asin
+g2: Domba hasil kloning pertama bernama … || Dolly || Molly || Cas
+g2: Sel yang dapat berubah menjadi berbagai sel disebut … || sel punca || sel darah merah || sel kulit mati
+g2: Memasukkan gen sehat untuk mengobati penyakit disebut … || terapi gen || fermentasi || transfusi
+g2: Kloning Dolly memakai inti dari sel … || tubuh || sperma || bakteri
+g2: Uji obat pada manusia harus didahului oleh … || persetujuan setelah penjelasan || paksaan || undian
+g3: Pertimbangan moral dalam ilmu hayati disebut … || bioetika || biomassa || biopsi
+g3: “Apakah petani miskin mampu membelinya?” adalah pertanyaan … || keadilan || warna || kecepatan
+g3: Hak pembeli untuk tahu dipenuhi dengan … || label || diskon || undian
+g3: Pernyataan yang berupa fakta adalah … || jagung Bt membawa gen bakteri || jagung Bt pasti jahat || jagung Bt paling indah
+g3: Keputusan yang baik tentang teknologi memerlukan … || data dan musyawarah || tebakan || satu suara saja
+info: Menimbang Bioteknologi || 🌾:Manfaat:hasil dan kesehatan ;; ⚠️:Bahaya:lingkungan dan tubuh ;; 🤝:Adil:terjangkau semua ;; 🏷️:Memilih:label yang jelas || Setuju atau tidak, sertakan alasan
+flow: Mengambil Keputusan Bioetika || io:Input: usulan penerapan bioteknologi ;; p:Kumpulkan data manfaat dan risiko ;; p:Dengar pihak yang terdampak ;; d:Apakah risikonya dapat dikendalikan?|Tunda dan minta penelitian tambahan ;; p:Tetapkan syarat dan pengawasan ;; io:Output: keputusan beserta alasannya
+## 12
+meta: sem=2 | el=3 | emoji=🍌 | model=PjBL | mode=project | tp=F.3.5
+title: Proyek Usulan Bioteknologi untuk Daerah
+desc: Merancang usulan penerapan bioteknologi untuk masalah lokal dengan data, tahapan, biaya, keselamatan, dan pertimbangan bioetika.
+tt: Proyek – pisang mulu bebe dari Halmahera
+mt: Menyelamatkan Pisang Mulu Bebe
+text: Pisang mulu bebe adalah pisang khas Halmahera Utara. Bentuknya melengkung seperti paruh bebek. Petani mengeluh karena anakannya sedikit dan sebagian membawa penyakit layu. Kelompok Marlina memilih masalah ini untuk proyek akhir.¶Mereka mengusulkan [[kultur jaringan]]. Sepotong kecil tunas yang sehat ditumbuhkan di dalam botol steril berisi zat hara, gula, dan hormon. Karena setiap sel membawa gen lengkap, potongan itu dapat menjadi tanaman utuh yang sama dengan induknya.¶Perhitungannya menarik. Jika satu tunas menjadi empat setiap empat minggu, setelah 12 minggu satu tunas menjadi 4 × 4 × 4 = [[64]] bibit. Dengan anakan biasa, petani hanya memperoleh sekitar lima bibit setahun.¶Mereka juga menulis batasnya. Sebagian botol terkontaminasi jamur. Bibit yang seragam mudah terserang penyakit yang sama. Karena itu mereka mengusulkan memakai beberapa induk agar [[keragaman]] tetap terjaga.¶Usulan yang baik tidak berhenti pada teknologi. Kelompok itu menghitung biaya, menentukan siapa yang merawat bibit, dan meminta pendapat petani. Kepemilikan hasilnya disepakati sejak awal agar manfaatnya kembali ke desa.
+focus: Kultur jaringan = penumbuhan sepotong jaringan menjadi tanaman utuh di media steril ;; Kontaminasi = masuknya jamur atau bakteri ke dalam media ;; Aklimatisasi = pembiasaan bibit dari botol ke lingkungan luar secara bertahap
+fex: Setelah 8 minggu satu tunas menjadi 4 × 4 = 16 ;; Jika 20 dari 100 botol terkontaminasi, keberhasilannya 80% ;; Auksin mendorong akar, sitokinin mendorong tunas
+quiz: Satu tunas menjadi tiga setiap empat minggu. Setelah 12 minggu diperoleh … || 27 || 9 || 12 || 36 || 3 × 3 × 3.
+quiz: Botol kultur harus steril karena … || jamur dan bakteri tumbuh cepat pada media bergula || tunas takut udara || air menjadi beku || gennya berubah warna || Mikroorganisme mengalahkan tunas.
+quiz: Beberapa induk dipakai agar … || keragaman gennya tetap ada || bibitnya seragam semua || botolnya lebih indah || hormonnya hilang || Penyakit tidak menyerang semuanya sekaligus.
+quiz: Bibit dari botol tidak langsung ditanam di kebun karena … || harus dibiasakan dengan udara luar || tidak memiliki daun || bersifat racun || terlalu berat || Tahap ini disebut aklimatisasi.
+quiz: Bagian usulan yang menunjukkan bioetika adalah … || kesepakatan manfaat bagi petani pemilik pisang || ukuran botol || warna penutup || suhu ruangan || Keadilan bagi pemilik sumber daya.
+task: Tulis tiga masalah pangan, kesehatan, atau lingkungan di daerahmu. Pilih satu yang mungkin dibantu bioteknologi, lalu tulis alasan dan satu risikonya.
+disc: Jika perusahaan luar memperbanyak pisang mulu bebe dan menjualnya, hak apa yang seharusnya dimiliki petani Halmahera?
+pem: Dari satu tunas kecil di dalam botol, dapatkah seluruh desa memperoleh bibit pisang yang sehat? || Murid memeriksa botol bibit pisang || sky(#fbf6d3,#ffffff) + ground(180,#d3d996) + txt(90,167,"🍌",50) + txt(195,167,"🧪",48) + person(325,197,.85,#a16207) + txt(190,40,"satu tunas untuk satu desa?",20,#14306e) + txt(150,82,"1 → 4 → 16 → 64",16,#b91c1c) + txt(200,217,"masalah · usulan · data · kesepakatan",12,#4d4a10)
+lead: Proyek penutup ini menggabungkan pewarisan, pertumbuhan, dan bioteknologi untuk masalah nyata di daerah.
+sec: Memilih masalah || Pilih masalah yang nyata, memiliki data, dan dapat dibantu ilmu hayati. Dengarkan orang yang mengalaminya. || Pisang layu, kompos sampah pasar, bibit pala
+sec: Menyusun usulan || Usulan memuat masalah, tujuan, cara kerja, jadwal, biaya, risiko, dan ukuran keberhasilan. || Satu halaman ringkasan memudahkan pembaca
+sec: Tahapan kultur jaringan || Pilih induk, sterilkan, tanam di media, perbanyak, dorong akar, lalu aklimatisasi. || Ruang bersih dan alat steril
+sec: Menghitung kelayakan || Bandingkan biaya setiap bibit, kecepatan, dan tingkat keberhasilan dengan cara biasa. || Rp600.000 untuk 200 bibit = Rp3.000 setiap bibit
+sec: Bioetika dan kesepakatan || Sepakati kepemilikan, pembagian manfaat, dan pengawasan sejak awal. || Nama petani pemilik varietas dicantumkan
+lkpd: Rancangan Usulan Bioteknologi || 80 menit, dilanjutkan dua minggu penyusunan || Tentukan masalah, wawancarai dua narasumber, pilih teknik, dan buat ringkasannya. Hitung perkiraan bibit atau produk, biaya, dan tingkat keberhasilan. Tukar rancangan dengan kelompok lain untuk diberi masukan. ;; Tabel pengamatan: || Perkiraan perbanyakan bibit || Minggu;Bibit jika 1 menjadi 4;Setelah 10% gagal pada akhir;Biaya setiap bibit (Rp) / 0;1;…;… / 4;4;…;… / 8;…;…;… / 12;…;…;… / 16;…;…;…
+proj: Pameran Solusi Hayati Maluku Utara || Kelompok (4–5 orang) || Bagaimana bioteknologi dapat membantu satu masalah di daerah kita dengan aman dan adil? || Usulan tertulis lima halaman, model atau peraga, dan pemaparan tujuh menit. || Pilih masalah dan kumpulkan datanya. ;; Rancang teknik dan tahapannya. ;; Hitung biaya, hasil, dan risikonya. ;; Tulis pertimbangan bioetikanya. ;; Paparkan kepada narasumber dan perbaiki. || “Ilmu dari botol, manfaat untuk desa.”
+game: Kabur dari Ruang Kultur || 🍌 || escape || Pecahkan teka-teki bibit steril sebelum jamur memenuhi botol. || Tahap kultur jaringan ;; Perhitungan bibit ;; Kelayakan dan bioetika
+g1: Media kultur mengandung zat hara, gula, dan … || hormon || pasir || sabun
+g1: Hormon yang mendorong tunas adalah … || sitokinin || etilen || asam absisat
+g1: Hormon yang mendorong akar adalah … || auksin || etilen || insulin
+g1: Tahap membiasakan bibit dengan udara luar adalah … || aklimatisasi || sterilisasi || replikasi
+g1: Tanaman hasil kultur jaringan memiliki gen yang … || sama dengan induknya || acak || hilang
+g2: 1 tunas menjadi 4 setiap bulan. Setelah 2 bulan … || 16 || 8 || 6
+g2: 15 dari 60 botol berjamur. Bagian yang gagal … || 25% || 15% || 45%
+g2: Biaya Rp500.000 untuk 100 bibit. Setiap bibit … || Rp5.000 || Rp50.000 || Rp500
+g2: 200 bibit dengan keberhasilan 90% menjadi … || 180 || 90 || 110
+g2: Usulan yang dapat dinilai keberhasilannya memiliki … || ukuran dan target || judul panjang || banyak gambar
+g3: Bahaya bibit yang semuanya seragam adalah … || terserang penyakit yang sama || terlalu beragam || tidak memiliki daun
+g3: Pihak yang harus dilibatkan sejak awal adalah … || petani pemilik pisang || pesaing || penonton
+g3: Pembagian manfaat yang jelas termasuk pertimbangan … || keadilan || suhu || warna
+g3: Risiko yang ditulis dalam usulan menunjukkan … || kejujuran || kelemahan bahasa || kemalasan
+g3: Masukan dari narasumber sebaiknya … || dipakai memperbaiki usulan || diabaikan || dihapus
+info: Usulan Bioteknologi || 🎯:Masalah:nyata dan berdata ;; 🧫:Teknik:tahap yang jelas ;; 💰:Layak:biaya dan hasil dihitung ;; 🤝:Adil:manfaat kembali ke desa || Teknologi untuk orang, bukan sebaliknya
+flow: Menyusun Usulan || io:Input: masalah hayati di daerah ;; p:Kumpulkan data dan pendapat warga ;; p:Pilih teknik dan hitung hasilnya ;; d:Apakah aman, layak, dan adil?|Ubah teknik atau tambahkan syarat ;; p:Tulis usulan dan paparkan ;; io:Output: usulan yang siap diperbaiki dan dijalankan

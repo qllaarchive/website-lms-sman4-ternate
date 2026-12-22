@@ -1,0 +1,258 @@
+## 1
+meta: sem=1 | el=1 | emoji=🌽 | model=PBL | mode=read | tp=F.1.1
+title: Hukum Mendel dalam Persilangan
+desc: Menerapkan hukum Mendel I dan II untuk meramalkan genotipe, fenotipe, dan peluang keturunan pada persilangan satu dan dua sifat.
+tt: Masalah – jagung kuning yang berbiji putih
+mt: Biji Putih di Kebun Pak Anwar
+text: Pak Anwar menanam jagung hibrida berbiji kuning di Sahu, Halmahera Barat. Ia menyimpan bijinya untuk musim berikutnya. Ternyata seperempat hasil panennya berbiji putih, padahal kedua induknya kuning.¶Gen untuk warna biji memiliki dua bentuk yang disebut [[alel]]. Alel kuning (K) dominan dan alel putih (k) resesif. Tanaman bergenotipe Kk tampak kuning, tetapi menyimpan alel putih.¶Ketika tanaman Kk membentuk gamet, alel K dan k berpisah ke gamet yang berbeda. Inilah hukum Mendel I atau hukum [[segregasi]]. Persilangan Kk × Kk menghasilkan KK, Kk, Kk, dan kk, sehingga perbandingan kuning dan putih 3 : 1.¶Jika dua sifat diperhatikan bersama, misalnya warna dan bentuk biji, setiap pasangan alel berpisah tanpa saling memengaruhi. Ini hukum Mendel II atau hukum pengelompokan bebas. Persilangan KkBb × KkBb menghasilkan perbandingan [[9 : 3 : 3 : 1]].¶Pak Anwar sekarang tahu mengapa benih hibrida tidak dapat disimpan begitu saja. Keturunannya beragam. Untuk mengetahui apakah tanaman kuning membawa alel putih, ia dapat menyilangkannya dengan tanaman putih.
+focus: Genotipe = susunan alel suatu makhluk hidup, misalnya KK, Kk, atau kk ;; Fenotipe = sifat yang tampak, misalnya biji kuning atau putih ;; Uji silang = persilangan dengan induk homozigot resesif untuk mengetahui genotipe
+fex: Kk × kk menghasilkan kuning dan putih dengan perbandingan 1 : 1 ;; Dari 400 biji hasil Kk × Kk diperkirakan 300 kuning dan 100 putih ;; Tanaman KkBb membentuk empat macam gamet: KB, Kb, kB, kb
+quiz: Persilangan Kk × Kk menghasilkan 240 tanaman. Perkiraan yang berbiji putih adalah … || 60 || 80 || 120 || 180 || Seperempat dari 240.
+quiz: Tanaman kuning disilangkan dengan tanaman putih dan menghasilkan separuh putih. Genotipe tanaman kuning itu adalah … || Kk || KK || kk || KKkk || Alel k harus berasal dari tanaman kuning.
+quiz: Banyak macam gamet dari genotipe KkBb adalah … || 4 || 2 || 8 || 16 || 2 × 2.
+quiz: Pada persilangan KkBb × KkBb, bagian keturunan yang resesif untuk kedua sifat adalah … || 1/16 || 3/16 || 9/16 || 1/4 || 1/4 × 1/4.
+quiz: Dua tanaman yang sama-sama kuning tetapi genotipenya KK dan Kk memiliki … || fenotipe sama, genotipe berbeda || genotipe sama, fenotipe berbeda || fenotipe dan genotipe sama || gamet yang selalu sama || Alel dominan menutupi alel resesif.
+task: Lempar dua koin 40 kali. Anggap gambar sebagai alel K dan angka sebagai alel k. Catat banyak KK, Kk, dan kk, lalu bandingkan dengan perbandingan 1 : 2 : 1.
+disc: Hasil lemparan koinmu tidak tepat 1 : 2 : 1. Apakah itu berarti hukum Mendel salah? Jelaskan dengan peluang dan jumlah percobaan.
+pem: Ayah dan ibu tanaman jagung ini berbiji kuning. Dari mana datangnya biji putih pada anak-anaknya? || Petani memegang jagung di kebun || sky(#fdf3d0,#ffffff) + ground(180,#c9dba0) + txt(90,167,"🌽",50) + txt(195,167,"🌱",46) + person(325,197,.85,#ca8a04) + txt(190,40,"dari mana biji putih?",20,#14306e) + txt(150,82,"Kk × Kk → 3 : 1",16,#b91c1c) + txt(200,217,"alel · gamet · peluang · keturunan",12,#4d5b14)
+lead: Hukum Mendel memungkinkan kita meramalkan sifat keturunan sebelum benihnya ditanam.
+sec: Istilah dasar || Alel dominan ditulis dengan huruf besar, alel resesif dengan huruf kecil. Homozigot memiliki dua alel sama, heterozigot dua alel berbeda. || KK dan kk homozigot, Kk heterozigot
+sec: Hukum Mendel I || Pasangan alel berpisah saat pembentukan gamet pada meiosis. Setiap gamet membawa satu alel. || Kk → gamet K dan k
+sec: Hukum Mendel II || Pasangan alel untuk sifat berbeda berpisah secara bebas jika terletak pada kromosom berbeda. || KkBb → KB, Kb, kB, kb
+sec: Menghitung peluang || Peluang dua kejadian yang harus terjadi bersama dikalikan. Peluang salah satu dari beberapa kejadian dijumlahkan. || Kuning dan bulat: 3/4 × 3/4 = 9/16
+sec: Uji silang dan silang balik || Uji silang memakai induk homozigot resesif. Silang balik memakai salah satu induknya. || Hasil 1 : 1 menandakan heterozigot
+lkpd: Persilangan dengan Kancing Berwarna || 80 menit || Isi dua kantong masing-masing dengan 20 kancing kuning (K) dan 20 kancing putih (k). Ambil satu kancing dari setiap kantong tanpa melihat, catat genotipenya, lalu kembalikan. Lakukan 80 kali dan bandingkan dengan ramalan. ;; Tabel pengamatan: || Hasil persilangan Kk × Kk dengan kancing || Genotipe;Fenotipe;Banyak yang diperoleh;Banyak yang diramalkan / KK;kuning;…;20 / Kk;kuning;…;40 / kk;putih;…;20
+proj: Kartu Ramal Benih || Kelompok (3–4 orang) || Bagaimana membantu petani meramalkan hasil persilangan sebelum menanam? || Kartu bergambar berisi tabel persilangan, peluang, dan saran memilih benih. || Pilih tanaman lokal dan satu sifatnya. ;; Cari sifat dominan dan resesifnya. ;; Buat tabel persilangan. ;; Hitung perkiraan hasil untuk 200 tanaman. ;; Uji kartu kepada petani atau orang tua. || “Tahu alelnya, tahu panennya.”
+game: Roket Persilangan || 🌽 || rocket || Luncurkan roket dengan menghitung gamet, genotipe, dan peluang keturunan. || Alel dan genotipe ;; Satu sifat ;; Dua sifat
+g1: Sifat yang tampak disebut … || fenotipe || genotipe || gamet
+g1: Genotipe kk termasuk … || homozigot resesif || heterozigot || homozigot dominan
+g1: Alel yang tertutup oleh alel dominan disebut … || resesif || kodominan || letal
+g1: Gamet dari genotipe KK adalah … || K saja || K dan k || k saja
+g1: Pemisahan pasangan alel terjadi pada … || meiosis || mitosis || pembuahan
+g2: Kk × Kk menghasilkan fenotipe … || 3 : 1 || 1 : 1 || 9 : 7
+g2: Kk × kk menghasilkan fenotipe … || 1 : 1 || 3 : 1 || semua dominan
+g2: KK × kk menghasilkan … || semua Kk || semua kk || separuh kk
+g2: Dari 100 keturunan Kk × Kk, yang bergenotipe Kk sekitar … || 50 || 25 || 75
+g2: Uji silang memakai induk … || homozigot resesif || homozigot dominan || heterozigot
+g3: Perbandingan fenotipe F2 dua sifat adalah … || 9 : 3 : 3 : 1 || 3 : 1 || 1 : 2 : 1
+g3: Gamet dari KkBB adalah … || KB dan kB || KB dan Kb || empat macam
+g3: Peluang kuning bulat dari KkBb × KkBb adalah … || 9/16 || 3/16 || 1/16
+g3: Dari 320 keturunan KkBb × KkBb, yang kkbb sekitar … || 20 || 60 || 180
+g3: Banyak macam gamet dari AaBbCc adalah … || 8 || 6 || 3
+info: Hukum Mendel || 🔤:Alel:besar dominan, kecil resesif ;; ✂️:Hukum I:pasangan alel berpisah ;; 🎲:Hukum II:sifat berbeda bebas ;; 🧪:Uji silang:membuka genotipe || Peluang meramalkan keturunan
+flow: Meramalkan Hasil Persilangan || io:Input: fenotipe kedua induk ;; d:Apakah genotipenya sudah diketahui?|Lakukan uji silang dahulu ;; p:Tulis macam gamet setiap induk ;; p:Susun tabel persilangan ;; p:Hitung perbandingan fenotipenya ;; io:Output: perkiraan banyak setiap keturunan
+## 2
+meta: sem=1 | el=1 | emoji=🐓 | model=Inkuiri | mode=read | tp=F.1.2
+title: Penyimpangan Semu Hukum Mendel
+desc: Menerapkan interaksi alel dan interaksi gen untuk menjelaskan perbandingan keturunan yang tampak menyimpang dari hukum Mendel.
+tt: Penyelidikan – empat bentuk pial ayam
+mt: Pial Ayam yang Tidak Ada Duanya
+text: Pak La Ode menyilangkan ayam berpial ros dengan ayam berpial biji. Semua anaknya berpial sumpel, bentuk yang tidak dimiliki kedua induknya. Ketika anak-anak itu disilangkan sesamanya, muncul empat bentuk pial.¶Bentuk pial ditentukan oleh dua pasang gen yang bekerja sama. Genotipe R_P_ menghasilkan sumpel, R_pp ros, rrP_ biji, dan rrpp tunggal. Kerja sama seperti ini disebut [[interaksi gen]]. Perbandingannya tetap 9 : 3 : 3 : 1.¶Pada sifat lain, perbandingan itu tampak berubah. Dua gen yang saling melengkapi menghasilkan 9 : 7. Pada [[epistasis]] dominan, satu gen menutupi gen lain sehingga hasilnya 12 : 3 : 1. Pada kriptomeri hasilnya 9 : 3 : 4, dan pada polimeri dapat 15 : 1.¶Jumlah semua perbandingan itu selalu 16. Alelnya tetap berpisah dan mengelompok bebas menurut Mendel. Hanya fenotipenya yang bergabung. Karena itu penyimpangannya disebut [[semu]].¶Interaksi juga terjadi antara dua alel dari gen yang sama. Bunga merah (MM) dan putih (mm) dapat menghasilkan bunga merah muda (Mm). Persilangan sesamanya memberi perbandingan 1 merah : 2 merah muda : 1 putih.
+focus: Penyimpangan semu = perubahan perbandingan fenotipe karena gen saling memengaruhi, sedangkan alelnya tetap berpisah menurut Mendel ;; Epistasis = keadaan satu gen menutupi pengaruh gen lain ;; Dominansi tidak penuh = keadaan heterozigot menampilkan sifat di antara kedua induk
+fex: Sifat komplementer: 9 : 7 ;; Kriptomeri: 9 : 3 : 4 ;; Kulit manusia dipengaruhi banyak gen yang pengaruhnya bertambah, contoh pewarisan poligenik
+quiz: Ayam berpial sumpel memiliki genotipe … || R_P_ || R_pp || rrP_ || rrpp || Kedua gen dominan hadir bersama.
+quiz: Perbandingan F2 sebesar 9 : 7 menunjukkan … || dua gen dominan harus hadir bersama || satu gen saja yang bekerja || alel tidak berpisah || kromosom berkurang || Disebut gen komplementer.
+quiz: Bunga merah muda (Mm) disilangkan sesamanya. Bagian keturunan yang merah muda adalah … || 1/2 || 1/4 || 3/4 || seluruhnya || 1 : 2 : 1.
+quiz: Dari 320 keturunan dengan perbandingan 12 : 3 : 1, banyak kelompok terkecil adalah … || 20 || 60 || 240 || 16 || 320 : 16.
+quiz: Penyimpangan ini disebut semu karena … || alel tetap berpisah menurut Mendel || hasilnya hanya khayalan || gennya hilang || tidak dapat dihitung || Hanya fenotipenya yang bergabung.
+task: Cari contoh bunga atau hewan di sekitarmu yang warnanya tampak seperti campuran kedua induknya. Gambarkan kemungkinan genotipenya dan jelaskan apakah itu dominansi tidak penuh.
+disc: Tinggi badan manusia tidak hanya terbagi menjadi tinggi dan pendek. Mengapa sifat seperti ini sulit dijelaskan dengan perbandingan 3 : 1?
+pem: Induknya berpial ros dan biji, tetapi semua anaknya berpial sumpel. Bagaimana bentuk baru dapat muncul tanpa ada induk yang memilikinya? || Peternak memperhatikan ayamnya || sky(#fdeee0,#ffffff) + ground(180,#dcc7a0) + txt(90,167,"🐓",50) + txt(195,167,"🐣",46) + person(325,197,.85,#c2410c) + txt(190,40,"bentuk baru dari mana?",20,#14306e) + txt(150,82,"9 : 3 : 3 : 1",17,#b91c1c) + txt(200,217,"gen bekerja sama · jumlah tetap 16",12,#7c2d12)
+lead: Gen jarang bekerja sendirian. Ketika dua gen bekerja sama, hasilnya dapat mengejutkan.
+sec: Dominansi tidak penuh dan kodominansi || Pada dominansi tidak penuh, heterozigot tampak di antaranya. Pada kodominansi, kedua sifat tampak bersama. || Merah muda; golongan darah AB
+sec: Interaksi bentuk pial || Dua gen menghasilkan empat bentuk: sumpel, ros, biji, dan tunggal. || 9 : 3 : 3 : 1
+sec: Komplementer dan kriptomeri || Komplementer memerlukan dua gen dominan. Pada kriptomeri, sifat gen dominan tersembunyi sampai bertemu gen dominan lain. || 9 : 7 dan 9 : 3 : 4
+sec: Epistasis dan polimeri || Epistasis dominan menutupi gen lain. Pada polimeri, beberapa gen menghasilkan sifat yang sama. || 12 : 3 : 1 dan 15 : 1
+sec: Cara mengenali pola || Jumlahkan bagiannya. Jika 16, kemungkinan dua gen terlibat. Kelompokkan 9, 3, 3, dan 1 yang fenotipenya sama. || 7 = 3 + 3 + 1; 4 = 3 + 1; 12 = 9 + 3
+lkpd: Memecahkan Pola Keturunan || 80 menit || Setiap kelompok menerima kartu hasil persilangan contoh. Hitung perbandingannya, cocokkan dengan pola 16, lalu tulis genotipe setiap fenotipe. Jelaskan alasan kelompok di papan tulis. ;; Tabel pengamatan: || Pola perbandingan pada empat kasus || Kasus;Data keturunan;Perbandingan;Jenis interaksi / Pial ayam;90 : 30 : 30 : 10;…;… / Bunga ungu dan putih;180 : 140;…;… / Kulit biji hitam, kuning, putih;240 : 60 : 20;…;… / Bunga ungu, merah, putih;180 : 60 : 80;…;…
+proj: Album Interaksi Gen || Kelompok (4 orang) || Bagaimana menjelaskan pola 9 : 7 dan 12 : 3 : 1 tanpa hafalan? || Album berisi lima halaman gambar, tabel warna, dan cerita setiap interaksi gen. || Bagi jenis interaksi kepada anggota. ;; Cari contoh makhluk hidupnya. ;; Warnai tabel 16 kotak. ;; Tulis penjelasan dengan bahasa sendiri. ;; Tukar album untuk saling memeriksa. || “Enam belas kotak, banyak cerita.”
+game: Duel Interaksi Gen || 🐓 || duel || Adu cepat mengenali pola perbandingan dan genotipenya. || Interaksi alel ;; Interaksi dua gen ;; Menghitung keturunan
+g1: Bunga merah × putih menghasilkan merah muda. Peristiwa ini disebut … || dominansi tidak penuh || epistasis || kriptomeri
+g1: Golongan darah AB adalah contoh … || kodominansi || epistasis || polimeri
+g1: Mm × Mm pada dominansi tidak penuh memberi perbandingan … || 1 : 2 : 1 || 3 : 1 || 9 : 7
+g1: MM × Mm menghasilkan … || separuh merah, separuh merah muda || semua putih || semua merah
+g1: Sifat yang ditentukan banyak gen disebut … || poligenik || letal || resesif
+g2: Pial rrpp berbentuk … || tunggal || sumpel || ros
+g2: Pola 12 : 3 : 1 menandakan … || epistasis dominan || komplementer || dominansi tidak penuh
+g2: Pola 9 : 3 : 4 menandakan … || kriptomeri || polimeri || kodominansi
+g2: Pola 15 : 1 menandakan … || polimeri || epistasis || komplementer
+g2: Jumlah bagian pada interaksi dua gen adalah … || 16 || 4 || 9
+g3: 160 keturunan berpola 9 : 7. Kelompok kecilnya … || 70 || 90 || 7
+g3: 320 keturunan berpola 15 : 1. Kelompok kecilnya … || 20 || 300 || 15
+g3: 480 keturunan berpola 9 : 3 : 4. Kelompok 4 berjumlah … || 120 || 90 || 270
+g3: 4 pada pola 9 : 3 : 4 berasal dari … || 3 + 1 || 9 − 5 || 2 + 2
+g3: Alel pada penyimpangan semu … || tetap berpisah || tidak berpisah || hilang
+info: Interaksi Gen || 🌸:Antara:merah muda, 1 banding 2 banding 1 ;; 🤝:Melengkapi:9 banding 7 ;; 🙈:Menutupi:12 banding 3 banding 1 ;; ➕:Menumpuk:15 banding 1 || Jumlahnya selalu enam belas
+flow: Mengenali Jenis Interaksi || io:Input: banyak setiap fenotipe keturunan ;; p:Jumlahkan dan bagi dengan 16 ;; p:Hitung bagian setiap fenotipe ;; d:Apakah polanya 9 : 3 : 3 : 1?|Cari bagian yang bergabung, misalnya 7, 4, atau 12 ;; p:Tentukan genotipe setiap kelompok ;; io:Output: jenis interaksi gen
+## 3
+meta: sem=1 | el=1 | emoji=🩸 | model=PBL | mode=read | tp=F.1.3
+title: Pola Hereditas pada Manusia
+desc: Menerapkan pola pewarisan golongan darah, sifat autosom, dan sifat terpaut kromosom X pada keluarga manusia.
+tt: Masalah – golongan darah yang berbeda dari orang tua
+mt: Golongan Darah Anak Pak Samsul
+text: Pak Samsul bergolongan darah A dan istrinya B. Anak pertama mereka bergolongan O. Tetangga mulai berbisik yang tidak benar. Bidan lalu menjelaskan bahwa hal itu wajar menurut ilmu pewarisan.¶Golongan darah ditentukan tiga macam alel: Iᴬ, Iᴮ, dan i. Alel Iᴬ dan Iᴮ sama-sama kuat, sedangkan i resesif. Pak Samsul bergenotipe Iᴬi dan istrinya Iᴮi. Peluang anaknya A, B, AB, dan O masing-masing [[1/4]].¶Sebagian sifat dibawa kromosom tubuh atau autosom, misalnya albino. Sifat ini muncul jika anak menerima alel resesif dari ayah dan ibu. Orang yang memiliki satu alel resesif tampak biasa dan disebut [[pembawa]].¶Sifat lain dibawa kromosom X, misalnya buta warna merah-hijau dan hemofilia. Laki-laki hanya memiliki satu X. Satu alel resesif sudah cukup membuatnya buta warna. Perempuan memerlukan dua alel. Karena itu buta warna lebih banyak pada laki-laki.¶Ibu pembawa dan ayah bermata biasa memiliki peluang 1/2 untuk mendapat anak laki-laki buta warna pada setiap kelahiran anak laki-laki. Sifat ini [[terpaut kromosom X]] dan tidak pernah diturunkan ayah kepada anak laki-lakinya.
+focus: Pembawa = orang yang memiliki satu alel resesif tetapi tampak biasa ;; Autosom = kromosom tubuh, 22 pasang pada manusia ;; Terpaut kromosom X = sifat yang gennya terletak pada kromosom X
+fex: Orang tua AB dan O hanya dapat memiliki anak A atau B ;; Albino: Aa × Aa memberi peluang anak albino 1/4 ;; XᴮXᵇ × XᴮY memberi peluang anak laki-laki buta warna 1/4 dari semua anak
+quiz: Ayah A (Iᴬi) dan ibu B (Iᴮi). Peluang anaknya bergolongan O adalah … || 1/4 || 1/2 || 0 || 3/4 || ii muncul satu dari empat.
+quiz: Orang tua AB dan O tidak mungkin memiliki anak bergolongan … || AB || A || B || A atau B || Anak menerima i dari orang tua O.
+quiz: Buta warna lebih banyak pada laki-laki karena … || laki-laki hanya memiliki satu kromosom X || laki-laki tidak memiliki retina || gennya terletak pada kromosom Y || perempuan tidak memiliki gennya || Satu alel resesif langsung tampak.
+quiz: Kedua orang tua berkulit biasa memiliki anak albino. Genotipe orang tuanya adalah … || Aa dan Aa || AA dan Aa || AA dan AA || aa dan aa || Keduanya pembawa.
+quiz: Seorang ayah buta warna menurunkan alel buta warna kepada … || semua anak perempuannya || semua anak laki-lakinya || separuh anak laki-lakinya || tidak ada anaknya || Anak perempuan menerima X dari ayah.
+task: Tanyakan golongan darah keluargamu dengan izin mereka. Tuliskan genotipe yang mungkin, lalu jelaskan apakah golongan darahmu sesuai. Jangan membagikan data keluarga di media sosial.
+disc: Sebagian orang memakai golongan darah untuk menebak watak seseorang. Apakah pewarisan golongan darah mendukung anggapan itu?
+pem: Ayah bergolongan darah A dan ibu B, tetapi anaknya O. Apakah itu mungkin? || Keluarga membaca kartu golongan darah || sky(#fde8ea,#ffffff) + ground(180,#efc9ce) + txt(90,167,"🩸",48) + txt(195,167,"👨‍👩‍👧",48) + person(325,197,.85,#be123c) + txt(190,40,"A dan B, anaknya O?",20,#14306e) + txt(150,82,"Iᴬi × Iᴮi",17,#b91c1c) + txt(200,217,"darah · autosom · kromosom X",12,#7f1d1d)
+lead: Pola pewarisan menjelaskan kemiripan dan perbedaan dalam keluarga, sekaligus mencegah prasangka.
+sec: Golongan darah ABO || Iᴬ dan Iᴮ kodominan, i resesif. Terdapat enam genotipe dan empat fenotipe. || A: IᴬIᴬ atau Iᴬi; O: ii
+sec: Rhesus || Alel Rh positif dominan terhadap Rh negatif. Ibu Rh negatif yang mengandung bayi Rh positif perlu dipantau dokter. || Rh negatif: rr
+sec: Sifat autosom || Autosom resesif: albino dan talasemia. Autosom dominan: polidaktili atau jari berlebih. || Dd menunjukkan jari berlebih
+sec: Sifat terpaut X || Buta warna dan hemofilia bersifat resesif pada kromosom X. Perempuan dapat menjadi pembawa. || Xᴮ biasa, Xᵇ buta warna
+sec: Jenis kelamin || Ibu selalu memberi X. Ayah memberi X atau Y, sehingga peluang laki-laki dan perempuan sama. || XX × XY → 1 : 1
+lkpd: Menghitung Peluang Keluarga || 80 menit || Setiap kelompok menerima empat kartu keluarga rekaan. Tentukan genotipe orang tua, buat tabel persilangan, dan hitung peluang setiap fenotipe. Bahas dengan bahasa yang menghormati. ;; Tabel pengamatan: || Peluang sifat pada empat keluarga rekaan || Keluarga;Orang tua;Genotipe;Peluang yang ditanya / 1;A dan B, anak O;…;anak AB: … / 2;AB dan O;…;anak B: … / 3;kedua orang tua pembawa albino;…;anak albino: … / 4;ibu pembawa buta warna, ayah biasa;…;anak laki-laki buta warna: …
+proj: Pojok Tanya Golongan Darah || Kelompok (4 orang) || Bagaimana meluruskan salah paham tentang golongan darah di sekolah? || Papan tanya jawab dan kartu “mungkin atau tidak mungkin” untuk pengunjung. || Kumpulkan anggapan yang beredar. ;; Pilih lima yang dapat diuji. ;; Buat tabel persilangannya. ;; Rancang kartu permainan. ;; Buka pojok tanya jawab saat istirahat. || “Pahami gennya, hentikan bisiknya.”
+game: Kabur dari Kamar Darah || 🩸 || escape || Pecahkan teka-teki genotipe keluarga untuk membuka pintu. || Golongan darah ;; Autosom ;; Kromosom X
+g1: Genotipe golongan darah O adalah … || ii || Iᴬi || IᴬIᴮ
+g1: Golongan darah AB memiliki genotipe … || IᴬIᴮ || Iᴬi || IᴮIᴮ
+g1: O × O hanya menghasilkan … || O || A || AB
+g1: IᴬIᴮ × ii menghasilkan … || A dan B || AB dan O || O saja
+g1: Alel yang resesif pada golongan darah adalah … || i || Iᴬ || Iᴮ
+g2: Albino muncul pada genotipe … || aa || Aa || AA
+g2: Aa × Aa. Peluang anak pembawa adalah … || 1/2 || 1/4 || 3/4
+g2: Banyak pasangan autosom manusia adalah … || 22 || 23 || 46
+g2: Jari berlebih (dominan) dapat muncul walaupun hanya satu … yang memilikinya. || orang tua || saudara jauh || tetangga
+g2: AA × aa menghasilkan anak yang … || semuanya pembawa || semuanya albino || separuh albino
+g3: Genotipe laki-laki buta warna adalah … || XᵇY || XᴮY || XᴮXᵇ
+g3: Anak laki-laki menerima kromosom X dari … || ibu || ayah || kakek dari ayah
+g3: Perempuan XᴮXᵇ disebut … || pembawa || buta warna || hemofilia
+g3: XᵇXᵇ × XᴮY. Semua anak laki-lakinya … || buta warna || biasa || pembawa
+g3: Penentu jenis kelamin anak adalah kromosom dari … || ayah || ibu || nenek
+info: Hereditas Manusia || 🩸:ABO:tiga alel, empat golongan ;; 👥:Autosom:dari ayah dan ibu ;; ♀️:Pembawa:satu alel resesif ;; ❌:Terpaut X:lebih banyak pada laki-laki || Pahami peluang, jauhi prasangka
+flow: Menentukan Pola Pewarisan || io:Input: data sifat dalam satu keluarga ;; p:Periksa apakah orang tua tanpa sifat memiliki anak dengan sifat ;; d:Apakah lebih banyak laki-laki yang terkena?|Kemungkinan terletak pada autosom ;; p:Uji dengan genotipe kromosom X ;; p:Hitung peluang anak berikutnya ;; io:Output: pola pewarisan dan peluangnya
+## 4
+meta: sem=1 | el=1 | emoji=👪 | model=PBL | mode=read | tp=F.1.4
+title: Peta Silsilah dan Pencegahan Kelainan Genetis
+desc: Menerapkan peta silsilah dan perhitungan peluang untuk membantu keluarga menghindari kelainan genetis pada keturunan.
+tt: Masalah – keputusan sebelum menikah
+mt: Pemeriksaan Darah Sebelum Pernikahan
+text: Adik Wulan menderita talasemia dan harus menerima transfusi darah setiap bulan. Ketika Wulan akan menikah, petugas puskesmas menganjurkan pemeriksaan darah untuk dirinya dan calon suaminya.¶Talasemia adalah kelainan autosom resesif. Tubuh penderitanya tidak dapat membuat hemoglobin dengan baik. Orang yang membawa satu alel tampak sehat, sehingga sering tidak tahu bahwa ia [[pembawa]].¶Untuk melihat pola penyakit dalam keluarga, petugas menggambar [[peta silsilah]]. Lingkaran berarti perempuan, kotak berarti laki-laki, dan bentuk yang diarsir berarti penderita. Dari peta itu genotipe anggota keluarga dapat diperkirakan.¶Jika kedua calon orang tua pembawa, setiap anak memiliki peluang 1/4 menderita, 1/2 menjadi pembawa, dan 1/4 bebas dari alel itu. Jika hanya satu yang pembawa, tidak ada anak yang menderita, tetapi peluang menjadi pembawa 1/2.¶Pemeriksaan tidak bertujuan melarang orang menikah. Pasangan memperoleh penjelasan tentang peluang dan pilihan yang ada. Percakapan seperti ini disebut [[konseling genetik]]. Keputusannya tetap milik pasangan.
+focus: Peta silsilah = bagan yang menunjukkan suatu sifat dalam beberapa generasi keluarga ;; Konseling genetik = percakapan dengan tenaga kesehatan tentang peluang dan pilihan terkait kelainan keturunan ;; Perkawinan sedarah = perkawinan antarkerabat dekat yang memperbesar peluang bertemunya alel resesif yang sama
+fex: Dua pembawa: peluang anak sakit 1/4 pada setiap kelahiran ;; Peluang dua anak berturut-turut sakit = 1/4 × 1/4 = 1/16 ;; Orang tua tampak sehat dengan anak sakit menunjukkan sifat resesif
+quiz: Dua orang tua pembawa talasemia sudah memiliki satu anak sakit. Peluang anak kedua sakit adalah … || 1/4 || 0 || 1/16 || 1 || Setiap kelahiran memiliki peluang yang sama.
+quiz: Pada peta silsilah, kotak yang diarsir berarti … || laki-laki penderita || perempuan penderita || laki-laki pembawa || perempuan sehat || Kotak untuk laki-laki, arsiran untuk penderita.
+quiz: Seorang pembawa menikah dengan orang yang tidak membawa alel talasemia. Peluang anaknya sakit adalah … || 0 || 1/4 || 1/2 || 3/4 || Anak hanya menerima paling banyak satu alel.
+quiz: Perkawinan sedarah meningkatkan risiko kelainan resesif karena … || kerabat dapat membawa alel resesif yang sama || jumlah kromosomnya berkurang || golongan darahnya selalu sama || gennya menjadi dominan || Alel itu berasal dari leluhur yang sama.
+quiz: Tujuan konseling genetik adalah … || memberi penjelasan agar pasangan dapat memutuskan || melarang pasangan menikah || menyalahkan keluarga || mengubah gen orang tua || Keputusannya milik pasangan.
+task: Buat peta silsilah keluarga rekaan tiga generasi dengan satu sifat yang tidak berbahaya, misalnya lesung pipi. Beri keterangan simbol dan tentukan genotipe yang mungkin.
+disc: Haruskah hasil pemeriksaan genetik seseorang diberitahukan kepada seluruh keluarga besarnya? Pertimbangkan manfaat dan hak pribadinya.
+pem: Wulan sehat, tetapi adiknya sakit sejak lahir. Dapatkah Wulan mewariskan penyakit itu kepada anaknya kelak? || Petugas menggambar peta silsilah || sky(#e6f0fb,#ffffff) + ground(180,#c6d8ec) + txt(85,150,"⬜",34) + txt(155,150,"⚪",34) + txt(120,176,"⬛",26) + txt(210,167,"🩺",44) + person(325,197,.85,#0369a1) + txt(190,40,"sehat, tetapi membawa?",20,#14306e) + txt(150,82,"Tt × Tt → 1/4",16,#b91c1c) + txt(200,217,"gambar · hitung · pahami · putuskan",12,#1e3a5f)
+lead: Peta silsilah mengubah cerita keluarga menjadi data yang dapat dihitung dan dibicarakan.
+sec: Membaca simbol || Kotak laki-laki, lingkaran perempuan, garis mendatar perkawinan, garis tegak keturunan, dan arsiran untuk penderita. || Generasi ditulis I, II, III
+sec: Ciri sifat resesif || Dapat melompati generasi. Orang tua yang tampak sehat dapat memiliki anak penderita. || Kedua orang tua heterozigot
+sec: Ciri sifat dominan || Muncul pada setiap generasi. Penderita memiliki paling sedikit satu orang tua penderita. || Contoh: polidaktili
+sec: Menghitung risiko || Tentukan genotipe yang pasti, lalu kalikan peluangnya. Peluang setiap kelahiran tidak bergantung pada anak sebelumnya. || Saudara sehat dari penderita: peluang pembawa 2/3
+sec: Mencegah kelainan || Pemeriksaan sebelum menikah, menghindari perkawinan sedarah, konseling genetik, dan pemantauan kehamilan. || Data genetik harus dirahasiakan
+lkpd: Menelusuri Tiga Silsilah || 80 menit || Amati tiga peta silsilah rekaan. Tentukan apakah sifatnya dominan, resesif, atau terpaut X, tulis genotipe setiap anggota, lalu hitung peluang anak berikutnya. Sampaikan hasilnya seperti berbicara kepada keluarga sungguhan. ;; Tabel pengamatan: || Hasil penelusuran silsilah || Silsilah;Ciri yang terlihat;Pola pewarisan;Peluang anak berikutnya / 1;orang tua sehat, anak sakit;…;… / 2;muncul di setiap generasi;…;… / 3;hanya laki-laki yang terkena;…;…
+proj: Brosur Sebelum Menikah || Kelompok (4 orang) || Bagaimana mengajak calon pengantin memeriksakan darah tanpa menakuti mereka? || Brosur lipat tiga dengan peta silsilah, peluang, dan tempat pemeriksaan. || Wawancarai petugas puskesmas. ;; Pilih informasi yang paling penting. ;; Gambar contoh silsilah. ;; Tulis dengan bahasa ramah. ;; Minta petugas memeriksa isinya. || “Tahu lebih awal, siap lebih baik.”
+game: Roket Silsilah || 👪 || rocket || Luncurkan roket dengan membaca simbol, pola, dan peluang keluarga. || Simbol silsilah ;; Pola pewarisan ;; Peluang dan pencegahan
+g1: Lingkaran pada peta silsilah berarti … || perempuan || laki-laki || kembar
+g1: Bentuk yang diarsir berarti … || penderita || sehat || meninggal
+g1: Garis mendatar antara kotak dan lingkaran berarti … || perkawinan || saudara || sepupu
+g1: Angka Romawi pada silsilah menunjukkan … || generasi || umur || golongan darah
+g1: Kotak yang tidak diarsir berarti … || laki-laki tanpa sifat itu || perempuan penderita || laki-laki penderita
+g2: Sifat yang melompati generasi biasanya … || resesif || dominan || menular
+g2: Sifat yang muncul di setiap generasi biasanya … || dominan || resesif || terpaut Y saja
+g2: Orang tua sehat memiliki anak talasemia. Genotipe orang tuanya … || Tt dan Tt || TT dan TT || tt dan tt
+g2: Sifat yang hampir hanya mengenai laki-laki mungkin … || terpaut X resesif || autosom dominan || bukan keturunan
+g2: Penderita talasemia bergenotipe … || tt || Tt || TT
+g3: Tt × TT. Peluang anak pembawa adalah … || 1/2 || 1/4 || 0
+g3: Dua pembawa. Peluang anak tidak sakit adalah … || 3/4 || 1/4 || 1/2
+g3: Peluang dua anak berturut-turut sakit dari dua pembawa adalah … || 1/16 || 1/4 || 1/8
+g3: Pemeriksaan talasemia sebaiknya dilakukan … || sebelum menikah || setelah anak kelima || ketika lansia
+g3: Hasil pemeriksaan genetik bersifat … || rahasia || bebas disebarkan || tidak penting
+info: Silsilah Keluarga || ⬜:Kotak:laki-laki ;; ⚪:Lingkaran:perempuan ;; ⬛:Arsiran:penderita ;; 🩺:Konseling:peluang dan pilihan || Peluang sama pada setiap kelahiran
+flow: Menilai Risiko Keturunan || io:Input: riwayat penyakit dalam keluarga ;; p:Gambar peta silsilah tiga generasi ;; p:Tentukan pola pewarisannya ;; d:Apakah kedua calon orang tua pembawa?|Risiko anak sakit pada sifat resesif adalah nol ;; p:Hitung peluang dan bicarakan pilihannya ;; io:Output: keputusan pasangan yang memahami risikonya
+## 5
+meta: sem=1 | el=2 | emoji=🦜 | model=Inkuiri | mode=read | tp=F.2.1
+title: Teori dan Bukti Evolusi
+desc: Mengaitkan mekanisme evolusi, terutama seleksi alam, dengan bukti fosil, struktur tubuh, sebaran makhluk hidup, dan DNA.
+tt: Fenomena – surat dari Ternate
+mt: Surat Wallace dari Ternate
+text: Pada tahun 1858, Alfred Russel Wallace terbaring demam ketika bekerja di Maluku Utara. Dalam keadaan sakit ia menulis gagasannya, lalu mengirimnya dari Ternate kepada Charles Darwin di Inggris. Surat itu mendorong keduanya diumumkan bersama pada tahun yang sama.¶Gagasannya sederhana. Makhluk hidup menghasilkan lebih banyak anak daripada yang dapat bertahan. Setiap anak sedikit berbeda. Yang sifatnya paling sesuai dengan lingkungan lebih mungkin hidup dan berkembang biak. Proses ini disebut [[seleksi alam]].¶Wallace juga memperhatikan bahwa hewan di bagian barat Indonesia mirip hewan Asia, sedangkan di timur mirip hewan Australia. Batas khayal di antara keduanya disebut garis Wallace. Halmahera memiliki kuskus dan burung [[bidadari halmahera]] yang tidak ditemukan di Jawa.¶Bukti lain datang dari fosil dan susunan tubuh. Tangan manusia, sayap kelelawar, dan sirip paus memiliki susunan tulang yang serupa walaupun tugasnya berbeda. Struktur seperti ini disebut [[homolog]].¶Perbandingan DNA memperkuatnya. Makin sedikit perbedaan urutan basa, makin dekat hubungan kekerabatannya. Evolusi terjadi pada populasi selama banyak generasi, bukan pada satu individu yang berubah karena keinginannya.
+focus: Seleksi alam = proses ketika individu yang sifatnya sesuai lingkungan lebih banyak bertahan dan berkembang biak ;; Homolog = struktur yang asalnya sama walaupun tugasnya dapat berbeda ;; Analog = struktur yang tugasnya sama tetapi asalnya berbeda
+fex: Sayap burung dan sayap serangga bersifat analog ;; Kuskus Halmahera termasuk hewan berkantong seperti kerabatnya di Australia ;; Bakteri kebal antibiotik adalah contoh seleksi yang dapat diamati dalam waktu singkat
+quiz: Bakteri menjadi kebal terhadap antibiotik karena … || bakteri yang sudah kebal bertahan dan berkembang biak || setiap bakteri belajar melawan obat || antibiotik mengajari bakteri || bakteri memakan obatnya || Seleksi bekerja pada keragaman yang sudah ada.
+quiz: Tangan manusia dan sirip paus termasuk struktur … || homolog || analog || rudimenter || buatan || Susunan tulangnya serupa.
+quiz: Hewan Halmahera mirip hewan Australia karena … || letaknya di sebelah timur garis Wallace || suhunya sama dengan Jawa || dibawa pedagang setiap tahun || semuanya burung || Sejarah geologi dan lautnya memisahkan dari Asia.
+quiz: Perbedaan DNA manusia dengan hewan P 1%, dengan Q 8%, dan dengan R 15%. Kerabat terdekatnya adalah … || P || Q || R || Q dan R || Perbedaannya paling sedikit.
+quiz: Pernyataan yang sesuai dengan seleksi alam adalah … || populasi berubah selama banyak generasi || satu individu berevolusi seumur hidupnya || jerapah memanjangkan leher karena ingin || semua anak selalu sama || Perubahan terjadi pada populasi.
+task: Pilih dua hewan yang bentuk tubuhnya mirip, misalnya ikan hiu dan lumba-lumba. Cari apakah kemiripannya homolog atau analog, lalu jelaskan alasannya.
+disc: Darwin sering disebut sendirian sebagai penemu seleksi alam. Bagaimana sebaiknya buku pelajaran menuliskan peran Wallace dan Ternate?
+pem: Salah satu gagasan terbesar dalam biologi dikirim lewat surat dari Ternate. Apa yang dilihat Wallace di pulau-pulau ini? || Penjelajah menulis surat di tepi pantai || sky(#dcf0ee,#ffffff) + sea(162,#7cc4dc,#3b93b8) + mount(110,164,170,70) + ground(188,#ead9b0) + txt(80,178,"🦜",42) + txt(200,178,"✉️",40) + person(325,197,.85,#0f766e) + txt(190,40,"apa yang dilihat Wallace?",20,#14306e) + txt(250,80,"Ternate, 1858",14,#b91c1c) + txt(200,219,"beragam · bersaing · bertahan · berubah",11,#7c2d12)
+lead: Evolusi menjelaskan mengapa makhluk hidup beragam sekaligus memiliki banyak persamaan.
+sec: Gagasan sebelum Darwin || Lamarck menduga bagian yang sering dipakai membesar lalu diwariskan. Dugaan itu tidak didukung bukti pewarisan gen. || Otot atlet tidak otomatis diwariskan
+sec: Seleksi alam || Keragaman, pewarisan, kelebihan anak, dan perbedaan peluang hidup menghasilkan perubahan populasi. || Darwin dan Wallace, 1858
+sec: Bukti evolusi || Fosil, struktur homolog, organ sisa, kemiripan embrio, sebaran makhluk hidup, dan DNA. || Tulang ekor manusia termasuk struktur sisa
+sec: Mekanisme lain || Mutasi menghasilkan alel baru. Hanyutan genetik mengubah populasi kecil secara kebetulan. Perpindahan membawa alel ke populasi lain. || Pulau kecil mudah mengalami hanyutan genetik
+sec: Terbentuknya spesies || Populasi yang terpisah lama dapat berubah sampai tidak lagi menghasilkan keturunan subur bersama. || Pulau dan gunung menjadi pemisah
+lkpd: Jejak Wallace di Peta || 80 menit || Tandai daerah asal sepuluh hewan pada peta Indonesia, lalu tarik garis Wallace. Bandingkan hewan di kedua sisi dan jelaskan polanya dengan kedalaman laut serta sejarah daratan. ;; Tabel pengamatan: || Sebaran beberapa hewan Indonesia || Hewan;Daerah asal;Barat atau timur garis Wallace;Kerabat terdekat / Harimau;Sumatra;…;Asia / Kuskus;Halmahera;…;Australia / Bidadari halmahera;Halmahera;…;… / Orangutan;Kalimantan;…;… / Kakatua putih;Maluku Utara;…;…
+proj: Jalan Kaki Bersama Wallace || Kelompok (4–5 orang) || Bagaimana mengenalkan peran Ternate dalam sejarah ilmu evolusi kepada wisatawan? || Rute jalan kaki singkat dengan lima titik cerita dan kartu keterangan. || Cari sumber tentang Wallace di Ternate. ;; Pisahkan fakta dan cerita yang belum pasti. ;; Pilih lima titik yang aman. ;; Tulis kartu cerita bergambar. ;; Pandu satu kelompok pengunjung. || “Dari Ternate, untuk dunia.”
+game: Kabur dari Pulau Wallace || 🦜 || escape || Pecahkan teka-teki bukti evolusi agar kapal surat dapat berlayar. || Seleksi alam ;; Bukti evolusi ;; Mekanisme dan spesies
+g1: Gagasan seleksi alam diumumkan bersama atas nama Darwin dan … || Wallace || Lamarck || Mendel
+g1: Seleksi alam bekerja pada … || populasi || satu individu || batu
+g1: Surat Wallace kepada Darwin dikirim dari … || Ternate || Jakarta || London
+g1: Individu yang paling sesuai lingkungan lebih mungkin … || berkembang biak || punah || berhenti makan
+g1: Dugaan bahwa sifat yang dilatih diwariskan berasal dari … || Lamarck || Darwin || Wallace
+g2: Sayap burung dan sayap kupu-kupu bersifat … || analog || homolog || identik
+g2: Sisa makhluk hidup yang membatu disebut … || fosil || mineral || koral
+g2: Tulang ekor manusia termasuk struktur … || sisa || buatan || analog
+g2: Kekerabatan paling dekat ditunjukkan oleh perbedaan DNA yang … || paling sedikit || paling banyak || berubah setiap hari
+g2: Garis Wallace memisahkan hewan bercorak … || Asia dan Australia || Afrika dan Eropa || laut dan udara
+g3: Sumber alel baru adalah … || mutasi || seleksi || kepunahan
+g3: Perubahan kebetulan pada populasi kecil disebut … || hanyutan genetik || mitosis || fermentasi
+g3: Dua populasi menjadi spesies berbeda jika tidak lagi … || menghasilkan keturunan subur bersama || hidup di darat || makan makanan sama
+g3: Pemisah geografis dapat berupa … || laut || warna bulu || suara
+g3: Kuskus termasuk hewan … || berkantong || bertelur || bersisik
+info: Evolusi || 🎨:Beragam:setiap anak berbeda ;; ⚔️:Bersaing:tidak semua bertahan ;; 🌿:Sesuai:lebih banyak berkembang biak ;; ⏳:Berubah:setelah banyak generasi || Populasi yang berevolusi
+flow: Menjelaskan Perubahan Populasi || io:Input: perubahan sifat pada suatu populasi ;; p:Cari keragaman sifat sejak awal ;; p:Tentukan tekanan dari lingkungan ;; d:Apakah sifatnya diwariskan?|Perubahan itu bukan hasil evolusi ;; p:Bandingkan peluang berkembang biak ;; io:Output: penjelasan dengan seleksi alam atau mekanisme lain
+## 6
+meta: sem=1 | el=2 | emoji=🐦 | model=PjBL | mode=project | tp=F.2.2
+title: Proyek Simulasi Seleksi Alam
+desc: Merancang simulasi seleksi alam, menghitung perubahan frekuensi alel, dan mengaitkannya dengan keanekaragaman serta kelangsungan hidup organisme.
+tt: Proyek – burung pemangsa dan biji berwarna
+mt: Biji yang Selamat di Lapangan Sekolah
+text: Kelompok Iksan menebar 100 biji kacang hijau dan 100 biji jagung kuning di rumput lapangan. Sepuluh teman berperan sebagai burung dan mengambil biji selama satu menit. Biji yang tersisa dianggap berkembang biak.¶Pada putaran pertama tersisa 70 biji hijau dan 30 biji kuning. Biji hijau tidak mudah terlihat di rumput. Persentase hijau naik dari 50% menjadi [[70%]]. Setelah tiga putaran, hampir semua yang tersisa berwarna hijau.¶Kelompok itu menghitung perubahan dengan [[frekuensi alel]], yaitu bagian suatu alel di dalam populasi. Jika frekuensi alel dominan p dan resesif q, maka p + q = 1. Dalam populasi yang seimbang, genotipenya p², 2pq, dan q².¶Keseimbangan itu disebut hukum [[Hardy-Weinberg]]. Syaratnya antara lain populasi besar, kawin acak, tanpa mutasi, tanpa perpindahan, dan tanpa seleksi. Jika frekuensinya berubah, berarti populasi sedang berevolusi.¶Mereka lalu mengulang permainan di tanah yang cokelat. Hasilnya terbalik. Sifat yang menguntungkan ternyata bergantung pada lingkungan. Karena itu keragaman menjadi bekal suatu spesies ketika lingkungannya berubah.
+focus: Frekuensi alel = bagian suatu alel dari semua alel gen itu dalam populasi ;; Hukum Hardy-Weinberg = frekuensi alel tetap jika tidak ada seleksi, mutasi, perpindahan, dan kawin tidak acak pada populasi besar ;; Adaptasi = sifat yang diwariskan dan membantu makhluk hidup bertahan di lingkungannya
+fex: Jika q² = 0,16 maka q = 0,4 dan p = 0,6 ;; Pembawa = 2pq = 2 × 0,6 × 0,4 = 0,48 atau 48% ;; Dari 1.000 orang dengan q² = 0,01 terdapat sekitar 10 penderita dan 180 pembawa
+quiz: Biji hijau lebih banyak tersisa di rumput karena … || sulit dilihat pemangsa || lebih berat || tumbuh lebih cepat || tidak dapat dimakan || Warnanya menyamar dengan lingkungan.
+quiz: Dalam populasi seimbang, penderita sifat resesif 9%. Frekuensi alel resesifnya adalah … || 0,3 || 0,09 || 0,9 || 0,7 || √0,09.
+quiz: Jika q = 0,3, bagian pembawa dalam populasi adalah … || 0,42 || 0,21 || 0,49 || 0,09 || 2 × 0,7 × 0,3.
+quiz: Frekuensi alel suatu populasi berubah setiap generasi. Artinya … || populasi itu sedang berevolusi || populasi itu seimbang || gennya tidak diwariskan || datanya pasti salah || Syarat Hardy-Weinberg tidak terpenuhi.
+quiz: Keragaman penting bagi suatu spesies karena … || sebagian individu mungkin bertahan ketika lingkungan berubah || semua individu menjadi sama || mempercepat kepunahan || menghentikan mutasi || Tidak semua terkena akibat yang sama.
+task: Ulangi permainan biji dengan dua warna kertas di atas kain bermotif. Catat sisa setiap warna selama tiga putaran dan buat grafik persentasenya.
+disc: Manusia membiakkan ayam yang cepat besar. Apakah ini seleksi alam? Jelaskan perbedaan dan persamaannya.
+pem: Dua warna biji ditebar sama banyak, tetapi setelah tiga putaran hampir semuanya hijau. Siapa yang mengubah warnanya? || Murid menghitung biji di lapangan || sky(#e3f3df,#ffffff) + ground(180,#9ccb86) + txt(85,167,"🐦",46) + txt(190,170,"🫘",46) + person(325,197,.85,#15803d) + txt(190,40,"mengapa tinggal yang hijau?",20,#14306e) + txt(150,82,"50% → 70% → 84%",15,#b91c1c) + txt(200,217,"tebar · ambil · hitung · jelaskan",12,#14532d)
+lead: Simulasi sederhana memperlihatkan proses yang di alam memerlukan banyak generasi.
+sec: Merancang simulasi || Tentukan sifat yang beragam, tekanan lingkungan, lama setiap generasi, dan cara menghitung yang bertahan. || Warna biji, pemangsa, satu menit, sisa
+sec: Menghitung perubahan || Hitung persentase setiap sifat pada setiap generasi, lalu gambar grafik garis. || 70 dari 100 sisa = 70%
+sec: Hukum Hardy-Weinberg || p + q = 1 dan p² + 2pq + q² = 1. Mulailah dari q² karena fenotipe resesif mudah dikenali. || q² = 0,04 → q = 0,2 → 2pq = 0,32
+sec: Tiga arah seleksi || Seleksi terarah menguntungkan satu ujung, seleksi penstabil menguntungkan bagian tengah, seleksi pemecah menguntungkan kedua ujung. || Berat bayi lahir: penstabil
+sec: Keanekaragaman dan kelestarian || Populasi kecil dan seragam mudah punah. Menjaga habitat berarti menjaga keragaman gen. || Bidadari halmahera bergantung pada hutan
+lkpd: Permainan Pemangsa dan Biji || 80 menit, dilanjutkan pengolahan data || Tebar dua warna biji sama banyak di rumput. Ambil selama satu menit, hitung sisanya, lalu tambahkan biji sesuai perbandingan sisa sampai 200. Ulangi tiga putaran. Kumpulkan semua biji setelah selesai. ;; Tabel pengamatan: || Perubahan populasi biji || Putaran;Hijau di awal;Kuning di awal;Hijau tersisa;Kuning tersisa;Persentase hijau / 1;100;100;…;…;… / 2;…;…;…;…;… / 3;…;…;…;…;…
+proj: Laboratorium Seleksi Alam || Kelompok (4–5 orang) || Bagaimana menunjukkan bahwa lingkungan menentukan sifat yang bertahan? || Permainan simulasi dengan panduan, data dua lingkungan, grafik, dan kaitannya dengan hewan Maluku Utara. || Pilih sifat dan dua lingkungan. ;; Buat aturan yang adil. ;; Jalankan paling sedikit tiga putaran. ;; Olah data dan hitung frekuensinya. ;; Pamerkan dan ajak pengunjung bermain. || “Beragam agar bertahan.”
+game: Duel Frekuensi || 🐦 || duel || Adu cepat menghitung frekuensi alel dan membaca arah seleksi. || Simulasi dan persentase ;; Hardy-Weinberg ;; Arah seleksi
+g1: Sisa 60 hijau dan 40 kuning. Persentase hijau adalah … || 60% || 40% || 20%
+g1: Pemangsa pada simulasi mewakili … || tekanan lingkungan || mutasi || pembuahan
+g1: Biji yang tersisa mewakili individu yang … || bertahan hidup || punah || lahir terlalu cepat
+g1: Lingkungan yang berbeda dapat menghasilkan sifat unggul yang … || berbeda || selalu sama || hilang
+g1: Setiap putaran permainan mewakili satu … || generasi || spesies || kromosom
+g2: Jika p = 0,8 maka q = … || 0,2 || 0,8 || 0,64
+g2: q² = 0,25 maka q = … || 0,5 || 0,25 || 0,05
+g2: Bagian heterozigot dihitung dengan … || 2pq || p² || q²
+g2: p = 0,5 dan q = 0,5. Bagian heterozigot … || 0,5 || 0,25 || 1
+g2: Syarat Hardy-Weinberg adalah populasi … || besar dan kawin acak || kecil dan terpisah || sedang diseleksi
+g3: Seleksi yang menguntungkan ukuran tengah disebut … || penstabil || terarah || pemecah
+g3: Bakteri kebal makin banyak karena obat termasuk seleksi … || terarah || penstabil || pemecah
+g3: Memilih induk ayam terbaik termasuk seleksi … || buatan || alam || acak
+g3: Populasi yang paling mudah punah adalah yang … || kecil dan seragam || besar dan beragam || tersebar luas
+g3: Menjaga keragaman gen dilakukan dengan menjaga … || habitat || kandang sempit || satu individu saja
+info: Seleksi dan Frekuensi || 🎯:Tekanan:pemangsa dan lingkungan ;; 🧮:Hitung:p + q = 1 ;; 📈:Grafik:persentase tiap generasi ;; 🌳:Lestari:jaga keragaman || Lingkungan menentukan yang bertahan
+flow: Menghitung Frekuensi Alel || io:Input: bagian penderita sifat resesif ;; p:Anggap bagian itu q² ;; p:Hitung akar kuadratnya menjadi q ;; p:Hitung p = 1 − q dan 2pq ;; d:Apakah frekuensinya tetap antargenerasi?|Populasi sedang berevolusi, cari penyebabnya ;; io:Output: frekuensi alel dan banyak pembawa

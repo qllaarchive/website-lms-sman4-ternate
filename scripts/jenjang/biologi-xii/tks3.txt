@@ -1,0 +1,83 @@
+## uts-1
+C Kucing Berbulu Panjang | Pada kucing, bulu pendek (P) dominan terhadap bulu panjang (p). Tiga pasangan induk berbulu pendek melahirkan anak seperti pada tabel berikut. Pemilik ingin mengetahui pasangan yang membawa alel bulu panjang. | Pasangan;Anak bulu pendek;Anak bulu panjang / 1;14;0 / 2;9;3 / 3;8;3
+P Genotipe induk pasangan 2 adalah … || Pp dan Pp || PP dan Pp || PP dan PP || pp dan Pp || Dua induk berbulu pendek memiliki anak berbulu panjang.
+K Pernyataan mana yang tepat? || *Perbandingan pasangan 2 adalah 3 : 1 || *Anak berbulu panjang bergenotipe pp || *Pasangan 1 mungkin memiliki paling sedikit satu induk PP || Anak berbulu panjang bergenotipe Pp || Bulu panjang bersifat dominan || Alel p harus berasal dari kedua induk.
+C Tomat Dua Sifat | Tomat merah berbatang tinggi (MmTt) disilangkan dengan tomat kuning berbatang pendek (mmtt). Hasil 200 tanaman ditulis pada tabel berikut (data contoh). Persilangan ini dilakukan untuk menguji genotipe. | Fenotipe;Banyak / Merah tinggi;51 / Merah pendek;49 / Kuning tinggi;48 / Kuning pendek;52
+P Perbandingan yang diramalkan adalah … || 1 : 1 : 1 : 1 || 9 : 3 : 3 : 1 || 3 : 1 || 1 : 2 : 1 || Empat macam gamet bertemu satu macam gamet.
+G Tentukan Benar atau Salah. || Persilangan ini adalah uji silang =B ;; Ramalan setiap kelompok adalah 100 tanaman =S || 200 : 4 = 50.
+C Bulu Ayam Hitam dan Putih | Ayam hitam disilangkan dengan ayam putih menghasilkan ayam biru keabu-abuan. Ayam biru disilangkan sesamanya. Hasilnya ditulis pada tabel berikut (data contoh). | Warna;Banyak / Hitam;21 / Biru;40 / Putih;19
+P Sifat warna bulu itu menunjukkan … || dominansi tidak penuh || epistasis || polimeri || terpaut kromosom X || Heterozigot tampak di antaranya.
+K Pernyataan mana yang benar? || *Ayam biru bergenotipe heterozigot || *Hitam × putih menghasilkan semua biru || *Biru × hitam menghasilkan separuh biru || Biru × biru menghasilkan semua biru || Putih dominan terhadap hitam || Hh × HH menghasilkan HH dan Hh.
+C Biji Labu Putih, Kuning, Hijau | Persilangan labu putih (WwYy) menghasilkan tiga warna. Banyaknya ditulis pada tabel berikut. Gen W menutupi pengaruh gen Y. Peneliti mencocokkannya dengan pola enam belas. | Warna;Banyak / Putih;192 / Kuning;48 / Hijau;16
+P Genotipe labu hijau adalah … || wwyy || WwYy || wwYY || Wwyy || Tidak ada alel dominan sama sekali.
+G Tentukan Benar atau Salah. || Pola itu 12 : 3 : 1 =B ;; Labu kuning memiliki alel W =S || Labu kuning bergenotipe wwY_.
+C Transfusi dan Keturunan | Golongan darah satu keluarga ditulis pada tabel berikut. Petugas donor bertanya apakah ibu dapat memiliki anak bergolongan darah lain dan bagaimana genotipe setiap orang. | Anggota;Golongan / Ayah;AB / Ibu;A / Anak pertama;B / Anak kedua;A
+P Genotipe ibu adalah … || Iᴬi || IᴬIᴬ || ii || IᴬIᴮ || Anak bergolongan B menerima i dari ibu.
+K Golongan darah yang mungkin dimiliki anak berikutnya adalah … || *A || *B || *AB || O || tidak dapat diramalkan || Ayah AB tidak memiliki alel i.
+C Buta Warna pada Cucu | Seorang kakek buta warna memiliki anak perempuan bermata biasa yang menikah dengan laki-laki bermata biasa. Genotipenya ditulis pada tabel berikut dengan satu kotak kosong. | Anggota;Genotipe / Kakek;XᵇY / Anak perempuan;… / Suaminya;XᴮY
+P Genotipe anak perempuan itu adalah … || XᴮXᵇ || XᴮXᴮ || XᵇXᵇ || XᵇY || Ia pasti menerima Xᵇ dari ayahnya.
+G Tentukan Benar atau Salah. || Peluang cucu laki-laki buta warna adalah 1/2 =B ;; Cucu perempuan dapat buta warna dari pasangan ini =S || Suaminya memberi Xᴮ kepada semua anak perempuan.
+C Jagung Hibrida dan Tabungan Benih | Petani membandingkan panen dari benih hibrida baru dan benih simpanan dari panen hibrida. Hasilnya ditulis pada tabel berikut dalam ton per hektare (data contoh). | Musim;Benih baru;Benih simpanan / 1;7,2;7,2 / 2;7,1;5,4 / 3;7,3;4,6
+P Panen benih simpanan turun karena … || keturunannya beragam dan sifat unggulnya terpisah || tanahnya menjadi hibrida || bijinya kehilangan air semua || jagungnya berhenti bermeiosis || Alel heterozigot berpisah.
+K Saran yang tepat adalah … || *memakai benih hibrida baru setiap musim jika ingin hasil seragam || *memilih varietas bersari bebas jika ingin menyimpan benih || *mencatat hasil setiap musim || menyimpan benih hibrida terus-menerus || mencampur semua biji lama || Varietas bersari bebas lebih mantap.
+C Peluang Tiga Anak | Pasangan pembawa albino (Aa × Aa) ingin mengetahui peluang keadaan tiga anak. Bidan menulis perhitungannya pada tabel berikut dengan satu kotak yang belum lengkap. | Kejadian;Peluang / Satu anak tidak albino;3/4 / Dua anak tidak albino;9/16 / Tiga anak tidak albino;…
+P Peluang ketiga anaknya tidak albino adalah … || 27/64 || 9/4 || 3/4 || 1/64 || 3/4 × 3/4 × 3/4.
+G Tentukan Benar atau Salah. || Keadaan anak pertama tidak mengubah peluang anak kedua =B ;; Pasangan itu pasti memiliki satu anak albino dari empat anak =S || Peluang bukan kepastian.
+## uas-1
+C Kelinci Pak Tamrin | Kelinci hitam disilangkan dengan sesamanya menghasilkan hitam, cokelat, dan putih seperti pada tabel berikut (data contoh). Pak Tamrin ingin memperbanyak kelinci cokelat. | Warna;Banyak / Hitam;90 / Cokelat;30 / Putih;40
+P Pola perbandingannya adalah … || 9 : 3 : 4 || 12 : 3 : 1 || 9 : 7 || 1 : 2 : 1 || 160 : 16 = 10.
+K Pernyataan mana yang tepat? || *Kelompok putih berasal dari 3 + 1 || *Dua gen terlibat || *Alelnya tetap berpisah menurut Mendel || Hanya satu gen yang bekerja || Kelinci putih kehilangan DNA || Satu gen resesif menutupi warna.
+C Ramalan Panen Pala | Pohon pala berbuah lebat (L) dominan terhadap jarang (l). Hasil persilangan contoh ditulis pada tabel berikut. Petani hanya ingin menanam bibit yang pasti berbuah lebat. | Persilangan;Lebat;Jarang / LL × ll;100%;0% / Ll × Ll;75%;25% / Ll × ll;50%;50%
+P Dari 80 bibit Ll × Ll, yang berbuah jarang sekitar … || 20 || 40 || 60 || 25 || 25% × 80.
+G Tentukan Benar atau Salah. || Bibit dari LL × ll semuanya heterozigot =B ;; Semua bibit lebat dari Ll × Ll bergenotipe LL =S || Dua pertiganya Ll.
+C Silsilah Buta Warna | Silsilah satu keluarga menunjukkan buta warna hanya pada laki-laki. Datanya ditulis pada tabel berikut. Keluarga itu menduga sifatnya diturunkan ayah kepada anak laki-lakinya. | Generasi;Laki-laki buta warna;Perempuan buta warna / I;1;0 / II;0;0 / III;3;0
+P Dugaan keluarga itu keliru karena … || anak laki-laki menerima X dari ibunya || buta warna adalah penyakit menular || gennya terletak pada autosom || perempuan tidak memiliki kromosom X || Sifatnya lewat anak perempuan pembawa.
+K Pernyataan yang sesuai dengan data adalah … || *Sifat itu melompati generasi II || *Anak perempuan generasi II dapat menjadi pembawa || *Sifatnya resesif || Semua laki-laki pasti buta warna || Ayah menurunkannya langsung kepada anak laki-laki || Pewarisannya terpaut X resesif.
+C Pemeriksaan Talasemia di Sekolah | Sekolah bekerja sama dengan puskesmas memeriksa 250 murid secara sukarela. Hasilnya ditulis pada tabel berikut (data contoh). Setiap murid menerima hasilnya dalam amplop tertutup. | Hasil;Banyak / Bukan pembawa;235 / Pembawa;15 / Penderita;0
+P Persentase murid pembawa adalah … || 6% || 15% || 94% || 1,5% || 15 dari 250.
+G Tentukan Benar atau Salah. || Amplop tertutup menjaga kerahasiaan =B ;; Murid pembawa harus berhenti berolahraga =S || Pembawa umumnya sehat.
+C Surat Wallace | Peristiwa penting dalam sejarah gagasan evolusi ditulis pada tabel berikut. Murid menyusun papan cerita untuk pengunjung Ternate dan memeriksa urutan waktunya. | Tahun;Peristiwa / 1854;Wallace mulai menjelajah Nusantara / 1858;Surat dari Ternate dikirim kepada Darwin / 1859;Buku Darwin tentang asal-usul spesies terbit
+P Peran Ternate dalam sejarah itu adalah … || tempat pengiriman gagasan Wallace || tempat lahir Darwin || tempat terbit buku Darwin || tempat ditemukannya DNA || Surat tahun 1858 dikirim dari Ternate.
+K Gagasan yang ditulis Wallace memuat … || *makhluk hidup beragam || *tidak semua anak bertahan hidup || *yang paling sesuai lebih mungkin berkembang biak || individu berubah karena keinginannya || semua spesies tidak pernah berubah || Inilah inti seleksi alam.
+C Kadal di Dua Pulau | Kadal dari satu leluhur terpisah di dua pulau selama ribuan generasi. Cirinya kini ditulis pada tabel berikut (data contoh). Ketika dipertemukan, keduanya tidak menghasilkan keturunan. | Ciri;Pulau berbatu;Pulau berhutan / Warna;kelabu;hijau / Panjang kaki;panjang;pendek / Makanan;serangga;daun
+P Kedua kadal itu kini disebut … || dua spesies berbeda || satu spesies yang sama || kembar || hibrida || Tidak lagi menghasilkan keturunan bersama.
+G Tentukan Benar atau Salah. || Laut berperan sebagai pemisah =B ;; Kadal berubah hijau karena memakan daun hijau setiap hari =S || Warna hijau dipilih oleh seleksi.
+C Pembawa Sel Sabit di Dua Daerah | Frekuensi alel sel sabit di dua daerah contoh ditulis pada tabel berikut. Daerah pertama memiliki banyak malaria. Murid menghitung bagian pembawa dengan hukum Hardy-Weinberg. | Daerah;q;p / Banyak malaria;0,1;0,9 / Tanpa malaria;0,01;0,99
+P Bagian pembawa di daerah malaria adalah … || 18% || 1% || 10% || 81% || 2 × 0,9 × 0,1.
+K Pernyataan mana yang tepat? || *Penderita di daerah malaria sekitar 1% || *Lingkungan memengaruhi frekuensi alel || *Alel itu lebih banyak di daerah malaria || Frekuensi alel selalu sama di semua tempat || Pembawa di daerah tanpa malaria lebih banyak || q² = 0,01.
+C Permainan Biji di Tanah Cokelat | Permainan pemangsa diulang di tanah cokelat dengan biji hijau dan cokelat. Sisa biji ditulis pada tabel berikut. Murid membandingkannya dengan hasil di rumput. | Tempat;Hijau tersisa;Cokelat tersisa / Rumput;72;28 / Tanah cokelat;25;75
+P Kesimpulan yang tepat adalah … || sifat yang menguntungkan bergantung pada lingkungan || hijau selalu paling baik || cokelat selalu paling baik || warna tidak berpengaruh || Hasilnya terbalik di dua tempat.
+G Tentukan Benar atau Salah. || Keragaman warna membantu populasi jika lingkungannya berubah =B ;; Pada tanah cokelat, biji hijau paling banyak bertahan =S || Biji hijau hanya 25.
+## rem-uts-1
+C Mengulang Persilangan Satu Sifat | Tasya mengulang materi dengan persilangan bunga ungu (Uu) sesamanya. Tabel persilangannya ditulis berikut ini. Ungu dominan terhadap putih. Ia menghitung perbandingan genotipe dan fenotipenya. | Gamet;U;u / U;UU;Uu / u;Uu;uu
+P Peluang keturunan berbunga putih adalah … || 1/4 || 1/2 || 3/4 || 0 || Hanya uu yang putih.
+G Tentukan Benar atau Salah. || Perbandingan ungu dan putih 3 : 1 =B ;; Semua bunga ungu bergenotipe UU =S || Sebagian Uu.
+C Mengulang Pola Enam Belas | Tiga pola penyimpangan semu ditulis pada tabel berikut beserta asal bagiannya. Murid memakai tabel ini untuk mengingat bahwa jumlahnya selalu enam belas. | Pola;Asal bagian / 9 : 7;9 dan 3 + 3 + 1 / 12 : 3 : 1;9 + 3, 3, 1 / 9 : 3 : 4;9, 3, 3 + 1
+P Dari 160 keturunan berpola 9 : 7, kelompok terkecil berjumlah … || 70 || 7 || 90 || 63 || 7/16 × 160.
+K Pernyataan mana yang benar? || *Jumlah bagian setiap pola 16 || *Alel tetap berpisah || *Fenotipe yang sama digabungkan || Alel hilang pada penyimpangan semu || Pola 9 : 7 berasal dari satu gen || Karena itulah disebut semu.
+C Mengulang Golongan Darah | Genotipe empat golongan darah ditulis pada tabel berikut. Murid memakainya untuk menentukan kemungkinan golongan darah anak dari beberapa pasangan. Setiap anak menerima satu alel dari setiap orang tua. | Golongan;Genotipe / A;IᴬIᴬ atau Iᴬi / B;IᴮIᴮ atau Iᴮi / AB;IᴬIᴮ / O;ii
+P Pasangan O dan O hanya dapat memiliki anak bergolongan … || O || A || AB || B || ii × ii.
+G Tentukan Benar atau Salah. || Pasangan AB dan O dapat memiliki anak A =B ;; Golongan AB memiliki alel i =S || Genotipenya IᴬIᴮ.
+C Mengulang Sifat Terpaut X | Hubungan genotipe dan penglihatan warna ditulis pada tabel berikut. Murid mengulang alasan mengapa laki-laki lebih sering mengalami buta warna daripada perempuan. | Genotipe;Penglihatan / XᴮXᴮ;biasa / XᴮXᵇ;biasa, pembawa / XᴮY;biasa / XᵇY;buta warna
+P Perempuan pembawa memiliki genotipe … || XᴮXᵇ || XᴮXᴮ || XᵇY || XᴮY || Satu alel resesif.
+K Pernyataan mana yang benar? || *Laki-laki hanya memiliki satu X || *Anak laki-laki menerima X dari ibu || *Pembawa dapat menurunkan alel Xᵇ || Buta warna dibawa kromosom Y || Perempuan tidak dapat menjadi pembawa || Satu Xᵇ cukup pada laki-laki.
+## rem-uas-1
+C Mengulang Mendel dan Interaksi | Persilangan ayam berpial ros (RRpp) dan biji (rrPP) ditulis pada tabel berikut. Murid mengulang gamet, genotipe, dan bentuk pial anak-anaknya. Kedua induknya galur murni. | Induk;Gamet / RRpp;Rp / rrPP;rP / Anak;RrPp
+P Bentuk pial anaknya adalah … || sumpel || ros || biji || tunggal || Memiliki gen R dan P.
+G Tentukan Benar atau Salah. || Semua anak bergenotipe sama =B ;; Anak itu hanya membentuk satu macam gamet =S || RrPp membentuk empat macam gamet.
+C Mengulang Silsilah dan Risiko | Tiga pasangan dengan sifat resesif ditulis pada tabel berikut. Murid mengulang cara menghitung peluang anak sakit dan sikap yang menghormati keluarga. Alel t menyebabkan sakit. | Pasangan;Genotipe;Peluang anak sakit / 1;TT × Tt;0 / 2;Tt × Tt;1/4 / 3;Tt × tt;1/2
+P Dua orang sehat dapat memiliki anak sakit jika keduanya … || pembawa || homozigot dominan || berbeda umur || bergolongan darah O || Tt × Tt.
+K Pernyataan mana yang benar? || *Peluang tidak berubah pada kelahiran berikutnya || *Konseling membantu pasangan memahami pilihan || *Data kesehatan harus dirahasiakan || Penderita boleh diejek || Pasangan 1 berisiko paling tinggi || Hormati orangnya, pahami peluangnya.
+C Mengulang Bukti Evolusi | Tiga pasang struktur tubuh dibandingkan pada tabel berikut. Murid mengulang perbedaan homolog dan analog serta hubungannya dengan leluhur bersama. Asal berarti susunan dasarnya. | Pasangan;Asal;Tugas / Tangan manusia dan sirip paus;sama;berbeda / Sayap burung dan sayap kupu-kupu;berbeda;sama / Kaki kuda dan kaki kucing;sama;sama
+P Struktur analog pada tabel adalah … || sayap burung dan sayap kupu-kupu || tangan manusia dan sirip paus || kaki kuda dan kaki kucing || semuanya || Tugasnya sama, asalnya berbeda.
+G Tentukan Benar atau Salah. || Struktur homolog mendukung adanya leluhur bersama =B ;; Garis Wallace memisahkan hewan laut dan darat =S || Garis itu memisahkan corak Asia dan Australia.
+C Mengulang Frekuensi Alel | Langkah menghitung frekuensi alel ditulis pada tabel berikut untuk populasi dengan 4% penderita sifat resesif. Murid mengisi kembali setiap langkahnya. | Langkah;Nilai / q²;0,04 / q;0,2 / p;0,8 / 2pq;0,32
+P Bagian pembawa dalam populasi itu adalah … || 32% || 4% || 20% || 64% || 2 × 0,8 × 0,2.
+K Pernyataan mana yang benar? || *p + q = 1 || *Pembawa lebih banyak daripada penderita || *Seleksi dapat mengubah frekuensi alel || q² adalah bagian pembawa || Frekuensi alel tidak pernah berubah || q² adalah bagian penderita.
+## enr-1
+C Kucing Tiga Warna | Kucing belang tiga hampir selalu betina. Warna oranye dan hitam dibawa kromosom X. Setiap sel betina mematikan salah satu X secara acak. Datanya ditulis pada tabel berikut (data contoh). | Genotipe;Jenis kelamin;Warna / XᴼXʰ;betina;oranye dan hitam / XᴼY;jantan;oranye / XʰY;jantan;hitam
+P Kucing jantan biasa tidak dapat berwarna oranye dan hitam sekaligus karena … || hanya memiliki satu kromosom X || tidak memiliki gen warna || kromosom Y menghapus warna || tidak menerima gen ibunya || Hanya satu alel warna yang dimiliki.
+K Pernyataan mana yang tepat? || *Kucing jantan belang tiga mungkin memiliki XXY || *Belangnya berasal dari X yang dimatikan berbeda pada tiap kelompok sel || *Induk oranye dan jantan hitam dapat memiliki anak betina belang || Semua betina pasti belang tiga || Warna ditentukan makanan || XᴼXᴼ × XʰY menghasilkan betina XᴼXʰ.
+C Pulau Kecil dan Hanyutan Genetik | Frekuensi satu alel di pulau kecil dan pulau besar dicatat selama 20 generasi. Alel itu tidak menguntungkan atau merugikan. Hasilnya ditulis pada tabel berikut. | Generasi;Pulau kecil (30 ekor);Pulau besar (3.000 ekor) / 0;0,50;0,50 / 10;0,78;0,52 / 20;1,00;0,49
+P Perubahan di pulau kecil terjadi terutama karena … || kebetulan pada populasi kecil || seleksi alam yang kuat || mutasi setiap hari || perpindahan ribuan hewan || Alelnya tidak menguntungkan.
+G Tentukan Benar atau Salah. || Pulau kecil kehilangan satu alel pada generasi ke-20 =B ;; Hanyutan genetik lebih kuat pada populasi besar =S || Di pulau besar frekuensinya hampir tetap.

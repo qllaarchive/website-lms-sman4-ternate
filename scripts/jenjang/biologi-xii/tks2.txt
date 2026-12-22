@@ -1,0 +1,78 @@
+## fo-7
+C Tukik dan Suhu Sarang | Relawan menetaskan telur penyu pada empat suhu. Persentase tukik betina ditulis pada tabel berikut (data contoh). Mereka memakai data ini untuk menentukan kapan sarang harus diberi naungan. | Suhu (°C);Betina (%) / 27;5 / 29;50 / 31;90 / 33;100
+P Suhu yang menghasilkan jantan dan betina seimbang adalah … °C. || 29 || 27 || 31 || 33 || Betinanya 50%.
+K Pernyataan mana yang tepat? || *Pasir lebih panas menghasilkan lebih banyak betina || *Pada 33 °C tidak ada jantan || *Naungan membantu menghasilkan jantan || Suhu tidak berpengaruh || Pada 27 °C semuanya betina || Jantan tetap diperlukan untuk membuahi telur.
+C Burung yang Naik Gunung | Ketinggian terendah tempat tiga burung gunung ditemukan dicatat pada dua waktu. Datanya ditulis pada tabel berikut dalam meter (data contoh). Puncak gunung itu 1.700 meter. | Burung;Tahun 1990;Tahun 2020 / P;600;800 / Q;900;1.150 / R;1.400;1.600
+P Burung yang paling terancam adalah … || R || P || Q || ketiganya sama || Wilayah yang tersisa hanya 100 meter di bawah puncak.
+G Tentukan Benar atau Salah. || Ketiga burung bergeser ke tempat lebih tinggi =B ;; Burung P bergeser 800 meter =S || Bergeser 200 meter.
+C Karang yang Memutih | Suhu laut dan karang yang memutih dicatat selama lima bulan. Hasilnya ditulis pada tabel berikut (data contoh). Penyelam mengamati apakah karang pulih setelah suhu turun. | Bulan;Suhu (°C);Karang memutih (%) / 1;29,0;2 / 2;30,5;25 / 3;31,2;60 / 4;29,8;45 / 5;29,0;20
+P Karang memutih paling banyak ketika suhu … || paling tinggi || paling rendah || tetap || turun cepat || Pada 31,2 °C mencapai 60%.
+K Penjelasan yang tepat adalah … || *Alga lepas dari jaringan karang || *Sebagian karang dapat pulih ketika suhu turun || *Karang kehilangan sumber makanan utamanya || Karang berubah menjadi batu kapur baru || Suhu laut tidak berpengaruh || Dari 60% turun menjadi 20%.
+C Serangga dan Penyu | Waktu satu generasi dan banyak keturunan tiga hewan ditulis pada tabel berikut. Murid memperkirakan hewan yang paling mungkin beradaptasi terhadap suhu yang naik dalam 60 tahun. | Hewan;Satu generasi;Generasi dalam 60 tahun / Nyamuk;2 minggu;1.560 / Tikus;3 bulan;240 / Penyu;25 tahun;2,4
+P Hewan yang paling lambat beradaptasi melalui evolusi adalah … || penyu || nyamuk || tikus || nyamuk dan tikus || Generasinya hanya sekitar dua kali.
+G Tentukan Benar atau Salah. || Seleksi memerlukan pergantian generasi =B ;; Penyu dapat mengubah gennya karena ingin bertahan =S || Perubahan terjadi melalui seleksi pada populasi.
+## fo-8
+C Kecambah di Tiga Tempat | Rata-rata tinggi dan warna kecambah setelah tujuh hari ditulis pada tabel berikut (data contoh). Semua gelas diberi air, kapas, dan jumlah biji yang sama. | Tempat;Tinggi (cm);Warna daun / Terang;12;hijau / Redup;17;hijau muda / Gelap;25;kuning pucat
+P Kecambah di tempat gelap paling tinggi karena … || auksin memanjangkan semua sisi batang || memperoleh makanan paling banyak || fotosintesisnya paling cepat || airnya lebih banyak || Gejala ini disebut etiolasi.
+K Pernyataan mana yang benar? || *Kecambah gelap memakai cadangan makanan biji || *Cahaya diperlukan untuk membentuk klorofil || *Paling tinggi tidak berarti paling sehat || Kecambah gelap paling kuat || Variabel bebasnya jumlah air || Yang diubah adalah cahaya.
+C Memangkas Pucuk Cabai | Petani memangkas pucuk separuh tanaman cabainya. Hasil setelah delapan minggu ditulis pada tabel berikut (data contoh). Ia ingin tahu apakah pemangkasan menguntungkan. | Hal;Dipangkas;Tidak dipangkas / Cabang;9;4 / Tinggi (cm);55;78 / Buah per tanaman;64;35
+P Cabang bertambah karena … || pengaruh auksin dari pucuk berkurang || etilen hilang || akarnya terpotong || cahayanya berkurang || Tunas samping tidak lagi terhambat.
+G Tentukan Benar atau Salah. || Pemangkasan menambah buah 29 butir setiap tanaman =B ;; Tanaman yang dipangkas lebih tinggi =S || Tingginya hanya 55 cm.
+C Memperam Pisang | Pisang mentah disimpan dengan tiga cara. Waktu sampai matang ditulis pada tabel berikut (data contoh). Pedagang ingin pisangnya matang tepat pada hari pasar. | Cara;Matang (hari) / Terbuka;8 / Kantong tertutup;5 / Kantong tertutup dengan tomat matang;3
+P Hormon yang terkumpul di dalam kantong adalah … || etilen || auksin || giberelin || sitokinin || Etilen berupa gas.
+K Saran yang tepat bagi pedagang adalah … || *Memakai buah matang jika pasar tiga hari lagi || *Membuka kantong untuk memperlambat || *Memisahkan buah yang terlalu matang || Merebus pisang agar matang || Memberi garam pada kulitnya || Gas etilen keluar jika kantong dibuka.
+C Biji yang Tidur | Biji pala diberi tiga perlakuan sebelum disemai. Persentase yang berkecambah setelah enam minggu ditulis pada tabel berikut (data contoh). Setiap perlakuan memakai 200 biji dari pohon yang sama. | Perlakuan;Berkecambah (%) / Tanpa perlakuan;30 / Kulit digores;55 / Digores dan direndam giberelin;80
+P Giberelin membantu karena … || mengaktifkan enzim pengurai cadangan makanan || menutup kulit biji || menghentikan air || menambah berat biji || Masa istirahat biji berakhir.
+G Tentukan Benar atau Salah. || Menggores kulit memudahkan air masuk =B ;; Dari 200 biji tanpa perlakuan, 80 berkecambah =S || 30% dari 200 adalah 60.
+## fo-9
+C Tiga Garis Pertumbuhan | Berat badan tiga balita rekaan ditampilkan pada tabel berikut dalam kilogram. Rujukan umur 12 bulan sekitar 9,6 kg. Kader posyandu harus menentukan siapa yang segera dirujuk. | Umur (bulan);Ayu;Bimo;Citra / 6;7,3;7,4;7,2 / 9;8,6;7,7;8,4 / 12;9,5;7,8;9,4
+P Balita yang harus segera dirujuk adalah … || Bimo || Ayu || Citra || tidak ada || Beratnya hanya naik 0,4 kg dalam enam bulan.
+K Hal yang perlu ditanyakan kepada orang tuanya adalah … || *makanan sehari-hari || *riwayat diare dan batuk || *sumber air minum || warna kesukaan || golongan darah tetangga || Gizi dan infeksi saling memengaruhi.
+C Protein Hewani dan Tinggi Badan | Penelitian contoh membandingkan dua kelompok anak selama satu tahun. Kelompok pertama mendapat satu telur setiap hari. Hasilnya ditulis pada tabel berikut. | Kelompok;Kenaikan tinggi (cm);Anak tengkes (%) / Satu telur sehari;11,5;18 / Makanan biasa;9,8;31
+P Perbedaan kenaikan tinggi kedua kelompok adalah … || 1,7 cm || 11,5 cm || 13 cm || 9,8 cm || 11,5 − 9,8.
+G Tentukan Benar atau Salah. || Telur menyediakan protein untuk pertumbuhan =B ;; Satu telur sehari menghapus semua kasus tengkes =S || Masih ada 18%.
+C Daur Hidup dan Pencegahan | Lama setiap tahap nyamuk Aedes ditulis pada tabel berikut. Petugas kesehatan memakai data ini untuk menentukan jadwal menguras bak mandi. Suhu dianggap sekitar 28 °C. | Tahap;Lama (hari) / Telur;2 / Jentik;5 / Kepompong;2 / Dewasa;30
+P Waktu dari telur sampai menjadi dewasa adalah … || 9 hari || 39 hari || 7 hari || 30 hari || 2 + 5 + 2.
+K Pernyataan mana yang benar? || *Menguras setiap minggu memutus daurnya || *Metamorfosisnya sempurna || *Jentik hidup di air || Nyamuk dewasa bertelur di udara || Kepompong terbang mencari makan || Tujuh hari lebih singkat daripada sembilan hari.
+C Hormon dan Tinggi Badan | Tiga orang contoh diperiksa kadar hormon pertumbuhannya sejak kecil. Tingginya saat dewasa ditulis pada tabel berikut. Dokter menjelaskan bahwa pengobatan harus dimulai sebelum lempeng tulang menutup. | Orang;Hormon;Tinggi dewasa (cm) / 1;sangat rendah;120 / 2;biasa;165 / 3;sangat tinggi;230
+P Orang ke-3 mengalami … || gigantisme || tengkes || obesitas || anemia || Hormon pertumbuhannya berlebihan sejak kecil.
+G Tentukan Benar atau Salah. || Kekurangan hormon pertumbuhan sejak kecil menghambat tinggi badan =B ;; Semua anak pendek kekurangan hormon =S || Gizi, penyakit, dan gen juga berpengaruh.
+## fo-10
+C Mengurutkan Pembuatan Insulin | Tahapan pembuatan insulin rekombinan teracak pada tabel berikut. Kelompok harus menyusunnya kembali sebelum menjelaskan alat yang dipakai pada setiap tahap. | Kode;Tahap / K;bakteri diperbanyak / L;gen dan plasmid dipotong / M;gen disambung ke plasmid / N;plasmid dimasukkan ke bakteri
+P Urutan yang benar adalah … || L, M, N, K || M, L, K, N || N, L, M, K || K, N, M, L || Potong, sambung, masukkan, perbanyak.
+K Pasangan tahap dan alat yang tepat adalah … || *L dengan enzim restriksi || *M dengan enzim ligase || *N dengan plasmid sebagai pembawa || K dengan gunting kertas || L dengan enzim amilase || Setiap enzim memiliki tugas khusus.
+C Hasil PCR | Banyak potongan DNA setelah beberapa putaran PCR ditulis pada tabel berikut. Tabung kedua dimulai dengan lebih banyak DNA. Murid menghitung nilai pada kotak yang kosong. | Putaran;Tabung 1;Tabung 2 / 0;1;10 / 3;8;80 / 5;32;…
+P Banyak DNA tabung 2 setelah 5 putaran adalah … || 320 || 160 || 50 || 32 || 10 × 32.
+G Tentukan Benar atau Salah. || Setelah 10 putaran tabung 1 berisi 1.024 potong =B ;; Setiap putaran menambah DNA sebanyak satu potong =S || Setiap putaran melipatgandakan.
+C Pita DNA di Atas Gel | Hasil elektroforesis DNA dari tempat kejadian dan tiga orang ditulis pada tabel berikut berupa letak pitanya dalam milimeter (data contoh). Polisi mencari sampel yang polanya sama. | Sampel;Letak pita (mm) / Tempat kejadian;12, 25, 40 / Orang 1;10, 25, 38 / Orang 2;12, 25, 40 / Orang 3;15, 22, 40
+P Pola yang cocok dengan tempat kejadian adalah milik … || orang 2 || orang 1 || orang 3 || tidak ada || Ketiga pitanya sama.
+K Pernyataan mana yang tepat? || *Pita yang bergerak paling jauh adalah potongan terpendek || *DNA bergerak karena bermuatan negatif || *Kecocokan DNA harus didukung bukti lain || Orang 3 pasti bersalah || Semua orang memiliki pola yang sama || Kecocokan menunjukkan keberadaan, bukan langsung kesalahan.
+C Menyunting Gen Padi | Peneliti memakai CRISPR untuk mematikan gen yang membuat padi mudah terserang hawar daun. Hasil uji ditulis pada tabel berikut dalam persen daun yang sakit (data contoh). | Padi;Daun sakit (%) / Biasa;60 / Gen dimatikan;8
+P Bagian yang membawa Cas9 ke gen yang tepat adalah … || RNA pemandu || plasmid || ligase || hormon || Urutannya cocok dengan gen tujuan.
+G Tentukan Benar atau Salah. || Penyakit daun turun 52 poin =B ;; CRISPR selalu memasukkan gen dari hewan =S || Gen padi sendiri yang dimatikan.
+## fo-11
+C Uji Jagung Bt | Hasil uji jagung Bt dan jagung biasa di desa contoh ditulis pada tabel berikut untuk satu hektare. Petani menghitung apakah tambahan biaya benihnya sebanding dengan hasilnya. | Hal;Jagung Bt;Jagung biasa / Panen (ton);7;5,5 / Penyemprotan (kali);1;5 / Biaya benih (ribu Rp);1.500;700
+P Dengan harga Rp4.000 per kg, tambahan pendapatan sebelum biaya adalah … || Rp6.000.000 || Rp1.500.000 || Rp28.000.000 || Rp600.000 || 1.500 kg × 4.000.
+K Pernyataan mana yang tepat? || *Penyemprotan berkurang empat kali || *Biaya benih bertambah Rp800.000 || *Pengaruh pada serangga lain tetap harus dipantau || Jagung Bt tidak memerlukan air || Hasil di satu desa pasti sama di semua tempat || Uji perlu dilakukan di beberapa tempat.
+C Ulat yang Mulai Kebal | Persentase ulat kebal terhadap jagung Bt dicatat pada dua cara tanam. Datanya ditulis pada tabel berikut (data contoh). Cara kedua menyediakan sebagian lahan untuk jagung biasa. | Tahun;Seluruh lahan Bt (%);20% lahan jagung biasa (%) / 1;1;1 / 4;22;3 / 8;70;6
+P Cara kedua memperlambat kekebalan karena … || ulat yang tidak kebal tetap berkembang biak || ulatnya tidak makan || gen Bt hilang || jagung biasa beracun || Ulat kebal kawin dengan yang tidak kebal.
+G Tentukan Benar atau Salah. || Kekebalan ulat adalah contoh seleksi alam =B ;; Menanam Bt di seluruh lahan paling tahan lama =S || Pada tahun ke-8 ulat kebal 70%.
+C Empat Pertimbangan | Komite menilai usulan terapi gen untuk penyakit darah. Pertimbangannya ditulis pada tabel berikut. Setiap pertanyaan harus dijawab sebelum uji pada pasien dimulai. | Kode;Pertanyaan / 1;Apakah pasien akan sembuh? / 2;Apakah efek sampingnya berbahaya? / 3;Apakah pasien miskin dapat ikut? / 4;Apakah pasien setuju setelah mendapat penjelasan?
+P Pertanyaan tentang keadilan adalah nomor … || 3 || 1 || 2 || 4 || Menyangkut kesempatan yang sama.
+K Pasangan yang tepat adalah … || *nomor 1 dengan manfaat || *nomor 2 dengan tidak merugikan || *nomor 4 dengan hak memilih || nomor 1 dengan keadilan || nomor 4 dengan biaya || Keempatnya harus ditimbang bersama.
+C Pendapat Warga tentang Label | Survei 200 pembeli tentang label produk rekayasa genetik ditulis pada tabel berikut. Kelompok murid memakai hasilnya untuk menyusun usulan kepada toko sekolah. | Jawaban;Banyak / Perlu label;150 / Tidak perlu;20 / Tidak tahu;30
+P Persentase pembeli yang menginginkan label adalah … || 75% || 150% || 25% || 15% || 150 dari 200.
+G Tentukan Benar atau Salah. || Label memberi pembeli kesempatan memilih =B ;; Adanya label berarti produknya beracun =S || Label memberi informasi, bukan tanda bahaya.
+## fo-12
+C Menghitung Bibit Marlina | Perkiraan bibit pisang dari kultur jaringan ditulis pada tabel berikut. Setiap empat minggu satu tunas menjadi empat. Kelompok memperhitungkan 25% bibit gagal pada tahap akhir. | Minggu;Bibit / 0;1 / 4;4 / 8;16 / 12;64
+P Bibit yang berhasil setelah 12 minggu adalah … || 48 || 64 || 16 || 39 || 75% × 64.
+K Pernyataan mana yang benar? || *Pada minggu ke-16 terdapat 256 tunas sebelum dikurangi kegagalan || *Pertambahannya berlipat || *Kegagalan harus dihitung dalam usulan || Setiap bulan bertambah empat bibit saja || Bibitnya berbeda gen dengan induknya || 64 × 4 = 256.
+C Botol yang Berjamur | Kelompok mencatat botol yang terkontaminasi pada tiga cara kerja. Setiap cara memakai 40 botol. Hasilnya ditulis pada tabel berikut (data contoh). Media dan tunasnya sama. | Cara kerja;Botol berjamur / Di meja terbuka;30 / Dekat nyala api;12 / Di dalam kotak bersih;4
+P Persentase botol yang berhasil di dalam kotak bersih adalah … || 90% || 10% || 36% || 40% || 36 dari 40.
+G Tentukan Benar atau Salah. || Udara membawa spora jamur =B ;; Meja terbuka adalah cara terbaik =S || Tiga perempat botolnya berjamur.
+C Biaya Setiap Bibit | Tiga cara memperoleh bibit dibandingkan pada tabel berikut. Kelompok memilih cara yang murah tetapi tetap menghasilkan bibit sehat dalam jumlah cukup untuk desa. | Cara;Biaya (Rp);Bibit sehat / Anakan;30.000;3 / Kultur sederhana;400.000;160 / Membeli dari kota;900.000;150
+P Biaya setiap bibit pada kultur sederhana adalah … || Rp2.500 || Rp10.000 || Rp6.000 || Rp4.000 || 400.000 : 160.
+K Pernyataan mana yang benar? || *Biaya setiap bibit anakan Rp10.000 || *Bibit dari kota Rp6.000 setiap bibit || *Kultur sederhana paling murah untuk setiap bibit || Anakan menghasilkan paling banyak || Biaya tidak perlu dihitung || 30.000 : 3 dan 900.000 : 150.
+C Kesepakatan Manfaat | Kelompok Marlina dan petani menyusun kesepakatan tentang bibit pisang. Isinya ditulis pada tabel berikut. Guru meminta mereka mencari bagian yang masih merugikan petani. | Hal;Isi / Nama varietas;mulu bebe dari Halmahera Utara / Bibit untuk petani pemilik;gratis 50 bibit / Hak menjual;hanya kelompok murid / Pengawasan;kepala desa dan guru
+P Bagian yang perlu diperbaiki adalah … || hak menjual || nama varietas || bibit untuk petani || pengawasan || Petani pemilik tidak boleh kehilangan haknya.
+G Tentukan Benar atau Salah. || Mencantumkan asal varietas menghormati pemiliknya =B ;; Kesepakatan lebih baik dibuat setelah bibit terjual habis =S || Kesepakatan dibuat sejak awal.
