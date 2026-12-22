@@ -1,0 +1,252 @@
+## 7
+meta: sem=2 | el=3 | emoji=🌀 | model=Discovery | mode=read | tp=F.3.1
+title: Memahami Perubahan Sosial
+desc: Menjelaskan pengertian, ciri, dan bentuk perubahan sosial dengan membandingkan keadaan dari waktu ke waktu.
+tt: Kasus – tiga generasi di satu dermaga
+mt: Kakek, Ayah, dan Rahma
+text: Kakek Rahma menjual ikan dengan berteriak di dermaga. Ayahnya menelepon pembeli. Rahma mengunggah foto hasil tangkapan, lalu pembeli memesan sebelum perahu bersandar.¶Alat jualnya berubah. Akan tetapi, yang berubah bukan hanya alat. Peran istri nelayan, jam kerja, cara menentukan harga, dan hubungan dengan tengkulak ikut berubah. Perubahan pada struktur, hubungan, nilai, dan pola perilaku masyarakat disebut [[perubahan sosial]].¶Selo Soemardjan menekankan perubahan pada lembaga kemasyarakatan yang memengaruhi sistem sosialnya, termasuk nilai, sikap, dan pola perilaku.¶Perubahan dapat berjalan lambat, disebut [[evolusi]], atau cepat dan mendasar, disebut revolusi. Ada yang direncanakan, misalnya program sekolah gratis. Ada yang tidak direncanakan, misalnya kampung yang sepi karena pemudanya merantau.¶Perubahan juga tidak selalu berarti kemajuan. Jika keadaan menjadi lebih baik, disebut progres. Jika memburuk, disebut [[regres]]. Karena itu kita selalu bertanya: berubah menjadi apa, dan bagi siapa?
+focus: Perubahan sosial = perubahan pada struktur, hubungan, nilai, dan pola perilaku masyarakat ;; Evolusi = perubahan yang berlangsung lambat dan bertahap ;; Perubahan yang direncanakan = perubahan yang dirancang oleh pihak yang menghendakinya
+fex: Istri nelayan kini mengelola penjualan daring ;; Kebiasaan makan bersama perlahan berubah selama puluhan tahun ;; Pemerintah menjalankan program wajib belajar
+quiz: Yang termasuk perubahan sosial adalah … || peran istri nelayan berubah menjadi pengelola penjualan || cat rumah berganti warna || hujan turun lebih awal || Rahma membeli sepatu || Peran dan hubungan sosialnya berubah.
+quiz: Perubahan yang cepat dan mendasar disebut … || revolusi || evolusi || regenerasi || tradisi || Lawannya adalah evolusi.
+quiz: Kampung menjadi sepi karena pemudanya merantau termasuk perubahan … || tidak direncanakan || direncanakan pemerintah || revolusi politik || alamiah tubuh || Tidak ada yang sengaja merancang kesepian itu.
+quiz: Setelah tambang tutup, sekolah kampung ikut tutup dan warga kehilangan pekerjaan. Keadaan ini disebut … || regres || progres || revolusi hijau || difusi || Keadaannya memburuk.
+quiz: Pertanyaan yang tepat untuk menilai perubahan adalah … || siapa yang diuntungkan dan siapa yang dirugikan || siapa yang paling keras bersuara || berapa foto yang diunggah || warna apa yang dipakai || Dampak perubahan berbeda bagi setiap kelompok.
+task: Tanyakan kepada kakek, nenek, atau tetangga tua: apa yang berubah dari cara bekerja atau bergaul? Tulis tiga hal.
+disc: Apakah perubahan yang memberi untung bagi banyak orang tetap dapat disebut buruk jika merugikan sebagian kecil warga?
+pem: Jika kakekmu kembali menjadi remaja hari ini, apa yang paling membuatnya bingung? || Tiga generasi dengan alat jual berbeda || sky(#e9f6ff,#ffffff) + sea(160,#7cc6e6,#3b8fbd) + ground(178,#d9c79f) + person(75,196,.95,#a16207) + person(200,196,.95,#0f766e) + person(325,196,.95,#7c3aed) + txt(132,120,"📣",26) + txt(257,120,"☎️",26) + txt(376,120,"📱",26) + txt(200,40,"ikannya sama, caranya berubah",19,#14306e) + txt(200,219,"apa yang berubah selain alatnya?",13,#7c2d12)
+lead: Alat baru hanya awalnya. Yang diteliti sosiologi adalah hubungan dan kebiasaan yang ikut bergeser.
+sec: Pengertian dan ciri || Perubahan sosial menyentuh struktur, hubungan, nilai, dan perilaku. Terjadi terus-menerus dan saling berkaitan. || bandingkan sebelum dan sesudah
+sec: Menurut kecepatannya || Evolusi berjalan lambat. Revolusi berjalan cepat dan mendasar. || lambat atau cepat
+sec: Menurut perencanaannya || Ada perubahan yang dikehendaki dan direncanakan, ada pula yang muncul tanpa rencana. || direncanakan atau tidak
+sec: Menurut arah dan besarnya || Perubahan dapat berupa kemajuan atau kemunduran, berpengaruh besar atau kecil. || progres atau regres, bagi siapa?
+lkpd: Garis Waktu Tiga Generasi || 80 menit || Baca kisah keluarga Rahma. Bandingkan tiga generasi, lalu tentukan bentuk perubahannya dan siapa yang diuntungkan. ;; Tabel perbandingan: || Tiga generasi || Hal;Masa kakek;Masa ayah;Masa Rahma;Bentuk perubahan / Cara menjual;…;…;…;… / Peran perempuan;…;…;…;… / Penentu harga;…;…;…;… / Waktu berkumpul;…;…;…;… / Hubungan dengan tengkulak;…;…;…;…
+proj: Museum Kecil Perubahan || Kelompok (3–4 orang) || Apa cerita di balik benda lama yang sekarang jarang dipakai? || Pameran lima benda atau foto lama dengan keterangan perubahan sosial yang menyertainya. || Pinjam benda atau foto dengan izin. ;; Wawancarai pemiliknya. ;; Tulis kebiasaan dan hubungan yang berubah. ;; Tentukan bentuk perubahannya. ;; Gelar pameran kelas. || “Benda lama menyimpan cerita masyarakat.”
+game: Roket Waktu || 🌀 || rocket || Terbangkan roket waktu dengan mengenali ciri dan bentuk perubahan sosial. || Perubahan sosial atau bukan ;; Cepat atau lambat ;; Rencana dan arah
+g1: Cara melamar kerja berubah dari surat menjadi daring termasuk … || perubahan sosial || perubahan musim || gerhana
+g1: Pohon menggugurkan daun termasuk … || peristiwa alam || perubahan sosial || revolusi
+g1: Ayah ikut mengasuh bayi setelah ibu bekerja menunjukkan perubahan … || peran || cuaca || harga
+g1: Perubahan nilai tentang usia menikah termasuk … || perubahan sosial || perubahan warna || peristiwa alam
+g1: Mengganti foto profil termasuk … || perubahan pribadi || perubahan struktur masyarakat || revolusi
+g2: Perubahan pakaian adat menjadi lebih sederhana selama 80 tahun termasuk … || evolusi || revolusi || regres
+g2: Kemerdekaan yang mengubah sistem pemerintahan termasuk … || revolusi || evolusi || difusi
+g2: Perubahan yang bertahap dan hampir tidak terasa disebut … || evolusi || revolusi || konflik
+g2: Mesin yang cepat mengubah cara produksi dunia dikenal sebagai revolusi … || industri || pertanian desa || bahasa
+g2: Ciri revolusi adalah … || cepat dan mendasar || lambat dan kecil || tidak berdampak
+g3: Program imunisasi termasuk perubahan yang … || direncanakan || tidak direncanakan || kebetulan
+g3: Kemacetan akibat jalan baru termasuk dampak yang … || tidak dikehendaki || dikehendaki || direncanakan
+g3: Angka putus sekolah turun termasuk … || progres || regres || stagnasi
+g3: Bahasa daerah hampir punah bagi penuturnya termasuk … || regres || progres || revolusi
+g3: Pihak yang merancang perubahan disebut … || agen perubahan || penonton || kerumunan
+info: Perubahan Sosial || 👥:Hubungan:peran dan struktur ;; 💭:Nilai:yang dianggap baik ;; ⏩:Kecepatan:evolusi atau revolusi ;; 🧭:Arah:maju atau mundur || Berubah menjadi apa, bagi siapa?
+flow: Membaca Perubahan || io:Input: dua keadaan pada waktu berbeda ;; p:Tulis yang berubah pada hubungan dan nilai ;; p:Tentukan kecepatan dan perencanaannya ;; d:Apakah ada kelompok yang dirugikan?|Catat sebagai progres dan terus pantau ;; p:Cari cara mengurangi kerugiannya ;; io:Output: gambaran perubahan sosial
+## 8
+meta: sem=2 | el=3 | emoji=🧪 | model=PBL | mode=read | tp=F.3.2
+title: Teori, Faktor, dan Proses Perubahan Sosial
+desc: Menganalisis penyebab perubahan sosial dengan teori serta faktor pendorong dan penghambatnya.
+tt: Kasus – pompa air yang tidak dipakai
+mt: Pompa yang Berkarat
+text: Sebuah lembaga memasang pompa air tenaga surya di Desa Tanjung. Dua tahun kemudian pompanya berkarat. Di Desa Seberang, pompa yang sama masih dipakai setiap hari.¶Apa yang berbeda? Di Tanjung, warga tidak pernah ditanya. Letak pompa ternyata di dekat makam yang dihormati. Di Seberang, warga memilih tempatnya sendiri dan dilatih merawatnya.¶Unsur baru dapat lahir dari dalam masyarakat atau datang dari luar. Penemuan baru disebut [[inovasi]] ketika mulai dipakai. Penyebarannya disebut [[difusi]]. Everett Rogers menjelaskan bahwa inovasi menyebar bertahap, mulai dari perintis sampai kelompok yang paling lambat menerima.¶Para ahli melihat arah perubahan secara berbeda. Teori [[siklus]] melihat perubahan berputar seperti roda. Teori perkembangan melihat masyarakat bergerak ke tahap berikutnya. Teori konflik melihat pertentangan sebagai penggeraknya. Teori fungsional melihat perubahan sebagai penyesuaian agar masyarakat seimbang lagi.¶Setiap teori menyorot sisi yang berbeda. Pompa berkarat mengajarkan satu hal: teknologi hanya bertahan jika sesuai dengan nilai dan kebutuhan warga.
+focus: Inovasi = gagasan atau cara baru yang dipakai masyarakat ;; Difusi = penyebaran unsur baru dari satu kelompok ke kelompok lain ;; Faktor penghambat = hal yang membuat perubahan sulit diterima, misalnya bertentangan dengan nilai warga
+fex: Petani mulai memakai kalender tanam di ponsel ;; Cara mengasapi ikan menyebar dari satu desa ke desa lain ;; Pompa dipasang di dekat makam yang dihormati
+quiz: Pompa di Desa Tanjung tidak dipakai terutama karena … || warga tidak dilibatkan dan letaknya bertentangan dengan nilai setempat || matahari tidak bersinar || warganya bodoh || pompanya terlalu besar || Penyebabnya bersifat sosial.
+quiz: Penyebaran unsur budaya dari satu kelompok ke kelompok lain disebut … || difusi || evolusi || kohesi || regresi || Unsur baru menyebar melalui hubungan.
+quiz: Teori yang melihat perubahan seperti roda berputar adalah teori … || siklus || konflik || fungsional || perkembangan || Keadaan dapat berulang.
+quiz: Menurut teori konflik, penggerak perubahan adalah … || pertentangan kepentingan || cuaca || keseimbangan yang tidak pernah terganggu || pertumbuhan tubuh || Pertentangan antarkelompok menghasilkan perubahan.
+quiz: Tokoh yang menjelaskan tahap penyebaran inovasi adalah … || Everett Rogers || Charles Darwin || Irving Janis || Gordon Allport || Bukunya berjudul Diffusion of Innovations.
+task: Ingat satu hal baru yang pernah diperkenalkan di kampung atau sekolahmu. Tulis siapa yang lebih dulu memakainya dan siapa yang menolak.
+disc: Apakah warga yang menolak perubahan selalu kolot? Kapan penolakan itu masuk akal?
+pem: Alatnya sama, dananya sama. Mengapa di satu desa berhasil dan di desa lain menjadi besi tua? || Dua desa dengan pompa yang sama || sky(#fff6df,#ffffff) + ground(170,#d7c08f) + house(65,170,.7,#fdf3dc,#c0392b) + house(335,170,.7,#e9f7ff,#0f766e) + txt(135,160,"🕸️",32) + txt(268,160,"🚰",36) + sun(200,95,18) + txt(200,40,"pompa sama, nasib berbeda",20,#14306e) + txt(105,205,"tidak ditanya",14,#b91c1c) + txt(295,205,"dilibatkan",14,#0f766e)
+lead: Perubahan tidak dapat dipasang seperti lampu. Ia harus diterima, dipahami, dan dirawat.
+sec: Penyebab dari dalam || Pertambahan penduduk, penemuan baru, pertentangan, dan pemberontakan di dalam masyarakat. || discovery → invention → inovasi
+sec: Penyebab dari luar || Lingkungan alam, peperangan, dan pengaruh kebudayaan masyarakat lain. || difusi, akulturasi, asimilasi
+sec: Pendorong dan penghambat || Pendidikan maju, sikap terbuka, dan penduduk beragam mendorong. Keterisolasian, prasangka, dan kepentingan kuat menghambat. || tanyakan alasan penolakan
+sec: Teori perubahan sosial || Siklus, perkembangan, konflik, dan fungsional menyorot arah serta penggerak yang berbeda. || pakai lebih dari satu kacamata
+lkpd: Autopsi Pompa Berkarat || 80 menit || Bandingkan dua desa. Tentukan faktor pendorong dan penghambatnya, lalu jelaskan dengan dua teori. ;; Tabel autopsi: || Mengapa berhasil atau gagal || Hal;Desa Tanjung;Desa Seberang;Pendorong atau penghambat / Keterlibatan warga;…;…;… / Letak pompa;…;…;… / Pelatihan;…;…;… / Pemegang kunci;…;…;… / Penjelasan teori;…;…;…
+proj: Pelopor Perubahan || Kelompok (3–4 orang) || Bagaimana sebuah kebiasaan baru menyebar di sekolah kita? || Kurva penyebaran satu kebiasaan baik selama tiga minggu dan penjelasan faktor pendorongnya. || Pilih satu kebiasaan, misalnya membawa botol minum. ;; Cari perintisnya. ;; Hitung pemakainya setiap tiga hari. ;; Gambarkan kurvanya. ;; Jelaskan titik cepat dan lambatnya. || “Perubahan menular lewat contoh.”
+game: Duel Teori Perubahan || 🧪 || duel || Menangkan duel dengan mencocokkan teori, penyebab, dan faktor perubahan. || Penyebab dalam dan luar ;; Pendorong dan penghambat ;; Teori
+g1: Gempa yang memindahkan kampung termasuk penyebab dari … || luar || dalam || nilai
+g1: Pertambahan penduduk termasuk penyebab dari … || dalam || luar || angkasa
+g1: Cara memasak yang dibawa pedagang asing termasuk … || pengaruh kebudayaan lain || pertambahan penduduk || penemuan sendiri
+g1: Gagasan baru yang mulai dipakai masyarakat disebut … || inovasi || regres || kohesi
+g1: Penyebaran bahasa gaul dari kota ke desa termasuk … || difusi || evolusi alam || mobilitas turun
+g2: Sikap menghargai karya orang lain termasuk faktor … || pendorong || penghambat || alam
+g2: Letak kampung yang sangat terpencil termasuk faktor … || penghambat || pendorong || inovasi
+g2: Pendidikan formal yang maju termasuk faktor … || pendorong || penghambat || konflik
+g2: Kelompok yang takut kehilangan keuntungan biasanya … || menghambat || mendorong || tidak peduli
+g2: Penolakan karena alat merusak lingkungan sebaiknya … || didengar dan diperiksa || ditertawakan || dihukum
+g3: Perubahan sebagai penyesuaian menuju keseimbangan dijelaskan teori … || fungsional || siklus || konflik
+g3: Masyarakat bergerak dari tahap sederhana ke tahap kompleks dijelaskan teori … || perkembangan || siklus || konflik
+g3: Peradaban lahir, jaya, lalu runtuh dijelaskan teori … || siklus || fungsional || difusi
+g3: Tuntutan buruh yang mengubah aturan upah dijelaskan teori … || konflik || siklus || perkembangan
+g3: Kelompok pertama yang memakai inovasi disebut … || perintis || penolak || penonton
+info: Penyebab Perubahan || 🏠:Dalam:penduduk dan penemuan ;; 🌍:Luar:alam dan budaya lain ;; 🚀:Pendorong:sikap terbuka ;; 🧱:Penghambat:tidak sesuai nilai || Libatkan sebelum mengubah
+flow: Memperkenalkan Hal Baru || io:Input: gagasan baru ;; p:Tanyakan kebutuhan dan nilai warga ;; p:Uji pada kelompok kecil ;; d:Apakah warga merasa memilikinya?|Ubah rancangannya bersama warga ;; p:Latih dan sebarkan melalui contoh ;; io:Output: perubahan yang bertahan
+## 9
+meta: sem=2 | el=3 | emoji=⚖️ | model=PBL | mode=read | tp=F.3.3
+title: Dampak Perubahan Sosial
+desc: Menganalisis dampak perubahan sosial terhadap kelompok dan komunitas serta cara menyesuaikan diri.
+tt: Kasus – kampung di sekitar kawasan industri
+mt: Kampung yang Bangun Terlalu Cepat
+text: Lima tahun setelah pabrik berdiri, Kampung Loko berubah. Penduduknya naik dari 2.000 menjadi 7.000 orang. Kamar kos penuh, warung bertambah, dan upah meningkat.¶Akan tetapi, harga sewa naik tiga kali. Kebun menyempit. Tetangga tidak lagi saling mengenal, dan arisan kampung berhenti. Sebagian warga merasa untung, sebagian lagi merasa asing di kampung sendiri.¶William F. Ogburn menjelaskan mengapa perubahan sering terasa timpang. Unsur kebendaan, misalnya mesin dan ponsel, berubah lebih cepat daripada aturan dan kebiasaan. Jarak ini disebut [[cultural lag]] atau ketertinggalan budaya.¶Jika norma lama melemah dan norma baru belum terbentuk, terjadi [[disorganisasi]]. Pemulihannya, yaitu pembentukan norma dan lembaga baru, disebut reorganisasi.¶Warga Loko memulai reorganisasi. Mereka mendata pendatang, menyusun aturan kos, menghidupkan arisan setiap Minggu, dan meminta pabrik melatih pemuda setempat. [[Modernisasi]] tidak harus berarti kehilangan kampung.
+focus: Ketertinggalan budaya = keadaan ketika aturan dan kebiasaan tertinggal dari perubahan kebendaan ;; Disorganisasi = melemahnya norma dan lembaga akibat perubahan ;; Reorganisasi = pembentukan norma dan lembaga baru yang sesuai keadaan
+fex: Ponsel sudah dipakai anak, tetapi aturan pemakaiannya belum ada ;; Arisan berhenti dan tetangga tidak saling mengenal ;; Warga menyusun aturan kos dan menghidupkan arisan
+quiz: Sepeda listrik sudah ramai, tetapi aturan keselamatannya belum ada. Keadaan ini disebut … || ketertinggalan budaya || akulturasi || mobilitas sosial || kohesi || Aturan tertinggal dari teknologinya.
+quiz: Penduduk Kampung Loko naik dari 2.000 menjadi 7.000 orang, yaitu … || 3,5 kali || 5 kali || 2,5 kali || 7 kali || 7.000/2.000.
+quiz: Tindakan warga menyusun aturan kos termasuk … || reorganisasi || disorganisasi || segregasi || regres || Norma baru dibentuk.
+quiz: Modernisasi berbeda dari westernisasi karena modernisasi … || memakai cara berpikir dan bekerja yang maju tanpa harus meniru gaya hidup Barat || berarti meniru semua budaya Barat || menolak ilmu || menghapus budaya sendiri || Modern tidak sama dengan kebarat-baratan.
+quiz: Dampak yang paling merugikan penyewa berpenghasilan kecil adalah … || harga sewa naik tiga kali || warung bertambah || jalan diperbaiki || listrik menyala || Biaya hidupnya membesar.
+task: Pilih satu perubahan di daerahmu. Buat dua kolom: siapa yang untung dan siapa yang rugi.
+disc: Bolehkah sebuah kampung menolak pabrik yang membuka banyak pekerjaan? Apa saja yang perlu dipertimbangkan?
+pem: Upah naik, jalan mulus, warung ramai. Mengapa sebagian warga justru merasa asing di kampungnya? || Kampung kecil di samping pabrik besar || sky(#eceff7,#ffffff) + ground(172,#cfc7b2) + txt(310,140,"🏭",84) + house(70,172,.75,#fdf3dc,#c0392b) + house(140,172,.75,#eaf7e6,#0f766e) + person(210,194,.85,#7c3aed) + txt(200,40,"kampung yang bangun terlalu cepat",18,#14306e) + txt(105,88,"2.000 → 7.000",16,#b91c1c) + txt(200,219,"untung bagi siapa, rugi bagi siapa?",13,#14306e)
+lead: Setiap perubahan membagikan untung dan rugi. Tugas kita memeriksa pembagiannya.
+sec: Dampak yang membangun || Pekerjaan baru, pendidikan lebih luas, layanan lebih cepat, dan peluang yang lebih setara. || catat siapa yang menikmatinya
+sec: Dampak yang merugikan || Kesenjangan, kerusakan lingkungan, lunturnya kebersamaan, dan munculnya masalah sosial baru. || catat siapa yang menanggungnya
+sec: Ketertinggalan budaya || Teknologi datang cepat, sedangkan aturan, kebiasaan, dan pengetahuan menyusul lebih lambat. || Ogburn: cultural lag
+sec: Menyesuaikan diri || Reorganisasi, pendidikan, kearifan lokal, dan pengawasan warga menjaga arah perubahan. || pilih, sesuaikan, atau tolak dengan alasan
+lkpd: Neraca Kampung Loko || 80 menit || Susun neraca untung dan rugi bagi lima kelompok warga. Tentukan bentuk ketertinggalan budaya dan usulkan reorganisasinya. ;; Tabel neraca: || Neraca perubahan || Kelompok;Untung;Rugi;Usul penyesuaian / Pemilik tanah;…;…;… / Penyewa kamar;…;…;… / Petani kebun;…;…;… / Pemuda pencari kerja;…;…;… / Lansia;…;…;…
+proj: Sidang Dampak Perubahan || Kelas dibagi lima kelompok peran || Syarat apa yang harus dipenuhi agar sebuah perubahan besar adil bagi kampung? || Permainan peran musyawarah kampung dan naskah kesepakatan berisi lima syarat. || Bagi peran: pemilik tanah, penyewa, petani, pemuda, dan perusahaan. ;; Kumpulkan data untuk setiap peran. ;; Sampaikan kepentingan masing-masing. ;; Rundingkan lima syarat. ;; Tulis kesepakatan dan cara mengawasinya. || “Maju bersama, bukan maju sendiri.”
+game: Kabur dari Kampung Kacau || ⚖️ || escape || Tata kembali kampung dengan mengenali dampak, ketertinggalan budaya, dan reorganisasi. || Untung dan rugi ;; Ketertinggalan budaya ;; Penyesuaian
+g1: Lapangan kerja bertambah termasuk dampak … || positif || negatif || netral tanpa pengaruh
+g1: Harga sewa melonjak merugikan … || penyewa || pemilik kos || pemilik toko
+g1: Gotong royong menghilang termasuk dampak … || negatif || positif || teknis
+g1: Layanan kesehatan jarak jauh menguntungkan warga … || pulau terpencil || yang tinggal di rumah sakit || luar angkasa
+g1: Untuk menilai dampak secara adil, kita perlu mendengar … || semua kelompok || pengusaha saja || pejabat saja
+g2: Istilah cultural lag berasal dari … || William F. Ogburn || Max Weber || Robert Putnam
+g2: Anak memiliki akun, tetapi belum tahu menjaga sandi. Ini contoh … || ketertinggalan budaya || mobilitas naik || asimilasi
+g2: Yang biasanya berubah lebih cepat adalah unsur … || kebendaan || nilai || adat
+g2: Norma lama melemah dan yang baru belum ada disebut … || disorganisasi || reorganisasi || integrasi
+g2: Goncangan karena bertemu budaya yang sangat berbeda disebut … || culture shock || cultural lag || diferensiasi
+g3: Menyusun aturan baru setelah perubahan termasuk … || reorganisasi || disorganisasi || segregasi
+g3: Memakai teknologi dan tetap menjaga adat menunjukkan sikap … || selektif || tertutup || ikut-ikutan
+g3: Meniru semua gaya hidup Barat disebut … || westernisasi || modernisasi || reorganisasi
+g3: Pelatihan kerja bagi pemuda setempat membantu mengurangi … || kesenjangan || pengetahuan || kerja sama
+g3: Pengawasan kesepakatan sebaiknya dilakukan oleh … || wakil semua pihak || perusahaan sendiri || orang luar tanpa izin
+info: Dampak Perubahan || 📈:Untung:siapa yang menikmati ;; 📉:Rugi:siapa yang menanggung ;; 🐢:Tertinggal:aturan lebih lambat ;; 🔧:Tata ulang:norma baru || Maju bersama
+flow: Menilai Dampak || io:Input: satu perubahan besar ;; p:Daftar kelompok yang terkena ;; p:Tulis untung dan rugi setiap kelompok ;; d:Apakah kerugiannya ditanggung kelompok lemah?|Pantau secara berkala ;; p:Rundingkan syarat dan aturan baru ;; io:Output: perubahan yang lebih adil
+## 10
+meta: sem=2 | el=3 | emoji=🌏 | model=Discovery | mode=read | tp=F.3.4
+title: Globalisasi dan Kehidupan Kita
+desc: Menganalisis proses, saluran, dan pengaruh globalisasi terhadap masyarakat lokal.
+tt: Kasus – perjalanan sebutir pala
+mt: Pala di Dapur Orang Lain
+text: Pala dari Maluku Utara dijemur di halaman rumah Ibu Nur. Tiga bulan kemudian, pala itu berada dalam minuman di kota yang belum pernah ia kunjungi. Ketika harga di pasar dunia turun, Ibu Nur menunda membeli seragam anaknya.¶Anthony Giddens menjelaskan [[globalisasi]] sebagai makin eratnya hubungan sosial di seluruh dunia, sehingga kejadian di satu tempat dipengaruhi oleh kejadian yang sangat jauh.¶Maluku Utara sebenarnya sudah lama terhubung. Cengkih dan pala membawa pedagang Arab, Cina, Jawa, dan Eropa ke Ternate dan Tidore berabad-abad lalu. Yang berbeda sekarang adalah kecepatannya.¶Arjun Appadurai melihat lima arus: orang, teknologi, uang, media, dan gagasan. Roland Robertson menambahkan istilah [[glokalisasi]]: unsur global disesuaikan dengan rasa setempat, seperti burger berisi cakalang.¶Globalisasi membuka pasar dan pengetahuan. Ia juga dapat memperlebar kesenjangan dan membuat budaya menjadi seragam. Sikap yang diperlukan adalah [[selektif]]: menerima yang berguna, menyesuaikan yang perlu, dan menolak yang merugikan.
+focus: Globalisasi = makin eratnya hubungan sosial di seluruh dunia sehingga kejadian di satu tempat memengaruhi tempat lain ;; Glokalisasi = penyesuaian unsur global dengan budaya setempat ;; Sikap selektif = memilih pengaruh luar berdasarkan manfaat dan nilai sendiri
+fex: Harga pala dunia memengaruhi belanja keluarga Ibu Nur ;; Burger berisi cakalang dan sambal dabu-dabu ;; Belajar teknologi asing tanpa meninggalkan sopan santun
+quiz: Harga pala dunia turun lalu Ibu Nur menunda belanja. Peristiwa ini menunjukkan … || keterkaitan global || keterisolasian || mobilitas naik || disorganisasi || Kejadian jauh berpengaruh di kampung.
+quiz: Burger berisi cakalang merupakan contoh … || glokalisasi || isolasi || westernisasi penuh || segregasi || Unsur global bertemu rasa lokal.
+quiz: Lima arus globalisasi dijelaskan oleh … || Arjun Appadurai || Emile Durkheim || Charles Cooley || William Sumner || Orang, teknologi, uang, media, dan gagasan.
+quiz: Perbedaan globalisasi masa kini dengan masa perdagangan rempah adalah … || kecepatan dan jangkauannya || adanya perdagangan || adanya pendatang || adanya pertukaran budaya || Ketiganya sudah ada sejak dahulu.
+quiz: Sikap selektif terhadap globalisasi berarti … || memilih yang bermanfaat dan sesuai nilai || menerima semuanya || menolak semuanya || menutup pelabuhan || Pengaruh luar ditimbang lebih dahulu.
+task: Periksa lima barang di kamarmu. Tulis negara pembuatnya dan satu orang yang mungkin terlibat dalam perjalanannya.
+disc: Apakah tarian daerah yang diubah agar ramai di media sosial dunia sedang dilestarikan atau justru kehilangan maknanya?
+pem: Seorang bankir di kota jauh menekan satu tombol, lalu harga pala di kampungmu berubah. Bagaimana bisa? || Bola dunia yang terhubung dengan rumah petani pala || sky(#e5f4ff,#ffffff) + ground(174,#d6c795) + house(75,174,.8,#fdf3dc,#c0392b) + tree(140,176,.6) + txt(300,125,"🌍",82) + person(200,196,.85,#0f766e) + txt(200,40,"yang jauh terasa dekat",20,#14306e) + txt(200,219,"orang · teknologi · uang · media · gagasan",13,#7c2d12)
+lead: Dunia masuk lewat pelabuhan, layar, dan dapur kita. Kita pun dapat keluar lewat jalan yang sama.
+sec: Memahami globalisasi || Hubungan sosial, ekonomi, politik, dan budaya makin melintasi batas negara. || Giddens: hubungan yang makin erat
+sec: Saluran dan arusnya || Perdagangan, migrasi, media, teknologi, pariwisata, dan organisasi dunia. || Appadurai: lima arus
+sec: Pengaruhnya || Peluang kerja, pengetahuan, dan solidaritas bertambah. Kesenjangan, konsumerisme, dan keseragaman budaya juga mengancam. || untung dan ruginya tidak merata
+sec: Menyikapinya || Selektif, kreatif, dan berakar pada budaya sendiri. Produk lokal dapat menjadi pemain, bukan penonton. || terima, sesuaikan, atau tolak
+lkpd: Jejak Sebutir Pala || 80 menit || Ikuti perjalanan pala dari kebun sampai pembeli dunia. Tentukan arus globalisasi yang terlibat dan siapa yang mendapat bagian terbesar. ;; Tabel jejak: || Jejak pala || Tahap;Siapa yang terlibat;Arus globalisasi;Keuntungan yang diterima;Risiko / Kebun;…;…;…;… / Pengepul;…;…;…;… / Pengekspor;…;…;…;… / Pabrik minuman;…;…;…;… / Pembeli;…;…;…;…
+proj: Lokal yang Mendunia || Kelompok (3–4 orang) || Bagaimana satu kekayaan daerah kita dapat dikenal dunia tanpa kehilangan maknanya? || Rancangan produk glokal dengan cerita asal-usul, pihak yang mendapat manfaat, dan batas yang tidak boleh diubah. || Pilih satu makanan, kerajinan, atau cerita. ;; Tanyakan maknanya kepada pemilik budaya. ;; Tentukan bagian yang boleh dan tidak boleh diubah. ;; Buat rancangan dalam dua bahasa. ;; Minta penilaian pemilik budaya. || “Mendunia tanpa tercabut dari akar.”
+game: Roket Lima Arus || 🌏 || rocket || Kelilingi dunia dengan mengenali arus, contoh, dan sikap terhadap globalisasi. || Arus globalisasi ;; Global dan lokal ;; Dampak dan sikap
+g1: Pekerja migran yang pindah negara termasuk arus … || orang || uang || media
+g1: Drama asing yang ditonton di kampung termasuk arus … || media || orang || teknologi pertanian
+g1: Investasi asing pada pabrik termasuk arus … || uang || gagasan || media
+g1: Gagasan hak asasi manusia yang menyebar termasuk arus … || gagasan || uang || orang
+g1: Alih mesin pengolah ikan antarnegara termasuk arus … || teknologi || gagasan || media
+g2: Restoran asing yang menjual nasi uduk menunjukkan … || glokalisasi || isolasi || revolusi
+g2: Istilah glokalisasi dipopulerkan dalam sosiologi oleh … || Roland Robertson || Irving Janis || Karl Marx
+g2: Semua kota memiliki toko dan musik yang sama menunjukkan … || penyeragaman budaya || keberagaman budaya || kearifan lokal
+g2: Sejak dahulu Ternate terhubung dengan dunia melalui … || rempah || minyak salju || kereta api
+g2: Merek batik lokal yang dipakai di luar negeri menunjukkan … || budaya lokal mendunia || budaya lokal hilang || segregasi
+g3: Membeli barang hanya demi gengsi disebut … || konsumerisme || produktivitas || inklusi
+g3: Beasiswa ke luar negeri termasuk … || peluang globalisasi || ancaman budaya || isolasi
+g3: Usaha kecil kalah oleh barang impor murah termasuk … || risiko globalisasi || kearifan lokal || kohesi
+g3: Sikap menolak semua yang asing termasuk … || tertutup || selektif || kreatif
+g3: Memakai teknologi asing untuk memasarkan pala termasuk sikap … || selektif dan kreatif || tertutup || konsumtif
+info: Globalisasi || 🔗:Terhubung:yang jauh berpengaruh ;; 🌊:Lima arus:orang sampai gagasan ;; 🍔:Glokal:global rasa lokal ;; 🧭:Selektif:pilih dan sesuaikan || Mendunia, tetap berakar
+flow: Menyikapi Pengaruh Global || io:Input: satu pengaruh dari luar ;; p:Kenali arus dan asalnya ;; p:Timbang manfaat dan risikonya ;; d:Apakah sesuai dengan nilai dan kebutuhan kita?|Tolak atau batasi dengan alasan ;; p:Sesuaikan dengan keadaan setempat ;; io:Output: sikap selektif
+## 11
+meta: sem=2 | el=3 | emoji=📱 | model=PBL | mode=read | tp=F.3.5
+title: Masyarakat Digital
+desc: Menganalisis ciri masyarakat digital, kesenjangan digital, jejak data, dan etika hidup di dalamnya.
+tt: Kasus – pengantar makanan dan aplikasinya
+mt: Diatur oleh Bintang
+text: Fadli mengantar makanan di Ternate. Atasannya bukan orang, melainkan aplikasi. Bintang dari pelanggan menentukan jumlah pesanannya besok. Suatu hari penilaiannya turun karena hujan badai, dan ia tidak tahu harus mengadu kepada siapa.¶Manuel Castells menyebut masyarakat sekarang sebagai [[masyarakat jaringan]]. Hubungan, pekerjaan, dan kekuasaan disusun melalui jaringan informasi digital.¶Hidup di dalamnya memberi banyak kemudahan. Akan tetapi, tidak semua orang masuk dengan pintu yang sama. [[Kesenjangan digital]] terjadi pada tiga lapis: akses alat dan internet, kemampuan memakai, serta manfaat yang diperoleh.¶Setiap langkah kita juga meninggalkan jejak. Foto, lokasi, dan pencarian menjadi [[data pribadi]] yang bernilai. Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi memberi kita hak untuk mengetahui dan meminta perbaikan atau penghapusan data.¶Fadli dan teman-temannya membentuk perkumpulan. Mereka mengumpulkan bukti, lalu meminta agar penilaian saat cuaca buruk tidak dihitung. Warga digital bukan hanya pemakai. Ia juga ikut membentuk aturannya.
+focus: Masyarakat jaringan = masyarakat yang hubungan dan kegiatannya disusun melalui jaringan informasi digital ;; Kesenjangan digital = perbedaan akses, kemampuan, dan manfaat teknologi digital antarkelompok ;; Jejak digital = data yang tertinggal dari kegiatan seseorang di dunia digital
+fex: Pekerjaan Fadli diatur melalui aplikasi ;; Murid pulau kecil harus naik bukit untuk mendapat sinyal ;; Unggahan lama masih muncul ketika melamar kerja
+quiz: Konsep masyarakat jaringan dijelaskan oleh … || Manuel Castells || Auguste Comte || Selo Soemardjan || William Sumner || Bukunya berjudul The Rise of the Network Society.
+quiz: Seorang lansia memiliki ponsel dan sinyal, tetapi tidak dapat mendaftar berobat secara daring. Kesenjangannya pada … || kemampuan memakai || akses sinyal || harga ponsel || jarak rumah sakit || Alatnya ada, keterampilannya belum.
+quiz: Undang-undang tentang Pelindungan Data Pribadi adalah … || UU Nomor 27 Tahun 2022 || UU Nomor 20 Tahun 2003 || UU Nomor 5 Tahun 1960 || UU Nomor 13 Tahun 2003 || Undang-undang itu mengatur hak pemilik data.
+quiz: Masalah utama Fadli dengan aplikasinya adalah … || aturan penilaian tidak jelas dan tidak ada tempat mengadu || motornya rusak || pelanggannya terlalu sedikit || ia tidak punya ponsel || Kekuasaan aplikasi perlu dapat dipertanyakan.
+quiz: Tindakan Fadli dan teman-temannya menunjukkan bahwa warga digital dapat … || ikut membentuk aturan || hanya menerima || menghapus aplikasi orang lain || memalsukan bintang || Mereka mengumpulkan bukti dan bersuara bersama.
+task: Periksa izin tiga aplikasi di ponselmu. Tulis data apa yang diminta dan apakah benar-benar diperlukan.
+disc: Aplikasi gratis meminta lokasi dan kontakmu. Apakah itu benar-benar gratis?
+pem: Pernahkah kamu merasa diatur oleh jumlah suka, bintang, atau peringkat? Siapa yang membuat aturannya? || Pengantar makanan dengan penilaian bintang || sky(#ecebff,#ffffff) + ground(174,#c9c7dc) + txt(110,150,"🛵",64) + person(195,196,.95,#0f766e) + txt(305,140,"📱",60) + txt(305,75,"★★★☆☆",18,#c2410c) + cloud(90,80,.6) + txt(200,40,"siapa atasannya?",20,#14306e) + txt(200,219,"akses · kemampuan · manfaat · data",13,#4c1d95)
+lead: Dunia digital dibuat oleh manusia. Karena itu aturannya dapat ditanya, dikritik, dan diperbaiki.
+sec: Ciri masyarakat digital || Terhubung terus, berbasis data, melintasi jarak, dan membentuk cara baru bekerja serta bergaul. || Castells: masyarakat jaringan
+sec: Kesenjangan digital || Lapis pertama akses, lapis kedua kemampuan, lapis ketiga manfaat. || sinyal saja belum cukup
+sec: Data dan kekuasaan || Data pribadi dikumpulkan, diolah, dan dipakai untuk menentukan apa yang kita lihat dan dapatkan. || siapa memegang data, memegang pengaruh
+sec: Etika dan hak warga digital || Menjaga data, menghormati orang lain, memeriksa informasi, dan berani meminta keterbukaan. || UU 27/2022 melindungi data pribadi
+lkpd: Memetakan Tiga Lapis Kesenjangan || 80 menit || Baca lima profil warga. Tentukan lapis kesenjangan yang dialami dan bantuan yang tepat, bukan bantuan yang sama. ;; Tabel pemetaan: || Kesenjangan digital || Warga;Akses;Kemampuan;Manfaat;Bantuan yang tepat / Nelayan pulau tanpa sinyal;…;…;…;… / Lansia dengan ponsel baru;…;…;…;… / Murid yang hanya bermain gim;…;…;…;… / Penjual kue daring;…;…;…;… / Pengguna tunanetra;…;…;…;…
+proj: Klinik Digital Warga || Kelompok (4–5 orang) || Kemampuan digital apa yang paling diperlukan warga sekitar kita? || Klinik satu jam di sekolah atau kampung, kartu panduan sederhana, dan catatan kemampuan sebelum serta sesudah. || Tanyakan kesulitan sepuluh warga. ;; Pilih satu kemampuan. ;; Buat kartu panduan dengan gambar. ;; Dampingi warga tanpa memegang sandinya. ;; Ukur kemampuan sebelum dan sesudah. || “Mendampingi, bukan mengambil alih.”
+game: Duel Warga Digital || 📱 || duel || Menangkan duel dengan memahami jaringan, kesenjangan, data, dan etika. || Masyarakat jaringan ;; Kesenjangan digital ;; Data dan etika
+g1: Rapat antarpulau melalui layar menunjukkan masyarakat … || digital || terisolasi || agraris murni
+g1: Pekerjaan yang diatur aplikasi disebut kerja berbasis … || platform || adat || musim
+g1: Program yang memilih isi linimasa disebut … || algoritma || arisan || antena
+g1: Ciri masyarakat jaringan adalah hubungan yang … || melintasi jarak || hanya bertatap muka || tertutup di satu desa
+g1: Transaksi memakai kode QR termasuk perubahan pada bidang … || ekonomi || cuaca || biologi
+g2: Pulau tanpa sinyal mengalami kesenjangan … || akses || kemampuan || manfaat saja
+g2: Memiliki ponsel, tetapi tidak dapat membuat surel termasuk kesenjangan … || kemampuan || akses || listrik
+g2: Internet dipakai tanpa menghasilkan manfaat belajar termasuk kesenjangan … || manfaat || akses || jarak
+g2: Situs yang dapat dibaca pembaca layar membantu … || pengguna tunanetra || peretas || penjual pulsa
+g2: Bantuan paling tepat bagi lansia yang bingung adalah … || pendampingan || ponsel kedua || larangan
+g3: Kode OTP sebaiknya … || tidak diberikan kepada siapa pun || dikirim ke teman || diunggah
+g3: Sebelum mengunggah foto teman, kita perlu … || izin || filter || lagu
+g3: Alamat rumah dan nomor KTP termasuk … || data pribadi || data umum || hiburan
+g3: Lamaran kerja ditolak karena unggahan lama menunjukkan pentingnya … || jejak digital || sinyal || ukuran layar
+g3: Aplikasi senter meminta akses kontak. Sikap yang tepat adalah … || menolak izinnya || menyetujui saja || menyebarkannya
+info: Masyarakat Digital || 🕸️:Jaringan:hidup yang terhubung ;; 🪜:Tiga lapis:akses, kemampuan, manfaat ;; 👣:Jejak:data yang tertinggal ;; 🛡️:Hak:data dilindungi undang-undang || Pemakai yang ikut menentukan
+flow: Memakai Layanan Digital || io:Input: aplikasi atau layanan baru ;; p:Baca izin dan data yang diminta ;; p:Pilih data yang benar-benar diperlukan ;; d:Apakah aturannya jelas dan ada tempat mengadu?|Tunda atau cari layanan lain ;; p:Pakai dengan sandi kuat dan sopan ;; io:Output: pemakaian yang aman
+## 12
+meta: sem=2 | el=3 | emoji=🛶 | model=PjBL | mode=project | tp=F.3.6
+title: Proyek Komunitas Berdaya di Era Global
+desc: Merancang inovasi sosial yang memakai teknologi digital, berakar pada budaya setempat, dan terukur dampaknya.
+tt: Proyek – inovasi sosial digital
+mt: Bagea yang Sampai ke Belanda
+text: Di Tidore, delapan ibu membuat bagea dari sagu dan kenari. Penjualannya hanya 60 bungkus sebulan karena pembelinya tetangga sendiri.¶Sekelompok murid kelas XII menawarkan bantuan. Awalnya mereka ingin langsung membuat akun. Ibu Hamida berkata, “Kami belum bisa memotret, dan kami takut ditipu.” Rencana pun berubah. [[Kebutuhan]] warga didahulukan, bukan keinginan tim.¶Mereka melatih ibu-ibu memotret, menghitung harga, dan mengenali penipuan. Cerita sagu ditulis dalam dua bahasa. Komunitas perantau membantu menyebarkannya. Upaya baru yang menjawab kebutuhan sosial seperti ini disebut [[inovasi sosial]].¶Enam bulan kemudian penjualan mencapai 210 bungkus sebulan. Sebagian dipesan perantau di Belanda. Yang lebih penting, enam dari delapan ibu dapat mengelola akun tanpa bantuan. Itulah tanda [[keberlanjutan]].¶Pada proyek ini kelompokmu bekerja bersama satu komunitas. Mulailah dengan mendengar, uji dalam ukuran kecil, dan siapkan komunitas agar dapat berjalan tanpa kalian.
+focus: Inovasi sosial = cara baru yang menjawab kebutuhan masyarakat dan memperbaiki hubungan sosial ;; Purwarupa = bentuk awal yang diuji dalam ukuran kecil ;; Keberlanjutan = kemampuan kegiatan berjalan terus setelah pendamping pergi
+fex: Pelatihan foto dan harga bagi pembuat bagea ;; Tim menguji sepuluh kemasan sebelum mencetak seratus ;; Enam dari delapan ibu mengelola akun sendiri
+quiz: Penjualan bagea naik dari 60 menjadi 210 bungkus, yaitu menjadi … || 3,5 kali || 2,5 kali || 6 kali || 1,5 kali || 210/60.
+quiz: Persentase ibu yang dapat mengelola akun sendiri adalah … || 75% || 60% || 80% || 25% || 6/8.
+quiz: Rencana tim berubah karena … || kebutuhan warga berbeda dari dugaan tim || bagea habis || akun dilarang || murid bosan || Ibu-ibu memerlukan pelatihan lebih dahulu.
+quiz: Tanda keberlanjutan yang paling kuat adalah … || komunitas mampu berjalan tanpa tim || tim selalu mengelola akun || video ramai sehari || hadiah lomba || Kemampuannya berada pada warga.
+quiz: Cerita produk dalam dua bahasa membantu … || menjangkau pembeli global tanpa menghilangkan asal-usul || menyembunyikan asal produk || menaikkan berat kemasan || mengurangi pembeli || Ini bentuk glokalisasi.
+task: Datangi satu komunitas atau pelaku usaha kecil. Tanyakan tiga kesulitan mereka dan catat dengan kata-kata mereka sendiri.
+disc: Kapan sebuah bantuan digital justru membuat komunitas bergantung kepada pemberi bantuan?
+pem: Bagea dari dapur kecil dapat sampai ke Belanda. Apa yang harus dimiliki pembuatnya selain ponsel? || Ibu pembuat kue sagu dengan perahu dan dunia || sky(#fff1dc,#ffffff) + sea(165,#7cc6e6,#3b8fbd) + ground(192,#d9c79f) + stall(80,192,.85) + person(160,198,.9,#e0405a) + person(205,198,.9,#0f766e) + boat(295,176,.8) + txt(335,100,"🌍",42) + txt(200,40,"dari dapur ke dunia",20,#14306e) + txt(182,70,"60 → 210",18,#0f766e) + txt(200,220,"dengar · uji · dampingi · lepaskan",13,#7c2d12)
+lead: Inovasi yang baik membuat warga makin mampu, bukan makin bergantung.
+sec: Mendengar kebutuhan || Mulai dari kesulitan yang disampaikan komunitas, bukan dari teknologi yang disukai tim. || tanya → pahami → sepakati
+sec: Merancang dan menguji || Buat purwarupa kecil, minta tanggapan, lalu perbaiki. || sepuluh dahulu, seratus kemudian
+sec: Menghubungkan lokal dan global || Pakai jaringan digital dan ceritakan asal-usulnya dengan izin pemilik budaya. || glokal: akar tetap, jangkauan luas
+sec: Mengukur dan melepas || Ukur penjualan, kemampuan, dan keadilan pembagian hasil. Siapkan penerus dari komunitas. || 6/8 = 75% sudah mandiri
+lkpd: Kanvas Inovasi Sosial || 80 menit dan pelaksanaan 3–4 minggu || Lengkapi kanvas bersama satu komunitas. Uji purwarupanya, catat tanggapan, dan ukur kemampuan warga sebelum dan sesudah. ;; Tabel kanvas: || Kanvas inovasi sosial || Bagian;Isi;Tanggapan komunitas / Komunitas dan kebutuhannya;…;… / Nilai budaya yang dijaga;…;… / Purwarupa;…;… / Teknologi yang dipakai;…;… / Risiko dan pencegahannya;…;… / Ukuran keberhasilan;…;… / Rencana setelah tim pergi;…;…
+proj: Komunitas Berdaya || Kelompok (4–6 orang) || Bagaimana teknologi digital dapat memperkuat satu komunitas tanpa membuatnya bergantung? || Purwarupa yang telah diuji, bukti kemampuan warga, dan laporan dampak yang jujur. || Dengarkan satu komunitas dan minta izin. ;; Sepakati satu kebutuhan. ;; Buat dan uji purwarupa. ;; Latih warga sampai mampu sendiri. ;; Ukur dampak, serahkan, lalu presentasikan bersama warga. || “Kami datang untuk pergi dengan tenang.”
+game: Kabur dari Pulau Ketergantungan || 🛶 || escape || Bebaskan perahu dengan memilih langkah inovasi yang memberdayakan. || Mendengar kebutuhan ;; Purwarupa dan budaya ;; Mengukur dampak
+g1: Langkah pertama inovasi sosial adalah … || mendengar warga || membeli kamera || mencetak kaus
+g1: Warga berkata takut ditipu. Tim sebaiknya … || melatih mengenali penipuan || mengabaikannya || mengambil alih akunnya
+g1: Kebutuhan sebaiknya ditulis dengan … || kata-kata warga sendiri || istilah sulit || tebakan tim
+g1: Jika warga menolak rancangan, tim … || mengubahnya bersama warga || memaksanya || pergi tanpa kabar
+g1: Upaya baru untuk menjawab kebutuhan masyarakat disebut … || inovasi sosial || kerumunan || regres
+g2: Bentuk awal yang diuji disebut … || purwarupa || pusaka || laporan akhir
+g2: Menguji sepuluh kemasan dahulu berguna untuk … || mengurangi kerugian || menambah biaya || menunda selamanya
+g2: Memakai motif sakral pada kemasan memerlukan … || izin pemilik budaya || diskon || warna cerah
+g2: Cerita asal-usul dalam dua bahasa termasuk … || glokalisasi || isolasi || prasangka
+g2: Sandi akun komunitas sebaiknya dipegang oleh … || wakil komunitas || semua murid || pembeli
+g3: Penjualan dari 40 menjadi 100 berarti menjadi … || 2,5 kali || 4 kali || 1,5 kali
+g3: Dari 10 warga, 7 mampu sendiri. Persentasenya … || 70% || 17% || 30%
+g3: Ukuran pemberdayaan yang tepat adalah … || kemampuan warga || jumlah foto tim || panjang laporan
+g3: Hasil usaha sebaiknya dibagi menurut … || kesepakatan yang terbuka || kehendak satu orang || undian
+g3: Agar berlanjut, tim menyiapkan … || penerus dari komunitas || spanduk baru || acara penutup saja
+info: Komunitas Berdaya || 👂:Dengar:kebutuhan warga ;; 🧪:Uji:purwarupa kecil ;; 🌏:Glokal:akar kuat, jangkauan luas ;; 🛶:Lepas:warga mandiri || Makin mampu, bukan bergantung
+flow: Inovasi Sosial || io:Input: kebutuhan satu komunitas ;; p:Sepakati tujuan bersama warga ;; p:Buat dan uji purwarupa ;; d:Apakah warga mampu menjalankannya sendiri?|Dampingi dan sederhanakan lagi ;; p:Serahkan dan ukur dampaknya ;; io:Output: komunitas berdaya

@@ -1,0 +1,84 @@
+## 1
+C Berkumpul di Lampu Merah | Di Kelas X murid mempelajari interaksi sosial. Sore ini ia mencatat empat kumpulan orang di kotanya pada tabel berikut (data contoh). Ia ingin tahu mana yang saling berhubungan. | Kumpulan;Saling mengenal;Bertemu rutin / Pengendara di lampu merah;tidak;tidak / Tim voli kampung;ya;ya / Penonton konser;tidak;tidak / Keluarga;ya;ya
+P Kumpulan yang memiliki hubungan rutin selain keluarga adalah … || tim voli kampung || pengendara di lampu merah || penonton konser || tidak ada || Anggotanya saling mengenal dan bertemu rutin.
+K Pernyataan yang benar adalah … || *Penonton konser tidak saling terikat || *Keluarga memiliki hubungan rutin || *Berada di tempat yang sama belum tentu berhubungan || Semua kumpulan adalah tim || Pengendara di lampu merah saling mengenal || Lihat dua kolom terakhir.
+C Mengapa Ikut Kelompok | Guru menanyakan alasan 40 murid bergabung dengan kelompok di luar rumah. Jawabannya ditulis pada tabel berikut (data contoh). Murid diminta membaca kebutuhan di balik angka-angka itu. | Alasan;Jumlah / Minat yang sama;18 / Diajak tetangga;10 / Ingin merasa aman;8 / Disuruh orang tua;4
+P Alasan terbanyak adalah … || minat yang sama || diajak tetangga || ingin merasa aman || disuruh orang tua || Ada 18 murid.
+G Tentukan Benar atau Salah. || Rasa aman termasuk alasan orang berkelompok =B ;; Sebagian besar murid ikut karena disuruh orang tua =S || Hanya 4 murid yang disuruh orang tua.
+## 2
+C Cara Bicara Berbeda | Murid membandingkan caranya berbicara dalam tiga kelompok seperti pada tabel berikut. Ia heran karena dirinya berubah-ubah menurut tempat dan lawan bicaranya setiap hari. | Kelompok;Cara bicara;Aturan tertulis / Sahabat;santai dan terbuka;tidak ada / OSIS;teratur dan resmi;ada / Keluarga;akrab;tidak ada
+P Kelompok yang memiliki aturan tertulis adalah … || OSIS || sahabat || keluarga || semuanya || Lihat kolom terakhir.
+K Pernyataan yang benar adalah … || *Hubungan dengan sahabat bersifat akrab || *OSIS lebih resmi || *Cara bicara menyesuaikan kelompoknya || Keluarga tidak memiliki hubungan || Semua kelompok berbicara sama || Setiap kelompok memiliki kebiasaan sendiri.
+C Kita dan Mereka | Saat lomba kelas, wali kelas mencatat ucapan yang didengar pada tabel berikut (data contoh). Ia ingin membahas ucapan yang menyatukan dan ucapan yang merendahkan orang lain. | Ucapan;Jumlah terdengar / “Kita pasti bisa!”;32 / “Mereka kelas buangan.”;11 / “Selamat, kalian hebat.”;7
+P Ucapan yang merendahkan kelompok lain adalah … || “Mereka kelas buangan.” || “Kita pasti bisa!” || “Selamat, kalian hebat.” || semuanya || Kelas lain direndahkan.
+G Tentukan Benar atau Salah. || Rasa “kita” dapat memberi semangat =B ;; Merendahkan kelas lain diperlukan agar kompak =S || Kompak tidak memerlukan hinaan.
+## 3
+C Grup yang Makin Sepi | Ketua kelompok belajar mencatat jumlah anggota yang hadir setiap bulan pada grafik berikut (data contoh). Mulai September, ketuanya memutuskan semua hal sendiri tanpa bertanya. | G:line|Anggota yang hadir|Juli,Agustus,September,Oktober|20,19,12,7|orang
+P Penurunan terbesar terjadi dari … || Agustus ke September || Juli ke Agustus || September ke Oktober || tidak ada penurunan || Turun 7 orang.
+K Pernyataan yang benar adalah … || *Kehadiran turun setelah cara memimpin berubah || *Anggota perlu dilibatkan || *Kelompok dapat berubah dari waktu ke waktu || Kehadiran selalu tetap || Jumlah anggota yang hadir bertambah || Dari 20 menjadi 7 orang.
+C Dua Komunitas, Satu Pantai | Komunitas pemancing dan komunitas selam memakai pantai yang sama. Kegiatannya dicatat pada tabel berikut (data contoh). Ketuanya ingin mengetahui kegiatan yang mendekatkan mereka. | Kegiatan;Dilakukan bersama / Membersihkan pantai;ya / Rapat jadwal;ya / Lomba memancing;tidak
+P Kegiatan yang menunjukkan kerja sama adalah … || membersihkan pantai || lomba memancing || memancing sendiri || tidak ada || Dilakukan bersama.
+G Tentukan Benar atau Salah. || Rapat jadwal dapat mencegah perselisihan =B ;; Dua komunitas itu tidak pernah bertemu =S || Mereka membersihkan pantai dan rapat bersama.
+## 4
+C Isi Satu Kapal | Murid mengamati penumpang kapal dan membagi catatannya menjadi dua, seperti pada tabel berikut. Ia ingin tahu perbedaan mana yang membuat pelayanan menjadi berbeda. | Perbedaan;Pelayanannya berbeda / Bahasa daerah;tidak / Kelas tiket;ya / Agama;tidak / Asal kampung;tidak
+P Perbedaan yang memengaruhi pelayanan adalah … || kelas tiket || bahasa daerah || agama || asal kampung || Lihat kolom kedua.
+K Pernyataan yang benar adalah … || *Perbedaan agama tidak menunjukkan tinggi rendah || *Kelas tiket bersifat bertingkat || *Satu kapal dapat berisi banyak perbedaan || Asal kampung menentukan harga diri || Semua perbedaan bertingkat || Perbedaan suku dan agama bersifat mendatar.
+C Pekerjaan Orang Tua dan Anak | Murid mendata pekerjaan empat keluarga pada tabel berikut (data contoh). Ia ingin melihat apakah kedudukan seseorang dapat berubah dari satu generasi ke generasi berikutnya. | Orang tua;Anak / Nelayan;Dokter / Petani;Petani / Penjahit;Pemilik butik / Pegawai;Pengangguran
+P Keluarga yang tidak berubah pekerjaannya adalah … || petani || nelayan || penjahit || pegawai || Orang tua dan anak sama-sama petani.
+G Tentukan Benar atau Salah. || Kedudukan seseorang dapat naik atau turun =B ;; Anak nelayan pasti menjadi nelayan =S || Pada tabel ada anak nelayan yang menjadi dokter.
+## 5
+C Siapa yang Tidak Bisa Masuk | Pengurus perpustakaan kampung mencatat pengunjung yang pulang tanpa masuk selama sebulan pada tabel berikut (data contoh). Aturan perpustakaan sama bagi semua orang. | Alasan pulang;Jumlah / Tangga terlalu tinggi bagi lansia;14 / Tutup pada sore hari;22 / Tidak ada buku dengan huruf besar;6
+P Alasan terbanyak adalah … || tutup pada sore hari || tangga terlalu tinggi || tidak ada huruf besar || tidak ada alasan || Ada 22 orang.
+K Pernyataan yang benar adalah … || *Aturan yang sama dapat menyulitkan sebagian orang || *Tangga menghambat lansia || *Jam buka dapat diubah || Semua pengunjung mendapat kesempatan yang sama || Lansia tidak perlu membaca || Empat belas lansia tidak dapat naik.
+C Panggilan di Kelas | Ketua kelas mendata panggilan yang sering dipakai teman-temannya pada tabel berikut (data contoh). Ia menanyakan perasaan orang yang dipanggil sebelum menentukan sikap. | Panggilan;Perasaan yang dipanggil / Nama asli;senang / Nama daerah asalnya;sakit hati / “Ketua”;biasa saja
+P Panggilan yang harus dihentikan adalah … || nama daerah asalnya || nama asli || “ketua” || semuanya || Orangnya merasa sakit hati.
+G Tentukan Benar atau Salah. || Bercanda tentang asal daerah dapat menyakiti orang =B ;; Semua candaan boleh karena hanya candaan =S || Perasaan orang yang dipanggil perlu dihargai.
+## 6
+C Siapa yang Ikut Klub | Pembina membandingkan murid yang tinggal dekat dan jauh dari sekolah pada tabel berikut (data contoh). Ia ingin tahu apakah klub sekolah sudah dapat diikuti semua murid. | Tempat tinggal;Jumlah murid;Ikut klub / Dekat;50;30 / Jauh;50;10
+P Kelompok yang lebih sedikit ikut klub adalah murid yang tinggal … || jauh || dekat || di asrama || tidak dapat diketahui || Hanya 10 dari 50.
+K Tindakan yang tepat adalah … || *menanyakan hambatan murid yang tinggal jauh || *melihat jadwal klub || *mencari pilihan waktu lain || memarahi murid yang tidak ikut || menghapus data || Penyebabnya perlu didengar.
+C Usul dari Murid | Kotak saran sekolah dibuka setelah sebulan. Isinya dikelompokkan pada tabel berikut (data contoh). OSIS ingin memilih usul yang membantu murid yang selama ini terhambat. | Usul;Jumlah / Jam klub dipindah ke Sabtu;24 / Warna ruang klub diganti;5 / Pengumuman ditulis dan dibacakan;16
+P Usul yang membantu murid dengan gangguan pendengaran adalah pengumuman yang … || ditulis || diganti warnanya || dipindah ke Sabtu || dibatalkan || Mereka dapat membacanya.
+G Tentukan Benar atau Salah. || Usul jam Sabtu paling banyak diminta =B ;; Warna ruang klub menentukan kesempatan ikut klub =S || Jadwal lebih menentukan daripada warna.
+## 7
+C Dahulu dan Sekarang | Murid mewawancarai neneknya tentang kebiasaan di kampung. Hasilnya dibandingkan dengan keadaan sekarang pada tabel berikut. Ia ingin tahu mana yang berubah dan mana yang tetap. | Kebiasaan;Dahulu;Sekarang / Mengabari tetangga;datang ke rumah;pesan di ponsel / Memasak hajatan;bersama-sama;memesan katering / Menghormati orang tua;ya;ya
+P Kebiasaan yang tetap adalah … || menghormati orang tua || mengabari tetangga || memasak hajatan || semuanya berubah || Kedua kolomnya sama.
+K Pernyataan yang benar adalah … || *Cara berkomunikasi berubah || *Gotong royong memasak berkurang || *Tidak semua kebiasaan berubah || Semua kebiasaan hilang || Kampung tidak pernah berubah || Bandingkan kolom dahulu dan sekarang.
+C Cepat atau Lambat | Tiga perubahan dicatat bersama lama terjadinya pada tabel berikut (data contoh). Murid mengurutkannya dari yang paling cepat untuk memahami bahwa kecepatan perubahan berbeda-beda. | Perubahan;Lama terjadi / Cara membayar di kantin menjadi digital;1 tahun / Bentuk rumah adat menjadi rumah batu;60 tahun / Bahasa sehari-hari anak berubah;25 tahun
+P Perubahan yang paling lambat adalah … || bentuk rumah adat || cara membayar || bahasa anak || semuanya sama || Terjadi selama 60 tahun.
+G Tentukan Benar atau Salah. || Cara membayar berubah paling cepat =B ;; Semua perubahan memerlukan waktu yang sama =S || Lamanya 1, 25, dan 60 tahun.
+## 8
+C Tempat Sampah Pilah | Dua kelas menerima tempat sampah pilah yang sama. Pemakaiannya setelah sebulan ditulis pada tabel berikut (data contoh). Kelas A diajak menentukan letaknya, kelas B tidak. | Kelas;Diajak menentukan letak;Sampah terpilah benar (%) / A;ya;84 / B;tidak;29
+P Kelas yang lebih berhasil adalah … || A || B || keduanya sama || tidak dapat dibandingkan || 84% lebih besar daripada 29%.
+K Pernyataan yang benar adalah … || *Alat yang sama dapat memberi hasil berbeda || *Mengajak orang menentukan pilihan dapat membantu || *Kelas B perlu diajak berbicara || Tempat sampah kelas B rusak || Kelas A menerima alat lebih banyak || Perbedaannya pada keterlibatan.
+C Dari Mana Asalnya | Murid menelusuri asal empat hal di kampungnya pada tabel berikut. Ia ingin membedakan hal yang dibuat oleh warga sendiri dan hal yang datang dari luar. | Hal;Asal / Mi instan;dari luar / Alat penjemur ikan buatan pemuda;dari warga / Lagu asing;dari luar / Jadwal ronda baru;dari warga
+P Yang berasal dari warga sendiri adalah … || alat penjemur ikan || mi instan || lagu asing || tidak ada || Dibuat pemuda kampung.
+G Tentukan Benar atau Salah. || Perubahan dapat berasal dari dalam dan luar masyarakat =B ;; Semua hal baru datang dari luar =S || Dua dari empat berasal dari warga.
+## 9
+C Setelah Jembatan Dibangun | Warga menilai perubahan setelah jembatan menghubungkan dua kampung. Pendapatnya ditulis pada tabel berikut (data contoh). Tidak semua orang merasakan hal yang sama. | Warga;Yang dirasakan / Pedagang sayur;pembeli bertambah / Pemilik perahu penyeberangan;penumpang habis / Murid;berangkat lebih cepat
+P Warga yang dirugikan adalah … || pemilik perahu || pedagang sayur || murid || semuanya || Penumpangnya habis.
+K Pernyataan yang benar adalah … || *Satu perubahan dapat memberi untung dan rugi || *Pemilik perahu memerlukan pekerjaan baru || *Murid mendapat manfaat || Semua orang rugi || Jembatan tidak berpengaruh || Dampaknya berbeda bagi setiap warga.
+C Ponsel di Meja Makan | Sebuah keluarga mencatat lama berbincang saat makan malam sebelum dan sesudah semua anggota memiliki ponsel, seperti pada tabel berikut (data contoh). Mereka belum memiliki aturan pemakaian. | Keadaan;Lama berbincang (menit) / Sebelum memiliki ponsel;40 / Sesudah memiliki ponsel;8 / Setelah membuat aturan;32
+P Berapa menit perbincangan berkurang sebelum ada aturan? || 32 menit || 8 menit || 40 menit || 24 menit || 40 − 8.
+G Tentukan Benar atau Salah. || Aturan keluarga membantu mengembalikan perbincangan =B ;; Ponsel tidak mengubah kebiasaan keluarga itu =S || Lama berbincang turun lalu naik lagi.
+## 10
+C Isi Tas Sekolah | Murid memeriksa asal lima barang di tasnya dan menulisnya pada tabel berikut (data contoh). Ia terkejut karena barang sehari-harinya datang dari banyak tempat di dunia. | Barang;Asal / Buku tulis;Indonesia / Tempat pensil;Cina / Kalkulator;Thailand / Camilan pala;Ternate / Jam tangan;Jepang
+P Berapa barang yang berasal dari luar Indonesia? || 3 || 2 || 5 || 1 || Tempat pensil, kalkulator, dan jam tangan.
+K Pernyataan yang benar adalah … || *Kehidupan kita terhubung dengan negara lain || *Produk lokal juga ada di tas itu || *Buku tulisnya buatan Indonesia || Semua barang berasal dari luar negeri || Tidak ada barang dari Ternate || Dua dari lima berasal dari Indonesia.
+C Lagu yang Didengar | Guru mendata asal lagu yang didengar 50 murid pada tabel berikut (data contoh). Murid diminta membahas pengaruh budaya luar tanpa merendahkan selera siapa pun. | Asal lagu;Jumlah murid / Indonesia;22 / Korea;15 / Barat;9 / Daerah Maluku Utara;4
+P Lagu yang paling sedikit didengar berasal dari … || daerah Maluku Utara || Korea || Barat || Indonesia || Hanya 4 murid.
+G Tentukan Benar atau Salah. || Lagu daerah perlu lebih dikenalkan =B ;; Mendengar lagu asing berarti membenci budaya sendiri =S || Keduanya dapat dinikmati bersama.
+## 11
+C Sinyal di Tiga Tempat | Petugas mencatat keadaan internet di tiga tempat pada tabel berikut (data contoh). Ia ingin tahu mengapa tugas daring tidak dapat dikerjakan semua murid dengan mudah. | Tempat;Sinyal;Murid yang memiliki ponsel (%) / Kota;kuat;96 / Pesisir;lemah;70 / Pulau kecil;tidak ada;41
+P Tempat yang paling sulit mengerjakan tugas daring adalah … || pulau kecil || kota || pesisir || semuanya sama || Tidak ada sinyal dan sedikit ponsel.
+K Pernyataan yang benar adalah … || *Akses internet tidak merata || *Murid pulau kecil memerlukan pilihan lain || *Di kota sinyalnya kuat || Semua murid memiliki ponsel || Pesisir tidak memiliki sinyal sama sekali || Sinyal di pesisir lemah.
+C Data yang Dibagikan | Seorang murid mendaftar undian daring. Formulirnya meminta empat data pada tabel berikut. Ia ragu dan bertanya kepada kakaknya data mana yang tidak seharusnya diminta. | Data yang diminta;Untuk apa / Nama panggilan;menyapa peserta / Kode OTP;tidak dijelaskan / Surel;mengirim pengumuman / Foto kartu keluarga;tidak dijelaskan
+P Data yang tidak boleh diberikan adalah … || kode OTP || nama panggilan || surel || tidak ada || Kode OTP membuka akun seseorang.
+G Tentukan Benar atau Salah. || Permintaan tanpa penjelasan patut dicurigai =B ;; Foto kartu keluarga aman dibagikan kepada siapa pun =S || Isinya data pribadi seluruh keluarga.
+## 12
+C Kue Ibu Kantin | Murid membantu ibu kantin memasarkan kue. Penjualannya ditulis pada tabel berikut (data contoh). Sebelum membuat akun, mereka bertanya lebih dahulu tentang kesulitan ibu itu. | Minggu;Kue terjual / 1;50 / 2;65 / 3;90
+P Berapa kenaikan penjualan dari minggu ke-1 sampai ke-3? || 40 kue || 90 kue || 25 kue || 15 kue || 90 − 50.
+K Langkah yang baik adalah … || *bertanya sebelum membantu || *mencatat hasil setiap minggu || *melatih ibu kantin memakai akunnya || mengambil alih akunnya selamanya || membagikan sandinya || Tujuannya agar ia mampu sendiri.
+C Kesulitan Tiga Pengrajin | Tim murid mencatat kesulitan tiga pengrajin pada tabel berikut (data contoh). Mereka hanya memiliki waktu dua minggu sehingga harus memilih bantuan yang paling sesuai kebutuhan. | Pengrajin;Kesulitan / Anyaman;tidak bisa memotret / Tenun;kekurangan benang / Kerang;tidak tahu cara menghitung harga
+P Pengrajin yang memerlukan pelatihan foto adalah … || anyaman || tenun || kerang || semuanya || Lihat kolom kesulitan.
+G Tentukan Benar atau Salah. || Kesulitan setiap pengrajin berbeda =B ;; Semua pengrajin cukup dibuatkan akun media sosial =S || Bantuannya harus sesuai kebutuhan.

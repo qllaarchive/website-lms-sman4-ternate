@@ -1,0 +1,252 @@
+## 1
+meta: sem=1 | el=1 | emoji=👥 | model=PBL | mode=read | tp=F.1.1
+title: Dari Kerumunan Menjadi Kelompok
+desc: Menjelaskan pengertian, syarat, dan proses terbentuknya kelompok sosial sebagai bagian dari kenyataan masyarakat.
+tt: Kasus – penumpang kapal yang mogok
+mt: Enam Jam di Tengah Laut
+text: Kapal penyeberangan dari Ternate mogok selama enam jam. Mula-mula penumpangnya hanya orang asing yang kebetulan duduk berdekatan. Mereka sibuk dengan ponsel masing-masing.¶Orang yang berkumpul sementara tanpa ikatan disebut [[kerumunan]]. Begitu kapal bersandar, mereka biasanya bubar dan lupa satu sama lain.¶Hari itu ceritanya berbeda. Seorang ibu membagi air minum untuk bayi. Dua mahasiswa mendata penumpang yang sakit. Seorang nelayan memimpin giliran berteduh. Mereka mulai saling mengenal, membagi tugas, dan merasa senasib.¶Robert K. Merton menyebut [[kelompok sosial]] sebagai sekumpulan orang yang saling berinteraksi menurut pola yang mapan. Syaratnya antara lain ada kesadaran sebagai anggota, hubungan timbal balik, tujuan atau nasib yang sama, serta aturan dan pembagian peran.¶Enam bulan kemudian, 24 penumpang masih bertemu dan membentuk [[paguyuban]] keselamatan pelayaran. Kerumunan telah menjadi kelompok.
+focus: Kelompok sosial = sekumpulan orang yang sadar sebagai anggota dan saling berinteraksi secara berpola ;; Kerumunan = orang yang berkumpul sementara di satu tempat tanpa ikatan yang tetap ;; Faktor pembentuk = alasan orang menjadi kelompok, misalnya kekerabatan, tempat tinggal, nasib, atau kepentingan yang sama
+fex: Regu ronda memiliki jadwal, ketua, dan aturan ;; Orang yang menonton kebakaran bubar setelah api padam ;; Perantau dari pulau yang sama membentuk ikatan keluarga
+quiz: Penonton kebakaran yang bubar setelah api padam disebut … || kerumunan || kelompok sosial || lembaga || masyarakat || Tidak ada ikatan dan pola hubungan yang tetap.
+quiz: Tanda bahwa penumpang kapal sudah menjadi kelompok adalah … || mereka membagi peran dan merasa sebagai anggota || mereka duduk berdekatan || mereka membeli tiket yang sama || mereka memegang ponsel || Ada kesadaran, peran, dan hubungan timbal balik.
+quiz: Tokoh yang menjelaskan kelompok sebagai orang yang berinteraksi menurut pola yang mapan adalah … || Robert K. Merton || Isaac Newton || Adam Smith || Alfred Wegener || Merton adalah sosiolog Amerika.
+quiz: Ikatan perantau dari pulau yang sama terbentuk karena persamaan … || daerah asal || ukuran sepatu || merek ponsel || tinggi badan || Persamaan asal menumbuhkan rasa dekat.
+quiz: Pelanggan yang antre di kasir belum disebut kelompok sosial karena … || tidak memiliki kesadaran sebagai anggota || jumlahnya terlalu banyak || membawa uang || berdiri di dalam gedung || Mereka hanya berada di tempat yang sama.
+task: Tulis tiga kumpulan orang yang kamu temui hari ini. Tandai mana yang kerumunan dan mana yang kelompok, lalu tulis alasannya.
+disc: Apakah grup pesan berisi 200 orang yang jarang saling menyapa sudah termasuk kelompok sosial?
+pem: Kamu pernah terjebak hujan bersama orang asing. Apa yang membuat orang asing itu berubah menjadi “kita”? || Orang-orang di kapal yang sedang mogok || sky(#dff1fb,#ffffff) + sea(150,#6fb9dc,#2f7fb0) + boat(200,165,1.3) + cloud(70,75,.7) + txt(200,95,"⏳",30) + person(75,180,.7,#2563c9) + person(320,182,.7,#e0405a) + txt(200,40,"orang asing atau kelompok?",20,#14306e) + txt(200,216,"kenal · berbagi peran · merasa senasib",14,#ffffff)
+lead: Duduk berdekatan belum membuat orang menjadi kelompok. Hubungan yang berpola yang membuatnya.
+sec: Apa itu kelompok sosial || Sekumpulan orang yang sadar sebagai anggota, saling memengaruhi, dan memiliki pola hubungan. || sadar + berinteraksi + berpola
+sec: Syarat terbentuknya || Ada kesadaran anggota, hubungan timbal balik, faktor pengikat, struktur, dan aturan perilaku. || lima syarat menurut Soerjono Soekanto
+sec: Mengapa orang berkelompok || Manusia memerlukan rasa aman, pertolongan, pengakuan, dan tujuan yang tidak dapat dicapai sendiri. || kedekatan dan kesamaan menjadi pendorong
+sec: Bukan kelompok sosial || Kerumunan bersifat sementara. Kategori sosial, misalnya semua orang berusia 17 tahun, hanya persamaan ciri. || lihat hubungannya, bukan jumlahnya
+lkpd: Menguji Lima Kumpulan Orang || 80 menit || Baca lima kartu kasus. Uji dengan lima syarat kelompok sosial. Tentukan jenisnya dan tulis bukti dari kasusnya. ;; Tabel pengujian: || Uji kelompok sosial || Kumpulan;Sadar sebagai anggota;Hubungan timbal balik;Struktur dan aturan;Kesimpulan / Penumpang kapal mogok jam ke-1;…;…;…;… / Penumpang kapal mogok jam ke-5;…;…;…;… / Penonton pertandingan;…;…;…;… / Regu ronda;…;…;…;… / Pengikut akun resep;…;…;…;…
+proj: Biografi Sebuah Kelompok || Kelompok (3–4 orang) || Bagaimana sebuah kelompok di sekitar kita lahir, bertahan, dan berubah? || Poster riwayat kelompok berisi awal mula, pengikat, peran, aturan, dan satu masa sulit yang dilewati. || Pilih satu kelompok dan minta izin. ;; Wawancarai pendiri atau anggota lama. ;; Catat pengikat, peran, dan aturannya. ;; Susun garis waktunya. ;; Pamerkan dan minta tanggapan kelompok itu. || “Setiap kelompok punya cerita kelahiran.”
+game: Roket Kelompok || 🚀 || rocket || Luncurkan roket dengan membedakan kerumunan, kategori, dan kelompok sosial. || Kerumunan atau kelompok ;; Syarat kelompok ;; Faktor pembentuk
+g1: Orang yang menonton atraksi di alun-alun termasuk … || kerumunan || kelompok sosial || lembaga
+g1: Regu ronda dengan jadwal tetap termasuk … || kelompok sosial || kerumunan || kategori
+g1: Semua orang yang berusia 17 tahun termasuk … || kategori sosial || kelompok sosial || kerumunan
+g1: Penumpang angkot yang belum saling kenal termasuk … || kerumunan || kelompok kekerabatan || organisasi
+g1: Tim futsal sekolah termasuk … || kelompok sosial || kerumunan || kategori sosial
+g2: Merasa “aku bagian dari tim ini” disebut … || kesadaran anggota || kerumunan || kompetisi
+g2: Anggota saling memengaruhi disebut hubungan … || timbal balik || satu arah || jual beli
+g2: Pembagian ketua, sekretaris, dan bendahara menunjukkan … || struktur || kerumunan || prasangka
+g2: Kesepakatan datang tepat waktu termasuk … || aturan kelompok || kategori || keturunan
+g2: Pengikat kelompok nelayan adalah … || kepentingan yang sama || warna perahu || usia yang sama
+g3: Marga terbentuk karena … || keturunan || hobi || jarak kota
+g3: Rukun tetangga terbentuk karena … || tempat tinggal || kesamaan nilai rapor || hubungan darah
+g3: Komunitas pendaki terbentuk karena … || minat || keturunan || pekerjaan
+g3: Korban banjir yang saling menguatkan disatukan oleh … || nasib yang sama || hobi || ideologi
+g3: Serikat pekerja terbentuk karena … || kepentingan pekerjaan || kekerabatan || kebetulan
+info: Kelompok Sosial || 🙋:Sadar:merasa sebagai anggota ;; 🔁:Berhubungan:saling memengaruhi ;; 🧩:Berperan:ada struktur ;; 📜:Berpola:ada aturan || Bukan sekadar berkumpul
+flow: Menguji Kelompok || io:Input: sekumpulan orang ;; p:Periksa apakah mereka merasa sebagai anggota ;; p:Periksa hubungan dan pembagian peran ;; d:Apakah hubungannya berpola dan bertahan?|Tergolong kerumunan atau kategori ;; p:Catat faktor pengikatnya ;; io:Output: kelompok sosial yang teruji
+## 2
+meta: sem=1 | el=1 | emoji=🏘️ | model=Discovery | mode=read | tp=F.1.2
+title: Ragam Kelompok Sosial
+desc: Mengelompokkan jenis-jenis kelompok sosial dan menghubungkannya dengan pengalaman sehari-hari.
+tt: Kasus – satu hari bersama Salma
+mt: Tujuh Kelompok dalam Sehari
+text: Pagi hari Salma sarapan bersama keluarganya. Siang ia rapat OSIS. Sore ia menjaga kasir koperasi. Malamnya ia mengaji bersama teman satu gang. Dalam sehari Salma berada di beberapa kelompok.¶Charles Horton Cooley menyebut keluarga dan sahabat sebagai kelompok [[primer]]: kecil, akrab, dan saling mengenal secara pribadi. Koperasi dan organisasi besar adalah kelompok sekunder: hubungannya lebih resmi dan berdasarkan tugas.¶Ferdinand Tönnies membedakan [[paguyuban]] (gemeinschaft), yang diikat oleh perasaan dan nilai, dengan patembayan (gesellschaft), yang diikat oleh kepentingan dan perjanjian.¶William Graham Sumner menambahkan cara lain. Kelompok yang kita sebut “kita” adalah in-group. Kelompok yang kita sebut “mereka” adalah [[out-group]].¶Ada pula kelompok acuan. Salma belum menjadi perawat, tetapi ia meniru disiplin para perawat di puskesmas. Mereka menjadi ukuran bagi perilakunya.
+focus: Kelompok primer = kelompok kecil yang akrab, bertatap muka, dan saling mengenal secara pribadi ;; Patembayan = kelompok yang diikat oleh kepentingan dan perjanjian ;; Kelompok acuan = kelompok yang dijadikan ukuran sikap dan perilaku seseorang
+fex: Keluarga dan sahabat Salma ;; Perusahaan pelayaran dan karyawan kontraknya ;; Salma meniru disiplin perawat walaupun belum menjadi perawat
+quiz: Keluarga termasuk kelompok primer karena … || hubungannya akrab dan pribadi || anggotanya digaji || jumlahnya ribuan || memiliki akta perusahaan || Cooley menekankan keakraban.
+quiz: Perusahaan dengan kontrak kerja paling tepat disebut … || patembayan || paguyuban || kerumunan || keluarga inti || Diikat oleh perjanjian dan kepentingan.
+quiz: Salma menyebut kelasnya “kita” dan kelas lain “mereka”. Kelas lain itu adalah … || out-group || in-group || kelompok primer || kelompok acuan || Istilah dari Sumner.
+quiz: Seseorang meniru atlet nasional dalam berlatih, padahal ia bukan anggotanya. Atlet itu menjadi … || kelompok acuan || kelompok formal || kerumunan || out-group yang dibenci || Kelompok acuan menjadi ukuran perilaku.
+quiz: OSIS termasuk kelompok formal karena … || memiliki aturan dan struktur resmi || anggotanya bersaudara || tidak punya tujuan || terbentuk kebetulan || Ada pengurus, aturan, dan surat keputusan.
+task: Buat daftar semua kelompokmu dari pagi sampai malam. Beri label primer atau sekunder dan formal atau informal.
+disc: Dapatkah kelompok kerja yang resmi berubah menjadi kelompok yang akrab seperti keluarga? Apa untung dan ruginya?
+pem: Kamu berbicara dengan cara berbeda kepada ibu, pembina OSIS, dan teman gim. Mengapa? || Seorang murid di tengah beberapa kelompoknya || sky(#fff4e3,#ffffff) + ground(172,#dccba2) + person(200,192,1,#0f766e) + house(75,172,.75,#fdf3dc,#c0392b) + txt(325,130,"🏫",48) + txt(118,88,"🕌",30) + txt(285,82,"🏪",30) + txt(200,40,"satu orang, banyak kelompok",20,#14306e) + txt(200,218,"akrab · resmi · kita · mereka",14,#c2410c)
+lead: Satu orang dapat menjadi anggota banyak kelompok, dan setiap kelompok meminta peran yang berbeda.
+sec: Primer dan sekunder || Kelompok primer kecil dan akrab. Kelompok sekunder lebih besar, resmi, dan berdasarkan tugas. || Cooley: tatap muka dan kerja sama pribadi
+sec: Paguyuban dan patembayan || Paguyuban diikat batin dan nilai, misalnya karena darah, tempat, atau pikiran. Patembayan diikat kepentingan dan kontrak. || Tönnies: gemeinschaft dan gesellschaft
+sec: Kelompok dalam dan luar || Rasa “kita” memberi kebanggaan, tetapi dapat melahirkan sikap merendahkan “mereka”. || Sumner: in-group dan out-group
+sec: Formal, informal, dan acuan || Kelompok formal memiliki aturan tertulis. Kelompok informal lahir dari pertemanan. Kelompok acuan menjadi ukuran perilaku. || satu kelompok dapat memiliki dua label
+lkpd: Memilah Kelompok dalam Satu Hari || 80 menit || Susun jadwal sehari seorang murid. Tentukan jenis setiap kelompok dengan bukti ciri-cirinya. Bandingkan dengan kelompok lain. ;; Tabel pemilahan: || Kelompok dalam sehari || Kelompok;Primer atau sekunder;Paguyuban atau patembayan;Formal atau informal;Bukti cirinya / Keluarga;…;…;…;… / OSIS;…;…;…;… / Koperasi sekolah;…;…;…;… / Pengajian gang;…;…;…;… / Tim gim daring;…;…;…;…
+proj: Peta Kelompokku || Individu || Kelompok mana yang paling membentuk diriku sekarang? || Peta lingkaran berisi semua kelompok, jenisnya, jaraknya dari diri, dan nilai yang dipelajari. || Tulis semua kelompokmu. ;; Beri jenis dan jarak keakraban. ;; Tulis satu nilai dari setiap kelompok. ;; Tandai kelompok yang menjadi acuan. ;; Ceritakan kepada pasangan. || “Aku dibentuk oleh banyak kita.”
+game: Duel Jenis Kelompok || ⚔️ || duel || Menangkan duel dengan menentukan jenis kelompok dari cirinya. || Primer dan sekunder ;; Paguyuban dan patembayan ;; Kita, mereka, dan acuan
+g1: Sahabat dekat termasuk kelompok … || primer || sekunder || kerumunan
+g1: Partai politik termasuk kelompok … || sekunder || primer || kekerabatan
+g1: Istilah kelompok primer berasal dari … || Cooley || Durkheim || Weber
+g1: Hubungan kasir dan pelanggan bersifat … || sekunder || primer || kekeluargaan
+g1: Bermain bersama saudara kandung menunjukkan hubungan … || primer || sekunder || kontrak
+g2: Ikatan marga termasuk … || paguyuban || patembayan || kerumunan
+g2: Perusahaan ekspor ikan termasuk … || patembayan || paguyuban || keluarga
+g2: Gemeinschaft berarti … || paguyuban || patembayan || pasar
+g2: Tetangga satu kampung yang saling membantu termasuk paguyuban karena … || tempat || kontrak || upah
+g2: Hubungan yang berakhir ketika kontrak selesai termasuk … || patembayan || paguyuban || kekerabatan
+g3: Kelompok yang kita sebut “kita” adalah … || in-group || out-group || kategori
+g3: Merendahkan out-group dapat menimbulkan … || konflik || kerja sama || panen
+g3: Idola yang ditiru sikapnya menjadi kelompok … || acuan || formal || primer
+g3: Geng pertemanan tanpa aturan tertulis termasuk kelompok … || informal || formal || resmi
+g3: Koperasi dengan anggaran dasar termasuk kelompok … || formal || informal || kerumunan
+info: Ragam Kelompok || 🏠:Primer:akrab dan pribadi ;; 🏢:Sekunder:resmi dan bertugas ;; 🫶:Paguyuban:ikatan batin ;; 📝:Patembayan:ikatan kontrak || Satu orang, banyak kelompok
+flow: Menentukan Jenis Kelompok || io:Input: satu kelompok ;; p:Amati ukuran dan keakrabannya ;; p:Cari pengikatnya: perasaan atau kepentingan ;; d:Apakah ada aturan dan struktur tertulis?|Termasuk kelompok informal ;; p:Beri label dan tulis buktinya ;; io:Output: jenis kelompok
+## 3
+meta: sem=1 | el=1 | emoji=🔄 | model=PBL | mode=read | tp=F.1.3
+title: Dinamika dan Hubungan Antarkelompok
+desc: Menganalisis perubahan di dalam kelompok serta hubungan antarkelompok dalam masyarakat yang beragam.
+tt: Kasus – sanggar tari yang hampir bubar
+mt: Sanggar yang Pecah Dua
+text: Sanggar tari Kie Raha berdiri dengan 30 anggota. Setelah menang lomba, muncul perbedaan. Sebagian ingin menjaga gerak asli. Sebagian ingin menambah gerak modern.¶Perubahan di dalam kelompok disebut [[dinamika kelompok]]. Penyebabnya dapat berasal dari dalam, misalnya pergantian pemimpin, atau dari luar, misalnya persaingan dengan kelompok lain.¶Kelompok bertahan bila [[kohesi]]-nya kuat, yaitu daya rekat antaranggota. Kohesi tumbuh dari tujuan yang jelas, kepemimpinan yang adil, dan rasa dihargai. Akan tetapi kohesi yang berlebihan juga berbahaya: orang takut berbeda pendapat, seperti yang dijelaskan Irving Janis tentang groupthink.¶Kelompok juga berhubungan dengan kelompok lain. Hubungannya dapat berupa kerja sama, persaingan, atau dominasi. Kelompok [[mayoritas]] dalam sosiologi tidak selalu yang jumlahnya terbanyak, tetapi yang kuasanya terbesar.¶Sanggar itu akhirnya membuat dua kelas dalam satu rumah: kelas tradisi dan kelas kreasi. Mereka tetap pentas bersama setahun sekali.
+focus: Dinamika kelompok = perubahan dan gerak yang terjadi di dalam atau antarkelompok ;; Kohesi = daya rekat yang membuat anggota tetap bertahan ;; Kelompok minoritas = kelompok yang kuasanya lebih kecil sehingga mudah dirugikan
+fex: Anggota sanggar berbeda pendapat setelah menang lomba ;; Tujuan yang jelas dan pemimpin yang adil menyatukan anggota ;; Penyandang disabilitas jarang dilibatkan dalam rapat kampung
+quiz: Daya rekat yang membuat anggota bertahan dalam kelompok disebut … || kohesi || kompetisi || koersi || koloni || Kohesi menyatukan anggota.
+quiz: Pergantian ketua yang mengubah arah kelompok termasuk faktor … || dari dalam || dari luar || alam || kebetulan || Terjadi di dalam kelompok.
+quiz: Dalam groupthink, anggota biasanya … || takut menyampaikan pendapat berbeda || bebas mengkritik || keluar bersama || tidak saling mengenal || Keinginan kompak mengalahkan pikiran kritis.
+quiz: Dalam sosiologi, kelompok mayoritas dilihat terutama dari … || kuasanya || warna bajunya || tinggi badannya || usia ketuanya || Jumlah yang banyak belum tentu berkuasa.
+quiz: Jalan keluar sanggar itu berhasil karena … || kedua keinginan mendapat ruang dan tetap ada kegiatan bersama || satu pihak dikeluarkan || latihan dihentikan || lomba dilarang || Kebutuhan kedua pihak terpenuhi.
+task: Ingat satu kelompok yang pernah berubah. Tulis pemicunya, akibatnya, dan apa yang membuatnya bertahan atau bubar.
+disc: Kelompok yang selalu sepakat terlihat kompak. Kapan kekompakan justru berbahaya?
+pem: Kelompokmu menang lomba, lalu mulai bertengkar. Mengapa keberhasilan pun dapat memecah kelompok? || Penari yang terbagi menjadi dua arah || sky(#f4ecff,#ffffff) + ground(172,#d9cbe8) + person(85,192,.9,#e0405a) + person(130,192,.9,#e0405a) + person(270,192,.9,#2563c9) + person(315,192,.9,#2563c9) + txt(200,125,"🥁",42) + txt(107,66,"tradisi",15,#b91c1c) + txt(293,66,"kreasi",15,#1d4ed8) + txt(200,40,"satu sanggar, dua arah",20,#14306e) + txt(200,218,"kelompok selalu bergerak",14,#6d28d9)
+lead: Kelompok bukan benda mati. Ia tumbuh, tegang, terpecah, dan dapat bersatu kembali.
+sec: Dinamika dari dalam || Pergantian anggota, perbedaan kepentingan, dan gaya kepemimpinan mengubah kelompok. || konflik kecil dapat memperbarui aturan
+sec: Dinamika dari luar || Perubahan keadaan, persaingan, dan ancaman membuat kelompok menyesuaikan diri. || ancaman luar sering menambah kekompakan
+sec: Kohesi dan bahayanya || Kohesi menjaga kelompok. Jika berlebihan, muncul groupthink sehingga keputusan buruk tidak dikritik. || kompak + berani berbeda = sehat
+sec: Hubungan antarkelompok || Hubungan dapat setara atau timpang. Jika timpang, kelompok minoritas mudah mengalami prasangka dan diskriminasi. || mayoritas dilihat dari kuasa
+lkpd: Dokter Kelompok || 80 menit || Baca riwayat sanggar Kie Raha. Temukan gejala, penyebab, dan obatnya. Tulis satu aturan baru yang mencegah masalah terulang. ;; Tabel diagnosis: || Diagnosis kelompok || Gejala;Penyebab dari dalam;Penyebab dari luar;Usul perbaikan / Latihan makin sepi;…;…;… / Dua kubu saling sindir;…;…;… / Ketua memutuskan sendiri;…;…;… / Anggota baru tidak disapa;…;…;…
+proj: Rapat yang Lebih Sehat || Kelompok (4–5 orang) || Bagaimana membuat rapat kelompok kita kompak sekaligus berani berbeda pendapat? || Panduan rapat satu halaman yang sudah diuji pada satu rapat nyata, lengkap dengan catatan hasilnya. || Amati satu rapat dan hitung siapa yang berbicara. ;; Temukan hambatannya. ;; Susun aturan rapat baru. ;; Uji pada rapat berikutnya. ;; Bandingkan hasilnya. || “Kompak bukan berarti selalu setuju.”
+game: Selamatkan Sanggar || 🥁 || escape || Selamatkan sanggar dengan mengenali dinamika, kohesi, dan hubungan antarkelompok. || Penyebab perubahan ;; Kohesi dan kepemimpinan ;; Hubungan antarkelompok
+g1: Anggota lama lulus dan diganti anggota baru termasuk faktor … || dalam || luar || alam
+g1: Muncul sanggar pesaing termasuk faktor … || luar || dalam || pribadi
+g1: Perbedaan tujuan antaranggota dapat menimbulkan … || perpecahan || cuaca buruk || kekebalan
+g1: Ancaman dari luar sering membuat kelompok … || lebih kompak || langsung bubar || tidak berubah
+g1: Gerak dan perubahan di dalam kelompok disebut … || dinamika kelompok || statistika || kerumunan
+g2: Kohesi meningkat jika anggota merasa … || dihargai || diabaikan || diancam
+g2: Pemimpin yang mengajak anggota bermusyawarah disebut … || demokratis || otoriter || pasif
+g2: Tokoh yang membahas groupthink adalah … || Irving Janis || Auguste Comte || Karl Marx
+g2: Cara mencegah groupthink adalah … || memberi ruang bagi kritik || melarang pertanyaan || mempercepat suara bulat
+g2: Tujuan kelompok yang jelas membuat anggota … || lebih terikat || cepat keluar || bingung
+g3: Kelompok yang kuasanya kecil disebut … || minoritas || mayoritas || acuan
+g3: Perlakuan berbeda karena keanggotaan kelompok disebut … || diskriminasi || kohesi || adaptasi
+g3: Dua komunitas yang membersihkan pantai bersama melakukan … || kerja sama || dominasi || segregasi
+g3: Satu kelompok menguasai semua keputusan disebut … || dominasi || kerja sama || akulturasi
+g3: Hubungan yang sehat antarkelompok bersifat … || setara || menindas || tertutup
+info: Dinamika Kelompok || 🌱:Tumbuh:anggota dan tujuan ;; ⚡:Tegang:beda kepentingan ;; 🧲:Kohesi:daya rekat ;; 🤝:Antarkelompok:setara atau timpang || Kompak, tetapi tetap kritis
+flow: Merawat Kelompok || io:Input: kelompok yang sedang tegang ;; p:Dengarkan semua anggota ;; p:Pisahkan penyebab dari dalam dan dari luar ;; d:Apakah semua pihak sudah mendapat ruang?|Ubah pembagian peran atau aturan ;; p:Buat kegiatan bersama ;; io:Output: kelompok yang pulih
+## 4
+meta: sem=1 | el=2 | emoji=🪜 | model=Discovery | mode=read | tp=F.2.1
+title: Perbedaan Sosial di Masyarakat
+desc: Membedakan diferensiasi dan stratifikasi sosial serta menjelaskan bagaimana perbedaan berubah menjadi ketimpangan.
+tt: Kasus – penumpang satu kapal
+mt: Satu Kapal, Tiga Kelas
+text: Dalam satu kapal menuju Ternate ada penumpang dari Makian, Jawa, Buton, dan Tobelo. Bahasa, agama, dan makanannya berbeda. Tidak ada yang lebih tinggi. Perbedaan yang mendatar seperti ini disebut [[diferensiasi sosial]].¶Akan tetapi, kapal itu juga memiliki kelas utama, kelas bisnis, dan dek ekonomi. Kamar, makanan, dan pelayanannya berbeda menurut harga tiket. Pembedaan bertingkat dalam masyarakat disebut [[stratifikasi sosial]].¶Max Weber melihat tiga ukuran lapisan: kekayaan, kehormatan, dan kekuasaan. Karl Marx menekankan kepemilikan alat produksi.¶Orang dapat berpindah lapisan. Anak nelayan yang menjadi dokter mengalami [[mobilitas sosial]] naik. Masyarakat yang memberi jalan untuk berpindah disebut terbuka.¶Masalah muncul ketika kesempatan ditentukan oleh asal, bukan oleh usaha. Perbedaan yang seharusnya mendatar, misalnya logat atau jenis kelamin, dipakai untuk merendahkan. Di situlah perbedaan berubah menjadi ketidakadilan.
+focus: Diferensiasi sosial = pembedaan masyarakat secara mendatar tanpa tinggi rendah ;; Stratifikasi sosial = pembedaan masyarakat secara bertingkat ;; Mobilitas sosial = perpindahan kedudukan seseorang atau kelompok
+fex: Penumpang berbeda suku dan bahasa dengan kedudukan setara ;; Kelas utama, bisnis, dan ekonomi memperoleh layanan berbeda ;; Anak nelayan menjadi dokter
+quiz: Perbedaan suku termasuk … || diferensiasi sosial || stratifikasi sosial || mobilitas sosial || kerumunan || Tidak ada suku yang lebih tinggi.
+quiz: Tiga ukuran lapisan sosial menurut Max Weber adalah … || kekayaan, kehormatan, dan kekuasaan || usia, tinggi, dan berat || bahasa, tari, dan makanan || cuaca, tanah, dan laut || Weber melihat lapisan dari beberapa sisi.
+quiz: Anak buruh yang menjadi hakim mengalami mobilitas … || vertikal naik || vertikal turun || horizontal || geografis saja || Kedudukannya meningkat.
+quiz: Guru yang pindah mengajar ke sekolah setara mengalami mobilitas … || horizontal || vertikal naik || vertikal turun || tertutup || Kedudukannya tetap sama.
+quiz: Perbedaan berubah menjadi ketidakadilan ketika … || kesempatan ditentukan oleh asal kelompok || orang memakai pakaian adat || makanan daerah beragam || bahasa daerah dipakai di rumah || Hak dibatasi karena keanggotaan kelompok.
+task: Amati satu tempat umum. Tulis tiga perbedaan yang mendatar dan satu perbedaan yang bertingkat.
+disc: Apakah lapisan sosial dapat dihapus sepenuhnya, atau yang penting adalah semua orang memiliki jalan untuk naik?
+pem: Mengapa di satu kapal yang sama ada orang yang tidur di kasur dan ada yang tidur di lantai dek? || Kapal bertingkat dengan tiga kelas penumpang || sky(#e6f3ff,#ffffff) + sea(168,#6fb9dc,#2f7fb0) + txt(95,150,"🚢",92) + txt(275,90,"👑 utama",17,#a16207) + txt(275,122,"💼 bisnis",17,#1d4ed8) + txt(275,154,"🎒 ekonomi",17,#0f766e) + txt(200,40,"mendatar atau bertingkat?",20,#14306e) + txt(200,216,"berbeda tidak berarti lebih rendah",14,#ffffff)
+lead: Berbeda itu wajar. Yang harus diperiksa adalah apakah perbedaan itu membatasi hak seseorang.
+sec: Diferensiasi sosial || Pembedaan mendatar menurut suku, agama, jenis kelamin, profesi, atau asal daerah. || tidak ada tinggi rendah
+sec: Stratifikasi sosial || Pembedaan bertingkat menurut kekayaan, kehormatan, kekuasaan, dan pendidikan. Bentuknya dapat terbuka, tertutup, atau campuran. || Weber: kelas, status, partai
+sec: Mobilitas sosial || Pendidikan, pekerjaan, organisasi, dan perkawinan dapat menjadi saluran perpindahan kedudukan. || naik, turun, atau mendatar
+sec: Dari beda menjadi timpang || Prasangka dan aturan yang tidak adil menjadikan perbedaan sebagai alasan membatasi hak. || periksa: siapa yang tidak kebagian?
+lkpd: Memetakan Perbedaan di Pelabuhan || 80 menit || Baca kasus kapal. Pisahkan perbedaan yang mendatar dan yang bertingkat, lalu nilai apakah perbedaan itu adil. ;; Tabel pemetaan: || Peta perbedaan || Perbedaan;Mendatar atau bertingkat;Dasarnya;Dampaknya;Adil atau tidak, mengapa / Asal suku penumpang;…;…;…;… / Kelas tiket;…;…;…;… / Jabatan di kapal;…;…;…;… / Kursi khusus lansia;…;…;…;… / Harga berbeda karena logat;…;…;…;…
+proj: Tangga Mobilitas || Kelompok (3–4 orang) || Apa yang membantu atau menghambat orang di daerah kita naik kedudukan? || Infografik tiga kisah mobilitas sosial dengan nama samaran, saluran yang dipakai, dan hambatannya. || Cari tiga narasumber dari pekerjaan berbeda. ;; Tanyakan pekerjaan orang tua dan perjalanan mereka. ;; Tandai saluran dan hambatannya. ;; Bandingkan ketiganya. ;; Tulis satu usul untuk sekolah atau desa. || “Jalan naik harus terbuka bagi semua.”
+game: Roket Tangga Sosial || 🪜 || rocket || Naikkan roket dengan membedakan diferensiasi, stratifikasi, dan mobilitas. || Mendatar atau bertingkat ;; Ukuran lapisan ;; Arah mobilitas
+g1: Perbedaan agama termasuk … || diferensiasi || stratifikasi || mobilitas
+g1: Direktur dan pegawai magang menunjukkan … || stratifikasi || diferensiasi || akulturasi
+g1: Perbedaan bahasa daerah bersifat … || mendatar || bertingkat || turun-temurun lebih tinggi
+g1: Pangkat dalam kepolisian bersifat … || bertingkat || mendatar || acak
+g1: Perbedaan profesi guru dan perawat yang setara termasuk … || diferensiasi || stratifikasi || dominasi
+g2: Rumah dan tabungan termasuk ukuran … || kekayaan || kehormatan || usia
+g2: Tokoh adat dihormati karena ukuran … || kehormatan || harga tiket || tinggi badan
+g2: Kewenangan membuat keputusan termasuk ukuran … || kekuasaan || kekayaan || keturunan saja
+g2: Lapisan yang sulit ditembus sejak lahir disebut … || tertutup || terbuka || mendatar
+g2: Marx menekankan kepemilikan … || alat produksi || bahasa || pakaian adat
+g3: Karyawan yang diangkat menjadi manajer mengalami mobilitas … || naik || turun || horizontal
+g3: Pengusaha yang bangkrut mengalami mobilitas … || turun || naik || horizontal
+g3: Pindah kerja dengan jabatan setara termasuk mobilitas … || horizontal || naik || turun
+g3: Saluran mobilitas yang terbuka luas adalah … || pendidikan || undian || kerumunan
+g3: Kedudukan anak lebih tinggi daripada orang tuanya disebut mobilitas … || antargenerasi || musiman || horizontal
+info: Perbedaan Sosial || ↔️:Mendatar:diferensiasi ;; ↕️:Bertingkat:stratifikasi ;; 🪜:Berpindah:mobilitas ;; ⚖️:Periksa:adakah hak yang dibatasi || Berbeda, tetap setara
+flow: Memeriksa Perbedaan || io:Input: satu perbedaan sosial ;; p:Tentukan apakah ada tinggi rendah ;; p:Cari dasar pembedaannya ;; d:Apakah ada hak yang dibatasi karena asal kelompok?|Rawat sebagai keberagaman ;; p:Usulkan perbaikan aturan atau sikap ;; io:Output: perbedaan yang adil
+## 5
+meta: sem=1 | el=2 | emoji=🌈 | model=PBL | mode=read | tp=F.2.2
+title: Kesetaraan dalam Masyarakat Multikultural
+desc: Menerapkan prinsip kesetaraan untuk mewujudkan masyarakat multikultural yang menghargai semua kelompok.
+tt: Kasus – perlakuan sama yang belum adil
+mt: Tangga yang Sama untuk Semua
+text: Balai warga memasang tangga baru. “Semua orang memakai tangga yang sama, jadi sudah setara,” kata pengurus. Pak Umar, yang memakai kursi roda, tidak dapat masuk.¶Perlakuan yang sama belum tentu adil. [[Kesetaraan]] berarti setiap orang memiliki hak, martabat, dan kesempatan yang sama. Kadang-kadang diperlukan dukungan berbeda agar kesempatan itu benar-benar sama, misalnya jalur landai.¶Indonesia adalah masyarakat majemuk. Hidup berdampingan saja belum cukup. Masyarakat [[multikultural]] mengakui, menghargai, dan melibatkan semua kelompok secara setara, seperti dibahas Bhikhu Parekh dan Will Kymlicka.¶Penghalangnya antara lain etnosentrisme, stereotip, dan [[diskriminasi]]. UUD 1945 Pasal 28I ayat (2) menjamin setiap orang bebas dari perlakuan diskriminatif.¶Balai itu akhirnya membuat jalur landai, menyediakan juru bahasa isyarat saat rapat besar, dan mengatur jadwal rapat agar ibu yang berjualan dapat hadir. Usul yang masuk naik dari 9 menjadi 26.
+focus: Kesetaraan = keadaan ketika setiap orang memiliki hak, martabat, dan kesempatan yang sama ;; Masyarakat multikultural = masyarakat yang mengakui dan melibatkan semua kelompok secara setara ;; Diskriminasi = perlakuan berbeda yang merugikan karena keanggotaan kelompok
+fex: Jalur landai membuat Pak Umar dapat ikut rapat ;; Rapat warga melibatkan semua suku dan menghargai hari raya masing-masing ;; Pelamar ditolak hanya karena logatnya
+quiz: Jalur landai di balai warga menunjukkan bahwa … || dukungan berbeda dapat menghasilkan kesempatan yang sama || semua orang harus memakai kursi roda || tangga dilarang || kesetaraan tidak penting || Tujuannya kesempatan yang sama.
+quiz: Menganggap budaya sendiri sebagai ukuran terbaik bagi semua budaya disebut … || etnosentrisme || empati || multikulturalisme || mobilitas || Budaya lain dinilai rendah.
+quiz: Masyarakat multikultural berbeda dari masyarakat yang sekadar majemuk karena … || ada pengakuan dan keterlibatan yang setara || hanya ada satu suku || semua budaya dilebur || tidak ada aturan || Keberagaman dikelola secara adil.
+quiz: UUD 1945 Pasal 28I ayat (2) menjamin … || kebebasan dari perlakuan diskriminatif || hak menguasai orang lain || kewajiban satu bahasa ibu || larangan berorganisasi || Setiap orang berhak mendapat perlindungan.
+quiz: Setelah balai diperbaiki, usul naik dari 9 menjadi 26. Artinya … || lebih banyak warga dapat bersuara || warga makin sedikit || rapat dihentikan || jalur landai tidak dipakai || Hambatan untuk hadir berkurang.
+task: Cari satu aturan atau tempat di sekolah yang tampak sama untuk semua, tetapi menyulitkan sebagian orang.
+disc: Apakah memberi dukungan khusus kepada kelompok tertentu melanggar kesetaraan atau justru mewujudkannya?
+pem: Semua orang mendapat tangga yang sama. Mengapa ada yang tetap tidak bisa masuk? || Balai warga dengan tangga dan jalur landai || sky(#e8fbef,#ffffff) + ground(172,#cfe3b9) + house(205,172,1.25,#fff7e6,#0f766e) + txt(75,160,"♿",44) + person(325,192,.95,#7c3aed) + txt(75,105,"boleh masuk?",14,#b91c1c) + txt(200,40,"sama belum tentu adil",20,#14306e) + txt(200,218,"hak · martabat · kesempatan",14,#0f766e)
+lead: Kesetaraan diukur dari kesempatan yang benar-benar dapat dipakai, bukan dari aturan yang tampak sama.
+sec: Memahami kesetaraan || Setiap orang memiliki martabat dan hak yang sama. Dukungan dapat berbeda sesuai hambatannya. || sama rata belum tentu sama kesempatan
+sec: Majemuk dan multikultural || Majemuk berarti beragam. Multikultural berarti keberagaman itu diakui, dihargai, dan dilibatkan. || akui → hargai → libatkan
+sec: Penghalang kesetaraan || Stereotip, prasangka, etnosentrisme, primordialisme yang sempit, dan diskriminasi. || dari pikiran menjadi tindakan
+sec: Menerapkan prinsipnya || Mulai dari bahasa yang menghargai, aturan yang adil, keterwakilan, dan keberanian menolong korban. || tanyakan: siapa yang belum terlibat?
+lkpd: Memeriksa Aturan yang Tampak Adil || 80 menit || Baca lima aturan berikut. Temukan siapa yang terhambat, lalu ubah aturannya agar kesempatannya setara. ;; Tabel pemeriksaan: || Memeriksa kesetaraan || Aturan;Siapa yang terhambat;Mengapa;Perubahan yang diusulkan / Rapat orang tua selalu pukul 09.00;…;…;… / Semua pengumuman hanya lisan;…;…;… / Lomba hanya memakai satu lagu daerah;…;…;… / Pendaftaran hanya daring;…;…;… / Kantin tidak menandai isi makanan;…;…;…
+proj: Pasar Budaya yang Setara || Kelas || Bagaimana menampilkan budaya setiap kelompok tanpa menjadikannya tontonan aneh? || Pameran kelas dengan cerita yang disusun pemilik budayanya, dilengkapi panduan bertanya yang sopan. || Tentukan budaya yang akan tampil bersama pemiliknya. ;; Kumpulkan cerita, bukan hanya pakaian. ;; Susun panduan bertanya. ;; Gelar pameran. ;; Tanyakan perasaan setiap penampil. || “Dengarkan pemilik ceritanya.”
+game: Duel Kesetaraan || ⚖️ || duel || Menangkan duel dengan memilih tindakan yang setara dan menghargai. || Konsep kesetaraan ;; Penghalang ;; Tindakan yang tepat
+g1: Hak dan kesempatan yang sama disebut … || kesetaraan || dominasi || stratifikasi
+g1: Mengakui dan melibatkan semua budaya termasuk sikap … || multikultural || etnosentris || tertutup
+g1: Masyarakat dengan banyak suku disebut masyarakat … || majemuk || tunggal || tertutup
+g1: Jalur landai membantu … || pengguna kursi roda dan lansia || pencuri || kendaraan besar
+g1: Semboyan yang merangkum persatuan dalam keberagaman adalah … || Bhinneka Tunggal Ika || Tut Wuri Handayani || Jalesveva Jayamahe
+g2: “Orang pulau itu pasti malas” termasuk … || stereotip || data || empati
+g2: Menilai budaya lain dengan ukuran budaya sendiri disebut … || etnosentrisme || relativisme budaya || asimilasi
+g2: Menolak pelamar karena agamanya termasuk … || diskriminasi || seleksi kemampuan || toleransi
+g2: Prasangka berada pada … || sikap dan pikiran || harga barang || peta
+g2: Mendahulukan kerabat walaupun tidak mampu disebut … || nepotisme || kesetaraan || inklusi
+g3: Teman mengejek logat. Tindakanmu … || menghentikan dengan sopan dan membela korban || ikut tertawa || merekam
+g3: Rapat memakai bahasa yang tidak dipahami sebagian warga. Sebaiknya … || disediakan penerjemah || dilanjutkan saja || mereka disuruh pulang
+g3: Hari ujian bertepatan dengan hari raya sebagian murid. Sebaiknya … || jadwalnya disesuaikan || nilai mereka nol || hari rayanya diabaikan
+g3: Kelompok yang belum pernah menjadi panitia sebaiknya … || diajak dan diberi peran || dibiarkan || ditertawakan
+g3: Sebelum memakai pakaian adat kelompok lain, sebaiknya … || memahami makna dan meminta saran || memotongnya || mengubah namanya
+info: Kesetaraan || 🧑‍🤝‍🧑:Hak:sama untuk semua ;; 🛤️:Kesempatan:hambatan dihilangkan ;; 🌈:Budaya:diakui dan dilibatkan ;; 🛑:Lawan:stereotip dan diskriminasi || Sama hak, beda dukungan
+flow: Menguji Kesetaraan || io:Input: satu aturan atau layanan ;; p:Cari siapa yang belum dapat memakainya ;; p:Tanyakan hambatannya langsung kepada mereka ;; d:Apakah semua sudah memiliki kesempatan yang sama?|Tambahkan dukungan yang diperlukan ;; p:Ukur kembali siapa yang hadir ;; io:Output: layanan yang setara
+## 6
+meta: sem=1 | el=2 | emoji=🏫 | model=PjBL | mode=project | tp=F.2.3
+title: Proyek Sekolah Setara
+desc: Memeriksa kesetaraan di sekolah, merancang perbaikan bersama kelompok yang terhambat, dan mengukur hasilnya.
+tt: Proyek – audit kesetaraan sekolah
+mt: Kursi Kosong di Ruang Ekstrakurikuler
+text: Data ekstrakurikuler sebuah SMA tampak baik: 180 dari 300 murid ikut. Lalu Nurul memilah datanya. Dari 60 murid yang tinggal di pulau seberang, hanya 6 orang yang ikut.¶Rata-rata sering menutupi ketimpangan. Data yang dipisahkan menurut kelompok disebut data [[terpilah]]. Dengan data itu kita melihat siapa yang tertinggal.¶Nurul tidak langsung membuat poster. Ia bertanya kepada murid pulau seberang. Ternyata perahu terakhir berangkat pukul 16.00, sedangkan latihan dimulai pukul 15.30. Masalahnya [[jadwal]], bukan minat.¶Timnya mengusulkan latihan Sabtu pagi dan satu kegiatan pada jam istirahat panjang. Usul itu dibahas bersama wakil murid pulau, pembina, dan kepala sekolah. Prinsipnya: tidak ada keputusan tentang kami [[tanpa kami]].¶Setelah dua bulan, jumlah murid pulau seberang yang ikut naik dari 6 menjadi 33 orang. Pada proyek ini kelompokmu melakukan audit serupa di sekolahmu.
+focus: Data terpilah = data yang dipisahkan menurut kelompok sehingga ketimpangan terlihat ;; Partisipasi bermakna = keterlibatan kelompok yang terdampak sejak merumuskan masalah sampai menilai hasil ;; Audit kesetaraan = pemeriksaan apakah semua kelompok dapat memakai layanan secara setara
+fex: Peserta dari pulau seberang hanya 6 dari 60 murid ;; Wakil murid pulau ikut menyusun jadwal baru ;; Tim memeriksa toilet, jadwal, dan pengumuman sekolah
+quiz: Persentase murid pulau seberang yang semula ikut ekstrakurikuler adalah … || 10% || 60% || 6% || 20% || 6/60.
+quiz: Data terpilah diperlukan karena … || rata-rata dapat menutupi kelompok yang tertinggal || data gabungan selalu salah || tabel harus panjang || murid suka angka || Perbedaan antarkelompok menjadi terlihat.
+quiz: Setelah perbaikan, murid pulau yang ikut menjadi 33 dari 60, yaitu … || 55% || 33% || 27% || 60% || 33/60.
+quiz: “Tidak ada keputusan tentang kami tanpa kami” berarti … || kelompok terdampak ikut memutuskan || kelompok terdampak cukup diberi tahu || panitia bekerja diam-diam || keputusan ditunda selamanya || Keterlibatan dimulai dari awal.
+quiz: Langkah pertama tim Nurul sesudah memilah data adalah … || bertanya kepada murid yang terhambat || membuat poster || menghukum yang tidak ikut || menutup ekstrakurikuler || Penyebabnya harus didengar langsung.
+task: Pilih satu layanan sekolah. Tulis kelompok murid yang mungkin sulit memakainya dan dua pertanyaan untuk mereka.
+disc: Apa yang harus dilakukan jika hasil audit membuat sebagian guru atau pengurus merasa disalahkan?
+pem: Angka 60% murid ikut ekstrakurikuler tampak bagus. Siapa yang mungkin tersembunyi di balik angka itu? || Murid pulau yang mengejar perahu terakhir || sky(#fff0dc,#ffffff) + sea(168,#7cc6e6,#3b8fbd) + ground(196,#cdbf9d) + boat(300,178,.95) + person(95,196,.9,#2563c9) + person(150,196,.9,#e0405a) + txt(300,95,"⏰ 16.00",20,#b91c1c) + txt(200,40,"siapa yang tidak ikut?",20,#14306e) + txt(122,70,"6 dari 60",17,#0f766e) + txt(200,219,"pilah data · dengarkan · perbaiki",13,#7c2d12)
+lead: Sekolah yang setara dimulai dari pertanyaan sederhana: siapa yang belum ada di ruangan ini?
+sec: Memilah data || Pisahkan data menurut tempat tinggal, jenis kelamin, kelas, atau kebutuhan khusus tanpa menyebut nama. || 6/60 = 10%, padahal rata-ratanya 60%
+sec: Mendengarkan yang terhambat || Tanyakan hambatan, bukan kesalahannya. Jaga identitas mereka. || jadwal, biaya, jarak, atau rasa takut
+sec: Merancang bersama || Susun beberapa pilihan, uji dengan wakil kelompok terdampak, lalu sepakati tanggung jawab. || murah, cepat, dan dapat diuji
+sec: Mengukur dan melanjutkan || Bandingkan data terpilah sebelum dan sesudah. Minta sekolah menetapkannya sebagai aturan. || 10% → 55%
+lkpd: Lembar Audit Kesetaraan || 80 menit dan pelaksanaan 2–3 minggu || Pilih satu layanan. Kumpulkan data terpilah, dengarkan kelompok yang terhambat, lalu susun usul perbaikan yang terukur. ;; Tabel audit: || Audit kesetaraan sekolah || Bagian;Isi;Bukti / Layanan yang diperiksa;…;… / Kelompok yang tertinggal;…;… / Data awal;…;… / Hambatan menurut mereka;…;… / Usul perbaikan;…;… / Penanggung jawab;…;… / Data akhir;…;…
+proj: Sekolah Setara || Kelompok (4–6 orang) || Layanan sekolah mana yang belum dapat dipakai semua murid, dan bagaimana memperbaikinya? || Laporan audit, satu perbaikan yang diuji, dan perbandingan data sebelum serta sesudah. || Pilih layanan dan kumpulkan data terpilah. ;; Dengarkan kelompok yang terhambat dengan izin. ;; Rancang perbaikan bersama mereka. ;; Uji selama dua minggu. ;; Ukur lagi dan sampaikan kepada sekolah. || “Tidak ada keputusan tentang kami tanpa kami.”
+game: Kabur dari Ruang Timpang || 🗝️ || escape || Buka pintu dengan membaca data terpilah dan memilih perbaikan yang setara. || Membaca data ;; Mendengar kelompok ;; Mengukur hasil
+g1: Dari 40 murid perempuan, 10 ikut. Persentasenya … || 25% || 40% || 10%
+g1: Data menurut kelompok disebut data … || terpilah || gabungan || acak
+g1: Rata-rata tinggi, tetapi satu kelompok sangat rendah. Tindakan kita … || memeriksa kelompok itu || berhenti || menghapus datanya
+g1: Dari 60 murid pulau, 6 ikut. Yang belum ikut … || 54 || 60 || 48
+g1: Nama murid dalam laporan sebaiknya … || disamarkan || ditulis besar || dibacakan
+g2: Pertanyaan yang baik adalah … || Apa yang membuatmu sulit ikut? || Mengapa kamu malas? || Siapa yang salah?
+g2: Kelompok terdampak sebaiknya dilibatkan sejak … || merumuskan masalah || upacara penutupan || laporan dicetak
+g2: Hambatan jam perahu diatasi dengan … || mengubah jadwal || menambah poster || memberi hukuman
+g2: Wawancara dilakukan setelah ada … || izin || hadiah || ancaman
+g2: Jika mereka takut berbicara, sediakan … || kotak saran tanpa nama || kamera || panggung
+g3: Peserta naik dari 6 menjadi 33. Kenaikannya … || 27 orang || 33 orang || 39 orang
+g3: Data sesudah dibandingkan dengan data … || sebelum || sekolah lain saja || perkiraan
+g3: Jika belum berhasil, tim perlu … || bertanya lagi dan memperbaiki || mengubah angka || menyalahkan murid
+g3: Agar bertahan, perbaikan perlu … || ditetapkan dalam aturan sekolah || dirahasiakan || dilakukan sekali
+g3: Ukuran yang tepat adalah … || kelompok tertinggal yang kini terlibat || jumlah spanduk || lama rapat
+info: Sekolah Setara || 📊:Pilah:data per kelompok ;; 👂:Dengar:tanya hambatannya ;; 🛠️:Rancang:bersama mereka ;; 📈:Ukur:sebelum dan sesudah || Siapa yang belum ada di sini?
+flow: Audit Kesetaraan || io:Input: satu layanan sekolah ;; p:Kumpulkan data terpilah ;; p:Dengarkan kelompok yang tertinggal ;; d:Apakah usulnya disetujui kelompok terdampak?|Perbaiki rancangan bersama mereka ;; p:Uji dan ukur kembali ;; io:Output: layanan yang lebih setara
