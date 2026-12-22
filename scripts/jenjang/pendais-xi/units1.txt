@@ -1,0 +1,258 @@
+## 1
+meta: sem=1 | el=1 | emoji=🌘 | model=Inquiry | mode=read | tp=F.1.1
+title: Berpikir Kritis: Jalan Para Ulul Albab
+desc: Menganalisis QS Ali ‘Imran/3: 190–191 dan hadis tentang pentingnya berpikir kritis, lalu menerapkannya dalam menilai informasi.
+tt: Kisah – ketika matahari menghilang di Ternate
+mt: Ketika Matahari Menghilang
+text: Pagi 9 Maret 2016, langit Ternate menjadi gelap. Gerhana matahari total sedang melintas. Kakek Nadira bercerita, sebagian orang saling berbisik bahwa gelap itu pertanda buruk bagi seorang tokoh.¶Nadira teringat pelajaran PAI. Ketika Ibrahim, putra Nabi Muhammad saw., wafat, terjadi gerhana. Orang-orang mengira matahari ikut berduka. Rasulullah saw. meluruskan: matahari dan bulan adalah tanda kebesaran Allah, tidak gerhana karena mati atau lahirnya seseorang. Beliau tidak memanfaatkan [[prasangka]] orang, sekalipun menguntungkan dirinya.¶QS Ali ‘Imran/3: 190–191 menyebut penciptaan langit dan bumi serta pergantian malam dan siang sebagai tanda bagi [[ulul albab]], orang yang berakal sehat. Mereka melakukan dua hal bersama-sama: mengingat Allah dan memikirkan ciptaan-Nya.¶Zikir tanpa pikir mudah percaya kabar bohong. Pikir tanpa zikir mudah sombong. Karena itu keduanya digabung dan ditutup dengan doa bahwa Allah tidak menciptakan semua ini sia-sia.¶Sejak itu Nadira punya kebiasaan baru. Setiap menerima kabar mengejutkan, ia bertanya: apa buktinya, siapa sumbernya, dan apa manfaatnya jika kuteruskan? Itulah [[berpikir kritis]] yang bernilai ibadah.
+focus: Ulul albab = orang yang memakai akal sehatnya sambil terus mengingat Allah ;; Berpikir kritis = memeriksa bukti dan alasan sebelum menerima atau menyebarkan sesuatu ;; Tafakur = merenungkan ciptaan Allah untuk mengenal kebesaran-Nya
+fex: Mengingat Allah ketika berdiri, duduk, dan berbaring sambil memikirkan penciptaan langit dan bumi ;; Bertanya “apa buktinya?” sebelum meneruskan pesan ;; Melihat bintang, lalu mempelajari geraknya dan memuji Penciptanya
+quiz: QS Ali ‘Imran/3: 190–191 menyebut orang yang berzikir dan berpikir sebagai … || ulul albab || ulul azmi || muhajirin || ansar || Ulul albab berarti orang yang berakal sehat.
+quiz: Dua kebiasaan ulul albab dalam ayat itu adalah … || mengingat Allah dan memikirkan ciptaan-Nya || berdagang dan berperang || berdiam diri dan tidur || memuji diri dan berdebat || Zikir dan pikir berjalan bersama.
+quiz: Menurut Rasulullah saw., gerhana terjadi … || sebagai tanda kebesaran Allah, bukan karena mati atau lahirnya seseorang || karena seorang tokoh meninggal || karena manusia lupa memukul kentungan || tanpa aturan apa pun || Hadis riwayat al-Bukhari dan Muslim.
+quiz: Sikap kritis yang tepat ketika menerima kabar mengejutkan adalah … || memeriksa bukti dan sumbernya || segera menyebarkannya || menambah ceritanya || memarahi pengirimnya || Kabar diperiksa sebelum diteruskan.
+quiz: Doa dalam ayat 191 menegaskan bahwa Allah menciptakan alam … || tidak sia-sia || tanpa tujuan || hanya untuk malaikat || secara kebetulan || Rabbana ma khalaqta hadza bathila.
+task: Amati satu gejala alam selama tiga hari, misalnya pasang surut atau terbit bulan. Tulis data, penjelasan ilmiahnya, dan hal yang kamu syukuri dari pengamatan itu.
+disc: Bolehkah seorang muslim meragukan sebuah kabar yang dibawa oleh orang yang ia hormati? Bagaimana melakukannya dengan adab?
+pem: Langit gelap di siang hari. Sebagian orang takut, sebagian menebak-nebak. Apa yang dilakukan ulul albab? || Murid mengamati gerhana matahari || sky(#1e2a4a,#6b7fb0) + stars() + moon(300,62,18) + sea(170,#27406e,#16294d) + ground(188,#33415f) + palm(60,190,.6) + person(325,197,.85,#0f766e) + txt(150,42,"mengapa langit gelap?",19,#ffffff) + txt(200,82,"zikir + pikir",18,#fde68a) + txt(200,217,"amati · periksa · syukuri",12,#e2e8f0)
+lead: Islam memuliakan akal. Ayat-ayat tentang alam mengajak kita berpikir, bukan sekadar kagum.
+sec: Kandungan QS Ali ‘Imran/3: 190–191 || Penciptaan langit dan bumi serta pergantian malam dan siang adalah tanda bagi orang berakal. Mereka mengingat Allah dalam segala keadaan dan merenungkan ciptaan-Nya. || إِنَّ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ … لَآيَاتٍ لِأُولِي الْأَلْبَابِ
+sec: Hadis tentang orang cerdas || Rasulullah saw. menjelaskan bahwa orang cerdas adalah orang yang mengoreksi dirinya dan beramal untuk kehidupan setelah mati (HR at-Tirmidzi). || Cerdas berarti berani menilai diri sendiri
+sec: Zikir dan pikir || Zikir menjaga niat dan adab. Pikir menjaga kebenaran dan bukti. Keduanya saling membutuhkan. || Mengucap tasbih sambil mempelajari peredaran bulan
+sec: Langkah berpikir kritis || Pahami kabarnya, cari sumbernya, bandingkan buktinya, simpulkan, lalu putuskan akan diam atau menyampaikan. || Kabar tanpa sumber tidak diteruskan
+sec: Sikap yang bertentangan || Ikut-ikutan, berprasangka, percaya takhayul, dan merasa paling benar. || Mengira gerhana sebagai tanda kematian tokoh
+lkpd: Zikir, Pikir, Periksa || 80 menit || Baca QS Ali ‘Imran/3: 190–191 dengan tartil dan diskusikan maknanya. Pilih tiga kabar yang sedang ramai, periksa sumber dan buktinya, lalu tentukan sikap kelompok. ;; Tabel pengamatan: || Pemeriksaan kabar || Kabar;Sumber;Bukti;Kesimpulan;Sikap kelompok / 1. …;…;…;…;… / 2. …;…;…;…;… / 3. …;…;…;…;…
+proj: Jurnal Ulul Albab || Kelompok (4 orang) || Bagaimana pengamatan alam dapat menambah ilmu sekaligus iman? || Jurnal tujuh hari berisi data pengamatan, penjelasan, dan renungan. || Pilih satu gejala alam. ;; Amati dan catat setiap hari. ;; Cari penjelasan ilmiahnya. ;; Hubungkan dengan ayat yang dipelajari. ;; Sajikan jurnal di kelas. || “Mata melihat, akal bertanya, hati bersyukur.”
+game: Roket Ulul Albab || 🌘 || rocket || Luncurkan roket dengan memahami ayat, hadis, dan langkah memeriksa kabar. || Kandungan ayat ;; Zikir dan pikir ;; Memeriksa kabar
+g1: QS Ali ‘Imran adalah surah ke- … || 3 || 5 || 55
+g1: Ulul albab berarti orang yang … || berakal sehat || berbadan kuat || berharta banyak
+g1: Pergantian malam dan siang disebut ayat, artinya … || tanda || hukuman || perintah perang
+g1: Mengingat Allah dilakukan … || ketika berdiri, duduk, dan berbaring || hanya di masjid || hanya malam hari
+g1: “Rabbana ma khalaqta hadza bathila” berisi pengakuan bahwa ciptaan Allah … || tidak sia-sia || tidak indah || tidak teratur
+g2: Merenungkan ciptaan Allah disebut … || tafakur || takabur || tasyabuh
+g2: Zikir tanpa pikir dapat membuat orang … || mudah percaya kabar bohong || lebih teliti || lebih kritis
+g2: Pikir tanpa zikir dapat membuat orang … || sombong || rendah hati || tawakal
+g2: Orang cerdas menurut hadis at-Tirmidzi adalah yang … || mengoreksi dirinya || paling banyak bicara || paling kaya
+g2: Rasulullah saw. meluruskan anggapan tentang gerhana ketika … || putranya, Ibrahim, wafat || beliau hijrah || Perang Badar
+g3: Pertanyaan pertama terhadap sebuah kabar adalah … || siapa sumbernya || berapa yang suka || seberapa lucu
+g3: Kabar benar tetapi membuka aib orang sebaiknya … || tidak disebarkan || disebarkan luas || dijual
+g3: Mengikuti pendapat tanpa mengetahui alasannya disebut … || ikut-ikutan || tafakur || musyawarah
+g3: Berbeda pendapat dengan orang tua disampaikan dengan … || sopan dan alasan || suara keras || sindiran
+g3: Percaya bahwa benda tertentu membawa sial termasuk … || takhayul || ilmu || syukur
+info: Berpikir ala Ulul Albab || 📿:Zikir:ingat Allah di setiap keadaan ;; 🔭:Amati:lihat tanda di alam ;; 🔍:Periksa:cari bukti dan sumber ;; 🤲:Syukuri:tidak ada yang sia-sia || Akal bekerja, hati terjaga
+flow: Memeriksa Kabar dengan Adab || io:Input: kabar yang mengejutkan ;; p:Tahan diri dan niatkan mencari kebenaran ;; p:Cari sumber dan buktinya ;; d:Apakah kabarnya benar dan bermanfaat?|Berhenti, jangan diteruskan ;; p:Sampaikan dengan bahasa yang baik ;; io:Output: ilmu yang membawa kebaikan
+## 2
+meta: sem=1 | el=1 | emoji=🔭 | model=PBL | mode=read | tp=F.1.2
+title: Mencintai Ilmu Pengetahuan dan Teknologi
+desc: Menganalisis QS ar-Rahman/55: 33, QS al-‘Alaq/96: 1–5, dan hadis tentang ilmu, serta memakai teknologi untuk kemaslahatan.
+tt: Kisah – air wudu yang tidak terbuang
+mt: Air Wudu yang Tidak Terbuang
+text: Musala sekolah memakai banyak air. Setiap zuhur 200 orang berwudu dan masing-masing menghabiskan sekitar lima liter. Seribu liter air bersih mengalir ke selokan, sementara taman di sebelahnya kering.¶Tim sains sekolah tergerak. Mereka menampung air bekas wudu, menyaringnya, lalu mengalirkannya ke taman dengan pompa bertenaga surya. Rizki memasang sensor yang menyalakan pompa hanya ketika tanah kering.¶Dalam pelajaran PAI mereka membaca QS ar-Rahman/55: 33. Jin dan manusia dipersilakan menembus penjuru langit dan bumi, tetapi tidak akan mampu kecuali dengan [[sulthan]], yaitu kekuatan. Banyak mufasir masa kini memahaminya sebagai isyarat ilmu dan kemampuan, sedangkan sebagian ulama menafsirkannya sebagai gambaran hari akhir. Kedua penjelasan itu mengingatkan bahwa manusia terbatas tanpa izin Allah.¶Wahyu pertama pun dimulai dengan perintah [[iqra’]], bacalah. Membaca itu disertai “dengan nama Tuhanmu”. Artinya ilmu memiliki arah, bukan sekadar kepandaian.¶Rizki pernah diminta kenalannya membuat aplikasi untuk mengintip pesan orang. Ia mampu, tetapi menolak. Teknologi yang ia pilih adalah yang membawa [[maslahat]].
+focus: Sulthan = kekuatan atau kemampuan; banyak mufasir masa kini mengaitkannya dengan ilmu ;; Iqra’ = perintah membaca, meneliti, dan mempelajari dengan nama Allah ;; Maslahat = kebaikan yang nyata bagi manusia dan alam
+fex: Air bekas wudu disaring untuk menyiram taman ;; Membaca buku, alam, dan pengalaman dengan niat yang benar ;; Menolak membuat aplikasi yang mengintip pesan orang
+quiz: QS ar-Rahman/55: 33 menyatakan manusia tidak dapat menembus penjuru langit dan bumi kecuali dengan … || sulthan || perahu || harta || pasukan || Sulthan berarti kekuatan.
+quiz: Wahyu pertama yang diterima Nabi Muhammad saw. diawali perintah … || membaca || berperang || berpuasa || berhaji || QS al-‘Alaq/96: 1–5.
+quiz: Setiap hari 200 orang memakai 5 liter air. Jumlah air yang dapat ditampung adalah … || 1.000 liter || 205 liter || 100 liter || 40 liter || 200 × 5.
+quiz: Rizki menolak membuat aplikasi pengintip pesan karena … || melanggar hak orang dan tidak membawa maslahat || terlalu mudah || tidak dibayar || ponselnya rusak || Ilmu dipakai untuk kebaikan.
+quiz: Hadis riwayat Ibnu Majah menyatakan menuntut ilmu … || wajib bagi setiap muslim || hanya untuk ulama || hanya untuk laki-laki || boleh ditinggalkan || Ilmu dibutuhkan untuk beribadah dan berbuat baik.
+task: Pilih satu masalah di masjid atau kampungmu. Rancang satu alat atau cara sederhana untuk mengatasinya, lengkap dengan gambar, bahan, dan manfaatnya.
+disc: Kecerdasan buatan dapat menjawab pertanyaan agama dalam hitungan detik. Kapan jawabannya boleh dipakai dan kapan harus bertanya kepada guru atau ulama?
+pem: Setiap hari seribu liter air mengalir sia-sia di samping taman yang kering. Ilmu apa yang dapat mengubahnya? || Murid membuat alat penyaring air wudu || sky(#dff2fb,#ffffff) + ground(180,#bcdcc4) + txt(90,167,"🔭",48) + txt(195,167,"💧",48) + person(325,197,.85,#0369a1) + txt(190,40,"ilmu untuk siapa?",20,#14306e) + txt(150,82,"200 orang × 5 liter",15,#b91c1c) + txt(200,217,"baca · teliti · buat · manfaatkan",12,#0c4a6e)
+lead: Ilmu dalam Islam dimulai dengan nama Allah dan berakhir pada kebaikan bagi sesama.
+sec: Kandungan QS ar-Rahman/55: 33 || Manusia dan jin ditantang menembus penjuru langit dan bumi. Mereka tidak mampu kecuali dengan kekuatan dari Allah. || لَا تَنْفُذُونَ إِلَّا بِسُلْطَانٍ
+sec: Perintah membaca || QS al-‘Alaq/96: 1–5 mengaitkan membaca, pena, dan pengajaran dengan Allah yang Mahamulia. || اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ
+sec: Kedudukan orang berilmu || Allah meninggikan derajat orang beriman dan berilmu (QS al-Mujadilah/58: 11). Kemuliaan itu disertai tanggung jawab. || Ilmu yang dibagikan terus mengalirkan pahala
+sec: Etika memakai teknologi || Tanyakan manfaatnya, bahayanya, siapa yang dirugikan, dan apakah cara memperolehnya halal. || Data orang lain tidak diambil diam-diam
+sec: Budaya ilmiah murid muslim || Jujur dalam data, menyebut sumber, tekun, berani mengakui kesalahan, dan tidak menyombongkan kepandaian. || Laporan percobaan yang gagal tetap ditulis
+lkpd: Teknologi untuk Musala || 80 menit || Ukur pemakaian air, listrik, atau sampah di musala sekolah. Hitung jumlahnya dalam sebulan, lalu rancang satu perbaikan dan nilai maslahatnya. ;; Tabel pengamatan: || Penilaian rancangan || Aspek;Keadaan sekarang;Setelah perbaikan / Jumlah pemakaian;…;… / Biaya sebulan;…;… / Manfaat;…;… / Kemungkinan bahaya;…;…
+proj: Inovasi Bermaslahat || Kelompok (4–5 orang) || Teknologi sederhana apa yang paling dibutuhkan warga di sekitar sekolah kita? || Model alat atau aplikasi sederhana beserta penilaian manfaat dan bahayanya. || Wawancarai lima warga. ;; Pilih satu masalah. ;; Rancang dan buat model. ;; Uji bersama pemakainya. ;; Tulis dalil dan alasan etisnya. || “Dari iqra’ menuju karya.”
+game: Duel Pencinta Ilmu || 🔭 || duel || Adu cepat memahami ayat ilmu, perhitungan, dan etika teknologi. || Ayat dan hadis ;; Data dan manfaat ;; Etika teknologi
+g1: QS al-‘Alaq/96 dimulai dengan kata … || iqra’ || qul || alif lam mim
+g1: Ar-Rahman adalah surah ke- … || 55 || 5 || 96
+g1: “Sulthan” dalam ayat itu berarti … || kekuatan || kerajaan || perjalanan
+g1: Alat tulis yang disebut dalam QS al-‘Alaq adalah … || pena || kertas || papan
+g1: Orang beriman dan berilmu ditinggikan derajatnya menurut QS … || al-Mujadilah/58: 11 || al-Kafirun/109: 6 || al-Fil/105: 1
+g2: 200 orang memakai 5 liter, lalu dihemat menjadi 3 liter. Penghematannya … || 400 liter || 600 liter || 200 liter
+g2: 1.000 liter per hari selama 20 hari berarti … || 20.000 liter || 2.000 liter || 1.020 liter
+g2: Sensor tanah berguna agar pompa menyala … || hanya ketika tanah kering || sepanjang hari || ketika hujan
+g2: Data percobaan yang gagal sebaiknya … || tetap ditulis || dihapus || diganti
+g2: Menyebut sumber tulisan orang lain termasuk sikap … || jujur || sombong || boros
+g3: Aplikasi untuk mengintip pesan orang … || melanggar hak dan kehormatan || termasuk ibadah || boleh jika gratis
+g3: Teknologi bernilai ibadah jika … || niat, cara, dan manfaatnya baik || harganya mahal || buatan luar negeri
+g3: Jawaban agama dari kecerdasan buatan harus … || diperiksa kepada sumber dan guru || langsung dijadikan fatwa || disebarkan
+g3: Memakai karya orang tanpa izin dan mengaku miliknya adalah … || tidak jujur || kreatif || hemat
+g3: Manfaat yang diutamakan adalah yang … || dirasakan banyak orang dan tidak merugikan || paling menguntungkan diri || paling cepat viral
+info: Ilmu yang Terarah || 📖:Baca:dengan nama Allah ;; 🧪:Teliti:jujur pada data ;; 🛠️:Buat:untuk mengatasi masalah ;; 🌿:Maslahat:tidak merugikan siapa pun || Ilmu mulia karena manfaatnya
+flow: Menimbang Teknologi || io:Input: gagasan alat atau aplikasi ;; p:Tulis manfaat dan siapa pemakainya ;; p:Tulis kemungkinan bahaya dan cara memperolehnya ;; d:Apakah maslahatnya lebih besar dan caranya halal?|Ubah rancangan atau tinggalkan ;; p:Buat, uji, dan perbaiki ;; io:Output: teknologi yang bermanfaat
+## 3
+meta: sem=1 | el=1 | emoji=🤝 | model=PBL | mode=read | tp=F.1.3
+title: Cabang Iman: Janji, Syukur, Lisan, dan Aib
+desc: Menganalisis cabang iman berupa menepati janji, mensyukuri nikmat, memelihara lisan, dan menutup aib orang lain serta membiasakannya.
+tt: Kisah – rahasia yang dititipkan
+mt: Rahasia yang Dititipkan
+text: Fajar berjanji mengajari Yusuf matematika setiap Selasa. Pada pekan ketiga ia diajak bermain futsal. Ia hampir pergi, lalu teringat kalimat gurunya: [[janji]] akan ditanya. Fajar datang ke rumah Yusuf, meski sambil menggerutu.¶Di sana ia mengetahui sesuatu. Ayah Yusuf baru berhenti bekerja, dan Yusuf berjualan kue sebelum subuh. “Tolong jangan cerita di kelas,” pinta Yusuf. Fajar mengangguk.¶Esoknya teman-teman mengejek Yusuf yang mengantuk. Fajar ingin membela dengan membuka ceritanya. Ia menahan [[lisan]]. Ia hanya berkata, “Dia punya tanggung jawab yang tidak kita ketahui.” Malamnya, dengan izin Yusuf, ia menghubungi wali kelas. Bantuan datang tanpa ada yang dipermalukan.¶Fajar belajar bahwa iman tidak berhenti di hati. Rasulullah saw. menyebut iman memiliki lebih dari enam puluh atau tujuh puluh [[cabang]]. Menepati janji, bersyukur, menjaga lisan, dan menutup aib adalah sebagian darinya.¶Namun, gurunya memberi satu catatan. Menutup aib tidak sama dengan menyembunyikan kejahatan. Jika seseorang disakiti atau dalam bahaya, melapor kepada orang yang dapat menolong justru sebuah [[amanah]].
+focus: Menepati janji = melaksanakan yang sudah disanggupi karena janji akan dimintai pertanggungjawaban ;; Syukur = mengakui nikmat dari Allah dengan hati, lisan, dan perbuatan ;; Menutup aib = tidak menyebarkan kekurangan orang, kecuali untuk mencegah bahaya
+fex: Datang mengajar pada hari yang dijanjikan ;; Memakai nikmat sehat untuk membantu orang tua ;; Menyampaikan kesulitan teman hanya kepada wali kelas dengan izinnya
+quiz: Perintah menepati janji terdapat dalam … || QS al-Isra’/17: 34 || QS al-Fil/105: 1 || QS an-Nasr/110: 3 || QS al-Lahab/111: 1 || Janji pasti dimintai pertanggungjawaban.
+quiz: QS Ibrahim/14: 7 menjanjikan bahwa orang yang bersyukur akan … || ditambah nikmatnya || kehilangan hartanya || terbebas dari usaha || dijauhi manusia || La’in syakartum la’azidannakum.
+quiz: Hadis tentang memelihara lisan mengajarkan untuk … || berkata baik atau diam || selalu diam || berbicara sebanyak mungkin || membalas ejekan || HR al-Bukhari dan Muslim.
+quiz: Menutup aib tidak boleh dijadikan alasan untuk … || menyembunyikan kekerasan yang membahayakan orang || menjaga nama baik teman || menasihati secara pribadi || menahan diri dari gosip || Orang yang dalam bahaya harus ditolong.
+quiz: Mensyukuri nikmat dengan perbuatan contohnya … || memakai kesehatan untuk berbuat baik || mengeluh setiap hari || memamerkan harta || membuang makanan || Nikmat dipakai sesuai kehendak Pemberinya.
+task: Tulis daftar tiga janji yang sedang kamu miliki kepada orang lain. Selesaikan satu janji pekan ini dan ceritakan perasaanmu sesudahnya.
+disc: Kamu mengetahui temanmu dipukuli di rumahnya, tetapi ia meminta kamu merahasiakannya. Apa yang seharusnya kamu lakukan dan mengapa?
+pem: Fajar memegang rahasia yang dapat menghentikan ejekan. Mengapa ia tidak mengatakannya? || Dua murid belajar bersama || sky(#e6f6ee,#ffffff) + ground(180,#c0decb) + txt(150,167,"🤝",48) + txt(235,167,"🤐",46) + person(60,197,.85,#0f766e) + person(325,197,.85,#b45309) + txt(190,40,"rahasia yang dititipkan",20,#14306e) + txt(190,82,"janji · syukur · lisan · aib",15,#b91c1c) + txt(200,217,"iman tampak pada perbuatan",12,#134e4a)
+lead: Iman tumbuh seperti pohon. Akarnya keyakinan, cabangnya kebiasaan baik setiap hari.
+sec: Menepati janji || Berjanjilah sesuai kemampuan, catat, dan beri kabar jika ada halangan. Ingkar janji termasuk tanda kemunafikan dalam hadis riwayat al-Bukhari dan Muslim. || وَأَوْفُوا بِالْعَهْدِ
+sec: Mensyukuri nikmat || Hati mengakui, lisan memuji Allah, dan anggota badan memakai nikmat untuk kebaikan. || لَئِنْ شَكَرْتُمْ لَأَزِيدَنَّكُمْ
+sec: Memelihara lisan || Lisan masa kini termasuk jari yang mengetik. Timbang benar, baik, dan perlunya sebelum berbicara. || Berkata baik atau diam
+sec: Menutup aib orang lain || Siapa menutup aib seorang muslim, Allah menutup aibnya di dunia dan akhirat (HR Muslim). Nasihat diberikan secara pribadi. || Menegur di kamar, bukan di lapangan
+sec: Batas menutup aib || Kekerasan, pelecehan, dan ancaman harus dilaporkan kepada orang tua, guru, atau pihak berwenang agar korban selamat. || Melapor untuk menolong bukan gibah
+lkpd: Pohon Iman Kelas || 80 menit || Bahas empat kasus sehari-hari. Tentukan cabang iman yang diuji, sikap yang tepat, dan alasannya berdasarkan ayat atau hadis. Tempel hasilnya pada pohon iman kelas. ;; Tabel pengamatan: || Analisis kasus || Kasus;Cabang iman;Sikap yang tepat;Dalil / Lupa jadwal piket;…;…;… / Teman bercerita rahasia;…;…;… / Mendapat hadiah lomba;…;…;… / Diejek di grup;…;…;…
+proj: Tantangan 21 Hari || Individu dan kelompok (4 orang) || Kebiasaan iman apa yang paling sulit kita jaga dan bagaimana saling menguatkan? || Catatan 21 hari dan cerita perubahan setiap anggota. || Pilih satu cabang iman. ;; Tentukan tindakan kecil setiap hari. ;; Catat keberhasilan dengan jujur. ;; Saling mengingatkan setiap pekan. ;; Ceritakan perubahannya. || “Kecil, tetapi setiap hari.”
+game: Kabur dari Ingkar Janji || 🤝 || escape || Pecahkan kasus janji, syukur, lisan, dan aib untuk membuka pintu amanah. || Ayat dan hadis ;; Kasus sehari-hari ;; Batas dan tanggung jawab
+g1: Janji dalam bahasa ayat QS al-Isra’/17: 34 disebut … || al-‘ahd || al-kitab || al-mal
+g1: Syukur dilakukan dengan hati, lisan, dan … || perbuatan || hafalan || pakaian
+g1: Orang beriman berkata baik atau … || diam || berteriak || menyindir
+g1: Tiga tanda munafik: dusta, ingkar janji, dan … || khianat || miskin || sakit
+g1: Iman memiliki lebih dari enam puluh atau … cabang menurut hadis. || tujuh puluh || sepuluh || seribu
+g2: Tidak bisa datang sesuai janji. Sikap yang baik adalah … || memberi kabar dan mengganti waktu || diam saja || menyalahkan orang lain
+g2: Mendapat nilai tinggi, lalu mengajari teman termasuk … || syukur || riya’ || israf
+g2: Menyebarkan foto memalukan teman melanggar … || memelihara lisan dan menutup aib || menepati janji saja || bersyukur
+g2: Menasihati teman paling baik dilakukan … || secara pribadi || di grup kelas || lewat sindiran
+g2: Janji yang isinya berbuat dosa … || tidak boleh dilaksanakan || wajib dilaksanakan || harus diumumkan
+g3: Teman mengaku diancam orang dewasa. Kamu sebaiknya … || memberi tahu guru atau orang tua yang dipercaya || berjanji diam selamanya || mengunggah ceritanya
+g3: Melapor untuk menyelamatkan korban … || bukan gibah || termasuk ingkar janji || termasuk sombong
+g3: Berjanji sebaiknya sesuai … || kemampuan || keinginan orang banyak || suasana hati
+g3: Mengeluh terus-menerus bertentangan dengan … || syukur || malu || sabar menunggu
+g3: Membantu tanpa mempermalukan penerima termasuk menjaga … || kehormatan orang || keuntungan sendiri || rahasia dagang
+info: Empat Cabang Iman || 📝:Janji:sanggup lalu lakukan ;; 🌻:Syukur:hati, lisan, perbuatan ;; 🗣️:Lisan:baik atau diam ;; 🧥:Aib:tutup, kecuali ada bahaya || Iman yang terlihat dalam kebiasaan
+flow: Menghadapi Rahasia Teman || io:Input: rahasia yang dititipkan ;; d:Apakah tidak ada orang yang terancam bahaya?|Laporkan kepada orang dewasa yang dapat menolong ;; p:Jaga rahasianya dan jangan menjadikannya bahan bicara ;; p:Tawarkan bantuan secara pribadi ;; p:Doakan dan dampingi ;; io:Output: teman tertolong dan kehormatannya terjaga
+## 4
+meta: sem=1 | el=2 | emoji=🚫 | model=PBL | mode=read | tp=F.2.1
+title: Menjauhi Penyakit Sosial
+desc: Menganalisis bahaya perkelahian antarpelajar, minuman keras, narkoba, dan judi menurut Islam serta cara menghindarinya.
+tt: Kasus – saldo yang tidak pernah kembali
+mt: Saldo yang Tidak Pernah Kembali
+text: Ilham menang Rp50.000 dari permainan taruhan di ponselnya. Mudah sekali, pikirnya. Dua bulan kemudian uang sekolahnya, tabungan adiknya, dan ponsel ayahnya ikut hilang. Totalnya Rp3.400.000.¶Ia malu dan mulai mudah marah. Suatu sore teman lamanya mengajak minum supaya lupa. Lalu pecah pertengkaran dengan anak sekolah lain. Satu [[penyakit sosial]] memanggil penyakit berikutnya.¶Al-Qur’an sudah memetakan rantai ini. QS al-Ma’idah/5: 90–91 menyebut khamar dan [[judi]] sebagai perbuatan keji yang termasuk perbuatan setan. Alasannya jelas: keduanya menimbulkan permusuhan dan kebencian, serta menghalangi orang dari mengingat Allah dan salat. Perintahnya pun tegas: jauhilah.¶Yang disebut khamar bukan hanya minuman tertentu. Rasulullah saw. menjelaskan bahwa setiap yang [[memabukkan]] adalah khamar dan setiap khamar haram (HR Muslim). Karena itu narkoba juga dilarang.¶Ilham akhirnya bercerita kepada ibunya. Tidak ada ceramah panjang malam itu, hanya pelukan dan rencana: menghapus aplikasi, menyerahkan pengelolaan uang, menemui guru BK, dan kembali ke tim futsal. Pintu [[tobat]] terbuka, dan ia tidak harus melewatinya sendirian.
+focus: Penyakit sosial = perilaku yang merusak diri, keluarga, dan ketenteraman masyarakat ;; Khamar = setiap yang memabukkan atau merusak akal ;; Judi = permainan taruhan yang mengambil harta orang tanpa hak
+fex: Tawuran, mabuk, narkoba, dan taruhan daring ;; Setiap yang memabukkan adalah khamar (HR Muslim) ;; Kehilangan Rp3.400.000 dalam dua bulan karena taruhan
+quiz: Larangan khamar dan judi terdapat dalam … || QS al-Ma’idah/5: 90–91 || QS al-Ikhlas/112: 1–4 || QS al-Qadr/97: 1–5 || QS al-‘Asr/103: 1–3 || Keduanya disebut perbuatan keji.
+quiz: Narkoba dihukumi haram karena … || memabukkan dan merusak akal seperti khamar || harganya mahal || dibuat di pabrik || tidak disebut namanya || Kesamaan sebabnya membuat hukumnya sama.
+quiz: Dua akibat khamar dan judi menurut ayat adalah … || permusuhan dan lalai mengingat Allah || kemakmuran dan persaudaraan || kesehatan dan kekayaan || ketenangan dan ilmu || Disebut dalam ayat 91.
+quiz: Ajakan tawuran sebaiknya dijawab dengan … || menolak, menjauh, dan memberi tahu guru || ikut agar tidak dianggap penakut || membawa senjata || merekam lalu menyebarkan || Keselamatan didahulukan.
+quiz: Orang yang terjerat judi atau narkoba memerlukan … || pertolongan keluarga, guru, dan tenaga ahli || ejekan agar jera || uang taruhan baru || dijauhi selamanya || Tobat dibantu dengan lingkungan yang baik.
+task: Tulis tiga ajakan buruk yang mungkin kamu terima dan kalimat penolakan yang sopan tetapi tegas untuk masing-masing. Latih dengan temanmu.
+disc: Sebagian orang berkata, “Aku hanya merusak diriku sendiri.” Benarkah penyakit sosial hanya merugikan pelakunya?
+pem: Ilham menang sekali, lalu kehilangan jutaan rupiah. Mengapa permainan itu tidak pernah benar-benar menguntungkan pemainnya? || Murid menolak ajakan taruhan di ponsel || sky(#fdeceb,#ffffff) + ground(180,#e9c6c2) + txt(90,167,"📱",48) + txt(195,167,"🚫",48) + person(325,197,.85,#b91c1c) + txt(190,40,"satu memanggil yang lain",20,#14306e) + txt(150,82,"menang 50 ribu, hilang 3,4 juta",13,#b91c1c) + txt(200,217,"tolak · jauhi · minta tolong",12,#7f1d1d)
+lead: Islam melarang penyakit sosial bukan untuk mengekang, melainkan untuk menjaga akal, harta, jiwa, dan persaudaraan.
+sec: Perkelahian antarpelajar || Orang beriman bersaudara (QS al-Hujurat/49: 10). Kemarahan diselesaikan dengan perantara, bukan pukulan. || Orang kuat adalah yang menahan marah (HR al-Bukhari dan Muslim)
+sec: Khamar dan narkoba || Merusak akal, tubuh, dan masa depan. Sedikit atau banyak hukumnya sama. || Setiap yang memabukkan adalah khamar
+sec: Judi dan taruhan daring || Dirancang agar bandar untung. Pemain dibuat menang kecil lebih dahulu supaya terus memasang. || فَاجْتَنِبُوهُ لَعَلَّكُمْ تُفْلِحُونَ
+sec: Mencegah dari diri sendiri || Pilih teman, isi waktu, jaga salat, batasi ponsel, dan berani berkata tidak. || “Maaf, aku tidak ikut. Aku pulang dulu.”
+sec: Menolong yang sudah terjerat || Dengarkan tanpa menghina, ajak bercerita kepada orang dewasa, dan dampingi pengobatannya. || Guru BK, keluarga, dan layanan rehabilitasi
+lkpd: Peta Rantai Masalah || 80 menit || Pilih satu penyakit sosial. Gambarkan sebab, akibat bagi diri dan orang lain, larangannya, serta tiga titik tempat rantainya dapat diputus. ;; Tabel pengamatan: || Rantai penyakit sosial || Tahap;Yang terjadi;Siapa yang dirugikan;Cara memutusnya / Awal;…;…;… / Kebiasaan;…;…;… / Akibat;…;…;… / Pemulihan;…;…;…
+proj: Kampanye Berani Menolak || Kelompok (4–5 orang) || Bagaimana mengajak teman sebaya menjauhi penyakit sosial tanpa menghakimi? || Poster, drama tiga menit, atau siniar pendek dengan data dan dalil. || Pilih satu masalah di sekitar sekolah. ;; Kumpulkan data dari sumber terpercaya. ;; Susun pesan yang hangat. ;; Tampilkan di kelas lain. ;; Catat tanggapan penonton. || “Berani menolak, siap menolong.”
+game: Roket Berani Menolak || 🚫 || rocket || Luncurkan roket dengan memahami larangan, akibat, dan cara menolak. || Dalil dan hukum ;; Sebab dan akibat ;; Menolak dan menolong
+g1: Khamar dan judi dalam QS al-Ma’idah disebut … || rijs, perbuatan keji || sunah || mubah
+g1: Setiap yang memabukkan hukumnya … || haram || makruh || mubah
+g1: Orang beriman itu … || bersaudara || bersaing || berjauhan
+g1: Menurut hadis, orang kuat adalah yang … || menahan marah || menang berkelahi || bersuara keras
+g1: Perintah dalam ayat tentang khamar dan judi adalah … || jauhilah || kurangilah || sembunyikanlah
+g2: Pemain kehilangan Rp100.000 setiap hari selama 20 hari. Totalnya … || Rp2.000.000 || Rp200.000 || Rp20.000
+g2: Pemain dibuat menang di awal supaya … || terus memasang taruhan || berhenti || menabung
+g2: Akibat judi dalam keluarga adalah … || pertengkaran dan utang || harta bertambah || waktu bersama
+g2: Narkoba terutama merusak … || akal dan tubuh || pakaian || rumah tetangga
+g2: Tawuran merugikan … || pelaku, keluarga, sekolah, dan warga || pelaku saja || tidak ada
+g3: Diajak minum minuman keras. Jawaban yang baik … || “Tidak, terima kasih. Aku pulang.” || “Sedikit saja.” || “Besok ya.”
+g3: Teman mengaku kecanduan judi. Kamu sebaiknya … || mengajaknya bercerita kepada orang dewasa || meminjaminya uang taruhan || menyebarkan ceritanya
+g3: Melihat rencana tawuran di grup, segera … || memberi tahu guru atau orang tua || diam || ikut berkumpul
+g3: Kegiatan pengganti yang baik adalah … || olahraga dan organisasi || begadang || berkeliling tanpa tujuan
+g3: Orang yang bertobat harus … || diterima dan didukung || diungkit kesalahannya || dijauhi
+info: Memutus Rantai || 🧠:Akal:dijaga dari yang memabukkan ;; 💸:Harta:dijaga dari judi ;; 🤝:Saudara:dijaga dari pertikaian ;; 🚪:Tobat:selalu terbuka || Jauhi sejak langkah pertama
+flow: Menghadapi Ajakan Buruk || io:Input: ajakan yang meragukan ;; p:Kenali apakah merusak akal, harta, atau jiwa ;; p:Katakan tidak dengan tegas dan sopan ;; d:Apakah ajakannya berhenti?|Menjauh dan minta bantuan orang dewasa ;; p:Isi waktu dengan kegiatan baik ;; io:Output: diri dan teman terjaga
+## 5
+meta: sem=1 | el=2 | emoji=🕌 | model=PjBL | mode=read | tp=F.2.2
+title: Khotbah, Tablig, dan Dakwah
+desc: Menganalisis ketentuan khotbah, tablig, dan dakwah serta mempraktikkannya dengan bahasa yang santun dan menyejukkan.
+tt: Kisah – tujuh menit di mimbar
+mt: Tujuh Menit di Mimbar
+text: Khatib berhalangan. Takmir musala menunjuk Hamdan, murid kelas XI, untuk menggantikannya. Ia sudah berlatih, tetapi lututnya gemetar. Pesannya hanya satu: menjaga pantai dari sampah.¶Hamdan ingat bahwa [[khotbah]] Jumat bukan pidato biasa. Ia dilakukan sebelum salat, dua bagian yang dipisah duduk sebentar, dan memiliki rukun. Dalam mazhab Syafi‘i rukunnya lima: memuji Allah, berselawat, berwasiat takwa, membaca ayat Al-Qur’an, dan mendoakan orang beriman pada khotbah kedua.¶Setelah salat, temannya Aisyah menyampaikan pesan yang sama kepada anak-anak di taman pengajian. Itu [[tablig]], menyampaikan ajaran Islam. Lalu mereka mengajak warga memungut sampah setiap Sabtu. Itu [[dakwah]], mengajak kepada kebaikan dengan kata dan teladan.¶QS an-Nahl/16: 125 memberi tiga cara: dengan [[hikmah]], nasihat yang baik, dan berdialog dengan cara yang lebih baik. Tidak ada satu pun yang menyuruh memaki.¶Pekan pertama hanya enam orang yang datang memungut sampah. Pekan kelima empat puluh. Hamdan tersadar, khotbahnya hanya tujuh menit, tetapi teladannya berjalan berminggu-minggu.
+focus: Khotbah = penyampaian nasihat dengan syarat dan rukun tertentu, misalnya pada salat Jumat ;; Tablig = menyampaikan ajaran Islam kepada orang lain ;; Dakwah = mengajak kepada kebaikan dengan ucapan, tulisan, dan teladan
+fex: Dua khotbah sebelum salat Jumat yang dipisah duduk ;; Aisyah bercerita kepada anak-anak pengajian ;; Mengajak warga membersihkan pantai setiap Sabtu
+quiz: Tiga cara berdakwah dalam QS an-Nahl/16: 125 adalah hikmah, nasihat yang baik, dan … || dialog dengan cara yang lebih baik || paksaan || ejekan || ancaman || Jadilhum billati hiya ahsan.
+quiz: Khotbah Jumat dilaksanakan … || sebelum salat Jumat || sesudah salat Jumat || pada malam Jumat || kapan saja || Khotbah Idulfitri justru sesudah salat.
+quiz: Rukun khotbah Jumat menurut mazhab Syafi‘i berjumlah … || lima || dua || tujuh || tiga belas || Hamdalah, selawat, wasiat takwa, ayat, dan doa.
+quiz: Hadis “sampaikan dariku walau satu ayat” menjadi dasar kegiatan … || tablig || zakat || waris || haji || HR al-Bukhari.
+quiz: Dakwah yang paling kuat pengaruhnya biasanya melalui … || teladan || kemarahan || perdebatan || pakaian mahal || Orang melihat perbuatan.
+task: Tulis naskah khotbah atau tausiah tiga menit tentang satu masalah nyata di sekolahmu. Pastikan ada satu ayat, satu contoh, dan satu ajakan yang dapat dilakukan.
+disc: Seorang penceramah lucu dan ramai ditonton, tetapi sering menghina kelompok lain. Apakah itu dakwah yang baik? Jelaskan dengan ayat.
+pem: Khotbahnya hanya tujuh menit. Mengapa lima pekan kemudian empat puluh orang masih bergerak karenanya? || Murid berlatih menyampaikan khotbah || sky(#e8f5f1,#ffffff) + ground(180,#c3ded3) + txt(90,167,"🕌",50) + txt(195,167,"📜",46) + person(325,197,.85,#0f766e) + txt(190,40,"sampaikan walau satu ayat",20,#14306e) + txt(150,82,"6 orang → 40 orang",15,#b91c1c) + txt(200,217,"hikmah · nasihat · dialog · teladan",12,#134e4a)
+lead: Menyampaikan kebaikan adalah tugas bersama. Yang membedakan hanyalah tempat, syarat, dan caranya.
+sec: Ketentuan khotbah Jumat || Khatib laki-laki, suci, menutup aurat, berdiri jika mampu, waktunya sudah masuk zuhur, dan duduk di antara dua khotbah. Rinciannya dapat berbeda antarmazhab. || Khotbah singkat, salat khusyuk
+sec: Rukun khotbah || Mazhab Syafi‘i menyebut hamdalah, selawat, wasiat takwa, ayat Al-Qur’an, dan doa untuk kaum beriman. || Dimulai dengan alhamdulillah
+sec: Tablig || Siapa pun boleh menyampaikan ilmu yang benar-benar ia ketahui, laki-laki maupun perempuan. Sebutkan sumbernya. || Cerita nabi untuk anak-anak
+sec: Dakwah || Mengajak dengan ucapan, tulisan, karya, dan perbuatan. Kenali keadaan orang yang diajak. || ادْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِالْحِكْمَةِ
+sec: Menyusun naskah || Satu pesan, satu ayat, satu contoh, satu ajakan. Latih suara, jeda, dan pandangan. || Pesan: bawa pulang sampahmu
+lkpd: Dari Naskah ke Mimbar || 2 × 80 menit || Susun naskah khotbah atau tausiah lima menit. Periksa kelengkapan rukun atau isinya, latihan berpasangan, lalu tampil. Teman menilai dengan sopan. ;; Tabel pengamatan: || Penilaian penampilan || Aspek;Nilai (1–4);Catatan / Kelengkapan rukun atau isi;…;… / Kebenaran ayat dan hadis;…;… / Bahasa yang santun;…;… / Suara dan jeda;…;… / Ajakan yang jelas;…;…
+proj: Dakwah Kebaikan Sepekan || Kelompok (4–5 orang) || Bagaimana mengajak orang berbuat baik tanpa menyinggung siapa pun? || Satu gerakan kebaikan sepekan, video pendek, dan catatan hasilnya. || Tentukan satu kebaikan yang diperlukan. ;; Siapkan ayat dan pesan singkat. ;; Beri contoh lebih dahulu. ;; Ajak orang lain ikut. ;; Hitung peserta dan evaluasi caranya. || “Contohkan, lalu ajak.”
+game: Duel Dai Muda || 🕌 || duel || Adu cepat memahami rukun khotbah, tablig, dan cara berdakwah. || Khotbah ;; Tablig dan dakwah ;; Menyusun pesan
+g1: Orang yang menyampaikan khotbah disebut … || khatib || muazin || makmum
+g1: Di antara dua khotbah, khatib … || duduk sebentar || pulang || makan
+g1: Khotbah Idulfitri dilaksanakan … || sesudah salat || sebelum salat || malam hari
+g1: Wasiat yang menjadi rukun khotbah adalah wasiat … || takwa || harta || jabatan
+g1: Saat khotbah Jumat, jamaah sebaiknya … || diam dan mendengarkan || bermain ponsel || mengobrol
+g2: Menyampaikan ajaran Islam kepada orang lain disebut … || tablig || tajwid || tayamum
+g2: Hikmah dalam berdakwah berarti … || bijaksana sesuai keadaan || keras || rahasia
+g2: Mau‘izhah hasanah berarti … || nasihat yang baik || hukuman || perdebatan
+g2: Berdialog dengan orang yang berbeda dilakukan dengan … || cara yang lebih baik || ejekan || paksaan
+g2: Dakwah boleh dilakukan … || laki-laki dan perempuan || khatib saja || orang tua saja
+g3: Naskah yang baik memiliki … pesan utama. || satu || sepuluh || tanpa
+g3: Mengutip hadis harus disertai … || sumbernya || musik || tepuk tangan
+g3: Peserta naik dari 6 menjadi 40. Tambahannya … || 34 || 46 || 40
+g3: Pesan “bawa pulang sampahmu” baik karena … || jelas dan dapat dilakukan || panjang || menyindir
+g3: Isi tausiah yang belum pasti kebenarannya … || diperiksa dahulu || disampaikan saja || ditambah-tambahi
+info: Tiga Jalan Menyampaikan || 🕌:Khotbah:ada syarat dan rukunnya ;; 📣:Tablig:sampaikan walau satu ayat ;; 🌱:Dakwah:ajak dengan teladan ;; 💬:Cara:hikmah dan santun || Contoh lebih nyaring daripada kata
+flow: Menyiapkan Khotbah atau Tausiah || io:Input: masalah nyata di sekitar jamaah ;; p:Pilih satu pesan dan satu ayat ;; p:Susun pembuka, isi, contoh, dan ajakan ;; d:Apakah sumbernya benar dan bahasanya santun?|Perbaiki dan tanyakan kepada guru ;; p:Berlatih dengan pengatur waktu ;; io:Output: pesan yang sampai dan diamalkan
+## 6
+meta: sem=1 | el=3 | emoji=📚 | model=PjBL | mode=project | tp=F.3.1
+title: Proyek Pameran Ulama Dunia
+desc: Menganalisis peran tokoh ulama dalam perkembangan peradaban Islam di dunia dan menyajikan keteladanannya dalam pameran.
+tt: Proyek – anak yatim dari Bukhara
+mt: Anak Yatim dari Bukhara
+text: Pengunjung pameran berhenti di stan pertama. Di sana ada peta panjang dari Bukhara ke Mekah, Madinah, Basrah, Kufah, Baghdad, Syam, dan Mesir. “Siapa yang berjalan sejauh ini?” tanya mereka.¶Salma menjawab, “Muhammad bin Ismail, seorang anak yatim. Ia dikenal sebagai Imam [[al-Bukhari]]. Ia menempuh perjalanan bertahun-tahun untuk memeriksa hadis satu per satu.” Sebelum menerima sebuah riwayat, ia meneliti kejujuran dan pertemuan para perawinya.¶Stan kedua memamerkan Imam asy-Syafi‘i yang menyusun kaidah usul fikih. Stan ketiga menampilkan [[al-Ghazali]] yang mendamaikan ilmu lahir dan kebersihan hati. Stan keempat [[Ibnu Sina]], penulis al-Qanun fi ath-Thibb yang dipakai sekolah kedokteran selama berabad-abad.¶Stan kelima paling ramai. Fatimah al-Fihri memakai warisannya untuk mendirikan masjid al-Qarawiyyin di Fes pada tahun 859. Tempat itu tumbuh menjadi pusat ilmu yang masih hidup sampai sekarang.¶Tidak ada foto mereka di pameran. Yang ditampilkan adalah kebiasaan: tekun, jujur, berani bertanya, dan berbagi. Pengunjung pulang membawa satu kartu berisi pertanyaan: [[kebiasaan]] siapa yang akan kamu tiru pekan ini?
+focus: Ulama = orang berilmu yang mengamalkan dan membimbing masyarakat ;; Rihlah ilmiah = perjalanan jauh untuk mencari dan memeriksa ilmu ;; Peradaban Islam = kemajuan ilmu, seni, dan kehidupan yang tumbuh dari nilai Islam
+fex: Imam al-Bukhari, asy-Syafi‘i, al-Ghazali, Ibnu Sina, dan Fatimah al-Fihri ;; Perjalanan al-Bukhari ke Hijaz, Irak, Syam, dan Mesir ;; Masjid al-Qarawiyyin di Fes berdiri tahun 859
+quiz: Ulama yang terkenal karena ketelitiannya menyeleksi hadis adalah … || Imam al-Bukhari || Ibnu Batutah || Salahuddin al-Ayyubi || Tariq bin Ziyad || Ia menyusun kitab Shahih al-Bukhari.
+quiz: Al-Qanun fi ath-Thibb, buku kedokteran yang dipakai berabad-abad, ditulis oleh … || Ibnu Sina || al-Ghazali || asy-Syafi‘i || al-Bukhari || Ibnu Sina hidup pada 980–1037.
+quiz: Fatimah al-Fihri dikenal karena … || mendirikan al-Qarawiyyin di Fes || menulis kitab hadis || memimpin perang || menemukan aljabar || Ia mewakafkan warisannya pada tahun 859.
+quiz: Imam asy-Syafi‘i berjasa menyusun … || kaidah usul fikih || peta dunia || ilmu optik || angka nol || Kitabnya ar-Risalah.
+quiz: Teladan rihlah ilmiah yang dapat ditiru murid sekarang adalah … || bersungguh-sungguh mencari sumber yang benar || menyalin tugas teman || percaya satu unggahan || berhenti bertanya || Ilmu diperiksa ke sumbernya.
+task: Pilih satu ulama yang belum kamu kenal. Tulis kartu berisi asal, masa hidup, karya, kesulitan yang ia hadapi, dan satu kebiasaan yang akan kamu tiru.
+disc: Sebagian ulama berbeda pendapat, bahkan saling mengkritik dalam buku. Mengapa perbedaan itu justru memajukan ilmu?
+pem: Tanpa kendaraan bermesin, seorang anak yatim menjelajahi puluhan kota demi memeriksa satu kalimat. Apa yang ia cari? || Dua murid menjaga stan pameran || sky(#f6efdf,#ffffff) + ground(180,#dcc9a0) + txt(150,167,"📚",48) + txt(235,167,"🐪",48) + person(60,197,.85,#0f766e) + person(325,197,.85,#9a3412) + txt(190,40,"sejauh apa kamu mencari ilmu?",19,#14306e) + txt(190,82,"Bukhara → Mekah → Mesir",15,#b91c1c) + txt(200,217,"tekun · jujur · berani · berbagi",12,#78350f)
+lead: Proyek penutup semester ini menghidupkan kembali kebiasaan para ulama, bukan sekadar menghafal namanya.
+sec: Ulama hadis dan fikih || Imam al-Bukhari (810–870) meneliti hadis. Imam asy-Syafi‘i (767–820) menyusun kaidah penetapan hukum. || Shahih al-Bukhari dan ar-Risalah
+sec: Ulama akhlak dan pemikiran || Al-Ghazali (1058–1111) menulis Ihya’ ‘Ulum ad-Din. Ibnu Rusyd (1126–1198) menulis fikih dan filsafat. || Berbeda pendapat dengan alasan tertulis
+sec: Ulama ilmu alam || Al-Khawarizmi mengembangkan aljabar, Ibnu Sina kedokteran, dan Ibnu al-Haitsam ilmu cahaya. || Kata algoritma berasal dari nama al-Khawarizmi
+sec: Perempuan dalam peradaban || Fatimah al-Fihri mendirikan al-Qarawiyyin. Banyak perempuan juga menjadi guru hadis. || Warisan menjadi pusat ilmu
+sec: Menyusun pameran || Setiap stan memuat peta, garis waktu, karya, tantangan, teladan, dan sumber bacaan. || يَرْفَعِ اللَّهُ الَّذِينَ آمَنُوا مِنْكُمْ وَالَّذِينَ أُوتُوا الْعِلْمَ دَرَجَاتٍ
+lkpd: Merancang Stan Ulama || 2 × 80 menit || Kumpulkan informasi satu ulama dari paling sedikit dua sumber terpercaya. Bandingkan datanya, tandai yang berbeda, lalu rancang isi stan. ;; Tabel pengamatan: || Data tokoh || Bagian;Sumber 1;Sumber 2;Kesimpulan kelompok / Asal dan masa hidup;…;…;… / Karya utama;…;…;… / Tantangan;…;…;… / Sumbangan bagi peradaban;…;…;… / Teladan;…;…;…
+proj: Pameran Jejak Ulama || Kelompok (4–5 orang) || Kebiasaan ulama mana yang paling dibutuhkan pelajar masa kini? || Stan pameran dengan peta, garis waktu, permainan singkat, dan kartu teladan. || Pilih tokoh dan bagi tugas. ;; Kumpulkan dan bandingkan sumber. ;; Buat peta, garis waktu, dan kartu teladan. ;; Latihan memandu pengunjung. ;; Buka pameran dan kumpulkan kesan. || “Kenali jejaknya, tiru kebiasaannya.”
+game: Kabur dari Ruang Naskah || 📚 || escape || Cocokkan tokoh, karya, dan teladan untuk membuka pintu perpustakaan. || Tokoh dan karya ;; Tempat dan masa ;; Teladan
+g1: Penulis Ihya’ ‘Ulum ad-Din adalah … || al-Ghazali || Ibnu Sina || al-Khawarizmi
+g1: Ahli yang mengembangkan aljabar adalah … || al-Khawarizmi || al-Bukhari || asy-Syafi‘i
+g1: Ahli ilmu cahaya yang terkenal adalah … || Ibnu al-Haitsam || Ibnu Rusyd || al-Ghazali
+g1: Kitab ar-Risalah disusun oleh … || asy-Syafi‘i || al-Bukhari || Fatimah al-Fihri
+g1: Penulis al-Qanun fi ath-Thibb adalah … || Ibnu Sina || Ibnu al-Haitsam || al-Khawarizmi
+g2: Al-Qarawiyyin terletak di kota … || Fes || Kairo || Istanbul
+g2: Al-Qarawiyyin berdiri tahun … || 859 || 1259 || 622
+g2: Imam al-Bukhari berasal dari … || Bukhara || Basrah || Cordoba
+g2: Al-Ghazali hidup pada 1058–1111. Usianya sekitar … tahun. || 53 || 111 || 35
+g2: Perjalanan mencari ilmu disebut … || rihlah ilmiah || hijrah || umrah
+g3: Memeriksa kejujuran penyampai hadis mengajarkan sikap … || teliti || tergesa-gesa || berprasangka
+g3: Berbeda pendapat dengan alasan tertulis menunjukkan … || adab ilmiah || permusuhan || kesombongan
+g3: Mewakafkan warisan untuk ilmu menunjukkan … || kedermawanan || keborosan || ketakutan
+g3: Data dua sumber berbeda. Sikap yang tepat adalah … || memeriksa sumber lain || memilih yang disukai || mengarang
+g3: Yang paling penting ditiru dari ulama adalah … || kebiasaan dan akhlaknya || pakaiannya || logatnya
+info: Teladan Ulama Dunia || 🧭:Rihlah:mencari ilmu sampai jauh ;; 🔎:Teliti:memeriksa setiap sumber ;; ✍️:Karya:menulis untuk umat ;; 🎁:Berbagi:mewakafkan ilmu dan harta || Nama dikenang, kebiasaan ditiru
+flow: Menyiapkan Stan Pameran || io:Input: nama tokoh ulama ;; p:Cari data dari dua sumber terpercaya ;; d:Apakah datanya cocok?|Bandingkan dengan sumber ketiga ;; p:Susun peta, garis waktu, dan teladan ;; p:Berlatih memandu pengunjung ;; io:Output: stan yang menginspirasi

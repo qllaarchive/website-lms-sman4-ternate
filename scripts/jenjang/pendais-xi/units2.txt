@@ -1,0 +1,258 @@
+## 7
+meta: sem=2 | el=1 | emoji=🩸 | model=PBL | mode=read | tp=F.1.4
+title: Memelihara Kehidupan Manusia
+desc: Menganalisis QS al-Ma’idah/5: 32 dan hadis tentang memelihara kehidupan manusia serta menerapkannya dalam tindakan menolong.
+tt: Kisah – satu kantong darah
+mt: Satu Kantong Darah
+text: Pukul sembilan malam, grup warga menerima pesan: seorang ibu yang baru melahirkan membutuhkan darah. Golongannya jarang. Pak Darwis, guru yang baru genap mendonor empat bulan lalu, langsung berangkat.¶Ia tidak mengenal ibu itu. Suku mereka berbeda, agama mereka juga berbeda. Petugas mengambil sekitar 350 mililiter darah. Tidak sampai dua jam kemudian, ibu dan bayinya selamat.¶Keesokan harinya murid-murid membahas QS al-Ma’idah/5: 32. Allah menjelaskan bahwa siapa membunuh seorang manusia tanpa hak, seakan-akan ia membunuh semua manusia. Sebaliknya, siapa [[memelihara kehidupan]] seorang manusia, seakan-akan ia memelihara kehidupan semua manusia.¶Ayat itu memakai kata manusia, bukan hanya muslim. Menjaga jiwa termasuk tujuan utama syariat yang disebut [[hifz an-nafs]]. Karena itu menolong korban kecelakaan, memakai helm, dan berhenti ketika mengantuk bernilai ibadah.¶Pak Darwis hanya berkata pendek, “Darah kita sama merahnya.” Pekan berikutnya dua puluh guru dan orang tua mendaftar menjadi [[pendonor]]. Murid yang belum cukup umur membantu sebagai penyebar kabar dan penjaga antrean.
+focus: Hifz an-nafs = menjaga jiwa manusia, salah satu tujuan utama syariat ;; Memelihara kehidupan = mencegah kematian dan penderitaan serta menolong orang yang dalam bahaya ;; Ukhuwah insaniyah = persaudaraan sesama manusia
+fex: Mendonorkan darah, memakai helm, dan memanggil ambulans ;; Siapa memelihara satu kehidupan seakan memelihara semua manusia ;; Menolong tetangga yang berbeda agama ketika sakit
+quiz: Menurut QS al-Ma’idah/5: 32, memelihara kehidupan satu manusia seakan-akan … || memelihara kehidupan semua manusia || membayar zakat || membangun rumah || menunaikan haji || Nilainya sangat besar di sisi Allah.
+quiz: Menjaga jiwa dalam tujuan syariat disebut … || hifz an-nafs || hifz al-mal || hifz ad-din || hifz al-‘aql || An-nafs berarti jiwa.
+quiz: Ayat itu memakai kata manusia, artinya yang harus dijaga adalah … || jiwa setiap orang tanpa membedakan suku dan agama || kerabat saja || teman saja || orang kaya saja || Semua jiwa terhormat.
+quiz: Dua puluh orang mendonor masing-masing 350 ml. Jumlahnya adalah … || 7.000 ml || 370 ml || 700 ml || 17,5 ml || 20 × 350.
+quiz: Melihat korban kecelakaan, tindakan pertama yang tepat adalah … || memastikan tempat aman dan memanggil bantuan || merekam untuk diunggah || mengangkatnya sembarangan || pergi diam-diam || Penolong tidak boleh menambah korban.
+task: Pelajari nomor darurat di daerahmu dan letak puskesmas terdekat. Tempelkan di rumah, lalu ajari satu anggota keluarga cara memanggil bantuan.
+disc: Seorang pengendara merasa berhak tidak memakai helm karena “ini kepalaku sendiri”. Bagaimana menanggapinya dengan QS al-Ma’idah/5: 32?
+pem: Pak Darwis tidak mengenal ibu itu sama sekali. Mengapa pertolongannya dinilai seakan menolong semua manusia? || Petugas dan pendonor darah || sky(#fdeaea,#ffffff) + ground(180,#eac5c5) + txt(90,167,"🩸",48) + txt(195,167,"🚑",50) + person(325,197,.85,#0f766e) + txt(190,40,"satu jiwa = semua manusia",19,#14306e) + txt(150,82,"QS al-Ma’idah/5: 32",15,#b91c1c) + txt(200,217,"cegah · tolong · jaga · doakan",12,#7f1d1d)
+lead: Menyelamatkan satu orang tidak pernah menjadi perkara kecil. Al-Qur’an menimbangnya seperti menyelamatkan seluruh manusia.
+sec: Kandungan QS al-Ma’idah/5: 32 || Membunuh tanpa hak adalah dosa yang sangat besar. Memelihara kehidupan adalah kebaikan yang sangat besar. || وَمَنْ أَحْيَاهَا فَكَأَنَّمَا أَحْيَا النَّاسَ جَمِيعًا
+sec: Hadis tentang kehormatan jiwa || Dalam khotbah haji wadak Rasulullah saw. menegaskan bahwa darah, harta, dan kehormatan sesama wajib dihormati (HR al-Bukhari dan Muslim). || Tidak menyakiti dengan tangan maupun kata
+sec: Tidak membahayakan || Kaidah hadis menyebutkan tidak boleh ada bahaya dan tidak boleh saling membahayakan (HR Ibnu Majah). || لَا ضَرَرَ وَلَا ضِرَارَ
+sec: Menolong dengan ilmu || Pastikan aman, panggil bantuan, lakukan pertolongan yang dikuasai, dan jangan memindahkan korban sembarangan. || Belajar pertolongan pertama di PMR
+sec: Mencegah lebih dahulu || Helm, pelampung, rambu, kebersihan, dan istirahat adalah cara menjaga jiwa sehari-hari. || Memeriksa cuaca sebelum melaut
+lkpd: Peta Bahaya dan Pertolongan || 80 menit || Amati jalan, tangga, kantin, dan lapangan sekolah. Catat bahaya yang mungkin mencelakakan orang, cara mencegahnya, dan pertolongan pertamanya. ;; Tabel pengamatan: || Peta bahaya sekolah || Tempat;Bahaya;Pencegahan;Pertolongan pertama / Jalan depan sekolah;…;…;… / Tangga;…;…;… / Kantin;…;…;… / Lapangan;…;…;…
+proj: Sekolah Siaga Kehidupan || Kelompok (4–5 orang) || Bagaimana membuat warga sekolah siap menolong dengan benar? || Peta siaga, kartu nomor darurat, dan peragaan pertolongan pertama bersama PMR. || Petakan bahaya di sekolah. ;; Undang petugas kesehatan atau PMR. ;; Buat kartu nomor darurat. ;; Latih satu kelas. ;; Uji kesiapan dengan simulasi. || “Satu jiwa, semua manusia.”
+game: Roket Penjaga Jiwa || 🩸 || rocket || Luncurkan roket dengan memahami ayat, tindakan menolong, dan pencegahan. || Ayat dan hadis ;; Menolong ;; Mencegah
+g1: QS al-Ma’idah adalah surah ke- … || 5 || 32 || 55
+g1: Membunuh tanpa hak disamakan dengan membunuh … || semua manusia || seekor hewan || musuh
+g1: Persaudaraan sesama manusia disebut ukhuwah … || insaniyah || islamiyah || wataniyah
+g1: Khotbah yang menegaskan kehormatan darah dan harta disampaikan pada haji … || wadak || ifrad || kecil
+g1: “La dharara wa la dhirar” berarti tidak boleh … || membahayakan dan saling membahayakan || berdagang dan berutang || makan dan minum
+g2: Hal pertama sebelum menolong korban adalah … || memastikan tempatnya aman || mengambil foto || membawanya berlari
+g2: Korban yang diduga patah tulang sebaiknya … || tidak dipindahkan sembarangan || ditarik || disuruh berdiri
+g2: Murid yang belum cukup umur mendonor dapat … || membantu menyebarkan kabar || memalsukan umur || diam saja
+g2: Menolong tetangga yang berbeda agama hukumnya … || dianjurkan || dilarang || sia-sia
+g2: 15 pendonor × 350 ml = … || 5.250 ml || 365 ml || 525 ml
+g3: Memakai pelampung ketika naik perahu termasuk … || menjaga jiwa || tidak percaya takdir || berlebihan
+g3: Mengendara ketika sangat mengantuk … || membahayakan diri dan orang lain || berani || hemat waktu
+g3: Tumpahan minyak di tangga sebaiknya … || segera dibersihkan || dibiarkan || ditutup buku
+g3: Tawakal yang benar dalam perjalanan adalah … || memeriksa kendaraan lalu berdoa || berdoa tanpa memeriksa || memeriksa tanpa berdoa
+g3: Nomor darurat sebaiknya … || diketahui seluruh keluarga || dirahasiakan || dicari ketika kejadian
+info: Menjaga Setiap Jiwa || 📖:Ayat:satu jiwa seperti semua ;; 🛡️:Cegah:helm, pelampung, rambu ;; 🚑:Tolong:aman, panggil, bantu ;; 🤝:Semua:tanpa membedakan || Darah manusia sama merahnya
+flow: Menolong dengan Benar || io:Input: orang yang memerlukan pertolongan ;; d:Apakah tempatnya aman bagi penolong?|Amankan tempat atau tunggu petugas ;; p:Panggil bantuan dan sebutkan lokasinya ;; p:Lakukan pertolongan yang benar-benar dikuasai ;; p:Dampingi dan doakan ;; io:Output: jiwa terjaga dan korban tertangani
+## 8
+meta: sem=2 | el=1 | emoji=🕊️ | model=PBL | mode=read | tp=F.1.5
+title: Toleransi: Teguh Berakidah, Luas Bersaudara
+desc: Menganalisis QS Yunus/10: 40–41, QS al-Kafirun/109: 6, dan QS al-Mumtahanah/60: 8 tentang toleransi serta mempraktikkannya.
+tt: Kisah – jembatan dua kampung
+mt: Jembatan Dua Kampung
+text: Banjir memutuskan jembatan kayu yang menghubungkan dua kampung. Kampung hulu berpenduduk muslim, kampung hilir berpenduduk Kristen. Anak-anak dari kedua tempat bersekolah di seberang.¶Imam masjid dan pendeta bertemu di tepi sungai. Kesepakatannya cepat: kampung hulu menyiapkan kayu, kampung hilir menyediakan tukang. Hari Jumat pekerjaan berhenti ketika azan, hari Minggu berhenti ketika lonceng berbunyi. Sembilan hari kemudian jembatan berdiri.¶Seorang murid bertanya kepada guru PAI, “Kalau bekerja sama, apakah berarti semua keyakinan sama?” Gurunya membuka QS Yunus/10: 40–41. Ada yang beriman kepada Al-Qur’an dan ada yang tidak. Kepada yang menolak, Nabi diperintah berkata: bagiku pekerjaanku, bagimu pekerjaanmu. [[Akidah]] tidak dicampur, tetapi tidak ada paksaan dan permusuhan.¶QS al-Mumtahanah/60: 8 melengkapi: Allah tidak melarang berbuat baik dan berlaku [[adil]] kepada orang yang tidak memerangi karena agama. Itulah [[tasamuh]]: teguh di dalam, lapang di luar.¶Pada papan nama jembatan tertulis tiga kata yang disepakati bersama: Lewat, Bersama, Selamat.
+focus: Tasamuh = toleransi, menghormati keyakinan orang lain tanpa mencampur akidah ;; Akidah = keyakinan pokok yang dipegang teguh ;; Muamalah sosial = kerja sama dalam urusan kemanusiaan dan kemasyarakatan
+fex: Pekerjaan berhenti ketika azan dan ketika lonceng gereja ;; Bagiku pekerjaanku dan bagimu pekerjaanmu ;; Membangun jembatan, membersihkan pasar, dan menolong korban bencana bersama
+quiz: Kalimat “bagiku pekerjaanku dan bagimu pekerjaanmu” terdapat dalam … || QS Yunus/10: 41 || QS al-Fatihah/1: 5 || QS al-Lail/92: 1 || QS al-‘Adiyat/100: 1 || Li ‘amali wa lakum ‘amalukum.
+quiz: Tasamuh berarti … || menghormati perbedaan tanpa mencampur akidah || menganggap semua keyakinan sama || memaksa orang berpindah agama || menjauhi tetangga || Teguh berakidah, baik bersosial.
+quiz: QS al-Mumtahanah/60: 8 membolehkan muslim … || berbuat baik dan adil kepada nonmuslim yang tidak memerangi || memutus semua hubungan || merusak rumah ibadah || berbohong kepada tetangga || Allah mencintai orang yang adil.
+quiz: Contoh toleransi yang tepat adalah … || mengatur waktu kerja bakti agar semua dapat beribadah || mengejek ibadah teman || melarang teman beribadah || memaksa teman ikut beribadah || Hak beribadah dihormati.
+quiz: Jembatan selesai dalam sembilan hari dengan 24 pekerja setiap hari. Jumlah hari kerja seluruh orang adalah … || 216 || 33 || 24 || 9 || 9 × 24.
+task: Wawancarai dua orang yang berbeda agama tentang hal yang membuat mereka merasa dihormati. Tulis persamaannya dan satu kebiasaan yang akan kamu ubah.
+disc: Temanmu berulang tahun dan mengundangmu ke rumahnya pada waktu salat Magrib. Bagaimana kamu menghormati undangan sekaligus menjaga ibadahmu?
+pem: Dua kampung berbeda keyakinan membangun satu jembatan. Apa yang disatukan, dan apa yang tetap berbeda? || Dua murid di dekat jembatan || sky(#e3f1fb,#ffffff) + sea(168,#7cc3df,#3b93b8) + ground(188,#c9dcb0) + txt(150,160,"🌉",50) + txt(235,160,"🕊️",42) + person(60,197,.85,#0f766e) + person(325,197,.85,#7c3aed) + txt(190,40,"berbeda, tetapi berjembatan",19,#14306e) + txt(190,82,"teguh di dalam, lapang di luar",14,#b91c1c) + txt(200,217,"hormati · adil · tolong · damai",12,#1e3a5f)
+lead: Toleransi dalam Islam lahir dari keyakinan yang kuat, sehingga tidak merasa terancam oleh perbedaan.
+sec: Kandungan QS Yunus/10: 40–41 || Manusia berbeda dalam menerima kebenaran. Tugas kita menyampaikan dengan baik. Setiap orang bertanggung jawab atas perbuatannya. || لِي عَمَلِي وَلَكُمْ عَمَلُكُمْ
+sec: Batas akidah || QS al-Kafirun/109: 6 menegaskan bahwa ibadah dan akidah tidak dicampuradukkan. || لَكُمْ دِينُكُمْ وَلِيَ دِينِ
+sec: Berbuat baik dan adil || QS al-Mumtahanah/60: 8 mengajarkan kebaikan dan keadilan kepada siapa pun yang hidup damai bersama kita. || Menjenguk tetangga yang sakit
+sec: Teladan Rasulullah saw. || Piagam Madinah mengatur hidup bersama antara muslim, Yahudi, dan suku-suku lain dengan hak dan kewajiban. || Saling membela kota Madinah
+sec: Toleransi sehari-hari || Menjaga ucapan, menghormati waktu ibadah, tidak memaksa, dan bekerja sama untuk kepentingan umum. || Mengecilkan suara ketika teman beribadah
+lkpd: Cermin Toleransi || 80 menit || Bahas lima kejadian. Tentukan mana yang termasuk akidah dan ibadah, mana yang termasuk kerja sama sosial, lalu tulis sikap yang tepat. ;; Tabel pengamatan: || Menimbang sikap || Kejadian;Akidah atau sosial;Sikap yang tepat;Dalil / Kerja bakti bersama;…;…;… / Diajak ikut ritual agama lain;…;…;… / Tetangga beda agama sakit;…;…;… / Mengejek ibadah teman;…;…;… / Bantuan bencana;…;…;…
+proj: Jembatan Persaudaraan || Kelompok (4–5 orang) || Kerja sama apa yang dapat mempererat warga sekolah yang berbeda keyakinan? || Satu kegiatan bersama dan cerita bergambar tentang prosesnya. || Bertemu dan dengarkan keinginan semua pihak. ;; Pilih kegiatan sosial, bukan ritual ibadah. ;; Atur waktu agar semua dapat beribadah. ;; Laksanakan bersama. ;; Dokumentasikan dengan izin. || “Teguh berakidah, luas bersaudara.”
+game: Duel Jembatan Damai || 🕊️ || duel || Adu cepat memahami ayat, batas akidah, dan sikap toleran. || Ayat tentang toleransi ;; Batas dan kerja sama ;; Sikap sehari-hari
+g1: QS Yunus adalah surah ke- … || 10 || 41 || 109
+g1: “Lakum dinukum wa liya din” terdapat dalam QS … || al-Kafirun || an-Nas || al-Kausar
+g1: Tasamuh sering diterjemahkan sebagai … || toleransi || persaingan || kemenangan
+g1: Allah mencintai orang yang berlaku … || adil || sombong || curang
+g1: Dalam beragama tidak boleh ada … || paksaan || nasihat || ilmu
+g2: Mencampur ibadah dua agama … || tidak termasuk toleransi || termasuk toleransi || dianjurkan
+g2: Bekerja sama membersihkan pasar termasuk urusan … || sosial || akidah || ibadah khusus
+g2: Perjanjian hidup bersama di Madinah dikenal sebagai … || Piagam Madinah || Perjanjian Hudaibiyah || Baiat Aqabah
+g2: Menjenguk tetangga beda agama yang sakit … || termasuk kebaikan || dilarang || merusak akidah
+g2: Berdebat tentang agama dilakukan dengan cara … || yang terbaik dan santun || keras || mengejek
+g3: Teman beribadah di ruang sebelah. Kita sebaiknya … || mengecilkan suara || menyetel musik || menertawakan
+g3: Undangan bertepatan dengan waktu salat. Kita … || meminta izin sebentar untuk salat || meninggalkan salat || marah
+g3: Unggahan yang menghina agama lain sebaiknya … || tidak disebarkan dan dilaporkan || dibagikan || dibalas dengan hinaan
+g3: Pilihan makanan acara kelas mempertimbangkan … || kebutuhan semua agama || kesukaan ketua || harga saja
+g3: Toleransi yang sehat membuat seseorang … || tetap teguh pada keyakinannya || ragu pada agamanya || menjauhi semua orang
+info: Teguh dan Lapang || 🕋:Akidah:dipegang teguh ;; 🤲:Ibadah:tidak dicampur ;; ⚖️:Adil:kepada siapa pun ;; 🌉:Kerja sama:untuk kebaikan umum || Bagimu agamamu, bagiku agamaku
+flow: Menimbang Ajakan Bersama || io:Input: ajakan kegiatan lintas agama ;; d:Apakah kegiatannya urusan sosial, bukan ritual ibadah?|Tolak dengan sopan dan jelaskan alasannya ;; p:Sepakati waktu dan peran dengan adil ;; p:Jaga ucapan dan hormati ibadah masing-masing ;; p:Laksanakan bersama ;; io:Output: persaudaraan tanpa mencampur akidah
+## 9
+meta: sem=2 | el=2 | emoji=🏘️ | model=PBL | mode=read | tp=F.2.3
+title: Adab Bermasyarakat
+desc: Menganalisis adab bertetangga, bertamu, bermusyawarah, dan memakai ruang umum dalam Islam serta membiasakannya.
+tt: Kisah – pesta yang terlalu keras
+mt: Pesta yang Terlalu Keras
+text: Pengeras suara di rumah Pak Hasan berbunyi sampai pukul dua malam. Keluarganya sedang merayakan pernikahan. Di rumah sebelah, bayi Bu Rina demam dan tidak dapat tidur.¶Anak Bu Rina ingin melempar batu ke atap. Kakeknya mencegah. Ia mengetuk pintu, mengucap salam, menunggu dipersilakan, lalu berbicara pelan, “Selamat atas pernikahannya. Cucu saya sakit. Bolehkah suaranya dikecilkan?”¶Pak Hasan terkejut. Musik dimatikan. Paginya ia datang membawa makanan dan meminta maaf. Rasulullah saw. pernah bersabda bahwa Malaikat Jibril terus berwasiat tentang [[tetangga]] sampai beliau mengira tetangga akan mendapat warisan.¶Peristiwa itu dibahas dalam [[musyawarah]] warga. Disepakati batas suara sampai pukul 22.00, pemberitahuan tiga hari sebelum acara, dan bantuan parkir. QS asy-Syura/42: 38 memuji orang yang urusannya diputuskan dengan musyawarah.¶Batu tidak jadi dilempar. Yang menyelesaikan masalah adalah [[salam]], izin, dan kalimat yang dipilih dengan hati-hati. Itulah adab: hak kita berhenti ketika menyakiti hak orang lain.
+focus: Adab bertetangga = menghormati, menolong, dan tidak mengganggu orang yang tinggal di dekat kita ;; Adab bertamu = mengucap salam, meminta izin, menjaga pandangan, dan tidak berlama-lama ;; Musyawarah = bertukar pendapat untuk mengambil keputusan terbaik bersama
+fex: Memberi tahu tetangga tiga hari sebelum mengadakan acara ;; Mengetuk paling banyak tiga kali, lalu pulang jika tidak dijawab ;; Batas suara pukul 22.00 hasil kesepakatan warga
+quiz: Jibril terus berwasiat kepada Nabi saw. tentang … || tetangga || perdagangan || perang || kendaraan || HR al-Bukhari dan Muslim.
+quiz: Meminta izin ketika bertamu dilakukan paling banyak … || tiga kali || satu kali || tujuh kali || sampai dibukakan || Jika tidak dijawab, tamu pulang.
+quiz: Ayat yang memuji keputusan melalui musyawarah adalah … || QS asy-Syura/42: 38 || QS al-Falaq/113: 1 || QS at-Tin/95: 1 || QS al-Humazah/104: 1 || Wa amruhum syura bainahum.
+quiz: Cara kakek menegur Pak Hasan baik karena … || memakai salam, izin, dan bahasa yang lembut || melempar batu || mengunggah videonya || memarahi tamu || Masalah selesai tanpa permusuhan.
+quiz: Menyingkirkan gangguan dari jalan termasuk … || cabang iman || perbuatan sia-sia || tugas petugas saja || kesombongan || Disebut dalam hadis tentang cabang iman.
+task: Amati lingkungan rumahmu selama sepekan. Tulis tiga kebiasaan keluargamu yang menyenangkan tetangga dan satu yang perlu diperbaiki.
+disc: Pengeras suara masjid dipakai sampai larut malam untuk pengajian. Bagaimana menyeimbangkan syiar dan hak tetangga untuk beristirahat?
+pem: Satu batu di tangan, satu bayi yang demam, dan satu pesta yang bahagia. Bagaimana masalah ini selesai tanpa ada yang terluka? || Murid mengetuk pintu rumah tetangga || sky(#e9f3e4,#ffffff) + ground(180,#c4d9b2) + house(90,180,.62,#f3e2c4,#b45309) + txt(215,167,"🔊",46) + person(325,197,.85,#0f766e) + txt(190,40,"salam sebelum marah",20,#14306e) + txt(205,82,"batas pukul 22.00",15,#b91c1c) + txt(200,217,"salam · izin · dengar · sepakat",12,#365314)
+lead: Ukuran kebaikan seseorang tampak dari rasa aman yang dirasakan orang di dekatnya.
+sec: Adab bertetangga || Menyapa, menolong, berbagi, tidak mengganggu, dan menjaga rahasia rumahnya. Hak ini berlaku juga bagi tetangga yang berbeda agama. || Memasak dan membagikan kuahnya
+sec: Adab bertamu dan menerima tamu || Salam, izin, menjaga pandangan, tidak berlama-lama. Tuan rumah memuliakan tamu sesuai kemampuan. || QS an-Nur/24: 27
+sec: Adab bermusyawarah || Niat mencari kebaikan, mendengar sampai selesai, tidak menyerang pribadi, dan menerima keputusan. || وَأَمْرُهُمْ شُورَىٰ بَيْنَهُمْ
+sec: Adab di jalan dan ruang umum || Menundukkan pandangan, tidak mengganggu, menjawab salam, dan menyingkirkan bahaya. || Tidak parkir di depan pintu orang
+sec: Menegur dengan adab || Pilih waktu, bicara pribadi, sebutkan masalahnya, dan tawarkan jalan keluar. || “Bolehkah suaranya dikecilkan?”
+lkpd: Sidang Musyawarah Warga || 80 menit || Perankan musyawarah tentang satu masalah kampung, misalnya kebisingan atau sampah. Setiap orang membawa kepentingan berbeda. Capai kesepakatan tertulis. ;; Tabel pengamatan: || Catatan musyawarah || Pihak;Kepentingan;Usul;Kesepakatan / Tuan rumah acara;…;…;… / Tetangga yang terganggu;…;…;… / Pemuda;…;…;… / Ketua RT;…;…;…
+proj: Piagam Adab Kelas || Satu kelas dibagi tim || Aturan bersama apa yang membuat setiap orang merasa aman dan dihormati? || Piagam berisi paling banyak tujuh kesepakatan dan cara menjaganya. || Kumpulkan pengalaman yang mengganggu. ;; Kelompokkan masalahnya. ;; Musyawarahkan usul setiap tim. ;; Tulis kesepakatan dengan bahasa positif. ;; Tinjau pelaksanaannya setiap bulan. || “Aman bagimu, nyaman bagiku.”
+game: Kabur dari Kampung Ribut || 🏘️ || escape || Selesaikan masalah warga dengan adab yang tepat agar gerbang kampung terbuka. || Tetangga dan tamu ;; Musyawarah ;; Ruang umum
+g1: Orang yang tidak aman dari gangguannya bagi tetangga dinyatakan belum sempurna … || imannya || hartanya || umurnya
+g1: Sebelum masuk rumah orang, kita … || mengucap salam dan meminta izin || langsung masuk || mengintip
+g1: Jika tiga kali tidak dijawab, tamu sebaiknya … || pulang || mendobrak || berteriak
+g1: Tuan rumah dianjurkan … tamu. || memuliakan || menguji || menyindir
+g1: Memberi makanan kepada tetangga termasuk … || berbuat baik || pemborosan || pamer selalu
+g2: Dalam musyawarah, pendapat yang berbeda sebaiknya … || didengarkan sampai selesai || dipotong || ditertawakan
+g2: Yang diserang dalam musyawarah adalah … || masalahnya, bukan orangnya || pribadi pembicara || keluarganya
+g2: Keputusan musyawarah dilaksanakan oleh … || semua yang bersepakat || yang kalah saja || ketua saja
+g2: Tujuan musyawarah adalah … || kebaikan bersama || kemenangan kelompok || pujian
+g2: Pendapat minoritas dalam rapat … || tetap dihormati || dihapus || dihina
+g3: Parkir menghalangi jalan orang … || mengganggu hak umum || hemat || boleh jika sebentar tanpa izin
+g3: Menyingkirkan paku dari jalan termasuk … || sedekah || kesia-siaan || riya’
+g3: Melihat sampah tetangga, kita … || menegur dengan sopan dan membantu || melempar kembali || diam sambil membenci
+g3: Acara keluarga sampai larut sebaiknya … || memberi tahu dan membatasi suara || tanpa pemberitahuan || memakai pengeras lebih besar
+g3: Rahasia rumah tetangga yang kita ketahui … || dijaga || diceritakan || diunggah
+info: Empat Adab Bersama || 🏘️:Tetangga:aman dari gangguan kita ;; 🚪:Tamu:salam dan izin ;; 🗣️:Musyawarah:dengar, usul, sepakat ;; 🛣️:Ruang umum:hak semua orang || Hakku berhenti di hakmu
+flow: Menyelesaikan Gangguan Tetangga || io:Input: gangguan yang dirasakan ;; p:Tenangkan diri dan cari waktu yang tepat ;; p:Datang, ucap salam, dan sampaikan dengan lembut ;; d:Apakah masalahnya selesai?|Ajak bermusyawarah dengan ketua RT ;; p:Tulis kesepakatan bersama ;; io:Output: tetangga rukun kembali
+## 10
+meta: sem=2 | el=2 | emoji=💬 | model=PBL | mode=read | tp=F.2.4
+title: Etika Digital dalam Islam
+desc: Menganalisis QS al-Hujurat/49: 6, 11, dan 12 sebagai pedoman etika digital serta menerapkannya di media sosial.
+tt: Kasus – tujuh menit yang menyebar
+mt: Tujuh Menit yang Menyebar
+text: Pukul 19.03, sebuah tangkapan layar masuk ke grup kelas. Katanya, Dinda mencuri uang kas. Pukul 19.10, gambar itu sudah berada di sebelas grup. Dinda belum sempat membaca satu pun.¶Esok paginya bendahara menemukan uangnya terselip di buku. Gambar itu ternyata hasil suntingan. Permintaan maaf diunggah, tetapi hanya dilihat sebagian kecil orang yang membaca tuduhannya. Dinda tidak masuk sekolah tiga hari.¶Guru PAI membuka QS al-Hujurat. Ayat 6 memerintahkan [[tabayyun]]: periksa berita dari orang yang tidak dapat dipercaya agar tidak mencelakakan orang karena ketidaktahuan. Ayat 11 melarang mengolok-olok dan memanggil dengan julukan buruk. Ayat 12 melarang [[prasangka]], mencari-cari kesalahan, dan menggunjing.¶Empat belas abad sebelum ponsel ditemukan, ayat itu sudah menggambarkan grup kelas mereka.¶Kelas lalu membuat aturan jeda. Sebelum mengirim, tunggu dan tanyakan tiga hal: [[benar]] atau tidak, baik atau tidak, perlu atau tidak. Mereka juga mendatangi rumah Dinda, bukan mengirim stiker. Luka yang dibuat dengan jari tidak cukup disembuhkan dengan jari.
+focus: Tabayyun = memeriksa kebenaran berita sebelum menerima atau menyebarkannya ;; Tajassus = mencari-cari kesalahan dan rahasia orang lain ;; Jejak digital = catatan perbuatan di internet yang sulit dihapus
+fex: Menanyakan langsung kepada bendahara sebelum meneruskan tuduhan ;; Membuka pesan pribadi teman tanpa izin ;; Tangkapan layar tetap beredar walaupun unggahan dihapus
+quiz: Perintah tabayyun terdapat dalam … || QS al-Hujurat/49: 6 || QS al-Ikhlas/112: 1 || QS al-Fajr/89: 1 || QS al-Balad/90: 1 || Fa tabayyanu, maka periksalah.
+quiz: Membuka ponsel teman untuk mencari kesalahannya termasuk … || tajassus || tabayyun || tasamuh || tawakal || QS al-Hujurat/49: 12 melarangnya.
+quiz: Gambar tuduhan masuk ke 11 grup berisi rata-rata 35 orang. Paling banyak yang dapat melihatnya adalah … || 385 orang || 46 orang || 35 orang || 350 orang || 11 × 35.
+quiz: Tiga pertanyaan sebelum mengirim pesan adalah … || benar, baik, perlu || lucu, ramai, cepat || baru, panjang, mahal || rahasia, pedas, viral || Ketiganya menahan jari.
+quiz: Kabar yang benar tetapi mempermalukan orang … || tetap tidak boleh disebarkan || wajib disebarkan || boleh asalkan lucu || boleh jika anonim || Ayat 12 menyamakannya dengan menggunjing.
+task: Periksa sepuluh pesan terakhir yang kamu teruskan. Beri tanda mana yang benar, baik, dan perlu. Tulis satu kebiasaan digital yang akan kamu ubah.
+disc: Bolehkah merekam dan mengunggah orang yang sedang berbuat salah agar ia jera? Bandingkan dengan cara melapor yang benar.
+pem: Tuduhan menyebar dalam tujuh menit, permintaan maaf hampir tidak dilihat. Di detik mana kejadian itu dapat dihentikan? || Murid menahan diri sebelum mengirim pesan || sky(#e8ebfb,#ffffff) + ground(180,#c6cdea) + txt(90,167,"💬",48) + txt(195,167,"⏸️",46) + person(325,197,.85,#4338ca) + txt(190,40,"tunggu sebelum kirim",20,#14306e) + txt(150,82,"7 menit → 11 grup",15,#b91c1c) + txt(200,217,"benar? · baik? · perlu?",13,#312e81)
+lead: Jari yang mengetik juga akan dimintai pertanggungjawaban, sama seperti lisan yang berbicara.
+sec: Tabayyun || Cari sumber pertama, tanyakan kepada orangnya, dan bandingkan dengan sumber terpercaya. || فَتَبَيَّنُوا
+sec: Larangan mengolok dan menggunjing || Meme, stiker, dan julukan yang merendahkan termasuk perbuatan yang dilarang dalam ayat 11 dan 12. || Tidak membagikan foto memalukan
+sec: Menjaga privasi || Minta izin sebelum memotret, mengunggah, atau membagikan percakapan. Jangan membuka akun orang. || Kata sandi bukan urusan teman
+sec: Jujur di dunia maya || Tidak memakai identitas palsu, tidak membajak karya, dan menyebut jika memakai bantuan kecerdasan buatan. || Menulis “gambar dibuat dengan AI”
+sec: Jika terlanjur salah || Hapus, akui, minta maaf kepada orangnya, dan luruskan di tempat yang sama. || Permintaan maaf di sebelas grup yang sama
+lkpd: Bedah Unggahan || 80 menit || Analisis empat contoh unggahan yang sudah disamarkan. Tentukan ayat yang dilanggar, akibatnya, dan tindakan yang seharusnya. ;; Tabel pengamatan: || Analisis unggahan || Unggahan;Benar?;Baik?;Perlu?;Ayat yang sesuai;Tindakan / 1. …;…;…;…;…;… / 2. …;…;…;…;…;… / 3. …;…;…;…;…;… / 4. …;…;…;…;…;…
+proj: Kode Etik Grup Kelas || Satu kelas dibagi tim || Aturan apa yang membuat grup kelas menjadi tempat yang aman? || Kode etik satu halaman, stiker pengingat, dan catatan pelaksanaan sebulan. || Kumpulkan masalah di grup tanpa menyebut nama. ;; Hubungkan dengan ayat al-Hujurat. ;; Susun aturan dan akibat yang mendidik. ;; Sepakati bersama wali kelas. ;; Evaluasi setelah sebulan. || “Tunggu, periksa, baru kirim.”
+game: Roket Jari Beradab || 💬 || rocket || Luncurkan roket dengan memilih sikap digital yang sesuai ayat. || Ayat al-Hujurat ;; Sikap digital ;; Memperbaiki kesalahan
+g1: Al-Hujurat adalah surah ke- … || 49 || 12 || 6
+g1: Ayat 6 memerintahkan memeriksa … || berita || harta || pakaian
+g1: Ayat 11 melarang … || mengolok-olok || berdagang || bepergian
+g1: Menggunjing disamakan dengan memakan daging … || saudaranya yang sudah mati || hewan buruan || kurban
+g1: Cukuplah seseorang disebut berdusta jika menceritakan … || semua yang ia dengar || kebenaran || pengalamannya
+g2: Mendapat kabar buruk tentang teman. Pertama-tama … || tanyakan kepada orangnya || teruskan || beri komentar
+g2: Mengunggah foto teman sebaiknya … || dengan izinnya || diam-diam || ketika ia tidur
+g2: Membuat akun palsu untuk menghina termasuk … || dusta dan menyakiti || kreativitas || hiburan
+g2: Memakai gambar karya orang lain harus … || meminta izin atau menyebut pembuatnya || menghapus namanya || mengaku miliknya
+g2: Pesan berantai tentang agama tanpa sumber … || diperiksa dahulu || wajib diteruskan || pasti benar
+g3: Terlanjur menyebarkan kabar bohong. Kita … || meluruskan di tempat yang sama || diam || menyalahkan pengirim
+g3: Menghapus unggahan tidak cukup karena … || orang lain mungkin sudah menyimpannya || kuotanya habis || ponselnya rusak
+g3: Korban perundungan daring perlu … || didampingi dan dibantu melapor || diminta sabar saja || dijauhi
+g3: Melihat ancaman kekerasan di internet, segera … || simpan bukti dan laporkan || balas mengancam || sebarkan
+g3: 5 grup berisi 40 orang. Kabar dapat sampai kepada … || 200 orang || 45 orang || 8 orang
+info: Tiga Saringan Jari || ✅:Benar:sudah diperiksa ;; 💚:Baik:tidak menyakiti ;; 📌:Perlu:ada manfaatnya ;; 🙏:Salah:akui dan luruskan || Tunggu sebelum kirim
+flow: Sebelum Menekan Kirim || io:Input: pesan yang ingin diteruskan ;; d:Apakah isinya benar?|Periksa kepada sumbernya dahulu ;; p:Tanyakan apakah isinya baik dan menjaga kehormatan orang ;; p:Tanyakan apakah penerimanya memerlukan ;; p:Kirim dengan bahasa yang santun ;; io:Output: pesan yang bernilai kebaikan
+## 11
+meta: sem=2 | el=2 | emoji=🏦 | model=PBL | mode=read | tp=F.2.5
+title: Muamalah: Bank, Asuransi, dan Koperasi Syariah
+desc: Menganalisis ketentuan muamalah pada bank, asuransi, dan koperasi syariah serta membandingkan akad dan perhitungannya.
+tt: Masalah – dua belas juta untuk mesin
+mt: Dua Belas Juta untuk Mesin
+text: Bu Salma membutuhkan mesin jahit seharga Rp12.000.000. Rentenir menawarkan uang saat itu juga, dengan tambahan 10% setiap bulan. Setahun kemudian ia harus membayar tambahan Rp14.400.000. Lebih mahal daripada mesinnya.¶Naufal, anaknya, baru belajar muamalah. Ia mengajak ibunya ke koperasi syariah. Petugas menjelaskan akad [[murabahah]]: koperasi membeli mesin, lalu menjualnya kepada Bu Salma seharga Rp13.800.000. Keuntungannya Rp1.800.000 disebutkan sejak awal dan tidak bertambah. Angsurannya Rp1.150.000 selama dua belas bulan.¶“Bukankah sama-sama lebih mahal?” tanya Bu Salma. Naufal menjawab, bedanya pada akad. Yang pertama uang beranak uang, itulah [[riba]]. Yang kedua jual beli barang dengan harga yang disepakati. QS al-Baqarah/2: 275 menegaskan Allah menghalalkan jual beli dan mengharamkan riba.¶Untuk menjaga mesinnya, Bu Salma ikut asuransi syariah. Setiap peserta menyisihkan iuran kebajikan atau [[tabarru‘]] yang dipakai untuk menolong peserta lain yang tertimpa musibah.¶Tidak semua yang berlabel syariah otomatis baik. Naufal tetap membaca perjanjiannya, menanyakan biaya, dan memeriksa apakah ada Dewan Pengawas Syariah.
+focus: Murabahah = jual beli dengan menyebutkan harga pokok dan keuntungan yang disepakati ;; Tabarru‘ = dana kebajikan yang diniatkan untuk saling menolong ;; Riba = tambahan yang disyaratkan dalam utang piutang atau pertukaran yang dilarang
+fex: Mesin Rp12.000.000 dijual Rp13.800.000 dan diangsur Rp1.150.000 selama 12 bulan ;; Iuran 100 peserta dipakai menolong peserta yang rumahnya terbakar ;; Pinjaman dengan tambahan 10% setiap bulan
+quiz: Harga pokok Rp12.000.000 dan keuntungan Rp1.800.000 diangsur 12 bulan. Angsurannya adalah … || Rp1.150.000 || Rp1.000.000 || Rp1.800.000 || Rp150.000 || 13.800.000 : 12.
+quiz: Ayat yang menghalalkan jual beli dan mengharamkan riba adalah … || QS al-Baqarah/2: 275 || QS al-Qari‘ah/101: 1 || QS asy-Syarh/94: 5 || QS al-Ma‘un/107: 1 || Wa ahallallahul bai‘a wa harramar riba.
+quiz: Dana tabarru‘ dalam asuransi syariah dipakai untuk … || menolong peserta yang tertimpa musibah || taruhan || gaji peserta || membeli hadiah undian || Dasarnya saling menolong.
+quiz: Lembaga yang mengawasi kesesuaian syariah disebut … || Dewan Pengawas Syariah || Dewan Juri || Majelis Taklim || Panitia Zakat || Ada pada setiap lembaga keuangan syariah.
+quiz: Akad wadiah pada tabungan berarti … || titipan yang dijaga dan dapat diambil || jual beli mesin || sewa rumah || pinjaman berbunga || Penyimpan menitipkan uangnya.
+task: Kumpulkan brosur atau informasi resmi dua produk keuangan syariah. Tulis akadnya, biayanya, dan satu pertanyaan yang ingin kamu ajukan kepada petugas.
+disc: Majelis Ulama Indonesia menyatakan bunga bank termasuk riba, sementara sebagian ulama lain berpendapat berbeda. Bagaimana seharusnya kita menyikapi perbedaan itu?
+pem: Dua pilihan sama-sama membuat Bu Salma membayar lebih dari 12 juta. Mengapa yang satu dilarang dan yang satu dibolehkan? || Murid menjelaskan akad kepada ibunya || sky(#e5f3ef,#ffffff) + ground(180,#bddbd1) + txt(90,167,"🏦",48) + txt(195,167,"🧵",46) + person(325,197,.85,#0f766e) + txt(190,40,"apa yang membedakan?",20,#14306e) + txt(150,82,"jual beli ≠ riba",17,#b91c1c) + txt(200,217,"akad · harga · rida · tolong",12,#134e4a)
+lead: Muamalah yang benar bukan hanya soal untung, tetapi juga kejelasan akad, kerelaan, dan keadilan.
+sec: Prinsip muamalah || Hukum asalnya boleh selama tidak mengandung riba, penipuan, judi, kezaliman, dan barang haram. Kedua pihak rela dan mengetahui isinya. || وَأَحَلَّ اللَّهُ الْبَيْعَ وَحَرَّمَ الرِّبَا
+sec: Bank syariah || Menghimpun dana dengan wadiah atau mudarabah, lalu menyalurkan dengan murabahah, musyarakah, atau ijarah. || Bagi hasil 40 : 60 sesuai kesepakatan
+sec: Asuransi syariah || Peserta saling menanggung melalui dana tabarru‘. Perusahaan menjadi pengelola dan mendapat upah. || 100 peserta × Rp50.000 = Rp5.000.000
+sec: Koperasi syariah || Dimiliki anggota, dikelola untuk anggota, dan sisa hasil usahanya dibagi menurut kesepakatan. || Simpan pinjam tanpa bunga
+sec: Cermat sebelum menandatangani || Tanyakan akad, seluruh biaya, akibat terlambat, dan izin lembaganya. Label tidak menggantikan ketelitian. || Periksa izin di laman pengawas resmi
+lkpd: Membandingkan Tiga Tawaran || 80 menit || Hitung biaya tiga tawaran untuk membeli barang yang sama: rentenir, murabahah koperasi, dan menabung bersama. Bandingkan akad, risiko, dan keadilannya. ;; Tabel pengamatan: || Perbandingan tawaran || Aspek;Rentenir;Koperasi syariah;Menabung bersama / Akad;…;…;… / Jumlah yang dibayar (Rp);…;…;… / Lama;…;…;… / Risiko;…;…;… / Kesimpulan;…;…;…
+proj: Koperasi Syariah Mini || Kelompok (4–5 orang) || Bagaimana merancang simpan pinjam kelas yang menolong tanpa riba? || Aturan koperasi mini, akad tertulis, dan simulasi tiga bulan. || Tentukan tujuan dan anggota. ;; Pilih akad simpanan dan pembiayaan. ;; Susun aturan dan pembukuan. ;; Simulasikan tiga bulan. ;; Minta masukan guru Ekonomi dan guru PAI. || “Jelas akadnya, lapang hatinya.”
+game: Duel Muamalah || 🏦 || duel || Adu cepat mengenali akad, menghitung angsuran, dan menemukan unsur terlarang. || Akad ;; Perhitungan ;; Halal dan haram
+g1: Jual beli dengan keuntungan yang disebutkan disebut … || murabahah || wadiah || ijarah
+g1: Kerja sama pemilik modal dan pengelola disebut … || mudarabah || murabahah || wadiah
+g1: Kerja sama dengan modal bersama disebut … || musyarakah || ijarah || wadiah
+g1: Sewa-menyewa disebut … || ijarah || murabahah || mudarabah
+g1: Menitipkan uang disebut akad … || wadiah || musyarakah || ijarah
+g2: Pokok 6 juta, keuntungan 600 ribu, 12 bulan. Angsurannya … || Rp550.000 || Rp500.000 || Rp660.000
+g2: Untung Rp1.000.000 dengan nisbah 60 : 40. Bagian pengelola yang 40 adalah … || Rp400.000 || Rp600.000 || Rp40.000
+g2: 200 peserta × Rp25.000 dana tabarru‘ = … || Rp5.000.000 || Rp500.000 || Rp225.000
+g2: Pinjaman 1 juta dengan tambahan 10% per bulan selama 5 bulan. Tambahannya … || Rp500.000 || Rp50.000 || Rp100.000
+g2: Santunan Rp3.000.000 dari dana Rp5.000.000. Sisanya … || Rp2.000.000 || Rp8.000.000 || Rp3.000.000
+g3: Tambahan yang disyaratkan atas utang disebut … || riba || sedekah || upah
+g3: Ketidakjelasan yang merugikan dalam akad disebut … || gharar || ikhlas || nisbah
+g3: Untung-untungan yang merugikan salah satu pihak disebut … || maisir || ijarah || amanah
+g3: Akad yang sah memerlukan … || kerelaan kedua pihak || paksaan || kerahasiaan biaya
+g3: Orang yang kesulitan membayar utang sebaiknya … || diberi kelonggaran || dipermalukan || dilipatgandakan utangnya
+info: Muamalah yang Adil || 📝:Akad:jelas sejak awal ;; 🤝:Rida:tanpa paksaan ;; 🚫:Bersih:tanpa riba, gharar, maisir ;; 🫶:Tolong:ada dana kebajikan || Untung boleh, menzalimi jangan
+flow: Memilih Pembiayaan || io:Input: keperluan dan jumlah dana ;; p:Tanyakan akad dan seluruh biayanya ;; d:Apakah bebas dari riba, gharar, dan maisir?|Cari lembaga atau cara lain ;; p:Hitung kemampuan mengangsur ;; p:Baca perjanjian, lalu tanda tangani ;; io:Output: pembiayaan yang aman dan adil
+## 12
+meta: sem=2 | el=3 | emoji=🏛️ | model=PjBL | mode=project | tp=F.3.2
+title: Proyek Jejak Peradaban Islam
+desc: Menganalisis pusat-pusat ilmu dalam peradaban Islam, sebab kemajuannya, dan pelajarannya bagi masa kini.
+tt: Proyek – kota yang mencintai buku
+mt: Kota yang Mencintai Buku
+text: “Mengapa satu kota dapat melahirkan begitu banyak ilmuwan?” Pertanyaan itu membuka proyek terakhir. Kelompok Aisyah memilih Baghdad pada masa Khalifah al-Ma’mun.¶Di sana terdapat [[Baitul Hikmah]], tempat buku-buku Yunani, Persia, dan India diterjemahkan ke dalam bahasa Arab. Penerjemahnya beragam. Hunain bin Ishaq, seorang Kristen, termasuk yang paling terkenal. Ilmu diterima dari siapa pun, lalu diperiksa dan dikembangkan.¶Kelompok Yusuf memilih [[Cordoba]] di Andalusia dengan perpustakaan besarnya. Kelompok Salma memilih Kairo dengan al-Azhar yang berdiri pada tahun 970-an dan masih mengajar sampai hari ini.¶Mereka menemukan pola yang sama. Penguasa menghormati ilmuwan, masyarakat mewakafkan harta, buku mudah diperoleh, dan pendapat boleh diperdebatkan. Ketika pola itu melemah karena perebutan kekuasaan, peperangan, dan berhentinya semangat [[ijtihad]], cahayanya ikut redup.¶Lalu mereka mengukur sekolah sendiri. Berapa buku yang dipinjam bulan ini? Berapa pertanyaan yang diajukan di kelas? Peradaban ternyata dapat dimulai dari angka yang kecil.
+focus: Baitul Hikmah = pusat penerjemahan dan ilmu di Baghdad pada masa Abbasiyah ;; Gerakan penerjemahan = usaha mengalihkan buku berbagai bangsa ke bahasa Arab lalu mengembangkannya ;; Ijtihad = usaha sungguh-sungguh menemukan jawaban dengan ilmu
+fex: Buku Yunani, Persia, dan India diterjemahkan di Baghdad ;; Al-Azhar di Kairo mengajar sejak abad ke-10 ;; Wakaf membiayai sekolah, rumah sakit, dan perpustakaan
+quiz: Baitul Hikmah terletak di kota … || Baghdad || Cordoba || Kairo || Fes || Berkembang pada masa al-Ma’mun.
+quiz: Sikap ilmuwan muslim terhadap ilmu bangsa lain adalah … || menerima, memeriksa, lalu mengembangkan || menolak semuanya || menyalin tanpa memeriksa || memusnahkannya || Ilmu diuji, bukan ditelan mentah.
+quiz: Salah satu sebab kemajuan peradaban Islam adalah … || penghargaan terhadap ilmu dan wakaf || larangan membaca || tertutup terhadap bangsa lain || perebutan kekuasaan || Ilmu didukung penguasa dan masyarakat.
+quiz: Salah satu sebab kemundurannya adalah … || peperangan dan melemahnya semangat ijtihad || banyaknya perpustakaan || kebiasaan berdiskusi || wakaf pendidikan || Budaya ilmu ikut melemah.
+quiz: Al-Azhar berdiri pada tahun 970-an. Pada tahun 2026 umurnya sekitar … || 1.050 tahun || 500 tahun || 97 tahun || 2.000 tahun || 2026 − 970-an.
+task: Hitung budaya ilmu di kelasmu selama sepekan: buku yang dibaca, pertanyaan yang diajukan, dan ilmu yang dibagikan. Usulkan satu cara menaikkan angkanya.
+disc: Apakah peradaban yang maju cukup dibangun dengan teknologi? Apa yang terjadi jika akhlaknya tertinggal?
+pem: Baghdad pernah menjadi kota yang dicari para pencinta buku. Apa yang membuat sebuah kota mencintai ilmu? || Dua murid di depan peta pusat ilmu || sky(#f3ecdc,#ffffff) + ground(180,#d9c594) + txt(150,167,"🏛️",50) + txt(235,167,"📜",46) + person(60,197,.85,#0f766e) + person(325,197,.85,#4338ca) + txt(190,40,"kota yang mencintai buku",20,#14306e) + txt(190,82,"Baghdad · Cordoba · Kairo",15,#b91c1c) + txt(200,217,"terjemah · periksa · kembangkan · wakafkan",11,#78350f)
+lead: Proyek penutup tahun ini mencari jawaban mengapa ilmu pernah tumbuh subur, lalu menanamnya kembali di sekolah kita.
+sec: Baghdad dan gerakan penerjemahan || Buku dari berbagai bangsa diterjemahkan, dikoreksi, dan dikembangkan oleh ilmuwan dari beragam latar belakang. || Hunain bin Ishaq dan al-Khawarizmi
+sec: Cordoba dan Andalusia || Kota dengan perpustakaan, taman, dan ilmuwan seperti az-Zahrawi, perintis ilmu bedah. || Alat bedah digambar dalam bukunya
+sec: Kairo dan al-Azhar || Didirikan pada masa Fatimiyah, kemudian menjadi pusat ilmu Islam dunia. Banyak ulama Indonesia belajar di sana. || Pelajar Nusantara di Kairo
+sec: Sebab maju dan mundur || Maju karena ilmu dihargai, terbuka, dan dibiayai wakaf. Mundur karena konflik, serangan, dan berhentinya semangat mencari. || Baghdad jatuh pada tahun 1258
+sec: Pelajaran bagi kita || Membaca, bertanya, bekerja sama dengan siapa pun, jujur, dan berwakaf untuk ilmu. || Pojok baca hasil wakaf buku
+lkpd: Membandingkan Pusat Ilmu || 2 × 80 menit || Bandingkan tiga pusat ilmu dari paling sedikit dua sumber. Tentukan sebab kemajuan yang sama, lalu nilai keadaan sekolahmu dengan ukuran tersebut. ;; Tabel pengamatan: || Perbandingan pusat ilmu || Ukuran;Baghdad;Cordoba;Kairo;Sekolah kita / Tempat dan masa;…;…;…;… / Tokoh;…;…;…;… / Cara ilmu dibiayai;…;…;…;… / Kebiasaan membaca dan berdiskusi;…;…;…;…
+proj: Pojok Hikmah Sekolah || Satu kelas dibagi tim || Bagaimana menghidupkan kembali budaya ilmu di sekolah kita? || Pojok baca dari wakaf buku, pameran jejak peradaban, dan data peminjaman sebulan. || Pelajari satu pusat ilmu. ;; Rancang pojok hikmah. ;; Kumpulkan wakaf buku dengan akad yang jelas. ;; Adakan pameran dan diskusi mingguan. ;; Hitung peminjaman dan evaluasi. || “Satu buku, satu cahaya.”
+game: Kabur dari Baitul Hikmah || 🏛️ || escape || Pecahkan sandi pusat ilmu, tokoh, dan sebab kemajuan untuk menyelamatkan naskah. || Pusat ilmu ;; Sebab maju dan mundur ;; Pelajaran masa kini
+g1: Kota di Andalusia yang terkenal dengan perpustakaannya adalah … || Cordoba || Bukhara || Ternate
+g1: Al-Azhar berada di kota … || Kairo || Baghdad || Damaskus
+g1: Perintis ilmu bedah dari Andalusia adalah … || az-Zahrawi || al-Bukhari || asy-Syafi‘i
+g1: Khalifah yang terkenal mengembangkan Baitul Hikmah adalah … || al-Ma’mun || Abu Bakar || Salahuddin
+g1: Penerjemah terkenal di Baghdad yang beragama Kristen adalah … || Hunain bin Ishaq || Ibnu Khaldun || al-Ghazali
+g2: Dana yang membiayai sekolah dan rumah sakit berasal dari … || wakaf || judi || riba
+g2: Baghdad jatuh karena serangan Mongol pada tahun … || 1258 || 859 || 1912
+g2: Semangat mencari jawaban dengan ilmu disebut … || ijtihad || taklid || takabur
+g2: Terbuka terhadap ilmu bangsa lain membuat ilmu … || berkembang || hilang || berhenti
+g2: Perebutan kekuasaan membuat pusat ilmu … || melemah || bertambah || abadi
+g3: Pojok baca dari sumbangan buku yang diniatkan tetap termasuk … || wakaf || utang || upah
+g3: Kebiasaan yang paling memajukan ilmu di kelas adalah … || bertanya dan berdiskusi || menyontek || diam karena malu
+g3: Peminjaman naik dari 40 menjadi 100 buku. Kenaikannya … || 150% || 60% || 40%
+g3: Kemajuan tanpa akhlak dapat … || merugikan manusia || selalu baik || tidak mungkin terjadi
+g3: Bekerja sama dengan ilmuwan berbeda agama … || sudah dicontohkan di Baghdad || tidak pernah terjadi || dilarang
+info: Rahasia Kota Ilmu || 📖:Baca:buku mudah diperoleh ;; 🌍:Terbuka:belajar dari siapa pun ;; 🏛️:Dukung:wakaf dan pemimpin ;; 🔥:Ijtihad:terus mencari jawaban || Peradaban dimulai dari satu pertanyaan
+flow: Menghidupkan Budaya Ilmu || io:Input: pelajaran dari pusat ilmu masa lalu ;; p:Ukur kebiasaan membaca dan bertanya di sekolah ;; p:Pilih satu gerakan yang dapat dilakukan ;; p:Laksanakan selama satu bulan ;; d:Apakah angkanya naik?|Tanyakan hambatannya dan ubah caranya ;; io:Output: budaya ilmu yang tumbuh

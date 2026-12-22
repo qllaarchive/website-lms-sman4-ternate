@@ -33,12 +33,27 @@ js = lambda o: json.dumps(o, ensure_ascii=False)
 plain = lambda s: re.sub(r"\[\[(.+?)\]\]", r"\1", re.sub(r"\*(.+?)\*", r"\1", str(s or "")))
 first = lambda s: re.split(r"(?<=[.!?])\s", plain(s).strip())[0]
 
-X = open(PUB + slug + ".html", encoding="utf-8").read()
+# BASE di meta.py: rangka diambil dari mapel lain bila berkas Kelas X mapel ini masih memakai rangka lama (PAI)
+BASE = getattr(M, "BASE", slug)
+X = open(PUB + BASE + ".html", encoding="utf-8").read()
+def base_sub(t):  # ganti identitas mapel rangka, gambar base64 tidak disentuh
+    ps = re.split(r"(data:[a-z/+0-9.-]+;base64,[A-Za-z0-9+/=]+)", t)
+    for i in range(0, len(ps), 2):
+        for a, b in M.BASE_SUB: ps[i] = ps[i].replace(a, b)
+    return "".join(ps)
 X = re.sub(r"/\*JJ\*/[^\n]*?/\*JJ\*/", "", X)  # buang pengalih lama bila ada
+if BASE != slug:
+    own = open(PUB + slug + ".html", encoding="utf-8").read()
+    for pat in (r'<div class="scene"><img [^>]*></div>', r'<link rel="stylesheet" href="https://fonts\.googleapis[^>]*>'):  # gambar sampul dan huruf milik mapel ini
+        X, n = re.subn(pat, lambda _: re.search(pat, own).group(0), X, count=1); assert n == 1, pat
+    X = base_sub(X)
+    for name in M.BASE_KEEP:  # data pendukung milik mapel ini (kalender, soal awal, bahan gim)
+        m = re.search(r"const " + name + r"\s*=\s*", own); X, _ = replace_const(X, name, own[m.end():lit_end(own, m.end())])
 X = jj_engine(jj_head(X))  # LMS induk (B. Inggris) belum punya kepala/penanda jenjang
 dump = f"/tmp/jj_{slug}_x.json"
-subprocess.run(["node", "/home/claude/sync/dump2.cjs", PUB + slug + ".html", dump, "UNITS,PROJECTS,PT,GAMES"], check=True, capture_output=True)
+subprocess.run(["node", "/home/claude/sync/dump2.cjs", PUB + BASE + ".html", dump, "UNITS,PROJECTS,PT,GAMES"], check=True, capture_output=True)
 DX = json.load(open(dump))
+if BASE != slug: DX["PT"] = json.loads(base_sub(js(DX["PT"])))
 
 # ---------- baca paket ----------
 import glob
@@ -320,7 +335,8 @@ json.dump(D, open(PK + "rpm_d.json", "w"), ensure_ascii=False); json.dump(M.RPMC
 subprocess.run(["python3", "/home/claude/sync/rpm_pm.py", PK + "rpm_d.json", out, PK + "rpm_cfg.json"], check=True)
 t = open(out, encoding="utf-8").read().replace("Glosarium, Lab Maya)", "Glosarium, E-Book)"); open(out, "w", encoding="utf-8").write(t)
 # pengalih di berkas Kelas X
-xs = jj_bot(jj_engine(jj_head(open(PUB + slug + ".html", encoding="utf-8").read())), own=slug in ("matematika", "bahasa-inggris", "bahasa-indonesia"))
+xs = open(PUB + slug + ".html", encoding="utf-8").read()
+if BASE == slug: xs = jj_bot(jj_engine(jj_head(xs)), own=slug in ("matematika", "bahasa-inggris", "bahasa-indonesia"))
 mm = re.search(r"/\*JJ\*/var LMS_JJ=(\[.*?\]);", xs)
 have = set(json.loads(mm.group(1))) if mm else set(); have.add(J)
 red = (f'/*JJ*/var LMS_JJ={js(sorted(have))};if(LMS_JJ.indexOf(LMS_JENJANG)>=0)'
