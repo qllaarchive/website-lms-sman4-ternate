@@ -1,0 +1,252 @@
+## 7
+meta: sem=2 | el=3 | emoji=📊 | model=Discovery | mode=read | tp=F.3.1
+title: Mengukur Pembangunan Wilayah dan Negara
+desc: Mendeskripsikan ukuran pembangunan, ketimpangan antarwilayah, serta ciri negara maju dan berkembang.
+tt: Kasus – angka di balik dua provinsi
+mt: Satu Negara, Dua Angka
+text: Pada tahun 2026 Badan Pusat Statistik mencatat Indeks Pembangunan Manusia Indonesia 76,59. Di DKI Jakarta angkanya 85,88. Di Papua Pegunungan 55,25. Selisihnya lebih dari 30 poin, padahal keduanya berada di negara yang sama.¶[[IPM]] mengukur tiga hal: umur panjang dan sehat, pengetahuan, serta hidup layak. Angka ini melengkapi pendapatan per kapita yang hanya melihat uang.¶Negara juga dibandingkan. Negara [[maju]] umumnya memiliki pendapatan tinggi, harapan hidup panjang, dan sebagian besar pekerja di bidang jasa serta industri. Negara berkembang sedang memperbaiki pendidikan, kesehatan, dan pekerjaan warganya.¶Letak memengaruhi, tetapi tidak menentukan. Jepang miskin tambang, namun maju karena pendidikan dan teknologi. Ada negara kaya tambang yang warganya tetap miskin.¶[[Ketimpangan]] terjadi ketika jalan, sekolah, dan modal terkumpul di satu tempat. Karena itu pembangunan harus menjawab dua pertanyaan: seberapa cepat tumbuh, dan seberapa merata hasilnya.
+focus: IPM = ukuran pembangunan manusia berdasarkan kesehatan, pendidikan, dan standar hidup ;; Pendapatan per kapita = pendapatan rata-rata setiap penduduk ;; Ketimpangan wilayah = perbedaan hasil pembangunan antarwilayah
+fex: IPM Indonesia tahun 2026 adalah 76,59 ;; Pendapatan negara dibagi jumlah penduduk ;; Dokter dan internet terkumpul di ibu kota
+quiz: Selisih IPM DKI Jakarta dan Papua Pegunungan tahun 2026 adalah … || 30,63 || 21,34 || 9,29 || 141,13 || 85,88 − 55,25.
+quiz: Tiga dimensi IPM adalah … || kesehatan, pendidikan, dan standar hidup || luas, letak, dan iklim || emas, nikel, dan minyak || jalan, laut, dan udara || Umur panjang, pengetahuan, dan hidup layak.
+quiz: Pendapatan per kapita dapat menyesatkan karena … || rata-rata menutupi ketimpangan || tidak memakai angka || selalu nol || hanya untuk kota || Sebagian kecil orang kaya dapat menaikkan rata-rata.
+quiz: Contoh Jepang menunjukkan bahwa kemajuan … || dapat dicapai melalui pendidikan dan teknologi || hanya bergantung pada tambang || ditentukan luas wilayah || tidak memerlukan kerja sama || Mutu manusia sangat menentukan.
+quiz: Ciri negara berkembang yang umum adalah … || masih memperbaiki layanan kesehatan dan pendidikan || tidak memiliki penduduk || seluruh pekerja di bidang jasa || tidak memiliki sumber daya || Mutu layanannya belum merata.
+task: Cari IPM kabupaten atau kotamu di situs BPS. Bandingkan dengan dua kabupaten tetangga.
+disc: Jika kamu gubernur, apakah kamu mengutamakan pertumbuhan yang cepat atau hasil yang merata? Jelaskan akibatnya.
+pem: Dua bayi lahir pada hari yang sama di dua provinsi. Mengapa peluang hidupnya berbeda? || Dua grafik batang tinggi dan rendah dengan dua anak || sky(#eef2ff,#ffffff) + ground(174,#cdd5e6) + txt(70,165,"🏙️",60) + txt(335,165,"⛰️",60) + person(135,197,.75,#2563c9) + person(268,197,.75,#e0405a) + txt(70,95,"85,88",18,#1d4ed8) + txt(335,95,"55,25",18,#b91c1c) + txt(200,40,"satu negara, dua peluang",20,#14306e) + txt(200,220,"sehat · terdidik · hidup layak",13,#14306e)
+lead: Pembangunan berhasil ketika tempat lahir tidak lagi menentukan nasib.
+sec: Mengukur pembangunan || Pendapatan per kapita, IPM, kemiskinan, dan rasio Gini menunjukkan sisi yang berbeda. || satu angka tidak cukup
+sec: Negara maju dan berkembang || Dibedakan dari pendapatan, mutu manusia, pekerjaan, dan teknologi. Batasnya dapat berubah. || ciri, bukan cap
+sec: Ketimpangan antarwilayah || Terjadi karena modal, layanan, dan prasarana terkumpul. Dampaknya perpindahan dan kecemburuan. || barat–timur, kota–pulau
+sec: Mengurangi ketimpangan || Tol laut, dana desa, guru dan dokter bagi daerah terpencil, serta internet merata. || cepat + merata
+lkpd: Rapor Lima Wilayah || 80 menit || Baca rapor lima wilayah contoh. Urutkan dengan dua ukuran berbeda, bandingkan urutannya, dan jelaskan mengapa berbeda. ;; Tabel rapor: || Rapor pembangunan || Wilayah;Pendapatan per kapita (juta Rp);Harapan hidup (tahun);Lama sekolah (tahun);Prioritasmu / A;210;66;7,2;… / B;95;73;10,1;… / C;60;70;9,0;… / D;48;64;6,1;… / E;130;74;11,3;…
+proj: Janji Pemerataan || Kelompok (3–4 orang) || Program apa yang paling cepat mengurangi ketimpangan antara kota dan pulau kecil di daerah kita? || Infografik data ketimpangan dan usul program dengan biaya serta ukuran keberhasilan. || Pilih satu layanan, misalnya dokter atau internet. ;; Kumpulkan data kota dan pulau kecil. ;; Hitung selisihnya. ;; Rancang program dan biayanya. ;; Presentasikan sebagai surat kepada bupati. || “Cepat boleh, merata harus.”
+game: Roket Pemerataan || 📊 || rocket || Terbangkan roket dengan membaca ukuran pembangunan dan mencari cara memeratakannya. || Ukuran pembangunan ;; Maju dan berkembang ;; Pemerataan
+g1: Rata-rata umur yang diharapkan dicapai bayi disebut … || harapan hidup || lama sekolah || rasio Gini
+g1: Ukuran ketimpangan pendapatan adalah … || rasio Gini || pH || skala Richter
+g1: IPM disusun oleh … di Indonesia || BPS || BMKG || PVMBG
+g1: Pendapatan Rp600 miliar dengan 10.000 penduduk berarti per kapita … || Rp60 juta || Rp6 juta || Rp600 juta
+g1: IPM naik dari 75,90 menjadi 76,59. Kenaikannya … || 0,69 || 1,69 || 0,59
+g2: Sebagian besar pekerja negara maju berada di bidang … || jasa || berburu || pertanian tradisional
+g2: Negara maju umumnya memiliki angka kematian bayi yang … || rendah || tinggi || tidak tercatat
+g2: Kekayaan tambang tanpa pendidikan dapat membuat warga … || tetap miskin || otomatis sejahtera || tidak bekerja selamanya
+g2: Penelitian dan teknologi banyak didukung oleh … || pendidikan || undian || cuaca
+g2: Status negara berkembang bersifat … || dapat berubah || tetap selamanya || ditentukan warna bendera
+g3: Kapal subsidi ke pulau kecil bertujuan mengurangi … || harga dan keterpencilan || jumlah ikan || angin muson
+g3: Dana yang diberikan kepada desa disebut … || dana desa || devisa || deposito
+g3: Dokter dikirim ke pulau terpencil untuk memeratakan … || kesehatan || tambang || pajak
+g3: Internet di pulau kecil membuka … || pasar dan pendidikan || palung laut || gunung api
+g3: Akibat ketimpangan yang dibiarkan adalah … || perpindahan besar ke kota || desa makin ramai || harga turun merata
+info: Mengukur Pembangunan || ❤️:Sehat:harapan hidup ;; 📚:Terdidik:lama sekolah ;; 🏠:Layak:pengeluaran ;; ⚖️:Merata:periksa selisihnya || Cepat dan merata
+flow: Membaca Rapor Wilayah || io:Input: data dua wilayah ;; p:Bandingkan pendapatan, kesehatan, dan pendidikan ;; p:Hitung selisih setiap ukuran ;; d:Apakah pendapatan tinggi diikuti mutu manusia?|Dahulukan pendidikan dan kesehatan ;; p:Cari penyebab dan program pemerataannya ;; io:Output: prioritas pembangunan
+## 8
+meta: sem=2 | el=3 | emoji=🤝 | model=Discovery | mode=read | tp=F.3.2
+title: Kerja Sama Antarnegara
+desc: Mendeskripsikan bentuk, alasan, dan lembaga kerja sama antarnegara.
+tt: Kasus – ikan yang tidak mengenal batas
+mt: Tuna Tidak Punya Paspor
+text: Seekor tuna menetas di Laut Banda, tumbuh di perairan Filipina, lalu tertangkap di dekat Papua Nugini. Jika satu negara menangkapnya berlebihan, semua negara kehilangan. Tidak ada negara yang dapat menjaganya sendirian.¶Itulah alasan [[kerja sama antarnegara]]. Negara bekerja sama karena sumber daya, kemampuan, dan masalahnya saling terkait.¶Bentuknya ada tiga. Kerja sama [[bilateral]] dilakukan dua negara. Kerja sama regional dilakukan negara sekawasan. Kerja sama [[multilateral]] melibatkan banyak negara dari berbagai kawasan.¶Indonesia ikut mendirikan ASEAN pada 8 Agustus 1967. Sejak 26 Oktober 2025 anggotanya menjadi 11 negara setelah Timor-Leste bergabung. Indonesia juga menjadi anggota G20, dan sejak Januari 2025 bergabung dengan BRICS.¶Maluku Utara pun terlibat. Bersama Kalimantan, Sulawesi, Maluku, dan Papua, wilayah ini termasuk dalam BIMP-EAGA, kerja sama kawasan pertumbuhan Brunei Darussalam, Indonesia, Malaysia, dan Filipina. Kerja sama besar akhirnya harus terasa di dermaga kecil.
+focus: Kerja sama bilateral = kerja sama antara dua negara ;; Kerja sama regional = kerja sama negara-negara dalam satu kawasan ;; Kerja sama multilateral = kerja sama banyak negara dari berbagai kawasan
+fex: Indonesia dan Jepang membangun pelabuhan perikanan ;; ASEAN menyepakati kawasan perdagangan bebas ;; Perserikatan Bangsa-Bangsa mengirim bantuan bencana
+quiz: ASEAN didirikan pada … || 8 Agustus 1967 || 17 Agustus 1945 || 24 Oktober 1945 || 18 April 1955 || Melalui Deklarasi Bangkok.
+quiz: Negara yang menjadi anggota ke-11 ASEAN adalah … || Timor-Leste || Papua Nugini || Australia || India || Bergabung pada 26 Oktober 2025.
+quiz: Kerja sama Indonesia dan Jepang membangun pelabuhan ikan termasuk … || bilateral || regional || multilateral || lokal || Melibatkan dua negara.
+quiz: Tuna memerlukan kerja sama antarnegara karena … || berpindah melewati perairan banyak negara || hidup di darat || tidak dapat dimakan || jumlahnya tak terbatas || Penangkapan di satu tempat memengaruhi yang lain.
+quiz: BIMP-EAGA mencakup wilayah Indonesia bagian … || Kalimantan, Sulawesi, Maluku, dan Papua || Jawa dan Bali || Sumatra saja || Nusa Tenggara saja || Bekerja sama dengan Brunei, Malaysia, dan Filipina.
+task: Cari satu proyek kerja sama luar negeri di Maluku Utara. Tulis negaranya, bidangnya, dan manfaatnya.
+disc: Apakah sebuah negara boleh menolak kerja sama yang menguntungkan ekonominya, tetapi merugikan lingkungannya?
+pem: Seekor tuna melewati empat negara dalam hidupnya. Negara mana yang berhak menangkapnya? || Ikan besar di antara perahu berbeda warna || sky(#e4f5ff,#ffffff) + sea(110,#6fb9dc,#1f6d9e) + fish(200,170,2.2,#f2b134) + boat(75,118,.8) + boat(325,118,.8) + txt(200,40,"tuna tidak punya paspor",20,#14306e) + txt(200,218,"satu laut · banyak negara",14,#ffffff)
+lead: Masalah yang melintasi batas memerlukan jawaban yang melintasi batas.
+sec: Mengapa bekerja sama || Perbedaan sumber daya, kemampuan, dan masalah bersama mendorong negara bekerja sama. || saling butuh, saling jaga
+sec: Bentuk kerja sama || Bilateral, regional, dan multilateral. Bidangnya ekonomi, lingkungan, pendidikan, kesehatan, dan keamanan. || dua, sekawasan, banyak
+sec: Lembaga yang diikuti Indonesia || PBB, ASEAN, G20, APEC, BRICS, dan BIMP-EAGA memiliki tujuan berbeda. || kenali tujuannya
+sec: Menilai kerja sama || Periksa manfaat, beban, kesetaraan, dan dampaknya bagi warga serta lingkungan. || menang bersama?
+lkpd: Memilah Meja Perundingan || 80 menit || Cocokkan enam masalah dengan bentuk kerja sama dan lembaga yang tepat. Tulis alasan serta manfaatnya bagi daerahmu. ;; Tabel pencocokan: || Masalah dan kerja samanya || Masalah;Bentuk kerja sama;Lembaga atau mitra;Manfaat bagi Maluku Utara / Penangkapan tuna berlebih;…;…;… / Beasiswa guru;…;…;… / Asap lintas batas;…;…;… / Perubahan iklim;…;…;… / Pelayaran antarpulau perbatasan;…;…;…
+proj: Sidang ASEAN Mini || Kelas dibagi 11 delegasi || Aturan bersama apa yang diperlukan untuk menjaga laut Asia Tenggara dari sampah plastik? || Resolusi kelas berisi lima pasal dan kertas posisi setiap negara. || Pilih negara dan pelajari kepentingannya. ;; Tulis kertas posisi satu halaman. ;; Sampaikan pidato dua menit. ;; Rundingkan lima pasal. ;; Lakukan pemungutan suara dan evaluasi. || “Satu laut, satu tanggung jawab.”
+game: Duel Diplomat || 🤝 || duel || Menangkan duel dengan mengenali alasan, bentuk, dan lembaga kerja sama. || Alasan dan bentuk ;; Lembaga ;; Menilai kerja sama
+g1: Dua negara menandatangani perjanjian dagang. Bentuknya … || bilateral || regional || multilateral
+g1: Sebelas negara Asia Tenggara bekerja sama. Bentuknya … || regional || bilateral || nasional
+g1: Hampir semua negara membahas iklim. Bentuknya … || multilateral || bilateral || lokal
+g1: Negara kekurangan beras dan negara kelebihan beras bekerja sama karena … || saling melengkapi || saling bermusuhan || saling meniru
+g1: Asap kebakaran hutan yang melintasi negara memerlukan kerja sama bidang … || lingkungan || olahraga || kuliner
+g2: Organisasi dunia yang berdiri tahun 1945 adalah … || PBB || ASEAN || BRICS
+g2: Kantor pusat sekretariat ASEAN berada di … || Jakarta || Bangkok || Manila
+g2: Indonesia menjadi anggota BRICS sejak … || 2025 || 1967 || 1955
+g2: Badan PBB untuk kesehatan adalah … || WHO || FAO || UNESCO
+g2: Badan PBB untuk pangan dan pertanian adalah … || FAO || WHO || UNICEF
+g3: Kerja sama yang hanya menguntungkan satu pihak bersifat … || timpang || setara || inklusif
+g3: Bantuan yang membuat negara mampu sendiri disebut … || pemberdayaan || ketergantungan || penguasaan
+g3: Sebelum menandatangani perjanjian, pemerintah perlu … || mengkaji dampaknya || merahasiakan semuanya || menunggu untung
+g3: Manfaat pertukaran pelajar adalah … || ilmu dan persahabatan || kenaikan pajak || pencemaran
+g3: Politik luar negeri Indonesia bersifat … || bebas aktif || tertutup || memihak satu blok
+info: Kerja Sama Antarnegara || 2️⃣:Bilateral:dua negara ;; 🌏:Regional:sekawasan ;; 🌐:Multilateral:banyak negara ;; ⚖️:Nilai:adakah yang dirugikan || Masalah bersama, jawaban bersama
+flow: Memilih Bentuk Kerja Sama || io:Input: satu masalah lintas batas ;; p:Daftar negara yang terkait ;; p:Tentukan kepentingan masing-masing ;; d:Apakah masalahnya mencakup seluruh dunia?|Pilih kerja sama bilateral atau regional ;; p:Pilih forum multilateral dan susun kesepakatan ;; io:Output: bentuk kerja sama yang tepat
+## 9
+meta: sem=2 | el=3 | emoji=🌐 | model=PBL | mode=read | tp=F.3.3
+title: Kebijakan Kerja Sama untuk Pembangunan Berkelanjutan
+desc: Menganalisis contoh kebijakan kerja sama antarnegara dalam pembangunan berkelanjutan.
+tt: Kasus – enam negara menjaga segitiga karang
+mt: Segitiga yang Menyimpan Kehidupan
+text: Di antara Indonesia, Malaysia, Filipina, Papua Nugini, Kepulauan Solomon, dan Timor-Leste terbentang Segitiga Terumbu Karang. Di sana hidup sekitar tiga perempat jenis karang dunia. Maluku Utara berada di dalamnya.¶Pada tahun 2009 enam negara itu membentuk [[Coral Triangle Initiative]]. Sekretariatnya berada di Manado. Mereka menyepakati kawasan lindung laut, perikanan yang bijak, dan bantuan bagi warga pesisir menghadapi perubahan iklim.¶Kebijakan seperti ini termasuk kerja sama pembangunan berkelanjutan. Contoh lain adalah [[Persetujuan Paris]] tentang iklim dan kerja sama pendanaan energi bersih.¶Cara menganalisis kebijakan ada empat langkah: apa masalahnya, siapa yang terlibat, apa isi janjinya, dan apa buktinya. Janji tanpa [[pemantauan]] mudah menjadi hiasan.¶Seorang nelayan bertanya, “Apa gunanya enam presiden bertemu jika karang di kampung saya tetap dibom?” Pertanyaan itu tepat. Kebijakan dunia hanya hidup jika dijalankan di tingkat kampung.
+focus: Coral Triangle Initiative = kerja sama enam negara untuk menjaga Segitiga Terumbu Karang ;; Pemantauan = pemeriksaan berkala apakah janji dijalankan dan berhasil ;; Prinsip tanggung jawab bersama tetapi berbeda = semua negara bertindak sesuai kemampuan dan sumbangan masalahnya
+fex: Enam negara menetapkan kawasan lindung laut ;; Tutupan karang diukur setiap tahun ;; Negara beremisi besar membantu dana negara pulau kecil
+quiz: Jumlah negara anggota Coral Triangle Initiative adalah … || 6 || 11 || 20 || 3 || Indonesia, Malaysia, Filipina, Papua Nugini, Kepulauan Solomon, dan Timor-Leste.
+quiz: Sekretariat Coral Triangle Initiative berada di … || Manado || Bangkok || New York || Sydney || Kota di Sulawesi Utara.
+quiz: Langkah terakhir dalam menganalisis kebijakan adalah … || memeriksa bukti hasilnya || menghafal nama pejabat || memotret rapat || mengganti judul || Janji harus dibandingkan dengan kenyataan.
+quiz: Tanggung jawab bersama tetapi berbeda berarti … || negara membantu sesuai kemampuan dan sumbangan masalahnya || semua membayar sama || hanya negara miskin yang bertindak || tidak ada yang bertanggung jawab || Prinsip keadilan dalam perundingan iklim.
+quiz: Pertanyaan nelayan itu menunjukkan pentingnya … || pelaksanaan di tingkat kampung || menambah jumlah presiden || menghentikan kerja sama || memindahkan karang || Kebijakan harus dirasakan warga.
+task: Pilih satu perjanjian internasional tentang lingkungan. Tulis satu janji dan cari bukti pelaksanaannya di Indonesia.
+disc: Bantuan luar negeri kadang disertai syarat. Kapan syarat itu wajar, dan kapan merugikan?
+pem: Enam negara berjanji menjaga karang. Siapa yang memeriksa apakah janji itu ditepati di kampungmu? || Karang dengan bendera kecil di permukaan laut || sky(#e3f6ff,#ffffff) + sea(95,#6cc3dd,#1c6a94) + coral(80,205,1) + coral(320,205,1) + fish(150,165,1,#f2b134) + fish(255,150,1,#e0405a) + txt(200,80,"6 negara",17,#0f766e) + txt(200,40,"janji dan buktinya",20,#14306e) + txt(200,218,"masalah · pihak · janji · bukti",13,#ffffff)
+lead: Kebijakan yang baik dapat ditelusuri dari meja perundingan sampai ke dasar laut.
+sec: Contoh kebijakan || Coral Triangle Initiative, Persetujuan Paris, dan kerja sama energi bersih menyasar masalah berbeda. || laut, iklim, energi
+sec: Empat langkah analisis || Masalah, pihak, janji, dan bukti. || jangan berhenti di janji
+sec: Keadilan dalam kerja sama || Beban dibagi sesuai kemampuan dan sumbangan terhadap masalah. Negara rentan mendapat dukungan. || bersama, tetapi berbeda
+sec: Dari dunia ke kampung || Aturan nasional, peraturan desa, dan kelompok warga menerjemahkan janji menjadi tindakan. || kebijakan → aturan → perilaku
+lkpd: Membedah Satu Kebijakan || 80 menit || Pilih satu kebijakan kerja sama. Bedah dengan empat langkah dan beri nilai pelaksanaannya dengan bukti. ;; Tabel bedah: || Analisis kebijakan || Langkah;Coral Triangle Initiative;Persetujuan Paris;Sumber / Masalah;…;…;… / Pihak yang terlibat;…;…;… / Isi janji;…;…;… / Bukti pelaksanaan;…;…;… / Saran perbaikan;…;…;…
+proj: Pemantau Janji || Kelompok (3–4 orang) || Apakah satu janji internasional tentang lingkungan sudah terasa di daerah kita? || Rapor janji berisi ukuran, data, nilai, dan surat saran. || Pilih satu janji. ;; Tentukan dua ukuran keberhasilan. ;; Kumpulkan data dari sumber resmi dan lapangan. ;; Beri nilai dengan alasan. ;; Tulis surat saran kepada instansi terkait. || “Janji perlu saksi.”
+game: Kabur dari Laut Tanpa Janji || 🌐 || escape || Selamatkan karang dengan menganalisis kebijakan, keadilan, dan pelaksanaannya. || Contoh kebijakan ;; Analisis ;; Pelaksanaan
+g1: Kerja sama enam negara menjaga karang disebut … || Coral Triangle Initiative || Uni Eropa || NATO
+g1: Persetujuan dunia tentang iklim tahun 2015 adalah Persetujuan … || Paris || Montreal || Bangkok
+g1: Rencana bersama dunia berisi 17 tujuan disebut … || SDGs || GPS || AMDAL
+g1: Kerja sama membangun panel surya mendukung tujuan … || energi bersih || perjudian || pertambangan liar
+g1: Perdagangan satwa langka diatur melalui … || CITES || APEC || G20
+g2: Setelah mengetahui janji, kita harus mencari … || buktinya || lagunya || benderanya
+g2: Pihak yang terlibat dalam kebijakan adalah … || pelaku dan yang terdampak || penonton saja || pembuat poster
+g2: Tutupan karang naik dari 30% menjadi 42%. Kenaikannya … || 12 poin persen || 72 poin persen || 42 poin persen
+g2: Sumber data yang kuat adalah … || laporan resmi dan pengukuran || kabar berantai || tebakan
+g2: Kebijakan tanpa pemantauan cenderung … || tidak berjalan || berhasil sendiri || menjadi hukum alam
+g3: Peraturan desa tentang larangan bom ikan membantu … || janji menjaga karang || polusi || inflasi
+g3: Patroli laut bersama nelayan termasuk … || pelaksanaan || perundingan || upacara
+g3: Dana adaptasi sebaiknya sampai kepada … || warga yang rentan || perantara saja || pihak yang tidak terdampak
+g3: Jika bukti menunjukkan kegagalan, kebijakan perlu … || diperbaiki || disembunyikan || dirayakan
+g3: Peran pelajar dalam kebijakan adalah … || memantau dan menyuarakan data || memalsukan data || diam
+info: Kebijakan Bersama || ❓:Masalah:apa yang diselesaikan ;; 👥:Pihak:siapa yang terlibat ;; ✍️:Janji:apa isinya ;; 🔍:Bukti:apa hasilnya || Janji perlu saksi
+flow: Menganalisis Kebijakan || io:Input: satu kebijakan kerja sama ;; p:Tentukan masalah dan pihaknya ;; p:Tulis janji yang dapat diukur ;; d:Apakah ada bukti hasilnya?|Usulkan cara pemantauan ;; p:Nilai keberhasilan dan keadilannya ;; io:Output: analisis kebijakan
+## 10
+meta: sem=2 | el=3 | emoji=⚓ | model=PBL | mode=read | tp=F.3.4
+title: Laut, Perbatasan, dan Kerja Sama
+desc: Menganalisis kebijakan batas laut dan pengelolaan wilayah perbatasan sebagai contoh kerja sama antarnegara.
+tt: Kasus – Morotai di bibir Pasifik
+mt: Pulau di Tepi Samudra
+text: Dari Morotai, laut terbuka membentang sampai Samudra Pasifik. Di sana kapal penangkap ikan asing kadang terlihat pada malam hari. Sampai di mana laut kita berakhir?¶Pada 13 Desember 1957, [[Deklarasi Djuanda]] menyatakan laut di antara pulau-pulau Indonesia sebagai bagian dari wilayah negara. Gagasan negara kepulauan itu diakui dunia dalam Konvensi Hukum Laut PBB tahun 1982.¶Jarak dihitung dari garis pangkal. Laut teritorial sampai 12 mil laut. Zona tambahan sampai 24 mil laut. [[Zona ekonomi eksklusif]] sampai 200 mil laut. Di zona itu Indonesia berhak mengelola ikan dan sumber daya, tetapi kapal negara lain tetap boleh melintas. Satu mil laut sama dengan 1,852 kilometer.¶Jika dua negara berhadapan kurang dari 400 mil laut, zona mereka bertumpang tindih. Penyelesaiannya melalui [[perundingan]], bukan kekuatan. Indonesia dan Filipina menyepakati batas zona ekonominya pada tahun 2014.¶Perbatasan bukan halaman belakang. Sejak dijadikan kawasan ekonomi khusus, Morotai diarahkan menjadi pintu depan perikanan dan wisata.
+focus: Laut teritorial = laut sampai 12 mil laut dari garis pangkal yang berada di bawah kedaulatan negara ;; Zona ekonomi eksklusif = laut sampai 200 mil laut tempat negara berhak mengelola sumber daya alam ;; Garis pangkal = garis untuk mulai mengukur lebar wilayah laut
+fex: Kapal asing yang menangkap ikan pada 8 mil laut melanggar kedaulatan ;; Indonesia berhak mengelola tuna pada 150 mil laut ;; Garis yang menghubungkan titik terluar pulau
+quiz: Lebar laut teritorial adalah … || 12 mil laut || 200 mil laut || 24 mil laut || 400 mil laut || Diukur dari garis pangkal.
+quiz: Dua belas mil laut sama dengan sekitar … || 22 km || 12 km || 6,5 km || 370 km || 12 × 1,852.
+quiz: Di zona ekonomi eksklusif, Indonesia berhak … || mengelola ikan dan sumber daya alam || melarang semua kapal melintas || membangun negara baru || memungut pajak penduduk asing || Kapal negara lain tetap boleh melintas.
+quiz: Deklarasi Djuanda dinyatakan pada tahun … || 1957 || 1945 || 1967 || 1982 || Tepatnya 13 Desember 1957.
+quiz: Jika zona dua negara bertumpang tindih, penyelesaiannya melalui … || perundingan || penyerbuan || undian || penutupan laut || Contohnya kesepakatan Indonesia dan Filipina tahun 2014.
+task: Ukur jarak Morotai ke pulau terdekat di Filipina atau Palau dengan aplikasi peta. Ubah ke mil laut.
+disc: Kapal nelayan kecil dari negara tetangga hanyut masuk ke perairan kita. Apakah harus diperlakukan sama dengan kapal pencuri ikan?
+pem: Kapal asing terlihat dari Morotai. Bagaimana kamu tahu apakah ia boleh berada di sana? || Pulau perbatasan dengan mercusuar dan kapal di kejauhan || sky(#fdeedd,#ffffff) + sea(150,#5aa9cf,#1c5f8a) + mount(70,155,150,60) + txt(85,90,"🗼",40) + boat(235,172,.9) + txt(345,140,"🚢",34) + txt(235,125,"12 mil",15,#0f766e) + txt(330,105,"200 mil",15,#b91c1c) + txt(200,40,"sampai di mana laut kita?",19,#14306e) + txt(200,216,"batas · hak · perundingan",14,#ffffff)
+lead: Laut memisahkan daratan, tetapi hukum dan kerja sama menghubungkan negara-negaranya.
+sec: Negara kepulauan || Deklarasi Djuanda 1957 dan Konvensi Hukum Laut 1982 menyatukan laut dan pulau Indonesia. || laut sebagai pemersatu
+sec: Pembagian wilayah laut || Teritorial 12 mil, tambahan 24 mil, dan zona ekonomi eksklusif 200 mil laut. || 1 mil laut = 1,852 km
+sec: Menyelesaikan tumpang tindih || Perundingan, patroli bersama, dan lembaga hukum internasional mencegah pertikaian. || damai dan berdasarkan hukum
+sec: Membangun perbatasan || Pelabuhan, sekolah, layanan kesehatan, dan pasar membuat perbatasan menjadi beranda depan. || KEK Morotai
+lkpd: Menentukan Hak di Laut || 80 menit || Tentukan zona setiap kapal dari jaraknya dan apakah kegiatannya diperbolehkan. Hitung jaraknya dalam kilometer. ;; Tabel kasus: || Kapal di sekitar perbatasan || Kapal;Jarak (mil laut);Jarak (km);Zona;Boleh atau tidak, mengapa / Kapal asing menangkap ikan;8;…;…;… / Kapal dagang melintas;60;…;…;… / Kapal asing menangkap tuna;150;…;…;… / Kapal peneliti dengan izin;90;…;…;… / Kapal pesiar;230;…;…;…
+proj: Beranda Depan || Kelompok (4–5 orang) || Apa yang diperlukan agar pulau perbatasan menjadi beranda depan, bukan halaman belakang? || Rencana tiga layanan bagi satu pulau perbatasan lengkap dengan peta, biaya, dan mitra. || Pilih satu pulau terluar. ;; Kumpulkan data penduduk dan layanan. ;; Tentukan tiga kebutuhan utama. ;; Cari mitra dalam dan luar negeri. ;; Sajikan rencananya. || “Yang terluar harus menjadi yang terdepan.”
+game: Roket Penjaga Laut || ⚓ || rocket || Jaga laut dengan memahami zona, hitungan, dan cara damai menyelesaikan batas. || Zona laut ;; Hitungan jarak ;; Perbatasan dan kerja sama
+g1: Zona sampai 200 mil laut disebut … || zona ekonomi eksklusif || laut teritorial || perairan pedalaman
+g1: Kedaulatan penuh negara berlaku sampai … mil laut || 12 || 200 || 350
+g1: Zona tambahan berakhir pada … mil laut || 24 || 12 || 200
+g1: Perjanjian hukum laut dunia ditetapkan tahun … || 1982 || 1957 || 2015
+g1: Kapal dagang asing di zona ekonomi eksklusif boleh … || melintas || menambang bebas || menangkap ikan tanpa izin
+g2: 200 mil laut sama dengan sekitar … || 370 km || 200 km || 108 km
+g2: 24 mil laut sama dengan sekitar … || 44 km || 24 km || 13 km
+g2: Dua pantai berjarak 300 mil laut. Zona ekonominya … || bertumpang tindih || terpisah jauh || tidak ada
+g2: Garis tengah pada jarak 300 mil laut berada … mil dari setiap pantai || 150 || 300 || 200
+g2: 37,04 km sama dengan … mil laut || 20 || 37 || 68
+g3: KEK di Pulau Morotai menekankan … || perikanan dan wisata || salju || kereta cepat
+g3: Batas zona ekonomi Indonesia–Filipina disepakati tahun … || 2014 || 1957 || 2025
+g3: Nelayan yang hanyut perlu … || ditolong dan diperiksa secara manusiawi || ditembaki || dibiarkan
+g3: Pencurian ikan merugikan … || negara dan nelayan || matahari || gunung api
+g3: Pulau terluar perlu dijaga dengan … || layanan dan kehadiran warga || dikosongkan || ditutup selamanya
+info: Laut dan Perbatasan || 1️⃣:12 mil:laut teritorial ;; 2️⃣:24 mil:zona tambahan ;; 3️⃣:200 mil:zona ekonomi ;; 🕊️:Runding:selesaikan dengan damai || Beranda depan negara
+flow: Menilai Kegiatan di Laut || io:Input: kapal dan jaraknya dari garis pangkal ;; p:Ubah jarak ke mil laut ;; p:Tentukan zonanya ;; d:Apakah kegiatannya memerlukan izin Indonesia?|Biarkan melintas sesuai hukum laut ;; p:Periksa izinnya dan laporkan pelanggaran ;; io:Output: keputusan sesuai hukum
+## 11
+meta: sem=2 | el=3 | emoji=🏗️ | model=PBL | mode=read | tp=F.3.5
+title: Pembangunan Wilayah dalam Jaringan Dunia
+desc: Mengelaborasi hubungan pembangunan wilayah dengan kerja sama dan ekonomi antarnegara.
+tt: Kasus – dari bukit Halmahera ke mobil listrik
+mt: Rantai yang Panjang
+text: Bijih nikel dari Halmahera diolah dengan modal dan mesin dari luar negeri. Hasilnya dikirim ke pabrik baterai di negara lain. Di jalan kota yang jauh, sebuah mobil listrik melaju. Halmahera kini tersambung dengan dunia.¶Proses pembuatan barang yang tersebar di banyak negara disebut [[rantai pasok]] global. Setiap wilayah mengisi satu mata rantai. Semakin awal mata rantainya, biasanya semakin kecil nilai yang diterima.¶David Ricardo menjelaskan [[keunggulan komparatif]]: wilayah memperoleh manfaat jika menghasilkan barang yang biaya pengorbanannya paling kecil, lalu berdagang. Akan tetapi, keunggulan dapat dibangun melalui pendidikan, teknologi, dan prasarana.¶Kerja sama antarnegara membawa modal, pasar, dan pengetahuan. Ia juga dapat membawa pencemaran, ketergantungan, dan kecemburuan jika pekerja setempat tidak dilatih.¶Karena itu perjanjian yang baik memuat empat syarat: alih teknologi, pekerja setempat, perlindungan lingkungan, dan [[bagi hasil]] yang jelas bagi daerah. Tanpa syarat itu, wilayah hanya menjadi tempat lewat.
+focus: Rantai pasok global = proses pembuatan barang yang tersebar di banyak negara ;; Keunggulan komparatif = kemampuan menghasilkan barang dengan pengorbanan paling kecil dibanding wilayah lain ;; Alih teknologi = penyerahan pengetahuan dan keterampilan kepada pekerja setempat
+fex: Bijih dari Halmahera, baterai dari negara lain ;; Pulau dengan laut kaya memilih mengolah tuna ;; Insinyur asing melatih teknisi dari Weda
+quiz: Bagian rantai pasok yang biasanya menerima nilai terkecil adalah … || bahan mentah || perancangan || pemasaran merek || penjualan akhir || Nilai bertambah pada tahap berikutnya.
+quiz: Tokoh yang menjelaskan keunggulan komparatif adalah … || David Ricardo || François Perroux || Walter Christaller || Ernest Burgess || Ia ahli ekonomi Inggris.
+quiz: Syarat yang membuat daerah memperoleh pengetahuan baru adalah … || alih teknologi || impor beras || penjualan lahan || larangan sekolah || Pekerja setempat dilatih.
+quiz: Risiko jika pekerja setempat tidak dilatih adalah … || kecemburuan dan ketergantungan || upah semua naik || lingkungan membaik || tambang bertambah subur || Manfaatnya dinikmati pihak luar.
+quiz: Keunggulan sebuah wilayah dapat dibangun melalui … || pendidikan, teknologi, dan prasarana || undian || penutupan pelabuhan || pengurangan guru || Keunggulan tidak hanya berasal dari alam.
+task: Telusuri satu barang elektronik di rumah. Tulis negara perancang, pembuat, dan asal bahan mentahnya.
+disc: Daerah membutuhkan investor, investor membutuhkan daerah. Siapa yang posisinya lebih kuat, dan bagaimana menyeimbangkannya?
+pem: Mobil listrik melaju di negara jauh, bijihnya dari bukitmu. Bagian mana dari harganya yang sampai ke kampungmu? || Bukit, pabrik, dan mobil yang tersambung panah || sky(#eef4ea,#ffffff) + ground(172,#cbbf9b) + mount(65,172,130,75) + txt(205,140,"🏭",56) + txt(335,150,"🚗",50) + txt(135,120,"→",26) + txt(272,120,"→",26) + person(65,199,.8,#c2410c) + txt(200,40,"rantai yang panjang",20,#14306e) + txt(200,82,"siapa mendapat berapa?",15,#b91c1c) + txt(200,220,"bahan · olahan · produk",13,#7c2d12)
+lead: Tersambung dengan dunia itu penting. Lebih penting lagi menentukan di mata rantai mana kita berada.
+sec: Rantai pasok global || Bahan, pengolahan, perancangan, dan penjualan tersebar di banyak negara. || nilai membesar ke arah hilir
+sec: Keunggulan wilayah || Dapat berasal dari alam, letak, tenaga terampil, dan prasarana. || komparatif → kompetitif
+sec: Pengaruh kerja sama || Membawa modal, pasar, dan teknologi, tetapi juga risiko lingkungan dan ketergantungan. || peluang dan syarat
+sec: Empat syarat adil || Alih teknologi, pekerja setempat, perlindungan lingkungan, dan bagi hasil. || tulis dalam perjanjian
+lkpd: Merundingkan Perjanjian || 80 menit || Mainkan perundingan antara pemerintah daerah, investor asing, warga, dan nelayan. Tentukan angka untuk empat syarat. ;; Tabel perundingan: || Empat syarat perjanjian || Syarat;Tawaran investor;Permintaan warga;Kesepakatan;Cara mengawasi / Pekerja setempat (%);30;80;…;… / Pelatihan per tahun (orang);100;1.000;…;… / Dana lingkungan (% pendapatan);1;5;…;… / Bagi hasil daerah (%);4;12;…;…
+proj: Naik Satu Mata Rantai || Kelompok (4–5 orang) || Bagaimana satu produk daerah kita naik satu tahap dalam rantai pasok dunia? || Peta rantai pasok, hitungan nilai, dan rencana kerja sama untuk naik satu tahap. || Pilih satu produk, misalnya pala atau tuna. ;; Petakan rantai pasoknya. ;; Hitung nilai setiap tahap. ;; Tentukan mitra dan syaratnya. ;; Presentasikan kepada kelas sebagai investor. || “Dari tempat lewat menjadi tempat membuat.”
+game: Duel Rantai Dunia || 🏗️ || duel || Menangkan duel dengan memahami rantai pasok, keunggulan, dan syarat kerja sama. || Rantai pasok ;; Keunggulan ;; Syarat kerja sama
+g1: Bahan mentah, pabrik, toko, dan pembeli membentuk … || rantai pasok || rantai makanan || rantai gunung
+g1: Tahap yang menambah nilai pada bijih nikel adalah … || pengolahan || penggalian saja || penimbunan
+g1: Gangguan pelabuhan di satu negara dapat … || menghentikan pabrik negara lain || mengubah musim || memindahkan pulau
+g1: Merek dan rancangan biasanya memiliki nilai … || tinggi || nol || paling rendah
+g1: Produk akhir dari nikel yang sedang dicari dunia adalah … || baterai || garam || kertas
+g2: Pulau yang unggul menghasilkan tuna sebaiknya … || mengolah dan menjual tuna || memaksa menanam gandum || berhenti melaut
+g2: Keunggulan yang dibangun dengan keterampilan disebut … || kompetitif || kebetulan || iklim
+g2: Pelabuhan yang baik menurunkan … || ongkos kirim || jumlah pembeli || mutu barang
+g2: Kawasan ekonomi khusus memberi kemudahan bagi … || investasi dan ekspor || pencurian ikan || penebangan liar
+g2: Singapura maju walaupun sempit karena … || letak dan mutu manusianya || tambangnya || lahan sawahnya
+g3: Porsi pekerja setempat yang jelas mencegah … || kecemburuan || pelatihan || perdagangan
+g3: Dana reklamasi sebaiknya disetor … || di awal || setelah perusahaan pergi || jika diminta
+g3: Laporan bagi hasil perlu … || terbuka || rahasia || dihapus
+g3: Alih teknologi berhasil jika teknisi setempat … || mampu bekerja mandiri || hanya menonton || menjadi penjaga pintu
+g3: Jika perjanjian dilanggar, pemerintah dapat … || memberi sanksi || diam || memberi hadiah
+info: Wilayah dan Dunia || ⛓️:Rantai pasok:banyak negara ;; 💪:Keunggulan:alam dan keterampilan ;; 📜:Syarat:empat hal tertulis ;; 📈:Naik tahap:nilai lebih besar || Tempat membuat, bukan lewat
+flow: Menilai Investasi || io:Input: tawaran kerja sama ;; p:Petakan rantai pasok dan nilai daerah ;; p:Periksa empat syaratnya ;; d:Apakah warga dan lingkungan terlindungi?|Rundingkan lagi perjanjiannya ;; p:Setujui dengan pengawasan terbuka ;; io:Output: kerja sama yang adil
+## 12
+meta: sem=2 | el=3 | emoji=🚢 | model=PjBL | mode=project | tp=F.3.6
+title: Proyek Wilayahku dan Dunia
+desc: Merancang kerja sama antarwilayah atau antarnegara yang mendukung pembangunan berkelanjutan daerah.
+tt: Proyek – sekolah dua pulau, dua negara
+mt: Surat dari Seberang Laut
+text: Kelas XII di Ternate berkirim surel dengan sebuah sekolah pesisir di Filipina. Keduanya memiliki masalah yang sama: plastik di pantai dan harga ikan yang rendah. Percakapan berubah menjadi rencana.¶Mereka menyusun kerja sama kecil: lomba mengurangi plastik, pertukaran resep olahan ikan, dan peta sampah bersama. Kerja sama langsung antarsekolah atau antarkota di negara berbeda termasuk [[diplomasi warga]].¶Setiap pihak menulis apa yang diberikan dan apa yang diterima. Mereka menandatangani lembar kesepahaman dengan persetujuan kepala sekolah. Dokumen awal seperti ini disebut [[nota kesepahaman]].¶Setelah tiga bulan, plastik di dua pantai turun dari 210 menjadi 84 kilogram setiap minggu. Tiga resep baru dijual di koperasi. Perbedaan waktu dan bahasa sempat menyulitkan, tetapi mereka belajar menyesuaikan diri.¶Pada proyek ini kelompokmu merancang satu kerja sama. Pilih masalah wilayahmu, cari [[mitra]] yang tepat, susun kesepakatan yang adil, dan uji satu kegiatan kecil.
+focus: Diplomasi warga = kerja sama antarwarga, sekolah, atau kota dari negara yang berbeda ;; Nota kesepahaman = dokumen awal yang memuat maksud dan pembagian tugas kerja sama ;; Asas saling menguntungkan = kedua pihak memberi dan menerima manfaat yang seimbang
+fex: Dua sekolah dari dua negara membuat peta sampah bersama ;; Lembar berisi tujuan, tugas, dan jadwal kedua sekolah ;; Resep olahan ditukar dengan cara memilah plastik
+quiz: Plastik turun dari 210 menjadi 84 kg seminggu, yaitu berkurang … || 60% || 40% || 126% || 84% || 126/210.
+quiz: Dokumen awal yang memuat maksud dan tugas kerja sama disebut … || nota kesepahaman || akta kelahiran || paspor || rapor || Sering disingkat MoU.
+quiz: Kerja sama antarsekolah dari dua negara termasuk … || diplomasi warga || kerja sama militer || sengketa batas || imigrasi || Dilakukan oleh warga, bukan pemerintah pusat.
+quiz: Langkah pertama merancang kerja sama adalah … || menentukan masalah dan kebutuhan wilayah || memesan kaus || menandatangani dokumen || mengunggah foto || Mitra dipilih sesuai masalah.
+quiz: Tanda kerja sama yang adil adalah … || kedua pihak memberi dan menerima manfaat || satu pihak menanggung semua biaya || satu pihak menentukan semuanya || manfaatnya dirahasiakan || Asas saling menguntungkan.
+task: Tulis satu masalah wilayahmu dan dua calon mitra dari daerah atau negara lain yang memiliki masalah serupa.
+disc: Apa yang harus dilakukan jika mitra dari negara lain tidak menepati janji, sedangkan kegiatan sudah berjalan?
+pem: Sekolah di seberang laut mungkin memiliki masalah yang sama denganmu. Apa yang bisa kalian tukar? || Dua kelompok murid di dua pantai dengan perahu surat || sky(#e6f7ff,#ffffff) + sea(150,#7cc6e6,#3b8fbd) + ground(192,#ecd9a8) + person(55,196,.85,#2563c9) + person(100,196,.85,#e0405a) + person(305,196,.85,#0f766e) + person(350,196,.85,#7c3aed) + boat(202,176,.8) + txt(202,118,"✉️",30) + txt(200,40,"satu masalah, dua negara",20,#14306e) + txt(200,82,"210 → 84 kg",17,#0f766e) + txt(200,221,"masalah · mitra · sepakat · uji",13,#7c2d12)
+lead: Kerja sama dunia dapat dimulai dari satu surat yang jujur.
+sec: Memilih masalah dan mitra || Cari mitra yang memiliki masalah serupa atau kemampuan yang dibutuhkan. || serupa atau saling melengkapi
+sec: Menyusun kesepakatan || Tulis tujuan, tugas, manfaat, jadwal, dan cara menyelesaikan perbedaan. || beri ↔ terima
+sec: Menguji kegiatan kecil || Mulai dengan satu kegiatan sebulan. Jaga keamanan data dan dampingan guru. || kecil, aman, terukur
+sec: Mengukur dan melaporkan || Ukur dampak di kedua tempat dan laporkan dengan bahasa yang dipahami keduanya. || 210 → 84 kg = 60%
+lkpd: Lembar Kerja Sama || 80 menit dan pelaksanaan 4 minggu || Rancang satu kerja sama antarwilayah. Lengkapi pembagian memberi dan menerima, lalu uji satu kegiatan. ;; Tabel rancangan: || Rancangan kerja sama || Bagian;Wilayah kita;Mitra / Masalah;…;… / Yang dapat diberikan;…;… / Yang ingin diterima;…;… / Tugas dan jadwal;…;… / Risiko dan pencegahannya;…;… / Data awal;…;… / Data akhir;…;…
+proj: Wilayahku dan Dunia || Kelompok (4–6 orang) || Kerja sama seperti apa yang dapat membantu wilayah kita dan mitranya secara adil? || Nota kesepahaman, satu kegiatan yang diuji, dan laporan dampak dua bahasa. || Tentukan masalah dan ukur keadaan awal. ;; Pilih mitra bersama guru. ;; Susun nota kesepahaman. ;; Uji satu kegiatan selama empat minggu. ;; Ukur dampak dan presentasikan dalam dua bahasa. || “Beri, terima, tumbuh bersama.”
+game: Kabur dari Pulau Sendirian || 🚢 || escape || Sambungkan wilayahmu dengan memilih mitra, menyusun kesepakatan, dan mengukur dampak. || Masalah dan mitra ;; Kesepakatan ;; Dampak
+g1: Mitra yang tepat untuk masalah sampah pantai adalah … || sekolah pesisir || sekolah di gurun || toko perhiasan
+g1: Sebelum menghubungi sekolah luar negeri, murid harus melibatkan … || guru dan kepala sekolah || orang asing di gim || peramal
+g1: Wilayah yang saling melengkapi memiliki … || kebutuhan yang dapat ditukar || nama yang sama || jarak nol
+g1: Bahasa yang sering dipakai untuk surat antarnegara adalah … || Inggris || Latin || isyarat
+g1: Data yang tidak boleh dibagikan kepada mitra adalah … || sandi dan alamat rumah || nama kegiatan || jumlah sampah
+g2: Nota kesepahaman sebaiknya memuat … || tugas kedua pihak || ramalan cuaca || daftar belanja
+g2: Selisih waktu Ternate dan Manila adalah 1 jam. Rapat pukul 14.00 di Ternate sama dengan … di Manila || 13.00 || 15.00 || 12.00
+g2: Perbedaan pendapat diselesaikan dengan … || musyawarah || ancaman || pemutusan tanpa kabar
+g2: Kegiatan pertama sebaiknya … || kecil dan terukur || sangat besar || tanpa jadwal
+g2: Karya budaya mitra dipakai setelah ada … || izin || diskon || sensor
+g3: Dari 150 kg menjadi 60 kg berarti turun … || 60% || 40% || 90%
+g3: Dampak perlu diukur di … || kedua tempat || satu tempat saja || kantor pos
+g3: Laporan dua bahasa berguna agar … || kedua pihak memahami || kertas habis || nilai naik otomatis
+g3: Jika kegiatan berhasil, langkah berikutnya adalah … || memperluas dan menjadwalkan || berhenti || merahasiakan
+g3: Kerja sama yang adil memiliki asas … || saling menguntungkan || siapa cepat || yang kuat menang
+info: Wilayahku dan Dunia || 🎯:Masalah:mulai dari kebutuhan ;; 🤝:Mitra:serupa atau melengkapi ;; 📄:Sepakat:beri dan terima ;; 📏:Ukur:di dua tempat || Tumbuh bersama
+flow: Merancang Kerja Sama || io:Input: masalah wilayah ;; p:Cari mitra yang tepat bersama guru ;; p:Susun yang diberikan dan diterima ;; d:Apakah manfaat dan bebannya seimbang?|Rundingkan ulang pembagiannya ;; p:Uji satu kegiatan dan ukur di dua tempat ;; io:Output: kerja sama yang adil

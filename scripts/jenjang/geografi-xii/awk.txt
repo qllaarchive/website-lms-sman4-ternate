@@ -1,0 +1,84 @@
+## 1
+C Membagi Ruang Kelas | Di Kelas XI murid belajar membaca peta. Kini ia membagi denah sekolah menjadi beberapa bagian menurut kegunaannya seperti pada tabel berikut. Ia ingin tahu dasar pembagiannya. | Bagian;Kegunaan / Ruang kelas dan laboratorium;belajar / Kantin dan koperasi;jual beli / Lapangan;olahraga / Taman;resapan air
+P Bagian yang berguna sebagai resapan air adalah … || taman || kantin || lapangan || koperasi || Lihat kolom kegunaan.
+K Pernyataan yang benar adalah … || *Ruang dapat dikelompokkan menurut kegunaannya || *Laboratorium termasuk bagian belajar || *Setiap bagian memiliki ciri || Semua bagian memiliki kegunaan yang sama || Kantin dipakai untuk olahraga || Dasar pembagiannya kegunaan.
+C Dua Peta Pulau yang Sama | Dua murid menggambar peta Pulau Ternate. Yang pertama memakai batas kelurahan, yang kedua memakai jenis tanaman. Ringkasannya ditulis pada tabel berikut dan keduanya merasa benar. | Peta;Dasar pembagian;Jumlah bagian / Pertama;batas kelurahan;banyak / Kedua;jenis tanaman;4
+P Peta kedua dibuat berdasarkan … || jenis tanaman || batas kelurahan || jumlah penduduk || jalan raya || Lihat kolom dasar.
+G Tentukan Benar atau Salah. || Satu pulau dapat dibagi dengan beberapa cara =B ;; Hanya peta batas pemerintahan yang boleh dibuat =S || Dasarnya mengikuti kebutuhan.
+## 2
+C Toko Dekat dan Toko Jauh | Keluarga Fikri mencatat jarak ke empat tempat yang sering mereka datangi pada tabel berikut (data contoh). Fikri heran karena ada tempat yang selalu dekat dan ada yang jauh. | Tempat;Jarak (km);Didatangi / Warung;0,1;setiap hari / Pasar;2;seminggu sekali / Bank;4;sebulan sekali / Rumah sakit;7;jika sakit berat
+P Tempat yang paling sering didatangi berada pada jarak … || 0,1 km || 2 km || 4 km || 7 km || Warung didatangi setiap hari.
+K Pernyataan yang benar adalah … || *Kebutuhan harian dilayani tempat yang dekat || *Layanan khusus biasanya lebih jauh || *Rumah sakit melayani daerah yang luas || Bank berada di setiap gang || Warung melayani seluruh provinsi || Bandingkan jarak dan kekerapannya.
+C Kota yang Ramai | Setelah pelabuhan besar dibuka, sebuah kota contoh mencatat jumlah usaha di sekitarnya pada tabel berikut. Murid diminta menduga pengaruh pelabuhan bagi warga. | Tahun;Usaha di sekitar pelabuhan / 2018;24 / 2022;95 / 2026;210
+P Jumlah usaha dari tahun ke tahun … || bertambah || berkurang || tetap || tidak tercatat || Dari 24 menjadi 210.
+G Tentukan Benar atau Salah. || Satu kegiatan besar dapat memunculkan usaha lain =B ;; Pelabuhan membuat semua usaha tutup =S || Usahanya justru bertambah.
+## 3
+C Tukar Barang Dua Pulau | Dua pulau contoh saling mengirim barang setiap minggu. Isinya ditulis pada tabel berikut. Murid mencari alasan mengapa hubungan kedua pulau itu terus berlangsung. | Pulau pengirim;Barang yang dikirim / Halmahera;sayur, sagu, kelapa / Ternate;semen, gula, buku
+P Barang yang diperoleh Halmahera dari Ternate adalah … || semen, gula, dan buku || sayur dan sagu || kelapa || tidak ada || Lihat baris kedua.
+K Pernyataan yang benar adalah … || *Kedua pulau saling membutuhkan || *Barang bergerak dua arah || *Kapal penting bagi keduanya || Hanya satu pulau yang mendapat manfaat || Ternate mengirim sagu || Yang satu melengkapi yang lain.
+C Ketika Kapal Berhenti | Ombak tinggi menghentikan kapal selama seminggu. Harga tiga barang di sebuah pulau kecil contoh dicatat sebelum dan sesudahnya pada tabel berikut. Warga menghemat belanjaannya. | Barang;Sebelum (Rp);Sesudah (Rp) / Tomat per kg;15.000;45.000 / Telur per butir;2.500;4.000 / Ikan per kg;30.000;30.000
+P Barang yang harganya tidak berubah adalah … || ikan || tomat || telur || semuanya berubah || Ikan ditangkap di pulau itu sendiri.
+G Tentukan Benar atau Salah. || Barang dari luar pulau menjadi lebih mahal =B ;; Kapal tidak berpengaruh pada harga tomat =S || Harga tomat menjadi tiga kali semula.
+## 4
+C Dua Tempat Tinggal | Murid membandingkan tempat tinggal dua sepupunya pada tabel berikut. Ia diminta menyebutkan ciri yang menunjukkan desa dan kota tanpa merendahkan salah satunya. | Ciri;Tempat Ani;Tempat Beno / Pekerjaan utama;berkebun;jasa dan dagang / Jarak antarrumah;jauh;rapat / Kendaraan umum;sedikit;banyak
+P Tempat tinggal Beno lebih menunjukkan ciri … || kota || desa || hutan || laut || Rumahnya rapat dan pekerjaannya jasa.
+K Pernyataan yang benar adalah … || *Ani tinggal di daerah pertanian || *Desa dan kota memiliki kelebihan masing-masing || *Pekerjaan warganya berbeda || Desa selalu lebih buruk || Kota tidak memerlukan desa || Kota mendapat pangan dari desa.
+C Kebun yang Berkurang | Luas kebun di pinggir sebuah kota contoh dicatat pada tiga tahun berbeda seperti pada tabel berikut. Sebagian besar berubah menjadi rumah dan toko. Petani yang tersisa mulai khawatir. | Tahun;Luas kebun (ha) / 2010;400 / 2018;260 / 2026;120
+P Berapa luas kebun yang hilang dari 2010 sampai 2026? || 280 ha || 120 ha || 140 ha || 520 ha || 400 − 120.
+G Tentukan Benar atau Salah. || Berkurangnya kebun dapat memengaruhi pasokan sayur =B ;; Kebun yang menjadi toko tetap menyerap air hujan sama banyak =S || Lahan yang tertutup sulit menyerap air.
+## 5
+C Tempat yang Cocok | Murid mencocokkan empat keadaan lahan dengan pemakaiannya pada tabel berikut. Satu pasangan tampak berbahaya dan harus dibetulkan sebelum gambarnya dipasang. | Keadaan lahan;Pemakaian / Tanah subur dan landai;kebun / Lereng sangat curam;perumahan / Teluk tenang;pelabuhan / Mata air;dijaga hijau
+P Pasangan yang berbahaya adalah … || lereng curam untuk perumahan || tanah subur untuk kebun || teluk untuk pelabuhan || mata air dijaga hijau || Lereng curam rawan longsor.
+K Pernyataan yang benar adalah … || *Letak kegiatan harus sesuai dengan keadaan tanah || *Mata air perlu dijaga || *Teluk yang tenang aman bagi kapal || Semua lahan cocok untuk rumah || Lereng curam paling aman || Keadaan lahan dibaca lebih dahulu.
+C Wisata yang Terlalu Ramai | Sebuah pulau kecil contoh mencatat wisatawan dan persediaan air bersihnya pada tabel berikut. Warga mulai membeli air dari pulau lain dengan harga mahal. | Tahun;Wisatawan per hari;Air bersih tersisa (%) / 2022;100;60 / 2024;400;25 / 2026;900;0
+P Pada tahun 2026 air bersih yang tersisa adalah … || habis || 60% || 25% || 900% || Tersisa 0%.
+G Tentukan Benar atau Salah. || Jumlah wisatawan perlu disesuaikan dengan persediaan air =B ;; Pulau kecil dapat menampung orang tanpa batas =S || Airnya habis ketika wisatawan terlalu banyak.
+## 6
+C Peta di Kertas Bening | Tim murid menumpuk peta banjir dan peta rumah yang digambar pada kertas bening. Jumlah rumah di setiap daerah ditulis pada tabel berikut (data contoh). | Daerah;Sering banjir;Jumlah rumah / A;ya;22 / B;tidak;40 / C;ya;5
+P Berapa rumah yang berada di daerah sering banjir? || 27 || 22 || 62 || 40 || 22 + 5.
+K Langkah yang tepat adalah … || *mendahulukan daerah A || *bertanya kepada warga daerah A dan C || *mencari penyebab banjirnya || membangun lebih banyak rumah di A || mengabaikan daerah C || Daerah dengan rumah terbanyak yang rawan didahulukan.
+C Memilih dengan Data | Kampung contoh memiliki dana Rp50.000.000. Tiga usul warga dinilai menurut jumlah orang yang terbantu dan biayanya pada tabel berikut. Rapat berlangsung malam ini. | Usul;Orang terbantu;Biaya (Rp) / Saluran air;180;40.000.000 / Gapura;0;45.000.000 / Lampu jalan;120;30.000.000
+P Usul yang membantu orang paling banyak adalah … || saluran air || gapura || lampu jalan || semuanya sama || Membantu 180 orang.
+G Tentukan Benar atau Salah. || Dana itu cukup untuk saluran air =B ;; Saluran air dan lampu dapat dibiayai sekaligus =S || Jumlahnya Rp70.000.000.
+## 7
+C Rapor Dua Kabupaten | Murid membandingkan dua kabupaten contoh dengan tiga ukuran pada tabel berikut. Ia ingin tahu apakah kabupaten yang lebih kaya selalu memiliki warga yang lebih sehat dan terdidik. | Ukuran;Kabupaten A;Kabupaten B / Pendapatan per orang (juta Rp);90;55 / Harapan hidup (tahun);65;72 / Lama sekolah (tahun);7;10
+P Kabupaten dengan harapan hidup lebih tinggi adalah … || B || A || keduanya sama || tidak ada || 72 tahun.
+K Pernyataan yang benar adalah … || *Kabupaten A lebih kaya || *Warga B bersekolah lebih lama || *Kekayaan belum tentu diikuti kesehatan || Kabupaten B lebih kaya || Kabupaten A unggul dalam semua ukuran || Lihat ketiga ukurannya.
+C Dokter di Dua Tempat | Jumlah dokter dan penduduk di kota dan pulau kecil contoh ditulis pada tabel berikut. Murid membahas arti pemerataan layanan kesehatan bagi semua warga. | Tempat;Penduduk;Dokter / Kota;100.000;80 / Pulau kecil;6.000;1
+P Satu dokter di pulau kecil melayani … orang. || 6.000 || 1.250 || 100.000 || 80 || 6.000/1.
+G Tentukan Benar atau Salah. || Pulau kecil kekurangan dokter dibanding kota =B ;; Layanan kesehatan sudah merata =S || Di kota satu dokter melayani 1.250 orang.
+## 8
+C Bertukar Kebutuhan | Tiga negara contoh memiliki kelebihan dan kekurangan yang berbeda seperti pada tabel berikut. Murid mencari pasangan negara yang dapat saling membantu. | Negara;Berlebih;Kekurangan / A;beras;mesin / B;mesin;beras / C;ikan;gandum
+P Pasangan negara yang saling melengkapi adalah … || A dan B || A dan C || B dan C || tidak ada || Yang satu memiliki kebutuhan yang lain.
+K Pernyataan yang benar adalah … || *Kerja sama terjadi karena kebutuhan berbeda || *Negara A dapat mengirim beras ke B || *Negara C memerlukan negara penghasil gandum || Semua negara memiliki barang yang sama || Negara B kelebihan beras || Saling melengkapi menjadi alasan bekerja sama.
+C Asap Menyeberang Laut | Kebakaran hutan di satu negara menimbulkan asap yang terbawa angin. Jumlah sekolah yang libur di tiga negara contoh ditulis pada tabel berikut. Murid membahas siapa yang harus bertindak. | Negara;Sekolah libur / Tempat kebakaran;420 / Tetangga pertama;130 / Tetangga kedua;45
+P Berapa negara yang terkena dampak? || tiga || satu || dua || tidak ada || Asap melewati batas negara.
+G Tentukan Benar atau Salah. || Masalah itu perlu diselesaikan bersama =B ;; Asap berhenti di garis batas negara =S || Dua negara tetangga ikut terdampak.
+## 9
+C Janji dan Kenyataan | Dua sekolah berjanji mengurangi sampah plastik. Keadaan enam bulan kemudian ditulis pada tabel berikut (data contoh). Murid diminta menentukan sekolah yang menepati janjinya. | Sekolah;Janji;Hasil / A;turun 50%;turun 52% / B;turun 50%;tidak diukur
+P Sekolah yang dapat membuktikan janjinya adalah … || A || B || keduanya || tidak ada || Hasilnya diukur.
+K Pernyataan yang benar adalah … || *Janji perlu diperiksa hasilnya || *Sekolah B perlu mengukur || *Data membuat janji dapat dipercaya || Janji selalu sama dengan kenyataan || Sekolah A gagal || Bukti diperlukan.
+C Karang yang Dijaga Bersama | Tiga kampung menjaga satu daerah karang. Persentase karang hidup dicatat sebelum dan sesudah mereka membuat aturan bersama pada tabel berikut (data contoh). | Tahun;Karang hidup (%) / 2022;30 / 2024;36 / 2026;45
+P Karang hidup dari 2022 sampai 2026 … || naik 15 poin persen || turun 15 poin persen || tetap || naik 45 poin persen || 45 − 30.
+G Tentukan Benar atau Salah. || Aturan bersama dapat membantu alam pulih =B ;; Cukup satu kampung yang menjaga walaupun yang lain merusak =S || Karangnya dipakai bersama.
+## 10
+C Mengukur Jarak di Laut | Nelayan menyebut jarak dengan mil laut. Murid mengubahnya menjadi kilometer seperti pada tabel berikut dengan pembulatan. Satu mil laut kira-kira 1,85 kilometer. | Mil laut;Kilometer / 1;1,85 / 10;18,5 / 100;185
+P Jarak 200 mil laut kira-kira sama dengan … || 370 km || 200 km || 185 km || 108 km || 200 × 1,85.
+K Pernyataan yang benar adalah … || *Mil laut dipakai untuk mengukur jarak di laut || *Satu mil laut lebih panjang daripada satu kilometer || *Sepuluh mil laut sekitar 18,5 km || Mil laut dipakai mengukur berat || Seratus mil laut sama dengan 100 km || Kalikan dengan 1,85.
+C Halaman Bersama | Dua keluarga memiliki halaman yang bersambung tanpa pagar. Mereka membandingkan tiga cara menentukan batas pada tabel berikut. Murid menghubungkannya dengan batas negara di laut. | Cara;Akibat / Memasang pagar sendiri pada malam hari;bertengkar / Mengukur bersama dan bersepakat;rukun / Membiarkan;sering salah paham
+P Cara yang paling baik adalah … || mengukur bersama dan bersepakat || memasang pagar sendiri || membiarkan || semuanya || Kedua pihak menerima hasilnya.
+G Tentukan Benar atau Salah. || Batas sebaiknya ditentukan lewat pembicaraan =B ;; Yang lebih kuat boleh menentukan sendiri =S || Cara itu menimbulkan pertikaian.
+## 11
+C Asal Bagian Sepeda | Murid membongkar informasi asal bagian sepedanya dan menuliskannya pada tabel berikut (data contoh). Ia terkejut karena satu sepeda dibuat oleh pekerja dari banyak negara. | Bagian;Asal / Rangka;Taiwan / Ban;Indonesia / Rem;Jepang / Dirakit;Indonesia
+P Bagian yang berasal dari Jepang adalah … || rem || rangka || ban || tidak ada || Lihat baris ketiga.
+K Pernyataan yang benar adalah … || *Satu barang dapat dibuat di beberapa negara || *Indonesia ikut membuat sepeda itu || *Gangguan di satu negara dapat memengaruhi pembuatannya || Semua bagian dari Indonesia || Sepeda itu dirakit di Jepang || Barang modern memiliki rantai yang panjang.
+C Siapa Mendapat Berapa | Harga sebuah produk contoh Rp100.000 dibagi kepada empat pihak seperti pada tabel berikut. Murid membandingkan bagian pengambil bahan mentah dan pemilik merek. | Pihak;Bagian (Rp) / Pengambil bahan mentah;8.000 / Pabrik;22.000 / Pemilik merek;45.000 / Toko;25.000
+P Bagian terbesar diterima oleh … || pemilik merek || pabrik || toko || pengambil bahan mentah || Rp45.000.
+G Tentukan Benar atau Salah. || Pengambil bahan mentah menerima bagian terkecil =B ;; Semua pihak menerima bagian yang sama =S || Bagiannya berbeda-beda.
+## 12
+C Mencari Teman Kerja Sama | Kelas XII ingin mengurangi plastik di pantai dan mencari sekolah mitra. Tiga calon mitra ditulis pada tabel berikut. Mereka memilih yang masalahnya paling serupa. | Sekolah;Letak;Masalah / Sekolah Teluk;pesisir;plastik di pantai / Sekolah Bukit;pegunungan;longsor / Sekolah Kota;tengah kota;kemacetan
+P Mitra yang paling tepat adalah … || Sekolah Teluk || Sekolah Bukit || Sekolah Kota || tidak ada || Masalahnya sama.
+K Hal yang perlu disepakati adalah … || *tujuan bersama || *tugas setiap sekolah || *jadwal kegiatan || kata sandi murid || siapa yang paling hebat || Kesepakatan membuat kerja sama jelas.
+C Memberi dan Menerima | Dua sekolah menulis apa yang diberikan dan diterima dalam kerja sama mereka pada tabel berikut. Guru meminta murid memeriksa apakah kerja sama itu seimbang. | Sekolah;Memberi;Menerima / Kita;resep olahan ikan;cara memilah plastik / Mitra;cara memilah plastik;resep olahan ikan
+P Kerja sama itu bersifat … || saling menguntungkan || berat sebelah || rahasia || paksaan || Keduanya memberi dan menerima.
+G Tentukan Benar atau Salah. || Kedua sekolah mendapat ilmu baru =B ;; Hanya sekolah kita yang mendapat manfaat =S || Mitra juga menerima resep.

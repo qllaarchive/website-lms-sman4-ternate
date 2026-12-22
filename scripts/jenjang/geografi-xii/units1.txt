@@ -1,0 +1,252 @@
+## 1
+meta: sem=1 | el=1 | emoji=🗺️ | model=Discovery | mode=read | tp=F.1.1
+title: Konsep Dasar Wilayah
+desc: Menjelaskan pengertian wilayah serta perbedaan wilayah formal, fungsional, dan perseptual.
+tt: Kasus – di mana batas Pasar Bahari
+mt: Garis yang Tidak Terlihat
+text: Guru meminta murid menggambar batas “Kampung Rempah”. Hasilnya berbeda-beda. Ada yang memakai batas kelurahan, ada yang memakai kebun pala, dan ada yang memakai jangkauan pasarnya. Siapa yang benar?¶[[Wilayah]] adalah bagian permukaan bumi yang memiliki ciri tertentu sehingga dapat dibedakan dari bagian lain. Cirinya dapat berupa alam, budaya, ekonomi, atau pemerintahan.¶Wilayah yang dibatasi oleh keseragaman ciri disebut wilayah [[formal]], misalnya wilayah perkebunan pala atau wilayah beriklim tropis. Wilayah yang disatukan oleh hubungan dengan satu pusat disebut wilayah [[fungsional]], misalnya jangkauan pelabuhan, sinyal menara, atau pelanggan pasar.¶Ada pula wilayah [[perseptual]] yang hidup di pikiran warga. Kata “kota lama” atau “daerah atas” tidak selalu memiliki garis resmi, tetapi semua orang memahaminya.¶Ketiga peta murid ternyata benar. Kelurahan memakai ciri pemerintahan, kebun pala memakai keseragaman, dan pasar memakai hubungan. Batas wilayah bergantung pada tujuan kita menggambarnya.
+focus: Wilayah formal = wilayah yang dibatasi oleh keseragaman ciri alam atau sosial ;; Wilayah fungsional = wilayah yang disatukan oleh hubungan dengan satu pusat ;; Wilayah perseptual = wilayah yang dibentuk oleh anggapan bersama warga
+fex: Hamparan kebun pala di lereng gunung ;; Daerah yang warganya berbelanja ke Pasar Bahari ;; Sebutan “kota lama” bagi warga
+quiz: Wilayah yang dibatasi oleh kesamaan tanaman utama termasuk wilayah … || formal || fungsional || perseptual || maritim || Dasarnya keseragaman ciri.
+quiz: Jangkauan pelanggan sebuah pasar termasuk wilayah … || fungsional || formal || perseptual || iklim || Disatukan oleh hubungan dengan pusat.
+quiz: Sebutan “daerah atas” tanpa batas resmi termasuk wilayah … || perseptual || formal || administratif || fungsional || Dibentuk oleh anggapan warga.
+quiz: Peta batas wilayah dapat berbeda karena … || tujuan dan dasar penggambarannya berbeda || bumi berubah bentuk setiap jam || kertasnya berbeda || skala selalu salah || Dasar pembatasannya dipilih sesuai tujuan.
+quiz: Kota Ternate sebagai daerah pemerintahan termasuk wilayah … || administratif || perseptual || iklim || flora || Batasnya ditetapkan pemerintah.
+task: Gambar peta daerah yang kamu sebut “kampungku”. Mintalah satu anggota keluarga menggambar versinya, lalu bandingkan.
+disc: Batas kelurahan sering memotong satu kampung adat. Bagaimana cara menghormati keduanya?
+pem: Tiga temanmu menggambar batas kampung yang sama dengan hasil berbeda. Apakah harus ada yang salah? || Peta besar dengan tiga murid yang menunjuk || sky(#eaf4ff,#ffffff) + ground(176,#d8cfae) + txt(200,112,"🗺️",60) + person(70,197,.85,#2563c9) + person(200,201,.6,#e0405a) + person(330,197,.85,#0f766e) + txt(200,40,"di mana batasnya?",20,#14306e) + txt(200,220,"ciri · hubungan · anggapan",13,#7c2d12)
+lead: Wilayah bukan sekadar garis. Ia adalah cara kita mengelompokkan ruang untuk tujuan tertentu.
+sec: Pengertian wilayah || Bagian permukaan bumi dengan ciri yang membedakannya dari sekitarnya. || ciri + batas + tujuan
+sec: Wilayah formal || Seragam dalam hal alam, tanaman, bahasa, atau pemerintahan. || seragam
+sec: Wilayah fungsional || Terdiri atas pusat dan daerah pengaruh yang saling berhubungan. || pusat ↔ daerah pengaruh
+sec: Wilayah, daerah, dan kawasan || Daerah berkaitan dengan pemerintahan. Kawasan berkaitan dengan fungsi, misalnya kawasan lindung dan kawasan industri. || istilah mengikuti fungsinya
+lkpd: Tiga Peta Satu Kampung || 80 menit || Buat tiga peta dari tempat yang sama dengan dasar berbeda. Bandingkan batasnya dan jelaskan kegunaannya. ;; Tabel perbandingan: || Tiga cara membatasi wilayah || Dasar;Batas yang digambar;Jenis wilayah;Kegunaannya / Pemerintahan;…;…;… / Penggunaan lahan;…;…;… / Hubungan dengan pasar atau sekolah;…;…;… / Anggapan warga;…;…;…
+proj: Atlas Mini Kampung || Kelompok (3–4 orang) || Bagaimana satu tempat dapat digambarkan dengan beberapa jenis wilayah? || Atlas digital berisi empat peta dengan legenda dan penjelasan. || Pilih satu kampung. ;; Kumpulkan data batas, lahan, dan pelanggan pasar. ;; Tanyakan sebutan tempat kepada warga. ;; Buat petanya dengan aplikasi. ;; Jelaskan kegunaan setiap peta. || “Satu tempat, banyak peta.”
+game: Roket Batas Wilayah || 🗺️ || rocket || Luncurkan roket pemetaan dengan mengenali jenis dan ciri wilayah. || Jenis wilayah ;; Ciri dan batas ;; Istilah
+g1: Wilayah pegunungan kapur termasuk wilayah … || formal || fungsional || perseptual
+g1: Daerah layanan rumah sakit termasuk wilayah … || fungsional || formal || iklim
+g1: Sebutan “kampung tua” termasuk wilayah … || perseptual || fungsional || administratif
+g1: Wilayah berbahasa Tidore termasuk wilayah … || formal || fungsional || maritim
+g1: Jaringan pelanggan listrik dari satu pembangkit termasuk wilayah … || fungsional || perseptual || formal
+g2: Dasar wilayah formal adalah … || keseragaman || hubungan || anggapan
+g2: Unsur utama wilayah fungsional adalah pusat dan … || daerah pengaruh || puncak gunung || garis bujur
+g2: Batas wilayah iklim ditentukan oleh … || suhu dan hujan || jumlah pasar || bahasa
+g2: Batas wilayah administratif ditentukan oleh … || pemerintah || angin || pelanggan
+g2: Batas wilayah fungsional dapat berubah jika … || jalan baru dibuka || langit cerah || peta dilipat
+g3: Istilah untuk wilayah dengan fungsi tertentu adalah … || kawasan || benua || koordinat
+g3: Hutan yang dijaga untuk resapan air termasuk kawasan … || lindung || industri || niaga
+g3: Tempat pabrik berkumpul disebut kawasan … || industri || lindung || pesisir
+g3: Kabupaten termasuk … || daerah administrasi || wilayah iklim || wilayah fauna
+g3: Memilih dasar pembatasan harus sesuai dengan … || tujuan || warna kertas || nama pembuat
+info: Jenis Wilayah || 🟩:Formal:cirinya seragam ;; 🎯:Fungsional:pusat dan pengaruh ;; 💭:Perseptual:anggapan warga ;; 🏛️:Administratif:ditetapkan pemerintah || Batas mengikuti tujuan
+flow: Menentukan Jenis Wilayah || io:Input: satu bagian permukaan bumi ;; p:Tentukan tujuan pembatasannya ;; p:Cari ciri yang seragam atau pusatnya ;; d:Apakah wilayah itu disatukan oleh hubungan dengan pusat?|Golongkan sebagai wilayah formal ;; p:Gambar jangkauan daerah pengaruhnya ;; io:Output: peta wilayah yang beralasan
+## 2
+meta: sem=1 | el=1 | emoji=📌 | model=PBL | mode=read | tp=F.1.2
+title: Perwilayahan dan Pusat Pertumbuhan
+desc: Menjelaskan perwilayahan, teori tempat yang sentral, dan pengaruh pusat pertumbuhan.
+tt: Kasus – memilih lokasi rumah sakit
+mt: Satu Rumah Sakit untuk Lima Pulau
+text: Pemerintah hanya mampu membangun satu rumah sakit untuk lima pulau. Setiap pulau meminta dibangun di tempatnya. Bagaimana memutuskannya dengan adil?¶[[Perwilayahan]] adalah pengelompokan wilayah menurut dasar tertentu untuk memudahkan pengelolaan. Dasarnya dapat berupa keseragaman, hubungan, atau tujuan program.¶Walter Christaller menjelaskan [[tempat sentral]], yaitu pusat yang melayani daerah di sekitarnya. Ada dua ukuran penting. Ambang adalah jumlah penduduk paling sedikit agar layanan dapat bertahan. Jangkauan adalah jarak terjauh yang masih mau ditempuh orang.¶Pada tahun 1955 François Perroux memperkenalkan [[kutub pertumbuhan]]: kegiatan ekonomi tumbuh di titik tertentu, lalu memengaruhi sekitarnya. Pengaruh baik yang menyebar disebut spread effect atau trickling down. Pengaruh yang menyedot sumber daya sekitarnya disebut backwash effect.¶Tim perencana memilih Pulau Tengah. Penduduknya bukan yang terbanyak, tetapi jumlah waktu tempuh semua warga paling kecil. Mereka juga menambah kapal ambulans agar pulau terluar tidak tertinggal.
+focus: Perwilayahan = pengelompokan wilayah berdasarkan dasar tertentu untuk pengelolaan ;; Ambang penduduk = jumlah penduduk paling sedikit agar suatu layanan dapat bertahan ;; Pusat pertumbuhan = wilayah yang tumbuh cepat dan memengaruhi sekitarnya
+fex: Membagi kabupaten menjadi zona pesisir dan pegunungan ;; Bioskop memerlukan sekitar 50.000 penduduk (data contoh) ;; Kawasan pelabuhan yang memunculkan bengkel dan pasar
+quiz: Teori tempat yang sentral dikemukakan oleh … || Walter Christaller || Alfred Wegener || Arjun Appadurai || Irving Janis || Teorinya menjelaskan pusat layanan.
+quiz: Jarak terjauh yang masih mau ditempuh orang untuk suatu layanan disebut … || jangkauan || ambang || skala || lintang || Dalam teori Christaller disebut range.
+quiz: Jumlah penduduk minimum agar layanan bertahan disebut … || ambang || jangkauan || kepadatan || rasio || Dalam teori Christaller disebut threshold.
+quiz: Pemuda dan modal desa tersedot ke kota yang tumbuh. Gejala ini disebut … || backwash effect || spread effect || efek rumah kaca || inversi || Pusat menarik sumber daya sekitarnya.
+quiz: Rumah sakit dibangun di Pulau Tengah karena … || jumlah waktu tempuh seluruh warga paling kecil || penduduknya paling sedikit || namanya paling indah || tidak memiliki laut || Akses semua pulau dipertimbangkan.
+task: Daftar lima layanan yang dipakai keluargamu. Tulis jarak dan pusat layanannya, lalu urutkan dari yang paling jauh.
+disc: Haruskah pemerintah membangun di pusat yang sudah maju agar cepat tumbuh, atau di daerah tertinggal agar adil?
+pem: Hanya ada uang untuk satu rumah sakit. Di pulau mana kamu akan membangunnya dan apa ukurannya? || Rumah sakit di pulau tengah dengan kapal dari pulau lain || sky(#e6f5ff,#ffffff) + sea(150,#7cc6e6,#3b8fbd) + mount(200,170,170,45) + txt(200,115,"🏥",56) + boat(75,185,.8) + boat(325,185,.8) + txt(75,125,"40 menit",14,#1d4ed8) + txt(325,125,"55 menit",14,#b91c1c) + txt(200,40,"satu layanan, lima pulau",20,#14306e) + txt(200,218,"ambang · jangkauan · adil",14,#ffffff)
+lead: Menentukan pusat berarti menentukan siapa yang mudah dilayani dan siapa yang harus dibantu.
+sec: Dasar perwilayahan || Pengelompokan dapat memakai satu ciri, banyak ciri, hubungan dengan pusat, atau tujuan program. || pilih dasar sesuai masalah
+sec: Tempat yang sentral || Pusat memiliki ambang dan jangkauan. Layanan langka berada di pusat yang lebih besar. || threshold dan range
+sec: Kutub pertumbuhan || Industri pendorong memunculkan kegiatan lain. Pengaruhnya dapat menyebar atau menyedot. || spread vs backwash
+sec: Penerapan di Indonesia || Pusat kegiatan nasional, kawasan ekonomi khusus, dan kabupaten baru perlu dinilai pengaruhnya bagi sekitar. || KEK Morotai, contoh di Maluku Utara
+lkpd: Memilih Pulau Layanan || 80 menit || Hitung jumlah orang-menit dari setiap pilihan lokasi. Pilih lokasi terbaik dan rancang bantuan bagi pulau yang paling jauh. ;; Tabel perhitungan: || Lokasi rumah sakit || Pulau;Penduduk;Waktu ke Pulau Besar;Waktu ke Pulau Tengah;Orang-menit terkecil / Besar;8.000;0;45;… / Tengah;5.000;45;0;… / Utara;4.000;80;30;… / Selatan;4.000;85;35;… / Luar;2.000;120;70;…
+proj: Dewan Penentu Lokasi || Kelompok (4–5 orang) || Di mana satu layanan baru sebaiknya dibangun agar adil bagi semua kampung? || Peta usulan lokasi dengan perhitungan ambang, jangkauan, dan bantuan bagi daerah terjauh. || Pilih satu layanan, misalnya perpustakaan. ;; Kumpulkan data penduduk dan waktu tempuh. ;; Hitung tiga pilihan lokasi. ;; Rancang bantuan bagi daerah terjauh. ;; Sampaikan dalam sidang kelas. || “Pusat yang baik memikirkan yang terjauh.”
+game: Duel Pusat Pertumbuhan || 📌 || duel || Menangkan duel dengan memahami tempat sentral, ambang, jangkauan, dan pengaruh pusat. || Perwilayahan ;; Tempat sentral ;; Kutub pertumbuhan
+g1: Mengelompokkan kecamatan menurut jenis tanah termasuk perwilayahan … || formal || fungsional || perseptual
+g1: Mengelompokkan desa menurut puskesmas rujukannya termasuk perwilayahan … || fungsional || formal || iklim
+g1: Tujuan perwilayahan adalah … || memudahkan pengelolaan || memperbesar pulau || menghapus batas
+g1: Membagi provinsi menjadi zona rawan bencana berguna untuk … || mitigasi || hiburan || lelang
+g1: Dasar perwilayahan dipilih berdasarkan … || tujuan || warna peta || nama pejabat
+g2: Warung kecil memiliki ambang … || rendah || sangat tinggi || nol
+g2: Rumah sakit khusus jantung memiliki jangkauan … || luas || sempit || nol
+g2: Layanan yang dipakai setiap hari biasanya berada … || dekat || jauh || di ibu kota saja
+g2: Bentuk daerah pelayanan dalam teori Christaller adalah … || segi enam || lingkaran sempurna || segitiga
+g2: Jika penduduk kurang dari ambang, layanan akan … || sulit bertahan || berkembang pesat || gratis
+g3: Pengaruh baik pusat yang menyebar ke sekitarnya disebut … || spread effect || backwash effect || lag effect
+g3: Tokoh kutub pertumbuhan adalah … || François Perroux || Walter Christaller || Alfred Weber
+g3: Pelabuhan yang memunculkan hotel dan bengkel menunjukkan … || kutub pertumbuhan || wilayah iklim || abrasi
+g3: Untuk mengurangi backwash, desa memerlukan … || pekerjaan dan layanan setempat || pagar || larangan sekolah
+g3: Kawasan ekonomi khusus di Maluku Utara berada di … || Morotai || Hiri || Moti
+info: Pusat dan Pengaruh || 📍:Pusat:tempat layanan berkumpul ;; 👥:Ambang:penduduk minimum ;; 📏:Jangkauan:jarak terjauh ;; ↔️:Pengaruh:menyebar atau menyedot || Ingat yang terjauh
+flow: Memilih Lokasi Layanan || io:Input: satu layanan baru ;; p:Periksa ambang penduduknya ;; p:Hitung waktu tempuh dari semua daerah ;; d:Apakah daerah terjauh masih terjangkau?|Tambahkan kapal atau layanan keliling ;; p:Tetapkan lokasi dan pantau pengaruhnya ;; io:Output: lokasi yang adil
+## 3
+meta: sem=1 | el=1 | emoji=🔗 | model=PBL | mode=read | tp=F.1.3
+title: Interaksi Antarwilayah
+desc: Menganalisis sebab, kekuatan, dan pengaruh interaksi antarwilayah dengan data.
+tt: Kasus – kapal sayur dari Jailolo
+mt: Sayur Datang, Ikan Pergi
+text: Setiap subuh kapal kecil membawa sayur dari Halmahera ke Ternate. Sorenya kapal yang sama pulang membawa gula, semen, dan buku. Kedua pihak saling membutuhkan.¶Hubungan timbal balik antara dua wilayah atau lebih yang menimbulkan gejala baru disebut [[interaksi]] antarwilayah. Bentuknya perpindahan orang, barang, uang, dan informasi.¶Edward Ullman menyebut tiga syaratnya. Pertama, saling melengkapi atau [[komplementaritas]]. Kedua, tidak ada kesempatan antara yang lebih menarik. Ketiga, barang atau orang mudah dipindahkan.¶Kekuatan interaksi dapat diperkirakan dengan model [[gravitasi]]: makin besar penduduk dan makin dekat jaraknya, makin kuat hubungannya. Rumusnya penduduk wilayah pertama dikali penduduk wilayah kedua, lalu dibagi kuadrat jaraknya.¶Jalan dan jalur kapal juga dapat dinilai. Indeks konektivitas dihitung dengan membagi jumlah jalur dengan jumlah tempat. Setelah dermaga baru dibuka, indeks lima pelabuhan naik dari 0,8 menjadi 1,4. Harga sayur turun dan anak pulau lebih mudah bersekolah.
+focus: Interaksi antarwilayah = hubungan timbal balik antarwilayah yang menimbulkan gejala baru ;; Komplementaritas = keadaan dua wilayah yang saling melengkapi kebutuhan ;; Indeks konektivitas = perbandingan jumlah jalur dengan jumlah tempat yang dihubungkan
+fex: Sayur Halmahera ditukar dengan semen dan buku dari Ternate ;; Pulau penghasil ikan dan pulau penghasil beras ;; Tujuh jalur menghubungkan lima pelabuhan, indeksnya 1,4
+quiz: Dua pulau saling memasok ikan dan beras. Syarat interaksi yang terpenuhi adalah … || saling melengkapi || kesempatan antara || isolasi || kepadatan || Kebutuhan keduanya berbeda.
+quiz: Pembeli dari Ternate beralih ke Tidore karena sayurnya sama dan lebih dekat. Ini contoh … || kesempatan antara || komplementaritas || konektivitas || reklamasi || Ada pilihan yang lebih menguntungkan.
+quiz: Dalam model gravitasi, jika jarak dua kali lebih jauh, kekuatan interaksi menjadi … || seperempatnya || setengahnya || dua kali || empat kali || Dibagi kuadrat jarak.
+quiz: Tujuh jalur menghubungkan lima pelabuhan. Indeks konektivitasnya … || 1,4 || 0,7 || 35 || 12 || 7/5.
+quiz: Dampak baik dermaga baru pada cerita itu adalah … || harga sayur turun dan sekolah lebih mudah dijangkau || kapal berhenti || pulau menjadi terpencil || jumlah jalur berkurang || Konektivitas membaik.
+task: Catat asal lima barang di dapurmu dan cara barang itu sampai ke rumah.
+disc: Jalan dan dermaga baru mempermudah semua orang. Apakah mungkin ada pihak yang justru dirugikan?
+pem: Jika kapal dari Halmahera berhenti seminggu, apa yang hilang dari meja makanmu? || Kapal sayur di antara dua pulau || sky(#e8f7ee,#ffffff) + sea(150,#7cc6e6,#3b8fbd) + mount(60,155,150,60) + mount(340,155,150,70) + boat(200,178,1.1) + txt(130,110,"🥬 →",24) + txt(272,110,"← 📚",24) + txt(200,40,"saling membutuhkan",20,#14306e) + txt(200,216,"orang · barang · uang · informasi",13,#ffffff)
+lead: Tidak ada pulau yang benar-benar hidup sendiri.
+sec: Bentuk interaksi || Mobilitas orang, aliran barang, uang, dan informasi menghubungkan wilayah. || timbal balik
+sec: Tiga syarat Ullman || Saling melengkapi, tidak ada kesempatan antara, dan mudah dipindahkan. || butuh + tidak ada pilihan lebih baik + mudah
+sec: Mengukur kekuatan || Model gravitasi memakai penduduk dan jarak. Titik henti menentukan batas pengaruh dua pusat. || I = P₁ × P₂ / d²
+sec: Konektivitas || Jumlah jalur dibagi jumlah tempat. Makin besar nilainya, makin banyak pilihan perjalanan. || β = jalur / tempat
+lkpd: Menghitung Tarikan Tiga Pulau || 80 menit || Hitung kekuatan interaksi Pulau Induk dengan tiga pulau lain. Tentukan rute kapal yang harus didahulukan, lalu periksa keadilannya. ;; Tabel hitungan: || Kekuatan interaksi || Pasangan;Penduduk (ribu);Jarak (km);Kekuatan;Urutan / Induk–Anggrek;100 dan 20;10;…;… / Induk–Melati;100 dan 45;30;…;… / Induk–Cempaka;100 dan 8;5;…;… / Catatan keadilan;…;…;…;…
+proj: Jejak Satu Kapal || Kelompok (3–4 orang) || Apa yang dibawa satu kapal dan bagaimana ia mengubah dua wilayah? || Peta alir satu kapal dengan jenis muatan, jumlah, harga, dan cerita dua penumpang. || Pilih satu rute kapal atau angkutan. ;; Catat muatan pergi dan pulang. ;; Wawancarai dua pengguna. ;; Gambar peta alirnya. ;; Tulis akibat jika rute itu berhenti. || “Satu kapal, dua kehidupan.”
+game: Kabur dari Pulau Terpencil || 🔗 || escape || Sambungkan kembali pulau dengan memahami syarat, hitungan, dan akibat interaksi. || Syarat interaksi ;; Hitungan ;; Akibat
+g1: Desa penghasil sayur dan kota penghasil barang pabrik bersifat … || saling melengkapi || saling bersaing || terpisah
+g1: Pasar baru yang lebih dekat menjadi … || kesempatan antara || penghalang laut || titik puncak
+g1: Barang yang ringan dan awet lebih … || mudah dipindahkan || sulit dijual || mahal diangkut
+g1: Tokoh yang menyebut tiga syarat interaksi adalah … || Edward Ullman || Karl Marx || Everett Rogers
+g1: Ombak tinggi yang menghentikan kapal mengurangi … || kemudahan perpindahan || jumlah pulau || luas laut
+g2: 40 ribu × 10 ribu dibagi 10² memakai jarak … km || 10 || 100 || 20
+g2: Enam jalur menghubungkan enam kota. Indeksnya … || 1,0 || 0,6 || 36
+g2: Jika jarak menjadi setengahnya, interaksi menjadi … || 4 kali || 2 kali || setengahnya
+g2: Pulau dengan indeks 0,8 dibanding 1,4 memiliki pilihan rute … || lebih sedikit || lebih banyak || sama
+g2: Makin besar penduduk dua kota, interaksinya cenderung … || makin kuat || makin lemah || hilang
+g3: Hasil kebun lebih cepat sampai ke pasar termasuk akibat … || baik || buruk || netral
+g3: Budaya konsumtif yang masuk desa termasuk akibat … || buruk || baik || alam
+g3: Kiriman uang perantau bagi desa termasuk akibat … || baik || buruk || bencana
+g3: Internet memperkuat aliran … || informasi || lava || pasir
+g3: Harga barang di pulau terpencil mahal karena … || ongkos angkut tinggi || penduduk terlalu banyak || matahari terik
+info: Interaksi Antarwilayah || 🔄:Syarat:butuh dan mudah ;; 🧲:Gravitasi:penduduk dan jarak ;; 🛤️:Konektivitas:jalur dibagi tempat ;; ⚖️:Akibat:periksa siapa yang tertinggal || Saling membutuhkan
+flow: Menganalisis Interaksi || io:Input: dua wilayah ;; p:Tulis yang dimiliki dan dibutuhkan masing-masing ;; p:Hitung kekuatan dan konektivitasnya ;; d:Apakah kedua pihak mendapat manfaat?|Usulkan perubahan tarif, rute, atau layanan ;; p:Pantau perubahan yang muncul ;; io:Output: analisis interaksi
+## 4
+meta: sem=1 | el=1 | emoji=🏙️ | model=PBL | mode=read | tp=F.1.4
+title: Desa, Kota, dan Pembangunan
+desc: Menganalisis ciri desa dan kota, hubungan keduanya, serta pengaruhnya terhadap pembangunan.
+tt: Kasus – desa yang menjadi pinggiran kota
+mt: Kebun Terakhir di Pinggir Jalan
+text: Lima belas tahun lalu desa Pak Salim dikelilingi kebun. Sekarang jalannya lebar, rumah susun berdiri, dan kebunnya menjadi satu-satunya yang tersisa. Ia mendapat pembeli lebih banyak, tetapi airnya makin sedikit.¶Desa dan [[kota]] berbeda dalam kepadatan, pekerjaan, pemakaian lahan, dan layanan. Keduanya tidak terpisah. Kota memerlukan pangan, tenaga kerja, dan air dari desa. Desa memerlukan pasar, pendidikan, dan layanan kota.¶Kota tumbuh dengan pola tertentu. Ernest Burgess menggambarkannya sebagai lingkaran dari pusat niaga ke pinggiran. Homer Hoyt melihat bentuk sektor mengikuti jalan. Harris dan Ullman melihat [[banyak pusat]]. Kota pulau seperti Ternate cenderung memanjang mengikuti pantai.¶Pertumbuhan kota ke daerah sekitarnya disebut [[pemekaran kota]]. Jika tidak diatur, kebun hilang, banjir bertambah, dan jarak tempuh makin panjang.¶Jalan tengahnya adalah pembangunan yang menghubungkan desa dan kota: kebun dilindungi, desa memiliki pekerjaan dan internet, serta kota menyediakan pasar tetap bagi petani.
+focus: Kota = wilayah padat dengan kegiatan utama jasa, perdagangan, dan industri ;; Pemekaran kota = perluasan kota ke daerah sekitarnya ;; Interaksi desa-kota = hubungan saling memengaruhi antara desa dan kota
+fex: Pusat niaga dengan gedung rapat dan banyak pekerja jasa ;; Kebun pinggiran berubah menjadi perumahan ;; Desa memasok sayur, kota menyediakan rumah sakit
+quiz: Pola kota berbentuk lingkaran dari pusat ke pinggiran dikemukakan oleh … || Ernest Burgess || Homer Hoyt || Walter Christaller || Edward Ullman || Dikenal sebagai teori konsentris.
+quiz: Kota yang memanjang mengikuti pantai seperti Ternate dipengaruhi oleh … || keterbatasan lahan datar di kaki gunung || jumlah salju || arah kiblat || garis bujur || Bentang alam membatasi perluasan.
+quiz: Akibat buruk pemekaran kota yang tidak diatur adalah … || lahan pertanian hilang dan banjir bertambah || udara makin bersih || air tanah bertambah || jarak makin dekat || Lahan resapan berkurang.
+quiz: Yang diberikan desa kepada kota adalah … || pangan, air, dan tenaga kerja || bandara internasional || pusat pemerintahan negara || gedung bertingkat || Kota bergantung pada desa.
+quiz: Pembangunan yang menghubungkan desa dan kota secara adil contohnya … || kontrak pembelian hasil petani oleh pasar kota || melarang petani masuk kota || menjual semua kebun || memindahkan sekolah desa || Kedua pihak mendapat manfaat.
+task: Bandingkan foto daerahmu sekarang dan sepuluh tahun lalu. Tulis tiga perubahan pemakaian lahannya.
+disc: Bolehkah petani dilarang menjual kebunnya demi menjaga pangan kota? Siapa yang harus menanggung kerugiannya?
+pem: Jika semua kebun di pinggir kota menjadi rumah, dari mana makanan dan air kota berasal? || Kebun kecil di antara gedung kota || sky(#eef3fb,#ffffff) + ground(174,#a9cf8f) + txt(75,140,"🏢",64) + txt(330,140,"🏬",64) + tree(170,178,.55) + tree(235,178,.55) + person(203,201,.7,#a16207) + txt(200,40,"kebun terakhir",20,#14306e) + txt(200,74,"dulu 40 ha, kini 2 ha",15,#b91c1c) + txt(200,220,"pangan · air · pekerjaan",13,#14532d)
+lead: Kota yang sehat menjaga desanya, dan desa yang kuat tidak ditinggalkan warganya.
+sec: Ciri desa dan kota || Dibedakan dari kepadatan, mata pencarian, lahan, layanan, dan hubungan sosial. || desa ↔ kota, bukan maju ↔ tertinggal
+sec: Struktur kota || Konsentris, sektoral, inti ganda, dan bentuk memanjang karena bentang alam. || Burgess, Hoyt, Harris–Ullman
+sec: Interaksi desa dan kota || Menghasilkan pasar, urbanisasi, pertukaran budaya, dan perubahan lahan. || untung dan rugi dua arah
+sec: Pembangunan desa-kota || Melindungi lahan pangan, menyebarkan layanan, dan memperkuat usaha desa. || UU Nomor 6 Tahun 2014 tentang Desa
+lkpd: Membaca Perubahan Pinggiran Kota || 80 menit || Bandingkan pemakaian lahan tahun 2010 dan 2026. Hitung perubahannya, tentukan akibatnya, dan usulkan aturan. ;; Tabel perubahan: || Pemakaian lahan (hektare) || Penggunaan;2010;2026;Perubahan;Akibat / Kebun;400;120;…;… / Permukiman;150;370;…;… / Niaga;20;80;…;… / Hutan kota;130;130;…;…
+proj: Janji Desa dan Kota || Kelompok (4–5 orang) || Perjanjian seperti apa yang membuat desa dan kota sama-sama untung? || Naskah perjanjian contoh antara satu desa dan kota tentang pangan, air, dan layanan. || Pilih satu desa pemasok kota. ;; Data yang diberikan dan diterima masing-masing. ;; Temukan ketidakadilannya. ;; Susun perjanjian lima pasal. ;; Mainkan perundingannya. || “Kota makan dari desa.”
+game: Roket Desa-Kota || 🏙️ || rocket || Luncurkan roket dengan mengenali ciri, struktur, dan hubungan desa-kota. || Ciri desa dan kota ;; Struktur kota ;; Interaksi dan aturan
+g1: Mata pencarian utama di kota adalah … || jasa dan perdagangan || berkebun || melaut
+g1: Lahan desa sebagian besar dipakai untuk … || pertanian || perkantoran || pabrik
+g1: Kepadatan penduduk kota umumnya … || tinggi || rendah || nol
+g1: Gotong royong yang kuat sering menjadi ciri … || desa || pusat niaga || kawasan industri
+g1: Desa tertinggal dapat dibantu dengan … || internet, jalan, dan sekolah || penutupan pasar || larangan bertani
+g2: Teori sektor dikemukakan oleh … || Homer Hoyt || Ernest Burgess || Karl Marx
+g2: Kota dengan beberapa pusat kegiatan sesuai teori … || inti ganda || konsentris || gravitasi
+g2: Pusat kegiatan niaga di tengah kota disebut … || CBD || RTRW || ZEE
+g2: Kota di pulau gunung api cenderung berbentuk … || memanjang di pantai || segi enam || bintang di puncak
+g2: Daerah perbatasan desa dan kota disebut … || pinggiran || kutub || palung
+g3: Perpindahan dari desa ke kota disebut … || urbanisasi || ruralisasi || emigrasi
+g3: Kebun menjadi perumahan disebut alih … || fungsi lahan || generasi || musim
+g3: Untuk mencegah banjir, kota harus menjaga … || daerah resapan || papan iklan || gedung parkir
+g3: Hasil tani yang dibeli langsung oleh pasar kota memotong … || rantai perdagangan || jalan raya || kabel
+g3: Kota satelit berguna untuk … || mengurangi beban kota induk || menambah gempa || menghapus desa
+info: Desa dan Kota || 🌾:Desa:pangan, air, tenaga ;; 🏙️:Kota:pasar dan layanan ;; 🏘️:Mekar:lahan berubah ;; 🤝:Adil:keduanya untung || Saling menjaga
+flow: Menilai Alih Lahan || io:Input: rencana mengubah kebun ;; p:Hitung pangan dan air yang hilang ;; p:Hitung rumah dan pekerjaan yang didapat ;; d:Apakah ada lahan lain yang lebih sesuai?|Batasi luasnya dan ganti fungsi resapannya ;; p:Pindahkan rencana ke lahan yang sesuai ;; io:Output: keputusan alih lahan
+## 5
+meta: sem=1 | el=2 | emoji=🧩 | model=PBL | mode=read | tp=F.2.1
+title: Tata Ruang dan Pembangunan Berkelanjutan
+desc: Mengaitkan karakteristik fisik dan sosial wilayah dengan strategi pembangunan berkelanjutan.
+tt: Kasus – hotel di tepi pantai peneluran penyu
+mt: Tempat yang Tepat untuk Hal yang Tepat
+text: Investor ingin membangun hotel di sebuah pantai. Tanahnya datar dan pemandangannya indah. Warga mengingatkan dua hal: penyu bertelur di sana dan air pasang pernah mencapai pohon ketapang.¶Setiap wilayah memiliki [[daya dukung]], yaitu kemampuan lingkungan menopang kehidupan. Lereng curam, daerah resapan, dan pantai peneluran memiliki batas yang tidak boleh dilanggar.¶Indonesia mengaturnya melalui [[tata ruang]]. Undang-Undang Nomor 26 Tahun 2007 membedakan kawasan lindung dan kawasan budi daya. Setiap kota diminta menyediakan ruang terbuka hijau paling sedikit 30 persen.¶Pembangunan berkelanjutan menyatukan tiga hal: lingkungan, sosial, dan ekonomi. Dunia menuliskannya dalam 17 Tujuan Pembangunan Berkelanjutan atau [[SDGs]] yang ditargetkan tercapai pada tahun 2030.¶Ciri sosial pun menentukan. Kampung nelayan, tanah adat, dan kebiasaan warga harus dibaca sebelum rencana dibuat. Akhirnya hotel itu dipindahkan 300 meter ke daratan. Pantainya menjadi tempat wisata penyu yang dikelola warga.
+focus: Daya dukung = kemampuan lingkungan menopang kehidupan dan kegiatan ;; Kawasan lindung = wilayah yang fungsi utamanya menjaga kelestarian lingkungan ;; Pembangunan berkelanjutan = pembangunan yang menjaga lingkungan, sosial, dan ekonomi bagi generasi mendatang
+fex: Air tanah pulau hanya cukup untuk 5.000 orang ;; Hutan resapan dan sempadan pantai ;; Wisata penyu yang dikelola warga dengan batas pengunjung
+quiz: Ruang terbuka hijau kota menurut undang-undang penataan ruang paling sedikit … || 30% || 3% || 60% || 10% || UU Nomor 26 Tahun 2007.
+quiz: Sempadan pantai dan hutan resapan termasuk kawasan … || lindung || budi daya || industri || niaga || Fungsinya menjaga lingkungan.
+quiz: Tiga pilar pembangunan berkelanjutan adalah … || lingkungan, sosial, dan ekonomi || jalan, jembatan, dan gedung || laut, darat, dan udara || desa, kota, dan negara || Ketiganya harus seimbang.
+quiz: Jumlah tujuan dalam SDGs adalah … || 17 || 8 || 30 || 193 || Ditargetkan tercapai tahun 2030.
+quiz: Pemindahan hotel 300 meter menunjukkan bahwa … || pembangunan dapat disesuaikan dengan ciri wilayah || pembangunan harus selalu dibatalkan || penyu tidak penting || warga tidak berhak berpendapat || Kepentingan ekonomi dan lingkungan dipertemukan.
+task: Amati satu bangunan di sekitarmu. Nilai apakah letaknya sesuai dengan keadaan lereng, air, dan kebiasaan warga.
+disc: Rencana tata ruang sudah ada, tetapi sering dilanggar. Mengapa, dan siapa yang dapat mengawasinya?
+pem: Pantai yang sama diinginkan oleh hotel, nelayan, dan penyu. Bagaimana membaginya? || Pantai dengan rencana hotel dan jejak penyu || sky(#e6f8ff,#fff8ea) + sea(165,#7cc6e6,#3b8fbd) + ground(190,#ecd9a8) + txt(80,140,"🏨",60) + txt(215,195,"🐢",36) + person(325,197,.9,#0f766e) + txt(200,40,"satu pantai, tiga keinginan",19,#14306e) + txt(215,100,"mundur 300 m",16,#b91c1c) + txt(200,221,"lingkungan · sosial · ekonomi",13,#7c2d12)
+lead: Rencana yang baik dimulai dengan membaca tanah, air, dan orang yang hidup di atasnya.
+sec: Membaca ciri fisik || Kemiringan, jenis tanah, air, bahaya, dan makhluk hidup menentukan batas pemakaian. || lereng curam = lindung
+sec: Membaca ciri sosial || Penduduk, mata pencarian, adat, dan kebutuhan warga menentukan manfaatnya. || dengar sebelum menggambar
+sec: Menata ruang || RTRW membagi kawasan lindung dan budi daya. Kesesuaian lahan diperiksa sebelum izin diberikan. || UU 26/2007
+sec: Strategi berkelanjutan || SDGs, ekonomi biru, energi bersih, dan batas pengunjung menjaga masa depan. || 3 pilar, 17 tujuan
+lkpd: Menempatkan Lima Kegiatan || 80 menit || Tempatkan lima kegiatan pada peta pulau dengan membaca lereng, air, bahaya, dan kampung. Jelaskan alasan setiap pilihan. ;; Tabel kesesuaian: || Kesesuaian lahan pulau || Kegiatan;Zona yang dipilih;Alasan fisik;Alasan sosial;Risiko / Permukiman baru;…;…;…;… / Kebun pala;…;…;…;… / Hutan resapan;…;…;…;… / Pelabuhan;…;…;…;… / Wisata penyu;…;…;…;…
+proj: Uji Tata Ruang || Kelompok (4–5 orang) || Apakah pemakaian lahan di sekitar kita sesuai dengan rencana tata ruang dan daya dukungnya? || Peta kesesuaian lahan satu kelurahan dan tiga saran perbaikan. || Cari peta rencana tata ruang daerah. ;; Bandingkan dengan keadaan lapangan. ;; Tandai yang sesuai dan melanggar. ;; Tanyakan alasannya kepada warga. ;; Susun tiga saran. || “Tempat yang tepat untuk hal yang tepat.”
+game: Duel Tata Ruang || 🧩 || duel || Menangkan duel dengan membaca ciri wilayah dan memilih strategi berkelanjutan. || Daya dukung ;; Tata ruang ;; SDGs dan strategi
+g1: Lereng lebih dari 40% sebaiknya menjadi … || kawasan lindung || permukiman padat || pabrik
+g1: Tanah vulkanik subur cocok untuk … || pertanian || tempat pembuangan || landasan pesawat
+g1: Teluk yang tenang dan dalam cocok untuk … || pelabuhan || sawah || kebun teh
+g1: Daerah resapan sebaiknya … || dijaga tetap hijau || ditutup beton || dijadikan parkir
+g1: Air pulau hanya cukup untuk 5.000 orang. Jumlah wisatawan perlu … || dibatasi || ditambah tanpa batas || diabaikan
+g2: RTRW adalah rencana … || tata ruang wilayah || rapat tahunan warga || tarif rata-rata wisata
+g2: Permukiman termasuk kawasan … || budi daya || lindung || suci
+g2: Ruang terbuka hijau kota minimal … || 30% || 5% || 75%
+g2: Bangunan di sempadan pantai sebaiknya … || dihindari || diperbanyak || ditinggikan
+g2: Warga berhak … dalam penyusunan tata ruang || ikut berpendapat || dilarang hadir || membayar denda
+g3: SDGs ditargetkan tercapai pada tahun … || 2030 || 2025 || 2100
+g3: Pemanfaatan laut yang menjaga kelestariannya disebut ekonomi … || biru || hitam || gelap
+g3: SDG nomor 14 berkaitan dengan ekosistem … || laut || gurun || antariksa
+g3: Pembangunan yang merusak air demi keuntungan sesaat bersifat … || tidak berkelanjutan || berkelanjutan || inklusif
+g3: Wisata yang dikelola warga dan menjaga alam disebut … || ekowisata || wisata massal || wisata belanja
+info: Tata Ruang || ⛰️:Fisik:lereng, air, bahaya ;; 👥:Sosial:warga dan adat ;; 🟩:Zona:lindung dan budi daya ;; ♻️:Lestari:tiga pilar || Tempat yang tepat
+flow: Memeriksa Kesesuaian || io:Input: rencana kegiatan dan lokasinya ;; p:Periksa lereng, air, dan bahayanya ;; p:Tanyakan kebutuhan serta adat warga ;; d:Apakah sesuai dengan daya dukung dan tata ruang?|Pindahkan atau ubah rancangannya ;; p:Tetapkan syarat dan pengawasannya ;; io:Output: rencana yang sesuai
+## 6
+meta: sem=1 | el=2 | emoji=🛠️ | model=PjBL | mode=project | tp=F.2.2
+title: Proyek Rancang Wilayahku
+desc: Merancang rencana pembangunan berkelanjutan satu wilayah dengan peta, data, dan musyawarah.
+tt: Proyek – rencana kampung pesisir
+mt: Peta yang Digambar Bersama
+text: Sebuah kampung pesisir memiliki dana Rp200.000.000. Kepala kampung ingin membangun gapura. Kelas XII mengusulkan cara lain: petakan dahulu, baru putuskan.¶Mereka membuat empat lapis peta: lereng, air, rumah, dan jalan. Ketika lapisnya ditumpuk, terlihat 38 rumah berada di daerah yang sering tergenang dan tidak memiliki jalur keluar. Cara menumpuk lapis data seperti ini disebut [[tumpang susun]] atau overlay dalam Sistem Informasi Geografis.¶Peta itu dibawa ke musyawarah. Warga menambahkan hal yang tidak terlihat di layar, misalnya sumur keramat dan jalan pintas anak sekolah. Pemetaan yang melibatkan warga disebut pemetaan [[partisipatif]].¶Usul yang disepakati adalah saluran air, jalur evakuasi, dan taman resapan. Gapuranya dibuat sederhana dari bambu. Enam bulan kemudian, rumah yang tergenang berkurang dari 38 menjadi 9.¶Pada proyek ini kelompokmu menyusun rencana satu wilayah kecil. Gunakan data, dengarkan warga, tentukan [[prioritas]], lalu ukur hasilnya.
+focus: Tumpang susun = penumpukan beberapa lapis peta untuk menemukan hubungan antardata ;; Pemetaan partisipatif = pembuatan peta yang melibatkan pengetahuan warga ;; Prioritas = kegiatan yang harus didahulukan berdasarkan kebutuhan dan dampaknya
+fex: Peta lereng ditumpuk dengan peta rumah ;; Warga menandai sumur keramat dan jalan pintas ;; Jalur evakuasi didahulukan daripada gapura
+quiz: Rumah yang tergenang turun dari 38 menjadi 9, yaitu berkurang sekitar … || 76% || 29% || 24% || 9% || 29/38.
+quiz: Kegunaan tumpang susun peta adalah … || menemukan tempat yang memenuhi beberapa keadaan sekaligus || membuat peta lebih tebal || menghapus data warga || mengganti skala || Hubungan antarlapis menjadi terlihat.
+quiz: Hal yang hanya diketahui dari warga pada cerita itu adalah … || sumur keramat dan jalan pintas || kemiringan lereng || luas laut || garis lintang || Tidak tampak pada citra.
+quiz: Alasan saluran air didahulukan daripada gapura adalah … || menyelamatkan 38 rumah || lebih indah || lebih mahal || diminta pejabat || Dampaknya paling besar bagi warga.
+quiz: Ukuran keberhasilan rencana itu adalah … || jumlah rumah yang tergenang berkurang || tinggi gapura || jumlah rapat || warna peta || Sesuai dengan masalahnya.
+task: Pilih wilayah kecil di sekitar rumah. Buat tiga lapis peta sederhana di kertas bening, lalu tumpuk.
+disc: Data menunjukkan satu kebutuhan, tetapi sebagian besar warga menginginkan yang lain. Bagaimana memutuskannya?
+pem: Ada dana Rp200 juta untuk kampungmu. Apa yang kamu bangun lebih dahulu, dan bagaimana kamu tahu? || Warga dan murid mengelilingi peta berlapis || sky(#eefaf1,#ffffff) + ground(174,#cfe3b9) + txt(202,160,"🗂️",56) + person(65,197,.9,#2563c9) + person(120,197,.9,#e0405a) + person(285,197,.9,#0f766e) + person(340,197,.9,#7c3aed) + txt(200,40,"petakan dulu, baru putuskan",19,#14306e) + txt(202,84,"38 → 9 rumah",17,#0f766e) + txt(200,220,"lereng · air · rumah · jalan",13,#14532d)
+lead: Rencana terbaik lahir dari pertemuan data dan cerita warga.
+sec: Mengumpulkan lapis data || Tentukan masalah, kumpulkan peta lereng, air, rumah, jalan, dan bahaya. || citra + lapangan
+sec: Menumpuk dan membaca || Tumpang susun menunjukkan tempat yang paling memerlukan tindakan. || lereng ∩ rumah ∩ genangan
+sec: Musyawarah prioritas || Warga menambah pengetahuan dan memilih tindakan dengan ukuran yang disepakati. || dampak, biaya, adil
+sec: Menjalankan dan mengukur || Tentukan pelaksana, jadwal, dan ukuran sebelum serta sesudah. || 38 → 9 rumah
+lkpd: Lembar Rencana Wilayah || 80 menit dan pelaksanaan 3 minggu || Buat peta berlapis, temukan masalah utama, dan susun rencana bersama warga. Tentukan ukuran keberhasilannya. ;; Tabel rencana: || Rencana wilayah || Bagian;Isi;Sumber / Batas wilayah;…;… / Lapis data;…;… / Masalah hasil tumpang susun;…;… / Masukan warga;…;… / Tiga prioritas;…;… / Biaya dan pelaksana;…;… / Ukuran keberhasilan;…;…
+proj: Rancang Wilayahku || Kelompok (4–6 orang) || Rencana apa yang membuat wilayah kecil kita lebih aman, adil, dan lestari? || Peta digital berlapis, rencana tiga prioritas, dan surat usulan kepada kelurahan. || Tentukan wilayah dan kumpulkan lapis data. ;; Tumpuk petanya dan temukan masalah. ;; Adakan musyawarah kecil dengan warga. ;; Susun tiga prioritas dan biayanya. ;; Serahkan usulan dan pantau tanggapannya. || “Digambar bersama, dijaga bersama.”
+game: Kabur dari Peta Kosong || 🛠️ || escape || Lengkapi peta dengan data, suara warga, dan prioritas yang tepat. || Lapis data ;; Suara warga ;; Prioritas dan ukuran
+g1: Peta kemiringan dibuat dari data … || ketinggian || harga tanah || jumlah kendaraan
+g1: Sistem untuk mengolah data lokasi disebut … || SIG || BPS || RPM
+g1: Menumpuk peta rumah dan peta banjir menunjukkan … || rumah yang rawan || rumah termahal || jumlah pohon
+g1: Titik lokasi dapat diambil dengan … || GPS || termometer || timbangan
+g1: Data yang harus diperbarui setelah banjir adalah … || batas genangan || nama pulau || garis lintang
+g2: Peta yang dibuat bersama warga disebut peta … || partisipatif || kosong || rahasia
+g2: Warga yang jarang bersuara sebaiknya … || diundang dan didengar || dilewati || diwakili tanpa ditanya
+g2: Tempat keramat pada peta sebaiknya … || ditandai sesuai izin warga || dihapus || disebarkan tanpa izin
+g2: Pendapat warga yang berbeda sebaiknya … || dibahas dengan data || ditolak || disembunyikan
+g2: Anak sekolah dapat memberi tahu … || jalan pintas yang mereka pakai || harga saham || kedalaman palung
+g3: Prioritas dipilih berdasarkan … || dampak, biaya, dan keadilan || selera ketua || warna cat
+g3: Rumah tergenang dari 40 menjadi 10 berarti turun … || 75% || 25% || 30%
+g3: Dana Rp200 juta dipakai 60% untuk saluran, yaitu … || Rp120 juta || Rp60 juta || Rp140 juta
+g3: Surat usulan sebaiknya dilampiri … || peta dan data || pantun || foto selfi
+g3: Rencana yang belum disetujui sebaiknya … || diperbaiki dan diajukan lagi || dibuang || dirahasiakan
+info: Rancang Wilayah || 🗂️:Lapis data:lereng, air, rumah ;; 🔍:Tumpuk:temukan masalah ;; 🗣️:Musyawarah:suara warga ;; 📏:Ukur:sebelum dan sesudah || Digambar bersama
+flow: Menyusun Rencana || io:Input: satu wilayah kecil ;; p:Kumpulkan dan tumpuk lapis data ;; p:Bahas hasilnya bersama warga ;; d:Apakah kelompok rentan sudah terlindungi?|Ubah prioritasnya ;; p:Susun biaya, jadwal, dan ukuran ;; io:Output: rencana wilayah
