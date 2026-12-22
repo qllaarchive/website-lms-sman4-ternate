@@ -1,0 +1,84 @@
+## 1
+C Ion dalam Larutan | Di Kelas XI, murid mempelajari ikatan ion dan kovalen. Sebelum membahas daya hantar listrik, guru memberikan beberapa zat dan jenis ikatannya pada tabel berikut. Murid diminta menebak zat mana yang menghasilkan ion ketika dilarutkan dalam air. | Zat;Jenis ikatan / Natrium klorida;ion / Glukosa;kovalen / Asam klorida;kovalen polar
+P Zat mana yang tidak menghasilkan ion dalam air? || glukosa || natrium klorida || asam klorida || natrium klorida dan asam klorida || Glukosa larut sebagai molekul.
+K Pernyataan yang benar adalah … || *NaCl menghasilkan Na⁺ dan Cl⁻ || *HCl menghasilkan H⁺ dan Cl⁻ || *Glukosa tetap berupa molekul dalam air || Semua senyawa kovalen tidak menghasilkan ion || NaCl larut sebagai molekul NaCl || HCl kovalen polar, tetapi terionisasi dalam air.
+C Membaca Label Minuman | Murid membandingkan tiga minuman di kantin. Kandungan utamanya ditulis pada tabel berikut (data contoh). Ia ingin tahu minuman mana yang mengganti ion tubuh setelah berolahraga dan mana yang hanya memberi energi. | Minuman;Gula (g);Natrium (mg);Kalium (mg) / Teh manis;24;5;10 / Minuman isotonik;14;270;75 / Air mineral;0;8;2
+P Minuman mana yang paling banyak mengandung ion? || minuman isotonik || teh manis || air mineral || ketiganya sama || Natrium dan kaliumnya terbesar.
+G Tentukan Benar atau Salah. || Natrium dan kalium dalam minuman berupa ion =B ;; Teh manis mengandung gula paling sedikit =S || Air mineral yang tidak mengandung gula.
+## 2
+C Mengulang Mol dan Massa | Untuk menghitung molalitas, murid perlu lancar mengubah massa menjadi mol. Guru memberikan tiga zat dengan massa dan Mr pada tabel berikut. Murid mengisi kolom mol dengan rumus n = massa/Mr. | Zat;Massa (g);Mr;Mol / Urea;30;60;0,5 / Glukosa;18;180;… / NaCl;5,85;58,5;0,1
+P Berapa mol glukosa? || 0,1 mol || 10 mol || 1 mol || 18 mol || 18/180 = 0,1.
+K Pernyataan yang benar adalah … || *Mol urea lima kali mol glukosa || *Mol NaCl sama dengan mol glukosa || *Mr dipakai untuk mengubah gram menjadi mol || Massa terbesar selalu berarti mol terbesar || Mol dihitung dengan massa × Mr || 0,5/0,1 = 5.
+C Titik Didih dan Tekanan Udara | Pendaki merebus air di beberapa ketinggian dan mencatat suhu didihnya pada tabel berikut (data contoh). Murid mengingat bahwa zat cair mendidih ketika tekanan uapnya sama dengan tekanan udara di sekitarnya. | Tempat;Ketinggian (m);Titik didih air (°C) / Pantai;0;100 / Lereng;1.000;97 / Puncak;1.700;94
+P Mengapa air mendidih pada suhu lebih rendah di puncak? || Tekanan udaranya lebih kecil || Airnya lebih murni || Apinya lebih besar || Udaranya lebih basah || Tekanan uap lebih cepat menyamai tekanan udara.
+G Tentukan Benar atau Salah. || Titik didih air dapat berubah =B ;; Di pantai tekanan udara lebih kecil daripada di puncak =S || Makin tinggi tempat, makin kecil tekanan udaranya.
+## 3
+C Es dan Garam di Pasar Ikan | Pedagang ikan mencampur es dengan garam dalam jumlah berbeda. Suhu terendah campuran dicatat pada tabel berikut (data contoh). Murid ingin tahu mengapa es yang diberi garam justru lebih dingin walaupun lebih cepat mencair. | Garam per 1 kg es (g);Suhu terendah (°C) / 0;0 / 100;−6 / 300;−18
+P Pola yang terlihat adalah … || makin banyak garam, makin rendah suhunya || makin banyak garam, makin tinggi suhunya || suhu tetap || garam tidak berpengaruh || Dari 0 °C menjadi −18 °C.
+K Pernyataan yang masuk akal adalah … || *Garam menurunkan titik beku air || *Es bergaram mencair pada suhu di bawah 0 °C || *Ikan lebih cepat dingin dengan es bergaram || Garam menaikkan titik beku || Es murni lebih dingin daripada es bergaram || Prinsip ini dipakai pada es putar.
+C Kentang dalam Dua Gelas | Dua potong kentang dengan panjang sama dimasukkan ke air tawar dan air garam selama satu jam. Panjangnya diukur kembali dan dicatat pada tabel berikut (data contoh). Peristiwa ini mengingatkan pada pelajaran Biologi tentang sel. | Larutan;Panjang awal (cm);Panjang akhir (cm) / Air tawar;5,0;5,3 / Air garam;5,0;4,6
+P Apa yang terjadi pada kentang dalam air garam? || Air keluar dari selnya || Air masuk ke selnya || Garam masuk dan sel membesar || Tidak ada perubahan || Panjangnya berkurang 0,4 cm.
+G Tentukan Benar atau Salah. || Kentang dalam air tawar menyerap air =B ;; Kentang dalam air garam bertambah panjang =S || Panjangnya turun dari 5,0 cm menjadi 4,6 cm.
+## 4
+C Mengingat Muatan Ion | Sebelum mempelajari redoks, murid mengulang muatan ion dan jumlah elektron dari Kelas XI. Tiga ion dituliskan pada tabel berikut bersama atom asalnya. Murid menentukan apakah atom itu melepaskan atau menerima elektron. | Atom;Ion;Elektron / Zn;Zn²⁺;melepaskan 2 / Cl;Cl⁻;… / Fe;Fe³⁺;melepaskan 3
+P Atom Cl menjadi Cl⁻ dengan … || menerima 1 elektron || melepaskan 1 elektron || menerima 2 elektron || melepaskan proton || Muatannya menjadi 1−.
+K Pernyataan yang benar adalah … || *Ion positif terbentuk karena elektron lepas || *Fe³⁺ memiliki 3 elektron lebih sedikit daripada Fe || *Elektron yang dilepas satu atom diterima atom lain || Zn²⁺ memiliki lebih banyak elektron daripada Zn || Cl⁻ kehilangan elektron || Elektron berpindah, tidak hilang.
+C Perubahan di Rumah | Murid mencatat tiga perubahan di rumah yang melibatkan oksigen pada tabel berikut (data contoh). Dari pelajaran sebelumnya, ia tahu bahwa ketiganya adalah perubahan kimia karena terbentuk zat baru. | Peristiwa;Zat baru / Paku berkarat;karat besi / Gas dapur terbakar;karbon dioksida dan air / Apel dipotong;zat berwarna cokelat
+P Zat yang terlibat dalam ketiga peristiwa itu adalah … || oksigen || klorin || nitrogen || garam || Ketiganya bereaksi dengan oksigen udara.
+G Tentukan Benar atau Salah. || Karat adalah zat yang berbeda dari besi =B ;; Pembakaran gas termasuk perubahan fisika =S || Terbentuk zat baru.
+## 5
+C Mengenal Rangkaian Listrik | Dari pelajaran Fisika, murid mengingat bahwa arus listrik memerlukan rangkaian tertutup dan sumber tegangan. Ia membandingkan beberapa baterai di rumah, lalu mencatat tegangan yang tertulis pada tabel berikut. | Baterai;Tegangan (V) / Baterai AA;1,5 / Baterai kotak;9 / Aki motor;12
+P Berapa baterai AA yang disusun seri untuk memperoleh 9 V? || 6 || 9 || 3 || 13 || 9/1,5 = 6.
+K Pernyataan yang benar adalah … || *Aki motor memiliki tegangan paling besar pada tabel || *Baterai mengubah energi kimia menjadi energi listrik || *Arus mengalir jika rangkaiannya tertutup || Baterai menghasilkan listrik dari angin || Tegangan baterai AA lebih besar daripada baterai kotak || Aki 12 V.
+C Logam yang Lebih Mudah Bereaksi | Murid memasukkan tiga logam ke dalam asam encer dan mengamati gelembung gas hidrogen. Hasilnya dicatat pada tabel berikut (data contoh). Pengamatan ini membantu memahami urutan kemudahan logam melepaskan elektron. | Logam;Gelembung gas / Magnesium;sangat banyak / Seng;sedang / Tembaga;tidak ada
+P Logam mana yang paling mudah melepaskan elektron? || magnesium || seng || tembaga || ketiganya sama || Gelembungnya paling banyak.
+G Tentukan Benar atau Salah. || Tembaga sulit bereaksi dengan asam encer =B ;; Seng lebih mudah bereaksi daripada magnesium =S || Gelembung seng lebih sedikit.
+## 6
+C Karat pada Tiga Paku | Tiga paku besi dibiarkan selama satu minggu di tempat berbeda. Keadaannya dicatat pada tabel berikut (data contoh). Murid diminta menebak apa saja yang diperlukan agar besi berkarat sebelum mempelajari prosesnya. | Tempat;Keadaan paku / Udara lembap;berkarat / Udara kering;mengilap / Terendam minyak;mengilap
+P Paku di dalam minyak tidak berkarat karena … || minyak menghalangi air dan oksigen || minyak adalah logam || minyak mengandung garam || minyak menghasilkan panas || Air dan oksigen tidak menyentuh besi.
+K Kesimpulan yang masuk akal adalah … || *Karat memerlukan air || *Karat memerlukan oksigen || *Mengecat besi dapat mencegah karat || Udara kering mempercepat karat || Besi berkarat tanpa zat lain || Paku di udara kering tetap mengilap.
+C Mengulang Muatan Listrik | Untuk menghitung hasil elektrolisis, murid mengingat rumus muatan Q = i × t. Tiga percobaan dengan arus dan waktu berbeda dicatat pada tabel berikut (data contoh). Muatan dinyatakan dalam coulomb dan waktu dalam sekon. | Percobaan;Arus (A);Waktu (s);Muatan (C) / 1;2;100;200 / 2;0,5;400;… / 3;5;60;300
+P Berapa muatan pada percobaan 2? || 200 C || 800 C || 400,5 C || 80 C || 0,5 × 400 = 200.
+G Tentukan Benar atau Salah. || Percobaan 1 dan 2 mengalirkan muatan yang sama =B ;; Percobaan 3 mengalirkan muatan 65 C =S || 5 × 60 = 300 C.
+## 7
+C Mengulang Ikatan Karbon | Dari Kelas XI, murid mengingat bahwa karbon memiliki empat elektron valensi. Ia menghitung ikatan setiap atom pada tiga molekul dan menuliskannya pada tabel berikut. Hasil ini dipakai untuk memulai pelajaran senyawa karbon. | Molekul;Atom C;Atom H;Ikatan pada setiap C / CH₄;1;4;4 / C₂H₆;2;6;4 / C₂H₄;2;4;4
+P Berapa ikatan yang selalu dimiliki setiap atom karbon? || 4 || 2 || 6 || 1 || Elektron valensinya empat.
+K Pernyataan yang benar adalah … || *Karbon berikatan kovalen || *Pada C₂H₄ ada ikatan rangkap antarkarbon || *Karbon dapat berikatan dengan sesama karbon || Karbon pada CH₄ memiliki 6 ikatan || Hidrogen dapat membentuk 4 ikatan || Hidrogen hanya membentuk satu ikatan.
+C Bahan Bakar di Rumah | Murid mendata bahan bakar yang dipakai keluarganya beserta wujudnya pada suhu ruang. Hasilnya ditulis pada tabel berikut (data contoh). Ia ingin tahu mengapa bahan-bahan dari sumber yang sama memiliki wujud berbeda. | Bahan bakar;Wujud;Kegunaan / Elpiji;gas;memasak / Bensin;cair;motor / Lilin;padat;penerangan
+P Bahan mana yang molekulnya kemungkinan paling besar? || lilin || elpiji || bensin || semuanya sama || Berwujud padat, gaya antarmolekulnya terkuat.
+G Tentukan Benar atau Salah. || Ketiga bahan itu menghasilkan panas saat dibakar =B ;; Elpiji berwujud cair di udara terbuka =S || Elpiji keluar sebagai gas.
+## 8
+C Bau di Dapur dan Kamar | Murid mencatat bau beberapa bahan yang ditemuinya di rumah pada tabel berikut. Semua bahan itu mengandung senyawa karbon. Guru meminta murid menebak apakah struktur molekulnya sama atau berbeda. | Bahan;Bau / Cuka;tajam dan asam / Pisang;harum / Pembersih tangan;menyengat
+P Mengapa bau ketiga bahan itu berbeda? || Susunan atom molekulnya berbeda || Warnanya berbeda || Wadahnya berbeda || Suhunya berbeda || Struktur molekul menentukan sifat zat.
+K Dugaan yang masuk akal adalah … || *Bau berasal dari molekul yang menguap || *Molekul yang berbeda dapat memiliki sifat berbeda || *Semua bahan itu mengandung karbon || Bau berasal dari wadahnya || Semua senyawa karbon berbau sama || Hidung mengenali molekul yang berbeda.
+C Rumus Sama, Susunan Berbeda | Guru menyusun balok huruf untuk menjelaskan isomer. Huruf yang sama dapat membentuk kata berbeda seperti pada tabel berikut. Murid lalu menghubungkan gagasan ini dengan atom-atom dalam molekul. | Huruf;Kata pertama;Kata kedua / A, K, U, S;KUAS;SUKA / A, L, M, U;MALU;ULAM
+P Gagasan itu mirip dengan molekul yang … || jumlah atomnya sama tetapi susunannya berbeda || jumlah atomnya berbeda || tidak memiliki atom || tersusun atas logam || Itulah isomer.
+G Tentukan Benar atau Salah. || Susunan yang berbeda dapat menghasilkan sifat yang berbeda =B ;; Kata KUAS dan SUKA memakai jumlah huruf yang berbeda =S || Keduanya memakai empat huruf yang sama.
+## 9
+C Tuak yang Menjadi Asam | Murid mewawancarai pembuat saguer. Minuman dari nira aren itu berubah rasa jika dibiarkan terbuka, seperti pada tabel berikut (data contoh). Ia ingin tahu reaksi apa yang terjadi. Wawancara ini dilakukan untuk pelajaran, bukan untuk mencicipi. | Lama dibiarkan;Rasa / Baru disadap;manis / 1 hari;agak menyengat / 5 hari;asam
+P Rasa asam menunjukkan terbentuknya … || asam || garam || logam || pati || Cuka terbentuk dari alkohol.
+K Pernyataan yang masuk akal adalah … || *Gula berubah menjadi alkohol lebih dulu || *Alkohol berubah menjadi asam jika terkena udara || *Mikroorganisme membantu perubahan itu || Rasa manis bertambah setiap hari || Perubahan itu hanya perubahan fisika || Terbentuk zat baru dengan rasa berbeda.
+C Mengulang Pereaksi dan Hasil | Murid mengulang perbandingan mol dari Kelas X untuk reaksi 2H₂ + O₂ → 2H₂O. Beberapa jumlah mol dituliskan pada tabel berikut. Kemampuan ini dipakai untuk menghitung sabun dan ester pada unit ini. | H₂ (mol);O₂ (mol);H₂O (mol) / 2;1;2 / 4;2;4 / 1;…;1
+P Berapa mol O₂ yang diperlukan untuk 1 mol H₂? || 0,5 mol || 1 mol || 2 mol || 4 mol || Perbandingannya 2 : 1.
+G Tentukan Benar atau Salah. || Dari 4 mol H₂ terbentuk 4 mol H₂O =B ;; O₂ yang diperlukan dua kali mol H₂ =S || O₂ setengah dari mol H₂.
+## 10
+C Rumus Hidrokarbon yang Aneh | Murid membandingkan rumus tiga hidrokarbon dengan enam atom karbon pada tabel berikut. Ia mengingat bahwa makin sedikit hidrogen, makin banyak ikatan rangkapnya. Benzena memiliki hidrogen paling sedikit. | Senyawa;Rumus / Heksana;C₆H₁₄ / Heksena;C₆H₁₂ / Benzena;C₆H₆
+P Senyawa mana yang memiliki semua ikatan tunggal? || heksana || heksena || benzena || heksena dan benzena || Rumusnya sesuai CnH2n+2.
+K Pernyataan yang benar adalah … || *Heksena memiliki satu ikatan rangkap || *Benzena memiliki hidrogen paling sedikit || *Ketiganya hanya terdiri atas C dan H || Benzena adalah alkana || Heksana memiliki ikatan rangkap tiga || Itulah hidrokarbon.
+C Bahan Tambahan pada Kemasan | Murid membaca kemasan beberapa produk dan mencatat nama bahan tambahan yang tertulis pada tabel berikut (data contoh). Ia ingin tahu mengapa bahan itu ditambahkan dan apakah aman dikonsumsi. | Produk;Bahan tambahan;Fungsi / Minuman sirup;natrium benzoat;pengawet / Permen;vanilin;aroma / Obat demam;parasetamol;penurun panas
+P Bahan yang berfungsi mencegah pertumbuhan jamur adalah … || natrium benzoat || vanilin || parasetamol || gula cair || Fungsinya pengawet.
+G Tentukan Benar atau Salah. || Bahan tambahan harus dipakai dalam batas aman =B ;; Vanilin berfungsi sebagai obat demam =S || Vanilin memberi aroma.
+## 11
+C Makanan dan Zat Gizi | Murid mengingat zat gizi dari pelajaran IPA. Ia mendata makanan yang dimakan pagi hari beserta zat gizi utamanya pada tabel berikut. Guru bertanya fungsi setiap zat gizi bagi tubuh. | Makanan;Zat gizi utama / Papeda;karbohidrat / Ikan bakar;protein / Santan;lemak
+P Makanan yang paling banyak membantu pertumbuhan otot adalah … || ikan bakar || papeda || santan || papeda dan santan || Protein membangun jaringan tubuh.
+K Pernyataan yang benar adalah … || *Karbohidrat adalah sumber energi || *Lemak juga menyimpan energi || *Tubuh memerlukan ketiga zat gizi itu || Protein hanya terdapat pada papeda || Lemak tidak boleh dimakan sama sekali || Makanan seimbang memuat ketiganya.
+C Putih Telur Dimasak | Murid memanaskan putih telur dan mentega di dua wajan, lalu mendinginkannya kembali. Perubahannya dicatat pada tabel berikut (data contoh). Ia memperhatikan bahwa salah satunya tidak kembali seperti semula. | Bahan;Setelah dipanaskan;Setelah didinginkan / Putih telur;padat putih;tetap padat putih / Mentega;cair;padat kembali
+P Bahan mana yang berubah secara tetap? || putih telur || mentega || keduanya || tidak ada || Putih telur tidak kembali cair.
+G Tentukan Benar atau Salah. || Panas merusak bentuk protein pada putih telur =B ;; Mentega berubah menjadi zat baru saat mencair =S || Mentega hanya berubah wujud.
+## 12
+C Sampah di Sekitar Sekolah | OSIS menimbang sampah yang terkumpul selama satu hari dan mencatatnya pada tabel berikut (data contoh). Mereka ingin tahu jenis sampah yang paling lama bertahan di alam dan dapat dikurangi lebih dulu. | Jenis;Massa (kg);Perkiraan waktu terurai / Sisa makanan;6;beberapa minggu / Kertas;3;beberapa bulan / Plastik;4;ratusan tahun
+P Jenis sampah yang paling lama terurai adalah … || plastik || sisa makanan || kertas || ketiganya sama || Bertahan ratusan tahun.
+K Tindakan yang tepat adalah … || *Membawa botol minum sendiri || *Mengolah sisa makanan menjadi kompos || *Memilah sampah sebelum dibuang || Membakar plastik di halaman || Membuang plastik ke laut || Pengurangan dimulai dari sumbernya.
+C Rangkaian Klip Kertas | Guru memodelkan molekul besar dengan klip kertas. Satu klip mewakili satu molekul kecil. Jumlah klip dan panjang rangkaiannya dicatat pada tabel berikut (data contoh) untuk memperkenalkan gagasan polimer. | Jumlah klip;Panjang (cm) / 1;3 / 10;30 / 50;…
+P Berapa panjang rangkaian dari 50 klip? || 150 cm || 50 cm || 53 cm || 80 cm || 50 × 3 = 150.
+G Tentukan Benar atau Salah. || Molekul besar dapat tersusun atas banyak molekul kecil yang sama =B ;; Rangkaian 10 klip panjangnya 13 cm =S || 10 × 3 = 30 cm.

@@ -1,6 +1,6 @@
 cd /home/claude/jj
 export PYTHONHASHSEED=0
-for x in fisika:XI fisika:XII kimia:XI matematika:XI matematika:XII sejarah:XI sejarah:XII pkn:XI pkn:XII bahasa-indonesia:XI bahasa-indonesia:XII pjok:XI pjok:XII bahasa-inggris:XI bahasa-inggris:XII; do
+for x in fisika:XI fisika:XII kimia:XI kimia:XII matematika:XI matematika:XII sejarah:XI sejarah:XII pkn:XI pkn:XII bahasa-indonesia:XI bahasa-indonesia:XII pjok:XI pjok:XII bahasa-inggris:XI bahasa-inggris:XII; do
  echo "== $x"; python3 jj_gen.py ${x%:*} ${x#*:} 2>&1 | tail -4 | grep -v "^ok\|RPM diganti"; done
 python3 - <<'P'
 import sys; sys.path.insert(0,'/home/claude/jj')

@@ -1,0 +1,252 @@
+## 7
+meta: sem=2 | el=3 | emoji=🛢️ | model=DL | mode=read | tp=F.3.1
+title: Atom Karbon dan Hidrokarbon
+desc: Menjelaskan kekhasan atom karbon serta menamai dan membandingkan sifat alkana, alkena, dan alkuna, termasuk minyak bumi.
+tt: Penemuan – dari tabung elpiji sampai aspal
+mt: Dari Tabung Elpiji sampai Aspal Jalan
+text: Gas di tabung dapur, bensin di sepeda motor, lilin saat listrik padam, dan aspal di jalan berasal dari bahan yang sama, yaitu minyak bumi. Semuanya tersusun atas karbon dan hidrogen.¶Atom karbon memiliki empat elektron valensi sehingga dapat membentuk [[empat]] ikatan kovalen. Karbon juga dapat berikatan dengan sesama karbon membentuk rantai panjang, bercabang, atau melingkar.¶Senyawa yang hanya terdiri atas karbon dan hidrogen disebut [[hidrokarbon]]. Jika semua ikatan antarkarbonnya tunggal, senyawa itu disebut alkana dengan rumus CnH2n+2. Alkena memiliki ikatan rangkap dua dan alkuna rangkap tiga.¶Minyak bumi dipisahkan dengan penyulingan bertingkat. Molekul kecil seperti propana menguap lebih dulu. Molekul besar tertinggal di bagian bawah.¶Pada pembakaran sempurna, hidrokarbon menjadi karbon dioksida dan [[air]]. Jika oksigennya kurang, terbentuk karbon monoksida yang beracun.
+focus: Hidrokarbon = senyawa yang hanya tersusun atas atom karbon dan hidrogen ;; Alkana = hidrokarbon jenuh dengan rumus CnH2n+2 dan ikatan tunggal antarkarbon ;; Alkena = hidrokarbon tak jenuh dengan rumus CnH2n dan satu ikatan rangkap dua
+fex: Propana C₃H₈ dan butana C₄H₁₀ adalah isi elpiji ;; Etena C₂H₄ mempercepat pematangan pisang ;; Pertamax memiliki bilangan oktan 92
+quiz: Atom karbon dapat membentuk banyak senyawa karena … || memiliki empat elektron valensi dan dapat membentuk rantai || bermuatan negatif || berwujud gas || hanya dapat mengikat hidrogen || Karbon dapat berikatan dengan sesamanya.
+quiz: Rumus alkana dengan lima atom karbon adalah … || C₅H₁₂ || C₅H₁₀ || C₅H₈ || C₅H₅ || CnH2n+2 dengan n = 5.
+quiz: Senyawa yang memiliki ikatan rangkap dua adalah … || etena || etana || propana || butana || Etena termasuk alkena.
+quiz: Bagian minyak bumi yang menguap paling dulu adalah … || gas elpiji || aspal || solar || lilin || Molekulnya paling kecil.
+quiz: Pembakaran bensin dengan oksigen yang kurang menghasilkan … || karbon monoksida || oksigen || amonia || klorin || Pembakarannya tidak sempurna.
+task: Buat model metana, etena, dan etuna dari plastisin dan lidi. Foto modelnya, beri nama, dan jelaskan perbedaan ikatan serta kegunaannya.
+disc: Pisang mentah lebih cepat matang jika disimpan bersama pisang yang sudah matang dalam kantong tertutup. Senyawa apa yang bekerja, dan bagaimana pedagang memanfaatkannya?
+pem: Batu bara, intan, dan isi pensil sama-sama mengandung karbon. Mengapa sifatnya sangat berbeda? || Kilang dengan menara penyulingan || sky(#e9f0f8,#ffffff) + ground(180,#cbbf9f) + house(90,182,.9,#cfd8e3,#7c8aa0) + txt(200,130,"🏭",56) + txt(310,110,"gas",16,#0369a1) + txt(310,135,"bensin",16,#14306e) + txt(310,160,"aspal",16,#1f2937) + txt(200,40,"CnH2n+2",24,#c2410c) + txt(200,215,"satu bahan, banyak kegunaan",14,#14306e)
+lead: Karbon mampu merangkai jutaan senyawa. Mengenal hidrokarbon berarti mengenal bahan bakar dan bahan dasar industri.
+sec: Kekhasan atom karbon || Karbon membentuk empat ikatan kovalen, dapat berikatan tunggal, rangkap dua, atau rangkap tiga, serta membentuk rantai dan cincin. || C primer, sekunder, tersier, kuarterner
+sec: Alkana, alkena, alkuna || Alkana jenuh dan kurang reaktif. Alkena dan alkuna tak jenuh sehingga mudah mengalami adisi. || CnH2n+2, CnH2n, CnH2n−2
+sec: Tata nama || Pilih rantai karbon terpanjang, beri nomor dari ujung terdekat cabang atau ikatan rangkap, lalu sebutkan cabangnya menurut abjad. || 2-metilbutana, 2-butena
+sec: Minyak bumi dan bilangan oktan || Penyulingan bertingkat memisahkan minyak bumi menurut titik didih. Bilangan oktan menunjukkan ketahanan bensin terhadap ketukan mesin. || isooktana 100, n-heptana 0
+lkpd: Menyusun dan Menamai Hidrokarbon || 80 menit || Susun model molekul dari kartu atau plastisin untuk setiap rumus, gambar struktur dan isomernya, lalu beri nama. Bandingkan jumlah atom H pada alkana, alkena, dan alkuna. ;; Tabel pengamatan: || Struktur dan nama hidrokarbon || Rumus;Jenis;Jumlah isomer rantai;Nama salah satu isomer / C₄H₁₀;alkana;…;… / C₅H₁₂;alkana;…;… / C₄H₈;alkena;…;… / C₃H₄;alkuna;…;…
+proj: Peta Perjalanan Minyak Bumi || Kelompok (3–4 orang) || Bagaimana bahan bakar sampai ke pulau kita dan apa dampaknya bagi udara? || Infografik jalur bahan bakar, fraksi minyak, dan pilihan energi yang lebih bersih. || Cari data asal bahan bakar di Maluku Utara. ;; Pelajari penyulingan bertingkat. ;; Hitung CO₂ dari 1 L bensin. ;; Bandingkan dengan energi lain. ;; Sajikan infografik. || “Kenali asalnya, hemat pakainya.”
+game: Roket Karbon || 🛢️ || rocket || Luncurkan roket dengan mengenali rumus, nama, dan kegunaan hidrokarbon. || Rumus umum ;; Tata nama ;; Minyak bumi dan pembakaran
+g1: Rumus metana adalah … || CH₄ || C₂H₆ || CH₃
+g1: Rumus umum alkena adalah … || CnH2n || CnH2n+2 || CnH2n−2
+g1: Hidrokarbon C₃H₄ termasuk … || alkuna || alkana || alkena
+g1: Rumus propana adalah … || C₃H₈ || C₃H₆ || C₃H₄
+g1: Jumlah ikatan kovalen yang dibentuk atom karbon adalah … || 4 || 2 || 6
+g2: Nama CH₃–CH₂–CH₃ adalah … || propana || etana || propena
+g2: Nama CH₂=CH₂ adalah … || etena || etana || etuna
+g2: Isomer rantai lurus C₄H₁₀ bernama … || n-butana || 2-metilpropana || butena
+g2: Jumlah isomer rantai C₅H₁₂ adalah … || 3 || 2 || 5
+g2: Nama CH₃–CH=CH–CH₃ adalah … || 2-butena || 1-butena || butana
+g3: Pembakaran sempurna metana menghasilkan CO₂ dan … || H₂O || CO || C
+g3: Minyak bumi dipisahkan dengan cara … || penyulingan bertingkat || penyaringan || pengendapan
+g3: Bilangan oktan isooktana adalah … || 100 || 0 || 92
+g3: Fraksi dengan titik didih tertinggi adalah … || aspal || bensin || elpiji
+g3: Gas beracun dari pembakaran yang kurang oksigen adalah … || CO || O₂ || H₂O
+info: Hidrokarbon || 4️⃣:Karbon:empat ikatan ;; ➖:Alkana:ikatan tunggal ;; 🟰:Alkena:rangkap dua ;; 🛢️:Minyak bumi:disuling bertingkat || Rantai panjang, titik didih tinggi
+flow: Menamai Alkana Bercabang || io:Input: struktur senyawa ;; p:Cari rantai karbon terpanjang ;; p:Beri nomor dari ujung terdekat cabang ;; d:Apakah ada lebih dari satu cabang?|Tulis letak cabang lalu nama alkilnya ;; p:Urutkan nama cabang menurut abjad ;; io:Output: nama senyawa
+## 8
+meta: sem=2 | el=3 | emoji=🧴 | model=PBL | mode=read | tp=F.3.2
+title: Gugus Fungsi dan Isomer
+desc: Mengenali gugus fungsi alkohol, eter, aldehida, keton, asam karboksilat, dan ester serta menentukan isomernya.
+tt: Masalah kontekstual – membaca label
+mt: Satu Rumus, Dua Bahan yang Berbeda
+text: Di laboratorium ada dua botol dengan rumus molekul sama, C₂H₆O. Isi botol pertama cair dan dipakai sebagai pembersih tangan. Isi botol kedua gas dan dipakai sebagai pendorong pada kaleng semprot.¶Rumus molekulnya sama, tetapi susunan atomnya berbeda. Senyawa seperti ini disebut [[isomer]].¶Botol pertama berisi etanol, CH₃–CH₂–OH. Botol kedua berisi dimetil eter, CH₃–O–CH₃. Yang menentukan sifatnya adalah [[gugus fungsi]], yaitu atom atau kelompok atom yang paling reaktif dalam molekul.¶Gugus –OH menandai alkohol. Gugus –CHO menandai aldehida, –CO– keton, –COOH asam karboksilat, dan –COO– [[ester]].¶Aroma buah sering berasal dari ester. Rasa asam cuka berasal dari –COOH, sedangkan bau tajam formalin berasal dari aldehida.
+focus: Gugus fungsi = atom atau kelompok atom yang menentukan sifat khas senyawa karbon ;; Isomer = senyawa dengan rumus molekul sama tetapi susunan atomnya berbeda ;; Ester = senyawa dengan gugus –COO– yang banyak berbau harum
+fex: Gugus –OH pada etanol membuatnya larut dalam air ;; Etanol dan dimetil eter sama-sama C₂H₆O ;; Isoamil asetat berbau seperti pisang
+quiz: Etanol dan dimetil eter disebut isomer karena … || rumus molekulnya sama tetapi strukturnya berbeda || titik didihnya sama || warnanya sama || keduanya logam || Keduanya C₂H₆O.
+quiz: Gugus fungsi pada asam cuka adalah … || –COOH || –OH || –CHO || –O– || Asam karboksilat.
+quiz: Senyawa yang banyak memberi aroma buah termasuk golongan … || ester || alkana || eter || aldehida || Contohnya isoamil asetat.
+quiz: Aseton, CH₃–CO–CH₃, termasuk golongan … || keton || aldehida || alkohol || ester || Gugus karbonilnya berada di tengah.
+quiz: Alkohol mendidih pada suhu lebih tinggi daripada eter yang sama rumusnya karena … || membentuk ikatan hidrogen || molekulnya lebih berat || tersusun atas ion || tidak memiliki oksigen || Gugus –OH membentuk ikatan hidrogen.
+task: Baca label lima produk di rumah, misalnya sabun, parfum, dan obat. Cari nama senyawa karbonnya, tentukan gugus fungsinya, lalu jelaskan kegunaannya.
+disc: Metanol dan etanol sama-sama alkohol, tetapi metanol dapat menyebabkan kebutaan. Mengapa perbedaan satu atom karbon sangat berbahaya bagi tubuh?
+pem: Bau pisang, bau cuka, dan bau spidol berasal dari senyawa karbon yang berbeda. Bagian molekul mana yang menentukan baunya? || Rak berisi botol parfum, cuka, dan alkohol || sky(#fff4fb,#ffffff) + ground(180,#d9c7b5) + txt(90,130,"🧴",50) + txt(200,130,"🍌",50) + txt(310,130,"🍶",50) + txt(90,175,"–OH",18,#14306e) + txt(200,175,"–COO–",18,#14306e) + txt(310,175,"–COOH",18,#14306e) + txt(200,40,"cari gugus fungsinya!",20,#be185d)
+lead: Rangka karbon adalah badan molekul. Gugus fungsi adalah bagian yang menentukan apa yang dapat dilakukannya.
+sec: Alkohol dan eter || Alkohol memiliki gugus –OH, eter memiliki –O– di antara dua karbon. Keduanya berisomer fungsi dengan rumus CnH2n+2O. || CH₃–CH₂–OH dan CH₃–O–CH₃
+sec: Aldehida dan keton || Keduanya memiliki gugus karbonil C=O. Pada aldehida letaknya di ujung, pada keton di tengah. Rumus umumnya CnH2nO. || propanal dan propanon
+sec: Asam karboksilat dan ester || Asam karboksilat memiliki –COOH dan bersifat asam. Ester terbentuk dari asam dan alkohol. Rumus umumnya CnH2nO₂. || asam etanoat dan metil metanoat
+sec: Jenis isomer || Isomer rangka berbeda rantai, isomer posisi berbeda letak gugus, isomer fungsi berbeda gugus, dan isomer cis-trans berbeda letak ruang. || 1-propanol dan 2-propanol
+lkpd: Detektif Gugus Fungsi || 80 menit || Setiap kelompok menerima kartu struktur dan kartu benda. Lingkari gugus fungsinya, tentukan golongan dan namanya, lalu pasangkan dengan kegunaannya. Buat satu isomer untuk setiap senyawa. ;; Tabel pengamatan: || Gugus fungsi senyawa sehari-hari || Benda;Struktur;Golongan;Salah satu isomernya / Pembersih tangan;CH₃–CH₂–OH;…;… / Pembersih cat kuku;CH₃–CO–CH₃;…;… / Cuka;CH₃–COOH;…;… / Esens nanas;C₃H₇–COO–C₂H₅;…;…
+proj: Ensiklopedia Senyawa di Rumah || Kelompok (3–4 orang) || Bagaimana membantu keluarga memahami label produk rumah tangga? || Buku kecil berisi 15 senyawa, gugus fungsi, manfaat, dan peringatannya. || Kumpulkan label produk. ;; Cari struktur dari sumber tepercaya. ;; Kelompokkan menurut gugus fungsi. ;; Tulis manfaat dan bahayanya. ;; Bagikan kepada warga. || “Baca labelnya, kenali isinya.”
+game: Duel Gugus Fungsi || 🧴 || duel || Adu cepat mengenali gugus fungsi, nama, dan isomer senyawa karbon. || Gugus fungsi ;; Tata nama ;; Isomer
+g1: Gugus fungsi alkohol adalah … || –OH || –CHO || –COOH
+g1: Gugus fungsi aldehida adalah … || –CHO || –O– || –COO–
+g1: Gugus fungsi ester adalah … || –COO– || –COOH || –CO–
+g1: Gugus –O– di antara dua karbon menandai … || eter || keton || alkohol
+g1: Senyawa CH₃–COOH termasuk … || asam karboksilat || ester || aldehida
+g2: Nama CH₃–OH adalah … || metanol || etanol || metanal
+g2: Nama CH₃–CHO adalah … || etanal || etanol || propanon
+g2: Nama CH₃–CO–CH₃ adalah … || propanon || propanal || propanol
+g2: Nama CH₃–CH₂–COOH adalah … || asam propanoat || asam etanoat || propanol
+g2: Nama CH₃–COO–CH₃ adalah … || metil etanoat || etil metanoat || asam propanoat
+g3: Isomer fungsi dari alkohol adalah … || eter || keton || ester
+g3: Isomer fungsi dari aldehida adalah … || keton || alkohol || eter
+g3: Isomer fungsi dari asam karboksilat adalah … || ester || eter || alkana
+g3: 1-propanol dan 2-propanol merupakan isomer … || posisi || fungsi || cis-trans
+g3: Isomer cis-trans terdapat pada … || 2-butena || butana || etanol
+info: Gugus Fungsi || 🍶:Alkohol:–OH ;; 🌫️:Eter:–O– ;; 🍌:Ester:–COO– ;; 🥗:Asam karboksilat:–COOH || Gugus kecil, sifat besar
+flow: Mengenali Golongan Senyawa || io:Input: struktur senyawa karbon ;; p:Cari atom selain C dan H ;; d:Apakah ada gugus C=O?|Periksa –OH untuk alkohol atau –O– untuk eter ;; p:Lihat atom yang terikat pada C=O ;; p:Cocokkan dengan aldehida, keton, asam, atau ester ;; io:Output: golongan dan nama senyawa
+## 9
+meta: sem=2 | el=3 | emoji=🍌 | model=PBL | mode=read | tp=F.3.3
+title: Reaksi Senyawa Karbon
+desc: Membedakan reaksi substitusi, adisi, eliminasi, oksidasi, esterifikasi, dan penyabunan serta menghitung hasil reaksinya.
+tt: Masalah kontekstual – minyak jelantah
+mt: Minyak Jelantah Menjadi Sabun
+text: Penjual gorengan di Kampung Makassar membuang minyak jelantah ke selokan. Minyak itu menyumbat saluran. Kelompok Rahmi mengusulkan mengolahnya menjadi sabun cuci.¶Minyak adalah ester dari gliserol dan asam lemak. Jika direaksikan dengan basa kuat seperti NaOH, minyak terurai menjadi gliserol dan garam asam lemak, yaitu [[sabun]]. Reaksi ini disebut penyabunan atau saponifikasi.¶Reaksi sebaliknya, yaitu asam karboksilat dan alkohol menjadi ester dan air, disebut [[esterifikasi]]. Aroma pisang buatan dibuat dengan cara ini.¶Senyawa karbon mengalami beberapa jenis reaksi. Pada substitusi satu atom diganti atom lain. Pada [[adisi]] ikatan rangkap terbuka dan mengikat atom baru. Pada eliminasi terbentuk ikatan rangkap.¶Alkohol primer dapat dioksidasi menjadi aldehida, lalu menjadi asam karboksilat. Itulah sebabnya tuak yang dibiarkan terbuka menjadi asam.
+focus: Reaksi adisi = reaksi pembukaan ikatan rangkap dengan pengikatan atom baru ;; Esterifikasi = reaksi asam karboksilat dan alkohol yang menghasilkan ester dan air ;; Saponifikasi = reaksi lemak atau minyak dengan basa kuat yang menghasilkan sabun dan gliserol
+fex: CH₂=CH₂ + Br₂ → CH₂Br–CH₂Br ;; Asam etanoat + etanol → etil etanoat + air ;; Minyak + NaOH → sabun + gliserol
+quiz: Reaksi minyak dengan NaOH menghasilkan … || sabun dan gliserol || alkohol dan air || ester dan garam dapur || gula dan air || Itulah saponifikasi.
+quiz: CH₂=CH₂ + H₂ → CH₃–CH₃ termasuk reaksi … || adisi || substitusi || eliminasi || esterifikasi || Ikatan rangkapnya terbuka.
+quiz: Tuak menjadi asam jika dibiarkan karena etanolnya … || teroksidasi menjadi asam etanoat || membeku || tersubstitusi klorin || tereliminasi menjadi etena || Oksigen udara dan bakteri berperan.
+quiz: CH₄ + Cl₂ → CH₃Cl + HCl termasuk reaksi … || substitusi || adisi || eliminasi || hidrolisis || Satu H diganti Cl.
+quiz: Ester dari asam etanoat dan etanol adalah … || etil etanoat || metil etanoat || etil metanoat || asam butanoat || Alkilnya berasal dari alkohol.
+task: Cari resep sabun dari minyak jelantah dari sumber tepercaya. Hitung massa NaOH untuk 100 g minyak, lalu tulis langkah kerja aman dan alat pelindung yang diperlukan.
+disc: Margarin dibuat dengan mengadisi hidrogen pada minyak. Mengapa margarin padat, dan mengapa lemak trans perlu dibatasi?
+pem: Air brom yang cokelat menjadi bening ketika bertemu minyak goreng, tetapi tetap cokelat bersama lilin. Apa yang dimiliki minyak dan tidak dimiliki lilin? || Dapur dengan wajan minyak jelantah dan sabun || sky(#fff6e6,#ffffff) + ground(180,#d5b98d) + person(80,182,.8,#0f766e) + pot(200,150,.5) + txt(300,130,"🧼",50) + txt(250,140,"→",30,#c2410c) + txt(200,40,"minyak + NaOH → sabun + gliserol",17,#14306e) + txt(200,215,"limbah menjadi berguna",14,#14306e)
+lead: Dengan mengenali jenis reaksinya, kita dapat mengubah satu senyawa karbon menjadi senyawa lain yang lebih berguna.
+sec: Substitusi, adisi, eliminasi || Substitusi mengganti atom, adisi membuka ikatan rangkap, eliminasi membentuk ikatan rangkap dengan melepaskan molekul kecil. || CH₃–CH₂–OH → CH₂=CH₂ + H₂O (eliminasi)
+sec: Oksidasi alkohol || Alkohol primer menjadi aldehida lalu asam karboksilat. Alkohol sekunder menjadi keton. Alkohol tersier sulit dioksidasi. || etanol → etanal → asam etanoat
+sec: Esterifikasi dan hidrolisis || Asam dan alkohol membentuk ester dengan katalis asam sulfat pekat. Reaksinya dapat balik. || RCOOH + R′OH ⇌ RCOOR′ + H₂O
+sec: Saponifikasi || Setiap mol lemak memerlukan tiga mol basa dan menghasilkan tiga mol sabun serta satu mol gliserol. || lemak + 3NaOH → 3 sabun + gliserol
+lkpd: Membuat Sabun dari Minyak Jelantah || 80 menit || Jernihkan minyak dengan arang aktif, timbang, lalu campurkan dengan larutan NaOH sesuai hitungan. Aduk sampai kental, cetak, dan diamkan 3–4 minggu. Pakai sarung tangan dan kacamata; masukkan NaOH ke air, bukan sebaliknya. ;; Tabel pengamatan: || Hasil pembuatan sabun || Percobaan;Minyak (g);NaOH (g);pH sabun setelah 3 minggu;Tinggi busa (cm) / 1;100;13;…;… / 2;100;14;…;… / 3;100;15;…;…
+proj: Bank Jelantah Sekolah || Kelompok (4–5 orang) || Bagaimana sekolah mengumpulkan jelantah warga dan mengolahnya menjadi sabun yang aman? || Sabun cuci teruji pH, catatan jumlah jelantah, dan rencana usaha sederhana. || Survei jumlah jelantah di sekitar sekolah. ;; Tentukan cara pengumpulan. ;; Buat dan uji sabun. ;; Hitung biaya dan harga jual. ;; Laporkan hasilnya. || “Selokan bersih, cucian bersih.”
+game: Roket Reaksi Karbon || 🍌 || rocket || Luncurkan roket dengan mengenali jenis reaksi, hasil, dan hitungannya. || Jenis reaksi ;; Oksidasi dan ester ;; Hitungan reaksi
+g1: CH₂=CH₂ + HCl → CH₃–CH₂Cl termasuk … || adisi || substitusi || eliminasi
+g1: Pembentukan etena dari etanol termasuk … || eliminasi || adisi || oksidasi
+g1: Reaksi alkana dengan Cl₂ dan cahaya termasuk … || substitusi || adisi || hidrolisis
+g1: Air brom dipakai untuk menguji … || ikatan rangkap || gugus –OH || logam
+g1: Pembuatan margarin dari minyak memakai adisi … || hidrogen || oksigen || air
+g2: Oksidasi etanal menghasilkan … || asam etanoat || etanol || etena
+g2: Oksidasi 2-propanol menghasilkan … || propanon || propanal || asam propanoat
+g2: Alkohol yang sulit dioksidasi adalah alkohol … || tersier || primer || sekunder
+g2: Asam metanoat + etanol menghasilkan … || etil metanoat || metil etanoat || asam propanoat
+g2: Katalis esterifikasi yang umum adalah … || H₂SO₄ pekat || NaCl || air
+g3: 1 mol lemak memerlukan NaOH sebanyak … || 3 mol || 1 mol || 6 mol
+g3: 1 mol lemak menghasilkan gliserol sebanyak … || 1 mol || 3 mol || 2 mol
+g3: 0,2 mol etena mengadisi Br₂ sebanyak … || 0,2 mol || 0,4 mol || 0,1 mol
+g3: 60 g asam etanoat (Mr 60) bereaksi sempurna dengan etanol (Mr 46) sebanyak … || 46 g || 60 g || 92 g
+g3: Hasil teoritis 88 g, hasil nyata 66 g. Rendemennya … || 75% || 66% || 133%
+info: Reaksi Senyawa Karbon || 🔁:Substitusi:atom diganti ;; ➕:Adisi:ikatan rangkap terbuka ;; ➖:Eliminasi:ikatan rangkap terbentuk ;; 🧼:Saponifikasi:minyak menjadi sabun || Kenali ikatannya, tebak reaksinya
+flow: Menentukan Jenis Reaksi || io:Input: persamaan reaksi senyawa karbon ;; p:Bandingkan ikatan rangkap sebelum dan sesudah ;; d:Apakah jumlah ikatan rangkapnya berubah?|Periksa pergantian atom atau gugus: substitusi ;; p:Berkurang berarti adisi, bertambah berarti eliminasi ;; p:Hitung perbandingan mol zatnya ;; io:Output: jenis reaksi dan jumlah hasil
+## 10
+meta: sem=2 | el=3 | emoji=💊 | model=DL | mode=read | tp=F.3.4
+title: Benzena dan Turunannya
+desc: Menjelaskan struktur benzena, menamai turunannya, serta menilai manfaat dan bahaya senyawa aromatik.
+tt: Penemuan – struktur melingkar
+mt: Mimpi Kekulé tentang Ular
+text: Selama puluhan tahun, ahli kimia bingung memikirkan benzena, C₆H₆. Jumlah hidrogennya sedikit sehingga seharusnya memiliki banyak ikatan rangkap. Anehnya, benzena sulit mengalami adisi.¶Friedrich Kekulé mengusulkan bahwa enam atom karbonnya membentuk [[cincin]]. Menurut ceritanya, gagasan itu muncul setelah ia membayangkan ular yang menggigit ekornya sendiri.¶Pengukuran kemudian menunjukkan semua ikatan antarkarbon benzena sama panjang, 139 pm. Panjang itu berada di antara ikatan tunggal (154 pm) dan rangkap dua (134 pm). Elektronnya tersebar di seluruh cincin. Keadaan ini disebut [[resonansi]].¶Karena stabil, benzena lebih mudah mengalami substitusi. Penggantian atom H menghasilkan toluena, fenol, anilina, dan asam benzoat.¶Turunannya bermanfaat sebagai obat dan pengawet. Namun, benzena sendiri dapat menyebabkan [[kanker]] darah sehingga pemakaiannya dibatasi.
+focus: Benzena = senyawa C₆H₆ berbentuk cincin enam karbon dengan elektron yang tersebar merata ;; Resonansi = keadaan elektron ikatan yang tersebar sehingga semua ikatan sama panjang ;; Orto, meta, para = letak dua gugus pada karbon 1,2; 1,3; dan 1,4 dalam cincin benzena
+fex: Benzena lebih mudah mengalami substitusi daripada adisi ;; Aspirin dan parasetamol memiliki cincin benzena ;; Para-diklorobenzena dipakai sebagai kapur barus
+quiz: Ikatan antarkarbon pada benzena panjangnya … || sama semua || berselang-seling dua ukuran || semuanya seperti ikatan tunggal || tidak dapat diukur || Elektronnya tersebar merata.
+quiz: Reaksi yang mudah dialami benzena adalah … || substitusi || adisi || eliminasi || polimerisasi || Cincinnya tetap utuh.
+quiz: Fenol adalah benzena yang satu H-nya diganti … || –OH || –CH₃ || –NH₂ || –COOH || Hidroksibenzena.
+quiz: Dua gugus pada karbon 1 dan 4 disebut kedudukan … || para || orto || meta || cis || Letaknya berhadapan.
+quiz: Benzena tidak boleh dipakai sebagai pembersih rumah tangga karena … || dapat menyebabkan kanker || terlalu mahal || tidak larut dalam minyak || berwujud padat || Uapnya berbahaya.
+task: Pilih satu obat atau pengawet yang memiliki cincin benzena. Cari strukturnya, tandai gugus fungsinya, lalu tulis kegunaan, dosis aman menurut label, dan peringatannya.
+disc: Kapur barus menguap perlahan di lemari dan baunya kuat. Mengapa pemakaiannya di kamar bayi tidak dianjurkan?
+pem: Aspirin pertama kali terinspirasi dari kulit pohon dedalu. Bagaimana ahli kimia mengubah bahan alam menjadi obat yang lebih aman? || Meja apotek dengan tablet dan gambar cincin segi enam || sky(#eefaf4,#ffffff) + ground(180,#d4c9b0) + txt(110,130,"💊",52) + txt(290,135,"⬡",80,#0f766e) + txt(290,175,"C₆H₆",18,#14306e) + txt(110,175,"obat",16,#14306e) + txt(200,40,"cincin yang stabil",20,#0f766e) + txt(200,215,"bermanfaat dan berbahaya",14,#c2410c)
+lead: Satu cincin enam karbon menjadi kerangka ribuan obat, pewarna, dan bahan industri.
+sec: Struktur benzena || Enam karbon membentuk segi enam datar. Elektron ikatan rangkapnya tersebar sehingga benzena stabil. || C₆H₆, panjang ikatan 139 pm
+sec: Tata nama turunan || Beberapa turunan memiliki nama khusus. Letak dua gugus dinyatakan dengan orto, meta, atau para. || toluena, fenol, anilina, asam benzoat
+sec: Reaksi benzena || Halogenasi, nitrasi, sulfonasi, dan alkilasi mengganti atom H pada cincin dengan bantuan katalis. || C₆H₆ + HNO₃ → C₆H₅NO₂ + H₂O
+sec: Manfaat dan bahaya || Asam benzoat mengawetkan minuman, fenol menjadi bahan desinfektan, dan parasetamol menurunkan demam. Uap benzena dan anilina beracun. || batas pemakaian ditentukan pemerintah
+lkpd: Menyusun Turunan Benzena || 80 menit || Gunakan kartu cincin dan kartu gugus untuk menyusun turunan benzena. Gambar struktur, tulis nama dan kedudukan gugusnya, lalu cari kegunaan dan bahayanya dari sumber tepercaya. ;; Tabel pengamatan: || Turunan benzena dan kegunaannya || Gugus pada cincin;Nama;Kegunaan;Bahaya / –CH₃;…;…;… / –OH;…;…;… / –COOH;…;…;… / –NH₂;…;…;… / –Cl dan –Cl (para);…;…;…
+proj: Kampanye Jajanan Aman || Kelompok (3–4 orang) || Bagaimana membantu adik kelas memilih jajanan dengan pengawet yang masih dalam batas aman? || Kartu panduan membaca label, data survei jajanan, dan poster. || Kumpulkan label minuman dan jajanan. ;; Catat pengawet dan jumlahnya. ;; Bandingkan dengan batas resmi. ;; Susun kartu panduan. ;; Kampanyekan di kantin. || “Baca label sebelum membeli.”
+game: Duel Aromatik || 💊 || duel || Adu cepat mengenali struktur, nama, dan kegunaan turunan benzena. || Struktur benzena ;; Tata nama turunan ;; Manfaat dan bahaya
+g1: Rumus molekul benzena adalah … || C₆H₆ || C₆H₁₂ || C₆H₁₄
+g1: Bentuk molekul benzena adalah … || segi enam datar || rantai lurus || tetrahedral
+g1: Sudut ikatan pada benzena adalah … || 120° || 109,5° || 180°
+g1: Elektron yang tersebar pada cincin disebut … || resonansi || ionisasi || adisi
+g1: Benzena sulit mengalami adisi karena … || cincinnya stabil || tidak memiliki elektron || berwujud padat
+g2: Benzena dengan gugus –CH₃ bernama … || toluena || fenol || anilina
+g2: Benzena dengan gugus –NH₂ bernama … || anilina || toluena || asam benzoat
+g2: Benzena dengan gugus –COOH bernama … || asam benzoat || fenol || stirena
+g2: Kedudukan 1,2 disebut … || orto || meta || para
+g2: Kedudukan 1,3 disebut … || meta || orto || para
+g3: Pengawet minuman dari turunan benzena adalah … || natrium benzoat || natrium klorida || gula
+g3: Obat penurun demam yang memiliki cincin benzena adalah … || parasetamol || oralit || garam inggris
+g3: Reaksi benzena dengan HNO₃ disebut … || nitrasi || sulfonasi || halogenasi
+g3: Bahan peledak TNT dibuat dari … || toluena || metana || etanol
+g3: Uap benzena dapat menyebabkan … || kanker darah || karang gigi || rabun senja
+info: Benzena || ⬡:Struktur:segi enam datar ;; 🔄:Resonansi:elektron tersebar ;; 🔁:Reaksi:substitusi ;; 💊:Turunan:obat dan pengawet || Bermanfaat jika dipakai dengan benar
+flow: Menamai Turunan Benzena || io:Input: cincin dengan satu atau dua gugus ;; p:Kenali gugus yang memiliki nama khusus ;; d:Apakah ada dua gugus?|Sebut nama turunannya langsung ;; p:Tentukan kedudukan orto, meta, atau para ;; p:Gabungkan kedudukan dan nama gugus ;; io:Output: nama senyawa
+## 11
+meta: sem=2 | el=4 | emoji=🍚 | model=PBL | mode=read | tp=F.4.1
+title: Karbohidrat, Protein, dan Lemak
+desc: Menjelaskan struktur, uji, dan fungsi karbohidrat, protein, dan lemak serta menilai kandungan gizi makanan lokal.
+tt: Masalah kontekstual – piring makan
+mt: Papeda, Ikan Kuah Kuning, dan Kenari
+text: Sepiring papeda dengan ikan kuah kuning dan kenari memuat tiga makromolekul penting. Papeda berasal dari sagu yang kaya pati, ikan kaya protein, dan kenari kaya lemak.¶Pati adalah [[polisakarida]], yaitu rantai panjang dari glukosa. Di mulut, enzim amilase mulai memotongnya. Karena itu papeda yang lama dikunyah terasa sedikit manis.¶Protein tersusun atas asam amino yang dihubungkan ikatan [[peptida]]. Ketika ikan dimasak, bentuk proteinnya berubah dan dagingnya memutih. Peristiwa ini disebut denaturasi.¶Lemak adalah ester gliserol dan asam lemak. Lemak menyimpan energi paling besar, yaitu 9 kkal per gram. Karbohidrat dan protein masing-masing [[4]] kkal per gram.¶Kandungan makanan dapat diuji. Lugol berubah biru tua bersama pati, biuret berubah ungu bersama protein, dan lemak meninggalkan noda bening pada kertas.
+focus: Karbohidrat = senyawa C, H, dan O berupa gula atau rantai gula yang menjadi sumber energi utama ;; Protein = rantai panjang asam amino yang dihubungkan ikatan peptida ;; Lemak = ester dari gliserol dan tiga asam lemak
+fex: Sagu, singkong, dan nasi mengandung pati ;; Enzim, rambut, dan otot tersusun atas protein ;; Minyak kelapa cair pada suhu ruang Ternate
+quiz: Papeda terasa manis setelah lama dikunyah karena … || pati dipecah menjadi gula oleh amilase || protein berubah menjadi garam || lemak menguap || sagu mengandung vitamin C || Enzim amilase ada di air liur.
+quiz: Asam amino dalam protein dihubungkan oleh ikatan … || peptida || glikosida || ester || ion || –CO–NH–
+quiz: Energi dari 10 g lemak adalah … || 90 kkal || 40 kkal || 10 kkal || 9 kkal || 10 × 9.
+quiz: Larutan lugol menjadi biru tua menunjukkan adanya … || pati || protein || lemak || vitamin C || Uji pati.
+quiz: Daging ikan memutih saat dimasak karena proteinnya mengalami … || denaturasi || polimerisasi || kristalisasi || ionisasi || Bentuk proteinnya berubah.
+task: Catat menu makanmu selama satu hari. Taksir karbohidrat, protein, dan lemaknya dari tabel gizi, hitung energinya, lalu bandingkan dengan kebutuhan harian.
+disc: Mengapa orang dengan diabetes disarankan memilih karbohidrat yang dicerna perlahan? Bagaimana dengan sagu dibanding nasi putih?
+pem: Putih telur yang cair menjadi padat setelah direbus dan tidak dapat cair kembali. Es yang mencair dapat membeku lagi. Mengapa berbeda? || Meja makan dengan papeda, ikan, dan kenari || sky(#fff8e8,#ffffff) + ground(180,#d0a878) + bowl(110,165,.9) + fish(230,160,1.1) + txt(330,150,"🥜",44) + txt(110,120,"papeda",15,#14306e) + txt(230,120,"protein",15,#14306e) + txt(330,110,"lemak",15,#14306e) + txt(200,40,"apa isi piringmu?",22,#c2410c)
+lead: Tubuh kita dibangun dan digerakkan oleh makromolekul. Memahaminya membantu memilih makanan yang tepat.
+sec: Karbohidrat || Monosakarida seperti glukosa bergabung menjadi disakarida seperti sukrosa dan polisakarida seperti pati, glikogen, dan selulosa. || (C₆H₁₀O₅)n
+sec: Protein || Asam amino memiliki gugus –NH₂ dan –COOH. Urutannya menentukan bentuk dan fungsi protein. Panas, asam, dan alkohol dapat merusak bentuknya. || ikatan peptida –CO–NH–
+sec: Lemak dan minyak || Lemak hewani umumnya jenuh dan padat, minyak nabati banyak mengandung ikatan rangkap dan cair. || trigliserida = gliserol + 3 asam lemak
+sec: Uji makanan dan energi || Uji Benedict untuk gula pereduksi, lugol untuk pati, biuret untuk protein, dan kertas buram untuk lemak. || 4, 4, dan 9 kkal per gram
+lkpd: Menguji Makanan Lokal || 80 menit || Uji sagu, ikan, kenari, pisang, dan putih telur dengan lugol, Benedict, biuret, dan kertas buram. Catat warna sebelum dan sesudahnya, lalu simpulkan kandungannya. Makanan yang sudah diuji tidak boleh dimakan. ;; Tabel pengamatan: || Hasil uji makanan || Makanan;Lugol;Benedict;Biuret;Noda kertas / Sagu;…;…;…;… / Ikan;…;…;…;… / Kenari;…;…;…;… / Pisang matang;…;…;…;… / Putih telur;…;…;…;…
+proj: Menu Lokal Bergizi || Kelompok (3–4 orang) || Bagaimana menyusun menu bekal seminggu dari bahan lokal Maluku Utara yang gizinya seimbang? || Buku menu lima hari, hitungan energi, dan hasil uji kandungan. || Data bahan lokal dan harganya. ;; Hitung karbohidrat, protein, dan lemaknya. ;; Uji beberapa bahan. ;; Susun menu lima hari. ;; Cicipi bersama di kelas. || “Lokal bahannya, lengkap gizinya.”
+game: Roket Makromolekul || 🍚 || rocket || Luncurkan roket dengan mengenali struktur, uji, dan energi makanan. || Karbohidrat ;; Protein ;; Lemak dan energi
+g1: Monomer pati adalah … || glukosa || asam amino || gliserol
+g1: Sukrosa tersusun atas glukosa dan … || fruktosa || galaktosa || laktosa
+g1: Karbohidrat yang menyusun dinding sel tumbuhan adalah … || selulosa || glikogen || pati
+g1: Uji gula pereduksi memakai larutan … || Benedict || lugol || biuret
+g1: Lugol yang ditetesi pada sagu menjadi … || biru tua || ungu || merah bata
+g2: Monomer protein adalah … || asam amino || glukosa || asam lemak
+g2: Uji biuret yang positif berwarna … || ungu || merah bata || hijau
+g2: Rusaknya bentuk protein karena panas disebut … || denaturasi || hidrolisis || oksidasi
+g2: Gugus yang dimiliki setiap asam amino adalah … || –NH₂ dan –COOH || –OH dan –O– || –CHO dan –Cl
+g2: Tripeptida terdiri atas asam amino sebanyak … || 3 || 2 || 4
+g3: Energi dari 50 g karbohidrat adalah … || 200 kkal || 450 kkal || 50 kkal
+g3: Satu molekul lemak memiliki asam lemak sebanyak … || 3 || 1 || 4
+g3: Lemak cair pada suhu ruang biasanya mengandung banyak … || ikatan rangkap || nitrogen || ion natrium
+g3: 5 g lemak dan 10 g protein menghasilkan … || 85 kkal || 60 kkal || 135 kkal
+g3: Lemak dalam makanan diuji sederhana dengan … || kertas buram || lakmus || magnet
+info: Makromolekul Pangan || 🍚:Karbohidrat:rantai glukosa ;; 🐟:Protein:rantai asam amino ;; 🥜:Lemak:gliserol dan asam lemak ;; 🔥:Energi:4, 4, 9 kkal/g || Seimbangkan ketiganya di piringmu
+flow: Mengidentifikasi Kandungan Makanan || io:Input: contoh makanan yang dihaluskan ;; p:Tetesi lugol dan amati warnanya ;; p:Uji dengan biuret dan Benedict ;; d:Apakah ada warna yang berubah?|Uji noda pada kertas buram ;; p:Cocokkan warna dengan jenis zatnya ;; io:Output: kandungan makanan
+## 12
+meta: sem=2 | el=4 | emoji=♻️ | model=PjBL | mode=project | tp=F.4.2
+title: Polimer dan Sampah Plastik
+desc: Membedakan polimer adisi dan kondensasi, mengenali jenis plastik, serta merancang pengurangan dan pengolahan sampah plastik.
+tt: Proyek – plastik di Pantai Kastela
+mt: Botol yang Lebih Tua daripada Kakek
+text: Relawan di Pantai Kastela menemukan botol plastik dengan tanggal produksi puluhan tahun lalu. Bentuknya masih utuh. Botol itu mungkin akan bertahan ratusan tahun lagi.¶Plastik adalah [[polimer]], yaitu molekul sangat panjang yang tersusun atas banyak molekul kecil berulang. Molekul kecil itu disebut monomer.¶Polietena terbentuk dari etena yang ikatan rangkapnya terbuka lalu saling menyambung. Cara ini disebut polimerisasi [[adisi]]. Nilon dan PET terbentuk dengan melepaskan molekul kecil seperti air. Cara itu disebut polimerisasi kondensasi.¶Ikatan C–C pada plastik kuat dan tidak dikenali enzim bakteri, sehingga sulit terurai. Plastik hanya pecah menjadi serpihan kecil yang disebut [[mikroplastik]].¶Kode angka pada kemasan menunjukkan jenis plastiknya. Kode 1 PET dan 2 HDPE paling sering didaur ulang. Plastik termoset seperti gagang panci tidak dapat dilelehkan lagi.
+focus: Polimer = molekul besar yang tersusun atas banyak monomer yang berulang ;; Polimerisasi kondensasi = penggabungan monomer dengan melepaskan molekul kecil seperti air ;; Termoplastik = plastik yang melunak saat dipanaskan dan dapat dibentuk ulang
+fex: Karet, sutra, dan selulosa adalah polimer alam ;; Nilon dan PET terbentuk dengan kondensasi ;; Botol PET dapat dilelehkan dan dibuat serat kain
+quiz: Monomer polietena adalah … || etena || etana || glukosa || asam amino || n CH₂=CH₂.
+quiz: Polimerisasi yang melepaskan air adalah … || kondensasi || adisi || oksidasi || penyulingan || Contohnya nilon dan PET.
+quiz: Plastik sulit terurai karena … || ikatan C–C-nya kuat dan tidak dikenali enzim bakteri || mengandung banyak air || tersusun atas logam || larut dalam air laut || Hanya pecah menjadi mikroplastik.
+quiz: Plastik yang dapat dilelehkan dan dibentuk ulang disebut … || termoplastik || termoset || elastomer alam || keramik || Contohnya PET dan PE.
+quiz: Polimer yang massa molarnya 28.000 dari etena (Mr 28) memiliki monomer sebanyak … || 1.000 || 28 || 100 || 28.000 || 28.000/28.
+task: Kumpulkan sampah plastik di rumah selama tiga hari. Kelompokkan menurut kode daur ulangnya, timbang, lalu susun rencana untuk mengurangi jenis yang paling banyak.
+disc: Kantong berlabel “mudah terurai” belum tentu hilang di alam. Apa bedanya terurai oleh cahaya, terurai oleh bakteri, dan dapat dikompos?
+pem: Kaus olahraga bisa dibuat dari botol minuman bekas. Bagaimana botol yang keras berubah menjadi benang? || Relawan memungut plastik di pantai || sky(#dff3ff,#ffffff) + sea(150,#4db1d8,#1d7fa8) + ground(188,#ecd9a8) + person(90,192,.8,#0f766e) + person(300,192,.8,#e0425a) + txt(180,182,"🧴",30) + txt(225,186,"🥤",28) + txt(200,40,"n CH₂=CH₂ → (–CH₂–CH₂–)n",18,#14306e) + txt(200,218,"berapa lama bertahan?",14,#c2410c)
+lead: Polimer membuat hidup lebih mudah, tetapi rantainya yang kuat membuat sampahnya bertahan sangat lama.
+sec: Polimer alam dan sintetis || Karet alam, pati, dan protein dibuat makhluk hidup. Polietena, PVC, dan nilon dibuat pabrik. || poliisoprena, PE, PVC, PET
+sec: Adisi dan kondensasi || Polimer adisi terbentuk dari monomer berikatan rangkap. Polimer kondensasi terbentuk dari monomer dengan dua gugus fungsi. || n CH₂=CHCl → PVC
+sec: Sifat menurut panas || Termoplastik melunak saat dipanaskan, termoset tidak. Ikatan silang antarrantai membuat termoset keras. || PE termoplastik, bakelit termoset
+sec: Dampak dan pengelolaan || Kurangi, pakai ulang, daur ulang. Membakar PVC menghasilkan HCl dan dioksin yang beracun. || kode 1 sampai 7
+lkpd: Membuat Plastik dari Pati Sagu || 80 menit || Panaskan campuran pati sagu, air, cuka, dan gliserol sambil diaduk sampai kental, lalu tuang tipis dan keringkan. Bandingkan kelenturan dan ketahanannya dengan plastik biasa setelah dikubur dua minggu. ;; Tabel pengamatan: || Plastik pati sagu || Percobaan;Pati (g);Gliserol (mL);Kelenturan;Keadaan setelah dikubur 2 minggu / 1;10;2;…;… / 2;10;5;…;… / 3;10;8;…;… / Plastik biasa;–;–;…;…
+proj: Pantai Tanpa Plastik || Kelompok (4–5 orang) || Bagaimana mengurangi sampah plastik di satu pantai Ternate secara terukur dalam satu bulan? || Data audit sampah, produk olahan, kampanye, dan laporan dampaknya. || Audit jenis dan massa sampah pantai. ;; Tentukan jenis terbanyak. ;; Rancang aksi pengurangan dan olahannya. ;; Jalankan selama satu bulan. ;; Audit ulang dan laporkan. || “Kurangi dari rumah, bersih di pantai.”
+game: Duel Polimer || ♻️ || duel || Adu cepat mengenali monomer, jenis polimerisasi, dan cara mengelola plastik. || Monomer dan polimer ;; Sifat plastik ;; Pengelolaan sampah
+g1: Monomer PVC adalah … || kloroetena || etena || propena
+g1: Monomer polipropilena adalah … || propena || propana || etena
+g1: Polimer alam di antara pilihan ini adalah … || karet || PVC || nilon
+g1: Nilon terbentuk melalui polimerisasi … || kondensasi || adisi || oksidasi
+g1: Molekul kecil yang biasa dilepas pada kondensasi adalah … || air || oksigen || metana
+g2: Bakelit pada gagang panci termasuk … || termoset || termoplastik || elastomer
+g2: Plastik yang melunak saat dipanaskan adalah … || termoplastik || termoset || keramik
+g2: Vulkanisasi karet menambahkan … || sulfur || garam || oksigen
+g2: Termoset tidak dapat dilelehkan karena memiliki … || ikatan silang || air || ion
+g2: 100 monomer etena (Mr 28) membentuk polimer dengan Mr … || 2.800 || 28 || 128
+g3: Botol air minum biasanya berkode … || 1 || 3 || 6
+g3: Membakar PVC berbahaya karena menghasilkan … || HCl dan dioksin || oksigen || uap air saja
+g3: Serpihan plastik berukuran kurang dari 5 mm disebut … || mikroplastik || monomer || nanomol
+g3: Langkah pertama dalam pengelolaan sampah adalah … || mengurangi pemakaian || membakar || mengubur
+g3: Kode 2 pada kemasan menunjukkan plastik … || HDPE || PET || PVC
+info: Polimer || 🔗:Polimer:rantai monomer ;; ➕:Adisi:ikatan rangkap terbuka ;; 💧:Kondensasi:melepas molekul kecil ;; ♻️:Pengelolaan:kurangi, pakai ulang, daur ulang || Rantai kuat, sampah lama
+flow: Memilih Cara Mengelola Plastik || io:Input: sampah plastik dan kodenya ;; p:Bersihkan dan kenali jenisnya ;; d:Apakah termoplastik yang diterima pendaur ulang?|Pakai ulang atau kirim ke tempat pengolahan khusus ;; p:Pilah menurut kode dan warna ;; p:Setor ke bank sampah ;; io:Output: plastik terkelola

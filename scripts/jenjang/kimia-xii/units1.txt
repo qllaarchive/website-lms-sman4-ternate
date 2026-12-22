@@ -1,0 +1,252 @@
+## 1
+meta: sem=1 | el=1 | emoji=💡 | model=PBL | mode=read | tp=F.1.1
+title: Daya Hantar Listrik Larutan
+desc: Menganalisis daya hantar listrik larutan elektrolit kuat, elektrolit lemah, dan nonelektrolit dari jumlah ion yang bergerak bebas.
+tt: Masalah kontekstual – oralit untuk tubuh
+mt: Mengapa Oralit Bukan Sekadar Air Gula?
+text: Saat banjir di Weda, puskesmas membagikan oralit kepada warga yang diare. Bungkusnya memuat garam dapur, kalium klorida, natrium sitrat, dan glukosa.¶Tubuh yang diare kehilangan air dan ion. Zat yang terurai menjadi ion dalam air disebut [[elektrolit]]. Larutannya dapat menghantarkan arus listrik karena ionnya bergerak bebas.¶Garam dapur terurai sempurna menjadi Na⁺ dan Cl⁻, jadi termasuk elektrolit kuat. Asam cuka hanya terionisasi sebagian, jadi termasuk elektrolit lemah. Glukosa larut sebagai molekul, jadi termasuk [[nonelektrolit]].¶Banyaknya zat yang terionisasi dinyatakan dengan derajat ionisasi α = mol terionisasi/mol mula-mula. Nilainya 1 untuk elektrolit kuat, antara 0 dan 1 untuk elektrolit lemah, dan [[0]] untuk nonelektrolit.¶Glukosa dalam oralit tetap berguna. Usus menyerap natrium lebih cepat bersama glukosa, lalu air ikut terserap.
+focus: Elektrolit = zat yang dalam air terurai menjadi ion sehingga larutannya menghantarkan listrik ;; Nonelektrolit = zat yang larut sebagai molekul dan tidak menghasilkan ion ;; Derajat ionisasi = perbandingan mol zat yang terionisasi dan mol zat mula-mula
+fex: NaCl → Na⁺ + Cl⁻ ;; Larutan gula tidak menyalakan lampu uji ;; Dari 0,1 mol cuka hanya 0,001 mol terionisasi, α = 0,01
+quiz: Larutan garam dapur menghantarkan listrik karena … || ion-ionnya bergerak bebas || molekulnya bergerak bebas || airnya berubah menjadi logam || garamnya tidak larut || Ion membawa muatan.
+quiz: Zat dalam oralit yang termasuk nonelektrolit adalah … || glukosa || natrium klorida || kalium klorida || natrium sitrat || Glukosa larut sebagai molekul.
+quiz: Dari 0,2 mol asam, 0,01 mol terionisasi. Derajat ionisasinya … || 0,05 || 0,2 || 20 || 0,5 || 0,01/0,2.
+quiz: Elektrolit kuat memiliki derajat ionisasi … || 1 || 0 || 0,5 || 10 || Terionisasi sempurna.
+quiz: Pada konsentrasi sama, larutan CaCl₂ menghantarkan listrik lebih baik daripada NaCl karena … || menghasilkan lebih banyak ion || molekulnya lebih besar || tidak terionisasi || warnanya putih || Tiga ion dibanding dua ion.
+task: Kumpulkan lima minuman atau larutan di rumah. Baca labelnya, kelompokkan kandungannya menjadi elektrolit dan nonelektrolit, lalu perkirakan mana yang menghantarkan listrik paling baik beserta alasannya.
+disc: Mengapa berbahaya menyentuh peralatan listrik dengan tangan yang berkeringat atau basah air laut? Jelaskan dengan ion.
+pem: Air murni hampir tidak menghantarkan listrik, tetapi air sumur dan air laut menghantarkan. Apa yang ditambahkan alam ke dalamnya? || Dua gelas dengan lampu uji dan bungkus oralit || sky(#eef8ff,#ffffff) + ground(180,#d8c9ad) + cup(120,175,1,#9fb6cc,#dff0fb) + cup(280,175,1,#9fb6cc,#dff0fb) + txt(120,105,"💡",36) + txt(280,105,"🌑",30) + txt(120,205,"air garam",14,#14306e) + txt(280,205,"air gula",14,#14306e) + txt(200,40,"siapa pembawa arusnya?",20,#c2410c)
+lead: Larutan yang tampak sama beningnya dapat bersikap sangat berbeda terhadap listrik. Penyebabnya adalah ion.
+sec: Elektrolit dan nonelektrolit || Senyawa ion dan beberapa senyawa kovalen polar menghasilkan ion dalam air. Gula, urea, dan alkohol larut sebagai molekul. || NaCl, HCl, NaOH; bukan glukosa
+sec: Elektrolit kuat dan lemah || Elektrolit kuat terionisasi sempurna, panah reaksinya satu arah. Elektrolit lemah terionisasi sebagian dan mencapai kesetimbangan. || HCl → H⁺ + Cl⁻; CH₃COOH ⇌ H⁺ + CH₃COO⁻
+sec: Derajat ionisasi || Nilai α menunjukkan bagian zat yang terionisasi. Makin besar α dan makin pekat larutannya, makin baik daya hantarnya. || α = mol terionisasi/mol mula-mula
+sec: Jumlah ion || Pada konsentrasi yang sama, zat yang menghasilkan lebih banyak ion menghantarkan listrik lebih baik. || Na₂SO₄ menghasilkan 3 ion
+lkpd: Menguji Larutan Elektrolit || 80 menit || Rangkai baterai, LED, dan dua batang karbon pensil. Uji larutan dengan konsentrasi sama, lalu catat nyala LED dan banyaknya gelembung. Bilas elektrode dengan air murni sebelum berpindah larutan. ;; Tabel pengamatan: || Daya hantar beberapa larutan || Larutan;Nyala LED;Gelembung;Jenis larutan / Garam dapur;…;…;… / Cuka;…;…;… / Gula;…;…;… / Air kapur;…;…;… / Air murni;…;…;…
+proj: Resep Oralit Rumahan || Kelompok (3–4 orang) || Bagaimana mengajarkan warga membuat larutan gula-garam yang takarannya tepat saat oralit habis? || Poster takaran, video peragaan, dan penjelasan fungsi setiap bahan. || Cari takaran resmi dari sumber kesehatan. ;; Hitung massa gula dan garamnya. ;; Uji daya hantarnya. ;; Buat poster dan video. ;; Minta masukan petugas UKS. || “Takaran tepat, tubuh cepat pulih.”
+game: Roket Elektrolit || 💡 || rocket || Luncurkan roket dengan mengelompokkan larutan dan menghitung derajat ionisasi. || Jenis larutan ;; Derajat ionisasi ;; Jumlah ion
+g1: Larutan HCl termasuk … || elektrolit kuat || elektrolit lemah || nonelektrolit
+g1: Larutan asam cuka termasuk … || elektrolit lemah || elektrolit kuat || nonelektrolit
+g1: Larutan urea termasuk … || nonelektrolit || elektrolit kuat || elektrolit lemah
+g1: Larutan NaOH termasuk … || elektrolit kuat || nonelektrolit || elektrolit lemah
+g1: Larutan amonia termasuk … || elektrolit lemah || elektrolit kuat || nonelektrolit
+g2: 0,1 mol terionisasi 0,1 mol. Nilai α … || 1 || 0,1 || 0
+g2: 0,5 mol terionisasi 0,05 mol. Nilai α … || 0,1 || 0,5 || 10
+g2: α = 0,02 dan mula-mula 0,1 mol. Yang terionisasi … || 0,002 mol || 0,02 mol || 5 mol
+g2: Nilai α nonelektrolit adalah … || 0 || 1 || 0,5
+g2: Zat dengan α = 0,3 termasuk … || elektrolit lemah || elektrolit kuat || nonelektrolit
+g3: Jumlah ion dari satu satuan rumus NaCl adalah … || 2 || 1 || 3
+g3: Jumlah ion dari satu satuan rumus CaCl₂ adalah … || 3 || 2 || 4
+g3: Jumlah ion dari satu satuan rumus Al₂(SO₄)₃ adalah … || 5 || 2 || 3
+g3: Pada 0,1 M, larutan yang menghantarkan listrik paling baik adalah … || Na₂SO₄ || NaCl || glukosa
+g3: Garam padat tidak menghantarkan listrik karena ionnya … || tidak dapat bergerak || tidak ada || bermuatan nol
+info: Larutan Elektrolit || 💡:Kuat:terionisasi sempurna ;; 🔅:Lemah:terionisasi sebagian ;; 🌑:Nonelektrolit:tetap molekul ;; 🧮:Derajat ionisasi:0 sampai 1 || Ion yang bergerak bebas membawa arus
+flow: Menggolongkan Larutan || io:Input: zat terlarut dan hasil uji ;; p:Periksa apakah zat itu menghasilkan ion ;; d:Apakah lampu menyala atau muncul gelembung?|Larutannya nonelektrolit ;; p:Bandingkan terang nyala dan nilai α ;; io:Output: elektrolit kuat atau lemah
+## 2
+meta: sem=1 | el=1 | emoji=🍲 | model=DL | mode=read | tp=F.1.2
+title: Tekanan Uap dan Titik Didih Larutan
+desc: Menghitung molalitas, penurunan tekanan uap, dan kenaikan titik didih larutan serta menjelaskannya dengan jumlah partikel zat terlarut.
+tt: Penemuan – kuah sup yang lebih panas
+mt: Kuah Asin Mendidih Lebih Panas
+text: Ibu kantin merebus air murni dan kuah sup yang asin dengan kompor sama. Termometer menunjukkan air mendidih pada 100 °C, sedangkan kuah mendidih sedikit di atasnya.¶Di permukaan kuah, sebagian tempat ditempati partikel garam. Molekul air yang dapat menguap lebih sedikit sehingga tekanan uapnya [[turun]]. Kuah harus dipanaskan lebih tinggi agar tekanan uapnya menyamai tekanan udara.¶Sifat yang hanya bergantung pada jumlah partikel zat terlarut disebut sifat [[koligatif]].¶Kenaikan titik didih dihitung dengan ΔTb = m × Kb × i. Molalitas m adalah mol zat terlarut per kilogram pelarut. Untuk air, Kb = 0,52 °C/m.¶Garam sebanyak 58,5 g (1 mol) dalam 1 kg air menghasilkan 2 mol ion. Jadi ΔTb = 1 × 0,52 × 2 = [[1,04 °C]], dan larutan mendidih pada 101,04 °C.
+focus: Sifat koligatif = sifat larutan yang bergantung pada jumlah partikel zat terlarut, bukan jenisnya ;; Molalitas = jumlah mol zat terlarut dalam setiap kilogram pelarut ;; Faktor van't Hoff = bilangan yang menunjukkan berapa kali jumlah partikel bertambah karena ionisasi
+fex: 1 mol gula dan 1 mol urea menaikkan titik didih sama besar ;; 0,5 mol dalam 0,25 kg air berarti 2 m ;; NaCl memiliki i = 2 jika terionisasi sempurna
+quiz: Tekanan uap larutan lebih rendah daripada pelarut murni karena … || sebagian permukaan ditempati zat terlarut || airnya berubah menjadi es || zat terlarut menguap lebih cepat || suhunya lebih rendah || Molekul pelarut yang menguap lebih sedikit.
+quiz: Molalitas larutan 0,2 mol gula dalam 500 g air adalah … || 0,4 m || 0,2 m || 0,1 m || 2,5 m || 0,2/0,5.
+quiz: Kenaikan titik didih larutan urea 1 m (Kb = 0,52) adalah … || 0,52 °C || 1,04 °C || 100,52 °C || 0,26 °C || Urea tidak terionisasi, i = 1.
+quiz: Pada molalitas sama, NaCl menaikkan titik didih dua kali gula karena … || menghasilkan dua ion || massanya dua kali || rasanya asin || molekulnya lebih besar || Faktor i NaCl adalah 2.
+quiz: Sifat koligatif bergantung pada … || jumlah partikel zat terlarut || warna zat terlarut || rasa larutan || bentuk wadah || Jenis zatnya tidak menentukan.
+task: Rebus air murni dan air garam (dua sendok makan garam dalam 1 L air) dengan pendampingan orang tua. Catat suhu didihnya bila ada termometer, lalu bandingkan dengan hasil hitungan.
+disc: Benarkah menambahkan sedikit garam pada air rebusan mi membuat mi jauh lebih cepat matang? Buktikan dengan hitungan ΔTb.
+pem: Panci presto memasak lebih cepat karena suhu didih airnya lebih tinggi. Garam juga menaikkan suhu didih. Mana yang pengaruhnya lebih besar? || Dua panci di atas api dengan termometer || sky(#fff1e0,#ffffff) + ground(180,#cda97a) + pot(120,150,.55) + pot(280,150,.55) + txt(120,190,"🔥",24) + txt(280,190,"🔥",24) + txt(120,80,"100 °C",20,#14306e) + txt(280,80,"101,04 °C",20,#c2410c) + txt(200,40,"air dan kuah asin",18,#14306e)
+lead: Setiap partikel zat terlarut ikut memengaruhi penguapan. Makin banyak partikelnya, makin besar pengaruhnya.
+sec: Satuan konsentrasi || Molalitas memakai massa pelarut sehingga tidak berubah karena suhu. Fraksi mol membandingkan mol suatu zat dengan mol total. || m = n/kg pelarut; X = n/n total
+sec: Penurunan tekanan uap || Hukum Raoult: tekanan uap larutan sama dengan fraksi mol pelarut dikali tekanan uap pelarut murni. || P = X pelarut × P°
+sec: Kenaikan titik didih || Selisih titik didih larutan dan pelarut murni sebanding dengan molalitas partikelnya. || ΔTb = m × Kb × i
+sec: Faktor van't Hoff || Untuk elektrolit, jumlah partikel bertambah karena terurai menjadi n ion dengan derajat ionisasi α. || i = 1 + (n − 1)α
+lkpd: Mengukur Titik Didih Larutan || 80 menit || Didihkan 200 mL air dan larutan garam dengan kepekatan berbeda memakai penangas yang sama. Catat suhu saat mendidih tetap, buat grafik suhu didih terhadap molalitas, dan bandingkan dengan hitungan. Pakai penjepit dan kacamata pelindung. ;; Tabel pengamatan: || Titik didih larutan garam || Garam (g) dalam 200 g air;Molalitas (m);Suhu didih hitungan (°C);Suhu didih pengamatan (°C) / 0;0;100;… / 11,7;1;101,04;… / 23,4;2;…;… / 35,1;3;…;…
+proj: Dapur Sains Koligatif || Kelompok (3–4 orang) || Bagaimana membuktikan mitos memasak dengan garam secara ilmiah? || Laporan uji, grafik, dan video “mitos atau fakta” untuk media sekolah. || Pilih satu mitos dapur. ;; Hitung pengaruhnya secara teori. ;; Rancang uji yang aman. ;; Bandingkan data dan hitungan. ;; Buat video penjelasan. || “Uji dulu, baru percaya.”
+game: Duel Titik Didih || 🍲 || duel || Adu cepat menghitung molalitas, tekanan uap, dan titik didih larutan. || Molalitas dan fraksi mol ;; Kenaikan titik didih ;; Faktor van't Hoff
+g1: 1 mol zat dalam 2 kg air. Molalitasnya … || 0,5 m || 2 m || 1 m
+g1: 18 g glukosa (Mr 180) dalam 1 kg air. Molalitasnya … || 0,1 m || 18 m || 1 m
+g1: 1 mol zat terlarut dan 9 mol air. Fraksi mol zat terlarut … || 0,1 || 0,9 || 9
+g1: X air 0,9 dan P° 30 mmHg. Tekanan uap larutan … || 27 mmHg || 3 mmHg || 33 mmHg
+g1: Molalitas memakai massa … || pelarut || larutan || zat terlarut
+g2: Larutan gula 2 m, Kb 0,52. ΔTb-nya … || 1,04 °C || 0,52 °C || 2,08 °C
+g2: ΔTb 0,26 °C, Kb 0,52, nonelektrolit. Molalitasnya … || 0,5 m || 2 m || 0,26 m
+g2: Larutan NaCl 1 m terionisasi sempurna. Titik didihnya … || 101,04 °C || 100,52 °C || 98,96 °C
+g2: Larutan dengan titik didih tertinggi pada molalitas sama adalah … || CaCl₂ || NaCl || gula
+g2: Titik didih larutan dibanding pelarut murni … || lebih tinggi || lebih rendah || sama
+g3: Nilai i untuk urea adalah … || 1 || 2 || 0
+g3: Nilai i untuk MgCl₂ yang terionisasi sempurna adalah … || 3 || 2 || 1
+g3: Zat dengan n = 2 dan α = 0,5 memiliki i … || 1,5 || 2 || 0,5
+g3: Nilai i untuk NaCl yang terionisasi sempurna adalah … || 2 || 1 || 3
+g3: Larutan 0,1 m CaCl₂ memiliki jumlah partikel setara gula … || 0,3 m || 0,1 m || 0,2 m
+info: Titik Didih Larutan || ⚖️:Molalitas:mol per kg pelarut ;; ☁️:Tekanan uap:turun karena zat terlarut ;; 🌡️:ΔTb:m × Kb × i ;; 🔢:Faktor i:jumlah partikel || Jumlah partikel yang menentukan
+flow: Menghitung Titik Didih Larutan || io:Input: massa zat terlarut dan pelarut ;; p:Hitung mol lalu molalitas ;; d:Apakah zat terlarut terionisasi?|Pakai i = 1 ;; p:Hitung i = 1 + (n − 1)α ;; p:Hitung ΔTb = m × Kb × i ;; io:Output: titik didih larutan
+## 3
+meta: sem=1 | el=1 | emoji=🍦 | model=PBL | mode=read | tp=F.1.3
+title: Titik Beku dan Tekanan Osmotik
+desc: Menghitung penurunan titik beku dan tekanan osmotik larutan serta menerapkannya pada es krim, infus, dan air siap minum dari laut.
+tt: Masalah kontekstual – es putar dan infus
+mt: Rahasia Es Putar Pak Anwar
+text: Pak Anwar membuat es putar tanpa lemari es. Tabung berisi santan manis diputar di dalam ember es batu yang ditaburi garam kasar.¶Garam membuat es mencair pada suhu di bawah 0 °C. Partikel garam mengganggu pembentukan kristal es, sehingga titik beku larutan [[turun]]. Campuran es dan garam dapat mencapai sekitar −20 °C, cukup dingin untuk membekukan santan.¶Penurunan titik beku dihitung dengan ΔTf = m × Kf × i. Untuk air, Kf = 1,86 °C/m. Larutan garam 1 m membeku pada −3,72 °C.¶Partikel terlarut juga memengaruhi perpindahan air melalui selaput semipermeabel. Air bergerak dari larutan encer ke larutan pekat. Peristiwa ini disebut [[osmosis]].¶Cairan infus dibuat memiliki tekanan osmotik sama dengan darah, yaitu [[isotonik]]. Jika terlalu encer, sel darah merah menggembung dan pecah.
+focus: Penurunan titik beku = selisih titik beku pelarut murni dan larutan, ΔTf = m × Kf × i ;; Osmosis = perpindahan pelarut melalui selaput semipermeabel dari larutan encer ke larutan pekat ;; Tekanan osmotik = tekanan yang diperlukan untuk menghentikan osmosis, π = M × R × T × i
+fex: Larutan urea 1 m membeku pada −1,86 °C ;; Kentang dalam air garam menjadi lembek karena airnya keluar ;; Infus NaCl 0,9% isotonik dengan darah
+quiz: Garam ditaburkan pada es untuk membuat es putar agar … || suhu campurannya jauh di bawah 0 °C || es menjadi asin || es tidak mencair || santan mendidih || Titik beku larutan garam lebih rendah.
+quiz: Titik beku larutan gula 2 m (Kf = 1,86) adalah … || −3,72 °C || −1,86 °C || 3,72 °C || −7,44 °C || ΔTf = 2 × 1,86.
+quiz: Pada osmosis, air bergerak dari larutan … || encer ke pekat || pekat ke encer || panas ke dingin || asam ke basa || Melalui selaput semipermeabel.
+quiz: Sel darah merah dalam air murni akan … || menggembung dan pecah || mengerut || membeku || tetap sama || Air masuk ke dalam sel.
+quiz: Air laut diubah menjadi air tawar dengan memberi tekanan lebih besar daripada tekanan osmotik. Cara ini disebut … || osmosis balik || penguapan || penyaringan pasir || elektrolisis || Air dipaksa dari larutan pekat ke encer.
+task: Rendam potongan kentang atau pepaya muda dalam air tawar dan air garam selama satu jam. Ukur panjang dan massanya sebelum dan sesudah, lalu jelaskan perubahannya dengan osmosis.
+disc: Mengapa manusia yang terdampar di laut tidak boleh minum air laut walaupun sangat haus? Jelaskan dengan tekanan osmotik.
+pem: Selada yang layu menjadi segar kembali setelah direndam air tawar, tetapi makin layu jika direndam air garam. Ke mana air bergerak? || Penjual es putar dengan ember es dan garam || sky(#e6f7ff,#ffffff) + ground(180,#d9c7a8) + person(100,182,.85,#e0425a) + pot(240,150,.6) + txt(240,115,"🍦",34) + txt(240,190,"🧊 🧂",24) + txt(200,40,"mengapa bisa beku?",20,#14306e) + txt(330,120,"−20 °C",18,#0369a1)
+lead: Partikel terlarut membuat larutan lebih sulit membeku dan menarik air melalui selaput. Tubuh dan dapur memakai kedua hal ini.
+sec: Penurunan titik beku || Larutan membeku pada suhu lebih rendah daripada pelarut murninya. Makin banyak partikel, makin besar penurunannya. || ΔTf = m × Kf × i
+sec: Osmosis || Selaput semipermeabel meloloskan molekul pelarut, tetapi menahan zat terlarut. Pelarut bergerak ke larutan yang lebih pekat. || encer → pekat
+sec: Tekanan osmotik || Tekanan osmotik sebanding dengan konsentrasi partikel dan suhu mutlak. || π = M × R × T × i, R = 0,082 L atm/mol K
+sec: Isotonik, hipotonik, hipertonik || Larutan isotonik memiliki tekanan osmotik sama dengan cairan sel. Dalam larutan hipotonik sel menggembung, dalam hipertonik sel mengerut. || darah sekitar 7,7 atm pada 37 °C
+lkpd: Es Krim dalam Kantong || 80 menit || Masukkan campuran susu manis ke kantong kecil yang tertutup rapat, lalu letakkan di kantong besar berisi es dan garam dengan takaran berbeda. Goyang 8 menit, ukur suhu es, dan catat tekstur es krimnya. Pakai sarung tangan. ;; Tabel pengamatan: || Pengaruh garam pada suhu es || Garam (g) dalam 500 g es;Suhu terendah (°C);Tekstur es krim setelah 8 menit / 0;…;… / 50;…;… / 100;…;… / 150;…;…
+proj: Air Tawar dari Laut || Kelompok (4–5 orang) || Bagaimana warga pulau kecil memperoleh air minum dari laut dengan energi yang sedikit? || Purwarupa penyuling surya, data hasil air, dan perbandingan dengan osmosis balik. || Pelajari penyulingan dan osmosis balik. ;; Rancang penyuling surya. ;; Uji hasil air selama tiga hari. ;; Uji daya hantar airnya. ;; Presentasikan. || “Laut asin, air minum tawar.”
+game: Roket Beku || 🍦 || rocket || Luncurkan roket dengan menghitung titik beku, tekanan osmotik, dan arah osmosis. || Titik beku ;; Tekanan osmotik ;; Osmosis dalam kehidupan
+g1: Larutan urea 0,5 m, Kf 1,86. ΔTf-nya … || 0,93 °C || 1,86 °C || 3,72 °C
+g1: Larutan NaCl 1 m terionisasi sempurna membeku pada … || −3,72 °C || −1,86 °C || 0 °C
+g1: Titik beku larutan −0,93 °C, nonelektrolit. Molalitasnya … || 0,5 m || 1 m || 0,93 m
+g1: Pada molalitas sama, titik beku terendah dimiliki … || CaCl₂ || gula || NaCl
+g1: Kf air adalah … || 1,86 °C/m || 0,52 °C/m || 100 °C/m
+g2: Larutan glukosa 0,1 M pada 300 K. Tekanan osmotiknya sekitar … || 2,46 atm || 24,6 atm || 0,1 atm
+g2: Tekanan osmotik NaCl 0,1 M dibanding glukosa 0,1 M … || 2 kali || sama || setengahnya
+g2: Suhu dalam rumus tekanan osmotik memakai … || kelvin || celsius || fahrenheit
+g2: Konsentrasi dijadikan 3 kali. Tekanan osmotiknya … || 3 kali || 9 kali || tetap
+g2: Larutan dengan tekanan osmotik sama disebut … || isotonik || hipotonik || hipertonik
+g3: Sel darah merah dalam larutan garam pekat akan … || mengerut || pecah || membelah
+g3: Akar menyerap air tanah karena cairan selnya lebih … || pekat || encer || dingin
+g3: Ikan asin awet karena air bakteri … || keluar || masuk || membeku
+g3: Cairan antibeku radiator memakai prinsip … || penurunan titik beku || osmosis || elektrolisis
+g3: Alat osmosis balik menghasilkan … || air tawar || garam cair || gas oksigen
+info: Titik Beku dan Osmosis || 🧊:ΔTf:m × Kf × i ;; 💧:Osmosis:encer ke pekat ;; 📈:Tekanan osmotik:M × R × T × i ;; 🏥:Isotonik:sama dengan darah || Partikel terlarut menahan air
+flow: Menentukan Nasib Sel || io:Input: konsentrasi larutan di luar sel ;; p:Hitung tekanan osmotik larutan ;; p:Bandingkan dengan tekanan osmotik sel ;; d:Apakah larutannya lebih pekat?|Air masuk, sel menggembung ;; p:Air keluar, sel mengerut ;; io:Output: keadaan sel
+## 4
+meta: sem=1 | el=2 | emoji=🔄 | model=DL | mode=read | tp=F.2.1
+title: Reaksi Reduksi dan Oksidasi
+desc: Menentukan bilangan oksidasi, oksidator, dan reduktor serta menyetarakan reaksi redoks dengan cara setengah reaksi.
+tt: Penemuan – apel yang berubah cokelat
+mt: Apel Cokelat, Pemutih, dan Paku Berkarat
+text: Potongan apel berubah cokelat setelah dibiarkan di piring. Paku di pagar berkarat. Noda pada baju putih hilang setelah diberi pemutih. Ketiganya melibatkan perpindahan elektron.¶Zat yang melepaskan elektron mengalami [[oksidasi]]. Zat yang menerima elektron mengalami reduksi. Kedua peristiwa selalu terjadi bersama, sehingga disebut reaksi redoks.¶Perubahannya dilacak dengan bilangan oksidasi. Besi dalam Fe memiliki bilangan oksidasi 0, dalam Fe₂O₃ menjadi [[+3]]. Bilangannya naik, jadi besi mengalami oksidasi.¶Zat yang menyebabkan zat lain teroksidasi disebut [[oksidator]]. Pada perkaratan, oksigen adalah oksidator dan besi adalah reduktor.¶Dalam persamaan redoks, jumlah atom dan jumlah muatan di kiri dan kanan harus sama. Vitamin C mencegah apel menjadi cokelat karena lebih mudah teroksidasi daripada zat dalam apel.
+focus: Oksidasi = pelepasan elektron atau kenaikan bilangan oksidasi ;; Reduksi = penerimaan elektron atau penurunan bilangan oksidasi ;; Oksidator = zat yang mengoksidasi zat lain dan dirinya mengalami reduksi
+fex: Zn → Zn²⁺ + 2e⁻ ;; Cu²⁺ + 2e⁻ → Cu ;; Pemutih mengoksidasi zat warna pada noda
+quiz: Pada reaksi Zn + Cu²⁺ → Zn²⁺ + Cu, zat yang mengalami oksidasi adalah … || Zn || Cu²⁺ || Zn²⁺ || Cu || Zn melepaskan dua elektron.
+quiz: Bilangan oksidasi Mn dalam KMnO₄ adalah … || +7 || +4 || +2 || −7 || 1 + x + 4(−2) = 0.
+quiz: Oksidator adalah zat yang … || mengalami reduksi || melepaskan elektron || mengalami oksidasi || tidak berubah || Oksidator menerima elektron.
+quiz: Jus lemon mencegah apel menjadi cokelat karena … || vitamin C-nya lebih dulu teroksidasi || membuat apel beku || menambah gula || menghilangkan air || Vitamin C bertindak sebagai reduktor.
+quiz: Dalam persamaan redoks setara, yang harus sama di kiri dan kanan adalah … || jumlah atom dan jumlah muatan || jumlah molekul || jumlah warna || volume gas || Elektron yang dilepas sama dengan yang diterima.
+task: Kumpulkan lima contoh redoks di rumah, misalnya pembakaran gas, baterai, dan pemutih. Tentukan zat yang teroksidasi dan tereduksi, lalu tulis perubahan bilangan oksidasinya jika memungkinkan.
+disc: Mengapa pemutih pakaian tidak boleh dicampur dengan pembersih toilet yang mengandung asam? Gas apa yang terbentuk?
+pem: Patung Liberty terbuat dari tembaga yang berwarna cokelat kemerahan, tetapi sekarang tampak hijau. Reaksi apa yang mengubahnya? || Meja dengan apel terpotong dan paku berkarat || sky(#fdf3e7,#ffffff) + ground(180,#d9b98a) + txt(110,125,"🍎",52) + txt(290,125,"🔩",46) + txt(110,175,"menjadi cokelat",14,#7c2d12) + txt(290,175,"berkarat",14,#7c2d12) + txt(200,40,"Zn → Zn²⁺ + 2e⁻",22,#14306e) + txt(200,215,"ke mana elektronnya pergi?",14,#14306e)
+lead: Banyak perubahan di sekitar kita sebenarnya adalah perpindahan elektron dari satu zat ke zat lain.
+sec: Bilangan oksidasi || Unsur bebas bernilai 0, O umumnya −2, H umumnya +1, dan jumlahnya sama dengan muatan partikel. || SO₄²⁻: S = +6
+sec: Oksidasi dan reduksi || Zat yang bilangan oksidasinya naik teroksidasi, yang turun tereduksi. Keduanya terjadi bersamaan. || Fe → Fe³⁺ + 3e⁻
+sec: Oksidator dan reduktor || Oksidator mengambil elektron, reduktor memberikan elektron. || KMnO₄ oksidator, vitamin C reduktor
+sec: Menyetarakan dengan setengah reaksi || Pisahkan setengah reaksi, setarakan atom O dengan H₂O, atom H dengan H⁺, muatan dengan elektron, lalu samakan elektronnya. || MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O
+lkpd: Pemudar Warna Kalium Permanganat || 80 menit || Teteskan jus jeruk, cuka, dan air gula ke dalam larutan encer kalium permanganat yang ungu. Hitung jumlah tetes sampai warnanya hilang, lalu urutkan kekuatan reduktornya. Pakai sarung tangan karena larutan ini meninggalkan noda. ;; Tabel pengamatan: || Jumlah tetes sampai warna hilang || Bahan;Tetes yang diperlukan;Perubahan warna;Reduktor kuat atau lemah / Jus jeruk;…;…;… / Air jambu biji;…;…;… / Air gula;…;…;… / Air murni;…;…;…
+proj: Penjaga Buah Tetap Segar || Kelompok (3–4 orang) || Bahan alami apa yang paling lama mencegah buah potong menjadi cokelat? || Laporan uji, foto berkala, dan saran bagi penjual rujak dan salad buah. || Pilih buah yang cepat cokelat. ;; Uji air lemon, air garam, dan air madu. ;; Foto setiap 30 menit. ;; Nilai perubahan warnanya. ;; Susun saran. || “Tahan oksidasinya, segarkan buahnya.”
+game: Duel Elektron || 🔄 || duel || Adu cepat menentukan bilangan oksidasi, oksidator, dan elektron yang berpindah. || Bilangan oksidasi ;; Oksidator dan reduktor ;; Penyetaraan redoks
+g1: Bilangan oksidasi S dalam H₂SO₄ adalah … || +6 || +4 || −2
+g1: Bilangan oksidasi N dalam NH₃ adalah … || −3 || +3 || 0
+g1: Bilangan oksidasi Cr dalam Cr₂O₇²⁻ adalah … || +6 || +7 || +3
+g1: Bilangan oksidasi O₂ adalah … || 0 || −2 || +2
+g1: Bilangan oksidasi Fe dalam Fe₂O₃ adalah … || +3 || +2 || +6
+g2: Mg + 2HCl → MgCl₂ + H₂. Reduktornya adalah … || Mg || HCl || H₂
+g2: Pada reaksi itu, yang tereduksi adalah … || H⁺ || Mg || Cl⁻
+g2: Cl₂ + 2KI → 2KCl + I₂. Oksidatornya adalah … || Cl₂ || KI || I₂
+g2: Zat yang melepaskan elektron disebut … || reduktor || oksidator || katalis
+g2: Bilangan oksidasi turun berarti mengalami … || reduksi || oksidasi || ionisasi
+g3: Al → Al³⁺ melepaskan … elektron || 3 || 1 || 2
+g3: Fe³⁺ → Fe²⁺ menerima … elektron || 1 || 2 || 3
+g3: MnO₄⁻ → Mn²⁺ dalam asam menerima … elektron || 5 || 2 || 7
+g3: 2Al + 3Cu²⁺ → 2Al³⁺ + 3Cu. Elektron yang berpindah … || 6 || 3 || 2
+g3: Atom O disetarakan dalam suasana asam dengan menambahkan … || H₂O || O₂ || e⁻
+info: Reaksi Redoks || ⬆️:Oksidasi:bilangan oksidasi naik ;; ⬇️:Reduksi:bilangan oksidasi turun ;; 🧲:Oksidator:menerima elektron ;; 🎁:Reduktor:memberi elektron || Elektron yang dilepas sama dengan yang diterima
+flow: Menyetarakan Redoks Suasana Asam || io:Input: reaksi belum setara ;; p:Tentukan bilangan oksidasi setiap atom ;; p:Tulis dua setengah reaksi ;; p:Setarakan O dengan H₂O dan H dengan H⁺ ;; d:Apakah jumlah elektronnya sama?|Kalikan sampai elektronnya sama ;; p:Jumlahkan kedua setengah reaksi ;; io:Output: persamaan setara
+## 5
+meta: sem=1 | el=2 | emoji=🔋 | model=PBL | mode=read | tp=F.2.2
+title: Sel Volta dan Baterai
+desc: Menjelaskan cara kerja sel volta, menghitung potensial sel, dan menilai baterai yang dipakai dalam kehidupan sehari-hari.
+tt: Masalah kontekstual – listrik dari jeruk
+mt: Jam Dinding Bertenaga Jeruk
+text: Dalam pameran sains, kelompok Dian menyalakan jam digital dengan jeruk. Mereka menancapkan paku berlapis seng dan kawat tembaga ke setiap jeruk, lalu menghubungkannya dengan kabel.¶Seng lebih mudah melepaskan elektron daripada tembaga. Elektron mengalir dari seng ke tembaga melalui kabel. Aliran elektron inilah yang menjadi arus listrik.¶Elektrode tempat oksidasi terjadi disebut [[anode]]. Pada sel volta anode bermuatan negatif. Reduksi terjadi di katode. Ion di dalam jeruk melengkapi rangkaiannya.¶Kemampuan zat menerima elektron dinyatakan dengan potensial reduksi standar E°. Untuk seng −0,76 V dan untuk tembaga +0,34 V.¶Potensial sel E° = E° katode − E° anode = 0,34 − (−0,76) = [[1,10 V]]. Nilai positif berarti reaksinya berlangsung sendiri. Dalam jeruk, tegangannya lebih kecil karena keadaannya tidak [[standar]].
+focus: Sel volta = alat yang mengubah energi reaksi redoks spontan menjadi energi listrik ;; Anode = elektrode tempat terjadinya oksidasi ;; Potensial sel = selisih potensial reduksi katode dan anode, E° sel = E° katode − E° anode
+fex: Baterai kering dan aki adalah sel volta ;; Seng menjadi anode dan perlahan berkurang massanya ;; Zn∣Zn²⁺∥Cu²⁺∣Cu menghasilkan 1,10 V
+quiz: Pada sel volta, oksidasi terjadi di … || anode || katode || kabel || jembatan garam || Anode melepaskan elektron.
+quiz: Elektron mengalir di kabel dari … || anode ke katode || katode ke anode || jembatan garam ke anode || larutan ke kabel || Dari zat yang teroksidasi.
+quiz: Potensial sel dari Zn (−0,76 V) dan Ag (+0,80 V) adalah … || 1,56 V || 0,04 V || −1,56 V || 0,80 V || 0,80 − (−0,76).
+quiz: Fungsi jembatan garam adalah … || menyeimbangkan muatan larutan || menghasilkan elektron || menambah logam || mendinginkan sel || Ion bergerak menjaga kenetralan.
+quiz: Reaksi redoks berlangsung sendiri jika potensial selnya … || positif || negatif || nol || lebih kecil dari −1 || E° sel positif berarti spontan.
+task: Buat sel volta dari satu buah atau umbi, misalnya jeruk, kentang, atau belimbing wuluh. Ukur tegangannya dengan multimeter bila ada, lalu bandingkan hasil dua atau tiga pasangan logam.
+disc: Baterai bekas yang dibuang sembarangan mencemari tanah. Logam apa yang berbahaya dan bagaimana sekolah dapat mengumpulkannya?
+pem: Menggigit bungkus aluminium dengan tambalan gigi logam terasa seperti tersengat. Mengapa mulut dapat menjadi baterai? || Jeruk dengan paku dan kawat menyalakan jam || sky(#fff6e0,#ffffff) + ground(180,#d9c9a3) + txt(110,130,"🍊",54) + txt(200,130,"🍊",54) + txt(310,120,"⏰",50) + txt(200,40,"E° sel = 0,34 − (−0,76)",20,#14306e) + txt(200,195,"Zn (−)      Cu (+)",16,#c2410c)
+lead: Jika elektron dari reaksi redoks dialirkan melalui kabel, reaksi kimia berubah menjadi sumber listrik.
+sec: Bagian sel volta || Sel volta memiliki anode, katode, larutan elektrolit, jembatan garam, dan rangkaian luar. || Zn∣Zn²⁺∥Cu²⁺∣Cu
+sec: Potensial elektrode standar || Diukur terhadap elektrode hidrogen yang ditetapkan 0 V. Makin positif, makin mudah tereduksi. || Ag +0,80; Cu +0,34; Fe −0,44; Zn −0,76; Mg −2,37 V
+sec: Menghitung potensial sel || Kurangkan potensial anode dari potensial katode. Nilai E° tidak dikalikan walaupun koefisien reaksinya berubah. || E° sel = E° katode − E° anode
+sec: Baterai sehari-hari || Baterai kering tidak dapat diisi ulang. Aki timbal dan baterai litium-ion dapat diisi ulang karena reaksinya dapat dibalik. || aki: Pb dan PbO₂ dalam H₂SO₄
+lkpd: Baterai dari Buah || 80 menit || Tancapkan dua logam berbeda pada buah, lalu ukur tegangannya. Bandingkan beberapa pasangan logam dan susunan seri, lalu cocokkan urutannya dengan tabel potensial standar. Buah percobaan tidak boleh dimakan. ;; Tabel pengamatan: || Tegangan sel buah || Pasangan logam;Buah;Tegangan terukur (V);E° sel hitungan (V) / Zn dan Cu;jeruk;…;1,10 / Fe dan Cu;jeruk;…;0,78 / Zn dan Fe;jeruk;…;0,32 / Dua sel Zn–Cu seri;jeruk;…;2,20
+proj: Lampu Darurat Baterai Air Laut || Kelompok (4–5 orang) || Bagaimana membuat lampu darurat nelayan yang menyala dengan air laut? || Purwarupa lampu, grafik lama nyala, dan panduan pemakaian. || Pilih pasangan logam yang aman dan murah. ;; Hitung potensial selnya. ;; Rancang wadah dan susunan seri. ;; Uji lama nyalanya. ;; Presentasikan kepada nelayan. || “Laut memberi terang.”
+game: Roket Volta || 🔋 || rocket || Luncurkan roket dengan menentukan elektrode, menghitung potensial, dan memilih baterai. || Bagian sel volta ;; Potensial sel ;; Baterai sehari-hari
+g1: Pada sel volta, anode bermuatan … || negatif || positif || netral
+g1: Reduksi terjadi di … || katode || anode || jembatan garam
+g1: Logam yang massanya berkurang pada sel Zn–Cu adalah … || Zn || Cu || keduanya
+g1: Pada notasi Zn∣Zn²⁺∥Cu²⁺∣Cu, katodenya adalah … || Cu || Zn || Zn²⁺
+g1: Ion positif dalam jembatan garam bergerak menuju … || katode || anode || kabel
+g2: Fe (−0,44) dan Cu (+0,34). E° selnya … || 0,78 V || 0,10 V || −0,78 V
+g2: Mg (−2,37) dan Zn (−0,76). E° selnya … || 1,61 V || 3,13 V || −1,61 V
+g2: E° sel 1,24 V dengan katode +0,80 V. E° anodenya … || −0,44 V || 0,44 V || 2,04 V
+g2: Dua sel 1,5 V disusun seri menghasilkan … || 3 V || 1,5 V || 0,75 V
+g2: E° sel negatif berarti reaksinya … || tidak spontan || spontan || sangat cepat
+g3: Baterai yang dapat diisi ulang adalah … || litium-ion || baterai kering biasa || baterai jeruk
+g3: Larutan elektrolit pada aki mobil adalah … || H₂SO₄ || NaCl || NaOH
+g3: Logam yang paling mudah teroksidasi di antara pilihan ini adalah … || Mg || Cu || Ag
+g3: Baterai bekas sebaiknya … || dikumpulkan di tempat khusus || dibakar || dikubur di kebun
+g3: Sel bahan bakar hidrogen menghasilkan listrik dan … || air || karbon dioksida || asap
+info: Sel Volta || ➖:Anode:oksidasi, kutub negatif ;; ➕:Katode:reduksi, kutub positif ;; 🧮:E° sel:katode dikurangi anode ;; 🌉:Jembatan garam:menyeimbangkan muatan || Reaksi spontan menjadi listrik
+flow: Merancang Sel Volta || io:Input: dua logam dan nilai E°-nya ;; p:Pilih E° lebih besar sebagai katode ;; p:Hitung E° sel ;; d:Apakah E° sel positif?|Tukar anode dan katodenya ;; p:Tulis notasi sel dan arah elektron ;; io:Output: rancangan sel dan tegangannya
+## 6
+meta: sem=1 | el=2 | emoji=⚙️ | model=PjBL | mode=project | tp=F.2.3
+title: Korosi dan Elektrolisis
+desc: Menjelaskan korosi dan pencegahannya, meramalkan hasil elektrolisis, serta menghitung massa endapan dengan hukum Faraday.
+tt: Proyek – melawan karat di kota pesisir
+mt: Karat yang Memakan Pagar Pelabuhan
+text: Pagar besi di Pelabuhan Ahmad Yani berkarat jauh lebih cepat daripada pagar di Ternate Tengah yang jauh dari laut. Udara laut membawa uap air dan garam.¶Perkaratan adalah reaksi redoks. Besi menjadi anode dan teroksidasi, sedangkan oksigen dan air menerima elektron. Karat berupa Fe₂O₃·nH₂O yang rapuh. Garam mempercepatnya karena menjadi [[elektrolit]].¶Besi dapat dilindungi dengan cat, minyak, atau lapisan logam. Pada kapal, batang seng ditempelkan pada lambung. Seng teroksidasi lebih dulu sehingga besinya aman. Cara ini disebut perlindungan [[katodik]].¶Melapisi logam dilakukan dengan elektrolisis, yaitu memakai arus listrik untuk menjalankan reaksi yang tidak spontan.¶Massa endapan dihitung dengan hukum Faraday: m = e × i × t/96.500, dengan e = Ar/n. Arus 2 A selama 965 s pada larutan perak (Ar 108) mengendapkan 108 × 2 × 965/96.500 = [[2,16 g]] perak.
+focus: Korosi = perusakan logam karena teroksidasi oleh zat di lingkungannya ;; Elektrolisis = penguraian zat atau pelapisan logam dengan memakai arus listrik ;; Hukum Faraday = massa zat yang dihasilkan elektrolisis sebanding dengan jumlah muatan listrik yang dialirkan
+fex: Paku berkarat lebih cepat dalam air garam daripada dalam minyak ;; Sendok dilapisi perak sebagai katode ;; 1 mol elektron membawa muatan 96.500 C
+quiz: Besi di dekat laut cepat berkarat karena … || garam membentuk elektrolit yang mempercepat redoks || udara laut lebih dingin || besi larut dalam garam || tidak ada oksigen || Ion mempermudah aliran elektron.
+quiz: Seng ditempelkan pada lambung kapal agar … || seng teroksidasi lebih dulu || kapal lebih berat || besi berubah menjadi seng || air laut menjadi tawar || E° seng lebih kecil daripada besi.
+quiz: Pada elektrolisis, reduksi terjadi di … || katode || anode || baterai || kabel || Katode selalu tempat reduksi.
+quiz: Benda yang akan dilapisi logam dipasang sebagai … || katode || anode || jembatan garam || sakelar || Ion logam mengendap di katode.
+quiz: Arus 1 A selama 9.650 s mengalirkan elektron sebanyak … || 0,1 mol || 1 mol || 9.650 mol || 10 mol || 9.650/96.500.
+task: Amati lima benda besi di rumah atau sekolah. Catat letaknya, pelindungnya, dan tingkat karatnya, lalu usulkan cara pencegahan yang paling murah untuk masing-masing.
+disc: Mengapa jembatan besi di laut lebih memilih cat berlapis dan batang seng daripada hanya dicat? Bandingkan biayanya dalam jangka panjang.
+pem: Kaleng makanan dari besi yang dilapisi timah tidak berkarat, tetapi begitu tergores ia berkarat lebih cepat daripada besi biasa. Mengapa? || Pagar pelabuhan berkarat di tepi laut || sky(#e8f4fb,#ffffff) + sea(165,#3a9ac9,#12608f) + ground(195,#bfb193) + boat(300,172,.8,#8c4a2f) + txt(110,140,"⛓️",44) + txt(110,185,"Fe₂O₃·nH₂O",14,#7c2d12) + txt(200,40,"m = e × i × t / 96.500",20,#14306e) + txt(200,218,"siapa yang dikorbankan?",14,#c2410c)
+lead: Redoks dapat merusak logam, tetapi juga dapat dipakai untuk melapisi dan memurnikannya.
+sec: Proses korosi || Bagian besi yang teroksidasi menjadi anode dan melepaskan elektron. Oksigen yang larut dalam air menerima elektron itu. || Fe → Fe²⁺ + 2e⁻; O₂ + 2H₂O + 4e⁻ → 4OH⁻
+sec: Mencegah korosi || Cat, minyak, dan plastik menghalangi oksigen dan air. Pelapisan seng dan batang magnesium melindungi besi walaupun tergores. || seng atau magnesium sebagai logam korban
+sec: Reaksi elektrolisis || Di katode, ion logam tereduksi, atau air jika logamnya sangat reaktif seperti Na. Di anode, ion halida atau air teroksidasi. || 2Cl⁻ → Cl₂ + 2e⁻
+sec: Hukum Faraday || Massa zat sebanding dengan kuat arus, waktu, dan massa ekuivalennya. || m = (Ar/n) × i × t/96.500
+lkpd: Lomba Paku Bertahan || 80 menit dan pengamatan 5 hari || Letakkan paku dalam lima tabung dengan keadaan berbeda. Foto setiap hari, beri nilai karat 0 sampai 5, lalu tentukan pelindung terbaik. ;; Tabel pengamatan: || Tingkat karat paku selama 5 hari || Tabung;Hari ke-1;Hari ke-3;Hari ke-5 / Air murni;…;…;… / Air laut;…;…;… / Air mendidih tertutup minyak;…;…;… / Udara kering;…;…;… / Air laut, paku dililit seng;…;…;…
+proj: Pelapisan Logam Sekolah || Kelompok (4–5 orang) || Bagaimana melapisi benda besi kecil dengan tembaga secara aman dan seberapa tebal lapisannya? || Benda terlapis, data massa sebelum dan sesudah, hitungan Faraday, dan poster keselamatan. || Rancang rangkaian elektrolisis 3–6 V. ;; Timbang benda sebelum dilapisi. ;; Alirkan arus dan catat waktunya. ;; Timbang lagi dan bandingkan dengan hitungan. ;; Buang limbah sesuai petunjuk guru. || “Lapisi, lindungi, manfaatkan.”
+game: Duel Anti Karat || ⚙️ || duel || Adu cepat memilih pelindung, meramalkan hasil elektrolisis, dan menghitung endapan. || Korosi ;; Elektrolisis ;; Hukum Faraday
+g1: Syarat terjadinya karat adalah adanya … || air dan oksigen || nitrogen dan gula || minyak dan cat
+g1: Logam yang cocok untuk logam korban pada pipa besi adalah … || magnesium || tembaga || perak
+g1: Mengecat besi mencegah karat dengan … || menghalangi air dan oksigen || mengubah besi menjadi emas || menambah garam
+g1: Besi yang dilapisi seng disebut … || galvanis || kuningan || perunggu
+g1: Aluminium tahan korosi karena … || lapisan oksidanya melindungi || tidak bereaksi sama sekali || tidak memiliki elektron
+g2: Elektrolisis larutan CuSO₄ mengendapkan … di katode || tembaga || oksigen || sulfur
+g2: Elektrolisis larutan NaCl pekat menghasilkan … di anode || gas klorin || natrium || gas hidrogen
+g2: Elektrolisis larutan NaCl menghasilkan … di katode || gas hidrogen || natrium || gas klorin
+g2: Untuk melapisi cincin dengan emas, anodenya adalah … || emas || cincin || karbon
+g2: Pada sel elektrolisis, katode terhubung ke kutub … || negatif || positif || tanah
+g3: Muatan 1 mol elektron adalah … || 96.500 C || 1 C || 6 C
+g3: 2 A selama 965 s mengalirkan elektron … || 0,02 mol || 2 mol || 0,2 mol
+g3: 0,1 mol elektron mengendapkan Ag (Ar 108) sebanyak … || 10,8 g || 108 g || 5,4 g
+g3: 0,2 mol elektron mengendapkan Cu²⁺ (Ar 64) sebanyak … || 6,4 g || 12,8 g || 64 g
+g3: Waktu elektrolisis dijadikan dua kali. Massa endapannya … || dua kali || setengahnya || tetap
+info: Korosi dan Elektrolisis || 🌊:Korosi:besi teroksidasi ;; 🛡️:Pelindung:cat dan logam korban ;; ⚡:Elektrolisis:listrik menjalankan reaksi ;; 🧮:Faraday:m = e × i × t/96.500 || Redoks merusak, redoks juga melindungi
+flow: Menghitung Lapisan Logam || io:Input: arus, waktu, dan jenis logam ;; p:Hitung muatan Q = i × t ;; p:Hitung mol elektron Q/96.500 ;; d:Apakah muatan ion logamnya diketahui?|Cari bilangan oksidasinya dari rumus garamnya ;; p:Bagi mol elektron dengan muatan ion lalu kalikan Ar ;; io:Output: massa logam yang mengendap
