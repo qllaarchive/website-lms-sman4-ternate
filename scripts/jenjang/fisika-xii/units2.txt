@@ -1,0 +1,252 @@
+## 7
+meta: sem=2 | el=2 | emoji=🔌 | model=PBL | mode=read | tp=F.2.3
+title: Induksi Elektromagnetik dan Transformator
+desc: Menganalisis hukum Faraday, hukum Lenz, generator, dan transformator dalam pembangkitan serta pengiriman listrik antarpulau.
+tt: Masalah kontekstual – listrik dari pembangkit ke rumah
+mt: Listrik dari Pembangkit ke Rumah
+text: Di pusat pembangkit, turbin memutar kumparan di dalam medan magnet. Garis medan yang menembus kumparan berubah terus. Banyaknya garis medan yang menembus suatu bidang disebut [[fluks magnetik]], Φ = B × A × cos θ.¶Menurut hukum Faraday, perubahan fluks menghasilkan gaya gerak listrik: ε = N × ΔΦ/Δt. Kumparan 200 lilitan dengan perubahan fluks 0,03 Wb dalam 0,5 s menghasilkan 200 × 0,03/0,5 = [[12 V]].¶Hukum Lenz menyatakan bahwa arus induksi selalu melawan perubahan fluks yang menimbulkannya. Karena itu generator terasa berat diputar saat bebannya besar.¶Listrik dikirim dengan tegangan tinggi supaya arusnya kecil dan energi yang hilang di kabel sedikit. Alat yang mengubah tegangan ini adalah [[transformator]], Vp/Vs = Np/Ns.¶Di dekat rumah, transformator menurunkan tegangan menjadi 220 V.
+focus: Fluks magnetik = banyaknya garis medan magnet yang menembus suatu bidang, Φ = B × A × cos θ ;; Hukum Faraday = gaya gerak listrik induksi sebanding dengan jumlah lilitan dan laju perubahan fluks, ε = N × ΔΦ/Δt ;; Transformator = alat yang mengubah tegangan bolak-balik dengan dua kumparan, Vp/Vs = Np/Ns
+fex: Medan 0,2 T menembus tegak lurus bidang 0,5 m², fluksnya 0,1 Wb ;; 200 lilitan dengan perubahan fluks 0,03 Wb dalam 0,5 s menghasilkan 12 V ;; Trafo 1.000 dan 50 lilitan mengubah 220 V menjadi 11 V
+quiz: Gaya gerak listrik kumparan 200 lilitan pada bacaan adalah … || 12 V || 3 V || 6 V || 24 V || 200 × 0,03/0,5 = 12 V.
+quiz: Mengapa listrik dikirim dengan tegangan tinggi? || Agar arusnya kecil dan energi yang hilang di kabel sedikit. || Agar kabelnya lebih berat. || Agar hambatannya hilang. || Agar listrik mengalir lebih lambat. || Energi yang hilang sebanding dengan I².
+quiz: Jika perubahan fluks terjadi dua kali lebih cepat, gaya gerak listriknya … || menjadi dua kali || menjadi setengah || tetap || menjadi nol || Waktu perubahannya setengah semula.
+quiz: Generator terasa berat diputar saat bebannya besar karena … || arus induksi melawan perubahan fluks || magnetnya bertambah berat || kabelnya memendek || medan magnetnya hilang || Itulah hukum Lenz.
+quiz: Transformator tidak bekerja pada arus searah yang tetap karena … || fluksnya tidak berubah || hambatannya nol || tegangannya terlalu besar || lilitannya terbakar || Induksi memerlukan perubahan fluks.
+task: Cari pengisi daya ponsel atau laptop di rumahmu. Baca tegangan masukan dan keluarannya pada label, tentukan apakah alat itu menaikkan atau menurunkan tegangan, lalu jelaskan peran transformator di dalamnya.
+disc: Kompor induksi memanaskan panci tanpa api. Mengapa panci tanah liat tidak dapat dipakai pada kompor itu?
+pem: Magnet yang digerakkan keluar masuk kumparan membuat lampu kecil menyala. Ketika magnetnya diam di dalam kumparan, lampu padam. Apa yang sebenarnya menghasilkan arus? || Dua murid mencoba magnet dan kumparan di meja || sky(#eaf5ff,#ffffff) + ground(180,#d6c9ad) + person(90,182,.8,#2563c9) + person(320,182,.8,#e0425a) + txt(200,130,"🧲 ↔ 💡",34) + txt(200,40,"ε = N × ΔΦ/Δt",22,#14306e) + txt(200,215,"diam atau bergerak?",14,#c2410c)
+lead: Medan magnet yang berubah menghasilkan listrik. Prinsip ini dipakai pada generator, transformator, dan kompor induksi.
+sec: Fluks magnetik || Fluks bertambah jika medannya kuat, bidangnya luas, dan arah medannya tegak lurus bidang. || Φ = B × A × cos θ, satuannya weber
+sec: Hukum Faraday dan Lenz || Gaya gerak listrik muncul hanya selama fluks berubah. Arah arus induksinya melawan perubahan itu. || ε = N × ΔΦ/Δt
+sec: Generator || Kumparan yang berputar di dalam medan magnet mengalami perubahan fluks berulang sehingga menghasilkan tegangan bolak-balik. || energi gerak menjadi energi listrik
+sec: Transformator || Transformator penaik tegangan memiliki lilitan sekunder lebih banyak. Pada transformator ideal, daya masuk sama dengan daya keluar. || Vp/Vs = Np/Ns; efisiensi = P keluar/P masuk
+lkpd: Magnet dan Kumparan || 80 menit || Hubungkan kumparan ke galvanometer atau multimeter peka. Gerakkan magnet batang masuk dan keluar dengan kecepatan berbeda, lalu ubah jumlah lilitannya. Catat simpangan jarum dan arahnya. ;; Tabel pengamatan: || Simpangan jarum saat magnet digerakkan || Gerak magnet;Jumlah lilitan;Kecepatan gerak;Simpangan jarum;Arah simpangan / Masuk;100;lambat;…;… / Masuk;100;cepat;…;… / Diam di dalam;100;–;…;… / Keluar;200;cepat;…;…
+proj: Senter Tanpa Baterai || Kelompok (3–4 orang) || Bagaimana membuat senter yang menyala dari gerakan tangan untuk keadaan darurat? || Model senter kocok atau engkol, gambar kerja, dan data uji nyala. || Pelajari induksi pada kumparan. ;; Rancang tabung, magnet, dan kumparan. ;; Rakit dengan lampu LED. ;; Uji jumlah lilitan yang berbeda. ;; Presentasikan hasilnya. || “Gerak menjadi terang.”
+game: Turbin Terang || 🔌 || duel || Adu cepat menghitung fluks, gaya gerak listrik induksi, dan tegangan trafo. || Fluks magnetik ;; Hukum Faraday dan Lenz ;; Transformator
+g1: B = 0,4 T dan A = 0,5 m², tegak lurus. Fluksnya … || 0,2 Wb || 0,8 Wb || 0,9 Wb
+g1: Satuan fluks magnetik adalah … || weber || tesla || volt
+g1: Fluks nol terjadi jika bidang … || sejajar garis medan || tegak lurus garis medan || diperluas
+g1: Luas bidang dibuat dua kali. Fluksnya … || dua kali || setengah || tetap
+g1: Medan 0,1 T dan luas 0,02 m², tegak lurus. Fluksnya … || 0,002 Wb || 0,2 Wb || 5 Wb
+g2: N = 100, ΔΦ = 0,02 Wb, Δt = 0,1 s. Tegangan induksinya … || 20 V || 2 V || 200 V
+g2: Jumlah lilitan dibuat tiga kali. Tegangan induksinya … || tiga kali || sepertiga || tetap
+g2: Magnet diam di dalam kumparan. Tegangan induksinya … || nol || paling besar || 12 V
+g2: Arus induksi selalu melawan perubahan fluks. Ini hukum … || Lenz || Ohm || Pascal
+g2: Generator mengubah energi gerak menjadi energi … || listrik || kimia || nuklir
+g3: Np = 1.000, Ns = 100, Vp = 220 V. Vs = … || 22 V || 2.200 V || 220 V
+g3: Trafo penaik tegangan memiliki lilitan sekunder yang … || lebih banyak || lebih sedikit || sama banyak
+g3: Daya masuk 200 W dan daya keluar 180 W. Efisiensinya … || 90% || 20% || 111%
+g3: Trafo ideal 220 V ke 22 V. Arus sekundernya 10 A, arus primernya … || 1 A || 100 A || 10 A
+g3: Trafo memerlukan arus … || bolak-balik || searah tetap || nol
+info: Induksi Elektromagnetik || 🧲:Fluks:Φ = B × A × cos θ ;; ⚡:Faraday:ε = N × ΔΦ/Δt ;; ↩️:Lenz:melawan perubahan ;; 🔁:Trafo:Vp/Vs = Np/Ns || Fluks berubah, listrik muncul
+flow: Menghitung Tegangan Trafo || io:Input: tegangan dan lilitan primer ;; p:Tentukan perbandingan lilitan ;; p:Hitung Vs = Vp × Ns/Np ;; d:Apakah trafonya ideal?|Kalikan daya masuk dengan efisiensinya ;; p:Hitung arus sekunder dari dayanya ;; io:Output: tegangan dan arus sekunder
+## 8
+meta: sem=2 | el=2 | emoji=📡 | model=DL | mode=read | tp=F.2.4
+title: Arus Bolak-balik dan Gelombang Elektromagnetik
+desc: Menganalisis rangkaian arus bolak-balik serta spektrum gelombang elektromagnetik yang dipakai pada radio, Wi-Fi, dan kesehatan.
+tt: Penemuan – dari stopkontak ke sinyal ponsel
+mt: Dari Stopkontak ke Sinyal Ponsel
+text: Tegangan di stopkontak rumah berubah arah 50 kali bolak-balik setiap detik, sehingga frekuensinya [[50 Hz]]. Angka 220 V yang tertulis pada alat adalah tegangan [[efektif]]. Tegangan maksimumnya sekitar 220 × 1,41 = 310 V.¶Kumparan dan kapasitor juga menghambat arus bolak-balik. Hambatannya disebut reaktansi. Gabungan hambatan dan reaktansi disebut impedansi, Z = √(R² + (XL − XC)²).¶Muatan yang bergerak bolak-balik dengan cepat di antena memancarkan gelombang elektromagnetik. Gelombang ini merambat tanpa medium dengan kelajuan 3 × 10⁸ m/s.¶Radio siaran pada frekuensi 100 MHz memiliki panjang gelombang λ = c/f = 3 × 10⁸/10⁸ = [[3 m]].¶Gelombang radio, inframerah, cahaya tampak, dan sinar-X adalah jenis gelombang yang sama. Yang berbeda hanya frekuensinya, sehingga manfaat dan bahayanya pun berbeda.
+focus: Tegangan efektif = nilai tegangan bolak-balik yang menghasilkan panas sama dengan tegangan searah, V ef = V maks/√2 ;; Impedansi = hambatan total rangkaian arus bolak-balik, Z = √(R² + (XL − XC)²) ;; Spektrum elektromagnetik = urutan gelombang elektromagnetik menurut frekuensi atau panjang gelombangnya
+fex: Tegangan efektif 220 V memiliki nilai maksimum sekitar 310 V ;; R = 30 Ω dan XL − XC = 40 Ω menghasilkan Z = 50 Ω ;; Gelombang radio berfrekuensi rendah, sinar gamma berfrekuensi sangat tinggi
+quiz: Tegangan maksimum stopkontak 220 V kira-kira … || 310 V || 220 V || 156 V || 440 V || 220 × 1,41 = 310.
+quiz: Panjang gelombang radio 100 MHz adalah … || 3 m || 0,3 m || 30 m || 300 m || λ = c/f = 3 m.
+quiz: Gelombang elektromagnetik berbeda dengan bunyi karena … || dapat merambat tanpa medium || memerlukan udara || hanya merambat di air || selalu dapat dilihat || Cahaya Matahari sampai ke Bumi melewati ruang hampa.
+quiz: Rangkaian dengan R = 30 Ω dan XL − XC = 40 Ω memiliki impedansi … || 50 Ω || 70 Ω || 10 Ω || 1.200 Ω || √(900 + 1.600) = 50.
+quiz: Yang membedakan sinar-X dan gelombang radio adalah … || frekuensinya || kelajuannya di ruang hampa || jenis muatannya || mediumnya || Kelajuannya sama di ruang hampa.
+task: Pilih satu gelombang elektromagnetik yang dipakai di rumah atau puskesmas. Tulis kisaran frekuensinya dari sumber tepercaya, manfaatnya, dan cara memakainya dengan aman.
+disc: Banyak orang khawatir menara seluler berbahaya, tetapi berjemur berjam-jam tanpa pelindung. Dari segi energi gelombang, mana yang lebih berisiko? Jelaskan dengan data.
+pem: Remote televisi, radio nelayan, dan sinar rontgen memakai jenis gelombang yang sama. Mengapa yang satu aman dipakai setiap hari, sedangkan yang lain harus dibatasi? || Menara pemancar dan perahu nelayan || sky(#d9ecff,#f8fcff) + hill(150,#7fb58a,22) + sea(180,#2f8fc4,#125c8c) + boat(110,190,.7) + txt(290,130,"📡",44) + txt(200,40,"c = λ × f",24,#14306e) + txt(200,215,"satu keluarga gelombang",14,#ffffff)
+lead: Listrik rumah berupa arus bolak-balik. Osilasi muatan yang sangat cepat menghasilkan gelombang elektromagnetik untuk komunikasi.
+sec: Tegangan dan arus bolak-balik || Nilai tegangan bolak-balik berubah terhadap waktu seperti gelombang sinus. Alat ukur menunjukkan nilai efektifnya. || V ef = V maks/√2
+sec: Rangkaian R, L, dan C || Reaktansi kumparan membesar jika frekuensinya naik, sedangkan reaktansi kapasitor mengecil. Arus terbesar terjadi saat keduanya sama. Keadaan ini disebut resonansi. || XL = 2πfL, XC = 1/(2πfC)
+sec: Spektrum elektromagnetik || Urutannya dari frekuensi rendah: radio, gelombang mikro, inframerah, cahaya tampak, ultraviolet, sinar-X, dan sinar gamma. || c = λ × f
+sec: Manfaat dan risiko || Gelombang berfrekuensi tinggi membawa energi lebih besar setiap fotonnya. Ultraviolet, sinar-X, dan gamma dapat merusak sel jika paparannya berlebihan. || batasi waktu, jaga jarak, pakai pelindung
+lkpd: Menjelajahi Spektrum || 80 menit || Kumpulkan data frekuensi enam alat yang memakai gelombang elektromagnetik dari sumber tepercaya. Hitung panjang gelombangnya, tempatkan pada spektrum, lalu tulis manfaat dan aturan pemakaiannya. ;; Tabel pengamatan: || Gelombang elektromagnetik di sekitar kita || Alat;Frekuensi (Hz);Panjang gelombang (m);Jenis gelombang;Aturan aman / Radio FM;…;…;…;… / Wi-Fi;…;…;…;… / Remote televisi;…;…;…;… / Alat rontgen;…;…;…;…
+proj: Peta Sinyal Sekolah || Kelompok (4–5 orang) || Di bagian sekolah mana sinyal internet paling lemah, dan bagaimana memperbaikinya? || Peta kekuatan sinyal, tabel data, dan usulan letak perangkat. || Pilih sepuluh titik di sekolah. ;; Ukur kekuatan sinyal dengan aplikasi pada jam yang sama. ;; Buat peta warna. ;; Cari penyebab titik lemah. ;; Usulkan perbaikan. || “Ukur dulu, baru pindahkan.”
+game: Pemburu Frekuensi || 📡 || rocket || Luncurkan roket dengan menghitung nilai efektif, impedansi, dan panjang gelombang. || Arus bolak-balik ;; Impedansi dan resonansi ;; Spektrum elektromagnetik
+g1: Frekuensi listrik di Indonesia adalah … || 50 Hz || 60 kHz || 220 Hz
+g1: V maks = 141 V. Tegangan efektifnya kira-kira … || 100 V || 200 V || 141 V
+g1: Voltmeter pada stopkontak menunjukkan nilai … || efektif || maksimum || nol
+g1: Periode listrik 50 Hz adalah … || 0,02 s || 50 s || 0,5 s
+g1: Arus yang arahnya berubah-ubah disebut arus … || bolak-balik || searah || statis
+g2: R = 6 Ω dan XL − XC = 8 Ω. Impedansinya … || 10 Ω || 14 Ω || 2 Ω
+g2: Pada saat resonansi, impedansinya sama dengan … || R || XL || nol
+g2: Frekuensi naik. Reaktansi kumparannya … || membesar || mengecil || tetap
+g2: Z = 50 Ω pada tegangan efektif 100 V. Arusnya … || 2 A || 0,5 A || 50 A
+g2: Resonansi terjadi jika … || XL = XC || R = 0 || f = 0
+g3: Gelombang dengan frekuensi 300 MHz memiliki panjang gelombang … || 1 m || 3 m || 0,1 m
+g3: Gelombang dengan frekuensi paling tinggi di antara pilihan ini … || sinar gamma || inframerah || radio
+g3: Remote televisi biasanya memakai … || inframerah || sinar-X || ultraviolet
+g3: Kelajuan cahaya di ruang hampa adalah … || 3 × 10⁸ m/s || 3 × 10⁶ m/s || 340 m/s
+g3: Tabir surya melindungi kulit dari sinar … || ultraviolet || inframerah || radio
+info: AC dan Gelombang EM || 〰️:Nilai efektif:V maks/√2 ;; 🎛️:Impedansi:√(R² + (XL − XC)²) ;; 📻:Gelombang:c = λ × f ;; ☢️:Risiko:frekuensi tinggi, energi besar || Satu spektrum, banyak manfaat
+flow: Memilih Gelombang untuk Alat || io:Input: kebutuhan alat, misalnya komunikasi jarak jauh ;; p:Tentukan sifat gelombang yang dibutuhkan ;; p:Pilih daerah spektrum yang sesuai ;; d:Apakah gelombangnya mengionkan sel?|Boleh dipakai sehari-hari dengan batas daya yang aman ;; p:Batasi waktu, jaga jarak, dan pakai pelindung ;; io:Output: pemakaian yang bermanfaat dan aman
+## 9
+meta: sem=2 | el=3 | emoji=⏱️ | model=DL | mode=read | tp=F.3.1
+title: Teori Relativitas Khusus
+desc: Menganalisis postulat relativitas khusus, pemuaian waktu, kontraksi panjang, dan kesetaraan massa-energi serta perannya pada GPS.
+tt: Penemuan – jam satelit yang harus dikoreksi
+mt: Jam Satelit yang Harus Dikoreksi
+text: Nelayan Ternate memakai GPS untuk kembali ke pelabuhan. Posisi dihitung dari waktu tempuh sinyal beberapa satelit, sehingga jam satelit harus sangat teliti.¶Pada tahun 1905 Einstein mengemukakan dua [[postulat]]: hukum fisika sama di semua kerangka acuan inersia, dan kelajuan cahaya di ruang hampa sama bagi semua pengamat.¶Akibatnya, jam yang bergerak cepat berdetak lebih [[lambat]] menurut pengamat yang diam, Δt = γ × Δt0. Pada kelajuan 0,6c, γ = 1,25. Selang 4 tahun di pesawat sama dengan 5 tahun di Bumi.¶Karena gerak satelit, jam GPS melambat sekitar 7 mikrodetik sehari. Karena gravitasi di sana lebih lemah, jamnya lebih cepat sekitar 45 mikrodetik sehari. Selisih bersihnya 45 − 7 = [[38 mikrodetik]] sehari.¶Tanpa koreksi, posisi dapat meleset sekitar 11 km setelah satu hari. Relativitas ternyata dekat dengan kehidupan nelayan.
+focus: Postulat relativitas = hukum fisika sama di semua kerangka inersia dan kelajuan cahaya di ruang hampa sama bagi semua pengamat ;; Pemuaian waktu = jam yang bergerak terhadap pengamat berdetak lebih lambat, Δt = γ × Δt0 ;; Kesetaraan massa-energi = massa setara dengan energi menurut E = m × c²
+fex: Cahaya senter di perahu yang bergerak tetap berkelajuan c ;; Pada 0,6c, 4 tahun di pesawat sama dengan 5 tahun di Bumi ;; Massa 1 g setara dengan energi 9 × 10¹³ J
+quiz: Berapa nilai γ pada kelajuan 0,6c? || 1,25 || 0,8 || 1,6 || 0,6 || γ = 1/√(1 − 0,36) = 1/0,8.
+quiz: Selisih bersih jam GPS setiap hari adalah … || 38 mikrodetik || 52 mikrodetik || 7 mikrodetik || 45 mikrodetik || 45 − 7 = 38.
+quiz: Mengapa jam satelit GPS harus dikoreksi? || Kesalahan waktu yang kecil menghasilkan kesalahan posisi yang besar. || Jam satelit memakai baterai. || Sinyal GPS bergerak selambat bunyi. || Satelit berada di dalam atmosfer. || Sinyal merambat sekitar 300 m setiap mikrodetik.
+quiz: Menurut postulat kedua, kelajuan cahaya dari lampu mobil yang bergerak adalah … || tetap c || c ditambah kelajuan mobil || c dikurangi kelajuan mobil || nol || Kelajuan cahaya sama bagi semua pengamat.
+quiz: Selang 4 tahun di pesawat berkelajuan 0,6c sama dengan … di Bumi. || 5 tahun || 3,2 tahun || 4 tahun || 6,4 tahun || 1,25 × 4 = 5.
+task: Cari satu teknologi yang memerlukan koreksi relativitas atau memanfaatkan E = m × c². Jelaskan masalah yang muncul jika teori relativitas diabaikan dan sebutkan sumber bacaanmu.
+disc: Dalam film, orang yang kembali dari perjalanan antariksa kadang lebih muda daripada anaknya. Bagian mana yang sesuai dengan teori relativitas dan mana yang belum mungkin dilakukan?
+pem: Dua jam yang sama persis dicocokkan. Satu jam dibawa mengelilingi Bumi dengan pesawat. Saat bertemu lagi, keduanya berbeda sangat sedikit. Mengapa? || Satelit di langit malam di atas laut || sky(#0e1a45,#31498c) + stars(30,140) + sea(175,#1c4a80,#0a2c55) + boat(200,185,.7) + txt(300,90,"🛰️",36) + txt(170,40,"Δt = γ × Δt0",22,#ffe9a8) + txt(200,215,"jam mana yang lebih lambat?",14,#ffffff)
+lead: Pada kelajuan mendekati cahaya, waktu dan panjang tidak lagi sama bagi semua pengamat. Teori ini diuji dan dipakai setiap hari.
+sec: Dua postulat || Tidak ada kerangka acuan yang istimewa. Kelajuan cahaya di ruang hampa selalu c, tidak bergantung pada gerak sumber atau pengamat. || c = 3 × 10⁸ m/s
+sec: Pemuaian waktu || Faktor γ selalu lebih besar daripada atau sama dengan 1. Untuk kelajuan sehari-hari nilainya hampir tepat 1 sehingga efeknya tidak terasa. || γ = 1/√(1 − v²/c²)
+sec: Kontraksi panjang || Panjang benda yang bergerak terukur lebih pendek searah geraknya menurut pengamat yang diam. || L = L0/γ
+sec: Massa dan energi || Massa yang sangat kecil setara dengan energi yang sangat besar. Prinsip ini menjelaskan energi Matahari dan reaktor nuklir. || E = m × c²
+lkpd: Faktor Relativitas || 80 menit || Hitung faktor γ untuk beberapa kelajuan dengan lembar kerja digital, lalu buat grafik γ terhadap v/c. Tentukan pada kelajuan berapa efek relativitas mulai terasa. ;; Tabel pengamatan: || Nilai faktor relativitas untuk beberapa kelajuan || v/c;1 − v²/c²;γ;Waktu di Bumi untuk 1 jam di pesawat (menit) / 0,1;…;…;… / 0,6;…;…;… / 0,8;…;…;… / 0,99;…;…;…
+proj: Komik Dua Saudara || Kelompok (3–4 orang) || Bagaimana menjelaskan pemuaian waktu kepada murid SMP dengan cerita yang benar secara fisika? || Komik 8–10 panel dengan hitungan γ dan catatan sumber. || Pilih kelajuan pesawat. ;; Hitung selisih waktunya. ;; Tulis alur cerita. ;; Gambar panel dan periksa kebenaran konsepnya. ;; Bagikan ke murid SMP. || “Waktu tidak selalu sama bagi semua orang.”
+game: Kejar Cahaya || ⏱️ || duel || Adu cepat menghitung faktor relativitas, waktu, panjang, dan energi. || Postulat ;; Waktu dan panjang ;; Massa dan energi
+g1: Kelajuan cahaya di ruang hampa menurut semua pengamat adalah … || sama || bergantung pada sumber || bergantung pada pengamat
+g1: Tokoh yang mengemukakan relativitas khusus adalah … || Einstein || Newton || Faraday
+g1: Hukum fisika sama di semua kerangka … || inersia || yang dipercepat || yang berputar
+g1: Efek relativitas terasa jelas jika kelajuan benda … || mendekati c || 100 km/jam || nol
+g1: Nilai γ paling kecil adalah … || 1 || 0 || 10
+g2: Pada 0,8c, nilai √(1 − v²/c²) adalah … || 0,6 || 0,8 || 0,36
+g2: Pada 0,6c, 8 jam di pesawat sama dengan … di Bumi || 10 jam || 6,4 jam || 8 jam
+g2: Pesawat 100 m bergerak 0,6c. Panjangnya menurut Bumi … || 80 m || 125 m || 60 m
+g2: Pada 0,8c, 3 tahun di pesawat sama dengan … di Bumi || 5 tahun || 1,8 tahun || 3 tahun
+g2: Panjang benda yang bergerak tampak memendek pada arah … || geraknya || tegak lurus geraknya || semua arah
+g3: Rumus kesetaraan massa dan energi adalah … || E = m × c² || E = h × f || E = m × g × h
+g3: Massa 2 g setara dengan energi … || 1,8 × 10¹⁴ J || 1,8 × 10¹¹ J || 6 × 10⁵ J
+g3: Energi Matahari berasal dari perubahan sebagian … menjadi energi || massa || muatan || volume
+g3: Teknologi sehari-hari yang memerlukan koreksi relativitas adalah … || GPS || setrika || kipas angin
+g3: Massa yang hilang menjadi dua kali. Energinya … || dua kali || empat kali || setengah
+info: Relativitas Khusus || 💡:Postulat:c sama bagi semua ;; ⏳:Waktu:Δt = γ × Δt0 ;; 📏:Panjang:L = L0/γ ;; ☀️:Energi:E = m × c² || Makin cepat, makin terasa relativitasnya
+flow: Menghitung Pemuaian Waktu || io:Input: kelajuan benda dan waktu di jam yang bergerak ;; p:Nyatakan kelajuan sebagai pecahan c ;; p:Hitung γ = 1/√(1 − v²/c²) ;; d:Apakah γ jauh lebih besar daripada 1?|Efeknya sangat kecil dan boleh diabaikan ;; p:Hitung Δt = γ × Δt0 ;; io:Output: waktu menurut pengamat yang diam
+## 10
+meta: sem=2 | el=3 | emoji=☀️ | model=PBL | mode=read | tp=F.3.2
+title: Foton dan Efek Fotolistrik
+desc: Menganalisis energi foton, efek fotolistrik, dan dualisme gelombang-partikel serta penerapannya pada panel surya dan sensor cahaya.
+tt: Masalah kontekstual – panel surya di pulau kecil
+mt: Panel Surya di Pulau Kecil
+text: Sebuah pulau kecil di Halmahera Selatan memakai panel surya untuk penerangan. Cahaya Matahari diubah menjadi listrik tanpa mesin berputar. Bagaimana caranya?¶Planck dan Einstein menunjukkan bahwa cahaya terdiri atas paket energi yang disebut [[foton]], E = h × f. Energi foton dapat dihitung dengan E = 1.240/λ, dengan E dalam eV dan λ dalam nanometer.¶Cahaya ungu 400 nm memiliki energi 1.240/400 = [[3,1 eV]], sedangkan cahaya merah 620 nm hanya 2 eV.¶Pada efek fotolistrik, elektron keluar dari logam jika energi foton melebihi [[fungsi kerja]] logam itu. Energi kinetik maksimumnya Ek = h × f − W.¶Cahaya merah yang sangat terang tidak mengeluarkan elektron dari natrium karena energi tiap fotonnya kurang dari 2,3 eV. Pada panel surya, foton membebaskan elektron di dalam semikonduktor sehingga timbul arus.
+focus: Foton = paket energi cahaya yang besarnya sebanding dengan frekuensinya, E = h × f ;; Efek fotolistrik = keluarnya elektron dari permukaan logam yang disinari cahaya berfrekuensi cukup tinggi, Ek = h × f − W ;; Dualisme gelombang-partikel = sifat cahaya dan materi yang dapat tampak sebagai gelombang atau sebagai partikel, λ = h/p
+fex: Foton 400 nm berenergi 3,1 eV ;; Cahaya 400 nm pada natrium (2,3 eV) menghasilkan elektron berenergi 0,8 eV ;; Berkas elektron dapat menunjukkan pola difraksi seperti cahaya
+quiz: Energi foton cahaya merah 620 nm adalah … || 2 eV || 3,1 eV || 0,5 eV || 6,2 eV || 1.240/620 = 2.
+quiz: Mengapa cahaya merah yang terang tidak mengeluarkan elektron dari natrium? || Energi setiap fotonnya lebih kecil daripada fungsi kerja natrium. || Jumlah fotonnya terlalu sedikit. || Natrium tidak memiliki elektron. || Cahaya merah tidak memiliki energi. || 2 eV kurang dari 2,3 eV.
+quiz: Energi kinetik maksimum elektron natrium yang disinari cahaya 400 nm adalah … || 0,8 eV || 5,4 eV || 2,3 eV || 3,1 eV || 3,1 − 2,3 = 0,8.
+quiz: Jika cahaya yang sudah dapat mengeluarkan elektron dibuat lebih terang, maka … || jumlah elektron yang keluar bertambah || energi setiap foton bertambah || fungsi kerjanya berkurang || elektron berhenti keluar || Lebih terang berarti lebih banyak foton.
+quiz: Panel surya mengubah … || energi cahaya menjadi energi listrik || energi listrik menjadi cahaya || energi panas menjadi energi kimia || energi gerak menjadi energi listrik || Foton membebaskan elektron di semikonduktor.
+task: Hitung kebutuhan listrik satu rumah kecil dalam sehari, lalu taksir luas panel surya yang dibutuhkan jika panel menghasilkan 200 W per m² selama 4 jam efektif. Tulis juga dua hal yang dapat mengurangi hasilnya.
+disc: Panel surya sangat cocok untuk pulau kecil, tetapi baterainya perlu diganti dan dapat menjadi limbah. Bagaimana cara memanfaatkannya dengan bertanggung jawab?
+pem: Lampu merah yang sangat terang tidak dapat mengeluarkan elektron dari sebuah logam, tetapi lampu ungu yang redup bisa. Mengapa warna lebih menentukan daripada terang? || Rumah dengan panel surya di tepi pantai || sky(#cfe8ff,#fff6e0) + sun(320,55,22) + sea(170,#2f9ad0,#14608f) + ground(188,#e5d3a4) + house(150,188,.9) + palm(60,190,.6) + txt(200,40,"E = h × f",24,#14306e) + txt(200,215,"warna atau terang?",14,#c2410c)
+lead: Cahaya bersifat gelombang, tetapi pada saat berinteraksi dengan elektron ia bertindak sebagai paket energi. Penemuan ini melahirkan panel surya dan kamera digital.
+sec: Energi foton || Energi foton makin besar jika frekuensinya makin tinggi atau panjang gelombangnya makin pendek. || E = h × f; E (eV) = 1.240/λ (nm)
+sec: Efek fotolistrik || Elektron keluar hanya jika h × f lebih besar daripada fungsi kerja. Frekuensi terkecil yang masih mengeluarkan elektron disebut frekuensi ambang. || Ek = h × f − W
+sec: Terang dan warna || Cahaya lebih terang berarti lebih banyak foton, sehingga lebih banyak elektron yang keluar. Energi tiap elektron ditentukan oleh warnanya. || terang: jumlah; warna: energi
+sec: Gelombang materi || Partikel yang bergerak memiliki panjang gelombang. Mikroskop elektron memanfaatkan panjang gelombang elektron yang sangat pendek. || λ = h/p
+lkpd: Data Efek Fotolistrik || 80 menit || Gunakan simulasi efek fotolistrik atau data dari guru. Ubah panjang gelombang cahaya pada logam natrium dengan fungsi kerja 2,3 eV, hitung energi fotonnya, lalu tentukan apakah elektron keluar. ;; Tabel pengamatan: || Energi foton dan keluarnya elektron dari natrium || Panjang gelombang (nm);Energi foton (eV);Elektron keluar?;Energi kinetik maksimum (eV) / 310;…;…;… / 400;…;…;… / 500;…;…;… / 620;…;…;…
+proj: Lampu Taman Surya || Kelompok (3–4 orang) || Bagaimana merancang lampu taman sekolah yang mengisi sendiri pada siang hari dan menyala pada malam hari? || Model lampu surya, gambar rangkaian, data tegangan panel, dan hitungan energi. || Ukur tegangan panel kecil pada berbagai arah. ;; Hitung energi yang tersimpan. ;; Rangkai panel, baterai, dan LED. ;; Uji lama nyala. ;; Perbaiki dan presentasikan. || “Siang menabung cahaya, malam menerangi.”
+game: Roket Foton || ☀️ || rocket || Luncurkan roket dengan menghitung energi foton dan energi elektron. || Energi foton ;; Efek fotolistrik ;; Penerapan
+g1: Energi foton 500 nm adalah … || 2,48 eV || 0,4 eV || 5 eV
+g1: Energi foton 310 nm adalah … || 4 eV || 3,1 eV || 0,25 eV
+g1: Foton dengan energi terbesar berasal dari cahaya … || ungu || merah || kuning
+g1: Frekuensi cahaya dibuat dua kali. Energi fotonnya … || dua kali || setengah || tetap
+g1: Paket energi cahaya disebut … || foton || proton || neutron
+g2: Foton 5 eV mengenai logam dengan W = 4,3 eV. Ek maksimumnya … || 0,7 eV || 9,3 eV || 4,3 eV
+g2: Foton 2 eV mengenai logam dengan W = 2,3 eV. Yang terjadi … || elektron tidak keluar || elektron keluar dengan 0,3 eV || logam memancarkan proton
+g2: Cahaya dibuat lebih terang dengan warna sama. Yang bertambah adalah … || jumlah elektron || energi tiap elektron || fungsi kerja
+g2: Energi minimum untuk melepaskan elektron dari logam disebut … || fungsi kerja || energi dalam || kalor laten
+g2: Ek = 1 eV dan W = 2 eV. Energi fotonnya … || 3 eV || 1 eV || 2 eV
+g3: Panel 1 m² menerima 1.000 W dan menghasilkan 200 W. Efisiensinya … || 20% || 5% || 80%
+g3: Panel 300 W bekerja 4 jam efektif. Energinya … || 1,2 kWh || 75 kWh || 12 kWh
+g3: Mikroskop elektron memanfaatkan sifat … elektron || gelombang || kimia || magnet tetap
+g3: Sensor cahaya pada kamera bekerja dengan … || mengubah foton menjadi sinyal listrik || memanaskan film || mengubah bunyi menjadi cahaya
+g3: Partikel dengan momentum lebih besar memiliki panjang gelombang … || lebih pendek || lebih panjang || sama
+info: Foton || 📦:Foton:E = h × f ;; 🔦:Fotolistrik:Ek = h × f − W ;; 🌈:Warna:menentukan energi ;; 💡:Terang:menentukan jumlah || Warna memberi energi, terang memberi jumlah
+flow: Memeriksa Efek Fotolistrik || io:Input: panjang gelombang cahaya dan fungsi kerja logam ;; p:Hitung energi foton E = 1.240/λ ;; p:Bandingkan dengan fungsi kerja ;; d:Apakah E lebih besar daripada W?|Elektron tidak keluar berapa pun terangnya ;; p:Hitung Ek = E − W ;; io:Output: energi kinetik maksimum elektron
+## 11
+meta: sem=2 | el=3 | emoji=☢️ | model=PBL | mode=read | tp=F.3.3
+title: Inti Atom dan Radioaktivitas
+desc: Menganalisis struktur inti, peluruhan radioaktif, waktu paruh, dan reaksi inti serta manfaat dan risikonya di bidang kesehatan dan energi.
+tt: Masalah kontekstual – kedokteran nuklir
+mt: Memotret Jantung dengan Teknesium
+text: Seorang pasien menjalani pemeriksaan jantung di rumah sakit rujukan. Dokter menyuntikkan sedikit zat radioaktif [[teknesium-99m]], lalu kamera khusus menangkap sinar gamma yang keluar dari tubuhnya.¶Inti atom yang tidak stabil memancarkan radiasi sampai menjadi stabil. Radiasi alfa mudah ditahan kertas, beta ditahan lempeng aluminium, sedangkan gamma perlu timbal atau beton tebal.¶Waktu yang diperlukan agar setengah dari zat radioaktif meluruh disebut [[waktu paruh]]. Waktu paruh teknesium-99m adalah 6 jam.¶Jika aktivitas awalnya 800 MBq, setelah 6 jam tinggal 400 MBq, setelah 12 jam 200 MBq, dan setelah 24 jam hanya [[50 MBq]]. Karena itu zat ini cepat berkurang dari tubuh pasien.¶Petugas tetap menerapkan tiga aturan: membatasi waktu, menjaga jarak, dan memakai pelindung.
+focus: Peluruhan radioaktif = perubahan inti tidak stabil menjadi inti lain atau keadaan lebih rendah sambil memancarkan radiasi alfa, beta, atau gamma ;; Waktu paruh = waktu yang diperlukan agar setengah jumlah inti radioaktif meluruh, N = N0 × (½)^(t/T) ;; Defek massa = selisih massa penyusun inti dan massa inti yang menjadi energi ikat, E = Δm × 931 MeV
+fex: Teknesium-99m memancarkan sinar gamma ;; Aktivitas 800 MBq menjadi 100 MBq setelah tiga kali waktu paruh ;; Defek massa 0,03 u setara dengan energi sekitar 28 MeV
+quiz: Aktivitas teknesium 800 MBq setelah 18 jam menjadi … || 100 MBq || 200 MBq || 267 MBq || 50 MBq || Tiga kali waktu paruh: 800 → 400 → 200 → 100.
+quiz: Mengapa teknesium-99m cocok untuk pemeriksaan medis? || Waktu paruhnya pendek dan sinar gammanya dapat ditangkap kamera. || Waktu paruhnya ribuan tahun. || Radiasinya tidak dapat keluar dari tubuh. || Zatnya tidak radioaktif. || Paparannya cepat berkurang.
+quiz: Radiasi yang paling mudah ditahan selembar kertas adalah … || alfa || beta || gamma || sinar-X || Partikel alfa besar dan bermuatan.
+quiz: Tiga aturan perlindungan radiasi adalah … || waktu, jarak, dan pelindung || suhu, tekanan, dan volume || warna, bau, dan rasa || massa, muatan, dan ukuran || Paparan berkurang jika waktu singkat, jarak jauh, dan ada pelindung.
+quiz: Setelah dua kali waktu paruh, sisa zat radioaktif adalah … || seperempat || setengah || nol || seperdelapan || ½ × ½ = ¼.
+task: Cari satu pemanfaatan radioisotop di Indonesia dari sumber resmi, misalnya BRIN atau rumah sakit. Tulis nama isotop, waktu paruh, manfaat, dan cara mengendalikan risikonya.
+disc: Apakah Indonesia perlu membangun pembangkit listrik tenaga nuklir? Tulis dua alasan yang mendukung dan dua alasan yang menolak, masing-masing dengan data.
+pem: Zat radioaktif dapat menimbulkan kanker, tetapi juga dipakai untuk menemukan dan mengobati kanker. Apa yang membuatnya bermanfaat atau berbahaya? || Petugas kesehatan dan pasien di rumah sakit || sky(#e9f7f5,#ffffff) + ground(180,#cfdcd8) + house(200,184,1.1) + person(90,184,.8,#1f9d8a) + person(310,184,.8,#7a6bd0) + txt(200,36,"N = N0 × (½)^(t/T)",20,#14306e) + txt(200,215,"dosis menentukan",14,#c2410c)
+lead: Inti atom menyimpan energi yang sangat besar. Memahami peluruhan membantu kita memanfaatkannya dengan aman.
+sec: Susunan inti || Inti terdiri atas proton dan neutron. Isotop memiliki jumlah proton sama tetapi jumlah neutron berbeda. || karbon-12 dan karbon-14
+sec: Jenis radiasi || Pada peluruhan alfa, nomor massa berkurang 4 dan nomor atom berkurang 2. Pada peluruhan beta minus, nomor atom bertambah 1. Gamma tidak mengubah keduanya. || α, β, dan γ
+sec: Waktu paruh || Peluruhan bersifat acak, tetapi jumlah besar inti mengikuti pola yang teratur. Setiap satu waktu paruh, sisanya setengah. || N = N0 × (½)^(t/T)
+sec: Reaksi inti || Fisi membelah inti berat, fusi menggabungkan inti ringan. Sebagian massa berubah menjadi energi. || E = Δm × 931 MeV
+lkpd: Meluruhkan Koin || 80 menit || Lemparkan 64 koin. Koin yang menunjukkan sisi angka dianggap meluruh dan dikeluarkan. Lempar lagi sisanya sampai lima kali, catat jumlahnya, lalu buat grafik peluruhan dan bandingkan dengan hitungan. ;; Tabel pengamatan: || Peluruhan 64 koin || Lemparan;Sisa koin kelompok;Sisa menurut teori / 0;64;64 / 1;…;32 / 2;…;16 / 3;…;8 / 4;…;4 / 5;…;2
+proj: Debat Energi Nuklir || Kelompok (4–5 orang) || Bagaimana menilai rencana pembangkit nuklir dengan data dan bukan dengan rasa takut atau ikut-ikutan? || Naskah debat, tabel perbandingan sumber energi, dan simpulan kelas. || Kumpulkan data dari sumber resmi. ;; Bandingkan biaya, emisi, dan risikonya. ;; Susun argumen kedua pihak. ;; Lakukan debat. ;; Tulis simpulan yang adil. || “Data dulu, baru memihak.”
+game: Waktu Paruh || ☢️ || duel || Adu cepat menghitung sisa zat radioaktif, perubahan inti, dan energi inti. || Inti dan radiasi ;; Waktu paruh ;; Reaksi inti dan keselamatan
+g1: Jumlah proton pada karbon-14 (nomor atom 6) adalah … || 6 || 8 || 14
+g1: Jumlah neutron pada karbon-14 adalah … || 8 || 6 || 14
+g1: Radiasi yang daya tembusnya paling besar adalah … || gamma || alfa || beta
+g1: Pada peluruhan alfa, nomor massa berkurang … || 4 || 2 || 1
+g1: Pada peluruhan beta minus, nomor atom … || bertambah 1 || berkurang 2 || tetap
+g2: Zat 80 g dengan waktu paruh 5 hari. Setelah 10 hari sisanya … || 20 g || 40 g || 0 g
+g2: Sisa seperdelapan berarti telah melewati … || 3 kali waktu paruh || 8 kali waktu paruh || 2 kali waktu paruh
+g2: Aktivitas 600 Bq menjadi 150 Bq dalam 12 jam. Waktu paruhnya … || 6 jam || 4 jam || 12 jam
+g2: Iodin-131 berwaktu paruh 8 hari. Setelah 24 hari sisanya … || seperdelapan || sepertiga || seperempat
+g2: Satuan aktivitas radioaktif adalah … || becquerel || pascal || tesla
+g3: Reaksi di Matahari adalah … || fusi || fisi || pembakaran kayu
+g3: Pembangkit nuklir saat ini memakai reaksi … || fisi || fusi || elektrolisis
+g3: Defek massa 0,1 u setara dengan energi … || 93,1 MeV || 931 MeV || 9,31 MeV
+g3: Jarak dari sumber radiasi dibuat dua kali. Paparannya kira-kira … || seperempat || setengah || dua kali
+g3: Pelindung yang cocok untuk sinar gamma adalah … || timbal || kertas || kain
+info: Inti dan Radiasi || ⚛️:Inti:proton dan neutron ;; 📉:Waktu paruh:sisa setengah ;; ☀️:Reaksi inti:fisi dan fusi ;; 🛡️:Aman:waktu, jarak, pelindung || Dosis dan perlindungan menentukan manfaat
+flow: Menghitung Sisa Zat Radioaktif || io:Input: jumlah awal, waktu paruh, dan lama waktu ;; p:Hitung banyaknya waktu paruh n = t/T ;; p:Kalikan jumlah awal dengan setengah sebanyak n kali ;; d:Apakah sisanya di bawah batas aman?|Tunggu sampai melewati waktu paruh berikutnya ;; p:Catat waktu dan aktivitasnya ;; io:Output: sisa zat dan keputusan yang aman
+## 12
+meta: sem=2 | el=3 | emoji=💾 | model=PjBL | mode=project | tp=F.3.4,F.3.2
+title: Dasar Teknologi Digital
+desc: Menerapkan semikonduktor, sinyal digital, bilangan biner, dan gerbang logika untuk membuat alat otomatis sederhana.
+tt: Proyek – alarm banjir otomatis
+mt: Alarm Banjir Otomatis
+text: Kelompok Fikri membuat alarm banjir untuk kampung di tepi kali mati. Sensor hujan dan sensor tinggi air mengirim sinyal ke rangkaian kecil.¶Sinyal dari alam berubah terus-menerus dan disebut sinyal analog. Alat digital mengubahnya menjadi dua keadaan saja, yaitu 0 dan 1. Satu angka 0 atau 1 disebut [[bit]].¶Bilangan biner 101 sama dengan 4 + 0 + 1 = 5. Dengan 8 bit, sebuah sensor dapat membedakan 2⁸ = [[256]] tingkat.¶Alarm hanya boleh berbunyi jika hujan deras dan air sudah tinggi. Aturan ini dikerjakan oleh gerbang logika [[AND]]: keluarannya 1 hanya jika kedua masukannya 1.¶Gerbang logika dibuat dari transistor, sakelar kecil dari bahan semikonduktor. Miliaran transistor di dalam ponsel bekerja dengan aturan yang sama dengan alarm Kelompok Fikri.
+focus: Sinyal digital = sinyal yang dinyatakan dengan tingkat tertentu, biasanya 0 dan 1 ;; Bilangan biner = sistem bilangan berbasis dua yang nilai tempatnya 1, 2, 4, 8, dan seterusnya ;; Gerbang logika = rangkaian elektronik yang menghasilkan keluaran 0 atau 1 menurut aturan tertentu dari masukannya
+fex: Sakelar terbuka = 0, sakelar tertutup = 1 ;; 1101 biner = 8 + 4 + 0 + 1 = 13 ;; Gerbang AND menyalakan alarm hanya jika hujan = 1 dan air tinggi = 1
+quiz: Bilangan biner 101 sama dengan … || 5 || 101 || 3 || 6 || 4 + 0 + 1 = 5.
+quiz: Banyak tingkat yang dapat dibedakan sensor 8 bit adalah … || 256 || 8 || 16 || 128 || 2⁸ = 256.
+quiz: Gerbang AND menghasilkan 1 jika … || semua masukannya 1 || salah satu masukannya 1 || semua masukannya 0 || masukannya berbeda || Itulah aturan alarm banjir.
+quiz: Mengapa alarm memakai AND dan bukan OR? || Agar alarm berbunyi hanya jika hujan deras dan air tinggi terjadi bersama. || Agar alarm berbunyi setiap saat. || Agar baterai cepat habis. || Agar sensor tidak dipakai. || OR akan berbunyi walaupun hanya hujan.
+quiz: Komponen semikonduktor yang bekerja sebagai sakelar di dalam ponsel adalah … || transistor || transformator || resistor kawat || sekring || Gerbang logika tersusun dari transistor.
+task: Tulis aturan logika untuk satu alat otomatis di sekitarmu, misalnya lampu taman atau pintu minimarket. Tentukan masukannya, buat tabel kebenarannya, dan sebutkan gerbang logika yang cocok.
+disc: Data ponsel kita tersimpan sebagai 0 dan 1 dan mudah disalin. Apa keuntungan dan risikonya bagi privasi murid?
+pem: Lampu taman menyala sendiri saat gelap, tetapi tidak menyala pada siang hari yang mendung sebentar. Aturan apa yang ditanamkan pada alat itu? || Alarm banjir di dekat rumah dan sungai || sky(#c9d8ea,#eef4fa) + cloud(120,60,1.1) + cloud(270,55,1) + ground(165,#8fb07a) + house(110,170,.8) + person(200,172,.65,#2563c9) + sea(185,#4b9fc4,#1d6b90) + txt(310,140,"🚨",36) + txt(200,30,"hujan AND air tinggi",18,#14306e) + txt(200,215,"0 atau 1?",14,#ffffff)
+lead: Alat digital mengambil keputusan dengan angka 0 dan 1. Aturannya sederhana, tetapi gabungannya dapat menjalankan ponsel dan pesawat.
+sec: Semikonduktor || Dioda mengalirkan arus ke satu arah. Transistor bekerja sebagai sakelar atau penguat. Keduanya dibuat dari silikon yang diberi atom pengotor. || dioda, LED, transistor
+sec: Analog ke digital || Pengubah analog ke digital mengambil sampel sinyal pada selang waktu tertentu lalu memberi nilai angka. Makin banyak bit, makin halus tingkatnya. || jumlah tingkat = 2ⁿ
+sec: Bilangan biner || Nilai tempat biner dari kanan adalah 1, 2, 4, 8, 16. Delapan bit disebut satu byte. || 1101 = 8 + 4 + 1 = 13
+sec: Gerbang logika || AND memerlukan semua masukan 1. OR cukup satu masukan 1. NOT membalik masukan. NAND adalah kebalikan AND. || A AND B, A OR B, NOT A
+lkpd: Tabel Kebenaran Gerbang || 80 menit || Rangkai dua sakelar dan satu LED secara seri, lalu secara paralel, dengan baterai. Anggap sakelar tertutup sebagai 1 dan LED menyala sebagai 1. Lengkapi tabel, lalu tentukan susunan mana yang meniru AND dan mana yang meniru OR. ;; Tabel pengamatan: || Keluaran dua sakelar seri dan paralel || Sakelar A;Sakelar B;LED pada susunan seri;LED pada susunan paralel / 0;0;…;… / 0;1;…;… / 1;0;…;… / 1;1;…;…
+proj: Alat Otomatis untuk Kampung || Kelompok (4–5 orang) || Masalah apa di sekitar rumah yang dapat dibantu alat otomatis sederhana dengan sensor dan gerbang logika? || Model atau simulasi alat, tabel kebenaran, gambar rangkaian, dan video uji coba. || Pilih masalah nyata. ;; Tentukan masukan dan keluarannya. ;; Buat tabel kebenaran. ;; Rakit atau simulasikan rangkaiannya. ;; Uji, perbaiki, dan pamerkan. || “Aturannya jelas, alatnya cerdas.”
+game: Kode Rahasia || 💾 || duel || Adu cepat mengubah biner, membaca tabel kebenaran, dan memilih gerbang logika. || Bilangan biner ;; Gerbang logika ;; Data digital
+g1: Bilangan biner 110 sama dengan … || 6 || 110 || 3
+g1: Bilangan 9 dalam biner adalah … || 1001 || 1010 || 1100
+g1: Bilangan biner 1111 sama dengan … || 15 || 4 || 16
+g1: Satu byte terdiri atas … || 8 bit || 2 bit || 10 bit
+g1: Nilai tempat kelima dari kanan pada bilangan biner adalah … || 16 || 5 || 32
+g2: 1 AND 0 menghasilkan … || 0 || 1 || 10
+g2: 1 OR 0 menghasilkan … || 1 || 0 || 10
+g2: NOT 1 menghasilkan … || 0 || 1 || −1
+g2: 1 NAND 1 menghasilkan … || 0 || 1 || 2
+g2: Dua sakelar seri meniru gerbang … || AND || OR || NOT
+g3: Banyak tingkat dengan 4 bit adalah … || 16 || 4 || 8
+g3: Komponen yang mengalirkan arus ke satu arah adalah … || dioda || resistor || kapasitor
+g3: Data 40 megabit dikirim dengan laju 8 megabit per detik. Waktunya … || 5 s || 320 s || 32 s
+g3: Data 2 byte sama dengan … || 16 bit || 4 bit || 20 bit
+g3: Lampu menyala jika gelap dan ada orang. Gerbang yang cocok … || AND || OR || NOT
+info: Teknologi Digital || 🔢:Biner:nilai tempat 1, 2, 4, 8 ;; 🚪:Gerbang:AND, OR, NOT ;; 📈:ADC:tingkat = 2ⁿ ;; 🔬:Transistor:sakelar semikonduktor || Dua angka, banyak keputusan
+flow: Merancang Alat Otomatis || io:Input: masalah yang ingin dibantu ;; p:Tentukan sensor dan masukannya ;; p:Tulis tabel kebenaran ;; d:Apakah keluarannya sesuai harapan pada semua keadaan?|Perbaiki aturan atau ganti gerbang logikanya ;; p:Rakit dan uji alat ;; io:Output: alat otomatis yang andal

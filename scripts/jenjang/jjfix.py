@@ -160,7 +160,7 @@ UNITS.forEach(u=>{const L=EBOOKS.find(b=>b.id==="u"+u.n).pages.length-1;SC["u"+u
 """
 ID = {"bag": "Bagian", "by": "LMS ", "purpose": "Membaca teks unit tentang ", "struct": "Bacaan → Konsep → Contoh → Soal", "ex": "Contoh:", "tka": "Latihan TKA", "tkaN": "2 studi kasus, 10 soal ala TKA.", "pam": "Pameran proyek: "}
 EN = {"bag": "Part", "by": "LMS ", "purpose": "Reading unit texts about ", "struct": "Text → Concepts → Examples → Questions", "ex": "Example:", "tka": "TKA Practice", "tkaN": "2 case studies, 10 TKA-style questions.", "pam": "Project showcase: "}
-UMUM = re.compile(r"UTS|UAS|Ulangan|Remedial|Penilaian|Test|Exam|Hari |HUT|Upacara|Lomba|Bulan |Sumpah|Pekan|Festival|Libur|Rapor|Turnamen", re.I)
+UMUM = re.compile(r"UTS|UAS|Ulangan|Remedial|Penilaian|Test|Exam|Hari |HUT|Upacara|Cerdas Cermat|Bulan |Sumpah|Pekan|Festival|Libur|Rapor|Turnamen", re.I)
 
 def jj_side(s, M, units, projects, struct_ex, qbk, tks_case):
     """Data pendukung yang dulu masih isi Kelas X: glosarium, bank rumus, chatbot, latihan TKA, kalender, e-book. Lab Maya Kelas X dilepas."""
@@ -193,7 +193,7 @@ def jj_side(s, M, units, projects, struct_ex, qbk, tks_case):
     # kalender: tanggal ujian dan hari nasional tetap, acara khas Kelas X menjadi pameran proyek
     a = re.search(r"(?m)^const CALENDAR = ", s).end(); e = lit_end(s, a); sem = {1: iter([6, 4, 2, 5, 3]), 2: iter([12, 10, 8, 11, 9])}
     s = s[:a] + re.sub(r'd:"(\d+)-(\d+)-(\d+)",t:"([^"]*)"', lambda m: m.group(0) if UMUM.search(m.group(4)) else
-                       m.group(0)[:15] + "t:" + js(T["pam"] + projects[str(next(sem[1 if int(m.group(2)) > 6 else 2]))]["title"]), s[a:e]) + s[e:]
+                       m.group(0)[:15] + "t:" + js(T["pam"] + re.sub("^Pameran ", "", projects[str(next(sem[1 if int(m.group(2)) > 6 else 2]))]["title"])), s[a:e]) + s[e:]
     # e-book dari teks unit
     names = list(dict.fromkeys(M.ELEMENTS[str(u["el"])]["name"] for u in units)); ic = {v["name"]: v["icon"] for v in M.ELEMENTS.values()}
     s, _ = replace_const(s, "EB_TYPES", "[" + ",".join(f"{{k:{js(k)},icon:{js(ic[k])},c:{js(c)},purpose:{js(T['purpose'] + low(k) + '.')},struct:{js(T['struct'])}}}" for k, c in zip(names, ("#2f6fde", "#0b8f8f", "#c2410c", "#7c3aed"))) + "]")

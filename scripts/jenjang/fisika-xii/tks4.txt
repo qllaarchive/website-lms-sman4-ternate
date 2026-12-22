@@ -1,0 +1,83 @@
+## uts-2
+C Pembangkit Mikrohidro Desa | Sebuah desa di Halmahera menguji generator kecil di sungai. Kecepatan putar kincir dan tegangan yang dihasilkan dicatat pada tabel berikut (data contoh). Warga membutuhkan tegangan 220 V untuk peralatan rumah. | Putaran (rpm);Tegangan (V) / 300;55 / 600;110 / 900;165 / 1.200;…
+P Berapa tegangan pada 1.200 rpm jika polanya tetap? || 220 V || 200 V || 275 V || 165 V || 1.200/300 × 55 = 220.
+K Pernyataan mana yang benar? || *Putaran lebih cepat mempercepat perubahan fluks || *Tegangan sebanding dengan putaran || *Generator mengubah energi gerak menjadi energi listrik || Generator bekerja walaupun kincirnya diam || Tegangan tidak bergantung pada putaran || ε = N × ΔΦ/Δt.
+C Trafo Pengisi Daya | Label tiga pengisi daya lama yang memakai transformator disajikan pada tabel berikut. Tegangan masuknya 220 V. Murid memakai perbandingan lilitan untuk menemukan tegangan yang hilang dari label. | Pengisi daya;Lilitan primer;Lilitan sekunder;Tegangan keluar (V) / A;2.200;120;12 / B;2.200;60;6 / C;2.200;…;24
+P Berapa lilitan sekunder pengisi daya C? || 240 || 120 || 480 || 24 || 24/220 × 2.200 = 240.
+G Tentukan Benar atau Salah. || Ketiganya adalah trafo penurun tegangan =B ;; Pengisi daya B memiliki tegangan keluar terbesar =S || Yang terbesar adalah C.
+C Kompor Induksi dan Jenis Panci | Penguji mengukur waktu mendidihkan 1 liter air di atas kompor induksi dengan panci yang berbeda. Hasilnya disajikan pada tabel berikut (data contoh). Dua panci tidak menghasilkan panas sama sekali. | Panci;Waktu mendidih (menit) / Baja magnetik;4 / Besi tuang;5 / Kaca;tidak mendidih / Tanah liat;tidak mendidih
+P Mengapa panci kaca tidak menjadi panas? || Kaca tidak menghantarkan arus induksi. || Kaca terlalu tebal. || Air di dalam kaca tidak dapat mendidih. || Kaca menolak medan gravitasi. || Panas berasal dari arus pusar di dasar panci logam.
+G Tentukan Benar atau Salah. || Kompor induksi memanfaatkan medan magnet yang berubah =B ;; Kompor induksi memanaskan panci dengan api kecil =S || Tidak ada api pada kompor itu.
+C Memilih Frekuensi Radio Kapal | Petugas komunikasi membandingkan tiga saluran radio. Frekuensi dan panjang gelombangnya disajikan pada tabel berikut (c = 3 × 10⁸ m/s). Antena yang baik panjangnya sekitar seperempat panjang gelombang. | Saluran;Frekuensi (MHz);Panjang gelombang (m) / 1;30;10 / 2;150;2 / 3;300;…
+P Berapa panjang gelombang saluran 3? || 1 m || 3 m || 0,5 m || 10 m || 3 × 10⁸/(3 × 10⁸) = 1.
+K Pernyataan mana yang benar? || *Antena saluran 2 sekitar 0,5 m || *Frekuensi besar memerlukan antena lebih pendek || *Ketiga gelombang merambat dengan kelajuan sama di ruang hampa || Saluran 1 memiliki frekuensi terbesar || Gelombang radio memerlukan air untuk merambat || 2/4 = 0,5.
+C Pemeriksaan dengan Sinar-X | Rumah sakit mencatat dosis radiasi beberapa pemeriksaan dan membandingkannya dengan radiasi alam selama setahun pada tabel berikut (nilai kira-kira). Pasien bertanya apakah rontgen berbahaya. | Sumber;Dosis (mSv) / Rontgen dada;0,1 / CT scan dada;7 / Radiasi alam setahun;2,4
+P Berapa kali rontgen dada yang dosisnya setara dengan radiasi alam setahun? || 24 || 2,4 || 240 || 70 || 2,4/0,1 = 24.
+G Tentukan Benar atau Salah. || Dosis CT scan dada lebih besar daripada radiasi alam setahun =B ;; Pemeriksaan sinar-X sebaiknya dilakukan berkali-kali tanpa alasan medis =S || Manfaatnya harus lebih besar daripada risikonya.
+C Jam di Pesawat Cepat | Dalam simulasi, sebuah pesawat bergerak dengan kelajuan tetap. Jam pesawat menunjukkan 1 jam telah berlalu. Waktu menurut Bumi pada beberapa kelajuan disajikan pada tabel berikut. | Kelajuan;γ;Waktu di Bumi (menit) / 0,6c;1,25;75 / 0,8c;1,67;100 / 0,99c;7,1;…
+P Berapa waktu di Bumi pada kelajuan 0,99c? || 426 menit || 60 menit || 67 menit || 852 menit || 7,1 × 60 = 426.
+K Pernyataan mana yang benar? || *Waktu di Bumi selalu lebih lama daripada waktu di pesawat || *Efeknya membesar jika kelajuan mendekati c || *Pada kelajuan mobil, efek ini tidak terasa || Jam pesawat rusak karena bergerak cepat || Kelajuan pesawat dapat melebihi c || γ paling kecil 1.
+C Panjang Pesawat | Pesawat sepanjang 200 m bergerak melewati stasiun antariksa. Petugas stasiun menghitung panjang pesawat menurut pengamatannya pada beberapa kelajuan dan mencatatnya pada tabel berikut. | Kelajuan;√(1 − v²/c²);Panjang terukur (m) / 0;1;200 / 0,6c;0,8;160 / 0,8c;0,6;…
+P Berapa panjang terukur pada 0,8c? || 120 m || 160 m || 333 m || 80 m || 0,6 × 200 = 120.
+G Tentukan Benar atau Salah. || Menurut awak pesawat, panjangnya tetap 200 m =B ;; Lebar pesawat yang tegak lurus arah geraknya juga memendek =S || Pemendekan hanya searah gerak.
+C Impedansi Pengeras Suara | Teknisi mengukur rangkaian R, L, dan C pada pengeras suara dengan hambatan 8 Ω. Selisih reaktansinya berubah menurut frekuensi. Data disajikan pada tabel berikut dan dipakai untuk mencari suara yang paling keras. | Frekuensi (Hz);XL − XC (Ω);Impedansi (Ω) / 100;−15;17 / 500;0;… / 2.000;6;10
+P Berapa impedansi pada 500 Hz? || 8 Ω || 0 Ω || 17 Ω || 15 Ω || √(8² + 0²) = 8.
+K Pernyataan mana yang benar? || *Arus terbesar terjadi pada 500 Hz || *Pada 500 Hz rangkaian beresonansi || *Pada 2.000 Hz, √(64 + 36) = 10 || Impedansi terbesar terjadi saat resonansi || Impedansi tidak bergantung pada frekuensi || Saat resonansi Z = R.
+## uas-2
+C Mengirim Listrik Antarpulau | Kabel bawah laut mengirim daya dari pulau besar ke pulau kecil. Teknisi membandingkan rugi daya pada dua tegangan kirim dengan hambatan kabel yang sama, 5 Ω. Datanya disajikan pada tabel berikut. | Tegangan (kV);Arus (A);Rugi daya (kW) / 10;100;50 / 20;50;…
+P Berapa rugi daya pada 20 kV? || 12,5 kW || 25 kW || 50 kW || 100 kW || 50² × 5 = 12.500 W.
+K Pernyataan mana yang benar? || *Daya kirim keduanya sama, yaitu 1.000 kW || *Tegangan dua kali membuat rugi daya menjadi seperempat || *Trafo diperlukan di kedua ujung kabel || Arus besar mengurangi rugi daya || Rugi daya tidak bergantung pada arus || 10 × 100 = 20 × 50 = 1.000.
+C Sel Surya dan Warna Cahaya | Peneliti menyinari sel surya silikon dengan cahaya berbeda. Silikon memerlukan energi foton minimal 1,1 eV. Data disajikan pada tabel berikut dan dipakai untuk menjelaskan mengapa sebagian cahaya terbuang. | Cahaya;Energi foton (eV);Menghasilkan arus? / Hijau;2,3;ya / Merah;1,9;ya / Inframerah jauh;0,5;…
+P Apa hasil untuk inframerah jauh? || Tidak menghasilkan arus || Menghasilkan arus paling besar || Merusak silikon || Mengubah silikon menjadi logam || 0,5 eV kurang dari 1,1 eV.
+G Tentukan Benar atau Salah. || Kelebihan energi foton hijau berubah menjadi panas =B ;; Semua cahaya Matahari diubah menjadi listrik =S || Sebagian fotonnya berenergi terlalu kecil.
+C Menentukan Fungsi Kerja | Murid mengukur energi kinetik maksimum elektron dari sebuah logam untuk beberapa energi foton. Hasilnya disajikan pada tabel berikut. Mereka diminta menentukan fungsi kerja logam itu dari polanya. | Energi foton (eV);Energi kinetik maksimum (eV) / 3,0;0,7 / 4,0;1,7 / 5,0;…
+P Berapa energi kinetik maksimum untuk foton 5,0 eV? || 2,7 eV || 3,4 eV || 5,0 eV || 2,3 eV || Fungsi kerjanya 2,3 eV: 5,0 − 2,3.
+G Tentukan Benar atau Salah. || Fungsi kerja logam itu 2,3 eV =B ;; Foton 2,0 eV dapat mengeluarkan elektron dari logam itu =S || 2,0 lebih kecil daripada 2,3.
+C Iodin untuk Pasien Tiroid | Pasien gangguan tiroid menerima iodin-131 dengan waktu paruh 8 hari. Aktivitas zat di tubuhnya dihitung dan disajikan pada tabel berikut dengan mengabaikan pengeluaran lewat urine. Dokter menentukan kapan pasien aman pulang. | Hari;Aktivitas (MBq) / 0;1.600 / 8;800 / 16;400 / 32;…
+P Berapa aktivitas pada hari ke-32? || 100 MBq || 200 MBq || 0 MBq || 50 MBq || Empat kali waktu paruh: 1.600/16 = 100.
+K Tindakan yang tepat adalah … || *Membatasi kontak dekat pasien dengan bayi sementara waktu || *Petugas memakai pelindung dan menjaga jarak || *Mengikuti petunjuk dokter tentang masa tunggu || Menganggap zat itu habis setelah 16 hari || Membuang sisa obat ke selokan || Aktivitas menurun, tetapi belum nol.
+C Umur Arang dari Situs Tua | Arkeolog menemukan arang di sebuah gua di Maluku Utara. Sisa karbon-14 pada tiga contoh diukur dan disajikan pada tabel berikut. Waktu paruhnya dibulatkan 5.700 tahun. | Contoh;Sisa karbon-14;Umur (tahun) / 1;50%;5.700 / 2;25%;11.400 / 3;6,25%;…
+P Berapa umur contoh ketiga? || 22.800 tahun || 17.100 tahun || 28.500 tahun || 14.250 tahun || Empat kali waktu paruh: 4 × 5.700.
+G Tentukan Benar atau Salah. || Contoh dengan sisa paling sedikit berumur paling tua =B ;; Umur contoh kedua dua kali umur contoh ketiga =S || Justru setengahnya.
+C Kunci Pintu Otomatis | Laboratorium memasang kunci otomatis. Pintu terbuka jika kartu benar dan jam kerja, atau jika tombol darurat ditekan. Petugas menguji empat keadaan pada tabel berikut. Angka 1 berarti ya. | Kartu benar;Jam kerja;Darurat;Pintu / 1;1;0;1 / 1;0;0;0 / 0;1;0;0 / 0;0;1;…
+P Apa keluaran pada baris keempat? || 1 || 0 || 10 || tidak dapat ditentukan || Tombol darurat ditekan sehingga pintu terbuka.
+K Pernyataan mana yang benar? || *Kartu dan jam kerja dihubungkan dengan AND || *Tombol darurat dihubungkan dengan OR || *Tombol darurat penting untuk keselamatan || Kartu yang benar selalu membuka pintu || Pintu tidak dapat dibuka pada malam hari dalam keadaan darurat || Aturannya: (kartu AND jam) OR darurat.
+C Ukuran Rekaman Suara | Rekaman suara untuk podcast sekolah disimpan dengan tiga mutu. Banyak sampel setiap detik dan jumlah bitnya disajikan pada tabel berikut. Ukuran data per detik adalah hasil kali keduanya. | Mutu;Sampel per detik;Bit;Data per detik (bit) / Rendah;8.000;8;64.000 / Sedang;16.000;16;256.000 / Tinggi;40.000;16;…
+P Berapa data per detik untuk mutu tinggi? || 640.000 bit || 256.000 bit || 40.016 bit || 80.000 bit || 40.000 × 16 = 640.000.
+G Tentukan Benar atau Salah. || Mutu tinggi memerlukan ruang simpan sepuluh kali mutu rendah =B ;; Menambah bit memperkecil ukuran rekaman =S || 640.000/64.000 = 10.
+C Energi dari Reaksi Inti | Guru membandingkan massa sebelum dan sesudah tiga reaksi inti. Selisih massa dan energinya disajikan pada tabel berikut dengan 1 u setara 931 MeV. Murid diminta menghitung nilai yang kosong. | Reaksi;Selisih massa (u);Energi (MeV) / Peluruhan alfa;0,005;4,7 / Fusi;0,019;17,7 / Fisi uranium;0,2;…
+P Berapa energi dari fisi uranium itu? || Sekitar 186 MeV || Sekitar 18,6 MeV || Sekitar 931 MeV || Sekitar 4,7 MeV || 0,2 × 931 = 186,2.
+K Pernyataan mana yang benar? || *Energi berasal dari massa yang hilang || *Fisi menghasilkan energi terbesar per reaksi pada tabel itu || *Pembangkit nuklir memakai reaksi fisi || Massa total selalu bertambah || Fusi terjadi pada suhu kamar dengan mudah || E = Δm × 931 MeV.
+## rem-uts-2
+C Fluks Sederhana | Siswa remedial menghitung fluks magnetik pada bidang yang tegak lurus medan. Kuat medan dan luas bidang disajikan pada tabel berikut. Satu nilai belum diisi dan dihitung bersama guru. | Medan (T);Luas (m²);Fluks (Wb) / 0,1;2;0,2 / 0,3;2;0,6 / 0,5;2;…
+P Berapa fluks pada medan 0,5 T? || 1,0 Wb || 0,7 Wb || 2,5 Wb || 0,25 Wb || 0,5 × 2 = 1,0.
+G Tentukan Benar atau Salah. || Fluks sebanding dengan kuat medan =B ;; Bidang yang sejajar medan memiliki fluks terbesar =S || Fluksnya nol.
+C Naik atau Turun | Siswa remedial menentukan jenis transformator dari jumlah lilitannya. Guru menuliskan tiga transformator pada tabel berikut dan meminta mereka menjelaskan alasannya. | Trafo;Lilitan primer;Lilitan sekunder;Jenis / 1;100;500;penaik / 2;800;200;penurun / 3;300;900;…
+P Apa jenis trafo ketiga? || Penaik tegangan || Penurun tegangan || Tidak mengubah tegangan || Penyearah || Lilitan sekundernya lebih banyak.
+G Tentukan Benar atau Salah. || Trafo bekerja dengan arus bolak-balik =B ;; Trafo kedua menaikkan tegangan =S || Lilitan sekundernya lebih sedikit.
+C Urutan Gelombang | Siswa remedial mengurutkan gelombang elektromagnetik dari frekuensi terkecil. Guru menuliskan urutan dan contoh pemakaiannya pada tabel berikut agar mereka mudah mengingat manfaat setiap gelombang. | Urutan;Gelombang;Contoh pemakaian / 1;Radio;siaran radio / 2;Inframerah;remote televisi / 3;Cahaya tampak;lampu / 4;Sinar-X;rontgen
+P Gelombang mana yang frekuensinya paling besar pada tabel itu? || Sinar-X || Radio || Inframerah || Cahaya tampak || Letaknya paling akhir.
+G Tentukan Benar atau Salah. || Semua gelombang itu berkelajuan sama di ruang hampa =B ;; Remote televisi memakai sinar-X =S || Remote memakai inframerah.
+C Waktu yang Memuai | Siswa remedial menghitung waktu di Bumi dari waktu di pesawat dengan rumus Δt = γ × Δt0. Nilai γ sudah diberikan guru pada tabel berikut supaya hitungannya mudah. | γ;Waktu di pesawat (tahun);Waktu di Bumi (tahun) / 1,25;4;5 / 1,5;4;6 / 2;4;…
+P Berapa waktu di Bumi jika γ = 2? || 8 tahun || 2 tahun || 6 tahun || 4 tahun || 2 × 4 = 8.
+K Pernyataan mana yang benar? || *Kelajuan cahaya sama bagi semua pengamat || *Jam yang bergerak cepat berdetak lebih lambat menurut Bumi || *γ bertambah jika kelajuan mendekati c || Waktu berjalan mundur di pesawat || Efek ini terasa saat naik sepeda || Itulah pemuaian waktu.
+## rem-uas-2
+C Energi Foton Mudah | Siswa remedial menghitung energi foton dengan rumus E = 1.240/λ. Panjang gelombang dipilih agar hitungannya mudah. Hasilnya disajikan pada tabel berikut dan satu nilai belum diisi. | Panjang gelombang (nm);Energi (eV) / 620;2 / 310;4 / 248;…
+P Berapa energi foton 248 nm? || 5 eV || 4 eV || 0,2 eV || 6 eV || 1.240/248 = 5.
+G Tentukan Benar atau Salah. || Panjang gelombang lebih pendek berarti energi foton lebih besar =B ;; Foton 620 nm berenergi paling besar =S || Energinya hanya 2 eV.
+C Setengah dan Setengah Lagi | Siswa remedial menghitung sisa zat radioaktif 160 g dengan waktu paruh 2 hari. Hasilnya dicatat pada tabel berikut. Mereka diminta menemukan pola pengurangannya. | Hari;Sisa (g) / 0;160 / 2;80 / 4;40 / 6;…
+P Berapa sisa zat pada hari ke-6? || 20 g || 0 g || 30 g || 10 g || 40/2 = 20.
+G Tentukan Benar atau Salah. || Setiap 2 hari sisanya menjadi setengah =B ;; Zat habis pada hari ke-4 =S || Masih tersisa 40 g.
+C Mengubah Angka Biner | Siswa remedial mengubah bilangan biner menjadi desimal dengan nilai tempat 8, 4, 2, dan 1. Hasilnya disajikan pada tabel berikut. Satu bilangan belum diubah. | Biner;Penjumlahan;Desimal / 0101;4 + 1;5 / 1000;8;8 / 1010;…;…
+P Berapa nilai desimal 1010? || 10 || 12 || 5 || 9 || 8 + 2 = 10.
+G Tentukan Benar atau Salah. || Bilangan biner hanya memakai angka 0 dan 1 =B ;; Nilai 0101 lebih besar daripada 1000 =S || 5 lebih kecil daripada 8.
+C Gerbang Sederhana | Siswa remedial mengisi keluaran dua gerbang logika untuk empat keadaan masukan. Hasilnya ditulis pada tabel berikut dan satu keluaran masih kosong untuk dilengkapi bersama teman. | A;B;A AND B;A OR B / 0;0;0;0 / 0;1;0;1 / 1;0;0;1 / 1;1;1;…
+P Berapa keluaran 1 OR 1? || 1 || 0 || 2 || 11 || Keluaran gerbang hanya 0 atau 1.
+K Pernyataan mana yang benar? || *AND bernilai 1 hanya jika kedua masukan 1 || *OR bernilai 1 jika ada masukan 1 || *Keduanya bernilai 0 jika semua masukan 0 || AND bernilai 1 jika salah satu masukan 1 || OR bernilai 0 jika kedua masukan 1 || Lihat kembali tabelnya.
+## enr-2
+C Memilih Pembangkit untuk Pulau | Pemerintah daerah membandingkan tiga pilihan listrik untuk pulau berpenduduk 500 orang. Kebutuhannya 600 kWh setiap hari. Data pilihan disajikan pada tabel berikut (data contoh). Warga menginginkan listrik yang andal dan rendah emisi. | Pilihan;Biaya awal (miliar Rp);Biaya per kWh (Rp);Emisi (g CO₂/kWh) / Diesel;2;5.000;700 / Surya dan baterai;6;1.500;45 / Gabungan;4;2.500;250
+P Berapa biaya energi diesel dalam satu hari? || Rp3.000.000 || Rp900.000 || Rp1.500.000 || Rp300.000 || 600 × 5.000 = 3.000.000.
+K Pernyataan mana yang didukung data? || *Pilihan surya menghemat Rp2.100.000 per hari dibandingkan diesel || *Emisi harian surya 27 kg CO₂ || *Biaya awal surya tiga kali diesel || Diesel paling rendah emisinya || Pilihan gabungan paling mahal biaya awalnya || 600 × 3.500 = 2.100.000 dan 600 × 45 = 27.000 g.
+C Merancang Peringatan Gempa | Tim murid merancang peringatan gempa dengan tiga sensor getaran A, B, dan C. Alarm sebaiknya berbunyi jika minimal dua sensor mendeteksi getaran agar tidak salah karena truk lewat. Data uji disajikan pada tabel berikut. Angka 1 berarti mendeteksi. | A;B;C;Alarm yang diharapkan / 1;0;0;0 / 1;1;0;1 / 0;1;1;1 / 1;1;1;…
+P Apa keluaran yang diharapkan jika ketiga sensor mendeteksi? || 1 || 0 || 3 || 111 || Tiga sensor memenuhi syarat minimal dua.
+K Aturan logika mana yang sesuai? || *(A AND B) OR (B AND C) OR (A AND C) || *Alarm tetap diam jika hanya satu sensor bergetar || *Sensor sebaiknya dipasang berjauhan || A AND B AND C || A OR B OR C || Aturan minimal dua disebut suara terbanyak.

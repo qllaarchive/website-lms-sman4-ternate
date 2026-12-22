@@ -1,0 +1,252 @@
+## 1
+meta: sem=1 | el=1 | emoji=🔦 | model=PBL | mode=read | tp=F.1.1
+title: Arus Listrik dan Hukum Ohm
+desc: Menganalisis hubungan kuat arus, tegangan, dan hambatan pada senter, lampu, dan kabel dengan hukum Ohm serta hambatan jenis penghantar.
+tt: Masalah kontekstual – senter nelayan yang meredup
+mt: Senter Nelayan yang Meredup
+text: Pak Rahman memakai senter saat memancing malam di Selat Ternate. Senter itu memakai dua baterai 1,5 V yang disusun seri, sehingga tegangannya 3 V. Hambatan lampunya 6 Ω.¶Banyaknya muatan listrik yang mengalir setiap detik disebut [[kuat arus]], I = Q/t, dan diukur dalam ampere. Pada senter itu I = V/R = 3/6 = [[0,5 A]].¶Hubungan ini disebut hukum Ohm: V = I × R. Pada suhu tetap, kuat arus dalam penghantar logam sebanding dengan tegangannya.¶Setelah lama dipakai, tegangan baterai turun menjadi 2,4 V. Kuat arusnya menjadi 2,4/6 = 0,4 A, sehingga lampu meredup.¶Kabel juga memiliki hambatan. Hambatan kabel bertambah jika kabelnya lebih panjang dan berkurang jika penampangnya lebih besar, R = ρ × L/A. Karena itu kabel tembaga dipilih: [[hambatan jenis]] tembaga kecil.
+focus: Kuat arus = banyaknya muatan listrik yang mengalir melalui penampang penghantar setiap detik, I = Q/t ;; Hukum Ohm = tegangan pada penghantar logam sebanding dengan kuat arusnya pada suhu tetap, V = I × R ;; Hambatan penghantar = ukuran penghambat arus yang bergantung pada bahan, panjang, dan luas penampang, R = ρ × L/A
+fex: Muatan 30 C mengalir selama 60 s, kuat arusnya 0,5 A ;; Tegangan 3 V pada hambatan 6 Ω menghasilkan arus 0,5 A ;; Kabel dua kali lebih panjang memiliki hambatan dua kali lebih besar
+quiz: Kuat arus pada senter saat baterainya masih baru adalah … || 0,5 A || 2 A || 18 A || 0,4 A || I = 3/6 = 0,5 A.
+quiz: Mengapa lampu senter meredup setelah lama dipakai? || Tegangan baterainya turun sehingga arusnya mengecil. || Hambatan lampunya menjadi nol. || Kabelnya bertambah pendek. || Muatan listrik di lampu habis terbakar. || Arus turun dari 0,5 A menjadi 0,4 A.
+quiz: Muatan yang mengalir selama 60 detik pada arus 0,5 A adalah … || 30 C || 120 C || 0,5 C || 60 C || Q = I × t = 0,5 × 60 = 30 C.
+quiz: Jika panjang kabel dibuat dua kali lipat dan yang lain tetap, hambatannya … || menjadi dua kali || menjadi setengahnya || tetap || menjadi empat kali || R = ρ × L/A.
+quiz: Tembaga dipilih sebagai bahan kabel karena … || hambatan jenisnya kecil || hambatan jenisnya besar || tidak dapat dialiri arus || massanya paling ringan dari semua logam || Hambatan kecil membuat energi yang hilang sedikit.
+task: Pilih satu alat berbaterai di rumah, misalnya senter, jam dinding, atau mainan. Catat tegangan baterainya, cari kuat arus yang tertulis pada alat atau petunjuknya, lalu hitung hambatannya dan jelaskan apa yang terjadi saat baterai melemah.
+disc: Burung yang hinggap pada satu kabel listrik tidak tersengat. Mengapa? Jelaskan dengan konsep beda potensial dan arus.
+pem: Dua senter memakai lampu yang sama. Senter pertama terang, senter kedua redup padahal baterainya sama jumlahnya. Apa yang mungkin berbeda pada baterai kedua senter itu? || Dua nelayan memegang senter di perahu pada malam hari || sky(#0f1e4a,#2a3f7a) + stars(24,120) + sea(160,#1d4f86,#0b2f5c) + boat(200,170,.9) + person(150,160,.6,#f2b705) + person(250,160,.6,#7fa8d9) + txt(200,40,"V = I × R",24,#ffe9a8) + txt(200,215,"terang atau redup?",14,#ffffff)
+lead: Arus listrik mengalir karena ada beda potensial. Hukum Ohm menghubungkan tegangan, arus, dan hambatan pada banyak alat di sekitar kita.
+sec: Arus listrik || Arus listrik adalah aliran muatan. Di dalam kabel logam yang bergerak adalah elektron, dari kutub negatif ke kutub positif. Arah arus menurut perjanjian adalah dari kutub positif ke kutub negatif. || I = Q/t
+sec: Tegangan dan hukum Ohm || Tegangan mendorong muatan untuk mengalir. Pada penghantar logam bersuhu tetap, grafik tegangan terhadap arus berupa garis lurus yang melalui titik nol. || V = I × R
+sec: Hambatan penghantar || Hambatan bergantung pada jenis bahan, panjang, dan luas penampang. Kabel panjang dan tipis memiliki hambatan besar. || R = ρ × L/A
+sec: Pengaruh suhu || Hambatan logam bertambah jika suhunya naik. Itulah sebabnya filamen lampu pijar yang panas memiliki hambatan jauh lebih besar daripada saat dingin. || lampu pijar tidak mengikuti hukum Ohm dengan tepat
+lkpd: Menguji Hukum Ohm || 80 menit || Rangkai satu resistor dengan sumber tegangan yang bisa diatur, amperemeter, dan voltmeter. Ubah tegangan bertahap, catat arusnya, lalu buat grafik tegangan terhadap arus dan tentukan hambatannya. ;; Tabel pengamatan: || Hubungan tegangan dan kuat arus pada satu resistor || Percobaan;Tegangan (V);Kuat arus (A);V/I (Ω) / 1;1,5;…;… / 2;3,0;…;… / 3;4,5;…;… / 4;6,0;…;…
+proj: Kartu Kenali Kabelmu || Kelompok (3–4 orang) || Bagaimana membantu warga memilih kabel yang sesuai agar tidak panas dan tidak menimbulkan kebakaran? || Kartu panduan berisi jenis kabel, luas penampang, batas arus dari sumber tepercaya, dan contoh pemakaiannya. || Kumpulkan contoh kabel dan data batas arusnya. ;; Bandingkan luas penampang dan hambatannya. ;; Susun panduan pemilihan. ;; Mintalah pendapat teknisi listrik. ;; Bagikan kartu kepada warga. || “Kabel yang tepat, rumah selamat.”
+game: Roket Ampere || 🔦 || rocket || Luncurkan roket dengan menghitung kuat arus, tegangan, dan hambatan. || Arus dan muatan ;; Hukum Ohm ;; Hambatan penghantar
+g1: Muatan 20 C mengalir selama 4 s. Kuat arusnya … || 5 A || 80 A || 0,2 A
+g1: Arus 2 A mengalir selama 10 s. Muatannya … || 20 C || 5 C || 0,2 C
+g1: Satuan kuat arus adalah … || ampere || volt || ohm
+g1: Alat ukur kuat arus adalah … || amperemeter || voltmeter || termometer
+g1: Arah arus listrik menurut perjanjian adalah … || dari kutub positif ke negatif || dari kutub negatif ke positif || bolak-balik di dalam baterai
+g2: V = 12 V dan R = 4 Ω. Kuat arusnya … || 3 A || 48 A || 0,33 A
+g2: I = 2 A dan R = 5 Ω. Tegangannya … || 10 V || 2,5 V || 7 V
+g2: V = 9 V dan I = 0,3 A. Hambatannya … || 30 Ω || 2,7 Ω || 3 Ω
+g2: Tegangan dibuat dua kali dan hambatan tetap. Arusnya … || dua kali lipat || setengahnya || tetap
+g2: Hambatan dibuat dua kali dan tegangan tetap. Arusnya … || setengahnya || dua kali lipat || tetap
+g3: Kabel dipotong menjadi setengah panjang semula. Hambatannya … || setengahnya || dua kali || tetap
+g3: Luas penampang kabel dibuat tiga kali. Hambatannya … || sepertiganya || tiga kali || tetap
+g3: Bahan dengan hambatan jenis paling kecil di antara pilihan ini … || tembaga || karet || kaca
+g3: Hambatan filamen lampu pijar saat menyala … || lebih besar daripada saat dingin || lebih kecil daripada saat dingin || sama dengan nol
+g3: Diameter kawat dibuat dua kali. Luas penampangnya menjadi … || empat kali || dua kali || setengahnya
+info: Arus dan Hukum Ohm || ⚡:Arus:I = Q/t ;; 🔋:Tegangan:V = I × R ;; 🧵:Hambatan:R = ρ × L/A ;; 🌡️:Suhu:logam panas, hambatan naik || Tegangan mendorong, hambatan menahan
+flow: Menghitung Arus pada Alat || io:Input: tegangan dan hambatan alat ;; p:Samakan satuan ke volt dan ohm ;; p:Hitung I = V/R ;; d:Apakah arusnya di bawah batas kabel?|Ganti kabel dengan penampang lebih besar ;; p:Hitung muatan bila diperlukan ;; io:Output: kuat arus yang aman
+## 2
+meta: sem=1 | el=1 | emoji=💡 | model=PBL | mode=read | tp=F.1.2
+title: Rangkaian Seri dan Paralel
+desc: Mengevaluasi rangkaian seri dan paralel dengan menghitung hambatan pengganti, arus, dan tegangan pada lampu hias, lampu rumah, dan stopkontak.
+tt: Masalah kontekstual – lampu hias malam Ela-Ela
+mt: Lampu Hias Malam Ela-Ela
+text: Menjelang malam Ela-Ela di Ternate, Kelompok Nurul memasang dua lampu hias, masing-masing berhambatan 6 Ω, pada baterai 12 V.¶Mula-mula kedua lampu disusun berurutan pada satu jalur. Susunan ini disebut rangkaian [[seri]]. Hambatan penggantinya 6 + 6 = 12 Ω, sehingga arusnya 12/12 = 1 A. Tegangan tiap lampu 6 V.¶Ketika satu lampu dilepas, lampu lain ikut padam karena jalurnya terputus.¶Kelompok itu lalu menyusun lampu pada dua cabang. Susunan ini disebut rangkaian [[paralel]]. Tegangan tiap lampu 12 V dan arus tiap lampu 12/6 = 2 A, jadi arus dari baterai 4 A. Hambatan penggantinya 12/4 = [[3 Ω]].¶Lampu pada susunan paralel lebih terang, dan bila satu lampu dilepas, lampu lain tetap menyala. Karena itu lampu dan stopkontak di rumah dirangkai paralel.
+focus: Rangkaian seri = susunan komponen pada satu jalur sehingga arus di setiap komponen sama, Rs = R1 + R2 ;; Rangkaian paralel = susunan komponen pada cabang berbeda sehingga tegangan di setiap cabang sama, 1/Rp = 1/R1 + 1/R2 ;; Hambatan pengganti = satu hambatan yang dapat menggantikan gabungan hambatan tanpa mengubah arus totalnya
+fex: Dua lampu 6 Ω seri menghasilkan 12 Ω ;; Dua lampu 6 Ω paralel menghasilkan 3 Ω ;; Baterai 12 V dengan arus 4 A berarti hambatan penggantinya 3 Ω
+quiz: Arus dari baterai pada susunan seri adalah … || 1 A || 2 A || 4 A || 12 A || 12 V : 12 Ω = 1 A.
+quiz: Arus total pada susunan paralel adalah … || 4 A || 2 A || 1 A || 3 A || 2 A + 2 A = 4 A.
+quiz: Mengapa lampu lain padam saat satu lampu dilepas pada rangkaian seri? || Jalur arusnya terputus. || Tegangan baterai menjadi negatif. || Hambatannya menjadi nol. || Lampu lain kelebihan arus. || Rangkaian seri hanya memiliki satu jalur.
+quiz: Mengapa stopkontak di rumah dirangkai paralel? || Setiap alat mendapat tegangan yang sama dan bekerja sendiri-sendiri. || Agar arus totalnya selalu kecil. || Agar semua alat padam bersama. || Agar tegangan tiap alat berbeda. || Tegangan tiap cabang sama.
+quiz: Lampu pada susunan paralel lebih terang karena … || tegangan dan arus tiap lampunya lebih besar || hambatan tiap lampunya bertambah || kabelnya lebih panjang || baterainya bertambah menjadi 24 V || Tiap lampu mendapat 12 V, bukan 6 V.
+task: Amati lampu dan stopkontak di satu ruangan rumah atau sekolah tanpa membukanya. Gambarkan dugaan rangkaiannya, jelaskan mana yang seri dan mana yang paralel, lalu tulis bukti dari pengamatanmu.
+disc: Lampu lalu lintas, lampu hias, dan lampu rumah memakai susunan yang berbeda. Kapan rangkaian seri justru berguna? Berikan contoh dan alasannya.
+pem: Pada satu untaian lampu hias, semua lampu padam ketika satu lampu putus. Pada untaian lain, lampu lainnya tetap menyala. Apa perbedaan susunannya? || Rumah dengan lampu hias pada malam hari || sky(#1b2558,#3a4a8c) + stars(18,90) + ground(180,#4a3b2a) + house(120,182,.8) + house(290,182,.8) + lantern(200,110,.8) + txt(200,40,"seri atau paralel?",22,#ffe9a8) + txt(200,215,"satu putus, apa yang terjadi?",14,#ffffff)
+lead: Cara menyusun komponen menentukan arus, tegangan, dan apa yang terjadi saat satu komponen rusak.
+sec: Rangkaian seri || Arus di setiap komponen sama besar. Tegangan sumber terbagi sesuai hambatannya: hambatan yang lebih besar mendapat tegangan lebih besar. || Rs = R1 + R2 + …
+sec: Rangkaian paralel || Tegangan setiap cabang sama dengan tegangan sumbernya. Arus terbagi, dan cabang berhambatan kecil mendapat arus lebih besar. || 1/Rp = 1/R1 + 1/R2 + …
+sec: Rangkaian campuran || Sederhanakan bagian demi bagian: ganti kelompok paralel dengan satu hambatan pengganti, lalu jumlahkan dengan hambatan yang seri dengannya. || 4 Ω seri dengan (6 Ω paralel 3 Ω) = 4 + 2 = 6 Ω
+sec: Memasang alat ukur || Amperemeter dipasang seri dengan komponen yang diukur arusnya. Voltmeter dipasang paralel dengan komponen yang diukur tegangannya. || amperemeter seri, voltmeter paralel
+lkpd: Lampu Seri dan Paralel || 80 menit || Rangkai dua lampu yang sama secara seri, lalu secara paralel, pada baterai yang sama. Ukur arus total dan tegangan tiap lampu, amati terangnya, lalu lepaskan satu lampu dan catat akibatnya. ;; Tabel pengamatan: || Perbandingan rangkaian seri dan paralel || Susunan;Arus total (A);Tegangan tiap lampu (V);Terang lampu;Saat satu lampu dilepas / Seri;…;…;…;… / Paralel;…;…;…;…
+proj: Maket Penerangan Rumah || Kelompok (3–4 orang) || Bagaimana merancang penerangan rumah kecil agar setiap lampu dapat dinyalakan sendiri dan rangkaiannya aman? || Maket rumah dengan tiga lampu, sakelar, gambar rangkaian, dan hitungan arus. || Gambar denah dan letak lampu. ;; Buat gambar rangkaian. ;; Hitung arus setiap cabang. ;; Rakit dengan baterai, bukan listrik rumah. ;; Uji dan presentasikan. || “Satu padam, yang lain tetap terang.”
+game: Adu Rangkaian || 💡 || duel || Adu cepat menghitung hambatan pengganti, arus, dan tegangan rangkaian. || Rangkaian seri ;; Rangkaian paralel ;; Rangkaian campuran
+g1: Hambatan 2 Ω dan 3 Ω disusun seri. Penggantinya … || 5 Ω || 1,2 Ω || 6 Ω
+g1: Pada rangkaian seri, besaran yang sama di setiap komponen adalah … || kuat arus || tegangan || daya
+g1: Tiga hambatan 10 Ω disusun seri. Penggantinya … || 30 Ω || 3,3 Ω || 10 Ω
+g1: Hambatan 4 Ω dan 8 Ω seri pada 12 V. Arusnya … || 1 A || 3 A || 1,5 A
+g1: Hambatan 4 Ω dan 8 Ω seri dialiri 1 A. Tegangan pada 8 Ω … || 8 V || 4 V || 12 V
+g2: Hambatan 6 Ω dan 6 Ω disusun paralel. Penggantinya … || 3 Ω || 12 Ω || 6 Ω
+g2: Hambatan 6 Ω dan 3 Ω disusun paralel. Penggantinya … || 2 Ω || 9 Ω || 4,5 Ω
+g2: Pada rangkaian paralel, besaran yang sama di setiap cabang adalah … || tegangan || kuat arus || hambatan
+g2: Cabang 6 Ω dan 3 Ω paralel pada 12 V. Arus pada cabang 3 Ω … || 4 A || 2 A || 6 A
+g2: Empat hambatan 20 Ω disusun paralel. Penggantinya … || 5 Ω || 80 Ω || 10 Ω
+g3: 4 Ω seri dengan gabungan paralel 6 Ω dan 3 Ω. Penggantinya … || 6 Ω || 13 Ω || 2 Ω
+g3: Alat yang dipasang seri untuk mengukur arus adalah … || amperemeter || voltmeter || ohmmeter
+g3: Voltmeter harus dipasang … || paralel dengan komponen || seri dengan komponen || di dalam baterai
+g3: Pada rangkaian paralel, jika satu cabang ditambah, hambatan penggantinya … || makin kecil || makin besar || tetap
+g3: Penggantinya 6 Ω pada baterai 12 V. Arus totalnya … || 2 A || 6 A || 72 A
+info: Seri dan Paralel || ➖:Seri:arus sama, tegangan terbagi ;; 🔀:Paralel:tegangan sama, arus terbagi ;; 🧮:Pengganti:sederhanakan bertahap ;; 📟:Alat ukur:A seri, V paralel || Susunan menentukan arus dan tegangan
+flow: Menyederhanakan Rangkaian || io:Input: gambar rangkaian ;; p:Cari kelompok yang jelas seri atau paralel ;; p:Ganti dengan hambatan penggantinya ;; d:Apakah tinggal satu hambatan?|Ulangi untuk kelompok berikutnya ;; p:Hitung arus total I = V/R ;; io:Output: arus dan tegangan tiap komponen
+## 3
+meta: sem=1 | el=1 | emoji=🔋 | model=PBL | mode=read | tp=F.1.3
+title: Hukum Kirchhoff
+desc: Menerapkan hukum I dan hukum II Kirchhoff untuk mengevaluasi arus bercabang, rangkaian satu loop, dan hambatan dalam baterai.
+tt: Masalah kontekstual – aki perahu dan lampu yang redup
+mt: Aki Perahu dan Lampu yang Redup
+text: Perahu Pak Idris memakai aki 12 V untuk menyalakan lampu dan pompa. Saat pompa dinyalakan, lampunya sedikit meredup.¶Arus dari aki terbagi di titik cabang. Jika arus dari aki 5 A dan arus ke pompa 4 A, arus ke lampu 5 − 4 = [[1 A]]. Jumlah arus yang masuk sama dengan jumlah arus yang keluar. Inilah hukum I Kirchhoff.¶Aki juga memiliki [[hambatan dalam]], misalnya 0,2 Ω. Ketika arusnya 5 A, tegangan yang hilang di dalam aki 5 × 0,2 = 1 V.¶Tegangan yang tersisa untuk alat hanya 12 − 1 = 11 V. Tegangan ini disebut [[tegangan jepit]]. Ketika pompa mati, arusnya kecil sehingga tegangan jepitnya hampir 12 V.¶Hukum II Kirchhoff menyatakan bahwa pada satu loop tertutup, jumlah gaya gerak listrik sama dengan jumlah penurunan tegangan: ε = I × R + I × r.
+focus: Hukum I Kirchhoff = jumlah arus yang masuk ke titik cabang sama dengan jumlah arus yang keluar ;; Hukum II Kirchhoff = jumlah gaya gerak listrik pada satu loop tertutup sama dengan jumlah penurunan tegangannya ;; Tegangan jepit = tegangan antara kedua kutub sumber saat mengalirkan arus, V = ε − I × r
+fex: Arus masuk 5 A, keluar 4 A dan 1 A ;; 12 V = 5 A × 2,2 Ω + 5 A × 0,2 Ω ;; Aki 12 V dengan r = 0,2 Ω dan arus 5 A memiliki tegangan jepit 11 V
+quiz: Arus yang menuju lampu adalah … || 1 A || 9 A || 4 A || 5 A || 5 − 4 = 1 A.
+quiz: Tegangan yang hilang di dalam aki saat arusnya 5 A adalah … || 1 V || 11 V || 25 V || 0,2 V || 5 × 0,2 = 1 V.
+quiz: Mengapa lampu meredup saat pompa dinyalakan? || Arus aki membesar sehingga tegangan jepitnya turun. || Hambatan lampunya menjadi nol. || Aki berhenti mengalirkan arus. || Pompa mengambil muatan dari lampu. || V = ε − I × r.
+quiz: Hukum I Kirchhoff merupakan akibat dari kekekalan … || muatan || massa || momentum || volume || Muatan tidak menumpuk di titik cabang.
+quiz: Tegangan jepit aki saat arusnya 10 A adalah … || 10 V || 12 V || 2 V || 11 V || 12 − 10 × 0,2 = 10 V.
+task: Amati lampu sepeda motor atau mobil saat mesin dinyalakan dengan starter. Catat perubahan terangnya, lalu jelaskan dengan konsep hambatan dalam aki dan tegangan jepit.
+disc: Mengapa baterai lama terukur hampir 1,5 V saat tidak dipakai, tetapi tidak kuat menyalakan lampu? Kaitkan dengan hambatan dalam.
+pem: Lampu perahu meredup tepat ketika pompa air dinyalakan, lalu terang lagi ketika pompa dimatikan. Padahal akinya sama. Apa yang terjadi di dalam aki? || Perahu dengan lampu pada malam hari || sky(#13204d,#30457f) + moon(320,50,18) + sea(155,#1f5590,#0c335f) + boat(200,168,1) + person(170,158,.6,#2fa36b) + lantern(250,110,.6) + txt(150,40,"ε = I × R + I × r",20,#ffe9a8) + txt(200,215,"mengapa lampu meredup?",14,#ffffff)
+lead: Hukum Ohm belum cukup untuk rangkaian yang bercabang dan memiliki beberapa baterai. Hukum Kirchhoff melengkapinya.
+sec: Hukum I: titik cabang || Muatan tidak menumpuk di titik cabang. Karena itu jumlah arus masuk selalu sama dengan jumlah arus keluar. || ΣI masuk = ΣI keluar
+sec: Hukum II: loop tertutup || Telusuri satu loop dari satu titik dan kembali ke titik itu. Jumlah kenaikan tegangan oleh baterai sama dengan jumlah penurunan tegangan pada hambatan. || Σε = Σ(I × R)
+sec: Hambatan dalam || Baterai dan aki memiliki hambatan dalam. Makin besar arusnya, makin besar tegangan yang hilang di dalam sumber. || V = ε − I × r
+sec: Dua baterai dalam satu loop || Baterai yang searah saling menambah, baterai yang berlawanan saling mengurangi. || 12 V dan 6 V berlawanan: 12 − 6 = 6 V
+lkpd: Arus di Titik Cabang || 80 menit || Buat rangkaian dengan satu baterai dan dua cabang berhambatan berbeda. Ukur arus sebelum titik cabang dan arus tiap cabang, lalu bandingkan jumlahnya. Ulangi dengan mengganti salah satu hambatan. ;; Tabel pengamatan: || Arus masuk dan arus keluar pada titik cabang || Percobaan;Arus masuk (A);Arus cabang 1 (A);Arus cabang 2 (A);Jumlah cabang (A) / 1;…;…;…;… / 2;…;…;…;… / 3;…;…;…;…
+proj: Panduan Merawat Aki Perahu || Kelompok (3–4 orang) || Bagaimana membantu nelayan mengatur pemakaian alat agar aki perahu tahan lama? || Lembar panduan berisi daftar alat, arusnya, perkiraan lama pemakaian, dan tanda aki melemah. || Wawancarai nelayan atau teknisi aki. ;; Catat arus setiap alat. ;; Hitung arus total dan lama pemakaian. ;; Susun saran penghematan. ;; Serahkan panduan. || “Hitung arusnya, hemat akinya.”
+game: Penelusur Loop || 🔋 || rocket || Luncurkan roket dengan menghitung arus cabang, tegangan jepit, dan arus dalam satu loop. || Titik cabang ;; Satu loop ;; Hambatan dalam
+g1: Arus masuk 6 A. Satu cabang 2 A, cabang lain … || 4 A || 8 A || 3 A
+g1: Arus 3 A dan 5 A masuk ke satu titik. Arus yang keluar … || 8 A || 2 A || 15 A
+g1: Hukum I Kirchhoff berlaku pada … || titik cabang || kutub baterai saja || hambatan saja
+g1: Arus masuk 10 A keluar ke tiga cabang: 2 A, 3 A, dan … || 5 A || 6 A || 10 A
+g1: Hukum I Kirchhoff didasarkan pada kekekalan … || muatan || massa || momentum
+g2: Loop dengan baterai 12 V dan hambatan 2 Ω serta 4 Ω seri. Arusnya … || 2 A || 6 A || 3 A
+g2: Baterai 9 V dan 3 V searah dengan hambatan total 6 Ω. Arusnya … || 2 A || 1 A || 1,5 A
+g2: Baterai 9 V dan 3 V berlawanan dengan hambatan total 6 Ω. Arusnya … || 1 A || 2 A || 1,5 A
+g2: Hukum II Kirchhoff didasarkan pada kekekalan … || energi || muatan || massa
+g2: Arus 2 A pada hambatan 5 Ω. Penurunan tegangannya … || 10 V || 2,5 V || 7 V
+g3: ε = 6 V, r = 1 Ω, R = 5 Ω. Arusnya … || 1 A || 1,2 A || 6 A
+g3: ε = 6 V, r = 1 Ω, I = 1 A. Tegangan jepitnya … || 5 V || 6 V || 7 V
+g3: Makin besar arus dari baterai, tegangan jepitnya … || makin kecil || makin besar || tetap
+g3: Baterai tua biasanya memiliki hambatan dalam yang … || lebih besar || lebih kecil || sama dengan nol
+g3: ε = 12 V dan arus 4 A menghasilkan tegangan jepit 10 V. Hambatan dalamnya … || 0,5 Ω || 2 Ω || 3 Ω
+info: Hukum Kirchhoff || 🔀:Hukum I:arus masuk = arus keluar ;; 🔁:Hukum II:Σε = Σ(I × R) ;; 🔋:Hambatan dalam:V = ε − I × r ;; ➕:Dua baterai:searah menambah || Muatan kekal, energi kekal
+flow: Menganalisis Satu Loop || io:Input: gambar rangkaian dan nilai komponennya ;; p:Tentukan arah arus dan arah loop ;; p:Tulis persamaan Σε = Σ(I × R) ;; d:Apakah arusnya bernilai positif?|Arah arus sebenarnya berlawanan dengan dugaan ;; p:Hitung tegangan setiap komponen ;; io:Output: arus dan tegangan yang diperiksa ulang
+## 4
+meta: sem=1 | el=1 | emoji=🏠 | model=PjBL | mode=project | tp=F.1.4,F.1.2
+title: Energi Listrik dan Keselamatan di Rumah
+desc: Mengevaluasi pemakaian energi listrik, menghitung daya dan biaya, serta menerapkan keselamatan listrik di rumah dan sekolah.
+tt: Proyek – audit listrik rumah
+mt: Audit Listrik Rumah Safira
+text: Safira mengaudit pemakaian listrik di rumahnya di Kelurahan Sangaji. Ia mencatat daya setiap alat, misalnya penanak nasi 400 W yang dipakai 2 jam sehari.¶Energi yang dipakai dihitung dengan W = P × t. Penanak nasi memakai 0,4 kW × 2 jam = [[0,8 kWh]] sehari, atau 24 kWh dalam 30 hari.¶Dengan contoh tarif Rp1.500 per kWh, biayanya 24 × 1.500 = Rp36.000 sebulan.¶Daya juga menentukan arus. Pada tegangan 220 V, setrika 440 W menarik arus I = P/V = 440/220 = [[2 A]].¶Jika terlalu banyak alat dipasang pada satu stopkontak, arus totalnya besar dan kabel menjadi panas. Pemutus arus atau [[MCB]] memutus rangkaian sebelum kabel terbakar. Safira lalu menyusun saran: matikan alat yang tidak dipakai dan jangan menumpuk colokan.
+focus: Daya listrik = energi listrik yang dipakai setiap detik, P = V × I = I² × R ;; Energi listrik = hasil kali daya dan lama pemakaian, W = P × t, biasa dinyatakan dalam kWh ;; Pengaman listrik = alat seperti MCB dan sekring yang memutus arus saat arusnya melebihi batas aman
+fex: Setrika 220 V dengan arus 2 A memiliki daya 440 W ;; Alat 400 W dipakai 2 jam memakai 0,8 kWh ;; MCB 6 A memutus arus ketika beban rumah melebihi batasnya
+quiz: Energi yang dipakai penanak nasi dalam 30 hari adalah … || 24 kWh || 0,8 kWh || 12 kWh || 240 kWh || 0,8 × 30 = 24 kWh.
+quiz: Biaya penanak nasi sebulan dengan tarif contoh Rp1.500 per kWh adalah … || Rp36.000 || Rp1.200 || Rp24.000 || Rp45.000 || 24 × 1.500 = 36.000.
+quiz: Arus pada setrika 440 W di tegangan 220 V adalah … || 2 A || 0,5 A || 220 A || 4 A || 440/220 = 2 A.
+quiz: Mengapa menumpuk colokan berbahaya? || Arus total besar sehingga kabel menjadi panas. || Tegangan rumah turun menjadi nol. || Hambatan kabel hilang. || Alat listrik menjadi lebih hemat. || Kalor yang timbul sebanding dengan I².
+quiz: Fungsi MCB adalah … || memutus arus saat melebihi batas aman || menaikkan tegangan || menyimpan energi listrik || mengubah arus searah menjadi bolak-balik || MCB melindungi kabel dari arus berlebih.
+task: Audit lima alat listrik di rumahmu. Catat daya dari labelnya dan lama pemakaiannya, hitung energi serta biayanya dalam 30 hari dengan tarif yang tertulis pada struk atau aplikasi resmi, lalu usulkan dua cara menghemat.
+disc: Manakah yang lebih hemat untuk rumahmu: mengganti lampu, mengurangi pemakaian penyejuk ruangan, atau mencabut pengisi daya? Dukung pendapatmu dengan angka.
+pem: Kabel sambungan yang dipakai untuk setrika, penanak nasi, dan pemanas air sekaligus terasa panas. Mengapa, dan apa yang harus dilakukan? || Rumah dengan alat listrik di dalamnya || sky(#eaf6ff,#ffffff) + ground(180,#d9e4c8) + house(200,184,1.2) + person(90,184,.75,#2563c9) + person(320,184,.75,#e0425a) + txt(200,36,"W = P × t",24,#14306e) + txt(200,215,"hemat dan aman",14,#c2410c)
+lead: Setiap alat listrik memiliki daya. Dari daya kita dapat menghitung energi, biaya, dan arus yang harus ditanggung kabel.
+sec: Daya listrik || Daya menunjukkan cepatnya energi dipakai. Alat berdaya besar menarik arus lebih besar pada tegangan yang sama. || P = V × I = I² × R = V²/R
+sec: Energi dan biaya || Energi listrik di rumah dihitung dalam kilowatt-jam. Satu kWh sama dengan 3,6 juta joule. || W = P × t; biaya = kWh × tarif
+sec: Bahaya listrik || Sengatan terjadi jika arus melewati tubuh. Kulit yang basah memiliki hambatan lebih kecil sehingga arusnya lebih besar. Hubung singkat menghasilkan arus sangat besar dan dapat menimbulkan kebakaran. || tangan kering, sandal karet
+sec: Pengaman || MCB dan sekring memutus arus berlebih. Kabel arde mengalirkan arus bocor ke tanah. Pemutus arus bocor memutus rangkaian jika ada arus yang lewat tubuh. || MCB, sekring, arde
+lkpd: Audit Energi Kelas || 80 menit || Data alat listrik di ruang kelas atau kantor guru dengan izin. Baca daya pada labelnya, catat lama pemakaian, lalu hitung energi dan biayanya. Jangan membuka alat atau stopkontak. ;; Tabel pengamatan: || Energi listrik alat di sekolah || Alat;Daya (W);Lama pakai per hari (jam);Energi per hari (kWh);Energi 30 hari (kWh) / Lampu;…;…;…;… / Kipas angin;…;…;…;… / Proyektor;…;…;…;… / Pengeras suara;…;…;…;…
+proj: Audit Listrik dan Rencana Hemat || Kelompok (4–5 orang) || Bagaimana mengurangi pemakaian listrik sekolah tanpa mengganggu pembelajaran dan tetap aman? || Laporan audit, grafik pemakaian, daftar risiko, dan rencana hemat untuk satu bulan. || Bagi ruang yang diaudit. ;; Kumpulkan data daya dan lama pakai. ;; Hitung energi serta biayanya. ;; Temukan risiko keselamatan. ;; Susun rencana dan sampaikan kepada sekolah. || “Hemat dayanya, jaga keselamatannya.”
+game: Penjaga Meteran || 🏠 || duel || Adu cepat menghitung daya, energi, biaya, dan arus alat rumah. || Daya ;; Energi dan biaya ;; Keselamatan listrik
+g1: V = 220 V dan I = 3 A. Dayanya … || 660 W || 73 W || 223 W
+g1: Alat 110 W pada 220 V menarik arus … || 0,5 A || 2 A || 110 A
+g1: Arus 2 A pada hambatan 10 Ω. Dayanya … || 40 W || 20 W || 5 W
+g1: Satuan daya listrik adalah … || watt || joule || volt
+g1: Lampu 10 W dan setrika 400 W pada tegangan sama. Arus lebih besar pada … || setrika || lampu || keduanya sama
+g2: Alat 500 W dipakai 4 jam. Energinya … || 2 kWh || 125 kWh || 2.000 kWh
+g2: Energi 20 kWh dengan tarif Rp1.500. Biayanya … || Rp30.000 || Rp3.000 || Rp15.000
+g2: Lampu 20 W menyala 10 jam. Energinya … || 0,2 kWh || 2 kWh || 200 kWh
+g2: 1 kWh sama dengan … || 3,6 juta J || 1.000 J || 60.000 J
+g2: Alat 1 kW memakai 3 kWh. Lama pemakaiannya … || 3 jam || 1 jam || 30 menit
+g3: Alat yang memutus arus berlebih adalah … || MCB || voltmeter || trafo
+g3: Tangan basah berbahaya karena hambatan kulitnya … || lebih kecil || lebih besar || tidak berubah
+g3: Kabel arde berfungsi … || mengalirkan arus bocor ke tanah || menaikkan daya || menyimpan muatan
+g3: Batas MCB 6 A pada 220 V kira-kira daya … || 1.320 W || 220 W || 6.000 W
+g3: Hubung singkat menyebabkan arus … || sangat besar || nol || sangat kecil
+info: Energi Listrik || ⚙️:Daya:P = V × I ;; 🔌:Energi:W = P × t ;; 💰:Biaya:kWh × tarif ;; 🛡️:Pengaman:MCB, sekring, arde || Hitung, hemat, dan selamat
+flow: Audit Pemakaian Listrik || io:Input: daya alat dan lama pakainya ;; p:Ubah daya ke kilowatt ;; p:Hitung energi W = P × t ;; d:Apakah arus totalnya di bawah batas MCB?|Pindahkan atau kurangi alat yang menyala bersama ;; p:Hitung biaya dan peluang hemat ;; io:Output: rencana hemat dan aman
+## 5
+meta: sem=1 | el=2 | emoji=⚡ | model=PBL | mode=read | tp=F.2.1
+title: Listrik Statis dan Medan Listrik
+desc: Menganalisis gaya Coulomb, medan listrik, potensial, dan kapasitor untuk menjelaskan petir, penangkal petir, dan pengendap debu.
+tt: Fenomena alam – petir di puncak Gamalama
+mt: Petir di Puncak Gamalama
+text: Saat musim hujan, kilat sering terlihat di sekitar puncak Gamalama. Di dalam awan, butiran es dan air saling bergesekan sehingga muatan listrik terpisah.¶Muatan sejenis tolak-menolak dan muatan berlainan jenis tarik-menarik. Besar gayanya mengikuti hukum [[Coulomb]], F = k × q1 × q2/r². Jika jaraknya dua kali lebih jauh, gayanya tinggal [[seperempat]].¶Daerah di sekitar muatan yang memengaruhi muatan lain disebut medan listrik, E = F/q.¶Ketika medan listrik antara awan dan tanah sangat besar, udara berubah menjadi penghantar. Muatan mengalir sangat cepat dan terlihat sebagai petir.¶Penangkal petir berupa batang logam runcing yang dihubungkan ke tanah dengan kabel besar. Muatan dialirkan ke tanah sehingga gedung lebih aman. Saat ada petir, berlindunglah di dalam bangunan atau mobil, bukan di bawah [[pohon]].
+focus: Hukum Coulomb = gaya antara dua muatan sebanding dengan hasil kali muatannya dan berbanding terbalik dengan kuadrat jaraknya, F = k × q1 × q2/r² ;; Medan listrik = daerah di sekitar muatan yang memberi gaya pada muatan lain, E = F/q ;; Kapasitor = komponen yang menyimpan muatan listrik pada dua keping, C = Q/V
+fex: Jarak dua muatan menjadi dua kali, gayanya menjadi seperempat ;; Muatan 2 μC yang mendapat gaya 0,01 N berada pada medan 5.000 N/C ;; Kapasitor 100 μF pada 12 V menyimpan muatan 1.200 μC
+quiz: Jika jarak dua muatan menjadi tiga kali, gaya Coulomb menjadi … || sepersembilan || sepertiga || tiga kali || sembilan kali || F berbanding terbalik dengan r².
+quiz: Petir terjadi karena … || muatan mengalir cepat melalui udara yang menjadi penghantar || awan bertabrakan dengan gunung || udara membeku || cahaya Matahari memantul di awan || Medan listriknya sangat besar.
+quiz: Dua muatan positif yang didekatkan akan … || tolak-menolak || tarik-menarik || saling menetralkan || tidak berinteraksi || Muatan sejenis tolak-menolak.
+quiz: Mengapa berlindung di bawah pohon saat petir berbahaya? || Pohon tinggi mudah menjadi jalur petir ke tanah. || Pohon memiliki muatan negatif tetap. || Daun menghasilkan petir. || Pohon menyerap semua cahaya. || Jalur petir dapat melompat ke tubuh.
+quiz: Fungsi kabel besar pada penangkal petir adalah … || mengalirkan muatan ke tanah || menyimpan muatan di atap || menaikkan tegangan awan || menghasilkan listrik rumah || Hambatannya kecil.
+task: Kumpulkan data kejadian petir atau hujan lebat dari sumber resmi seperti BMKG untuk daerahmu. Tulis tiga aturan keselamatan saat ada petir di laut, di lapangan, dan di rumah, lalu jelaskan alasan fisikanya.
+disc: Mengapa penumpang di dalam mobil tertutup relatif aman saat petir menyambar mobil? Jelaskan dengan sifat muatan pada penghantar.
+pem: Penggaris plastik yang digosokkan ke rambut dapat menarik potongan kertas kecil. Petir juga berasal dari muatan yang terpisah. Apa persamaan dan perbedaannya? || Petir di atas gunung || sky(#2b3355,#59638f) + cloud(140,60,1.2) + cloud(280,55,1.1) + mount(200,190,320,110,#3d5a48,#5a6b6b) + ground(188,#3b4a3a) + txt(200,120,"⚡",40,#ffd166) + txt(200,30,"F = k × q1 × q2/r²",18,#ffe9a8) + txt(200,215,"muatan yang terpisah",14,#ffffff)
+lead: Listrik statis tampak pada hal kecil seperti rambut yang berdiri dan hal besar seperti petir. Keduanya mengikuti hukum yang sama.
+sec: Muatan dan hukum Coulomb || Muatan listrik ada dua jenis. Gaya antarmuatan membesar jika muatannya besar dan mengecil cepat jika jaraknya jauh. || k = 9 × 10⁹ N m²/C²
+sec: Medan listrik || Medan listrik digambarkan dengan garis yang keluar dari muatan positif dan masuk ke muatan negatif. Garis yang rapat menunjukkan medan yang kuat. || E = F/q = k × Q/r²
+sec: Potensial dan beda potensial || Beda potensial menunjukkan usaha untuk memindahkan muatan. Di antara dua keping sejajar medannya hampir seragam. || V = E × d
+sec: Kapasitor || Kapasitor menyimpan muatan dan energi, lalu melepaskannya dengan cepat, misalnya pada lampu kilat kamera. || C = Q/V, W = ½ × C × V²
+lkpd: Muatan dari Gosokan || 80 menit || Gosok balon, penggaris plastik, dan batang kaca dengan bahan yang berbeda. Dekatkan ke potongan kertas atau ke balon lain, amati tarikan atau tolakannya, lalu simpulkan jenis muatannya. ;; Tabel pengamatan: || Interaksi benda bermuatan || Benda yang digosok;Bahan penggosok;Jumlah gosokan;Kertas yang tertarik;Dugaan muatan / Balon;kain wol;20;…;… / Penggaris;rambut;20;…;… / Penggaris;rambut;40;…;… / Batang kaca;kain sutra;20;…;…
+proj: Pojok Siaga Petir || Kelompok (3–4 orang) || Bagaimana mengajak warga sekolah melindungi diri dari petir dengan informasi yang benar? || Poster dan peragaan singkat berisi penyebab petir, tempat aman, dan mitos yang keliru. || Kumpulkan informasi dari BMKG. ;; Pilih mitos yang ingin diluruskan. ;; Rancang poster dan peragaan. ;; Uji kejelasannya kepada adik kelas. ;; Tampilkan di sekolah. || “Dengar guntur, segera masuk.”
+game: Duel Muatan || ⚡ || duel || Adu cepat menghitung gaya Coulomb, medan listrik, dan muatan kapasitor. || Muatan dan gaya ;; Medan dan potensial ;; Kapasitor dan petir
+g1: Muatan sejenis akan … || tolak-menolak || tarik-menarik || menghilang
+g1: Jarak dua muatan dibuat dua kali. Gayanya menjadi … || seperempat || setengah || dua kali
+g1: Salah satu muatan dibuat tiga kali. Gayanya menjadi … || tiga kali || sembilan kali || sepertiga
+g1: Partikel bermuatan negatif di atom adalah … || elektron || proton || neutron
+g1: Jarak dibuat setengah semula. Gayanya menjadi … || empat kali || dua kali || seperempat
+g2: Gaya 0,02 N pada muatan 4 μC. Medan listriknya … || 5.000 N/C || 8.000 N/C || 200 N/C
+g2: Garis medan listrik keluar dari muatan … || positif || negatif || netral
+g2: Medan 2.000 V/m di antara dua keping berjarak 0,01 m. Beda potensialnya … || 20 V || 200 V || 2.000 V
+g2: Garis medan yang rapat menunjukkan medan yang … || kuat || lemah || nol
+g2: Satuan kuat medan listrik adalah … || N/C || N m || C/s
+g3: Kapasitor 50 μF pada 10 V menyimpan muatan … || 500 μC || 5 μC || 60 μC
+g3: Tegangan kapasitor dibuat dua kali. Energinya menjadi … || empat kali || dua kali || setengah
+g3: Alat yang mengalirkan muatan petir ke tanah adalah … || penangkal petir || kapasitor || amperemeter
+g3: Tempat paling aman saat petir di antara pilihan ini adalah … || di dalam bangunan || di bawah pohon || di lapangan terbuka
+g3: Kapasitor banyak dipakai pada … || lampu kilat kamera || setrika biasa || lampu minyak
+info: Listrik Statis || ➕:Gaya Coulomb:F = k × q1 × q2/r² ;; 🧲:Medan listrik:E = F/q ;; 🔋:Kapasitor:C = Q/V ;; ⛈️:Petir:muatan mengalir ke tanah || Sejenis menolak, berlainan menarik
+flow: Bertindak Saat Ada Petir || io:Input: terlihat kilat atau terdengar guntur ;; p:Hentikan kegiatan di laut atau lapangan ;; p:Masuk ke bangunan atau mobil tertutup ;; d:Apakah guntur sudah berhenti 30 menit?|Tetap berada di dalam bangunan ;; p:Periksa keadaan sekitar ;; io:Output: kembali beraktivitas dengan aman
+## 6
+meta: sem=1 | el=2 | emoji=🧲 | model=DL | mode=read | tp=F.2.2
+title: Medan Magnet dan Gaya Lorentz
+desc: Menganalisis medan magnet di sekitar arus listrik dan gaya Lorentz untuk menjelaskan kompas, bel listrik, motor listrik, dan pengeras suara.
+tt: Penemuan – jarum kompas yang menyimpang
+mt: Jarum Kompas yang Menyimpang
+text: Awi meletakkan kompas kecil di dekat kabel yang terhubung ke baterai. Ketika sakelar ditutup, jarum kompas menyimpang. Ketika sakelar dibuka, jarum kembali menunjuk arah utara.¶Percobaan ini menunjukkan bahwa arus listrik menghasilkan [[medan magnet]] di sekitarnya. Arahnya ditentukan dengan kaidah tangan kanan: ibu jari menunjukkan arah arus dan lipatan jari menunjukkan arah medan.¶Jika kabel digulung menjadi kumparan dan diberi inti besi, medannya menjadi kuat. Alat ini disebut [[elektromagnet]], dan dipakai pada bel listrik serta derek pengangkat besi.¶Kawat berarus yang berada di dalam medan magnet mendapat gaya. Gaya ini disebut gaya Lorentz, F = B × I × L jika kawat tegak lurus medan.¶Kawat sepanjang 0,5 m dengan arus 4 A di medan 0,2 T mendapat gaya 0,2 × 4 × 0,5 = [[0,4 N]]. Gaya inilah yang memutar motor pada kipas angin.
+focus: Medan magnet = daerah di sekitar magnet atau arus listrik yang memengaruhi benda magnetik dan muatan bergerak ;; Gaya Lorentz = gaya pada kawat berarus di dalam medan magnet, F = B × I × L × sin θ ;; Elektromagnet = magnet yang dihasilkan kumparan berarus dengan inti besi dan hilang saat arusnya diputus
+fex: Jarum kompas menyimpang di dekat kabel berarus ;; Kawat 0,5 m berarus 4 A di medan 0,2 T mendapat gaya 0,4 N ;; Derek di tempat besi bekas mengangkat besi lalu melepaskannya saat arus diputus
+quiz: Jarum kompas menyimpang karena … || arus menghasilkan medan magnet || baterai memanaskan udara || kabel menarik jarum dengan gaya gravitasi || kompasnya rusak || Percobaan ini pertama kali diamati Oersted.
+quiz: Gaya pada kawat 0,5 m berarus 4 A di medan 0,2 T yang tegak lurus adalah … || 0,4 N || 4 N || 1,6 N || 0,1 N || 0,2 × 4 × 0,5 = 0,4 N.
+quiz: Jika arus pada kawat dibuat dua kali, gaya Lorentznya … || menjadi dua kali || menjadi setengah || tetap || menjadi empat kali || F sebanding dengan I.
+quiz: Kelebihan elektromagnet dibandingkan magnet tetap adalah … || kemagnetannya dapat dinyalakan dan dimatikan || tidak memerlukan arus || selalu lebih kecil || tidak dapat menarik besi || Medannya hilang saat arus diputus.
+quiz: Alat yang memanfaatkan gaya Lorentz untuk berputar adalah … || motor listrik || setrika || lampu pijar || baterai || Gaya pada kumparan memutar poros.
+task: Daftarlah lima alat di rumah yang memiliki motor listrik atau elektromagnet. Pilih satu, gambarkan bagian utamanya dari sumber tepercaya, lalu jelaskan di mana gaya Lorentz bekerja.
+disc: Kereta maglev melayang karena gaya magnet. Apa keuntungan dan tantangan membangun kendaraan seperti itu di daerah kepulauan?
+pem: Jarum kompas selalu menunjuk utara, tetapi menyimpang ketika didekatkan ke kabel yang sedang dialiri arus. Apa yang dihasilkan arus itu? || Dua murid mengamati kompas di atas meja || sky(#eef4ff,#ffffff) + ground(180,#d8c7a8) + person(100,182,.8,#2563c9) + person(310,182,.8,#e0425a) + txt(205,130,"🧭",44) + txt(200,40,"arus → medan magnet",20,#14306e) + txt(200,215,"mengapa jarumnya bergerak?",14,#c2410c)
+lead: Listrik dan magnet ternyata berkaitan. Arus menghasilkan medan magnet, dan medan magnet memberi gaya pada arus.
+sec: Medan magnet di sekitar arus || Medan di sekitar kawat lurus berbentuk lingkaran. Medannya makin kuat jika arus makin besar dan makin lemah jika jaraknya makin jauh. || B sebanding dengan I/r
+sec: Kumparan dan elektromagnet || Medan kumparan bertambah kuat jika jumlah lilitan bertambah, arus diperbesar, atau inti besi dipasang. || lilitan, arus, inti besi
+sec: Gaya Lorentz || Gaya terbesar terjadi jika kawat tegak lurus medan. Jika kawat sejajar medan, gayanya nol. || F = B × I × L × sin θ
+sec: Muatan yang bergerak || Muatan yang bergerak tegak lurus medan magnet mendapat gaya dan bergerak melingkar. Medan magnet Bumi membelokkan partikel dari Matahari. || F = B × q × v
+lkpd: Kekuatan Elektromagnet || 80 menit || Lilitkan kabel berisolasi pada paku besar dan hubungkan ke baterai sebentar saja. Hitung klip kertas yang terangkat untuk jumlah lilitan yang berbeda, lalu buat grafiknya. Lepaskan baterai jika kabel terasa hangat. ;; Tabel pengamatan: || Jumlah lilitan dan klip yang terangkat || Jumlah lilitan;Klip percobaan 1;Klip percobaan 2;Klip percobaan 3;Rata-rata / 20;…;…;…;… / 40;…;…;…;… / 60;…;…;…;… / 80;…;…;…;…
+proj: Motor Listrik Sederhana || Kelompok (3–4 orang) || Bagaimana membuat motor sederhana dari baterai, magnet, dan kawat yang dapat berputar lama? || Motor sederhana, gambar arah gaya, dan catatan perbaikan. || Pelajari arah gaya Lorentz. ;; Buat kumparan dan penyangga. ;; Uji putarannya. ;; Ubah satu bagian dan bandingkan hasilnya. ;; Presentasikan. || “Arus mengalir, poros berputar.”
+game: Penjelajah Kutub || 🧲 || rocket || Luncurkan roket dengan menjawab soal medan magnet dan gaya Lorentz. || Medan magnet ;; Gaya Lorentz ;; Penerapan
+g1: Kutub magnet yang sejenis akan … || tolak-menolak || tarik-menarik || saling menghilangkan
+g1: Arus listrik menghasilkan medan … || magnet || gravitasi || cahaya
+g1: Pada kaidah tangan kanan untuk kawat lurus, ibu jari menunjukkan arah … || arus || medan || gaya
+g1: Medan kumparan bertambah kuat jika … || lilitannya ditambah || lilitannya dikurangi || arusnya diputus
+g1: Satuan kuat medan magnet adalah … || tesla || volt || newton
+g2: B = 0,5 T, I = 2 A, L = 1 m, tegak lurus. Gayanya … || 1 N || 4 N || 0,25 N
+g2: B = 0,1 T, I = 5 A, L = 0,4 m, tegak lurus. Gayanya … || 0,2 N || 2 N || 0,5 N
+g2: Kawat sejajar dengan medan magnet. Gaya Lorentznya … || nol || paling besar || dua kali
+g2: Medan dibuat tiga kali. Gaya Lorentznya … || tiga kali || sepertiga || tetap
+g2: F = 0,6 N, I = 3 A, L = 1 m. Medannya … || 0,2 T || 1,8 T || 5 T
+g3: Kipas angin berputar karena … || motor listrik || kapasitor || sekring
+g3: Pengeras suara mengubah … || sinyal listrik menjadi bunyi || bunyi menjadi cahaya || panas menjadi arus
+g3: Derek besi bekas melepaskan muatan saat … || arusnya diputus || arusnya diperbesar || inti besinya ditambah
+g3: Medan magnet Bumi membantu … || kompas menunjuk utara || lampu menyala || air mendidih
+g3: Muatan yang bergerak tegak lurus medan magnet seragam akan … || bergerak melingkar || berhenti || bergerak lurus dipercepat
+info: Medan Magnet || 🧭:Oersted:arus menghasilkan medan ;; 🔩:Elektromagnet:lilitan dan inti besi ;; 💪:Gaya Lorentz:F = B × I × L ;; 🌀:Motor:gaya menjadi putaran || Arus dan magnet saling memengaruhi
+flow: Menentukan Gaya Lorentz || io:Input: medan, arus, dan panjang kawat ;; p:Gambar arah arus dan arah medan ;; p:Tentukan sudut antara keduanya ;; d:Apakah kawat sejajar medan?|Lanjutkan menghitung F = B × I × L × sin θ ;; p:Jika sejajar, gayanya nol ;; io:Output: besar dan arah gaya
