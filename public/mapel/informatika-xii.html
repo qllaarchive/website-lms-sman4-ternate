@@ -1119,7 +1119,7 @@ const IC = {
  set:'<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/>'
 };
 const svg = k=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${IC[k]}</svg>`;
-const NAV = [["home","Beranda"],["courses","Unit Belajar"],["path","Alur Belajar"],["game","Gim Edukasi",1],["ebook","E-Book",1],["assign","Tugas Proyek"],["quiz","Asesmen"],["forum","Forum Diskusi"],["grades","Nilai Saya"],["res","Sumber Belajar"],["bot","Sahabat Informatika"],["set","Pengaturan"]];
+const NAV = [["home","Beranda"],["courses","Unit Belajar"],["path","Alur Belajar"],["lab","Lab Maya",1],["game","Gim Edukasi",1],["ebook","E-Book",1],["assign","Tugas Proyek"],["quiz","Asesmen"],["forum","Forum Diskusi"],["grades","Nilai Saya"],["res","Sumber Belajar"],["bot","Sahabat Informatika"],["set","Pengaturan"]];
 function navActive(){const m={unit:"courses",tka:"quiz",exam:"quiz"};return m[R.v]||R.v}
 function renderNav(){
   $("#nav").innerHTML=NAV.map(([k,l,n])=>`<button type="button" data-act="go" data-v="${k}" class="${navActive()===k?"on":""}">${svg(k)}<span>${l}</span>${n?'<span class="new">BARU</span>':""}</button>`).join("");
@@ -1168,7 +1168,7 @@ const semOK = u=>R.sem==="all"||String(u.sem)===R.sem;
 function home(){
   const p=prog(); const C=2*Math.PI*40;
   const nextU=UNITS.find(u=>!unitDone(u))||UNITS[0];
-  const tiles=[["path","🗺️","Alur Belajar"],["game","🎮","Gim Edukasi"],["assign","🎯","Aktivitas Menarik"],["quiz","⚡","Umpan Balik Langsung"],["tka","🏆","Persiapan TKA"],["grades","📊","Kemajuanmu Berarti"]];
+  const tiles=[["path","🗺️","Alur Belajar"],["game","🎮","Gim Edukasi"],["lab","🧪","Lab Maya",1],["assign","🎯","Aktivitas Menarik"],["quiz","⚡","Umpan Balik Langsung"],["tka","🏆","Persiapan TKA"],["grades","📊","Kemajuanmu Berarti"]];
   const cal=[...CALENDAR].sort((a,b)=>a.d.localeCompare(b.d));
   return `
   ${!S.student.nama?`<div class="card pad row" style="justify-content:space-between;border-color:var(--sun)"><span><b>👋 Selamat datang!</b> Isi nama, kelas, dan nomor absen agar progres dan nilaimu bisa direkap guru.</span><button class="btn sm" data-act="go" data-v="set">Isi profil</button></div>`:""}
@@ -1247,7 +1247,7 @@ function path(){
 /* ---------- UNIT ---------- */
 const LAB_FOR = {"E.1.1":"sort","E.1.2":"arg","E.1.3":"sort","E.1.4":"sort","E.1.5":"sort","E.1.6":"seq","E.2.1":"arg","E.2.2":"arg","E.2.3":"arg","E.3.1":"inf","E.3.2":"inf","E.3.3":"inf"};
 function meetings(u){
-  const a=TP[u.tp[0]].act, lab=LABS.find(l=>l.id===LAB_FOR[u.tp[0]]);
+  const a=TP[u.tp[0]].act, lab=LABS.find(l=>l.u.includes(u.n));
   const m2=a.length>3?[a[1],a[2]]:[a[1]];
   return [
     [`Asesmen awal berbasis studi kasus (6 soal literasi & numerasi) & apersepsi: “${u.title}”`, a[0], "Tonton video interaktif & baca Materi Inti"],
@@ -1265,7 +1265,7 @@ function unit(){
         <p class="small" style="margin-top:6px"><b>Evidence:</b> ${esc(TP[t].ev)}</p><div class="ex">“${esc(TP[t].ex)}”</div>
         <p class="small" style="margin-top:8px"><b>Bukti capaian:</b> ${TP[t].lang.map(l=>`<span class="pill" style="margin:2px">${esc(l[0])}</span> ${esc(l[1])}`).join("<br>")}</p></div>`).join("")}
       <p class="small muted"><b>CP Elemen ${u.el}:</b> ${esc(E.cp)}</p>
-      <div class="row"><button class="btn" data-act="tab" data-t="materi">Lanjut: Materi →</button></div></div>`;
+      <div class="row"><button class="btn" data-act="tab" data-t="materi">Lanjut: Materi →</button>${(l=>l?`<button class="btn lab" data-act="lab" data-l="${l.id}" data-lt="tujuan">🧪 Lab Maya: ${esc(l.name)}</button>`:"")(LABS.find(l=>l.u.includes(u.n)))}</div></div>`;
   } else if(R.tab==="materi"){
     const listen=u.mode==="listen"; const hidden=listen&&!R.showText;
     body=`<div class="card pad stack">
@@ -4413,7 +4413,7 @@ QBANK[12]=``;
 /* ================= PENGGUNAAN LMS per siswa: buka materi, main gim, Lab Maya, baca e-book, bank soal =================
    Dihitung di perangkat siswa, dikirim (1 baris per siswa) ke sheet "Penggunaan LMS" → grafik di Dashboard Guru & sertifikat.
    Dibuat oleh Ibu Dewi Sartika H. Bau */
-const US_CAT=[["belajar","📖","Materi dibuka","Buka Materi","#2f6fde"],["gim","🎮","Gim dimainkan","Main Gim","#f08a24"],["ebook","📚","E-book dibaca","Baca E-Book","#8b5cf6"],["bank","🎯","Paket Bank Soal","Bank Soal","#0e9fb0"]];
+const US_CAT=[["belajar","📖","Materi dibuka","Buka Materi","#2f6fde"],["gim","🎮","Gim dimainkan","Main Gim","#f08a24"],["lab","🧪","Lab Maya","Lab Maya","#1f9d6b"],["ebook","📚","E-book dibaca","Baca E-Book","#8b5cf6"],["bank","🎯","Paket Bank Soal","Bank Soal","#0e9fb0"]];
 const usg=()=>{S.usage=S.usage||{}; US_CAT.forEach(c=>{S.usage[c[0]]=S.usage[c[0]]||0}); S.usage.u=S.usage.u||{}; return S.usage};
 const usTrack=()=>!S.teacher&&S.student&&S.student.nama;
 function usAdd(cat,unitN){if(!usTrack()) return; const U=usg(); U[cat]=(U[cat]||0)+1;
@@ -4579,10 +4579,11 @@ document.addEventListener("keydown",e=>{if(R.v!=="qbank"||!QBS||QBS.done||/INPUT
 .qb-rev{border-left:4px solid #f0a020;padding:6px 10px;background:var(--soft,#f6f7fa);border-radius:8px}.qb-rev p{margin:4px 0 0}
 .qb-promo{background:linear-gradient(120deg,#e8f7fb,var(--card));border-color:#0e9fb0}`;document.head.appendChild(st)})();
 </script>
+<script src="lab/informatika-xii.js"></script>
 <script>
 /* Dibuat oleh Ibu Dewi Sartika H. Bau · LMS Informatika Kelas XII · SMA Negeri 4 Kota Ternate · © 2026 */
 /* ================= LAB MAYA ================= */
-const LABS = [];
+const LABS = (window.LAB_F||[]).map(l=>({...l,name:l.n,icon:l.i,desc:l.d,lkpd:l.lk,latihan:l.q.map(([q,o,w])=>({q,o,a:0,w}))}));
 
 /* --- Data simulasi --- */
 const STORIES = [
@@ -4642,7 +4643,7 @@ const L = {
 };
 const norm = w=>w.toLowerCase().replace(/[^a-z'-]/g,"");
 
-function labView(){
+function labView(){ if(window.LAB_F) return `<p class="card pad">Memuat Lab Maya…</p>`;
   if(!R.lab){
     return `<div class="labhero"><div style="font-size:64px;line-height:1">🧪</div><div style="flex:1;min-width:240px"><span class="pill lab">BARU</span><h2>Lab Maya Informatika</h2>
       <p style="font-weight:600;margin-top:4px">Laboratorium virtual untuk mencoba langsung: menjalankan CPU Von Neumann, mengurutkan dan mencari data, menyelidiki hoaks, serta mengamankan jaringan Wi-Fi. Setiap lab berisi <b>Tujuan, Teori, Simulasi, LKPD,</b> dan <b>Latihan</b>.</p></div></div>
@@ -4870,10 +4871,11 @@ $("#userBtn").addEventListener("click",()=>go("set"));
 
 /* ================= INIT ================= */
 applyTheme();
-(function(){const h=(location.hash||"").slice(1); if(["lab","courses","path","assign","quiz","forum","grades","res","bot","set","tka"].includes(h)&&h!=="lab") R.v=h;})();
+(function(){const h=(location.hash||"").slice(1); if(["lab","courses","path","assign","quiz","forum","grades","res","bot","set","tka"].includes(h)) R.v=h;})();
 try{speechSynthesis.getVoices()}catch(e){}
 render();
 </script>
+<script src="lab/mesin.js"></script>
 
 <style>@media(max-width:760px){.ml-grid{grid-template-columns:1fr!important}}</style>
 <script>
