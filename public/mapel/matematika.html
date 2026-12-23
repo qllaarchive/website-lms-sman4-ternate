@@ -1128,7 +1128,7 @@ const EMO = [["😞","Sangat tidak puas"],["😕","Kurang puas"],["😐","Biasa 
 const SEM_UNITS = {1:[1,2,3,4,5,6],2:[7,8,9,10,11,12]};
 const KKTP = 70, REMEDIAL_CAP = 70, EXAM_MIN = 60;
 const TORDER = {pg:0,pgk:1,kat:2,jodoh:3};
-function byType(arr){return arr.map((x,i)=>[x,i]).sort((a,b)=>(TORDER[a[0].t]-TORDER[b[0].t])||(a[1]-b[1])).map(x=>x[0])}
+function byType(arr){return arr.filter(Boolean).map((x,i)=>[x,i]).sort((a,b)=>(TORDER[a[0].t]-TORDER[b[0].t])||(a[1]-b[1])).map(x=>x[0])}
 function examItems(sem,kind){
   const us=SEM_UNITS[sem], A=us.slice(0,3), B=us.slice(3);
   if(kind==="uts") return byType([...A.flatMap(n=>SUMB[n].slice(0,8)),SUMB[A[0]][8]]);
@@ -2533,7 +2533,7 @@ function ebPop(b,w){return `<b>📖 ${esc(w)}</b> <span>${esc(b.gloss[w])}</span
 function ebSave(b){S.eb=S.eb||{};const prev=S.eb[b.id]||{};const done=prev.done||EBR.s>b.pages.length;if(done&&!prev.done){logScore(`E-book selesai: ${b.title}`,"E-Book","selesai");toast("📚 E-book selesai dibaca!")}S.eb[b.id]={p:EBR.s,done};save()}
 function ebPaint(){const b=ebBook(R.book);const l=$("#pgl"),r=$("#pgr"),t=$("#ebtb");if(!l) return;l.innerHTML=ebLeft(b,EBR.s);r.innerHTML=ebRight(b,EBR.s);t.innerHTML=ebToolbar(b);const q=$("#ebquiz");if(q) q.innerHTML=EBR.s>b.pages.length&&R.ebq?assessBlock("eb-"+b.id):"";const toc=document.querySelector(".eb-toc");if(toc) toc.outerHTML=ebToc(b)}
 function ebTurn(to,cb){
-  const b=ebBook(R.book),L=ebLast(b);to=Math.max(0,Math.min(L,to));if(to===EBR.s||EBR.busy){cb&&cb();return}
+  const b=ebBook(R.book);if(!b) return;const L=ebLast(b);to=Math.max(0,Math.min(L,to));if(EBR.busy){cb&&setTimeout(()=>ebTurn(to,cb),120);return}if(to===EBR.s){cb&&cb();return}
   const dir=to>EBR.s?1:-1,bk=$("#book");EBR.busy=true;EBR.gl=null;const pop=$("#ebpop");if(pop) pop.hidden=true;
   const fin=()=>{EBR.s=to;EBR.sent=-1;ebSave(b);ebPaint();if(bk){bk.classList.remove("turn-next","turn-prev");bk.classList.add(dir>0?"in-next":"in-prev");setTimeout(()=>bk.classList.remove("in-next","in-prev"),400)}EBR.busy=false;cb&&cb()};
   if(!bk||matchMedia("(prefers-reduced-motion: reduce)").matches){fin();return}
@@ -2541,11 +2541,11 @@ function ebTurn(to,cb){
 }
 function ebStop(){EBR.reading=false;EBR.gen++;try{speechSynthesis.cancel()}catch(e){}EBR.sent=-1;document.querySelectorAll(".snt.on").forEach(x=>x.classList.remove("on"));const t=$("#ebtb");if(t&&R.book) t.innerHTML=ebToolbar(ebBook(R.book))}
 function ebReadPage(gen){
-  const b=ebBook(R.book);if(gen!==EBR.gen||!EBR.reading) return;
+  const b=ebBook(R.book);if(gen!==EBR.gen||!EBR.reading) return;if(!b||R.v!=="ebook"){ebStop();return}
   if(EBR.s===0){ebTurn(1,()=>ebReadPage(gen));return}
   if(EBR.s>b.pages.length){ebStop();return}
   const ss=ebSentences(b.pages[EBR.s-1].t);
-  const say=k=>{if(gen!==EBR.gen||!EBR.reading) return;
+  const say=k=>{if(gen!==EBR.gen||!EBR.reading) return;if(!R.book||R.v!=="ebook"){ebStop();return}
     if(k>=ss.length){EBR.sent=-1;setTimeout(()=>{if(gen!==EBR.gen) return;ebTurn(EBR.s+1,()=>ebReadPage(gen))},700);return}
     EBR.sent=k;document.querySelectorAll(".snt").forEach(x=>x.classList.toggle("on",+x.dataset.k===k));
     const words=ss[k].split(/\s+/).length,t0=Date.now(),minMs=words*300/EBR.rate+300;let fired=false;
@@ -4780,11 +4780,12 @@ autorestore();
 /* Dibuat oleh Ibu Dewi Sartika H. Bau · LMS Matematika Kelas X · SMA Negeri 4 Kota Ternate · © 2026 */
 /* ================= SERTIFIKAT PER UNIT =================
    Syarat: semua misi unit selesai + nilai Formatif terbaik ≥ KKTP. Ditandatangani guru.      */
-const CERT_TEACHER={name:"",role:"Guru Matematika"}; /* isi nama guru di sini */
+const CERT_GURU=["Juniawanti Mahmud, S.Pd.", "Juniawanti Mahmud, S.Pd.", "Juniawanti Mahmud, S.Pd.", "Juniawanti Mahmud, S.Pd.", "Juniawanti Mahmud, S.Pd.", "Juniawanti Mahmud, S.Pd.", "Susilawati Firman", "Susilawati Firman", "Susilawati Firman", "Susilawati Firman"]; /* nama guru, urut kelas X-1, X-2, … */
+const CERT_TEACHER={get name(){const k=/^X-(\d+)$/.exec(normKelasJS((S.student||{}).kelas));return k&&CERT_GURU[k[1]-1]||""},role:"Guru Matematika"};
 IC.cert='<circle cx="12" cy="9" r="6"/><path d="M9 14.5 7.5 22 12 19.5 16.5 22 15 14.5"/>';
 NAV.splice(NAV.findIndex(x=>x[0]==="grades"),0,["cert","Sertifikat",1]);
 function certEligible(n){return TAB_SEQ.every(t=>tabDone(n,t))&&quizBest("fo-"+n)>=KKTP}
-function certNo(n){const st=S.student||{};let h=0;const s=(st.nama||"")+(st.kelas||"")+(st.absen||"")+n;for(const c of s)h=(h*31+c.charCodeAt(0))>>>0;return `SMAN4TTE/ENG-X/U${String(n).padStart(2,"0")}/${(h%100000).toString().padStart(5,"0")}`}
+function certNo(n){const st=S.student||{};let h=0;const s=(st.nama||"")+(st.kelas||"")+(st.absen||"")+n;for(const c of s)h=(h*31+c.charCodeAt(0))>>>0;return `SMAN4TTE/${(LMS_MAPEL.split("-")[0]+"-"+LMS_JENJANG).toUpperCase()}/U${String(n).padStart(2,"0")}/${(h%100000).toString().padStart(5,"0")}`}
 function certCheck(){
   if(!S.student||!S.student.nama||S.teacher) return;
   S.cert=S.cert||{}; let got=[];
@@ -4822,7 +4823,6 @@ function certSVG(n){
   ${T(561,662,certDate(c.at),18,700,"#14306e","Arial, Helvetica, sans-serif")}
   <line x1="471" y1="672" x2="651" y2="672" stroke="#14306e" stroke-width="1.5"/>
   ${T(561,694,"Tanggal",14,400,"#5a6683","Arial, Helvetica, sans-serif")}
-  <path d="M800 650 C820 618 838 668 858 636 C872 616 886 660 904 640 C916 628 930 648 944 636" stroke="#14306e" stroke-width="2.5" fill="none" stroke-linecap="round"/>
   <line x1="770" y1="672" x2="990" y2="672" stroke="#14306e" stroke-width="1.5"/>
   ${T(880,694,CERT_TEACHER.name,17,700,"#14306e","Arial, Helvetica, sans-serif")}
   ${T(880,714,CERT_TEACHER.role,14,400,"#5a6683","Arial, Helvetica, sans-serif")}
@@ -5560,6 +5560,7 @@ const LK3 = {
     {q:"Evaluasi: apakah judul “MELONJAK DRASTIS” jujur? Tulis judul pengganti yang sesuai data.",kw:[["tidak"],["2,94","2.94","3%","30 ton"],["naik sedikit","sedikit","tipis"]],min:35},
     {q:"Rancang grafik yang jujur untuk data ini (jenis grafik, skala sumbu, judul, sumber) dan jelaskan alasanmu.",kw:[["0","nol"],["sumber"],["judul"],["batang","garis"]],min:35}]}
 };
+for(const k in LK3) LK3[k].lw=LK3[k].lw.filter((w,i,a)=>a.findIndex(x=>x.toLowerCase()===w.toLowerCase())===i); /* satu istilah dihitung sekali di rubrik */
 </script>
 <script>
 /* Dibuat oleh Ibu Dewi Sartika H. Bau · LMS Matematika Kelas X · SMA Negeri 4 Kota Ternate · © 2026 */

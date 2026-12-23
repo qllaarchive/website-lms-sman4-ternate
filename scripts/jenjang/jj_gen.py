@@ -4,6 +4,7 @@ pakai: python3 jj_gen.py <slug> <XI|XII>      paket: /home/claude/jj/<slug>-<j>/
 Hasil: public/mapel/<slug>-<j>.html; berkas Kelas X dialihkan ke sana bila dibuka dengan ?j=<J>.
 E-book, glosarium, bank rumus, chatbot, latihan TKA, dan kalender dibuat dari paket; Lab Maya Kelas X dilepas."""
 import base64, io, importlib.util, json, re, subprocess, sys
+import guru
 import openpyxl
 sys.path.insert(0, "/home/claude/jj")
 from jsscan import replace_const, drop_stmts, lit_end
@@ -333,7 +334,7 @@ subprocess.run(["python3", "/home/claude/skgen/inject.py", out, "sk_none", "--qb
 D = {"UNITS": UNITS, "TP": M.TP, "LKPD": LKPD, "MATERI": MATERI, "GAMES": GAMES, "PROJECTS": PROJECTS, "PEM": PEM, "PANDUAN": M.PANDUAN}
 json.dump(D, open(PK + "rpm_d.json", "w"), ensure_ascii=False); json.dump(M.RPMCFG, open(PK + "rpm_cfg.json", "w"), ensure_ascii=False)
 subprocess.run(["python3", "/home/claude/sync/rpm_pm.py", PK + "rpm_d.json", out, PK + "rpm_cfg.json"], check=True)
-t = open(out, encoding="utf-8").read().replace("Glosarium, Lab Maya)", "Glosarium, E-Book)"); open(out, "w", encoding="utf-8").write(t)
+t = open(out, encoding="utf-8").read().replace("Glosarium, Lab Maya)", "Glosarium, E-Book)"); t = guru.pasang(t, slug, J); open(out, "w", encoding="utf-8").write(t)
 # pengalih di berkas Kelas X
 xs = open(PUB + slug + ".html", encoding="utf-8").read()
 if BASE == slug: xs = jj_bot(jj_engine(jj_head(xs)), own=slug in ("matematika", "bahasa-inggris", "bahasa-indonesia"))
