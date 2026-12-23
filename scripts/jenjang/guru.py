@@ -1,28 +1,29 @@
-"""Nama guru per kelas untuk sertifikat. Sumber: PEMBAGIAN TUGAS GURU 2026-2027.xlsx (17 Juli 2026), lembar 1.
+"""Nama guru per kelas untuk sertifikat. Sumber: SK pembagian tugas (17 Juli 2026), dibetulkan dengan jadwal KBM 29 Juli,
+jadwal supervisi Oktober, dan pemilik file nilai rapor Desember 2026. Sejarah XII-1 kosong: guru belum pasti (Nashartaty/Arwin).
 Gelar hanya ditulis bila ada di dokumen sekolah. Jalankan `python3 guru.py` setelah mengubah daftar ini."""
 import glob, json, os, re
 
-N = dict(aisya="Aisya M. Rasid", reni="Reni Mohtar", suryani="Suryani Hi. Umar", mutmaina="Mutmaina Ahmad",
-         astuti="Astuti Ibrahim", hartini="Hartini Siradjuddin, S.Pd., M.Pd.", muspiati="Muspiati S.",
-         rita="Ritawati Yusuf, S.Pd., M.Pd.", santi="Santi Evaria, S.Pd., M.Pd.", nashar="Nashartaty",
-         nini="Nini Suleman", sarita="Sarita Amir", ramla="Ramla Saibi", hijriah="Hijriah Yunus, S.Pd.",
+N = dict(aisya="Aisya M. Rasid, S.Pd.", reni="Reny Mochtar, S.Sos.", suryani="Suryani Hi. Umar, S.Pd.", mutmaina="Mutmaina Ahmad",
+         astuti="Astuti Do. Ibrahim, S.Pd.", hartini="Hartini Siradjuddin, S.Pd., M.Pd.", muspiati="Muspiati Salampe",
+         rita="Ritawati A. Yusuf, S.Pd.I., M.Pd.", santi="Santi Evaria, S.Pd., M.Pd.", arwin="Arwin Lapane, S.Pd.", samsul="Samsul Bahri Adam, S.Pd.",
+         nini="Nini Soleman, S.Pd.", sarita="Sarita Amir, S.Pd.", ramla="Ramla Saibi, S.Pd., M.M.", hijriah="Hijriah Yunus, S.Pd.",
          dewis="Dewi Sartika H. Bau, S.Pd., M.Pd.", faoji="Faoji Udin, S.Pd.", lia="Lia Nurmala, S.Pd., M.Pd.",
          taslim="Taslim Siolimbona, S.Pd.", salma="Wa Salma, S.Pd.", dewim="Dewi Mandansari, S.Pd., M.Pd.",
-         fatma="Fatmawati", asrini="Asrini Kasman", susila="Susilawati Firman", junia="Juniawanti Mahmud, S.Pd.",
-         hamdan="Hamdan Kabau, S.Pd.", wan="Wan Sabtu, S.Pd.", indri="Indri", nuridaw="Nurida Wahab, S.Pd., M.Pd.",
+         fatma="Fatmawati T. Wahid, S.Pd.", asrini="Asrini Kasman, S.Pd.", susila="Susilawati Firman, S.Pd.", junia="Juniawanti Mahmud, S.Pd.",
+         hamdan="Hamdan Kabau, S.Pd.", wan="Wan Sabtu, S.Pd.", indri="Indriyani A. Djabir, S.Pd.", nuridaw="Nurida Wahab, S.Pd., M.Pd.",
          ros="Rosnaeni, S.Pd., M.Si.", firdj="Firdaus Dj. Ibrahim, S.Pd.", yusna="Yusna Yusni Abdurrahman, S.Pd.",
-         kaya="Hj. Kaya L.", rohana="Rohana Sangaji", firi="Firdaus Ibrahim, S.Pd.", hariman="Hariman Hi. Djumat",
-         alfian="Alfian Abas Gani", marsan="Marsan T. Muhamad, S.Pd.", johan="Johan Umamit",
-         nurham="Nurhamsa Musa, S.Pd.", nuridak="Nurida Kimlaha", yusup="Hi. M. Yusup", rugaya="Rugaya Abd. Hadi",
-         nursila="Nursila", rusmina="Rusmina Umar", faujia="Faujia Rajim", anisa="Anisa, S.Pd.", sarif="Sarif Sohy",
-         susi="Susiyani Akil", nurlila="Nurlila", noh="M. Noh", yamir="Yamir Ahmad, S.Pd.", meli="Meli Sohi",
-         harti="Harti Rajak")
+         kaya="Hj. Kaya La Ege, S.Pd.", rohana="Rohana Sangaji, S.Pd.", firi="Firdaus Ibrahim, S.Pd.", hariman="Hariman Hi. Djumat, S.Pd., M.Sc.",
+         alfian="Alfian Abas Gani, S.Pd.", marsan="Marsan T. Muhamad, S.Pd.", johan="Johan Umamit",
+         nurham="Nurhamsa Musa, S.Pd.", nuridak="Nurida Kimilaha, S.Pd.", yusup="Muhammad Yusuf, S.Pd., M.M.", rugaya="Rugaya Abdul Hadi, S.E., M.M.",
+         nursila="Nursila, S.E.", rusmina="Rusmina Umar, S.Pd.", faujia="Faujia Rajim, S.Pd.", anisa="Anisa Ahmad, S.Pd.", sarif="Sarif Sohy, S.Pd.",
+         susi="Susiyani A. Akil, S.T.", nurlila="Nurlila, S.Kom.", noh="Muhammad Noh", yamir="Yamir Ahmad, S.Pd.", meli="Meily Sohy, S.Pd.",
+         harti="Harty Radjak, S.Pd.")
 # "kunci dari-sampai": kelas yang tidak disebut = mapel tidak diajarkan di kelas itu, nama dikosongkan
 D = {
- "pkn": {"X": "reni 1-10", "XI": "reni 1-5,aisya 6-10", "XII": "aisya 1-11"},
- "bahasa-indonesia": {"X": "astuti 1-6,hartini 7-10", "XI": "mutmaina 1-3,hartini 4-6,astuti 7-8,suryani 9-10", "XII": "suryani 1-6,mutmaina 7-11"},
+ "pkn": {"X": "reni 1-2,samsul 3-3,reni 4-4,samsul 5-5,reni 6-6,samsul 7-9,reni 10-10", "XI": "reni 1-1,samsul 2-3,reni 4-4,samsul 5-5,aisya 6-6,samsul 7-7,aisya 8-8,samsul 9-10", "XII": "aisya 1-11"},
+ "bahasa-indonesia": {"X": "astuti 1-6,hartini 7-10", "XI": "mutmaina 1-3,hartini 4-6,astuti 7-7,suryani 8-9,astuti 10-10", "XII": "suryani 1-6,mutmaina 7-11"},
  "pendais": {"X": "santi 1-9,rita 10-10", "XI": "rita 1-10", "XII": "muspiati 1-11"},
- "sejarah": {"X": "sarita 1-10", "XI": "nini 1-5,nashar 6-10", "XII": "nashar 1-1,nini 2-11"},
+ "sejarah": {"X": "sarita 1-10", "XI": "nini 1-5,arwin 6-10", "XII": "nini 2-11"},
  "bahasa-inggris": {"X": "dewis 1-6,lia 7-10", "XI": "dewis 1-1,faoji 2-3,dewis 4-4,faoji 5-10", "XII": "ramla 1-2,hijriah 3-10,taslim 11-11"},
  "matematika": {"X": "junia 1-6,susila 7-10", "XI": "fatma 1-7,susila 8-10", "XII": "salma 1-5,dewim 6-9,asrini 10-11"},
  "pjok": {"X": "indri 1-10", "XI": "wan 1-10", "XII": "hamdan 1-11"},

@@ -29,7 +29,7 @@ img{max-width:100%}
 :root{
   --bg:#eef3fb; --card:#ffffff; --ink:#18213d; --muted:#5a6683; --line:#d9e2f1; --soft:#f5f8fe;
   --navy:#0e2a6e; --navy2:#163a8f; --navy-ink:#e4ecff; --blue:#1f6fe5; --sun:#ffc531;
-  --e1:#f08c00; --e1bg:#fff3dc; --e1line:#f7d79b;
+  --on:#fff; --e1:#f08c00; --e1t:#a04f00; --e1bg:#fff3dc; --e1line:#f7d79b;
   --e2:#1f6fe5; --e2bg:#e6efff; --e2line:#b7cff7;
   --e3:#1f9d55; --e3bg:#e3f6ea; --e3line:#ade0c0;
   --lab:#7446e8; --labbg:#efe9ff; --labline:#cdbcf7;
@@ -42,7 +42,7 @@ img{max-width:100%}
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
   --bg:#0b1222; --card:#131d33; --ink:#e7edf9; --muted:#9eabc8; --line:#24314f; --soft:#18233c;
   --navy:#0a1d4d; --navy2:#122d70; --blue:#4a8dff;
-  --e1:#ffab33; --e1bg:#33260f; --e1line:#5c431a;
+  --on:#0b1222; --e1:#ffab33; --e1t:#ffab33; --e1bg:#33260f; --e1line:#5c431a;
   --e2:#6aa3ff; --e2bg:#12264a; --e2line:#22406f;
   --e3:#46c97c; --e3bg:#0f2e1e; --e3line:#1d5236;
   --lab:#a789ff; --labbg:#231a44; --labline:#3d2f73;
@@ -52,7 +52,7 @@ img{max-width:100%}
 :root[data-theme="dark"]{
   --bg:#0b1222; --card:#131d33; --ink:#e7edf9; --muted:#9eabc8; --line:#24314f; --soft:#18233c;
   --navy:#0a1d4d; --navy2:#122d70; --blue:#4a8dff;
-  --e1:#ffab33; --e1bg:#33260f; --e1line:#5c431a;
+  --on:#0b1222; --e1:#ffab33; --e1t:#ffab33; --e1bg:#33260f; --e1line:#5c431a;
   --e2:#6aa3ff; --e2bg:#12264a; --e2line:#22406f;
   --e3:#46c97c; --e3bg:#0f2e1e; --e3line:#1d5236;
   --lab:#a789ff; --labbg:#231a44; --labline:#3d2f73;
@@ -135,13 +135,13 @@ main{min-width:0}
 .btn{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:12px;padding:10px 16px;font:800 14px var(--body);cursor:pointer;background:var(--blue);color:#fff;text-decoration:none;line-height:1.2}
 .btn:hover{filter:brightness(1.07)}
 .btn.ghost{background:var(--soft);color:var(--ink);border:1px solid var(--line)}
-.btn.lab{background:var(--lab)}
-.btn.green{background:var(--e3)}
-.btn.orange{background:var(--e1)}
+.btn.lab{background:var(--lab);color:var(--on)}
+.btn.green{background:var(--e3);color:var(--on)}
+.btn.orange{background:var(--e1);color:#2b1700}
 .btn.sm{padding:7px 12px;font-size:13px;border-radius:10px}
 .btn[disabled]{opacity:.5;cursor:not-allowed}
 .pill{display:inline-flex;align-items:center;gap:5px;border-radius:99px;padding:3px 10px;font:800 12px var(--body);background:var(--soft);border:1px solid var(--line);color:var(--muted)}
-.pill.e1{background:var(--e1bg);color:var(--e1);border-color:var(--e1line)}
+.pill.e1{background:var(--e1bg);color:var(--e1t);border-color:var(--e1line)}
 .pill.e2{background:var(--e2bg);color:var(--e2);border-color:var(--e2line)}
 .pill.e3{background:var(--e3bg);color:var(--e3);border-color:var(--e3line)}
 .pill.lab{background:var(--labbg);color:var(--lab);border-color:var(--labline)}
@@ -185,26 +185,26 @@ td.num{font-variant-numeric:tabular-nums;text-align:right}
 .tile:hover{transform:translateY(-2px);border-color:var(--blue)}
 .tile .ti{font-size:34px;line-height:1}
 .tile.labt{background:linear-gradient(160deg,var(--labbg),var(--card));border:2px solid var(--lab)}
-.tile.labt .tag{position:absolute;top:-9px;right:8px;background:var(--lab);color:#fff;font:800 10px var(--body);padding:2px 8px;border-radius:99px;letter-spacing:.5px}
+.tile.labt .tag{position:absolute;top:-9px;right:8px;background:var(--lab);color:var(--on);font:800 10px var(--body);padding:2px 8px;border-radius:99px;letter-spacing:.5px}
 .cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 @media (max-width:980px){.cols{grid-template-columns:minmax(0,1fr)}}
 .col{border-radius:var(--r);border:1.5px solid var(--line);overflow:hidden;background:var(--card);display:flex;flex-direction:column}
 .col.e1{border-color:var(--e1line)} .col.e2{border-color:var(--e2line)} .col.e3{border-color:var(--e3line)}
 .col-h{display:flex;gap:12px;align-items:center;padding:12px 14px}
 .col.e1 .col-h{background:var(--e1bg)} .col.e2 .col-h{background:var(--e2bg)} .col.e3 .col-h{background:var(--e3bg)}
-.col-h .bub{width:50px;height:50px;border-radius:50%;display:grid;place-items:center;font-size:24px;color:#fff;flex-shrink:0;border:3px solid var(--card)}
+.col-h .bub{width:50px;height:50px;border-radius:50%;display:grid;place-items:center;font-size:24px;color:var(--on);flex-shrink:0;border:3px solid var(--card)}
 .col.e1 .bub{background:var(--e1)} .col.e2 .bub{background:var(--e2)} .col.e3 .bub{background:var(--e3)}
 .col-h small{font:800 12px var(--body);color:var(--muted)}
 .col-h h3{font-size:20px}
-.col.e1 h3{color:var(--e1)} .col.e2 h3{color:var(--e2)} .col.e3 h3{color:var(--e3)}
+.col.e1 h3{color:var(--e1t)} .col.e2 h3{color:var(--e2)} .col.e3 h3{color:var(--e3)}
 .col-h .idn{font-size:12px;font-weight:700;color:var(--muted)}
 .ulist{display:flex;flex-direction:column;gap:8px;padding:10px}
 .ucard{display:grid;grid-template-columns:54px minmax(0,1fr) 14px;gap:12px;align-items:center;padding:8px;border-radius:12px;border:1px solid var(--line);background:var(--card);cursor:pointer;text-align:left;width:100%;position:relative}
 .ucard:hover{border-color:var(--blue);background:var(--soft)}
 .ucard .th{width:54px;height:54px;border-radius:10px;display:grid;place-items:center;font-size:27px;position:relative}
 .col.e1 .th{background:var(--e1bg)} .col.e2 .th{background:var(--e2bg)} .col.e3 .th{background:var(--e3bg)}
-.ucard .no{position:absolute;top:-6px;left:-6px;width:24px;height:24px;border-radius:50%;color:#fff;font:800 13px/24px var(--display);text-align:center}
-.col.e1 .no{background:var(--e1)} .col.e2 .no{background:var(--e2)} .col.e3 .no{background:var(--e3)}
+.ucard .no{position:absolute;top:-6px;left:-6px;width:24px;height:24px;border-radius:50%;color:var(--on);font:800 13px/24px var(--display);text-align:center}
+.col.e1 .no{background:var(--e1);color:#2b1700} .col.e2 .no{background:var(--e2)} .col.e3 .no{background:var(--e3)}
 .ucard h4{font-size:16px}
 .ucard h4,.col-h h3,.col-h .idn,.tile,.eb-cover-t,.eb-card-b b{overflow-wrap:anywhere}
 /* laptop kecil: 3 kolom + panel kanan membuat kartu sempit, kata panjang terpotong */
@@ -324,7 +324,7 @@ td.num{font-variant-numeric:tabular-nums;text-align:right}
 .sort-row.ok{border-color:var(--good)} .sort-row.no{border-color:var(--bad)}
 .seg{display:flex;gap:4px;flex-wrap:wrap}
 .seg button{border:1.5px solid var(--line);background:var(--soft);border-radius:8px;padding:6px 10px;font:800 12.5px var(--body);cursor:pointer;color:var(--ink)}
-.seg button.on{background:var(--lab);color:#fff;border-color:var(--lab)}
+.seg button.on{background:var(--lab);color:var(--on);border-color:var(--lab)}
 .sent{cursor:pointer;border-radius:4px;padding:1px 2px;transition:background .15s}
 .sent:hover{background:var(--labbg)}
 .sent.pick{background:var(--sun);color:#2a1f00}
@@ -419,8 +419,8 @@ table.rubric td:first-child{min-width:150px}
 .narr section{display:grid;gap:8px;padding-bottom:14px;border-bottom:1px dashed var(--line)}
 .narr section:last-of-type{border-bottom:0}
 .narr h4{font:800 19px var(--display);display:flex;gap:10px;align-items:center;color:var(--navy2)}
-:root[data-theme="dark"] .narr h4{color:var(--ink)}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .narr h4{color:var(--ink)}}
+:root[data-theme="dark"] .narr h4:not(.pst *){color:var(--ink)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .narr h4:not(.pst *){color:var(--ink)}}
 .narr p{font-size:16px;line-height:1.75;max-width:75ch}
 .nnum{width:28px;height:28px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-size:14px;flex-shrink:0}
 .vid{border-radius:16px;overflow:hidden;background:#0a1430;color:#fff;box-shadow:0 10px 30px rgba(5,15,45,.35)}
@@ -532,7 +532,7 @@ table.rubric td:first-child{min-width:150px}
 @media (max-width:760px){.glevels{grid-template-columns:minmax(0,1fr)}}
 .glevel{display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;padding:18px 14px;border-radius:16px;background:var(--card);border:2px solid var(--line)}
 .glevel.locked{opacity:.6}
-.glv-no{width:52px;height:52px;border-radius:50%;background:var(--lab);color:#fff;display:grid;place-items:center;font:800 24px var(--display)}
+.glv-no{width:52px;height:52px;border-radius:50%;background:var(--lab);color:var(--on);display:grid;place-items:center;font:800 24px var(--display)}
 .glevel small{color:var(--muted);font-weight:600}
 .gbox{border-radius:18px;overflow:hidden;background:#140d33;color:#fff;box-shadow:0 10px 30px rgba(20,10,60,.35)}
 .ghud{display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:space-between;padding:10px 14px;background:#22165a;font:800 14px var(--body)}
@@ -631,7 +631,7 @@ table.rubric td:first-child{min-width:150px}
 .pst-box{position:relative;border-radius:18px;padding:16px 16px 14px;border:2px solid;display:flex;flex-direction:column;gap:10px}
 .pst-tab{align-self:flex-start;display:flex;align-items:center;gap:8px;font-size:clamp(17px,2.5cqw,22px);line-height:1.1;padding:6px 16px 6px 8px;border-radius:12px 22px 22px 12px;margin:-30px 0 2px -6px;transform:rotate(-1.5deg)}
 .pst-tab i{font-style:normal;width:34px;height:34px;border-radius:50%;background:#fff;display:grid;place-items:center;font-size:18px;box-shadow:0 1px 0 rgba(0,0,0,.08)}
-.pst-tab.y{background:var(--yel);color:#3a2a00}.pst-tab.n{background:var(--pn);color:#fff}.pst-tab.g{background:#1d8a5b;color:#fff}.pst-tab.o{background:#f08a2c;color:#fff}.pst-tab.b{background:#2563c9;color:#fff}.pst-tab.t{background:#17908f;color:#fff}
+.pst-tab.y{background:var(--yel);color:#3a2a00}.pst-tab.n{background:var(--pn);color:#fff}.pst-tab.g{background:#1d8a5b;color:#fff}.pst-tab.o{background:#f08a2c;color:#2b1700}.pst-tab.b{background:#2563c9;color:#fff}.pst-tab.t{background:#17908f;color:#fff}
 .pst-what{grid-column:1/7;background:#fff8dc;border-color:#f3d77a;margin-top:14px}
 .pst-feat{grid-column:7/13;background:#eef3ff;border-color:#b9c9f0;margin-top:14px}
 .pst-struct{grid-column:1/6;background:#eafaf3;border-color:#9fdcc0;margin-top:14px}
@@ -707,7 +707,7 @@ table.rubric td:first-child{min-width:150px}
 .ebhero h2{font-size:32px;color:#fff}.ebhero p{color:#fff3df;font-weight:600}
 .eb-shelf{display:flex;flex-direction:column;gap:12px}
 .eb-shelf-h{display:flex;gap:12px;align-items:center;border-left:6px solid;padding-left:12px}
-.eb-shelf-h>span{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:24px;color:#fff;flex-shrink:0}
+.eb-shelf-h>span{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:24px;color:var(--on);flex-shrink:0}
 .eb-shelf-h h3{font-size:21px}
 .eb-books{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;padding:14px;border-radius:16px;background:linear-gradient(transparent 82%,#c79a6a 82%,#a87a4a 88%,transparent 88%),var(--soft)}
 .eb-card{display:flex;gap:12px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px;box-shadow:var(--shadow)}
@@ -2524,7 +2524,7 @@ function kirim(){
 function dueInfo(d){
   const days=Math.ceil((new Date(d+"T23:59:00")-new Date())/86400000);
   const txt=fmtDate(d);
-  return days<0?`<span class="pill bad">Tenggat ${txt} · lewat</span>`:days<=7?`<span class="pill" style="background:var(--e1bg);color:var(--e1)">Tenggat ${txt} · ${days} hari lagi</span>`:`<span class="pill">Tenggat ${txt}</span>`;
+  return days<0?`<span class="pill bad">Tenggat ${txt} · lewat</span>`:days<=7?`<span class="pill" style="background:var(--e1bg);color:var(--e1t)">Tenggat ${txt} · ${days} hari lagi</span>`:`<span class="pill">Tenggat ${txt}</span>`;
 }
 function projStatus(n){const s=(S.proj||{})[n];return s&&(s.link||s.upAt)?'<span class="pill good">Sudah dikumpulkan</span>':'<span class="pill">Belum dikumpulkan</span>'}
 function projUploadURL(n){
@@ -3370,7 +3370,7 @@ autorestore();
 /* Dibuat oleh Ibu Dewi Sartika H. Bau · LMS Kimia Kelas XII · SMA Negeri 4 Kota Ternate · © 2026 */
 /* ================= SERTIFIKAT PER UNIT =================
    Syarat: semua misi unit selesai + nilai Formatif terbaik ≥ KKTP. Ditandatangani guru.      */
-const CERT_GURU=["", "", "Hariman Hi. Djumat", "Hariman Hi. Djumat", "Hariman Hi. Djumat", "", "", "", "", "", ""]; /* nama guru, urut kelas XII-1, XII-2, … */
+const CERT_GURU=["", "", "Hariman Hi. Djumat, S.Pd., M.Sc.", "Hariman Hi. Djumat, S.Pd., M.Sc.", "Hariman Hi. Djumat, S.Pd., M.Sc.", "", "", "", "", "", ""]; /* nama guru, urut kelas XII-1, XII-2, … */
 const CERT_TEACHER={get name(){const k=/^XII-(\d+)$/.exec(normKelasJS((S.student||{}).kelas));return k&&CERT_GURU[k[1]-1]||""},role:"Guru Kimia"};
 IC.cert='<circle cx="12" cy="9" r="6"/><path d="M9 14.5 7.5 22 12 19.5 16.5 22 15 14.5"/>';
 NAV.splice(NAV.findIndex(x=>x[0]==="grades"),0,["cert","Sertifikat",1]);
