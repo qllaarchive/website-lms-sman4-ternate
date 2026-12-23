@@ -3170,7 +3170,7 @@ autorestore();
 /* Dibuat oleh Ibu Dewi Sartika H. Bau · LMS PAI Kelas XII · SMA Negeri 4 Kota Ternate · © 2026 */
 /* ================= SERTIFIKAT PER UNIT =================
    Syarat: semua misi unit selesai + nilai Formatif terbaik ≥ KKTP. Ditandatangani guru.      */
-const CERT_GURU=["Muspiati Salampe", "Muspiati Salampe", "Muspiati Salampe", "Muspiati Salampe", "Muspiati Salampe", "Muspiati Salampe", "Muspiati Salampe", "Muspiati Salampe", "Muspiati Salampe", "Muspiati Salampe", "Muspiati Salampe"]; /* nama guru, urut kelas XII-1, XII-2, … */
+const CERT_GURU=["Muspiati Salampe, S.Pd.", "Muspiati Salampe, S.Pd.", "Muspiati Salampe, S.Pd.", "Muspiati Salampe, S.Pd.", "Muspiati Salampe, S.Pd.", "Muspiati Salampe, S.Pd.", "Muspiati Salampe, S.Pd.", "Muspiati Salampe, S.Pd.", "Muspiati Salampe, S.Pd.", "Muspiati Salampe, S.Pd.", "Muspiati Salampe, S.Pd."]; /* nama guru, urut kelas XII-1, XII-2, … */
 const CERT_TEACHER={get name(){const k=/^XII-(\d+)$/.exec(normKelasJS((S.student||{}).kelas));return k&&CERT_GURU[k[1]-1]||""},role:"Guru Pendidikan Agama Islam"};
 IC.cert='<circle cx="12" cy="9" r="6"/><path d="M9 14.5 7.5 22 12 19.5 16.5 22 15 14.5"/>';
 NAV.splice(NAV.findIndex(x=>x[0]==="grades"),0,["cert","Sertifikat",1]);

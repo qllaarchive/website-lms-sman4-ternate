@@ -5906,7 +5906,7 @@ unit=function(){let h=_unitCert(); const n=R.u||1;
 const LOGIN_CODE_GURU=null; /* tidak dipakai lagi: login guru lewat layar login (p26) */
 function normKelasJS(k){let s=String(k||"").toUpperCase().replace(/\s+/g,"").replace(/^KELAS/,"");s=s.replace(/^10(?=[-./]?\d|[A-Z])/,"X");const m=s.match(/^X[-./]?([0-9]+|[A-Z])$/);return m?"X-"+m[1]:s}
 const todayStr=()=>{const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`};
-const nowFull=()=>new Date().toLocaleString("id-ID",{weekday:"long",day:"numeric",month:"long",year:"numeric",hour:"2-digit",minute:"2-digit",second:"2-digit"});
+const nowFull=(l="id-ID")=>new Date().toLocaleString(l,{weekday:"long",day:"numeric",month:"long",year:"numeric",hour:"2-digit",minute:"2-digit",second:"2-digit"});
 function beacon(params){const url=sheetURL(); if(!url) return false;
   const full=url+(url.includes("?")?"&":"?")+new URLSearchParams(params).toString();
   try{fetch(full,{mode:"no-cors",cache:"no-store"}).catch(()=>{const i=new Image();i.src=full})}catch(e){const i=new Image();i.src=full}
@@ -5920,7 +5920,7 @@ function autoAbsen(){
   const st=S.student;
   if(beacon({type:"login",nama:st.nama.trim(),kelas:normKelasJS(st.kelas),absen:st.absen,waktu:nowFull()})){
     S.lastAbsen=t; S.absenDays=S.absenDays||[]; if(!S.absenDays.includes(t)) S.absenDays.push(t); save();
-    setTimeout(()=>toast(`✅ Kehadiran hari ini tercatat otomatis (${nowFull()})`),400);
+    setTimeout(()=>toast(`✅ Today’s attendance is recorded (${nowFull("en-GB")})`),400);
   }
 }
 /* unit selesai → dikirim sekali ke sheet "Unit Selesai" */
@@ -6113,7 +6113,7 @@ function loginHTML(){
      <label class="f" for="lgKelas">Class<select id="lgKelas" required><option value="">— choose a class —</option>${KELAS_LIST.map(k=>`<option ${normKelasJS(st.kelas||ROS.kelas)===k?"selected":""}>${k}</option>`).join("")}</select></label>
      <div id="lgNamaWrap">${namaFieldHTML(st)}</div>
      <label class="f" for="lgKode">Login code<input type="password" id="lgKode" required placeholder="Code from your teacher" autocomplete="off" inputmode="numeric"></label>
-     <p class="small muted" style="margin:0">🕒 ${esc(nowFull())} · your attendance is recorded automatically when you log in.</p>
+     <p class="small muted" style="margin:0">🕒 ${esc(nowFull("en-GB"))} · your attendance is recorded automatically when you log in.</p>
      <p class="auth-err small" id="authErr" role="alert"></p>
      <button class="btn">Log in as Student →</button></form>`
    :`<form id="authGuru" class="stack">
@@ -6150,7 +6150,7 @@ document.addEventListener("submit",e=>{
     GURU_KEY=""; if(fresh){S.student=st;S.teacher=false;S.unlockAll=false} else switchUser(userId(st),st,false);
     absenLogin(); hideLogin(); save();
     if(!fresh||R.v==="guru"||R.v==="set") go("home"); else render();
-    setTimeout(()=>toast(`✅ Welcome, ${nama.split(" ")[0]}! Your attendance is recorded (${nowFull()}).`),300);
+    setTimeout(()=>toast(`✅ Welcome, ${nama.split(" ")[0]}! Your attendance is recorded (${nowFull("en-GB")}).`),300);
   }
   if(e.target.id==="authGuru"){e.preventDefault();
     const kg=$("#lgGuru").value.trim(); if(h32(kg)!==GURU_H) return authErr("Wrong teacher code."); GURU_KEY=kg;
@@ -8930,7 +8930,7 @@ async function dictOpen(raw,x,y,node){
    if(!d.list.length) d.list=o.list; else if(d.list.length<2&&o.list.length) o.list.forEach(x=>{if(d.list.length<3&&!d.list.some(y=>y.m===x.m)) d.list.push(x)});
    const q=document.getElementById("dictPop"); if(q){q.innerHTML=dictHTML(d); dictPlace(q,DP.x,DP.y)}})}
 function dictSpeak(t){try{speechSynthesis.cancel(); const u=new SpeechSynthesisUtterance(t); u.lang="en-US"; u.rate=.85;
- const v=speechSynthesis.getVoices().find(v=>/^en[-_](US|GB)/i.test(v.lang)); if(v) u.voice=v; speechSynthesis.speak(u)}catch(e){toast("Browser ini belum mendukung suara.")}}
+ const v=speechSynthesis.getVoices().find(v=>/^en[-_](US|GB)/i.test(v.lang)); if(v) u.voice=v; speechSynthesis.speak(u)}catch(e){toast("This browser cannot play the voice.")}}
 document.addEventListener("click",e=>{const b=e.target.closest("[data-act^=dp]"); const p=document.getElementById("dictPop");
  if(!b){if(p&&!p.contains(e.target)) dictClose(); return}
  e.stopPropagation(); const d=DP.d; if(!d) return;
@@ -11689,7 +11689,7 @@ const PANDUAN = {"sumber": "Panduan Mata Pelajaran Bahasa Inggris (BSKAP, 2025) 
   _simpan();
   setMeta(aktif,{hash:hs(JSON.stringify(isi())),at:at,dirty:0});
   try{render()}catch(e){}
-  if(typeof toast==="function") try{toast("Progres dari perangkat lain sudah dimuat.")}catch(e){}
+  if(typeof toast==="function") try{toast("Your progress from another device is loaded.")}catch(e){}
  }
  var _simpan=save;
  function pasang(){

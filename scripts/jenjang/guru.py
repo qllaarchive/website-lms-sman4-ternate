@@ -3,8 +3,8 @@ jadwal supervisi Oktober, dan pemilik file nilai rapor Desember 2026. Sejarah XI
 Gelar hanya ditulis bila ada di dokumen sekolah. Jalankan `python3 guru.py` setelah mengubah daftar ini."""
 import glob, json, os, re
 
-N = dict(aisya="Aisya M. Rasid, S.Pd.", reni="Reny Mochtar, S.Sos.", suryani="Suryani Hi. Umar, S.Pd.", mutmaina="Mutmaina Ahmad",
-         astuti="Astuti Do. Ibrahim, S.Pd.", hartini="Hartini Siradjuddin, S.Pd., M.Pd.", muspiati="Muspiati Salampe",
+N = dict(aisya="Aisya M. Rasid, S.Pd.", reni="Reny Mochtar, S.Sos.", suryani="Suryani Hi. Umar, S.Pd.", mutmaina="Mutmaina Ahmad, S.S.",
+         astuti="Astuti Do. Ibrahim, S.Pd.", hartini="Hartini Siradjuddin, S.Pd., M.Pd.", muspiati="Muspiati Salampe, S.Pd.",
          rita="Ritawati A. Yusuf, S.Pd.I., M.Pd.", santi="Santi Evaria, S.Pd., M.Pd.", arwin="Arwin Lapane, S.Pd.", samsul="Samsul Bahri Adam, S.Pd.",
          nini="Nini Soleman, S.Pd.", sarita="Sarita Amir, S.Pd.", ramla="Ramla Saibi, S.Pd., M.M.", hijriah="Hijriah Yunus, S.Pd.",
          dewis="Dewi Sartika H. Bau, S.Pd., M.Pd.", faoji="Faoji Udin, S.Pd.", lia="Lia Nurmala, S.Pd., M.Pd.",
