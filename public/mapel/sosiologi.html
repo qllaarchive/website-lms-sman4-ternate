@@ -6060,7 +6060,7 @@ async function ugLoad(){UG.busy=true; UG.err=""; render();
   if(!Array.isArray(j.siswa)) throw new Error("Apps Script belum diperbarui. Salin Code.gs terbaru (Settings) lalu Terapkan → Kelola deployment → Edit → Versi baru.");
   UG.data=j.siswa}catch(e){UG.err=e.message||"Gagal mengambil data."}
  UG.busy=false; render()}
-function ugView(){const D=UG.data, kls=["","X-1","X-2","X-3","X-4","X-5","X-6"];
+function ugView(){const D=UG.data, kls=["",...LMS_KELAS];
  let body="";
  if(UG.busy) body=`<p class="muted">⏳ Mengambil data dari Spreadsheet…</p>`;
  else if(UG.err) body=`<div class="sendbox off">⚠️ ${esc(UG.err)}</div>`;
