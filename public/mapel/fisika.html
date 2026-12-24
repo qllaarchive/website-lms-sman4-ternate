@@ -2238,7 +2238,7 @@ function set(){
   <div class="card pad stack"><h3 style="font-size:19px">👤 Profil siswa</h3>
    <form data-form="profile" class="grid3">
     <label class="f" for="pNama">Nama lengkap<input type="text" id="pNama" value="${esc(st.nama)}" required placeholder="mis. Nisa Rahmawati"></label>
-    <label class="f" for="pKelas">Kelas<input type="text" id="pKelas" list="kelasList" value="${esc(st.kelas)}" required placeholder="X-1"><datalist id="kelasList">${LMS_KELAS.map(k=>`<option value="${k}">`).join("")}</datalist></label>
+    <label class="f" for="pKelas">Kelas<input type="text" id="pKelas" list="kelasList" value="${esc(st.kelas)}" required placeholder="${LMS_KELAS[0]}"><datalist id="kelasList">${LMS_KELAS.map(k=>`<option value="${k}">`).join("")}</datalist></label>
     <label class="f" for="pAbsen">No. absen<input type="number" id="pAbsen" min="1" max="50" value="${esc(st.absen)}"></label>
     <div><button class="btn">Simpan profil</button></div></form></div>
   <div class="card pad stack"><h3 style="font-size:19px">🌓 Tampilan</h3>
@@ -5456,7 +5456,7 @@ document.addEventListener("input",e=>{const t=e.target.closest("[data-ob=c]"); i
 /* ================= HASIL KERJA SISWA (khusus guru) =================
    Per kelas & unit: siapa saja yang sudah mengerjakan Asesmen Awal, Formatif, LKPD, Proyek, Refleksi, Unit selesai + kehadiran.
    Data dari Spreadsheet (sheet Nilai, Tugas, Proyek, Refleksi, Unit Selesai, Absensi Login) dicocokkan dengan sheet "Daftar Siswa". */
-const KJ={kelas:"X-1",unit:1,data:null,loading:false,msg:"",at:""};
+const KJ={kelas:LMS_KELAS[0],unit:1,data:null,loading:false,msg:"",at:""};
 IC.kerja='<path d="M4 4h16v16H4z"/><path d="M4 9h16M9 9v11M13 13h4M13 17h4"/>';
 const _renderNavKj=renderNav;
 renderNav=function(){const i=NAV.findIndex(x=>x[0]==="kerja");
@@ -8762,7 +8762,7 @@ function lmsGuruOk(v){let x=2166136261>>>0;for(const c of new TextEncoder().enco
  document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-act=rmLoad],[data-act=rmXls],[data-act=rmGo],[data-act=rmEnr]"); if(!b) return;
   e.preventDefault(); e.stopImmediatePropagation();
   const a=b.dataset.act;
-  if(a==="rmLoad"){RM.kelas=(document.getElementById("rmKelas")||{}).value||"X-1"; RM.unit=(document.getElementById("rmUnit")||{}).value||"all"; rmLoad()}
+  if(a==="rmLoad"){RM.kelas=(document.getElementById("rmKelas")||{}).value||LMS_KELAS[0]; RM.unit=(document.getElementById("rmUnit")||{}).value||"all"; rmLoad()}
   else if(a==="rmXls") xls();
   else if(a==="rmGo") go("unit",{u:+b.dataset.n,tab:b.dataset.t});
   else if(a==="rmEnr") go("quiz",{atab:"rp"})},true);
