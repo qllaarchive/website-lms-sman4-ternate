@@ -775,6 +775,7 @@ table.rubric td:first-child{min-width:150px}
 @keyframes ebSheetIn{from{transform:rotateY(60deg);opacity:.4}to{transform:none;opacity:1}}
 </style>
 
+<script src="unggah.js"></script>
 </head>
 <body>
 <header class="top">
@@ -3228,9 +3229,9 @@ function projDetail(n){
     ${!S.student.nama?`<div class="sendbox off">✏️ Isi nama & kelas dulu di Pengaturan sebelum mengumpulkan. <button class="btn sm" data-act="go" data-v="set">Isi profil</button></div>`:""}
     ${group?`<label class="f" for="pa-${n}">Nama anggota kelompok<input type="text" id="pa-${n}" data-in="draft" data-k="pa${n}" value="${esc(S.drafts["pa"+n]||"")}" placeholder="mis. Nisa, Raka, Dimas, Salsa"></label>`:""}
     <div class="grid2">
-     <div class="step stack" style="gap:8px"><h4 style="color:var(--e3)">A · Unggah file</h4><p class="small muted">PDF, DOCX, PPTX, JPG, atau PNG (maks 20 MB). File tersimpan langsung di Google Drive guru.</p>
+     <div class="step stack" style="gap:8px"><h4 style="color:var(--e3)">A · Unggah file</h4>${typeof upKotak==="function"&&upKotak(n)||`<p class="small muted">PDF, DOCX, PPTX, JPG, atau PNG (maks 20 MB). File tersimpan langsung di Google Drive guru.</p>
       ${upURL?`<a class="btn green" href="${esc(upURL)}" target="_blank" rel="noopener" data-act="projUpload" data-n="${n}">📤 Unggah file proyek</a><span class="small muted">Halaman unggah terbuka di tab baru. Tunggu tanda ✅, lalu kembali ke sini.</span>`:`<span class="small muted">${S.student.nama?"Link Spreadsheet belum dipasang.":"Isi profil dulu."}</span>`}
-      ${s.upAt?`<span class="pill good">Halaman unggah dibuka ${esc(s.upAt)}</span>`:""}</div>
+      ${s.upAt?`<span class="pill good">Halaman unggah dibuka ${esc(s.upAt)}</span>`:""}`}</div>
      <div class="step stack" style="gap:8px"><h4 style="color:var(--e2)">B · Kirim link</h4><p class="small muted">Untuk video, audio, atau file besar: Google Drive, YouTube, Canva (atur akses “siapa saja yang memiliki link”).</p>
       <input type="text" id="pl-${n}" data-in="draft" data-k="pl${n}" value="${esc(S.drafts["pl"+n]||s.link||"")}" placeholder="https://…" aria-label="Link proyek">
       <textarea id="pc-${n}" data-in="draft" data-k="pc${n}" style="min-height:70px" placeholder="Catatan (opsional)" aria-label="Catatan proyek">${esc(S.drafts["pc"+n]||"")}</textarea>
@@ -3242,7 +3243,7 @@ function projDetail(n){
 function assign(){
   const sem=R.psem||"1";
   return `<div class="sec-h"><span class="ic">🎯</span><h2>Tugas Proyek Unit</h2></div>
-  <p class="muted">Setiap unit memiliki satu proyek (PjBL). Kumpulkan hasilnya berupa <b>file</b> (PDF, DOCX, PPTX, gambar) atau <b>link</b> (Drive, YouTube, Canva). Tenggat waktu adalah contoh dan dapat disesuaikan guru.</p>
+  <p class="muted">Setiap unit memiliki satu proyek (PjBL). Kumpulkan hasilnya berupa <b>file</b> (${window.UP_URL?"video, dokumen, atau foto":"PDF, DOCX, PPTX, gambar"}) atau <b>link</b> (Drive, YouTube, Canva). Tenggat waktu adalah contoh dan dapat disesuaikan guru.</p>
   <div class="tabs"><button class="${sem==="1"?"on":""}" data-act="psem" data-s="1">Semester 1</button><button class="${sem==="2"?"on":""}" data-act="psem" data-s="2">Semester 2</button></div>
   <div class="stack">${PROJ_ORDER[sem].map(n=>{const u=UNITS.find(x=>x.n===n),P=PROJECTS[n],open=R.openAssign===n;return `<div class="card pad stack proj ${elKey(u.el)}">
     <div class="row" style="justify-content:space-between;align-items:flex-start"><div class="row" style="align-items:flex-start;flex-wrap:nowrap"><span class="pthumb">${u.emoji}</span><div style="min-width:0"><span class="pill ${elKey(u.el)}">Unit ${n} · ${esc(u.title)}</span><h3 style="font-size:20px;margin-top:4px">${esc(P.title)}</h3><p class="small muted">${esc(P.product)}</p></div></div>
@@ -5672,7 +5673,7 @@ var gsGet=async function(){return {ok:false,error:"belum"}};
    if(jenis==="Nilai"){const sk=num(skor); if(sk==null) return; if(un==="aw-"+u) s.aw=Math.max(+s.aw||0,sk); if(un==="fo-"+u) s.fo=Math.max(+s.fo||0,sk)}
    else if(jenis==="Tugas"&&/^LKPD Studi Kasus/.test(akt)&&uRe.test(un)){s.lkpd=better(s.lkpd,lk(skor)); s.lkGrp=false;
     roleList(ket).forEach(m=>{const j=memberIdx(m,IX); if(j<0||j===i) return; const t=ensure(j); if(t.lkpd===""||t.lkGrp){t.lkpd=better(t.lkGrp?t.lkpd:"",lk(skor)); t.lkGrp=true}})}
-   else if(jenis==="Proyek"&&uRe.test(un)) s.proyek="✓";
+   else if(jenis==="Proyek"&&uRe.test(un)){s.proyek="✓"; if(/^https:\/\/\S+$/.test(ket||"")&&!(s.pj=s.pj||[]).includes(ket)) s.pj.push(ket)}
    else if(jenis==="Refleksi"&&uRe.test(un)) s.refl="✓"});
   (D.selesai||[]).forEach(r=>{const i=IX.find(r[0],r[1],true); if(i>=0&&r[2]==="Unit "+u) ensure(i).selesai="✓"});
   return IX.list.map((s,i)=>Object.assign({absen:s.absen,nama:s.nama,luar:!!s.luar},ensure(i)))}

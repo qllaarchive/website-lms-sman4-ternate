@@ -775,6 +775,7 @@ table.rubric td:first-child{min-width:150px}
 @keyframes ebSheetIn{from{transform:rotateY(60deg);opacity:.4}to{transform:none;opacity:1}}
 </style>
 
+<script src="unggah.js"></script>
 </head>
 <body>
 <header class="top">
@@ -2550,9 +2551,9 @@ function projDetail(n){
     ${!S.student.nama?`<div class="sendbox off">✏️ Isi nama & kelas dulu di Pengaturan sebelum mengumpulkan. <button class="btn sm" data-act="go" data-v="set">Isi profil</button></div>`:""}
     ${group?`<label class="f" for="pa-${n}">Nama anggota kelompok<input type="text" id="pa-${n}" data-in="draft" data-k="pa${n}" value="${esc(S.drafts["pa"+n]||"")}" placeholder="mis. Nisa, Raka, Dimas, Salsa"></label>`:""}
     <div class="grid2">
-     <div class="step stack" style="gap:8px"><h4 style="color:var(--e3)">A · Unggah file</h4><p class="small muted">PDF, DOCX, PPTX, JPG, atau PNG (maks 20 MB). File tersimpan langsung di Google Drive guru.</p>
+     <div class="step stack" style="gap:8px"><h4 style="color:var(--e3)">A · Unggah file</h4>${typeof upKotak==="function"&&upKotak(n)||`<p class="small muted">PDF, DOCX, PPTX, JPG, atau PNG (maks 20 MB). File tersimpan langsung di Google Drive guru.</p>
       ${upURL?`<a class="btn green" href="${esc(upURL)}" target="_blank" rel="noopener" data-act="projUpload" data-n="${n}">📤 Unggah file proyek</a><span class="small muted">Halaman unggah terbuka di tab baru. Tunggu tanda ✅, lalu kembali ke sini.</span>`:`<span class="small muted">${S.student.nama?"Link Spreadsheet belum dipasang.":"Isi profil dulu."}</span>`}
-      ${s.upAt?`<span class="pill good">Halaman unggah dibuka ${esc(s.upAt)}</span>`:""}</div>
+      ${s.upAt?`<span class="pill good">Halaman unggah dibuka ${esc(s.upAt)}</span>`:""}`}</div>
      <div class="step stack" style="gap:8px"><h4 style="color:var(--e2)">B · Kirim link</h4><p class="small muted">Untuk video, audio, atau file besar: Google Drive, YouTube, Canva (atur akses “siapa saja yang memiliki link”).</p>
       <input type="text" id="pl-${n}" data-in="draft" data-k="pl${n}" value="${esc(S.drafts["pl"+n]||s.link||"")}" placeholder="https://…" aria-label="Link proyek">
       <textarea id="pc-${n}" data-in="draft" data-k="pc${n}" style="min-height:70px" placeholder="Catatan (opsional)" aria-label="Catatan proyek">${esc(S.drafts["pc"+n]||"")}</textarea>
@@ -2564,7 +2565,7 @@ function projDetail(n){
 function assign(){
   const sem=R.psem||"1";
   return `<div class="sec-h"><span class="ic">🎯</span><h2>Tugas Proyek Unit</h2></div>
-  <p class="muted">Setiap unit memiliki satu proyek (PjBL). Kumpulkan hasilnya berupa <b>file</b> (PDF, DOCX, PPTX, gambar) atau <b>link</b> (Drive, YouTube, Canva). Tenggat waktu adalah contoh dan dapat disesuaikan guru.</p>
+  <p class="muted">Setiap unit memiliki satu proyek (PjBL). Kumpulkan hasilnya berupa <b>file</b> (${window.UP_URL?"video, dokumen, atau foto":"PDF, DOCX, PPTX, gambar"}) atau <b>link</b> (Drive, YouTube, Canva). Tenggat waktu adalah contoh dan dapat disesuaikan guru.</p>
   <div class="tabs"><button class="${sem==="1"?"on":""}" data-act="psem" data-s="1">Semester 1</button><button class="${sem==="2"?"on":""}" data-act="psem" data-s="2">Semester 2</button></div>
   <div class="stack">${PROJ_ORDER[sem].map(n=>{const u=UNITS.find(x=>x.n===n),P=PROJECTS[n],open=R.openAssign===n;return `<div class="card pad stack proj ${elKey(u.el)}">
     <div class="row" style="justify-content:space-between;align-items:flex-start"><div class="row" style="align-items:flex-start;flex-wrap:nowrap"><span class="pthumb">${u.emoji}</span><div style="min-width:0"><span class="pill ${elKey(u.el)}">Unit ${n} · ${esc(u.title)}</span><h3 style="font-size:20px;margin-top:4px">${esc(P.title)}</h3><p class="small muted">${esc(P.product)}</p></div></div>
@@ -4014,7 +4015,7 @@ function kjView(){
     <p class="small muted" style="margin:0">Diperbarui ${esc(KJ.at)}. Nilai Formatif hijau = tuntas (≥ 70), merah = perlu remedial. Data muncul setelah siswa menekan “Kirim ke Spreadsheet guru”.</p>`:""}
   </div>
   ${d&&n?`<div class="card"><div class="tbl-wrap"><table class="obs-t"><thead><tr><th>No.</th><th>Nama</th><th>Hadir<br><span class="small">(hari)</span></th><th>Asesmen<br>Awal</th><th>Formatif</th><th>LKPD</th><th>Proyek</th><th>Refleksi</th><th>Unit<br>selesai</th></tr></thead><tbody>
-   ${L.map(s=>`<tr${s.hadir?"":' style="opacity:.75"'}><td>${esc(s.absen)}</td><td><b>${esc(s.nama)}</b></td><td class="num">${s.hadir||'<span class="muted">0</span>'}</td><td class="num">${s.aw===""?'<span class="muted">–</span>':`<b>${s.aw}</b>`}</td><td class="num">${nil(s.fo)}</td><td>${s.lkpd===""?'<span class="muted">–</span>':`<span class="pill good">✓ ${s.lkpd!=="✓"?esc(String(s.lkpd)):""}</span>`}</td><td>${ok(s.proyek)}</td><td>${ok(s.refl)}</td><td>${ok(s.selesai)}</td></tr>`).join("")}
+   ${L.map(s=>`<tr${s.hadir?"":' style="opacity:.75"'}><td>${esc(s.absen)}</td><td><b>${esc(s.nama)}</b></td><td class="num">${s.hadir||'<span class="muted">0</span>'}</td><td class="num">${s.aw===""?'<span class="muted">–</span>':`<b>${s.aw}</b>`}</td><td class="num">${nil(s.fo)}</td><td>${s.lkpd===""?'<span class="muted">–</span>':`<span class="pill good">✓ ${s.lkpd!=="✓"?esc(String(s.lkpd)):""}</span>`}</td><td>${ok(s.proyek)}${typeof upTaut==="function"?upTaut(s.pj):""}</td><td>${ok(s.refl)}</td><td>${ok(s.selesai)}</td></tr>`).join("")}
    </tbody></table></div></div>`:""}`;
 }
 document.addEventListener("click",e=>{if(e.target.closest("[data-act=kjLoad]")&&!KJ.loading) kjLoad()});
@@ -5517,43 +5518,21 @@ function lmsGuruOk(v){let x=2166136261>>>0;for(const c of new TextEncoder().enco
 </script>
 <script>
 
-/* ================= LKPD: level dikunci sesuai hasil Asesmen Awal (pre-test) =================
-   Skor < 60 → Low · 60–79 → Middle · ≥ 80 → High. Level ditetapkan saat siswa pertama kali membuka LKPD
-   setelah pre-test, lalu tidak bisa diganti siswa. Guru (mode guru) tetap bisa melihat & memilih semua level.
+/* ================= LKPD: siswa memilih satu level =================
+   Asesmen Awal wajib dikerjakan dulu; nilainya hanya menyarankan level (< 60 Low · 60–79 Middle · ≥ 80 High).
    Dibuat oleh Ibu Dewi Sartika H. Bau */
 (function(){
- const stu=()=>!isTeacher();
- const rec=n=>(S.lkpd||(S.lkpd={}))[n]||(S.lkpd[n]={rub:{},ref:{}});
- const _lv=lkLv;
- lkLv=function(n){if(!stu()) return _lv(n);
-  const s=rec(n); if(s.lvFix) return s.lvFix;
-  const a=lkAutoLv(n); if(a){s.lvFix=a; s.lv=a; try{save()}catch(e){} return a}
-  return "M"};
  const _view=lkpdView;
  lkpdView=function(u){const n=u.n;
-  if(stu()&&!rec(n).lvFix&&!lkAutoLv(n))
-   return `<div class="card pad stack" style="text-align:center;max-width:560px;margin:0 auto"><div style="font-size:46px">🔒</div>
+  if(!isTeacher()&&!((S.lkpd||{})[n]||{}).lv&&!lkAutoLv(n))
+   return `<div class="card pad stack" style="text-align:center;max-width:560px;margin:0 auto"><div style="font-size:46px">📝</div>
     <h3 style="margin:0">Kerjakan Asesmen Awal dulu</h3>
-    <p class="muted" style="margin:0">Level LKPD-mu (Low, Middle, atau High) ditentukan dari nilai Asesmen Awal (pre-test), jadi selesaikan dulu ya.</p>
+    <p class="muted" style="margin:0">Nilai Asesmen Awal (pre-test) dipakai untuk menyarankan level LKPD (Low, Middle, atau High). Selesaikan dulu, lalu pilih level yang kamu mau.</p>
     <div><button class="btn" data-act="lkGoAw" data-n="${n}">📝 Buka Asesmen Awal</button></div></div>`;
   let h=_view.apply(this,arguments);
-  if(stu()){const lv=lkLv(n), aw=S.quiz["aw-"+n];
-   h=h.replace(/<button class="([^"]*)" style="--c:([^"]*)" data-act="lk3Lv" data-n="(\d+)" data-lv="([LMH])">/g,(m,c,col,nn,x)=>
-     x===lv?`<button class="${c} lk-mine" style="--c:${col}" data-act="lk3Lv" data-n="${nn}" data-lv="${x}" aria-current="true">`
-           :`<button class="${c} lk-off" style="--c:${col}" data-act="lk3Lv" data-n="${nn}" data-lv="${x}" disabled aria-disabled="true" title="Level ditentukan dari nilai Asesmen Awal">`)
-    .replace(/<p class="small muted" style="margin:0">(Nilai Asesmen Awalmu|Belum ada nilai Asesmen Awal)[\s\S]*?<\/p>/,
-     `<p class="small" style="margin:0">🔒 Level LKPD-mu <b>${LV[lv].nm}</b>, sesuai nilai Asesmen Awal${aw&&aw.last!=null?` (<b>${aw.last}</b>)`:""} (&lt;60 Low · 60–79 Middle · ≥80 High). Kerjakan sebaik-baiknya!</p>`);
-   h=h.replace(/>rekomendasi<\/span>/g,'>levelmu</span>');
-  }
+  if(!isTeacher()) h=h.replace('<div class="lk3-lv">','<p style="margin:0">Pilih <b>satu level saja</b>. Kamu cukup mengerjakan level itu, dan yang dinilai adalah level yang terakhir kamu simpan.</p><div class="lk3-lv">').replace(/>rekomendasi<\/span>/g,">saran untukmu</span>");
   return h};
- document.addEventListener("click",e=>{
-  const b=e.target.closest("[data-act=lk3Lv]");
-  if(b&&stu()&&b.dataset.lv!==lkLv(+b.dataset.n)){e.preventDefault(); e.stopImmediatePropagation(); toast("🔒 Level LKPD-mu ditentukan dari nilai Asesmen Awal.")}
-  const g=e.target.closest("[data-act=lkGoAw]"); if(g){e.preventDefault(); go("unit",{u:+g.dataset.n,tab:"awal"})}
- },true);
- const st=document.createElement("style"); st.textContent=`/* Made by Ibu Dewi Sartika H. Bau */
- button.lk-off{opacity:.38;filter:grayscale(.7);cursor:not-allowed}
- button.lk-mine{outline:3px solid var(--c,#1565c0);outline-offset:2px}`; document.head.appendChild(st);
+ document.addEventListener("click",e=>{const g=e.target.closest("[data-act=lkGoAw]"); if(g){e.preventDefault(); go("unit",{u:+g.dataset.n,tab:"awal"})}},true);
 })();
 
 </script>
@@ -5674,7 +5653,7 @@ function lmsGuruOk(v){let x=2166136261>>>0;for(const c of new TextEncoder().enco
    if(jenis==="Nilai"){const sk=num(skor); if(sk==null) return; if(un==="aw-"+u) s.aw=Math.max(+s.aw||0,sk); if(un==="fo-"+u) s.fo=Math.max(+s.fo||0,sk)}
    else if(jenis==="Tugas"&&/^LKPD Studi Kasus/.test(akt)&&uRe.test(un)){s.lkpd=better(s.lkpd,lk(skor)); s.lkGrp=false;
     roleList(ket).forEach(m=>{const j=memberIdx(m,IX); if(j<0||j===i) return; const t=ensure(j); if(t.lkpd===""||t.lkGrp){t.lkpd=better(t.lkGrp?t.lkpd:"",lk(skor)); t.lkGrp=true}})}
-   else if(jenis==="Proyek"&&uRe.test(un)) s.proyek="✓";
+   else if(jenis==="Proyek"&&uRe.test(un)){s.proyek="✓"; if(/^https:\/\/\S+$/.test(ket||"")&&!(s.pj=s.pj||[]).includes(ket)) s.pj.push(ket)}
    else if(jenis==="Refleksi"&&uRe.test(un)) s.refl="✓"});
   (D.selesai||[]).forEach(r=>{const i=IX.find(r[0],r[1],true); if(i>=0&&r[2]==="Unit "+u) ensure(i).selesai="✓"});
   return IX.list.map((s,i)=>Object.assign({absen:s.absen,nama:s.nama,luar:!!s.luar},ensure(i)))}
