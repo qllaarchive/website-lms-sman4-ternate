@@ -2,8 +2,10 @@
    Menerima video, dokumen, dan foto proyek siswa dari halaman LMS, lalu menyimpannya di Google Drive Ibu:
    Proyek Siswa LMS SMAN 4 / Mata pelajaran / Kelas / Unit.
 
+   Izinnya hanya untuk file yang dibuat skrip ini (drive.file); isi Drive yang lain tidak bisa dibaca.
+
    Cara pasang:
-   1. Di sebelah kiri, "Layanan" (Services) → + → pilih "Google Drive API" → Tambahkan.
+   1. Setelan project → centang tampilkan "appsscript.json" → isi dengan scripts/unggah/appsscript.json.
    2. Pilih fungsi cekPemasangan di bagian atas → Jalankan → setujui izin. Tunggu tulisan "SIAP".
    3. Terapkan → Deployment baru → Aplikasi web. Jalankan sebagai: Saya. Yang memiliki akses: Siapa saja. → Terapkan.
    4. Salin URL Aplikasi web (berakhiran /exec). */
@@ -97,14 +99,21 @@ function header_(r, nama) { const h = r.getAllHeaders(), k = Object.keys(h).find
 function folder_(jalur) {
   const cache = CacheService.getScriptCache(), kunci = 'f' + jalur.join('/'), ada = cache.get(kunci);
   if (ada) return ada;
-  let f = DriveApp.getRootFolder();
+  let induk = null;
   jalur.forEach(function (nama) {
-    const it = f.getFoldersByName(nama); let c = null;
-    while (it.hasNext() && !c) { const x = it.next(); if (!x.isTrashed()) c = x; }
-    f = c || f.createFolder(nama);
+    const q = "name='" + nama.replace(/'/g, "\\'") + "' and mimeType='application/vnd.google-apps.folder' and trashed=false" + (induk ? " and '" + induk + "' in parents" : '');
+    const ada = drive_('get', '?fields=files(id)&q=' + encodeURIComponent(q)).files[0];
+    induk = (ada || drive_('post', '?fields=id', Object.assign({name: nama, mimeType: 'application/vnd.google-apps.folder'}, induk && {parents: [induk]}))).id;
   });
-  cache.put(kunci, f.getId(), 21600);
-  return f.getId();
+  cache.put(kunci, induk, 21600);
+  return induk;
+}
+
+function drive_(metode, alamat, isi) {
+  const r = UrlFetchApp.fetch('https://www.googleapis.com/drive/v3/files' + alamat, Object.assign({method: metode, muteHttpExceptions: true,
+    headers: {Authorization: 'Bearer ' + ScriptApp.getOAuthToken()}}, isi && {contentType: 'application/json', payload: JSON.stringify(isi)}));
+  if (r.getResponseCode() !== 200) throw new Error('Drive ' + r.getResponseCode() + ' ' + r.getContentText().slice(0, 300));
+  return JSON.parse(r.getContentText());
 }
 
 /* Jalankan sekali dari editor untuk menyetujui izin dan memastikan unggahan berjalan. File percobaan langsung dibuang. */
@@ -114,6 +123,6 @@ function cekPemasangan() {
   if (!a.ok) throw new Error('Belum berhasil: ' + a.error);
   const b = potong_({id: a.id, awal: 0, data: Utilities.base64Encode(isi)});
   if (!b.selesai) throw new Error('Belum berhasil: ' + JSON.stringify(b));
-  DriveApp.getFileById(b.link.split('/d/')[1].split('/')[0]).setTrashed(true);
+  drive_('patch', '/' + b.link.split('/d/')[1].split('/')[0], {trashed: true});
   console.log('SIAP. Lanjutkan ke Terapkan → Deployment baru → Aplikasi web.');
 }
