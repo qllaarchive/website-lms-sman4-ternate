@@ -102,8 +102,10 @@ body{
 .h-photo.slider{
   margin:0 !important; height:auto !important; aspect-ratio:16 / 10;
   border:0 !important; border-radius:24px !important; box-shadow:none !important; animation:none;
-  background:var(--h-raise) url(intro-sekolah-wide.webp) center / cover no-repeat;
+  background:var(--h-raise) url(intro-sekolah-wide-1400.avif) center / cover no-repeat;
 }
+/* HP memakai foto yang sudah diunduh untuk animasi pembuka */
+@media (max-width:700px){ .h-photo.slider{ background-image:url(intro-sekolah-tall-800.avif) } }
 .h-photo .slider-slide.is-on img{ animation:none }
 .h-photo .slider-nav{
   width:40px; height:40px; margin-top:-20px;
