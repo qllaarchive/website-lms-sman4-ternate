@@ -1,6 +1,6 @@
 /* Unggah file proyek (video, dokumen, foto) langsung dari halaman LMS ke Google Drive guru.
    Penerimanya scripts/unggah/Code.gs. Selama UP_URL kosong, halaman memakai kotak unggah lama. Dibuat oleh Ibu Dewi Sartika H. Bau */
-window.UP_URL=window.UP_URL||"";
+window.UP_URL=window.UP_URL||"https://script.google.com/macros/s/AKfycbwKsqJuvNnDU-BycwFpvLiBzS9utPNhDKnlp9DhWIRPr87g_KVq9OPbCS5KbQqbPzQGeg/exec";
 (function(){
  const EN=/^bing/.test(window.LMS_MAPEL||""), t=(id,en)=>EN?en:id, MB=1048576, MAKS=5;
  const EXT={video:["mp4","m4v","mov","webm","3gp","mkv"],lain:["pdf","doc","docx","ppt","pptx","xls","xlsx","jpg","jpeg","png","webp","heic"]};
